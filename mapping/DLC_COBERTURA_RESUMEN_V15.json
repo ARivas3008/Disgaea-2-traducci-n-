@@ -1,0 +1,10 @@
+{
+  "objetivos_dlc": 120,
+  "correspondencia_documental": 120,
+  "intervenciones_dlc": 617,
+  "fnv1a32": "506f38bb",
+  "binarios_dlc_releidos": 0,
+  "pruebas_sinteticas_parser": "2 coincidencias, 1 offset incorrecto rechazado, 1 cabecera de registro malformada rechazada",
+  "base_heredada": 1584,
+  "total": 1704
+}
