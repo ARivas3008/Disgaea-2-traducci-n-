@@ -135,3 +135,21 @@ Lote 001 DLC: eventos 1450 y 1451 completos en los registros indicados.
 - 投げレシーブ = recepción de lanzamiento; 魔チェンジ = Magichange (provisional, cotejar con el parche); conservar TW, duración de dos turnos, orientación, experiencia para ambos personajes y las limitaciones indicadas en el tutorial.
 - グロサワ = Gurosawa, grafía provisional que conserva el juego de palabras con el apellido Kurosawa; 魔界ウォーズ = Guerras del mundo demoníaco, título provisional. アクタレオ = Aktareon (pendiente de contraste con la grafía oficial); アクレンジャー = Akuranger; 檻炎樽ホテル = Hotel Oriental (pendiente de solución para el juego gráfico de kanji).
 - Persisten la revisión de la muletilla de Yukimaru, la normalización de tratamientos plurales, las atribuciones de interlocutor, los marcadores ￥ y la reconciliación de terminología con las tablas de sistema. El texto de lectura no está listo para reinsertarse directamente en la ISO; falta revisión técnica y prueba en PPSSPP.
+
+## Lote 006 — Fin de la campaña de Axel y eventos adicionales
+- Fuente: líneas 17706–22705 inclusive, exactamente 5 000 líneas de origen (incluidas etiquetas y espacios). Se cerró el evento 4800001.
+- 478 registros nuevos (77 + 84 + 29 + 72 + 125 + 91). Los seis archivos publicados se volvieron a leer y cotejar con los identificadores, archivos, registros, desplazamientos y cantidades de ocurrencias del original: sin discrepancias de metadatos.
+- [Parte 1: fin de Axel y Asamblea Oscura](lote006/01_fin_axel_y_asamblea.txt)
+- [Parte 2: Asamblea, invitados y promociones](lote006/02_asamblea_y_promociones.txt)
+- [Parte 3: invitados y Toro/Kuro](lote006/03_invitados_y_toro_kuro.txt)
+- [Parte 4: Tribunal Demoníaco](lote006/04_tribunal_demoniaco.txt)
+- [Parte 5: teléfono y Mundo de los Objetos](lote006/05_telefono_y_mundo_objetos.txt)
+- [Parte 6: Magichange 2 y eventos del Mundo de los Objetos](lote006/06_magichange_y_eventos_objetos.txt)
+- Acumulado editorial: 970 registros (968 del inventario base y 2 de DLC), 56,92 % del total provisional de 1 704. Se han traducido también textos de Toro y Kuro presentes en talk00.dat; no se contabilizan como nuevos bloques del apéndice de DLC hasta comprobar sus correspondencias y evitar duplicidades.
+- Siguiente punto: línea 22706, sección EXTRA, evento 4800002, talk00.dat, registro 1463, 0x2E154 (variante de boda).
+- La comprobación automatizada de las 72 variantes judiciales verificó cada secuencia de marcadores ＄, ＃ y § contra su fuente, sin alteraciones de orden ni cantidad. Se reutilizaron segmentos traducidos para las fórmulas recurrentes, manteniendo las variantes y los registros independientes. Los marcadores [￥] y los restantes códigos todavía requieren una auditoría técnica global.
+- Se completó el episodio 4 de Axel según los eventos extraídos en la sección PSP. Se mantiene la oposición entre sus fanfarronadas públicas y su registro íntimo familiar.
+- Kotaro: saludo enfático y fórmulas de falsa disciplina marcial (であります); tono fanfarrón que decae en las últimas peticiones. Beryl: maestra enérgica y coloquial, con juego de palabras en 凶育 (educación feroz). Mao: grandilocuencia de científico loco; Champloo: habla marcial y metáforas culinarias. Las atribuciones no explícitas conservan su condición de indeterminadas.
+- 暗黒議会 = Asamblea Oscura; 魔界裁判所 = Tribunal Demoníaco; アイテム界 = Mundo de los Objetos; アイテム議会 = Asamblea de Objetos; 前科 = antecedentes penales; レアリティ屋 = especialista en rareza; 魔チェンジ２ = Magichange 2. En Magichange 2 se preservan las condiciones de experiencia, reducción de un turno y derrota de los tres personajes.
+- Los nombres de partidos, piratas, objetos, promociones y grafías de personajes son provisionales. Los juegos de palabras (incluido 生屠, traducido provisionalmente como «alumnicidas») y muletillas felinas ニャ/みャ necesitan revisión de estilo; ambas se han adaptado a «miau» en este lote. Los nombres promocionales no se han comprobado con fuentes externas.
+- Pendiente: cotejo semántico independiente, correspondencia de cada segmento y códigos de control, normalización terminológica con la traducción existente y prueba en PPSSPP. Los textos de lectura no son directamente reinsertables.
