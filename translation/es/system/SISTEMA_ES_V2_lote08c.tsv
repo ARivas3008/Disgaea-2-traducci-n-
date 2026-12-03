@@ -1,0 +1,181 @@
+recurso	registro	campo	offset	japones	espanol_editorial	estado
+base/InProgramTxtDB.dat	360	0	0x18AE	？？？	？？？	MARCADOR_CONSERVADO
+base/InProgramTxtDB.dat	361	0	0x18B6	Ｉｔｅｍ　Ｒａｎｋ：　Ｎｏｒｍａｌ	Rango de objeto: normal	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	362	0	0x18DA	Ｉｔｅｍ　Ｒａｎｋ：　Ｒａｒｅ	Rango de objeto: raro	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	363	0	0x18FA	ＡＬＬ	TODO	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	364	0	0x1902	ＯＮ	ON	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	365	0	0x1908	ＯＦＦ	OFF	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	366	0	0x1910	ボス	Jefe	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	367	0	0x1916	規定値	Valor establecido	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	368	0	0x191E	タウン	Ciudad	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	369	0	0x1926	島数	Número de islas	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	370	0	0x192C	ＴＥＸファイル	Archivo TEX	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	371	0	0x193C	ＯＢＪファイル	Archivo OBJ	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	372	0	0x194C	ＯＢＪファイル2	Archivo OBJ2	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	373	0	0x195D	キューブモード	Modo cubo	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	374	0	0x196D	キューブ数	Número de cubos	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	375	0	0x1979	高さ	Altura	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	376	0	0x197F	キャラ数	Número de personajes	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	377	0	0x1989	ダンジョンレベル	Nivel de mazmorra	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	378	0	0x199B	ジオセット	Configuración Geo	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	379	0	0x19A7	エリアリスト	Lista de áreas	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	380	0	0x19B5	村はずれの平原	Llanura a las afueras de la aldea	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	381	0	0x19C5	魔王ゼノンの宮殿	Palacio del rey demonio Zenon	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	382	0	0x19D7	殺戮者の宝庫	Tesoro de los asesinos	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	383	0	0x19E5	ダロス大河	Gran río Daros	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	384	0	0x19F1	魔の大空洞	Gran caverna demoníaca	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	385	0	0x19FD	武闘会	Torneo de artes marciales	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	386	0	0x1A05	コロシアム地下	Subsuelo del Coliseo	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	387	0	0x1A15	アルケシティ	Ciudad Alke	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	388	0	0x1A23	屍の荒野	Páramo de cadáveres	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	389	0	0x1A2D	神螺の塔	Torre Shinra	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	390	0	0x1A37	ゼノン城への道	Camino al castillo de Zenon	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	391	0	0x1A47	ゼノン城	Castillo de Zenon	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	392	0	0x1A51	ヒーローショー開催	Celebración del espectáculo de héroes	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	393	0	0x1A65	エンディングが見たい！	¡Quiero ver el final!	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	394	0	0x1A7D	ビューティーキャッスル	Castillo de la Belleza	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	395	0	0x1A95	別魔界の魔王降臨！	¡Desciende un rey demonio de otro mundo demoníaco!	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	396	0	0x1AA9	魔王ラハール召喚！	¡Invocar al rey demonio Laharl!	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	397	0	0x1ABD	別魔界の魔王に挑戦！	¡Desafiar a un rey demonio de otro mundo demoníaco!	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	398	0	0x1AD3	ファントム・キングダム	Phantom Kingdom	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	399	0	0x1AEB	聖パプリカ王国跡	Ruinas del Reino Sagrado de Paprika	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	400	0	0x1AFD	暑中見舞い申し上げます	Saludos de verano	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	401	0	0x1B15	地球勇者VS地球勇者	Héroe de la Tierra contra Héroe de la Tierra	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	402	0	0x1B29	復活の地球勇者！	¡El regreso del Héroe de la Tierra!	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	403	0	0x1B3B	魔王ゼノンとの戦い！	¡Combate contra el rey demonio Zenon!	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	404	0	0x1B51	練武の洞窟	Cueva de entrenamiento	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	405	0	0x1B5D	バール城	Castillo de Baal	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	406	0	0x1B67	×戻る	×Volver	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	407	0	0x1B6F	エリア選択	Seleccionar área	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	408	0	0x1B7B	行きたいエリアを選択してください	Selecciona el área a la que quieres ir	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	409	0	0x1B9D	デモをスキップします	Omitir la escena	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	410	0	0x1BB3	よろしいですか？	¿Estás seguro?	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	411	0	0x1BC5	○スタート	○Comenzar	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	412	0	0x1BD1	△デモスキップ	△Omitir escena	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	413	0	0x1BE1	行きたいエリアマップを選択してください	Selecciona el mapa al que quieres ir	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	414	0	0x1C09	アイテム界へ行く	Ir al Mundo de los Objetos	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	415	0	0x1C1B	説明を聞く	Escuchar explicación	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	416	0	0x1C27	住人の移住	Trasladar residentes	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	417	0	0x1C33	住人の合体	Fusionar residentes	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	418	0	0x1C3F	アイテム界へ行きます	Entra en el Mundo de los Objetos	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	419	0	0x1C55	アイテム界から別のアイテム界へ住人を移住します	Traslada residentes de un Mundo de los Objetos a otro	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	420	0	0x1C85	１つのアイテムの中の同じ職業の住人をすべて合体します	Fusiona todos los residentes del mismo oficio de un objeto	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	421	0	0x1CBB	アイテム界に関する説明を聞きます	Escucha una explicación sobre el Mundo de los Objetos	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	422	0	0x1CDD	%s界%d階に行きます。住人ＬＶ%d～	Mundo de %s, piso %d. Residentes LV %d～	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	423	0	0x1CFF	すでに全階層を攻略済みです。	Ya has superado todos los pisos.	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	424	0	0x1D1D	よろしいですか？	¿Estás seguro?	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	425	0	0x1D2F	○はい	○Sí	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	426	0	0x1D37	×いいえ	×No	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	427	0	0x1D41	を移住させました	 trasladado	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	428	0	0x1D53	ＰＯＰの空きがないため	No hay espacio en POP,	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	429	0	0x1D6B	移住させることができません	por lo que no puedes trasladarlo	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	430	0	0x1D87	移住先のアイテムが	No has seleccionado	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	431	0	0x1D9B	選択されていません	el objeto de destino	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	432	0	0x1DAF	裁判屋は	Solo puede haber	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	433	0	0x1DB9	１アイテムにつき１人のみです	un agente judicial por objeto	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	434	0	0x1DD7	服従していないイノセントは	Los Inocentes no sometidos	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	435	0	0x1DF3	移住させることができません	no pueden trasladarse	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	436	0	0x1E0F	移住させたい住人がいるアイテムを選んでください	Selecciona el objeto con el residente que quieres trasladar	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	437	0	0x1E3F	移住先のアイテムを選んでください	Selecciona el objeto de destino	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	438	0	0x1E61	移住させたい住人を選んでください	Selecciona el residente que quieres trasladar	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	439	0	0x1E83	同じ職業の住人がいないので	No hay residentes del mismo oficio,	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	440	0	0x1E9F	合体させることはできません	así que no puedes fusionarlos	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	441	0	0x1EBB	裁判屋は	Los agentes judiciales	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	442	0	0x1EC5	合体させることはできません	no pueden fusionarse	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	443	0	0x1EE1	同じ職業の住人を合体させました	Se han fusionado los residentes del mismo oficio	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	444	0	0x1F01	どのアイテムの住人を合体させるか選んでください	Selecciona el objeto cuyos residentes quieres fusionar	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	445	0	0x1F31	同じ職業の住人を	Los residentes del mismo oficio	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	446	0	0x1F43	合体させて１体に整理します	se fusionarán en uno solo	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	447	0	0x1F5F	イノセントを服従させた！	¡Inocente sometido!	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	448	0	0x1F79	アイテム将軍を倒した！	¡General de objetos derrotado!	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	449	0	0x1F91	アイテム大王を倒した！	¡Rey de objetos derrotado!	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	450	0	0x1FA9	アイテム神を倒した！	¡Dios de objetos derrotado!	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	451	0	0x1FBF	アイテム神２を倒した！	¡Dios de objetos 2 derrotado!	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	452	0	0x1FD7	そうび	Equipo	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	453	0	0x1FDF	ならびかえ	Ordenar	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	454	0	0x1FEB	セーブ	Guardar	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	455	0	0x1FF3	戦闘開始	Iniciar combate	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	456	0	0x1FFD	自分で	Manual	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	457	0	0x2005	レベル順	Por nivel	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	458	0	0x200F	ＨＰ順	Por HP	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	459	0	0x2017	物理攻撃力順	Por ataque físico	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	460	0	0x2025	魔法攻撃力順	Por ataque mágico	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	461	0	0x2033	人型優先	Prioridad humanoides	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	462	0	0x203D	魔物型優先	Prioridad monstruos	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	463	0	0x2049	拠点設定順	Por configuración de base	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	464	0	0x2055	この%sは	Este %s	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	465	0	0x205F	使用できません！	¡no se puede usar!	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	466	0	0x2071	倉庫	Almacén	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	467	0	0x2077	倉庫	Almacén	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	468	0	0x207D	倉庫	Almacén	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	469	0	0x2083	□倉庫	□Almacén	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	470	0	0x208B	□携帯袋	□Bolsa	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	471	0	0x2095	ページ送り	Cambiar página	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	472	0	0x20A1	□携帯袋へ	□A la bolsa	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	473	0	0x20AD	□携帯袋へ	□A la bolsa	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	474	0	0x20B9	△整理	△Ordenar	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	475	0	0x20C1	○使用	○Usar	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	476	0	0x20C9	□選択切替	□Cambiar selección	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	477	0	0x20D5	△はずす	△Quitar	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	478	0	0x20DF	を倉庫に送りますか？	¿Enviar al almacén?	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	479	0	0x20F5	カーソルモード	Modo de cursor	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	480	0	0x2105	Ａ	A	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	481	0	0x2109	Ｂ	B	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	482	0	0x210D	味方戦闘演出	Animaciones de combate aliadas	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	483	0	0x211B	敵戦闘演出	Animaciones de combate enemigas	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	484	0	0x2127	ＯＮ	ON	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	485	0	0x212D	ＯＦＦ	OFF	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	486	0	0x2135	システム演出	Animaciones del sistema	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	487	0	0x2143	通常	Normal	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	488	0	0x2149	高速	Rápido	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	489	0	0x214F	戦闘移動速度	Velocidad de movimiento en combate	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	490	0	0x215D	遅い	Lenta	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	491	0	0x2163	速い	Rápida	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	492	0	0x2169	最速	Máxima	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	493	0	0x216F	メッセージ速度	Velocidad de mensajes	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	494	0	0x217F	スピーカー	Altavoz	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	495	0	0x218B	モノラル	Mono	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	496	0	0x2195	ステレオ	Estéreo	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	497	0	0x219F	音声英語	Voces en inglés	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	498	0	0x21A9	音声日本語	Voces en japonés	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	499	0	0x21B5	ＢＧＭ	BGM	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	500	0	0x21BD	デモ音声	Voces de escenas	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	501	0	0x21C7	掛け声	Gritos de combate	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	502	0	0x21CF	効果音	Efectos de sonido	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	503	0	0x21D7	波紋テスト OFF	Prueba de ondas OFF	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	504	0	0x21E7	波紋テスト ON	Prueba de ondas ON	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	505	0	0x21F6	再生速度	Velocidad de reproducción	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	506	0	0x2200	倍率タイプ	Tipo de escala	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	507	0	0x220C	等倍	Escala original	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	508	0	0x2212	縦長	Alargado vertical	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	509	0	0x2218	横長	Alargado horizontal	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	510	0	0x221E	描画サイズＸ	Tamaño de dibujo X	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	511	0	0x222C	描画サイズＹ	Tamaño de dibujo Y	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	512	0	0x223A	中心座標再計算開始	Recalcular coordenadas centrales	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	513	0	0x224E	戻る	Volver	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	514	0	0x2254	連続再生ＯＮ	Reproducción continua ON	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	515	0	0x2262	連続再生ＯＦＦ	Reproducción continua OFF	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	516	0	0x2272	スクリプトコール	Llamar script	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	517	0	0x2284	←前ページへ	←Página anterior	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	518	0	0x2292	ブラーテスト OFF	Prueba de desenfoque OFF	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	519	0	0x22A4	ブラーテスト ON	Prueba de desenfoque ON	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	520	0	0x22B5	回転	Rotación	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	521	0	0x22BB	回転初期化	Restablecer rotación	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	522	0	0x22C7	重ね枚数	Número de capas	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	523	0	0x22D1	ファイル番号	Número de archivo	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	524	0	0x22DF	ロード	Cargar	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	525	0	0x22E7	FSAA確認	Comprobar FSAA	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	526	0	0x22F1	←ページ→	←Página→	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	527	0	0x22FD	ブラーテスト	Prueba de desenfoque	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	528	0	0x230B	暗黒太陽テーブル再読み込み	Recargar tabla del Sol Oscuro	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	529	0	0x2327	ネガフィルタ	Filtro negativo	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	530	0	0x2335	波紋テスト	Prueba de ondas	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	531	0	0x2341	掛け声テスト	Prueba de gritos	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	532	0	0x234F	メッセージテスト	Prueba de mensajes	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	533	0	0x2361	SE遅延再生	Reproducción SE con retardo	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	534	0	0x236D	フィルタリング	Filtrado	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	535	0	0x237D	フォントセット	Configuración de fuente	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	536	0	0x238D	クラスサイズ	Tamaño de clase	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	537	0	0x239B	サウンドテスト	Prueba de sonido	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	538	0	0x23AB	表示を記載してSTARTボタンで進めてください	Anota lo mostrado y pulsa START para continuar	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	539	0	0x23D6	さすらいの旅人	Viajero errante	PROVISIONAL_SISTEMA
