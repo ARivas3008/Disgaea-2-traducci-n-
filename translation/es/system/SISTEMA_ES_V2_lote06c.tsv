@@ -1,0 +1,235 @@
+recurso	registro	campo	offset	japones	espanol_editorial	estado
+base/magic.dat	255	0	0x6FA2	ドラゴンカンフー	Kung-fu del dragón	PROVISIONAL_SISTEMA
+base/magic.dat	255	1	0x6FB9	πドラゴン族に伝わる徒手空拳の技	πTécnica de combate sin armas transmitida entre dragones	PROVISIONAL_SISTEMA
+base/magic.dat	256	0	0x7012	ドラゴンフレア	Fulgor del dragón	PROVISIONAL_SISTEMA
+base/magic.dat	256	1	0x7029	π炎の息でエモノをこんがりと焼き上げます（炎属性）	πAsa a la presa con su aliento de fuego (elemento fuego)	PROVISIONAL_SISTEMA
+base/magic.dat	257	0	0x7082	ドラゴンノヴァ	Nova del dragón	PROVISIONAL_SISTEMA
+base/magic.dat	257	1	0x7099	πすべての生命を滅ぼすドラゴン族の最終手段（炎属性）	πÚltimo recurso del linaje de dragones, capaz de extinguir toda vida (elemento fuego)	PROVISIONAL_SISTEMA
+base/magic.dat	258	0	0x70F2	魔双邪竜閃	Destello de dragón maligno doble	PROVISIONAL_SISTEMA
+base/magic.dat	258	1	0x7109	魔チェンジ技：πなんという自己犠牲。しかしまず大丈夫	Técnica Magichange: π¡Qué sacrificio! Pero seguramente saldrá bien	PROVISIONAL_SISTEMA
+base/magic.dat	259	0	0x7162	ビートウォッシュ	Onda de golpes	PROVISIONAL_SISTEMA
+base/magic.dat	259	1	0x7179	魔チェンジ技：π技ってのは強敵との戦いで閃くのだ	Técnica Magichange: πLas técnicas se descubren al combatir contra enemigos fuertes	PROVISIONAL_SISTEMA
+base/magic.dat	260	0	0x71D2	プリニー連射	Ráfaga Prinny	PROVISIONAL_SISTEMA
+base/magic.dat	260	1	0x71E9	πプリニーどものささやかなる抵抗	πLa modesta resistencia de los Prinnies	PROVISIONAL_SISTEMA
+base/magic.dat	261	0	0x7242	プリニー踊り	Baile Prinny	PROVISIONAL_SISTEMA
+base/magic.dat	261	1	0x7259	πシェフのきまぐれサラダ。状態異常を添えてω〃Д	πEnsalada al capricho del chef, con estados alterados de guarniciónω〃Д	PROVISIONAL_SISTEMA
+base/magic.dat	262	0	0x72B2	プリニー爆弾	Bomba Prinny	PROVISIONAL_SISTEMA
+base/magic.dat	262	1	0x72C9	πこれがプリニーどもの精一杯です（炎属性）	πEsto es todo lo que pueden hacer los Prinnies (elemento fuego)	PROVISIONAL_SISTEMA
+base/magic.dat	263	0	0x7322	プリニガービーム	Rayo Prinniger	PROVISIONAL_SISTEMA
+base/magic.dat	263	1	0x7339	π幻のスーパーロボ『プリニガーＸ』の必殺技（星属性）	πTécnica definitiva del legendario superrobot «Prinniger X» (elemento estelar)	PROVISIONAL_SISTEMA
+base/magic.dat	264	0	0x7392	あたふたレーザー	Láser atolondrado	PROVISIONAL_SISTEMA
+base/magic.dat	264	1	0x73A9	魔チェンジ技：ηあれれ？見つからないよ～Д	Técnica Magichange: η¿Eh? ¡No lo encuentro!Д	PROVISIONAL_SISTEMA
+base/magic.dat	265	0	0x7402	プリニカショック	Choque Prinica	PROVISIONAL_SISTEMA
+base/magic.dat	265	1	0x7419	魔チェンジ技：ηオレ達の魂の叫びッス！！（星属性）	Técnica Magichange: η¡¡Es el grito de nuestras almas, colega!! (elemento estelar)	PROVISIONAL_SISTEMA
+base/magic.dat	266	0	0x7472	オークコンボ	Combo orco	PROVISIONAL_SISTEMA
+base/magic.dat	266	1	0x7489	πオーク族に伝わるプチコンボです	πPequeño combo transmitido por el linaje de orcos	PROVISIONAL_SISTEMA
+base/magic.dat	267	0	0x74E2	オークぶん殴り	Puñetazo orco	PROVISIONAL_SISTEMA
+base/magic.dat	267	1	0x74F9	πオーク族の伝統的なぶん殴り方Д	πManera tradicional de dar puñetazos entre orcosД	PROVISIONAL_SISTEMA
+base/magic.dat	268	0	0x7552	オークお手玉	Malabarismo orco	PROVISIONAL_SISTEMA
+base/magic.dat	268	1	0x7569	πオーク族の伝統芸。忘年会には必ず披露される	πArte tradicional orco que siempre se exhibe en las fiestas de fin de año	PROVISIONAL_SISTEMA
+base/magic.dat	269	0	0x75C2	オークの神様	Dios de los orcos	PROVISIONAL_SISTEMA
+base/magic.dat	269	1	0x75D9	πオークの神様が降臨なさいますж	πDesciende el dios de los orcosж	PROVISIONAL_SISTEMA
+base/magic.dat	270	0	0x7632	トン割スペシャル	Especial de cerdo partido	PROVISIONAL_SISTEMA
+base/magic.dat	270	1	0x7649	魔チェンジ技：πプチオーク料理長の本日オススメ定食	Técnica Magichange: πMenú del día recomendado por el chef de los pequeños orcos	PROVISIONAL_SISTEMA
+base/magic.dat	271	0	0x76A2	金の斧？銀の斧？	¿Hacha de oro o de plata?	PROVISIONAL_SISTEMA
+base/magic.dat	271	1	0x76B9	魔チェンジ技：πプチオーク族に伝わるありがたい教訓	Técnica Magichange: πMoraleja venerable transmitida por los pequeños orcos	PROVISIONAL_SISTEMA
+base/magic.dat	272	0	0x7712	地獄のリン粉	Polvo infernal de escamas	PROVISIONAL_SISTEMA
+base/magic.dat	272	1	0x7729	πリン粉とは羽の表面にある袋状の付属物のことω	πLas escamas son apéndices en forma de saco sobre las alasω	PROVISIONAL_SISTEMA
+base/magic.dat	273	0	0x7782	バグ催眠	Hipnosis de insecto	PROVISIONAL_SISTEMA
+base/magic.dat	273	1	0x7799	π虫の超音波で心地よい眠りをξ	πUn sueño placentero mediante ultrasonidos de insectosξ	PROVISIONAL_SISTEMA
+base/magic.dat	274	0	0x77F2	超超音波	Superultrasonido	PROVISIONAL_SISTEMA
+base/magic.dat	274	1	0x7809	π超のつく超音波で嫌な衝撃を与えますД	πUltrasonidos de los de verdad que producen una sacudida desagradableД	PROVISIONAL_SISTEMA
+base/magic.dat	275	0	0x7862	きりもみダイブ	Picado en tirabuzón	PROVISIONAL_SISTEMA
+base/magic.dat	275	1	0x7879	πきりもみ回転してダイブします。そのままやんけ！	πSe zambulle girando en tirabuzón. ¡Tal cual!	PROVISIONAL_SISTEMA
+base/magic.dat	276	0	0x78D2	モスマンぱちんこ	Tirachinas de hombre polilla	PROVISIONAL_SISTEMA
+base/magic.dat	276	1	0x78E9	魔チェンジ技：εパチンコと玉の一人二役同時プレイだ！	Técnica Magichange: ε¡Una misma persona hace de tirachinas y proyectil a la vez!	PROVISIONAL_SISTEMA
+base/magic.dat	277	0	0x7942	モスマンダーゴー	Mothmander Go	PROVISIONAL_SISTEMA
+base/magic.dat	277	1	0x7959	魔チェンジ技：εうーん、男のロマンですね	Técnica Magichange: εMmm, el sueño de todo hombre	PROVISIONAL_SISTEMA
+base/magic.dat	278	0	0x79B2	エレキショック	Choque eléctrico	PROVISIONAL_SISTEMA
+base/magic.dat	278	1	0x79C9	Эしびれるほどの衝撃体験	ЭUna experiencia de impacto electrizante	PROVISIONAL_SISTEMA
+base/magic.dat	279	0	0x7A22	プラズマチャージ	Carga de plasma	PROVISIONAL_SISTEMA
+base/magic.dat	279	1	0x7A39	電力エネルギーでＩＮＴを上昇（最高２倍まで可能）	Aumenta INT mediante energía eléctrica (hasta duplicarla)	PROVISIONAL_SISTEMA
+base/magic.dat	280	0	0x7A92	インドラアロー	Flecha de Indra	PROVISIONAL_SISTEMA
+base/magic.dat	280	1	0x7AA9	Э体内に溜め込んだ超電力を無駄に放出する反エコ技	ЭTécnica antiecológica que desperdicia la enorme carga eléctrica acumulada en el cuerpo	PROVISIONAL_SISTEMA
+base/magic.dat	281	0	0x7B02	電撃ヘヴン	Cielo eléctrico	PROVISIONAL_SISTEMA
+base/magic.dat	281	1	0x7B19	Э（注）新しく創刊される雑誌名ではありません	Э(Nota) No es el nombre de una revista nueva	PROVISIONAL_SISTEMA
+base/magic.dat	282	0	0x7B72	戦槍双月衝	Lanza de las lunas gemelas	PROVISIONAL_SISTEMA
+base/magic.dat	282	1	0x7B89	魔チェンジ技：Эこのシビレをお受け取り下さい〃	Técnica Magichange: ЭReciba esta descarga, por favor〃	PROVISIONAL_SISTEMA
+base/magic.dat	283	0	0x7BE2	雷神演舞	Danza del dios del trueno	PROVISIONAL_SISTEMA
+base/magic.dat	283	1	0x7BF9	魔チェンジ技：Э演舞っていうか……コント？〃	Técnica Magichange: ЭMás que una danza… ¿es una comedia?〃	PROVISIONAL_SISTEMA
+base/magic.dat	284	0	0x7C52	グリーンニードル	Aguja verde	PROVISIONAL_SISTEMA
+base/magic.dat	284	1	0x7C69	π美しい花にはトゲがあるもんなんです	πLas flores hermosas tienen espinas	PROVISIONAL_SISTEMA
+base/magic.dat	285	0	0x7CC2	フラワーダンス	Danza floral	PROVISIONAL_SISTEMA
+base/magic.dat	285	1	0x7CD9	Ξお花のダンスで素敵な香りとともに回復します	ΞCura con una danza de flores y un aroma maravilloso	PROVISIONAL_SISTEMA
+base/magic.dat	286	0	0x7D32	ハリケンブルーム	Floración huracán	PROVISIONAL_SISTEMA
+base/magic.dat	286	1	0x7D49	Эラベンダーの香りです。トイレの芳香剤に（風属性）	ЭAroma de lavanda. Ideal como ambientador del baño (elemento viento)	PROVISIONAL_SISTEMA
+base/magic.dat	287	0	0x7DA2	フラワーハザード	Peligro floral	PROVISIONAL_SISTEMA
+base/magic.dat	287	1	0x7DB9	π自然界の反乱が今、巻き起こるかも！？	π¡Quizá esté a punto de comenzar la rebelión de la naturaleza!	PROVISIONAL_SISTEMA
+base/magic.dat	288	0	0x7E12	死招きイバラ突き	Estocada de espinas mortales	PROVISIONAL_SISTEMA
+base/magic.dat	288	1	0x7E29	魔チェンジ技：π咲いた咲いた死招きの花が♪ω	Técnica Magichange: πFlorecen, florecen las flores que llaman a la muerte♪ω	PROVISIONAL_SISTEMA
+base/magic.dat	289	0	0x7E82	散り花飛び八槍	Ocho lanzas de pétalos dispersos	PROVISIONAL_SISTEMA
+base/magic.dat	289	1	0x7E99	魔チェンジ技：π魅せるからこそ必殺技なのだξ	Técnica Magichange: π¡Una técnica es definitiva porque fascina!ξ	PROVISIONAL_SISTEMA
+base/magic.dat	290	0	0x7EF2	ワイルドラッシュ	Embestida salvaje	PROVISIONAL_SISTEMA
+base/magic.dat	290	1	0x7F09	πそれはもう野性的な攻撃だそうな（風属性）	πSegún dicen, es un ataque realmente salvaje (elemento viento)	PROVISIONAL_SISTEMA
+base/magic.dat	291	0	0x7F62	デスファング	Colmillo mortal	PROVISIONAL_SISTEMA
+base/magic.dat	291	1	0x7F79	πするどいキバが襲いかかる！　にげてー！	π¡Te atacan unos colmillos afilados! ¡Huye!	PROVISIONAL_SISTEMA
+base/magic.dat	292	0	0x7FD2	カマイタチ	Kamaitachi	PROVISIONAL_SISTEMA
+base/magic.dat	292	1	0x7FE9	π超音速が作り出す風の刃で攻撃（風属性）	πAtaca con cuchillas de viento creadas a velocidad supersónica (elemento viento)	PROVISIONAL_SISTEMA
+base/magic.dat	293	0	0x8042	動物ファミリー	Familia animal	PROVISIONAL_SISTEMA
+base/magic.dat	293	1	0x8059	π人間が忘れかけた心温まる家族の物語です	πUna entrañable historia familiar que los humanos casi han olvidado	PROVISIONAL_SISTEMA
+base/magic.dat	294	0	0x80B2	大車輪盾割の太刀	Gran rueda rompeescudos	PROVISIONAL_SISTEMA
+base/magic.dat	294	1	0x80C9	魔チェンジ技：π目が回ったりはしません（風属性）	Técnica Magichange: πNo te vas a marear ni nada (elemento viento)	PROVISIONAL_SISTEMA
+base/magic.dat	295	0	0x8122	ワンワン動物園	Zoológico de perritos	PROVISIONAL_SISTEMA
+base/magic.dat	295	1	0x8139	魔チェンジ技：πみんなー、集まっておいでー！	Técnica Magichange: π¡Vengan todos, reúnanse aquí!	PROVISIONAL_SISTEMA
+base/magic.dat	296	0	0x8192	スピンナーボム	Bomba giratoria	PROVISIONAL_SISTEMA
+base/magic.dat	296	1	0x81A9	π器用に回転しながら攻撃を加えます	πAtaca mientras gira con habilidad	PROVISIONAL_SISTEMA
+base/magic.dat	297	0	0x8202	ポイズンポイズン	Veneno venenoso	PROVISIONAL_SISTEMA
+base/magic.dat	297	1	0x8219	πとにかく毒なんですω	πEn resumen, es venenoω	PROVISIONAL_SISTEMA
+base/magic.dat	298	0	0x8272	マジカルナイフ	Cuchillo mágico	PROVISIONAL_SISTEMA
+base/magic.dat	298	1	0x8289	πそんなことしたら、あぶないって！　もう！	π¡Si haces eso, es peligroso! ¡Caramba!	PROVISIONAL_SISTEMA
+base/magic.dat	299	0	0x82E2	イリュージョン	Ilusión	PROVISIONAL_SISTEMA
+base/magic.dat	299	1	0x82F9	πマジシャンもビックリの総天然色イリュージョン	πIlusión a todo color que sorprendería hasta a un mago	PROVISIONAL_SISTEMA
+base/magic.dat	300	0	0x8352	オプティカルアイ	Ojo óptico	PROVISIONAL_SISTEMA
+base/magic.dat	300	1	0x8369	魔チェンジ技：εいつか目からビームが出せるとイイナ	Técnica Magichange: εOjalá algún día pueda lanzar rayos por los ojos	PROVISIONAL_SISTEMA
+base/magic.dat	301	0	0x83C2	傀儡組弓	Arco de marionetas	PROVISIONAL_SISTEMA
+base/magic.dat	301	1	0x83D9	魔チェンジ技：εみんな身体を張って頑張ってます！	Técnica Magichange: ε¡Todos se esfuerzan poniendo el cuerpo!	PROVISIONAL_SISTEMA
+base/magic.dat	302	0	0x8432	セントインパクト	Impacto santo	PROVISIONAL_SISTEMA
+base/magic.dat	302	1	0x8449	Э聖なる攻撃で邪悪なる者どもを打ち滅ぼします	ЭExtermina a los malvados con un ataque sagrado	PROVISIONAL_SISTEMA
+base/magic.dat	303	0	0x84A2	ドラゴンキュア	Curación del dragón	PROVISIONAL_SISTEMA
+base/magic.dat	303	1	0x84B9	Ξ神秘の息吹で相手の怪我を回復させます	ΞCura las heridas del objetivo con un aliento misterioso	PROVISIONAL_SISTEMA
+base/magic.dat	304	0	0x8512	ホーリーフレア	Fulgor sagrado	PROVISIONAL_SISTEMA
+base/magic.dat	304	1	0x8529	Э神聖なる竜の荒ぶる魂の叫びを聞くがよい（水属性）	ЭEscucha el rugido del alma furiosa del dragón sagrado (elemento agua)	PROVISIONAL_SISTEMA
+base/magic.dat	305	0	0x8582	ニルヴァーナ	Nirvana	PROVISIONAL_SISTEMA
+base/magic.dat	305	1	0x8599	Э敵対する者どもを理想郷へと追放する最終兵器（水属性）	ЭArma definitiva que destierra a los adversarios a una tierra ideal (elemento agua)	PROVISIONAL_SISTEMA
+base/magic.dat	306	0	0x85F2	ホーリーシュート	Disparo sagrado	PROVISIONAL_SISTEMA
+base/magic.dat	306	1	0x8609	魔チェンジ技：Э凍らせて破壊したら中身は…（水属性）	Técnica Magichange: ЭSi lo congelas y lo rompes, dentro hay… (elemento agua)	PROVISIONAL_SISTEMA
+base/magic.dat	307	0	0x8662	ケンタウロスの矢	Flecha del centauro	PROVISIONAL_SISTEMA
+base/magic.dat	307	1	0x8679	魔チェンジ技：Эやっと出た！って感じですな	Técnica Magichange: Э¡Por fin salió!, más o menos	PROVISIONAL_SISTEMA
+base/magic.dat	308	0	0x86D2	大地割り	Quebrantatierra	PROVISIONAL_SISTEMA
+base/magic.dat	308	1	0x86E9	π本当に大地が割れたら困るよね	πSi de verdad se partiera la tierra, sería un problema	PROVISIONAL_SISTEMA
+base/magic.dat	309	0	0x8742	怒れる大木	Gran árbol furioso	PROVISIONAL_SISTEMA
+base/magic.dat	309	1	0x8759	π木だって怒るときは怒るんだよ！　悪いか！？	π¡Hasta los árboles se enfadan cuando toca! ¿¡Algún problema!?	PROVISIONAL_SISTEMA
+base/magic.dat	310	0	0x87B2	ラッシュアワー	Hora punta	PROVISIONAL_SISTEMA
+base/magic.dat	310	1	0x87C9	πまるで朝の満員電車のようにハードな攻撃	πAtaque tan duro como un tren abarrotado por la mañana	PROVISIONAL_SISTEMA
+base/magic.dat	311	0	0x8822	大自然の怒り	Ira de la naturaleza	PROVISIONAL_SISTEMA
+base/magic.dat	311	1	0x8839	π虐げられてきた大自然の怒りを大解放！	π¡Libera toda la ira de la naturaleza oprimida!	PROVISIONAL_SISTEMA
+base/magic.dat	312	0	0x8892	モーフィングダン	Bala metamórfica	PROVISIONAL_SISTEMA
+base/magic.dat	312	1	0x88A9	魔チェンジ技：ヾ幻の右アッパーを受けてみよ！	Técnica Magichange: ヾ¡Prueba este legendario uppercut de derecha!	PROVISIONAL_SISTEMA
+base/magic.dat	313	0	0x8902	樹巨人１８号召喚	Invocar gigante arbóreo n.º 18	PROVISIONAL_SISTEMA
+base/magic.dat	313	1	0x8919	魔チェンジ技：ヾでかっ！！？	Técnica Magichange: ヾ¿¡Qué enorme!?	PROVISIONAL_SISTEMA
+base/magic.dat	314	0	0x8972	全滅バスター	Cañón de exterminio	PROVISIONAL_SISTEMA
+base/magic.dat	314	1	0x8989	π敵を全滅する勢いで放つ恐るべき銃撃（星属性）	πDisparo aterrador lanzado con ímpetu para aniquilar a los enemigos (elemento estelar)	PROVISIONAL_SISTEMA
+base/magic.dat	315	0	0x89E2	超消滅ビーム	Rayo de superextinción	PROVISIONAL_SISTEMA
+base/magic.dat	315	1	0x89F9	πあらゆる生命を消滅しかねない禁断のビーム（星属性）	πRayo prohibido que podría extinguir toda forma de vida (elemento estelar)	PROVISIONAL_SISTEMA
+base/magic.dat	316	0	0x8A52	皆殺しインパクト	Impacto de masacre	PROVISIONAL_SISTEMA
+base/magic.dat	316	1	0x8A69	π皆殺しって…、そんなことしちゃダメ！！（星属性）	π¿Matar a todos…? ¡Eso no se hace! (elemento estelar)	PROVISIONAL_SISTEMA
+base/magic.dat	317	0	0x8AC2	世界破滅砲	Cañón del fin del mundo	PROVISIONAL_SISTEMA
+base/magic.dat	317	1	0x8AD9	π世界が破滅してもいいなら、使って下さい（星属性）	πÚsalo si no te importa que el mundo se destruya (elemento estelar)	PROVISIONAL_SISTEMA
+base/magic.dat	318	0	0x8B32	ランチャーパンチ	Puñetazo lanzador	PROVISIONAL_SISTEMA
+base/magic.dat	318	1	0x8B49	魔チェンジ技：ηロケットではありません	Técnica Magichange: ηNo es un cohete	PROVISIONAL_SISTEMA
+base/magic.dat	319	0	0x8BA2	手動式連結砲	Cañón acoplado manual	PROVISIONAL_SISTEMA
+base/magic.dat	319	1	0x8BB9	魔チェンジ技：η二人の愛と努力の結晶技です（星属性）	Técnica Magichange: ηTécnica que cristaliza el amor y esfuerzo de ambos (elemento estelar)	PROVISIONAL_SISTEMA
+base/magic.dat	320	0	0x8C12	ノロイブレス	Aliento maldito	PROVISIONAL_SISTEMA
+base/magic.dat	320	1	0x8C29	πあなたのために、胸いっぱいの呪いを込めてж	πPara ti, con el pecho lleno de maldicionesж	PROVISIONAL_SISTEMA
+base/magic.dat	321	0	0x8C82	執念のかみつき	Mordisco obstinado	PROVISIONAL_SISTEMA
+base/magic.dat	321	1	0x8C99	π執念深く噛み付き、嫌な気分とダメージを与える	πMuerde con saña, causa daño y deja mal cuerpo	PROVISIONAL_SISTEMA
+base/magic.dat	322	0	0x8CF2	ダークネスブレス	Aliento de tinieblas	PROVISIONAL_SISTEMA
+base/magic.dat	322	1	0x8D09	π暗黒臭い息を吐きかける。臭いっつーか痛いж	πExhala un aliento que huele a oscuridad. Más que oler mal, dueleж	PROVISIONAL_SISTEMA
+base/magic.dat	323	0	0x8D62	追尾型怨念	Rencor perseguidor	PROVISIONAL_SISTEMA
+base/magic.dat	323	1	0x8D79	πしつこくつきまとう、ただならぬ怨念ж	πRencor extraordinario que te persigue sin descansoж	PROVISIONAL_SISTEMA
+base/magic.dat	324	0	0x8DD2	クラッシュジョウ	Mandíbula trituradora	PROVISIONAL_SISTEMA
+base/magic.dat	324	1	0x8DE9	魔チェンジ技：π骨をよく煮込むと濃厚なスープが出ます	Técnica Magichange: πSi cueces bien los huesos, obtienes un caldo espeso	PROVISIONAL_SISTEMA
+base/magic.dat	325	0	0x8E42	怨念乱打千本脳苦	Mil golpes de rencor al cráneo	PROVISIONAL_SISTEMA
+base/magic.dat	325	1	0x8E59	魔チェンジ技：π千本脳苦（せんぼんのっく）と読みます	Técnica Magichange: πSe lee «mil prácticas de bateo» en un juego de palabras	PROVISIONAL_SISTEMA
+base/magic.dat	326	0	0x8EB2	石化ブレス	Aliento petrificante	PROVISIONAL_SISTEMA
+base/magic.dat	326	1	0x8EC9	πコケェェーーーーーッ、コッコッ！！〃	π¡Cocorocóoooo, coc, coc!〃	PROVISIONAL_SISTEMA
+base/magic.dat	327	0	0x8F22	砂嵐ストーム	Tormenta de arena	PROVISIONAL_SISTEMA
+base/magic.dat	327	1	0x8F39	π激しく羽ばたき迷惑にも砂嵐を巻き起こします（風属性）	πAletea con fuerza y levanta una molesta tormenta de arena (elemento viento)	PROVISIONAL_SISTEMA
+base/magic.dat	328	0	0x8F92	サイクロンブレス	Aliento ciclónico	PROVISIONAL_SISTEMA
+base/magic.dat	328	1	0x8FA9	π竜巻の息吹。意外にも爽やかな口臭ω	πAliento de tornado. Sorprendentemente frescoω	PROVISIONAL_SISTEMA
+base/magic.dat	329	0	0x9002	スーパーエッグ	Superhuevo	PROVISIONAL_SISTEMA
+base/magic.dat	329	1	0x9019	π産みたてホヤホヤの新鮮卵で美味しく攻撃Д	πAtaca deliciosamente con huevos frescos recién puestosД	PROVISIONAL_SISTEMA
+base/magic.dat	330	0	0x9072	秘技！タマゴ割り	¡Técnica secreta: romper huevos!	PROVISIONAL_SISTEMA
+base/magic.dat	330	1	0x9089	魔チェンジ技：πタマゴを割る？　簡単だぜ！！〃	Técnica Magichange: π¿Romper huevos? ¡Pan comido!〃	PROVISIONAL_SISTEMA
+base/magic.dat	331	0	0x90E2	禍鳥風月	Ave funesta, viento y luna	PROVISIONAL_SISTEMA
+base/magic.dat	331	1	0x90F9	魔チェンジ技：πためらい……そして旅立ちж	Técnica Magichange: πVacilación… y luego la partidaж	PROVISIONAL_SISTEMA
+base/magic.dat	332	0	0x9152	デスコーン	Cono mortal	PROVISIONAL_SISTEMA
+base/magic.dat	332	1	0x9169	πスコーン！と攻撃	πAtaca con un ¡pum!	PROVISIONAL_SISTEMA
+base/magic.dat	333	0	0x91C2	デススイング	Columpio mortal	PROVISIONAL_SISTEMA
+base/magic.dat	333	1	0x91D9	π最近見なくなりましたよね	πÚltimamente ya no se ve mucho, ¿verdad?	PROVISIONAL_SISTEMA
+base/magic.dat	334	0	0x9232	デスパッケージ	Paquete mortal	PROVISIONAL_SISTEMA
+base/magic.dat	334	1	0x9249	πマキマキー！とパッケージングしてやんよ（ＨＰ吸収）	πTe envolveré dando vueltas y más vueltas (absorbe HP)	PROVISIONAL_SISTEMA
+base/magic.dat	335	0	0x92A2	デスウイーング	Ala mortaaal	PROVISIONAL_SISTEMA
+base/magic.dat	335	1	0x92B9	πデスウイングは空を飛び	πEl ala mortal vuela por los cielos	PROVISIONAL_SISTEMA
+base/magic.dat	336	0	0x9312	デススタンプ	Pisotón mortal	PROVISIONAL_SISTEMA
+base/magic.dat	336	1	0x9329	魔チェンジ技：ヾ肉球に踏まれるなら本望	Técnica Magichange: ヾSi me pisa con sus almohadillas, moriré feliz	PROVISIONAL_SISTEMA
+base/magic.dat	337	0	0x9382	デス魔球返し	Devolución de bola demoníaca mortal	PROVISIONAL_SISTEMA
+base/magic.dat	337	1	0x9399	魔チェンジ技：ヾ消える魔球は水に弱いですタイ	Técnica Magichange: ヾLa bola demoníaca que desaparece es débil al agua	PROVISIONAL_SISTEMA
+base/magic.dat	338	0	0x93F2	鬼炎斬	Tajo de llamas ogro	PROVISIONAL_SISTEMA
+base/magic.dat	338	1	0x9409	πよけろーーっ！（炎属性）	π¡Esquivaaaa! (elemento fuego)	PROVISIONAL_SISTEMA
+base/magic.dat	339	0	0x9462	炎の噴水	Fuente de fuego	PROVISIONAL_SISTEMA
+base/magic.dat	339	1	0x9479	π炎なのに噴水とはこれいかに（炎属性）	π¿Cómo puede ser una fuente de agua si es de fuego? (elemento fuego)	PROVISIONAL_SISTEMA
+base/magic.dat	340	0	0x94D2	螺旋炎	Espiral de llamas	PROVISIONAL_SISTEMA
+base/magic.dat	340	1	0x94E9	πうずまけホノオ（炎属性）	πArremolínate, fuego (elemento fuego)	PROVISIONAL_SISTEMA
+base/magic.dat	341	0	0x9542	シャインテイカー	Absorbesol	PROVISIONAL_SISTEMA
+base/magic.dat	341	1	0x9559	π太陽を吸収して強襲します（炎属性）	πAbsorbe el sol y embiste con fuerza (elemento fuego)	PROVISIONAL_SISTEMA
+base/magic.dat	342	0	0x95B2	灼熱三段跳	Triple salto abrasador	PROVISIONAL_SISTEMA
+base/magic.dat	342	1	0x95C9	魔チェンジ技：πホップステップ、ファイヤー！（炎属性）	Técnica Magichange: π¡Salto, paso y fuego! (elemento fuego)	PROVISIONAL_SISTEMA
+base/magic.dat	343	0	0x9622	爆炎旋風	Torbellino de llamas explosivas	PROVISIONAL_SISTEMA
+base/magic.dat	343	1	0x9639	魔チェンジ技：π自分もちょっとだけ熱いんじゃ（炎属性）	Técnica Magichange: πA uno mismo también le da un poquito de calor (elemento fuego)	PROVISIONAL_SISTEMA
+base/magic.dat	344	0	0x9692	ダークボム	Bomba oscura	PROVISIONAL_SISTEMA
+base/magic.dat	344	1	0x96A9	？？？	？？？	MARCADOR_CONSERVADO
+base/magic.dat	345	0	0x9702	ハッピーボム	Bomba feliz	PROVISIONAL_SISTEMA
+base/magic.dat	345	1	0x9719	？？？	？？？	MARCADOR_CONSERVADO
+base/magic.dat	346	0	0x9772	アンラッキーボム	Bomba desafortunada	PROVISIONAL_SISTEMA
+base/magic.dat	346	1	0x9789	？？？	？？？	MARCADOR_CONSERVADO
+base/magic.dat	347	0	0x97E2	チェンジボム	Bomba de cambio	PROVISIONAL_SISTEMA
+base/magic.dat	347	1	0x97F9	？？？	？？？	MARCADOR_CONSERVADO
+base/magic.dat	348	0	0x9852	プレゼントボム	Bomba de regalo	PROVISIONAL_SISTEMA
+base/magic.dat	348	1	0x9869	？？？	？？？	MARCADOR_CONSERVADO
+base/magic.dat	349	0	0x98C2	魔チェンジ	Magichange	PROVISIONAL_SISTEMA
+base/magic.dat	349	1	0x98D9	武器に姿を変えて戦います	Combate transformándose en arma	PROVISIONAL_SISTEMA
+base/magic.dat	350	0	0x9932	アサルトスター	Estrella de asalto	PROVISIONAL_SISTEMA
+base/magic.dat	350	1	0x9949	ηサブキャラの女王の地位を確立か？	η¿Consolidará su posición de reina de los secundarios?	PROVISIONAL_SISTEMA
+base/magic.dat	351	0	0x99A2	マジカルバレット	Bala mágica	PROVISIONAL_SISTEMA
+base/magic.dat	351	1	0x99B9	ηいつか主人公になる日を夢見て……（星属性）	ηSoñando con el día en que llegue a ser protagonista… (elemento estelar)	PROVISIONAL_SISTEMA
+base/magic.dat	352	0	0x9A12	クックック	Je, je, je	PROVISIONAL_SISTEMA
+base/magic.dat	352	1	0x9A29	π「クックック」っと言われましてもね	πAunque me digas «je, je, je»…	PROVISIONAL_SISTEMA
+base/magic.dat	353	0	0x9A82	オレ様の力！	¡Mi poder supremo!	PROVISIONAL_SISTEMA
+base/magic.dat	353	1	0x9A99	π気を抜くとエンディングを迎えてしまいそうな技	πTécnica que podría llevarte al final si bajas la guardia	PROVISIONAL_SISTEMA
+base/magic.dat	354	0	0x9AF2	やっちまえよ！	¡Acaba con ellos!	PROVISIONAL_SISTEMA
+base/magic.dat	354	1	0x9B09	π三基の「世界を喰らう者」が一斉に……	πTres «Devoradores de mundos» a la vez…	PROVISIONAL_SISTEMA
+base/magic.dat	355	0	0x9B62	ギグパワー超注入	Superinyección de poder Gig	PROVISIONAL_SISTEMA
+base/magic.dat	355	1	0x9B79	魔チェンジ技：π一時的にＬＶｕｐしただけなんだからっ！	Técnica Magichange: π¡Solo te he subido el nivel temporalmente!	PROVISIONAL_SISTEMA
+base/magic.dat	356	0	0x9BD2	殺神遊戯	Juego del matadioses	PROVISIONAL_SISTEMA
+base/magic.dat	356	1	0x9BE9	魔チェンジ技：π無数の連激を叩き込む超抜無敵な戦技	Técnica Magichange: πTécnica de combate excepcional e invencible que asesta incontables golpes	PROVISIONAL_SISTEMA
+base/magic.dat	357	0	0x9C42	ミアベル技１	Técnica Miabel 1	PROVISIONAL_SISTEMA
+base/magic.dat	357	1	0x9C59	ミアベル技１説明	Descripción de técnica Miabel 1	PROVISIONAL_SISTEMA
+base/magic.dat	358	0	0x9CB2	ミアベル技２	Técnica Miabel 2	PROVISIONAL_SISTEMA
+base/magic.dat	358	1	0x9CC9	ミアベル技２説明	Descripción de técnica Miabel 2	PROVISIONAL_SISTEMA
+base/magic.dat	359	0	0x9D22	ミアベル技３	Técnica Miabel 3	PROVISIONAL_SISTEMA
+base/magic.dat	359	1	0x9D39	ミアベル技３説明	Descripción de técnica Miabel 3	PROVISIONAL_SISTEMA
+base/magic.dat	360	0	0x9D92	アッシュ技１	Técnica Ash 1	PROVISIONAL_SISTEMA
+base/magic.dat	360	1	0x9DA9	アッシュ技１	Técnica Ash 1	PROVISIONAL_SISTEMA
+base/magic.dat	361	0	0x9E02	アッシュ技２	Técnica Ash 2	PROVISIONAL_SISTEMA
+base/magic.dat	361	1	0x9E19	アッシュ技２	Técnica Ash 2	PROVISIONAL_SISTEMA
+base/magic.dat	362	0	0x9E72	アッシュ技３	Técnica Ash 3	PROVISIONAL_SISTEMA
+base/magic.dat	362	1	0x9E89	アッシュ技３	Técnica Ash 3	PROVISIONAL_SISTEMA
+base/magic.dat	363	0	0x9EE2	魔神ハナコ技１	Técnica deidad demoníaca Hanako 1	PROVISIONAL_SISTEMA
+base/magic.dat	363	1	0x9EF9	魔神ハナコ技１	Técnica deidad demoníaca Hanako 1	PROVISIONAL_SISTEMA
+base/magic.dat	364	0	0x9F52	魔神ハナコ技２	Técnica deidad demoníaca Hanako 2	PROVISIONAL_SISTEMA
+base/magic.dat	364	1	0x9F69	魔神ハナコ技２	Técnica deidad demoníaca Hanako 2	PROVISIONAL_SISTEMA
+base/magic.dat	365	0	0x9FC2	魔神ハナコ技３	Técnica deidad demoníaca Hanako 3	PROVISIONAL_SISTEMA
+base/magic.dat	365	1	0x9FD9	魔神ハナコ技３	Técnica deidad demoníaca Hanako 3	PROVISIONAL_SISTEMA
+base/magic.dat	366	0	0xA032	パティ	Patty	PROVISIONAL_SISTEMA
+base/magic.dat	366	1	0xA049	マローネ技１	Técnica Marona 1	PROVISIONAL_SISTEMA
+base/magic.dat	367	0	0xA0A2	コンファイン！	¡Confine!	PROVISIONAL_SISTEMA
+base/magic.dat	367	1	0xA0B9	マローネ技２	Técnica Marona 2	PROVISIONAL_SISTEMA
+base/magic.dat	368	0	0xA112	シャルトルーズ！	¡Chartreuse!	PROVISIONAL_SISTEMA
+base/magic.dat	368	1	0xA129	マローネ技３	Técnica Marona 3	PROVISIONAL_SISTEMA
+base/magic.dat	369	0	0xA182	ゼタビーム	Rayo Zetta	PROVISIONAL_SISTEMA
+base/magic.dat	369	1	0xA199	πビームは、いつの時代も男の憧れですよ（星属性）	πLos rayos han sido siempre el sueño de los hombres (elemento estelar)	PROVISIONAL_SISTEMA
+base/magic.dat	370	0	0xA1F2	ゼタビィィィィム	Rayoooo Zetta	PROVISIONAL_SISTEMA
+base/magic.dat	370	1	0xA209	πビィィィィムと伸ばした分だけ飛距離増加（星属性）	πEl alcance aumenta tanto como alargues el «rayoooo» (elemento estelar)	PROVISIONAL_SISTEMA
+base/magic.dat	371	0	0xA262	オメガドライブ	Impulso omega	PROVISIONAL_SISTEMA
+base/magic.dat	371	1	0xA279	π宇宙最強魔王の真の力を見よ！	π¡Contempla el verdadero poder del rey demonio más fuerte del universo!	PROVISIONAL_SISTEMA
