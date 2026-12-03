@@ -1,0 +1,241 @@
+recurso	registro	campo	offset	japones	espanol_editorial	estado
+base/mitem.dat	120	0	0x3848	ドリルエンペラー	Emperador del taladro	PROVISIONAL_SISTEMA
+base/mitem.dat	120	1	0x385D	武器・槍：最強のドリル…もとい槍	Arma · Lanza: El taladro más poderoso… digo, la lanza	PROVISIONAL_SISTEMA
+base/mitem.dat	121	0	0x38C0	おもちゃの弓	Arco de juguete	PROVISIONAL_SISTEMA
+base/mitem.dat	121	1	0x38D5	武器・弓：戦う気あんのか！	Arma · Arco: ¿¡De verdad tienes ganas de luchar!?	PROVISIONAL_SISTEMA
+base/mitem.dat	122	0	0x3938	ウッドボウ	Arco de madera	PROVISIONAL_SISTEMA
+base/mitem.dat	122	1	0x394D	武器・弓：木を加工して作った、簡素な弓	Arma · Arco: Arco sencillo hecho de madera trabajada	PROVISIONAL_SISTEMA
+base/mitem.dat	123	0	0x39B0	ロングボウ	Arco largo	PROVISIONAL_SISTEMA
+base/mitem.dat	123	1	0x39C5	武器・弓：特に射程が長いという訳じゃないです	Arma · Arco: No es que tenga un alcance especialmente largo	PROVISIONAL_SISTEMA
+base/mitem.dat	124	0	0x3A28	銀の弓	Arco de plata	PROVISIONAL_SISTEMA
+base/mitem.dat	124	1	0x3A3D	武器・弓：銀には魔を退ける効果があるとか	Arma · Arco: Dicen que la plata repele el mal	PROVISIONAL_SISTEMA
+base/mitem.dat	125	0	0x3AA0	エルブンボウ	Arco élfico	PROVISIONAL_SISTEMA
+base/mitem.dat	125	1	0x3AB5	武器・弓：森の妖精が愛用した弓	Arma · Arco: Arco favorito de las hadas del bosque	PROVISIONAL_SISTEMA
+base/mitem.dat	126	0	0x3B18	アサシンボウ	Arco de asesino	PROVISIONAL_SISTEMA
+base/mitem.dat	126	1	0x3B2D	武器・弓：暗殺するのに適した弓。怖っ	Arma · Arco: Arco adecuado para asesinatos. Qué miedo	PROVISIONAL_SISTEMA
+base/mitem.dat	127	0	0x3B90	霊木の弓	Arco de madera espiritual	PROVISIONAL_SISTEMA
+base/mitem.dat	127	1	0x3BA5	武器・弓：ありがたい木から作られてます	Arma · Arco: Hecho de un árbol venerable	PROVISIONAL_SISTEMA
+base/mitem.dat	128	0	0x3C08	ジュエルボウ	Arco de joyas	PROVISIONAL_SISTEMA
+base/mitem.dat	128	1	0x3C1D	武器・弓：持ってると成金趣味に見られるかも	Arma · Arco: Quizá parezcas un nuevo rico al llevarlo	PROVISIONAL_SISTEMA
+base/mitem.dat	129	0	0x3C80	コンポジットボウ	Arco compuesto	PROVISIONAL_SISTEMA
+base/mitem.dat	129	1	0x3C95	武器・弓：色々改造している内に強化されちゃった弓	Arma · Arco: Acabó fortaleciéndose con tantas modificaciones	PROVISIONAL_SISTEMA
+base/mitem.dat	130	0	0x3CF8	破魔弓	Arco exorcista	PROVISIONAL_SISTEMA
+base/mitem.dat	130	1	0x3D0D	武器・弓：魔を打ち払うありがたい弓	Arma · Arco: Venerable arco que expulsa el mal	PROVISIONAL_SISTEMA
+base/mitem.dat	131	0	0x3D70	黄金の弓	Arco dorado	PROVISIONAL_SISTEMA
+base/mitem.dat	131	1	0x3D85	武器・弓：よく見たら金メッキです	Arma · Arco: Si miras bien, solo está chapado en oro	PROVISIONAL_SISTEMA
+base/mitem.dat	132	0	0x3DE8	スケルトンボウ	Arco esquelético	PROVISIONAL_SISTEMA
+base/mitem.dat	132	1	0x3DFD	武器・弓：何で出来ているのか考えるのやめとこ	Arma · Arco: Mejor no pensar de qué está hecho	PROVISIONAL_SISTEMA
+base/mitem.dat	133	0	0x3E60	クリスタルボウ	Arco de cristal	PROVISIONAL_SISTEMA
+base/mitem.dat	133	1	0x3E75	武器・弓：殴った方が痛そう。…ウソです	Arma · Arco: Parece que dolería más si golpearas con él… Es broma	PROVISIONAL_SISTEMA
+base/mitem.dat	134	0	0x3ED8	デーモンの弓	Arco demoníaco	PROVISIONAL_SISTEMA
+base/mitem.dat	134	1	0x3EED	武器・弓：悪魔の角で無理やり作った弓	Arma · Arco: Fabricado a la fuerza con cuernos de demonio	PROVISIONAL_SISTEMA
+base/mitem.dat	135	0	0x3F50	エンジェルボウ	Arco angelical	PROVISIONAL_SISTEMA
+base/mitem.dat	135	1	0x3F65	武器・弓：天使が使っていた物の中古品	Arma · Arco: Arco de segunda mano que utilizó un ángel	PROVISIONAL_SISTEMA
+base/mitem.dat	136	0	0x3FC8	テンプテーション	Tentación	PROVISIONAL_SISTEMA
+base/mitem.dat	136	1	0x3FDD	武器・弓：アイツのハートもイチコロです	Arma · Arco: Conquistarás su corazón de un solo flechazo	PROVISIONAL_SISTEMA
+base/mitem.dat	137	0	0x4040	フォレストボウ	Arco del bosque	PROVISIONAL_SISTEMA
+base/mitem.dat	137	1	0x4055	武器・弓：大自然の息吹を感じます	Arma · Arco: Se siente el aliento de la naturaleza	PROVISIONAL_SISTEMA
+base/mitem.dat	138	0	0x40B8	ハンターボウ	Arco de cazador	PROVISIONAL_SISTEMA
+base/mitem.dat	138	1	0x40CD	武器・弓：狙った獲物は逃しません	Arma · Arco: No deja escapar la presa que apunta	PROVISIONAL_SISTEMA
+base/mitem.dat	139	0	0x4130	ムーンライトボウ	Arco de luz lunar	PROVISIONAL_SISTEMA
+base/mitem.dat	139	1	0x4145	武器・弓：月の光を集めて作りました	Arma · Arco: Fabricado reuniendo luz de la luna	PROVISIONAL_SISTEMA
+base/mitem.dat	140	0	0x41A8	シルフィード	Sílfide	PROVISIONAL_SISTEMA
+base/mitem.dat	140	1	0x41BD	武器・弓：風の精霊を封じた弓	Arma · Arco: Arco que encierra al espíritu del viento	PROVISIONAL_SISTEMA
+base/mitem.dat	141	0	0x4220	漆黒の弓	Arco de negrura	PROVISIONAL_SISTEMA
+base/mitem.dat	141	1	0x4235	武器・弓：暗いところだと何も持っていないように見える？	Arma · Arco: ¿En la oscuridad parece que no llevas nada?	PROVISIONAL_SISTEMA
+base/mitem.dat	142	0	0x4298	天女の弓	Arco de doncella celestial	PROVISIONAL_SISTEMA
+base/mitem.dat	142	1	0x42AD	武器・弓：天女がボーイハントする時使います	Arma · Arco: Lo usan las doncellas celestiales para ligar con chicos	PROVISIONAL_SISTEMA
+base/mitem.dat	143	0	0x4310	ビーストキラー	Matabestias	PROVISIONAL_SISTEMA
+base/mitem.dat	143	1	0x4325	武器・弓：対魔獣用の弓。麻酔効果あり	Arma · Arco: Arco contra bestias demoníacas. Tiene efecto anestésico	PROVISIONAL_SISTEMA
+base/mitem.dat	144	0	0x4388	マスターボウ	Arco maestro	PROVISIONAL_SISTEMA
+base/mitem.dat	144	1	0x439D	武器・弓：百発百中の名人の弓	Arma · Arco: Arco de un experto que acierta siempre	PROVISIONAL_SISTEMA
+base/mitem.dat	145	0	0x4400	デッドリーボウ	Arco letal	PROVISIONAL_SISTEMA
+base/mitem.dat	145	1	0x4415	武器・弓：誰も見ていないとクネクネ動きます	Arma · Arco: Se retuerce cuando nadie lo mira	PROVISIONAL_SISTEMA
+base/mitem.dat	146	0	0x4478	プラチナボウ	Arco de platino	PROVISIONAL_SISTEMA
+base/mitem.dat	146	1	0x448D	武器・弓：白金に輝く美しい弓	Arma · Arco: Hermoso arco de brillo platinado	PROVISIONAL_SISTEMA
+base/mitem.dat	147	0	0x44F0	ソウルイーター	Devoralmas	PROVISIONAL_SISTEMA
+base/mitem.dat	147	1	0x4505	武器・弓：魂を貪るといわれる冥界の弓	Arma · Arco: Arco del inframundo que, según dicen, devora almas	PROVISIONAL_SISTEMA
+base/mitem.dat	148	0	0x4568	サラマンダー	Salamandra	PROVISIONAL_SISTEMA
+base/mitem.dat	148	1	0x457D	武器・弓：火の精霊を封じた弓	Arma · Arco: Arco que encierra al espíritu del fuego	PROVISIONAL_SISTEMA
+base/mitem.dat	149	0	0x45E0	幻魔弓	Arco demoníaco ilusorio	PROVISIONAL_SISTEMA
+base/mitem.dat	149	1	0x45F5	武器・弓：妖しい霊気をまとう弓	Arma · Arco: Arco envuelto en una misteriosa aura espiritual	PROVISIONAL_SISTEMA
+base/mitem.dat	150	0	0x4658	エビルチェイサー	Perseguidor del mal	PROVISIONAL_SISTEMA
+base/mitem.dat	150	1	0x466D	武器・弓：どこへ逃げてもムダです	Arma · Arco: No sirve de nada huir	PROVISIONAL_SISTEMA
+base/mitem.dat	151	0	0x46D0	雷神の弓	Arco del dios del trueno	PROVISIONAL_SISTEMA
+base/mitem.dat	151	1	0x46E5	武器・弓：放たれし矢は雷光の如し	Arma · Arco: Sus flechas son como relámpagos	PROVISIONAL_SISTEMA
+base/mitem.dat	152	0	0x4748	貪欲の魔弓	Arco demoníaco de la avaricia	PROVISIONAL_SISTEMA
+base/mitem.dat	152	1	0x475D	武器・弓：数多の命奪えども、その渇き満たされる事なし	Arma · Arco: Por muchas vidas que arrebate, jamás sacia su sed	PROVISIONAL_SISTEMA
+base/mitem.dat	153	0	0x47C0	シャインルミナス	Resplandor luminoso	PROVISIONAL_SISTEMA
+base/mitem.dat	153	1	0x47D5	武器・弓：聖なる光を発する祝福されし弓	Arma · Arco: Arco bendecido que emite luz sagrada	PROVISIONAL_SISTEMA
+base/mitem.dat	154	0	0x4838	赤い月の弓	Arco de la Luna roja	PROVISIONAL_SISTEMA
+base/mitem.dat	154	1	0x484D	武器・弓：罪深き者どもの魂を浄化する幻の弓	Arma · Arco: Arco legendario que purifica las almas de los pecadores	PROVISIONAL_SISTEMA
+base/mitem.dat	155	0	0x48B0	ドレイクハンター	Cazador de dragones	PROVISIONAL_SISTEMA
+base/mitem.dat	155	1	0x48C5	武器・弓：空を飛ぶ竜ですら打ち落とすと言われています	Arma · Arco: Dicen que puede derribar incluso dragones voladores	PROVISIONAL_SISTEMA
+base/mitem.dat	156	0	0x4928	ラグナロク	Ragnarok	PROVISIONAL_SISTEMA
+base/mitem.dat	156	1	0x493D	武器・弓：終末を招く災いの弓	Arma · Arco: Arco calamitoso que anuncia el fin	PROVISIONAL_SISTEMA
+base/mitem.dat	157	0	0x49A0	魔神の弓	Arco de deidad demoníaca	PROVISIONAL_SISTEMA
+base/mitem.dat	157	1	0x49B5	武器・弓：その一撃は星をも貫くという	Arma · Arco: Dicen que su disparo atraviesa hasta las estrellas	PROVISIONAL_SISTEMA
+base/mitem.dat	158	0	0x4A18	セラフィックボウ	Arco seráfico	PROVISIONAL_SISTEMA
+base/mitem.dat	158	1	0x4A2D	武器・弓：粛清の矢を降らせる大天使の弓	Arma · Arco: Arco del arcángel que hace llover flechas de purga	PROVISIONAL_SISTEMA
+base/mitem.dat	159	0	0x4A90	アルテミス	Artemisa	PROVISIONAL_SISTEMA
+base/mitem.dat	159	1	0x4AA5	武器・弓：狩猟の女神の名を冠する弓	Arma · Arco: Arco que lleva el nombre de la diosa de la caza	PROVISIONAL_SISTEMA
+base/mitem.dat	160	0	0x4B08	ラブアーチェリー	Arquería del amor	PROVISIONAL_SISTEMA
+base/mitem.dat	160	1	0x4B1D	武器・弓：乙女チックエナジー臨界点突破！	Arma · Arco: ¡La energía de doncella supera el punto crítico!	PROVISIONAL_SISTEMA
+base/mitem.dat	161	0	0x4B80	豆鉄砲	Tiraguisantes	PROVISIONAL_SISTEMA
+base/mitem.dat	161	1	0x4B95	武器・銃：これで我慢してください	Arma · Arma de fuego: Tendrás que conformarte con esto	PROVISIONAL_SISTEMA
+base/mitem.dat	162	0	0x4BF8	ハンドガン	Pistola	PROVISIONAL_SISTEMA
+base/mitem.dat	162	1	0x4C0D	武器・銃：安全装置をはずしてからご使用ください	Arma · Arma de fuego: Retira el seguro antes de usarla	PROVISIONAL_SISTEMA
+base/mitem.dat	163	0	0x4C70	ラッパ銃	Trabuco	PROVISIONAL_SISTEMA
+base/mitem.dat	163	1	0x4C85	武器・銃：楽器としても使える便利な銃	Arma · Arma de fuego: Práctica arma que también sirve de instrumento musical	PROVISIONAL_SISTEMA
+base/mitem.dat	164	0	0x4CE8	スチームガン	Pistola de vapor	PROVISIONAL_SISTEMA
+base/mitem.dat	164	1	0x4CFD	武器・銃：蒸気の圧力で弾が発射される…のか？	Arma · Arma de fuego: ¿Dispara balas por presión de vapor… o no?	PROVISIONAL_SISTEMA
+base/mitem.dat	165	0	0x4D60	４４マグナム	Magnum 44	PROVISIONAL_SISTEMA
+base/mitem.dat	165	1	0x4D75	武器・銃：とりあえずぶっ放したい人向け	Arma · Arma de fuego: Para quien solo quiere disparar a lo grande	PROVISIONAL_SISTEMA
+base/mitem.dat	166	0	0x4DD8	パルスガン	Pistola de pulsos	PROVISIONAL_SISTEMA
+base/mitem.dat	166	1	0x4DED	武器・銃：ハイテクっぽい銃。詳しくは知らない	Arma · Arma de fuego: Parece de alta tecnología. No conozco los detalles	PROVISIONAL_SISTEMA
+base/mitem.dat	167	0	0x4E50	アンティークガン	Arma antigua	PROVISIONAL_SISTEMA
+base/mitem.dat	167	1	0x4E65	武器・銃：街角のショーウィンドウに飾ってあります	Arma · Arma de fuego: Está expuesta en un escaparate de la calle	PROVISIONAL_SISTEMA
+base/mitem.dat	168	0	0x4EC8	光線銃	Pistola de rayos	PROVISIONAL_SISTEMA
+base/mitem.dat	168	1	0x4EDD	武器・銃：７しゅるいのひかりとおとがでるよ	Arma · Arma de fuego: Emite siete tipos de luces y sonidos	PROVISIONAL_SISTEMA
+base/mitem.dat	169	0	0x4F40	種子島ＭｋⅡ	Tanegashima Mk II	PROVISIONAL_SISTEMA
+base/mitem.dat	169	1	0x4F55	武器・銃：時代を超えた名銃	Arma · Arma de fuego: Arma célebre que trasciende el tiempo	PROVISIONAL_SISTEMA
+base/mitem.dat	170	0	0x4FB8	ツインブラスター	Bláster doble	PROVISIONAL_SISTEMA
+base/mitem.dat	170	1	0x4FCD	武器・銃：穴は２つだけど弾は１つしか出ません	Arma · Arma de fuego: Tiene dos orificios, pero solo sale una bala	PROVISIONAL_SISTEMA
+base/mitem.dat	171	0	0x5030	ＨＧ４	HG4	PROVISIONAL_SISTEMA
+base/mitem.dat	171	1	0x5045	武器・銃：改良型ハンドガン。フィット感抜群	Arma · Arma de fuego: Pistola mejorada. Se adapta a la mano de maravilla	PROVISIONAL_SISTEMA
+base/mitem.dat	172	0	0x50A8	熱線銃	Pistola de rayos térmicos	PROVISIONAL_SISTEMA
+base/mitem.dat	172	1	0x50BD	武器・銃：なんでもチリチリにしちゃいます	Arma · Arma de fuego: Lo deja todo chamuscado	PROVISIONAL_SISTEMA
+base/mitem.dat	173	0	0x5120	スレッジハマー	Mazo	PROVISIONAL_SISTEMA
+base/mitem.dat	173	1	0x5135	武器・銃：弾が外れるから動くなよ！	Arma · Arma de fuego: ¡No te muevas o fallará el disparo!	PROVISIONAL_SISTEMA
+base/mitem.dat	174	0	0x5198	ゴッドファーザー	El padrino	PROVISIONAL_SISTEMA
+base/mitem.dat	174	1	0x51AD	武器・銃：マフィアの掟を教えてあげてください	Arma · Arma de fuego: Enséñale las reglas de la mafia	PROVISIONAL_SISTEMA
+base/mitem.dat	175	0	0x5210	レイガン	Pistola espiritual	PROVISIONAL_SISTEMA
+base/mitem.dat	175	1	0x5225	武器・銃：霊力を打ち出すからレイガン…とかダメですか？	Arma · Arma de fuego: Dispara poder espiritual, de ahí ray-gun… ¿no cuela?	PROVISIONAL_SISTEMA
+base/mitem.dat	176	0	0x5288	スプレーガン	Pistola pulverizadora	PROVISIONAL_SISTEMA
+base/mitem.dat	176	1	0x529D	武器・銃：虫とかに効きそうだけどそうでもない	Arma · Arma de fuego: Parece útil contra insectos, pero no tanto	PROVISIONAL_SISTEMA
+base/mitem.dat	177	0	0x5300	フォトンガン	Pistola de fotones	PROVISIONAL_SISTEMA
+base/mitem.dat	177	1	0x5315	武器・銃：光の弾を打ち出すのだ。間違いない	Arma · Arma de fuego: Dispara balas de luz. Sin duda	PROVISIONAL_SISTEMA
+base/mitem.dat	178	0	0x5378	パラライザー	Paralizador	PROVISIONAL_SISTEMA
+base/mitem.dat	178	1	0x538D	武器・銃：食らうとショックでしびれるるるるる	Arma · Arma de fuego: Si te alcanza, te quedas temblandooooo	PROVISIONAL_SISTEMA
+base/mitem.dat	179	0	0x53F0	セイグリッド	Sagrada	PROVISIONAL_SISTEMA
+base/mitem.dat	179	1	0x5405	武器・銃：聖なる弾丸で浄化します	Arma · Arma de fuego: Purifica con balas sagradas	PROVISIONAL_SISTEMA
+base/mitem.dat	180	0	0x5468	ミラクルバスター	Cañón milagroso	PROVISIONAL_SISTEMA
+base/mitem.dat	180	1	0x547D	武器・銃：５つ組み合わせるとバズーカに…なりません	Arma · Arma de fuego: Si juntas cinco, se convierten en una bazuca… Pues no	PROVISIONAL_SISTEMA
+base/mitem.dat	181	0	0x54E0	グローリー	Gloria	PROVISIONAL_SISTEMA
+base/mitem.dat	181	1	0x54F5	武器・銃：死者に後悔、勝者に栄光	Arma · Arma de fuego: Remordimiento para los muertos, gloria para los vencedores	PROVISIONAL_SISTEMA
+base/mitem.dat	182	0	0x5558	ディスラプター	Disruptor	PROVISIONAL_SISTEMA
+base/mitem.dat	182	1	0x556D	武器・銃：発射すると気持ちいいです	Arma · Arma de fuego: Da gusto dispararlo	PROVISIONAL_SISTEMA
+base/mitem.dat	183	0	0x55D0	イオンブラスター	Bláster de iones	PROVISIONAL_SISTEMA
+base/mitem.dat	183	1	0x55E5	武器・銃：イオンって昔習ったな…なんだっけ？	Arma · Arma de fuego: Estudié los iones hace tiempo… ¿qué eran?	PROVISIONAL_SISTEMA
+base/mitem.dat	184	0	0x5648	ピースメーカー	Pacificador	PROVISIONAL_SISTEMA
+base/mitem.dat	184	1	0x565D	武器・銃：平和のために死んでくれ～	Arma · Arma de fuego: ¡Muere por la paz!	PROVISIONAL_SISTEMA
+base/mitem.dat	185	0	0x56C0	イントッカービレ	Intoccabile	PROVISIONAL_SISTEMA
+base/mitem.dat	185	1	0x56D5	武器・銃：触れられざる者という意味の銃	Arma · Arma de fuego: Arma cuyo nombre significa «intocable»	PROVISIONAL_SISTEMA
+base/mitem.dat	186	0	0x5738	スペースガン	Pistola espacial	PROVISIONAL_SISTEMA
+base/mitem.dat	186	1	0x574D	武器・銃：ＳＦ映画の主人公が持ってそうな銃	Arma · Arma de fuego: Parece la pistola del protagonista de una película de ciencia ficción	PROVISIONAL_SISTEMA
+base/mitem.dat	187	0	0x57B0	クライシス	Crisis	PROVISIONAL_SISTEMA
+base/mitem.dat	187	1	0x57C5	武器・銃：狙われると危機一髪！	Arma · Arma de fuego: ¡Si te apunta, estás en peligro!	PROVISIONAL_SISTEMA
+base/mitem.dat	188	0	0x5828	建御雷	Takemikazuchi	PROVISIONAL_SISTEMA
+base/mitem.dat	188	1	0x583D	武器・銃：雷神の名を冠した霊銃	Arma · Arma de fuego: Arma espiritual que lleva el nombre del dios del trueno	PROVISIONAL_SISTEMA
+base/mitem.dat	189	0	0x58A0	ノーブルローズ	Rosa noble	PROVISIONAL_SISTEMA
+base/mitem.dat	189	1	0x58B5	武器・銃：魔界の貴族が愛用した護身用の銃	Arma · Arma de fuego: Arma de defensa personal favorita de la nobleza demoníaca	PROVISIONAL_SISTEMA
+base/mitem.dat	190	0	0x5918	コスモガン	Pistola cósmica	PROVISIONAL_SISTEMA
+base/mitem.dat	190	1	0x592D	武器・銃：遠い宇宙からのプレゼント	Arma · Arma de fuego: Regalo del lejano espacio exterior	PROVISIONAL_SISTEMA
+base/mitem.dat	191	0	0x5990	ギャラルホルン	Gjallarhorn	PROVISIONAL_SISTEMA
+base/mitem.dat	191	1	0x59A5	武器・銃：神々の戦いの火蓋を切って落とす伝説の銃	Arma · Arma de fuego: Arma legendaria que da comienzo a la batalla de los dioses	PROVISIONAL_SISTEMA
+base/mitem.dat	192	0	0x5A08	レクイエム	Réquiem	PROVISIONAL_SISTEMA
+base/mitem.dat	192	1	0x5A1D	武器・銃：すべての者に等しき安らぎを…	Arma · Arma de fuego: Que todos encuentren el mismo descanso…	PROVISIONAL_SISTEMA
+base/mitem.dat	193	0	0x5A80	シムルグ	Simurgh	PROVISIONAL_SISTEMA
+base/mitem.dat	193	1	0x5A95	武器・銃：翼ある者たちの王の名を冠する銃	Arma · Arma de fuego: Arma que lleva el nombre del rey de los seres alados	PROVISIONAL_SISTEMA
+base/mitem.dat	194	0	0x5AF8	ドラグーン	Dragoon	PROVISIONAL_SISTEMA
+base/mitem.dat	194	1	0x5B0D	武器・銃：戦士の魂を導く永遠の名銃	Arma · Arma de fuego: Arma eterna que guía las almas de los guerreros	PROVISIONAL_SISTEMA
+base/mitem.dat	195	0	0x5B70	プロメテウス	Prometeo	PROVISIONAL_SISTEMA
+base/mitem.dat	195	1	0x5B85	武器・銃：神の炎が宿る伝説の銃	Arma · Arma de fuego: Arma legendaria que alberga el fuego divino	PROVISIONAL_SISTEMA
+base/mitem.dat	196	0	0x5BE8	轟雷銃	Arma de trueno	PROVISIONAL_SISTEMA
+base/mitem.dat	196	1	0x5BFD	武器・銃：地の果てまでも銃声が轟きます。うるさすぎ	Arma · Arma de fuego: Su disparo retumba hasta los confines de la tierra. Demasiado ruido	PROVISIONAL_SISTEMA
+base/mitem.dat	197	0	0x5C60	地球勇者の銃	Arma del héroe de la Tierra	PROVISIONAL_SISTEMA
+base/mitem.dat	197	1	0x5C75	武器・銃：その意志は世代を超えて…	Arma · Arma de fuego: Su voluntad perdura de generación en generación…	PROVISIONAL_SISTEMA
+base/mitem.dat	198	0	0x5CD8	デスウィスパー	Susurro mortal	PROVISIONAL_SISTEMA
+base/mitem.dat	198	1	0x5CED	武器・銃：銃口は優しく死を囁きかける	Arma · Arma de fuego: El cañón susurra dulcemente la muerte	PROVISIONAL_SISTEMA
+base/mitem.dat	199	0	0x5D50	メギドシューター	Tirador de Meguido	PROVISIONAL_SISTEMA
+base/mitem.dat	199	1	0x5D65	武器・銃：地獄の業火を打ち出す銃	Arma · Arma de fuego: Arma que dispara llamas infernales	PROVISIONAL_SISTEMA
+base/mitem.dat	200	0	0x5DC8	エトワール	Étoile	PROVISIONAL_SISTEMA
+base/mitem.dat	200	1	0x5DDD	武器・銃：宇宙科学の粋を結集した最強無限銃	Arma · Arma de fuego: Arma infinita suprema que reúne lo mejor de la ciencia cósmica	PROVISIONAL_SISTEMA
+base/mitem.dat	201	0	0x5E40	安物アクス	Hacha barata	PROVISIONAL_SISTEMA
+base/mitem.dat	201	1	0x5E55	武器・斧：バーゲンの売れ残り品	Arma · Hacha: Sobras de una liquidación	PROVISIONAL_SISTEMA
+base/mitem.dat	202	0	0x5EB8	鉄の斧	Hacha de hierro	PROVISIONAL_SISTEMA
+base/mitem.dat	202	1	0x5ECD	武器・斧：鉄だから重いです。文句言わないでね	Arma · Hacha: Pesa porque es de hierro. No te quejes	PROVISIONAL_SISTEMA
+base/mitem.dat	203	0	0x5F30	山賊の斧	Hacha de bandido	PROVISIONAL_SISTEMA
+base/mitem.dat	203	1	0x5F45	武器・斧：なぜか山賊には斧が似合う…	Arma · Hacha: Por alguna razón, las hachas les quedan bien a los bandidos…	PROVISIONAL_SISTEMA
+base/mitem.dat	204	0	0x5FA8	原始の石斧	Hacha de piedra primitiva	PROVISIONAL_SISTEMA
+base/mitem.dat	204	1	0x5FBD	武器・斧：深い地層から発掘された斧	Arma · Hacha: Hacha desenterrada de un estrato profundo	PROVISIONAL_SISTEMA
+base/mitem.dat	205	0	0x6020	大木槌	Gran mazo de madera	PROVISIONAL_SISTEMA
+base/mitem.dat	205	1	0x6035	武器・斧：出る杭は打たれる。それが社会ってもんだ	Arma · Hacha: Al clavo que sobresale le dan martillazos. Así es la sociedad	PROVISIONAL_SISTEMA
+base/mitem.dat	206	0	0x6098	バトルアックス	Hacha de batalla	PROVISIONAL_SISTEMA
+base/mitem.dat	206	1	0x60AD	武器・斧：実戦向けに作られた斧。なかなかの性能	Arma · Hacha: Fabricada para el combate real. De buenas prestaciones	PROVISIONAL_SISTEMA
+base/mitem.dat	207	0	0x6110	バイキングの斧	Hacha vikinga	PROVISIONAL_SISTEMA
+base/mitem.dat	207	1	0x6125	武器・斧：荒々しい海の男の息吹を感じます	Arma · Hacha: Se siente el espíritu de un rudo hombre de mar	PROVISIONAL_SISTEMA
+base/mitem.dat	208	0	0x6188	ギロチンアクス	Hacha guillotina	PROVISIONAL_SISTEMA
+base/mitem.dat	208	1	0x619D	武器・斧：恐ろしい、口に出すのも恐ろしい斧	Arma · Hacha: Un hacha aterradora hasta de nombrar	PROVISIONAL_SISTEMA
+base/mitem.dat	209	0	0x6200	ビッグハンマー	Gran martillo	PROVISIONAL_SISTEMA
+base/mitem.dat	209	1	0x6215	武器・斧：ビッグすぎるよ、ママ～	Arma · Hacha: ¡Es demasiado grande, mamá!	PROVISIONAL_SISTEMA
+base/mitem.dat	210	0	0x6278	まさかり	Hacha masakari	PROVISIONAL_SISTEMA
+base/mitem.dat	210	1	0x628D	武器・斧：赤い前掛けとセットでご使用ください	Arma · Hacha: Úsala junto con un delantal rojo	PROVISIONAL_SISTEMA
+base/mitem.dat	211	0	0x62F0	トマホーク	Tomahawk	PROVISIONAL_SISTEMA
+base/mitem.dat	211	1	0x6305	武器・斧：投げたくなる衝動に駆られます	Arma · Hacha: Despierta el impulso de lanzarla	PROVISIONAL_SISTEMA
+base/mitem.dat	212	0	0x6368	ドワーフの斧	Hacha de enano	PROVISIONAL_SISTEMA
+base/mitem.dat	212	1	0x637D	武器・斧：熟練の技が光る名品	Arma · Hacha: Obra maestra que refleja la destreza de un artesano experto	PROVISIONAL_SISTEMA
+base/mitem.dat	213	0	0x63E0	ヘビーアックス	Hacha pesada	PROVISIONAL_SISTEMA
+base/mitem.dat	213	1	0x63F5	武器・斧：持ってるだけで筋トレ効果アリ	Arma · Hacha: Solo con sostenerla ya haces ejercicio	PROVISIONAL_SISTEMA
+base/mitem.dat	214	0	0x6458	巨人の斧	Hacha de gigante	PROVISIONAL_SISTEMA
+base/mitem.dat	214	1	0x646D	武器・斧：大きいことはいいことだ。いろんな意味で	Arma · Hacha: Ser grande es bueno. En muchos sentidos	PROVISIONAL_SISTEMA
+base/mitem.dat	215	0	0x64D0	ベルゼルガー	Berserker	PROVISIONAL_SISTEMA
+base/mitem.dat	215	1	0x64E5	武器・斧：突然凶暴になる若者が増えています	Arma · Hacha: Cada vez hay más jóvenes que se vuelven violentos de repente	PROVISIONAL_SISTEMA
+base/mitem.dat	216	0	0x6548	ギルティアクス	Hacha culpable	PROVISIONAL_SISTEMA
+base/mitem.dat	216	1	0x655D	武器・斧：この斧で悪い事してきたんだろうなァ	Arma · Hacha: Seguro que se han cometido maldades con esta hacha	PROVISIONAL_SISTEMA
+base/mitem.dat	217	0	0x65C0	鬼の金棒	Garrote de ogro	PROVISIONAL_SISTEMA
+base/mitem.dat	217	1	0x65D5	武器・斧：渡る世間もこいつで切り抜けろ！	Arma · Hacha: ¡Ábrete camino por este mundo con él!	PROVISIONAL_SISTEMA
+base/mitem.dat	218	0	0x6638	メタルバッシャー	Aplastador metálico	PROVISIONAL_SISTEMA
+base/mitem.dat	218	1	0x664D	武器・斧：こんなもんで殴られた日には…	Arma · Hacha: El día que te golpeen con esto…	PROVISIONAL_SISTEMA
+base/mitem.dat	219	0	0x66B0	みなぎりアックス	Hacha rebosante	PROVISIONAL_SISTEMA
+base/mitem.dat	219	1	0x66C5	武器・斧：あっちもこっちもみなぎりっ放し	Arma · Hacha: Rebosa energía por todos lados	PROVISIONAL_SISTEMA
+base/mitem.dat	220	0	0x6728	オーガアックス	Hacha de ogro	PROVISIONAL_SISTEMA
+base/mitem.dat	220	1	0x673D	武器・斧：パックリ割れてポックリ逝った	Arma · Hacha: Se abrió de golpe y murió de repente	PROVISIONAL_SISTEMA
+base/mitem.dat	221	0	0x67A0	トゲ鉄球	Bola de hierro con púas	PROVISIONAL_SISTEMA
+base/mitem.dat	221	1	0x67B5	武器・斧：皆さんお待ちかね。例の物です	Arma · Hacha: Lo que todos esperaban. Ya saben qué es	PROVISIONAL_SISTEMA
+base/mitem.dat	222	0	0x6818	ウイングエッジ	Filo alado	PROVISIONAL_SISTEMA
+base/mitem.dat	222	1	0x682D	武器・斧：羽のように軽い斧。見た目は	Arma · Hacha: Hacha ligera como una pluma. Al menos de aspecto	PROVISIONAL_SISTEMA
+base/mitem.dat	223	0	0x6890	エンフォーサー	Ejecutor	PROVISIONAL_SISTEMA
+base/mitem.dat	223	1	0x68A5	武器・斧：処罰者という意味の斧。処罰しちゃうぞ	Arma · Hacha: Significa «el que castiga». ¡Te voy a castigar!	PROVISIONAL_SISTEMA
+base/mitem.dat	224	0	0x6908	グレートアックス	Gran hacha	PROVISIONAL_SISTEMA
+base/mitem.dat	224	1	0x691D	武器・斧：偉大な親父が遺した斧。もうええわ！	Arma · Hacha: Hacha que dejó mi grandioso padre. ¡Ya basta!	PROVISIONAL_SISTEMA
+base/mitem.dat	225	0	0x6980	アベンジャー	Vengadora	PROVISIONAL_SISTEMA
+base/mitem.dat	225	1	0x6995	武器・斧：憎いあんちくしょうを今日こそは！	Arma · Hacha: ¡Hoy sí que acabaré con ese desgraciado!	PROVISIONAL_SISTEMA
+base/mitem.dat	226	0	0x69F8	神木の槌	Mazo de árbol sagrado	PROVISIONAL_SISTEMA
+base/mitem.dat	226	1	0x6A0D	武器・斧：樹齢１万年の大樹から作られた木槌	Arma · Hacha: Mazo hecho de un árbol de diez mil años	PROVISIONAL_SISTEMA
+base/mitem.dat	227	0	0x6A70	マスターアクス	Hacha maestra	PROVISIONAL_SISTEMA
+base/mitem.dat	227	1	0x6A85	武器・斧：斧を極めし者のみが持つ事を許されます	Arma · Hacha: Solo quienes dominan el hacha pueden portarla	PROVISIONAL_SISTEMA
+base/mitem.dat	228	0	0x6AE8	アースクエイカー	Sacudeterremotos	PROVISIONAL_SISTEMA
+base/mitem.dat	228	1	0x6AFD	武器・斧：東海地方では震度４を記録しています	Arma · Hacha: En la región de Tokai se registró intensidad sísmica 4	PROVISIONAL_SISTEMA
+base/mitem.dat	229	0	0x6B60	暴君の戦斧	Hacha de guerra del tirano	PROVISIONAL_SISTEMA
+base/mitem.dat	229	1	0x6B75	武器・斧：悪逆非道を尽くした伝説の皇帝の斧	Arma · Hacha: Hacha de un emperador legendario que cometió toda clase de atrocidades	PROVISIONAL_SISTEMA
+base/mitem.dat	230	0	0x6BD8	ホーリーアックス	Hacha sagrada	PROVISIONAL_SISTEMA
+base/mitem.dat	230	1	0x6BED	武器・斧：神々に祝福されし斧	Arma · Hacha: Hacha bendecida por los dioses	PROVISIONAL_SISTEMA
+base/mitem.dat	231	0	0x6C50	ギガトンメイス	Maza gigatón	PROVISIONAL_SISTEMA
+base/mitem.dat	231	1	0x6C65	武器・斧：敵を場外ホームランにします	Arma · Hacha: Manda al enemigo fuera del campo de un jonrón	PROVISIONAL_SISTEMA
+base/mitem.dat	232	0	0x6CC8	獣王の斧	Hacha del rey bestia	PROVISIONAL_SISTEMA
+base/mitem.dat	232	1	0x6CDD	武器・斧：ペットのポチにも尊敬されます	Arma · Hacha: Hasta tu perro Pochi te respetará	PROVISIONAL_SISTEMA
+base/mitem.dat	233	0	0x6D40	エルドラド	El Dorado	PROVISIONAL_SISTEMA
+base/mitem.dat	233	1	0x6D55	武器・斧：金色に輝く伝説の斧	Arma · Hacha: Hacha legendaria que brilla de color dorado	PROVISIONAL_SISTEMA
+base/mitem.dat	234	0	0x6DB8	サクリファイス	Sacrificio	PROVISIONAL_SISTEMA
+base/mitem.dat	234	1	0x6DCD	武器・斧：神への生贄の儀式に使われた斧	Arma · Hacha: Hacha utilizada en rituales de sacrificio a los dioses	PROVISIONAL_SISTEMA
+base/mitem.dat	235	0	0x6E30	地獄の一番星	Primera estrella del infierno	PROVISIONAL_SISTEMA
+base/mitem.dat	235	1	0x6E45	武器・斧：お星様がいっぱい見えます。殴られると	Arma · Hacha: Ves un montón de estrellitas. Cuando te golpean	PROVISIONAL_SISTEMA
+base/mitem.dat	236	0	0x6EA8	デスサイス	Guadaña mortal	PROVISIONAL_SISTEMA
+base/mitem.dat	236	1	0x6EBD	武器・斧：死神さんの仕事道具	Arma · Hacha: Herramienta de trabajo de la Muerte	PROVISIONAL_SISTEMA
+base/mitem.dat	237	0	0x6F20	セイントアックス	Hacha santa	PROVISIONAL_SISTEMA
+base/mitem.dat	237	1	0x6F35	武器・斧：女神を守護する戦士達に与えられた斧	Arma · Hacha: Entregada a los guerreros que protegen a la diosa	PROVISIONAL_SISTEMA
+base/mitem.dat	238	0	0x6F98	魔神の斧	Hacha de deidad demoníaca	PROVISIONAL_SISTEMA
+base/mitem.dat	238	1	0x6FAD	武器・斧：魔神には斧が似合うよね。なんとなくだけど	Arma · Hacha: A las deidades demoníacas les van las hachas. No sé por qué	PROVISIONAL_SISTEMA
+base/mitem.dat	239	0	0x7010	ビームアックス	Hacha de rayos	PROVISIONAL_SISTEMA
+base/mitem.dat	239	1	0x7025	武器・斧：やった！ついに斧にもビーム技術がっ	Arma · Hacha: ¡Bien! ¡Por fin tenemos tecnología de rayos también en las hachas!	PROVISIONAL_SISTEMA
