@@ -1,0 +1,450 @@
+recurso	registro	campo	offset	japones	espanol_editorial	estado
+base/THIEF.dat	0	0	0x8	夢	Sueño	PROVISIONAL_SISTEMA
+base/THIEF.dat	1	0	0x24	希望	Esperanza	PROVISIONAL_SISTEMA
+base/THIEF.dat	2	0	0x40	元気	Ánimo	PROVISIONAL_SISTEMA
+base/THIEF.dat	3	0	0x5C	ファイト	Espíritu de lucha	PROVISIONAL_SISTEMA
+base/THIEF.dat	4	0	0x78	行動力	Iniciativa	PROVISIONAL_SISTEMA
+base/THIEF.dat	5	0	0x94	から元気	Ánimo fingido	PROVISIONAL_SISTEMA
+base/THIEF.dat	6	0	0xB0	スタミナ	Aguante	PROVISIONAL_SISTEMA
+base/THIEF.dat	7	0	0xCC	タフガイさ	Dureza	PROVISIONAL_SISTEMA
+base/THIEF.dat	8	0	0xE8	愛情	Afecto	PROVISIONAL_SISTEMA
+base/THIEF.dat	9	0	0x104	やさしさ	Bondad	PROVISIONAL_SISTEMA
+base/THIEF.dat	10	0	0x120	ぬくもり	Calidez	PROVISIONAL_SISTEMA
+base/THIEF.dat	11	0	0x13C	ほほえみ	Sonrisa	PROVISIONAL_SISTEMA
+base/THIEF.dat	12	0	0x158	しあわせ	Felicidad	PROVISIONAL_SISTEMA
+base/THIEF.dat	13	0	0x174	あの子の笑顔	La sonrisa de esa persona	PROVISIONAL_SISTEMA
+base/THIEF.dat	14	0	0x190	包容力	Comprensión	PROVISIONAL_SISTEMA
+base/THIEF.dat	15	0	0x1AC	心の扉	Puerta del corazón	PROVISIONAL_SISTEMA
+base/THIEF.dat	16	0	0x1C8	熱き魂	Alma ardiente	PROVISIONAL_SISTEMA
+base/THIEF.dat	17	0	0x1E4	情熱	Pasión	PROVISIONAL_SISTEMA
+base/THIEF.dat	18	0	0x200	男気	Hombría	PROVISIONAL_SISTEMA
+base/THIEF.dat	19	0	0x21C	めくるめく想い	Sentimientos vertiginosos	PROVISIONAL_SISTEMA
+base/THIEF.dat	20	0	0x238	下心	Segundas intenciones	PROVISIONAL_SISTEMA
+base/THIEF.dat	21	0	0x254	欲望	Deseo	PROVISIONAL_SISTEMA
+base/THIEF.dat	22	0	0x270	ジェラシー	Celos	PROVISIONAL_SISTEMA
+base/THIEF.dat	23	0	0x28C	ダンディズム	Elegancia	PROVISIONAL_SISTEMA
+base/THIEF.dat	24	0	0x2A8	困った性癖	Inclinación problemática	PROVISIONAL_SISTEMA
+base/THIEF.dat	25	0	0x2C4	根性	Tesón	PROVISIONAL_SISTEMA
+base/THIEF.dat	26	0	0x2E0	勇気	Valor	PROVISIONAL_SISTEMA
+base/THIEF.dat	27	0	0x2FC	努力	Esfuerzo	PROVISIONAL_SISTEMA
+base/THIEF.dat	28	0	0x318	プライド	Orgullo	PROVISIONAL_SISTEMA
+base/THIEF.dat	29	0	0x334	信念	Convicción	PROVISIONAL_SISTEMA
+base/THIEF.dat	30	0	0x350	意地	Obstinación	PROVISIONAL_SISTEMA
+base/THIEF.dat	31	0	0x36C	ガッツ	Agallas	PROVISIONAL_SISTEMA
+base/THIEF.dat	32	0	0x388	みなぎる何か	Algo rebosante	PROVISIONAL_SISTEMA
+base/THIEF.dat	33	0	0x3A4	地位	Posición social	PROVISIONAL_SISTEMA
+base/THIEF.dat	34	0	0x3C0	悲しみ	Tristeza	PROVISIONAL_SISTEMA
+base/THIEF.dat	35	0	0x3DC	不安	Inquietud	PROVISIONAL_SISTEMA
+base/THIEF.dat	36	0	0x3F8	たそがれ	Crepúsculo	PROVISIONAL_SISTEMA
+base/THIEF.dat	37	0	0x414	せつない気持ち	Melancolía	PROVISIONAL_SISTEMA
+base/THIEF.dat	38	0	0x430	涙	Lágrimas	PROVISIONAL_SISTEMA
+base/THIEF.dat	39	0	0x44C	トラウマ	Trauma	PROVISIONAL_SISTEMA
+base/THIEF.dat	40	0	0x468	哀愁	Nostalgia	PROVISIONAL_SISTEMA
+base/THIEF.dat	41	0	0x484	恥じらい	Timidez	PROVISIONAL_SISTEMA
+base/THIEF.dat	42	0	0x4A0	輝き	Brillo	PROVISIONAL_SISTEMA
+base/THIEF.dat	43	0	0x4BC	美しさ	Belleza	PROVISIONAL_SISTEMA
+base/THIEF.dat	44	0	0x4D8	かっこよさ	Estilo	PROVISIONAL_SISTEMA
+base/THIEF.dat	45	0	0x4F4	かわいさ	Ternura	PROVISIONAL_SISTEMA
+base/THIEF.dat	46	0	0x510	セクシーさ	Sensualidad	PROVISIONAL_SISTEMA
+base/THIEF.dat	47	0	0x52C	エキゾチックさ	Exotismo	PROVISIONAL_SISTEMA
+base/THIEF.dat	48	0	0x548	カリスマ性	Carisma	PROVISIONAL_SISTEMA
+base/THIEF.dat	49	0	0x564	スター性	Madera de estrella	PROVISIONAL_SISTEMA
+base/THIEF.dat	50	0	0x580	ハート	Corazón	PROVISIONAL_SISTEMA
+base/THIEF.dat	51	0	0x59C	くちびる	Labios	PROVISIONAL_SISTEMA
+base/THIEF.dat	52	0	0x5B8	甘いキス	Beso dulce	PROVISIONAL_SISTEMA
+base/THIEF.dat	53	0	0x5D4	恋の予感	Presentimiento de amor	PROVISIONAL_SISTEMA
+base/THIEF.dat	54	0	0x5F0	胸の高鳴り	Palpitaciones	PROVISIONAL_SISTEMA
+base/THIEF.dat	55	0	0x60C	あふれる想い	Sentimientos desbordantes	PROVISIONAL_SISTEMA
+base/THIEF.dat	56	0	0x628	乙女心	Corazón de doncella	PROVISIONAL_SISTEMA
+base/THIEF.dat	57	0	0x644	一途な想い	Amor incondicional	PROVISIONAL_SISTEMA
+base/THIEF.dat	58	0	0x660	あこがれ	Admiración	PROVISIONAL_SISTEMA
+base/THIEF.dat	59	0	0x67C	初恋	Primer amor	PROVISIONAL_SISTEMA
+base/THIEF.dat	60	0	0x698	友情	Amistad	PROVISIONAL_SISTEMA
+base/THIEF.dat	61	0	0x6B4	ピュアな気持ち	Sentimientos puros	PROVISIONAL_SISTEMA
+base/THIEF.dat	62	0	0x6D0	青春	Juventud	PROVISIONAL_SISTEMA
+base/THIEF.dat	63	0	0x6EC	ヒミツ￥	Secreto￥	PROVISIONAL_SISTEMA
+base/THIEF.dat	64	0	0x708	若気のいたり	Locura juvenil	PROVISIONAL_SISTEMA
+base/THIEF.dat	65	0	0x724	恋人	Pareja	PROVISIONAL_SISTEMA
+base/THIEF.dat	66	0	0x740	ほとばしる何か	Algo que brota a raudales	PROVISIONAL_SISTEMA
+base/THIEF.dat	67	0	0x75C	人生	Vida	PROVISIONAL_SISTEMA
+base/THIEF.dat	68	0	0x778	未来	Futuro	PROVISIONAL_SISTEMA
+base/THIEF.dat	69	0	0x794	思い出	Recuerdos	PROVISIONAL_SISTEMA
+base/THIEF.dat	70	0	0x7B0	きずな	Lazos	PROVISIONAL_SISTEMA
+base/THIEF.dat	71	0	0x7CC	過去	Pasado	PROVISIONAL_SISTEMA
+base/THIEF.dat	72	0	0x7E8	年齢	Edad	PROVISIONAL_SISTEMA
+base/THIEF.dat	73	0	0x804	家族	Familia	PROVISIONAL_SISTEMA
+base/THIEF.dat	74	0	0x820	生き様	Forma de vivir	PROVISIONAL_SISTEMA
+base/THIEF.dat	75	0	0x83C	へそくり	Ahorros secretos	PROVISIONAL_SISTEMA
+base/THIEF.dat	76	0	0x858	金銭欲	Codicia	PROVISIONAL_SISTEMA
+base/THIEF.dat	77	0	0x874	おこづかい	Dinero de bolsillo	PROVISIONAL_SISTEMA
+base/pirate.dat	0	0	0x8	オーク界賊団	Piratas orcos	PROVISIONAL_SISTEMA
+base/pirate.dat	1	0	0x82	プリニー界賊団	Piratas Prinny	PROVISIONAL_SISTEMA
+base/pirate.dat	2	0	0xFC	レンジャー界賊団	Piratas Ranger	PROVISIONAL_SISTEMA
+base/pirate.dat	3	0	0x176	ニワトリ界賊団	Piratas gallina	PROVISIONAL_SISTEMA
+base/pirate.dat	4	0	0x1F0	界賊団Ｚ	Piratas Z	PROVISIONAL_SISTEMA
+base/pirate.dat	5	0	0x26A	ダンス界賊団	Piratas bailarines	PROVISIONAL_SISTEMA
+base/pirate.dat	6	0	0x2E4	お坊さん界賊団	Piratas monjes	PROVISIONAL_SISTEMA
+base/pirate.dat	7	0	0x35E	ハンター界賊団	Piratas cazadores	PROVISIONAL_SISTEMA
+base/pirate.dat	8	0	0x3D8	アニマル界賊団	Piratas animales	PROVISIONAL_SISTEMA
+base/pirate.dat	9	0	0x452	ムチムチ界賊団	Piratas voluptuosos	PROVISIONAL_SISTEMA
+base/pirate.dat	10	0	0x4CC	漂流界賊団	Piratas náufragos	PROVISIONAL_SISTEMA
+base/pirate.dat	11	0	0x546	もじもじ界賊団	Piratas tímidos	PROVISIONAL_SISTEMA
+base/pirate.dat	12	0	0x5C0	忍者界賊団	Piratas ninja	PROVISIONAL_SISTEMA
+base/pirate.dat	13	0	0x63A	ゲート界賊団	Piratas del portal	PROVISIONAL_SISTEMA
+base/pirate.dat	14	0	0x6B4	成金界賊団	Piratas nuevos ricos	PROVISIONAL_SISTEMA
+base/pirate.dat	15	0	0x72E	赤い界賊団	Piratas rojos	PROVISIONAL_SISTEMA
+base/pirate.dat	16	0	0x7A8	バール界賊団	Piratas de Baal	PROVISIONAL_SISTEMA
+base/pirate.dat	17	0	0x822	プリニー界賊団	Piratas Prinny	PROVISIONAL_SISTEMA
+base/room.dat	0	0	0x8	病院部屋	Sala del hospital	PROVISIONAL_SISTEMA
+base/room.dat	1	0	0x48	ボーナスアイテム屋	Tienda de objetos de bonificación	PROVISIONAL_SISTEMA
+base/room.dat	2	0	0x88	携帯電話屋	Tienda de teléfonos móviles	PROVISIONAL_SISTEMA
+base/room.dat	3	0	0xC8	議会アイテム屋	Tienda de objetos de la Asamblea	PROVISIONAL_SISTEMA
+base/room.dat	4	0	0x108	ぼったくりバー	Bar de estafadores	PROVISIONAL_SISTEMA
+base/room.dat	5	0	0x148	おみくじ部屋（大吉）	Sala de la fortuna (gran suerte)	PROVISIONAL_SISTEMA
+base/room.dat	6	0	0x188	おみくじ部屋（吉）	Sala de la fortuna (suerte)	PROVISIONAL_SISTEMA
+base/room.dat	7	0	0x1C8	おみくじ部屋（凶）	Sala de la fortuna (mala suerte)	PROVISIONAL_SISTEMA
+base/room.dat	8	0	0x208	おみくじ部屋（大凶）	Sala de la fortuna (gran desgracia)	PROVISIONAL_SISTEMA
+base/room.dat	9	0	0x248	マナポーション屋	Tienda de pociones de maná	PROVISIONAL_SISTEMA
+base/room.dat	10	0	0x288	お宝番人部屋（小）	Sala del guardián del tesoro (pequeña)	PROVISIONAL_SISTEMA
+base/room.dat	11	0	0x2C8	お宝番人部屋（中）	Sala del guardián del tesoro (mediana)	PROVISIONAL_SISTEMA
+base/room.dat	12	0	0x308	お宝番人部屋（大）	Sala del guardián del tesoro (grande)	PROVISIONAL_SISTEMA
+base/room.dat	13	0	0x348	お宝部屋	Sala del tesoro	PROVISIONAL_SISTEMA
+base/room.dat	14	0	0x388	ゴースト部屋	Sala de fantasmas	PROVISIONAL_SISTEMA
+base/room.dat	15	0	0x3C8	ゾンビ部屋	Sala de zombis	PROVISIONAL_SISTEMA
+base/room.dat	16	0	0x408	サキュバス部屋	Sala de súcubos	PROVISIONAL_SISTEMA
+base/room.dat	17	0	0x448	ネコマタ部屋	Sala de chicas gato	PROVISIONAL_SISTEMA
+base/room.dat	18	0	0x488	ドラゴン部屋	Sala de dragones	PROVISIONAL_SISTEMA
+base/room.dat	19	0	0x4C8	プリニー部屋	Sala de Prinnies	PROVISIONAL_SISTEMA
+base/room.dat	20	0	0x508	プチオーク部屋	Sala de pequeños orcos	PROVISIONAL_SISTEMA
+base/room.dat	21	0	0x548	モスマン部屋	Sala de hombres polilla	PROVISIONAL_SISTEMA
+base/room.dat	22	0	0x588	ワースラッグ部屋	Sala de Warslugs	PROVISIONAL_SISTEMA
+base/room.dat	23	0	0x5C8	アルラウネ部屋	Sala de alraunes	PROVISIONAL_SISTEMA
+base/room.dat	24	0	0x608	クーシー部屋	Sala de Cu Sith	PROVISIONAL_SISTEMA
+base/room.dat	25	0	0x648	マリオネット部屋	Sala de marionetas	PROVISIONAL_SISTEMA
+base/room.dat	26	0	0x688	ホーリードラゴン部屋	Sala de dragones sagrados	PROVISIONAL_SISTEMA
+base/room.dat	27	0	0x6C8	木巨人部屋	Sala de gigantes arbóreos	PROVISIONAL_SISTEMA
+base/room.dat	28	0	0x708	銃デーモン部屋	Sala de demonios artilleros	PROVISIONAL_SISTEMA
+base/room.dat	29	0	0x748	骨ドラゴン部屋	Sala de dragones esqueléticos	PROVISIONAL_SISTEMA
+base/room.dat	30	0	0x788	コカトリス部屋	Sala de cocatrices	PROVISIONAL_SISTEMA
+base/room.dat	31	0	0x7C8	奥義書部屋	Sala de manuales de técnicas secretas	PROVISIONAL_SISTEMA
+base/room.dat	32	0	0x808	オーク界賊団アジト	Guarida de los piratas orcos	PROVISIONAL_SISTEMA
+base/room.dat	33	0	0x848	イノ狩り界賊団アジト	Guarida de los piratas cazainocentes	PROVISIONAL_SISTEMA
+base/room.dat	34	0	0x888	宇宙銀河デーパト	Grandes almacenes de la galaxia	PROVISIONAL_SISTEMA
+base/room.dat	35	0	0x8C8	レアリティー屋部屋	Sala del especialista en rareza	PROVISIONAL_SISTEMA
+base/room.dat	36	0	0x908	マオの改造部屋	Taller de modificaciones de Mao	PROVISIONAL_SISTEMA
+base/room.dat	37	0	0x948	色変え部屋	Sala de cambio de color	PROVISIONAL_SISTEMA
+base/room.dat	38	0	0x988	音楽屋	Tienda de música	PROVISIONAL_SISTEMA
+base/room.dat	39	0	0x9C8	デスサーベル部屋	Sala de sables de la muerte	PROVISIONAL_SISTEMA
+base/room.dat	40	0	0xA08	エンテイ部屋	Sala de Entei	PROVISIONAL_SISTEMA
+base/senator.dat	0	0	0x9	うとうと議員	Senador adormilado	PROVISIONAL_SISTEMA
+base/senator.dat	1	0	0x49	昼あんどん議員	Senador apagado	PROVISIONAL_SISTEMA
+base/senator.dat	2	0	0x89	腰ぎんちゃく議員	Senador adulador	PROVISIONAL_SISTEMA
+base/senator.dat	3	0	0xC9	日和見主義議員	Senador oportunista	PROVISIONAL_SISTEMA
+base/senator.dat	4	0	0x109	こうもり議員	Senador veleta	PROVISIONAL_SISTEMA
+base/senator.dat	5	0	0x149	居眠り議員	Senador dormilón	PROVISIONAL_SISTEMA
+base/senator.dat	6	0	0x189	職場放棄議員	Senador absentista	PROVISIONAL_SISTEMA
+base/senator.dat	7	0	0x1C9	小春日和議員	Senador veranillo	PROVISIONAL_SISTEMA
+base/senator.dat	8	0	0x209	春うらら議員	Senador primavera	PROVISIONAL_SISTEMA
+base/senator.dat	9	0	0x249	万年寝太郎	Dormilón perpetuo	PROVISIONAL_SISTEMA
+base/senator.dat	10	0	0x289	オーク太郎議員	Senador Orco Taro	PROVISIONAL_SISTEMA
+base/senator.dat	11	0	0x2C9	オーク二郎議員	Senador Orco Jiro	PROVISIONAL_SISTEMA
+base/senator.dat	12	0	0x309	オーク三郎議員	Senador Orco Saburo	PROVISIONAL_SISTEMA
+base/senator.dat	13	0	0x349	オーク四郎議員	Senador Orco Shiro	PROVISIONAL_SISTEMA
+base/senator.dat	14	0	0x389	オーク五郎議員	Senador Orco Goro	PROVISIONAL_SISTEMA
+base/senator.dat	15	0	0x3C9	オーク六郎議員	Senador Orco Rokuro	PROVISIONAL_SISTEMA
+base/senator.dat	16	0	0x409	オーク七郎議員	Senador Orco Shichiro	PROVISIONAL_SISTEMA
+base/senator.dat	17	0	0x449	オーク八郎議員	Senador Orco Hachiro	PROVISIONAL_SISTEMA
+base/senator.dat	18	0	0x489	オーク九郎議員	Senador Orco Kuro	PROVISIONAL_SISTEMA
+base/senator.dat	19	0	0x4C9	オーク最終郎	Orco Saijuro	PROVISIONAL_SISTEMA
+base/senator.dat	20	0	0x509	まじめ議員	Senador serio	PROVISIONAL_SISTEMA
+base/senator.dat	21	0	0x549	まっとう議員	Senador íntegro	PROVISIONAL_SISTEMA
+base/senator.dat	22	0	0x589	秩序を守る議員	Senador defensor del orden	PROVISIONAL_SISTEMA
+base/senator.dat	23	0	0x5C9	不正許さん議員	Senador enemigo de la corrupción	PROVISIONAL_SISTEMA
+base/senator.dat	24	0	0x609	ワイロ嫌い議員	Senador antisobornos	PROVISIONAL_SISTEMA
+base/senator.dat	25	0	0x649	ジャスティス議員	Senador Justicia	PROVISIONAL_SISTEMA
+base/senator.dat	26	0	0x689	真実一路議員	Senador de la verdad	PROVISIONAL_SISTEMA
+base/senator.dat	27	0	0x6C9	正義の使者議員	Senador justiciero	PROVISIONAL_SISTEMA
+base/senator.dat	28	0	0x709	ヒーロー代表議員	Senador representante de los héroes	PROVISIONAL_SISTEMA
+base/senator.dat	29	0	0x749	魔界風紀委員長	Presidente de disciplina del mundo demoníaco	PROVISIONAL_SISTEMA
+base/senator.dat	30	0	0x789	空飛ぶ議員	Senador volador	PROVISIONAL_SISTEMA
+base/senator.dat	31	0	0x7C9	これでも一応議員	Senador a pesar de todo	PROVISIONAL_SISTEMA
+base/senator.dat	32	0	0x809	飛んでる議員	Senador por las nubes	PROVISIONAL_SISTEMA
+base/senator.dat	33	0	0x849	ヤジ飛ばし要員	Encargado de abuchear	PROVISIONAL_SISTEMA
+base/senator.dat	34	0	0x889	虫のくせに議員	Senador aunque sea un insecto	PROVISIONAL_SISTEMA
+base/senator.dat	35	0	0x8C9	欲しがり議員	Senador pedigüeño	PROVISIONAL_SISTEMA
+base/senator.dat	36	0	0x909	故郷に錦飾る議員	Senador orgullo de su tierra	PROVISIONAL_SISTEMA
+base/senator.dat	37	0	0x949	夢はばたく議員	Senador de sueños alados	PROVISIONAL_SISTEMA
+base/senator.dat	38	0	0x989	天翔ける議員	Senador de los cielos	PROVISIONAL_SISTEMA
+base/senator.dat	39	0	0x9C9	銀河旋風議員	Senador torbellino galáctico	PROVISIONAL_SISTEMA
+base/senator.dat	40	0	0xA09	地元有力議員	Senador influyente local	PROVISIONAL_SISTEMA
+base/senator.dat	41	0	0xA49	二代目議員	Senador de segunda generación	PROVISIONAL_SISTEMA
+base/senator.dat	42	0	0xA89	理論派議員	Senador teórico	PROVISIONAL_SISTEMA
+base/senator.dat	43	0	0xAC9	自然保護派議員	Senador ecologista	PROVISIONAL_SISTEMA
+base/senator.dat	44	0	0xB09	武闘派議員	Senador belicoso	PROVISIONAL_SISTEMA
+base/senator.dat	45	0	0xB49	元芸能人議員	Senador exartista	PROVISIONAL_SISTEMA
+base/senator.dat	46	0	0xB89	スター議員	Senador estrella	PROVISIONAL_SISTEMA
+base/senator.dat	47	0	0xBC9	大物政治家	Político de peso	PROVISIONAL_SISTEMA
+base/senator.dat	48	0	0xC09	国際的政治家	Político internacional	PROVISIONAL_SISTEMA
+base/senator.dat	49	0	0xC49	環境破壊大臣	Ministro de destrucción ambiental	PROVISIONAL_SISTEMA
+base/senator.dat	50	0	0xC89	ほろ酔い議員	Senador achispado	PROVISIONAL_SISTEMA
+base/senator.dat	51	0	0xCC9	飲べえ議員	Senador bebedor	PROVISIONAL_SISTEMA
+base/senator.dat	52	0	0xD09	どぶろく議員	Senador de sake turbio	PROVISIONAL_SISTEMA
+base/senator.dat	53	0	0xD49	赤ちょうちん議員	Senador de taberna	PROVISIONAL_SISTEMA
+base/senator.dat	54	0	0xD89	酔っ払い議員	Senador borracho	PROVISIONAL_SISTEMA
+base/senator.dat	55	0	0xDC9	二日酔い議員	Senador con resaca	PROVISIONAL_SISTEMA
+base/senator.dat	56	0	0xE09	酔いどれ議員	Senador ebrio	PROVISIONAL_SISTEMA
+base/senator.dat	57	0	0xE49	酔拳の達人議員	Senador maestro del puño borracho	PROVISIONAL_SISTEMA
+base/senator.dat	58	0	0xE89	酔っ払い大臣	Ministro borracho	PROVISIONAL_SISTEMA
+base/senator.dat	59	0	0xEC9	酒仙	Sabio del licor	PROVISIONAL_SISTEMA
+base/senator.dat	60	0	0xF09	爆山先生	Maestro Bakuzan	PROVISIONAL_SISTEMA
+base/senator.dat	61	0	0xF49	愛子先生	Maestra Aiko	PROVISIONAL_SISTEMA
+base/senator.dat	62	0	0xF89	夢路先生	Maestro Yumeji	PROVISIONAL_SISTEMA
+base/senator.dat	63	0	0xFC9	天願先生	Maestro Tengan	PROVISIONAL_SISTEMA
+base/darksun2.dat	0	0	0x8	ＨＰ回復	Recuperación de HP	PROVISIONAL_SISTEMA
+base/darksun2.dat	1	0	0x30	ＨＰ全回復	Recuperación total de HP	PROVISIONAL_SISTEMA
+base/darksun2.dat	2	0	0x58	ＳＰ回復	Recuperación de SP	PROVISIONAL_SISTEMA
+base/darksun2.dat	3	0	0x80	ＳＰ全回復	Recuperación total de SP	PROVISIONAL_SISTEMA
+base/darksun2.dat	4	0	0xA8	状態異常回復	Curación de estados alterados	PROVISIONAL_SISTEMA
+base/darksun2.dat	5	0	0xD0	強化	Refuerzo	PROVISIONAL_SISTEMA
+base/darksun2.dat	6	0	0xF8	超強化	Superrefuerzo	PROVISIONAL_SISTEMA
+base/darksun2.dat	7	0	0x120	経験値取得ＵＰ	Aumento de EXP obtenida	PROVISIONAL_SISTEMA
+base/darksun2.dat	8	0	0x148	ヘル取得ＵＰ	Aumento de HL obtenidos	PROVISIONAL_SISTEMA
+base/darksun2.dat	9	0	0x170	マナ取得ＵＰ	Aumento de maná obtenido	PROVISIONAL_SISTEMA
+base/darksun2.dat	10	0	0x198	ＷＰ取得ＵＰ	Aumento de WP obtenidos	PROVISIONAL_SISTEMA
+base/darksun2.dat	11	0	0x1C0	ＨＰダメージ	Daño de HP	PROVISIONAL_SISTEMA
+base/darksun2.dat	12	0	0x1E8	ＨＰ超ダメージ	Daño enorme de HP	PROVISIONAL_SISTEMA
+base/darksun2.dat	13	0	0x210	ＳＰダメージ	Daño de SP	PROVISIONAL_SISTEMA
+base/darksun2.dat	14	0	0x238	ＳＰ超ダメージ	Daño enorme de SP	PROVISIONAL_SISTEMA
+base/darksun2.dat	15	0	0x260	毒攻撃	Ataque venenoso	PROVISIONAL_SISTEMA
+base/darksun2.dat	16	0	0x288	眠り攻撃	Ataque somnífero	PROVISIONAL_SISTEMA
+base/darksun2.dat	17	0	0x2B0	マヒ攻撃	Ataque paralizante	PROVISIONAL_SISTEMA
+base/darksun2.dat	18	0	0x2D8	ド忘れ攻撃	Ataque de olvido	PROVISIONAL_SISTEMA
+base/darksun2.dat	19	0	0x300	堕落攻撃	Ataque de degradación	PROVISIONAL_SISTEMA
+base/darksun2.dat	20	0	0x328	プリニー病	Enfermedad Prinny	PROVISIONAL_SISTEMA
+base/darksun2.dat	21	0	0x350	呪い攻撃	Ataque de maldición	PROVISIONAL_SISTEMA
+base/darksun2.dat	22	0	0x378	移動禁止	Prohibido moverse	PROVISIONAL_SISTEMA
+base/darksun2.dat	23	0	0x3A0	通常攻撃禁止	Ataque normal prohibido	PROVISIONAL_SISTEMA
+base/darksun2.dat	24	0	0x3C8	特殊攻撃禁止	Ataque especial prohibido	PROVISIONAL_SISTEMA
+base/darksun2.dat	25	0	0x3F0	持ち上げ禁止	Prohibido levantar	PROVISIONAL_SISTEMA
+base/darksun2.dat	26	0	0x418	投げ禁止	Prohibido lanzar	PROVISIONAL_SISTEMA
+base/darksun2.dat	27	0	0x440	天からの贈り物	Regalo del cielo	PROVISIONAL_SISTEMA
+base/darksun2.dat	28	0	0x468	敵ユニット増援	Refuerzos enemigos	PROVISIONAL_SISTEMA
+base/darksun2.dat	29	0	0x490	ジオシンボル増加	Aumento de Geosímbolos	PROVISIONAL_SISTEMA
+base/darksun2.dat	30	0	0x4B8	ベースパネル破壊	Destrucción del Panel base	PROVISIONAL_SISTEMA
+base/darksun2.dat	31	0	0x4E0	ゲームオーバー	Fin de la partida	PROVISIONAL_SISTEMA
+base/darksun2.dat	32	0	0x508	敵ユニット復活	Resurrección de enemigos	PROVISIONAL_SISTEMA
+base/darksun2.dat	33	0	0x530	ダークボム攻撃	Ataque de bomba oscura	PROVISIONAL_SISTEMA
+base/darksun2.dat	34	0	0x558	ダークキャノン攻撃	Ataque de cañón oscuro	PROVISIONAL_SISTEMA
+base/darksun2.dat	35	0	0x580	ダークキャノン攻撃	Ataque de cañón oscuro	PROVISIONAL_SISTEMA
+base/darksun2.dat	36	0	0x5A8	ダークキャノン攻撃	Ataque de cañón oscuro	PROVISIONAL_SISTEMA
+base/darksun2.dat	37	0	0x5D0	ゴースト変化	Transformación en fantasma	PROVISIONAL_SISTEMA
+base/darksun2.dat	38	0	0x5F8	ソンビ変化	Transformación en zombi	PROVISIONAL_SISTEMA
+base/darksun2.dat	39	0	0x620	サキュバス変化	Transformación en súcubo	PROVISIONAL_SISTEMA
+base/darksun2.dat	40	0	0x648	猫娘変化	Transformación en chica gato	PROVISIONAL_SISTEMA
+base/darksun2.dat	41	0	0x670	ドラゴン変化	Transformación en dragón	PROVISIONAL_SISTEMA
+base/darksun2.dat	42	0	0x698	プリニー変化	Transformación en Prinny	PROVISIONAL_SISTEMA
+base/darksun2.dat	43	0	0x6C0	プチオーク変化	Transformación en pequeño orco	PROVISIONAL_SISTEMA
+base/darksun2.dat	44	0	0x6E8	モスマン変化	Transformación en hombre polilla	PROVISIONAL_SISTEMA
+base/darksun2.dat	45	0	0x710	ワースラッグ変化	Transformación en Warslug	PROVISIONAL_SISTEMA
+base/darksun2.dat	46	0	0x738	アルラウネ変化	Transformación en alraune	PROVISIONAL_SISTEMA
+base/darksun2.dat	47	0	0x760	クーシー変化	Transformación en Cu Sith	PROVISIONAL_SISTEMA
+base/darksun2.dat	48	0	0x788	マリオネット変化	Transformación en marioneta	PROVISIONAL_SISTEMA
+base/darksun2.dat	49	0	0x7B0	ホーリードラゴン変化	Transformación en dragón sagrado	PROVISIONAL_SISTEMA
+base/darksun2.dat	50	0	0x7D8	ツリーウォーク変化	Transformación en gigante arbóreo	PROVISIONAL_SISTEMA
+base/darksun2.dat	51	0	0x800	銃悪魔変化	Transformación en demonio artillero	PROVISIONAL_SISTEMA
+base/darksun2.dat	52	0	0x828	骨竜変化	Transformación en dragón esquelético	PROVISIONAL_SISTEMA
+base/darksun2.dat	53	0	0x850	コカトリス変化	Transformación en cocatriz	PROVISIONAL_SISTEMA
+base/darksun2.dat	54	0	0x878	虹レンジャー変化	Transformación en Nijiranger	PROVISIONAL_SISTEMA
+base/darksun2.dat	55	0	0x8A0	ティンク変化	Transformación en Tink	PROVISIONAL_SISTEMA
+base/darksun2.dat	56	0	0x8C8	ジオシンボル変化	Transformación en Geosímbolo	PROVISIONAL_SISTEMA
+base/darksun2.dat	57	0	0x8F0	デスサーベル変化	Transformación en sable de la muerte	PROVISIONAL_SISTEMA
+base/darksun2.dat	58	0	0x918	エンテイ変化	Transformación en Entei	PROVISIONAL_SISTEMA
+base/judgment.dat	0	0	0x8	ＬＶ上げすぎの罪	Cargo por exceso de LV	PROVISIONAL_SISTEMA
+base/judgment.dat	1	0	0x48	ＨＰ多すぎの罪	Cargo por exceso de HP	PROVISIONAL_SISTEMA
+base/judgment.dat	2	0	0x88	ＳＰ多すぎの罪	Cargo por exceso de SP	PROVISIONAL_SISTEMA
+base/judgment.dat	3	0	0xC8	ＡＴＫ多すぎの罪	Cargo por exceso de ATK	PROVISIONAL_SISTEMA
+base/judgment.dat	4	0	0x108	ＤＥＦ多すぎの罪	Cargo por exceso de DEF	PROVISIONAL_SISTEMA
+base/judgment.dat	5	0	0x148	ＩＮＴ多すぎの罪	Cargo por exceso de INT	PROVISIONAL_SISTEMA
+base/judgment.dat	6	0	0x188	ＲＥＳ多すぎの罪	Cargo por exceso de RES	PROVISIONAL_SISTEMA
+base/judgment.dat	7	0	0x1C8	ＨＩＴ多すぎの罪	Cargo por exceso de HIT	PROVISIONAL_SISTEMA
+base/judgment.dat	8	0	0x208	ＳＰＤ多すぎの罪	Cargo por exceso de SPD	PROVISIONAL_SISTEMA
+base/judgment.dat	9	0	0x248	相当ＬＶ上げすぎの罪	Cargo por gran exceso de LV	PROVISIONAL_SISTEMA
+base/judgment.dat	10	0	0x288	相当ＨＰ多すぎの罪	Cargo por gran exceso de HP	PROVISIONAL_SISTEMA
+base/judgment.dat	11	0	0x2C8	相当ＳＰ多すぎの罪	Cargo por gran exceso de SP	PROVISIONAL_SISTEMA
+base/judgment.dat	12	0	0x308	相当ＡＴＫ多すぎの罪	Cargo por gran exceso de ATK	PROVISIONAL_SISTEMA
+base/judgment.dat	13	0	0x348	相当ＤＥＦ多すぎの罪	Cargo por gran exceso de DEF	PROVISIONAL_SISTEMA
+base/judgment.dat	14	0	0x388	相当ＩＮＴ多すぎの罪	Cargo por gran exceso de INT	PROVISIONAL_SISTEMA
+base/judgment.dat	15	0	0x3C8	相当ＲＥＳ多すぎの罪	Cargo por gran exceso de RES	PROVISIONAL_SISTEMA
+base/judgment.dat	16	0	0x408	相当ＨＩＴ多すぎの罪	Cargo por gran exceso de HIT	PROVISIONAL_SISTEMA
+base/judgment.dat	17	0	0x448	相当ＳＰＤ多すぎの罪	Cargo por gran exceso de SPD	PROVISIONAL_SISTEMA
+base/judgment.dat	18	0	0x488	超ＬＶ上げすぎの罪	Cargo por exceso extremo de LV	PROVISIONAL_SISTEMA
+base/judgment.dat	19	0	0x4C8	超ＨＰ多すぎの罪	Cargo por exceso extremo de HP	PROVISIONAL_SISTEMA
+base/judgment.dat	20	0	0x508	超ＳＰ多すぎの罪	Cargo por exceso extremo de SP	PROVISIONAL_SISTEMA
+base/judgment.dat	21	0	0x548	超ＡＴＫ多すぎの罪	Cargo por exceso extremo de ATK	PROVISIONAL_SISTEMA
+base/judgment.dat	22	0	0x588	超ＤＥＦ多すぎの罪	Cargo por exceso extremo de DEF	PROVISIONAL_SISTEMA
+base/judgment.dat	23	0	0x5C8	超ＩＮＴ多すぎの罪	Cargo por exceso extremo de INT	PROVISIONAL_SISTEMA
+base/judgment.dat	24	0	0x608	超ＲＥＳ多すぎの罪	Cargo por exceso extremo de RES	PROVISIONAL_SISTEMA
+base/judgment.dat	25	0	0x648	超ＨＩＴ多すぎの罪	Cargo por exceso extremo de HIT	PROVISIONAL_SISTEMA
+base/judgment.dat	26	0	0x688	超ＳＰＤ多すぎの罪	Cargo por exceso extremo de SPD	PROVISIONAL_SISTEMA
+base/judgment.dat	27	0	0x6C8	敵倒しすぎの罪	Cargo por derrotar demasiados enemigos	PROVISIONAL_SISTEMA
+base/judgment.dat	28	0	0x708	やられすぎの罪	Cargo por sufrir demasiadas derrotas	PROVISIONAL_SISTEMA
+base/judgment.dat	29	0	0x748	味方倒しすぎの罪	Cargo por derrotar demasiados aliados	PROVISIONAL_SISTEMA
+base/judgment.dat	30	0	0x788	連携しすぎの罪	Cargo por demasiados ataques conjuntos	PROVISIONAL_SISTEMA
+base/judgment.dat	31	0	0x7C8	コンボしすぎの罪	Cargo por demasiados combos	PROVISIONAL_SISTEMA
+base/judgment.dat	32	0	0x808	タワー攻撃しすぎの罪	Cargo por demasiados ataques en torre	PROVISIONAL_SISTEMA
+base/judgment.dat	33	0	0x848	プリニー投げすぎの罪	Cargo por lanzar demasiados Prinnies	PROVISIONAL_SISTEMA
+base/judgment.dat	34	0	0x888	パネル破壊しすぎの罪	Cargo por destruir demasiados paneles	PROVISIONAL_SISTEMA
+base/judgment.dat	35	0	0x8C8	ダメージ与えすぎの罪	Cargo por infligir demasiado daño	PROVISIONAL_SISTEMA
+base/judgment.dat	36	0	0x908	男好きの罪	Cargo por afición a los hombres	PROVISIONAL_SISTEMA
+base/judgment.dat	37	0	0x948	女好きの罪	Cargo por afición a las mujeres	PROVISIONAL_SISTEMA
+base/judgment.dat	38	0	0x988	ブリーダーの罪	Cargo de criador	PROVISIONAL_SISTEMA
+base/judgment.dat	39	0	0x9C8	弟子育てすぎの罪	Cargo por entrenar demasiados discípulos	PROVISIONAL_SISTEMA
+base/judgment.dat	40	0	0xA08	トップブリーダーの罪	Cargo de criador de élite	PROVISIONAL_SISTEMA
+base/judgment.dat	41	0	0xA48	拳を極めし罪	Cargo por dominar los puños	PROVISIONAL_SISTEMA
+base/judgment.dat	42	0	0xA88	剣を極めし罪	Cargo por dominar la espada	PROVISIONAL_SISTEMA
+base/judgment.dat	43	0	0xAC8	槍を極めし罪	Cargo por dominar la lanza	PROVISIONAL_SISTEMA
+base/judgment.dat	44	0	0xB08	弓を極めし罪	Cargo por dominar el arco	PROVISIONAL_SISTEMA
+base/judgment.dat	45	0	0xB48	銃を極めし罪	Cargo por dominar las armas de fuego	PROVISIONAL_SISTEMA
+base/judgment.dat	46	0	0xB88	斧を極めし罪	Cargo por dominar el hacha	PROVISIONAL_SISTEMA
+base/judgment.dat	47	0	0xBC8	杖を極めし罪	Cargo por dominar el bastón	PROVISIONAL_SISTEMA
+base/judgment.dat	48	0	0xC08	炎魔法を極めし罪	Cargo por dominar la magia de fuego	PROVISIONAL_SISTEMA
+base/judgment.dat	49	0	0xC48	風魔法を極めし罪	Cargo por dominar la magia de viento	PROVISIONAL_SISTEMA
+base/judgment.dat	50	0	0xC88	水魔法を極めし罪	Cargo por dominar la magia de agua	PROVISIONAL_SISTEMA
+base/judgment.dat	51	0	0xCC8	星魔法を極めし罪	Cargo por dominar la magia estelar	PROVISIONAL_SISTEMA
+base/judgment.dat	52	0	0xD08	回復魔法を極めし罪	Cargo por dominar la magia curativa	PROVISIONAL_SISTEMA
+base/judgment.dat	53	0	0xD48	魔チェンジしすぎの罪	Cargo por abusar de Magichange	PROVISIONAL_SISTEMA
+base/judgment.dat	54	0	0xD88	転生しすぎの罪	Cargo por reencarnar demasiado	PROVISIONAL_SISTEMA
+base/judgment.dat	55	0	0xDC8	存在そのものが罪	Cargo por el mero hecho de existir	PROVISIONAL_SISTEMA
+base/judgment.dat	56	0	0xE08	２周目の罪	Cargo por segunda partida	PROVISIONAL_SISTEMA
+base/judgment.dat	57	0	0xE48	プレイ時間長すぎの罪	Cargo por jugar demasiado tiempo	PROVISIONAL_SISTEMA
+base/judgment.dat	58	0	0xE88	お金持ちの罪	Cargo por ser rico	PROVISIONAL_SISTEMA
+base/judgment.dat	59	0	0xEC8	キャラメイク制覇の罪	Cargo por completar la creación de personajes	PROVISIONAL_SISTEMA
+base/judgment.dat	60	0	0xF08	力ずくで解決しすぎの罪	Cargo por resolver demasiado por la fuerza	PROVISIONAL_SISTEMA
+base/judgment.dat	61	0	0xF48	敵を捕まえすぎの罪	Cargo por capturar demasiados enemigos	PROVISIONAL_SISTEMA
+base/judgment.dat	62	0	0xF88	魔チェンジさせすぎの罪	Cargo por provocar demasiados Magichange	PROVISIONAL_SISTEMA
+base/judgment.dat	63	0	0xFC8	カーチス呼びすぎの罪	Cargo por llamar demasiado a Kurtis	PROVISIONAL_SISTEMA
+base/judgment.dat	64	0	0x1008	虹レンジャー呼びすぎの罪	Cargo por llamar demasiado a los Nijiranger	PROVISIONAL_SISTEMA
+base/judgment.dat	65	0	0x1048	アクターレ呼びすぎの罪	Cargo por llamar demasiado a Axel	PROVISIONAL_SISTEMA
+base/judgment.dat	66	0	0x1088	バール殺しの罪	Cargo por matar a Baal	PROVISIONAL_SISTEMA
+base/darksun1.dat	0	0	0x8	ＡＴＫ好き	Afición a ATK	PROVISIONAL_SISTEMA
+base/darksun1.dat	1	0	0x30	ＤＥＦ好き	Afición a DEF	PROVISIONAL_SISTEMA
+base/darksun1.dat	2	0	0x58	ＩＮＴ好き	Afición a INT	PROVISIONAL_SISTEMA
+base/darksun1.dat	3	0	0x80	ＲＥＳ好き	Afición a RES	PROVISIONAL_SISTEMA
+base/darksun1.dat	4	0	0xA8	ＨＩＴ好き	Afición a HIT	PROVISIONAL_SISTEMA
+base/darksun1.dat	5	0	0xD0	ＳＰＤ好き	Afición a SPD	PROVISIONAL_SISTEMA
+base/darksun1.dat	6	0	0xF8	ＡＴＫ嫌い	Aversión a ATK	PROVISIONAL_SISTEMA
+base/darksun1.dat	7	0	0x120	ＤＥＦ嫌い	Aversión a DEF	PROVISIONAL_SISTEMA
+base/darksun1.dat	8	0	0x148	ＩＮＴ嫌い	Aversión a INT	PROVISIONAL_SISTEMA
+base/darksun1.dat	9	0	0x170	ＲＥＳ嫌い	Aversión a RES	PROVISIONAL_SISTEMA
+base/darksun1.dat	10	0	0x198	ＨＩＴ嫌い	Aversión a HIT	PROVISIONAL_SISTEMA
+base/darksun1.dat	11	0	0x1C0	ＳＰＤ嫌い	Aversión a SPD	PROVISIONAL_SISTEMA
+base/darksun1.dat	12	0	0x1E8	全員	Todos	PROVISIONAL_SISTEMA
+base/darksun1.dat	13	0	0x210	モンスター	Monstruos	PROVISIONAL_SISTEMA
+base/darksun1.dat	14	0	0x238	男	Hombres	PROVISIONAL_SISTEMA
+base/darksun1.dat	15	0	0x260	女	Mujeres	PROVISIONAL_SISTEMA
+base/darksun1.dat	16	0	0x288	前科	Antecedentes penales	PROVISIONAL_SISTEMA
+base/darksun1.dat	17	0	0x2B0	敵全員	Todos los enemigos	PROVISIONAL_SISTEMA
+base/darksun1.dat	18	0	0x2D8	全員	Todos	PROVISIONAL_SISTEMA
+base/darksun1.dat	19	0	0x300	モンスター	Monstruos	PROVISIONAL_SISTEMA
+base/darksun1.dat	20	0	0x328	男	Hombres	PROVISIONAL_SISTEMA
+base/darksun1.dat	21	0	0x350	女	Mujeres	PROVISIONAL_SISTEMA
+base/darksun1.dat	22	0	0x378	前科	Antecedentes penales	PROVISIONAL_SISTEMA
+base/darksun1.dat	23	0	0x3A0	敵全員	Todos los enemigos	PROVISIONAL_SISTEMA
+base/darksun1.dat	24	0	0x3C8	ステージ全体	Todo el escenario	PROVISIONAL_SISTEMA
+base/darksun1.dat	25	0	0x3F0	ステージ全体	Todo el escenario	PROVISIONAL_SISTEMA
+base/darksun1.dat	26	0	0x418	拳	Puño	PROVISIONAL_SISTEMA
+base/darksun1.dat	27	0	0x440	剣	Espada	PROVISIONAL_SISTEMA
+base/darksun1.dat	28	0	0x468	槍	Lanza	PROVISIONAL_SISTEMA
+base/darksun1.dat	29	0	0x490	弓	Arco	PROVISIONAL_SISTEMA
+base/darksun1.dat	30	0	0x4B8	銃	Arma de fuego	PROVISIONAL_SISTEMA
+base/darksun1.dat	31	0	0x4E0	斧	Hacha	PROVISIONAL_SISTEMA
+base/darksun1.dat	32	0	0x508	杖	Bastón	PROVISIONAL_SISTEMA
+base/darksun1.dat	33	0	0x530	拳	Puño	PROVISIONAL_SISTEMA
+base/darksun1.dat	34	0	0x558	剣	Espada	PROVISIONAL_SISTEMA
+base/darksun1.dat	35	0	0x580	槍	Lanza	PROVISIONAL_SISTEMA
+base/darksun1.dat	36	0	0x5A8	弓	Arco	PROVISIONAL_SISTEMA
+base/darksun1.dat	37	0	0x5D0	銃	Arma de fuego	PROVISIONAL_SISTEMA
+base/darksun1.dat	38	0	0x5F8	斧	Hacha	PROVISIONAL_SISTEMA
+base/darksun1.dat	39	0	0x620	杖	Bastón	PROVISIONAL_SISTEMA
+base/darksun1.dat	40	0	0x648	ベルト	Cinturón	PROVISIONAL_SISTEMA
+base/darksun1.dat	41	0	0x670	靴	Calzado	PROVISIONAL_SISTEMA
+base/darksun1.dat	42	0	0x698	オーブ	Orbe	PROVISIONAL_SISTEMA
+base/darksun1.dat	43	0	0x6C0	メガネ	Gafas	PROVISIONAL_SISTEMA
+base/darksun1.dat	44	0	0x6E8	筋肉	Músculo	PROVISIONAL_SISTEMA
+base/darksun1.dat	45	0	0x710	ギブス	Yeso ortopédico	PROVISIONAL_SISTEMA
+base/darksun1.dat	46	0	0x738	ベルト	Cinturón	PROVISIONAL_SISTEMA
+base/darksun1.dat	47	0	0x760	靴	Calzado	PROVISIONAL_SISTEMA
+base/darksun1.dat	48	0	0x788	オーブ	Orbe	PROVISIONAL_SISTEMA
+base/darksun1.dat	49	0	0x7B0	メガネ	Gafas	PROVISIONAL_SISTEMA
+base/darksun1.dat	50	0	0x7D8	筋肉	Músculo	PROVISIONAL_SISTEMA
+base/darksun1.dat	51	0	0x800	ギブス	Yeso ortopédico	PROVISIONAL_SISTEMA
+base/darksun1.dat	52	0	0x828	男戦士好き	Afición: Guerrero	PROVISIONAL_SISTEMA
+base/darksun1.dat	53	0	0x850	女戦士好き	Afición: Guerrera	PROVISIONAL_SISTEMA
+base/darksun1.dat	54	0	0x878	男魔法使い好き	Afición: Mago calavera	PROVISIONAL_SISTEMA
+base/darksun1.dat	55	0	0x8A0	女魔法使い好き	Afición: Maga	PROVISIONAL_SISTEMA
+base/darksun1.dat	56	0	0x8C8	男忍者好き	Afición: Ninja	PROVISIONAL_SISTEMA
+base/darksun1.dat	57	0	0x8F0	女忍者好き	Afición: Kunoichi	PROVISIONAL_SISTEMA
+base/darksun1.dat	58	0	0x918	魔人好き	Afición: Majin	PROVISIONAL_SISTEMA
+base/darksun1.dat	59	0	0x940	重騎士好き	Afición: Caballero pesado	PROVISIONAL_SISTEMA
+base/darksun1.dat	60	0	0x968	咎人好き	Afición: Pecador	PROVISIONAL_SISTEMA
+base/darksun1.dat	61	0	0x990	賢者好き	Afición: Sabio	PROVISIONAL_SISTEMA
+base/darksun1.dat	62	0	0x9B8	侍好き	Afición: Samurái	PROVISIONAL_SISTEMA
+base/darksun1.dat	63	0	0x9E0	ガンナー好き	Afición: Pistolero	PROVISIONAL_SISTEMA
+base/darksun1.dat	64	0	0xA08	盗賊好き	Afición: Ladrón	PROVISIONAL_SISTEMA
+base/darksun1.dat	65	0	0xA30	僧侶好き	Afición: Sanadora	PROVISIONAL_SISTEMA
+base/darksun1.dat	66	0	0xA58	アーチャー好き	Afición: Arquera	PROVISIONAL_SISTEMA
+base/darksun1.dat	67	0	0xA80	魔物使い好き	Afición: Domador de monstruos	PROVISIONAL_SISTEMA
+base/darksun1.dat	68	0	0xAA8	魔法剣士好き	Afición: Espadachín mágico	PROVISIONAL_SISTEMA
+base/darksun1.dat	69	0	0xAD0	妖霊族好き	Afición: Espíritu	PROVISIONAL_SISTEMA
+base/darksun1.dat	70	0	0xAF8	屍族好き	Afición: Cadáver	PROVISIONAL_SISTEMA
+base/darksun1.dat	71	0	0xB20	夜魔族好き	Afición: Demonio nocturno	PROVISIONAL_SISTEMA
+base/darksun1.dat	72	0	0xB48	猫娘族好き	Afición: Chica gato	PROVISIONAL_SISTEMA
+base/darksun1.dat	73	0	0xB70	邪竜族好き	Afición: Dragón maligno	PROVISIONAL_SISTEMA
+base/darksun1.dat	74	0	0xB98	プリニー族好き	Afición: Prinny	PROVISIONAL_SISTEMA
+base/darksun1.dat	75	0	0xBC0	猪人族好き	Afición: Hombre jabalí	PROVISIONAL_SISTEMA
+base/darksun1.dat	76	0	0xBE8	魔翔族好き	Afición: Demonio alado	PROVISIONAL_SISTEMA
+base/darksun1.dat	77	0	0xC10	水魔族好き	Afición: Demonio acuático	PROVISIONAL_SISTEMA
+base/darksun1.dat	78	0	0xC38	妖花族好き	Afición: Flor demoníaca	PROVISIONAL_SISTEMA
+base/darksun1.dat	79	0	0xC60	幻獣族好き	Afición: Bestia mítica	PROVISIONAL_SISTEMA
+base/darksun1.dat	80	0	0xC88	傀儡族好き	Afición: Marioneta	PROVISIONAL_SISTEMA
+base/darksun1.dat	81	0	0xCB0	聖龍族好き	Afición: Dragón sagrado	PROVISIONAL_SISTEMA
+base/darksun1.dat	82	0	0xCD8	樹巨人族好き	Afición: Gigante arbóreo	PROVISIONAL_SISTEMA
+base/darksun1.dat	83	0	0xD00	銃魔神族好き	Afición: Demonio artillero	PROVISIONAL_SISTEMA
+base/darksun1.dat	84	0	0xD28	死竜族好き	Afición: Dragón muerto	PROVISIONAL_SISTEMA
+base/darksun1.dat	85	0	0xD50	怪鳥族好き	Afición: Ave monstruosa	PROVISIONAL_SISTEMA
+base/darksun1.dat	86	0	0xD78	ジオシンボル好き	Afición: Geosímbolo	PROVISIONAL_SISTEMA
+base/darksun1.dat	87	0	0xDA0	男戦士嫌い	Aversión: Guerrero	PROVISIONAL_SISTEMA
+base/darksun1.dat	88	0	0xDC8	女戦士嫌い	Aversión: Guerrera	PROVISIONAL_SISTEMA
+base/darksun1.dat	89	0	0xDF0	男魔法使い嫌い	Aversión: Mago calavera	PROVISIONAL_SISTEMA
+base/darksun1.dat	90	0	0xE18	女魔法使い嫌い	Aversión: Maga	PROVISIONAL_SISTEMA
+base/darksun1.dat	91	0	0xE40	男忍者嫌い	Aversión: Ninja	PROVISIONAL_SISTEMA
+base/darksun1.dat	92	0	0xE68	女忍者嫌い	Aversión: Kunoichi	PROVISIONAL_SISTEMA
+base/darksun1.dat	93	0	0xE90	魔人嫌い	Aversión: Majin	PROVISIONAL_SISTEMA
+base/darksun1.dat	94	0	0xEB8	重騎士嫌い	Aversión: Caballero pesado	PROVISIONAL_SISTEMA
+base/darksun1.dat	95	0	0xEE0	咎人嫌い	Aversión: Pecador	PROVISIONAL_SISTEMA
+base/darksun1.dat	96	0	0xF08	賢者嫌い	Aversión: Sabio	PROVISIONAL_SISTEMA
+base/darksun1.dat	97	0	0xF30	侍嫌い	Aversión: Samurái	PROVISIONAL_SISTEMA
+base/darksun1.dat	98	0	0xF58	ガンナー嫌い	Aversión: Pistolero	PROVISIONAL_SISTEMA
+base/darksun1.dat	99	0	0xF80	盗賊嫌い	Aversión: Ladrón	PROVISIONAL_SISTEMA
+base/darksun1.dat	100	0	0xFA8	僧侶嫌い	Aversión: Sanadora	PROVISIONAL_SISTEMA
+base/darksun1.dat	101	0	0xFD0	アーチャー嫌い	Aversión: Arquera	PROVISIONAL_SISTEMA
+base/darksun1.dat	102	0	0xFF8	魔物使い嫌い	Aversión: Domador de monstruos	PROVISIONAL_SISTEMA
+base/darksun1.dat	103	0	0x1020	魔法剣士嫌い	Aversión: Espadachín mágico	PROVISIONAL_SISTEMA
+base/darksun1.dat	104	0	0x1048	妖霊族嫌い	Aversión: Espíritu	PROVISIONAL_SISTEMA
+base/darksun1.dat	105	0	0x1070	屍族嫌い	Aversión: Cadáver	PROVISIONAL_SISTEMA
+base/darksun1.dat	106	0	0x1098	夜魔族嫌い	Aversión: Demonio nocturno	PROVISIONAL_SISTEMA
+base/darksun1.dat	107	0	0x10C0	猫娘族嫌い	Aversión: Chica gato	PROVISIONAL_SISTEMA
+base/darksun1.dat	108	0	0x10E8	邪竜族嫌い	Aversión: Dragón maligno	PROVISIONAL_SISTEMA
+base/darksun1.dat	109	0	0x1110	プリニー族嫌い	Aversión: Prinny	PROVISIONAL_SISTEMA
+base/darksun1.dat	110	0	0x1138	猪人族嫌い	Aversión: Hombre jabalí	PROVISIONAL_SISTEMA
+base/darksun1.dat	111	0	0x1160	魔翔族嫌い	Aversión: Demonio alado	PROVISIONAL_SISTEMA
+base/darksun1.dat	112	0	0x1188	水魔族嫌い	Aversión: Demonio acuático	PROVISIONAL_SISTEMA
+base/darksun1.dat	113	0	0x11B0	妖花族嫌い	Aversión: Flor demoníaca	PROVISIONAL_SISTEMA
+base/darksun1.dat	114	0	0x11D8	幻獣族嫌い	Aversión: Bestia mítica	PROVISIONAL_SISTEMA
+base/darksun1.dat	115	0	0x1200	傀儡族嫌い	Aversión: Marioneta	PROVISIONAL_SISTEMA
+base/darksun1.dat	116	0	0x1228	聖龍族嫌い	Aversión: Dragón sagrado	PROVISIONAL_SISTEMA
+base/darksun1.dat	117	0	0x1250	樹巨人族嫌い	Aversión: Gigante arbóreo	PROVISIONAL_SISTEMA
+base/darksun1.dat	118	0	0x1278	銃魔神族嫌い	Aversión: Demonio artillero	PROVISIONAL_SISTEMA
+base/darksun1.dat	119	0	0x12A0	死竜族嫌い	Aversión: Dragón muerto	PROVISIONAL_SISTEMA
+base/darksun1.dat	120	0	0x12C8	怪鳥族嫌い	Aversión: Ave monstruosa	PROVISIONAL_SISTEMA
+base/darksun1.dat	121	0	0x12F0	ジオシンボル嫌い	Aversión: Geosímbolo	PROVISIONAL_SISTEMA
