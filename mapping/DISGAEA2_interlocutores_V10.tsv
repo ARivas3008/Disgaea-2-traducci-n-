@@ -28,7 +28,7 @@ CM100	102	talk01_jp.dat	922	0x2A7CA	302	4	アデル			アデル	アデル	ETIQUE
 CM100	102	talk01_jp.dat	922	0x2A7CA	306	5	ロザリンド			ロザリンド	ロザリンド	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 CM100	102	talk01_jp.dat	922	0x2A7CA	312	6	アデル			アデル	アデル	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 CM100	102	talk01_jp.dat	922	0x2A7CA	315	7	ロザリンド			ロザリンド	ロザリンド	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-CM100	102	talk01_jp.dat	922	0x2A7CA	320	8	話者未確定	SIN_ID		ロザリンド	Rozalin	CANDIDATO	Contexto de escena y expresión; falta contraste binario
+CM100	102	talk01_jp.dat	922	0x2A7CA	320	8	話者未確定	SIN_ID		ロザリンド	Rozalin	IDENTIDAD_CORROBORADA	102/103/402: reivindicación de hija de Zenon, etiqueta Rozalin en contexto, 402 autodenominación
 CM100	102	talk01_jp.dat	922	0x2A7CA	323	9	パパ			パパ	パパ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 CM100	102	talk01_jp.dat	922	0x2A7CA	326	10	ママ			ママ	ママ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 CM100	102	talk01_jp.dat	922	0x2A7CA	329	11	ロザリンド			ロザリンド	ロザリンド	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
@@ -77,7 +77,7 @@ CM110	103	talk01_jp.dat	926	0x2B345	534	26	アデル			アデル	アデル	ETIQU
 CM110	103	talk01_jp.dat	926	0x2B345	538	27	ロザリンド			ロザリンド	ロザリンド	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 CM110	103	talk01_jp.dat	926	0x2B345	542	28	アデル			アデル	アデル	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 CM110	103	talk01_jp.dat	926	0x2B345	547	29	ロザリンド			ロザリンド	ロザリンド	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-CM110	103	talk01_jp.dat	926	0x2B345	550	30	話者未確定	SIN_ID		ロザリンド	Rozalin	CANDIDATO	Contexto de escena y expresión; falta contraste binario
+CM110	103	talk01_jp.dat	926	0x2B345	550	30	話者未確定	SIN_ID		ロザリンド	Rozalin	IDENTIDAD_CORROBORADA	102/103/402: reivindicación de hija de Zenon, etiqueta Rozalin en contexto, 402 autodenominación
 CM110	2002101	talk01_jp.dat	296	0x139CA	556	1	パパ			パパ	パパ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 CM110	2002101	talk01_jp.dat	296	0x139CA	563	2	ロザリンド			ロザリンド	ロザリンド	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 CM110	2002101	talk01_jp.dat	296	0x139CA	566	3	パパ			パパ	パパ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
@@ -775,7 +775,7 @@ CM420	402	talk04_jp.dat	922	0x2A32B	4201	1	アデル			アデル	アデル	ETIQU
 CM420	402	talk04_jp.dat	922	0x2A32B	4205	2	ロザリンド			ロザリンド	ロザリンド	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 CM420	402	talk04_jp.dat	922	0x2A32B	4208	3	アデル			アデル	アデル	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 CM420	402	talk04_jp.dat	922	0x2A32B	4211	4	ロザリンド			ロザリンド	ロザリンド	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-CM420	402	talk04_jp.dat	922	0x2A32B	4224	5	話者未確定	SIN_ID		ロザリンド	Rozalin	CANDIDATO	Contexto de escena y expresión; falta contraste binario
+CM420	402	talk04_jp.dat	922	0x2A32B	4224	5	話者未確定	SIN_ID		ロザリンド	Rozalin	IDENTIDAD_CORROBORADA	102/103/402: reivindicación de hija de Zenon, etiqueta Rozalin en contexto, 402 autodenominación
 CM420	402	talk04_jp.dat	922	0x2A32B	4228	6	ティンク			ティンク	ティンク	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 CM420	402	talk04_jp.dat	922	0x2A32B	4235	7	アデル			アデル	アデル	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 CM420	402	talk04_jp.dat	922	0x2A32B	4239	8	ロザリンド			ロザリンド	ロザリンド	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
@@ -1359,11 +1359,11 @@ CM623	608	talk06_jp.dat	934	0x2E17E	6961	16	アデル			アデル	アデル	ETIQ
 CM623	608	talk06_jp.dat	934	0x2E17E	6964	17	ロザリンド			ロザリンド	ロザリンド	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 CM623	608	talk06_jp.dat	934	0x2E17E	6967	18	話者未確定（顔ID 2042）	ROSTRO	2042	エレノア	Eleanor	IDENTIDAD_CORROBORADA	608, JP 6916–6945: Adell la llama エレノア y Hanako repite nombre
 CM623	608	talk06_jp.dat	934	0x2E17E	6971	19	アデル			アデル	アデル	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-CM623	609	talk06_jp.dat	936	0x2E774	6978	1	話者未確定（顔ID 2042）	ROSTRO	2042			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
+CM623	609	talk06_jp.dat	936	0x2E774	6978	1	話者未確定（顔ID 2042）	ROSTRO	2042	エレノア	Eleanor	IDENTIDAD_CORROBORADA	609, JP 6998–7002: se autodenomina エレノア; continuidad de 608
 CM623	609	talk06_jp.dat	936	0x2E774	6981	2	アデル			アデル	アデル	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-CM623	609	talk06_jp.dat	936	0x2E774	6985	3	話者未確定（顔ID 2042）	ROSTRO	2042			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
+CM623	609	talk06_jp.dat	936	0x2E774	6985	3	話者未確定（顔ID 2042）	ROSTRO	2042	エレノア	Eleanor	IDENTIDAD_CORROBORADA	609, JP 6998–7002: se autodenomina エレノア; continuidad de 608
 CM623	609	talk06_jp.dat	936	0x2E774	6992	4	アデル			アデル	アデル	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-CM623	609	talk06_jp.dat	936	0x2E774	6998	5	話者未確定（顔ID 2042）	ROSTRO	2042			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
+CM623	609	talk06_jp.dat	936	0x2E774	6998	5	話者未確定（顔ID 2042）	ROSTRO	2042	エレノア	Eleanor	IDENTIDAD_CORROBORADA	609, JP 6998–7002: se autodenomina エレノア; continuidad de 608
 CM623	609	talk06_jp.dat	936	0x2E774	7004	6	ロザリンド			ロザリンド	ロザリンド	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 CM623	609	talk06_jp.dat	936	0x2E774	7008	7	アデル			アデル	アデル	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 CM623	609	talk06_jp.dat	936	0x2E774	7011	8	ロザリンド			ロザリンド	ロザリンド	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
@@ -3081,12 +3081,12 @@ CMLOC	2002457	talk01_jp.dat	81	0xAFEC	15265	1	プリニー			プリニー	プリ
 CMDON	2601001	talk00.dat	808	0x122E2	15274	1	話者未確定	SIN_ID		ロザリンド	Rozalin	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
 CMDON	2601011	talk00.dat	809	0x1239B	15283	1	話者未確定	SIN_ID		ロザリンド	Rozalin	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
 CMDON	2601021	talk00.dat	810	0x123F1	15289	1	話者未確定	SIN_ID		ロザリンド	Rozalin	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
-CMEPA	2608001	talk00.dat	829	0x12C9D	15299	1	話者未確定	SIN_ID		エトナ	Etna	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
-CMEPA	2608011	talk00.dat	830	0x12D84	15309	1	話者未確定	SIN_ID		エトナ	Etna	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
-CMEPA	2608021	talk00.dat	831	0x12E27	15317	1	話者未確定	SIN_ID		エトナ	Etna	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
-CMFPA	2609001	talk00.dat	832	0x12E87	15326	1	話者未確定	SIN_ID		フロン	Flonne	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
-CMFPA	2609011	talk00.dat	833	0x12F64	15335	1	話者未確定	SIN_ID		フロン	Flonne	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
-CMFPA	2609021	talk00.dat	834	0x13001	15343	1	話者未確定	SIN_ID		フロン	Flonne	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
+CMEPA	2608001	talk00.dat	829	0x12C9D	15299	1	話者未確定	SIN_ID		エトナ	Etna	IDENTIDAD_CORROBORADA	2608001: autodenominación エトナ; respuestas agrupadas por familia, no comando de voz verificado
+CMEPA	2608011	talk00.dat	830	0x12D84	15309	1	話者未確定	SIN_ID		エトナ	Etna	IDENTIDAD_CORROBORADA	2608001: autodenominación エトナ; respuestas agrupadas por familia, no comando de voz verificado
+CMEPA	2608021	talk00.dat	831	0x12E27	15317	1	話者未確定	SIN_ID		エトナ	Etna	IDENTIDAD_CORROBORADA	2608001: autodenominación エトナ; respuestas agrupadas por familia, no comando de voz verificado
+CMFPA	2609001	talk00.dat	832	0x12E87	15326	1	話者未確定	SIN_ID		フロン	Flonne	IDENTIDAD_CORROBORADA	2609001: 私フロン; respuestas agrupadas por familia, no comando de voz verificado
+CMFPA	2609011	talk00.dat	833	0x12F64	15335	1	話者未確定	SIN_ID		フロン	Flonne	IDENTIDAD_CORROBORADA	2609001: 私フロン; respuestas agrupadas por familia, no comando de voz verificado
+CMFPA	2609021	talk00.dat	834	0x13001	15343	1	話者未確定	SIN_ID		フロン	Flonne	IDENTIDAD_CORROBORADA	2609001: 私フロン; respuestas agrupadas por familia, no comando de voz verificado
 CMLPA	2610001	talk00.dat	835	0x13065	15352	1	話者未確定	SIN_ID		ラハール	Laharl	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
 CMLPA	2610011	talk00.dat	836	0x1314C	15362	1	話者未確定	SIN_ID		ラハール	Laharl	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
 CMLPA	2610021	talk00.dat	837	0x13232	15371	1	話者未確定	SIN_ID		ラハール	Laharl	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
@@ -3133,49 +3133,49 @@ PSP	1703	talk17_jp.dat	451	0x1B53C	15617	13	アクターレ			アクターレ	�
 PSP	1703	talk17_jp.dat	451	0x1B53C	15625	14	話者未確定（顔ID 3022）	ROSTRO	3022	撮影スタッフ	Miembro del equipo de rodaje	FUNCION_EXPLICITA	1703 y 1705: anuncia ensayo, Axel lo llama personal de rodaje; nombre ausente
 PSP	1703	talk17_jp.dat	451	0x1B53C	15629	15	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	1704	talk17_jp.dat	453	0x1BCEC	15636	1	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-PSP	1704	talk17_jp.dat	453	0x1BCEC	15641	2	話者未確定（顔ID 3020）	ROSTRO	3020	ローザ	Rosa	CANDIDATO	1704/200310x; habla felina, posible Akuranger rosa
+PSP	1704	talk17_jp.dat	453	0x1BCEC	15641	2	話者未確定（顔ID 3020）	ROSTRO	3020	アクピンク	Akuranger rosa	IDENTIDAD_CORROBORADA	1704, JP 15654–15676: se atribuye puesto アクピンク; aviso de incorporación; Rosa como nombre de tabla candidato
 PSP	1704	talk17_jp.dat	453	0x1BCEC	15648	3	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-PSP	1704	talk17_jp.dat	453	0x1BCEC	15654	4	話者未確定（顔ID 3020）	ROSTRO	3020	ローザ	Rosa	CANDIDATO	1704/200310x; habla felina, posible Akuranger rosa
+PSP	1704	talk17_jp.dat	453	0x1BCEC	15654	4	話者未確定（顔ID 3020）	ROSTRO	3020	アクピンク	Akuranger rosa	IDENTIDAD_CORROBORADA	1704, JP 15654–15676: se atribuye puesto アクピンク; aviso de incorporación; Rosa como nombre de tabla candidato
 PSP	1704	talk17_jp.dat	453	0x1BCEC	15658	5	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-PSP	1704	talk17_jp.dat	453	0x1BCEC	15663	6	話者未確定（顔ID 3020）	ROSTRO	3020	ローザ	Rosa	CANDIDATO	1704/200310x; habla felina, posible Akuranger rosa
+PSP	1704	talk17_jp.dat	453	0x1BCEC	15663	6	話者未確定（顔ID 3020）	ROSTRO	3020	アクピンク	Akuranger rosa	IDENTIDAD_CORROBORADA	1704, JP 15654–15676: se atribuye puesto アクピンク; aviso de incorporación; Rosa como nombre de tabla candidato
 PSP	1704	talk17_jp.dat	453	0x1BCEC	15668	7	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	1704	talk17_jp.dat	453	0x1BCEC	15673	8	話者未確定	SIN_ID		表示文	Mensaje de sistema	NO_INTERLOCUTOR	Fórmula de incorporación, recompensa, transición o aviso; sin atribuir a personaje
 PSP	1720	talk17_jp.dat	455	0x1C127	15679	1	話者未確定（顔ID 3033）	ROSTRO	3033	出演者	Intérprete (rostro 3033)	CANDIDATO	1720–1725, familia de rodaje; nombre no demostrado
-PSP	1720	talk17_jp.dat	455	0x1C127	15687	2	話者未確定（顔ID 3020）	ROSTRO	3020	ローザ	Rosa	CANDIDATO	1704/200310x; habla felina, posible Akuranger rosa
+PSP	1720	talk17_jp.dat	455	0x1C127	15687	2	話者未確定（顔ID 3020）	ROSTRO	3020	アクピンク	Akuranger rosa	IDENTIDAD_CORROBORADA	1704, JP 15654–15676: se atribuye puesto アクピンク; aviso de incorporación; Rosa como nombre de tabla candidato
 PSP	1720	talk17_jp.dat	455	0x1C127	15692	3	話者未確定（顔ID 3033）	ROSTRO	3033	出演者	Intérprete (rostro 3033)	CANDIDATO	1720–1725, familia de rodaje; nombre no demostrado
 PSP	1720	talk17_jp.dat	455	0x1C127	15696	4	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-PSP	1720	talk17_jp.dat	455	0x1C127	15706	5	話者未確定（顔ID 3020）	ROSTRO	3020	ローザ	Rosa	CANDIDATO	1704/200310x; habla felina, posible Akuranger rosa
+PSP	1720	talk17_jp.dat	455	0x1C127	15706	5	話者未確定（顔ID 3020）	ROSTRO	3020	アクピンク	Akuranger rosa	IDENTIDAD_CORROBORADA	1704, JP 15654–15676: se atribuye puesto アクピンク; aviso de incorporación; Rosa como nombre de tabla candidato
 PSP	1720	talk17_jp.dat	455	0x1C127	15710	6	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-PSP	1720	talk17_jp.dat	455	0x1C127	15715	7	話者未確定（顔ID 3020）	ROSTRO	3020	ローザ	Rosa	CANDIDATO	1704/200310x; habla felina, posible Akuranger rosa
+PSP	1720	talk17_jp.dat	455	0x1C127	15715	7	話者未確定（顔ID 3020）	ROSTRO	3020	アクピンク	Akuranger rosa	IDENTIDAD_CORROBORADA	1704, JP 15654–15676: se atribuye puesto アクピンク; aviso de incorporación; Rosa como nombre de tabla candidato
 PSP	1721	talk17_jp.dat	457	0x1C53A	15724	1	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	1721	talk17_jp.dat	457	0x1C53A	15727	2	話者未確定	SIN_ID		選択肢	Opciones de menú	NO_INTERLOCUTOR	Lista de opciones, no voz
 PSP	1722	talk17_jp.dat	458	0x1C5C5	15733	1	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-PSP	1722	talk17_jp.dat	458	0x1C5C5	15738	2	話者未確定（顔ID 3020）	ROSTRO	3020	ローザ	Rosa	CANDIDATO	1704/200310x; habla felina, posible Akuranger rosa
-PSP	1723	talk17_jp.dat	460	0x1C6FE	15745	1	話者未確定（顔ID 3020）	ROSTRO	3020	ローザ	Rosa	CANDIDATO	1704/200310x; habla felina, posible Akuranger rosa
-PSP	1725	talk17_jp.dat	462	0x1C798	15751	1	話者未確定（顔ID 3020）	ROSTRO	3020	ローザ	Rosa	CANDIDATO	1704/200310x; habla felina, posible Akuranger rosa
+PSP	1722	talk17_jp.dat	458	0x1C5C5	15738	2	話者未確定（顔ID 3020）	ROSTRO	3020	アクピンク	Akuranger rosa	IDENTIDAD_CORROBORADA	1704, JP 15654–15676: se atribuye puesto アクピンク; aviso de incorporación; Rosa como nombre de tabla candidato
+PSP	1723	talk17_jp.dat	460	0x1C6FE	15745	1	話者未確定（顔ID 3020）	ROSTRO	3020	アクピンク	Akuranger rosa	IDENTIDAD_CORROBORADA	1704, JP 15654–15676: se atribuye puesto アクピンク; aviso de incorporación; Rosa como nombre de tabla candidato
+PSP	1725	talk17_jp.dat	462	0x1C798	15751	1	話者未確定（顔ID 3020）	ROSTRO	3020	アクピンク	Akuranger rosa	IDENTIDAD_CORROBORADA	1704, JP 15654–15676: se atribuye puesto アクピンク; aviso de incorporación; Rosa como nombre de tabla candidato
 PSP	1725	talk17_jp.dat	462	0x1C798	15767	2	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-PSP	1725	talk17_jp.dat	462	0x1C798	15772	3	話者未確定（顔ID 3020）	ROSTRO	3020	ローザ	Rosa	CANDIDATO	1704/200310x; habla felina, posible Akuranger rosa
+PSP	1725	talk17_jp.dat	462	0x1C798	15772	3	話者未確定（顔ID 3020）	ROSTRO	3020	アクピンク	Akuranger rosa	IDENTIDAD_CORROBORADA	1704, JP 15654–15676: se atribuye puesto アクピンク; aviso de incorporación; Rosa como nombre de tabla candidato
 PSP	1725	talk17_jp.dat	462	0x1C798	15777	4	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-PSP	1725	talk17_jp.dat	462	0x1C798	15784	5	話者未確定（顔ID 3020）	ROSTRO	3020	ローザ	Rosa	CANDIDATO	1704/200310x; habla felina, posible Akuranger rosa
+PSP	1725	talk17_jp.dat	462	0x1C798	15784	5	話者未確定（顔ID 3020）	ROSTRO	3020	アクピンク	Akuranger rosa	IDENTIDAD_CORROBORADA	1704, JP 15654–15676: se atribuye puesto アクピンク; aviso de incorporación; Rosa como nombre de tabla candidato
 PSP	1725	talk17_jp.dat	462	0x1C798	15792	6	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-PSP	1725	talk17_jp.dat	462	0x1C798	15801	7	話者未確定（顔ID 3020）	ROSTRO	3020	ローザ	Rosa	CANDIDATO	1704/200310x; habla felina, posible Akuranger rosa
+PSP	1725	talk17_jp.dat	462	0x1C798	15801	7	話者未確定（顔ID 3020）	ROSTRO	3020	アクピンク	Akuranger rosa	IDENTIDAD_CORROBORADA	1704, JP 15654–15676: se atribuye puesto アクピンク; aviso de incorporación; Rosa como nombre de tabla candidato
 PSP	1725	talk17_jp.dat	462	0x1C798	15805	8	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-PSP	1725	talk17_jp.dat	462	0x1C798	15810	9	話者未確定（顔ID 3020）	ROSTRO	3020	ローザ	Rosa	CANDIDATO	1704/200310x; habla felina, posible Akuranger rosa
+PSP	1725	talk17_jp.dat	462	0x1C798	15810	9	話者未確定（顔ID 3020）	ROSTRO	3020	アクピンク	Akuranger rosa	IDENTIDAD_CORROBORADA	1704, JP 15654–15676: se atribuye puesto アクピンク; aviso de incorporación; Rosa como nombre de tabla candidato
 PSP	1725	talk17_jp.dat	462	0x1C798	15816	10	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-PSP	1725	talk17_jp.dat	462	0x1C798	15821	11	話者未確定（顔ID 3020）	ROSTRO	3020	ローザ	Rosa	CANDIDATO	1704/200310x; habla felina, posible Akuranger rosa
+PSP	1725	talk17_jp.dat	462	0x1C798	15821	11	話者未確定（顔ID 3020）	ROSTRO	3020	アクピンク	Akuranger rosa	IDENTIDAD_CORROBORADA	1704, JP 15654–15676: se atribuye puesto アクピンク; aviso de incorporación; Rosa como nombre de tabla candidato
 PSP	1725	talk17_jp.dat	462	0x1C798	15826	12	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-PSP	1725	talk17_jp.dat	462	0x1C798	15831	13	話者未確定（顔ID 3020）	ROSTRO	3020	ローザ	Rosa	CANDIDATO	1704/200310x; habla felina, posible Akuranger rosa
+PSP	1725	talk17_jp.dat	462	0x1C798	15831	13	話者未確定（顔ID 3020）	ROSTRO	3020	アクピンク	Akuranger rosa	IDENTIDAD_CORROBORADA	1704, JP 15654–15676: se atribuye puesto アクピンク; aviso de incorporación; Rosa como nombre de tabla candidato
 PSP	1725	talk17_jp.dat	462	0x1C798	15852	14	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-PSP	1725	talk17_jp.dat	462	0x1C798	15857	15	話者未確定（顔ID 3020）	ROSTRO	3020	ローザ	Rosa	CANDIDATO	1704/200310x; habla felina, posible Akuranger rosa
+PSP	1725	talk17_jp.dat	462	0x1C798	15857	15	話者未確定（顔ID 3020）	ROSTRO	3020	アクピンク	Akuranger rosa	IDENTIDAD_CORROBORADA	1704, JP 15654–15676: se atribuye puesto アクピンク; aviso de incorporación; Rosa como nombre de tabla candidato
 PSP	1725	talk17_jp.dat	462	0x1C798	15874	16	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	1725	talk17_jp.dat	462	0x1C798	15879	17	話者未確定（顔ID 3033）	ROSTRO	3033	出演者	Intérprete (rostro 3033)	CANDIDATO	1720–1725, familia de rodaje; nombre no demostrado
 PSP	1725	talk17_jp.dat	462	0x1C798	15883	18	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-PSP	1725	talk17_jp.dat	462	0x1C798	15891	19	話者未確定（顔ID 3020）	ROSTRO	3020	ローザ	Rosa	CANDIDATO	1704/200310x; habla felina, posible Akuranger rosa
+PSP	1725	talk17_jp.dat	462	0x1C798	15891	19	話者未確定（顔ID 3020）	ROSTRO	3020	アクピンク	Akuranger rosa	IDENTIDAD_CORROBORADA	1704, JP 15654–15676: se atribuye puesto アクピンク; aviso de incorporación; Rosa como nombre de tabla candidato
 PSP	1726	talk17_jp.dat	464	0x1D57D	15897	1	話者未確定	SIN_ID		表示文	Mensaje de sistema	NO_INTERLOCUTOR	Fórmula de incorporación, recompensa, transición o aviso; sin atribuir a personaje
 PSP	1705	talk17_jp.dat	465	0x1D5F7	15904	1	話者未確定（顔ID 2040）	ROSTRO	2040	出待ちのファン	Fan que espera a los actores	FUNCION_EXPLICITA	1705, JP 15904–15920: fans esperan a Red y Black, no tienen nombre individual
 PSP	1705	talk17_jp.dat	465	0x1D5F7	15909	2	話者未確定（顔ID 2051）	ROSTRO	2051	出待ちのファン	Fan que espera a los actores	FUNCION_EXPLICITA	1705, JP 15904–15920: fans esperan a Red y Black, no tienen nombre individual
 PSP	1705	talk17_jp.dat	465	0x1D5F7	15914	3	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-PSP	1705	talk17_jp.dat	465	0x1D5F7	15918	4	話者未確定（顔ID 3020）	ROSTRO	3020	ローザ	Rosa	CANDIDATO	1704/200310x; habla felina, posible Akuranger rosa
+PSP	1705	talk17_jp.dat	465	0x1D5F7	15918	4	話者未確定（顔ID 3020）	ROSTRO	3020	アクピンク	Akuranger rosa	IDENTIDAD_CORROBORADA	1704, JP 15654–15676: se atribuye puesto アクピンク; aviso de incorporación; Rosa como nombre de tabla candidato
 PSP	1705	talk17_jp.dat	465	0x1D5F7	15922	5	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	1705	talk17_jp.dat	465	0x1D5F7	15927	6	話者未確定（顔ID 3022）	ROSTRO	3022	撮影スタッフ	Miembro del equipo de rodaje	FUNCION_EXPLICITA	1703 y 1705: anuncia ensayo, Axel lo llama personal de rodaje; nombre ausente
 PSP	1705	talk17_jp.dat	465	0x1D5F7	15932	7	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
@@ -3185,12 +3185,12 @@ PSP	1705	talk17_jp.dat	465	0x1D5F7	15948	10	話者未確定（顔ID 3022）	ROST
 PSP	1706	talk17_jp.dat	467	0x1D9FF	15955	1	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	1706	talk17_jp.dat	467	0x1D9FF	15960	2	話者未確定（顔ID 3022）	ROSTRO	3022	撮影スタッフ	Miembro del equipo de rodaje	FUNCION_EXPLICITA	1703 y 1705: anuncia ensayo, Axel lo llama personal de rodaje; nombre ausente
 PSP	1706	talk17_jp.dat	467	0x1D9FF	15965	3	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-PSP	1706	talk17_jp.dat	467	0x1D9FF	15973	4	話者未確定（顔ID 3020）	ROSTRO	3020	ローザ	Rosa	CANDIDATO	1704/200310x; habla felina, posible Akuranger rosa
+PSP	1706	talk17_jp.dat	467	0x1D9FF	15973	4	話者未確定（顔ID 3020）	ROSTRO	3020	アクピンク	Akuranger rosa	IDENTIDAD_CORROBORADA	1704, JP 15654–15676: se atribuye puesto アクピンク; aviso de incorporación; Rosa como nombre de tabla candidato
 PSP	1707	talk17_jp.dat	469	0x1DC41	15980	1	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-PSP	1707	talk17_jp.dat	469	0x1DC41	15986	2	話者未確定（顔ID 3020）	ROSTRO	3020	ローザ	Rosa	CANDIDATO	1704/200310x; habla felina, posible Akuranger rosa
+PSP	1707	talk17_jp.dat	469	0x1DC41	15986	2	話者未確定（顔ID 3020）	ROSTRO	3020	アクピンク	Akuranger rosa	IDENTIDAD_CORROBORADA	1704, JP 15654–15676: se atribuye puesto アクピンク; aviso de incorporación; Rosa como nombre de tabla candidato
 PSP	1707	talk17_jp.dat	469	0x1DC41	15990	3	話者未確定（顔ID 3021）	ROSTRO	3021	勇者その１の役者	Actor de Héroe n.º 1	IDENTIDAD_CORROBORADA	1703, JP 15556–15577: se identifica como intérprete de 勇者その１; nombre personal ausente
 PSP	1707	talk17_jp.dat	469	0x1DC41	15994	4	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-PSP	1707	talk17_jp.dat	469	0x1DC41	16002	5	話者未確定（顔ID 3020）	ROSTRO	3020	ローザ	Rosa	CANDIDATO	1704/200310x; habla felina, posible Akuranger rosa
+PSP	1707	talk17_jp.dat	469	0x1DC41	16002	5	話者未確定（顔ID 3020）	ROSTRO	3020	アクピンク	Akuranger rosa	IDENTIDAD_CORROBORADA	1704, JP 15654–15676: se atribuye puesto アクピンク; aviso de incorporación; Rosa como nombre de tabla candidato
 PSP	1707	talk17_jp.dat	469	0x1DC41	16006	6	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	1708	talk17_jp.dat	471	0x1DFEA	16017	1	話者未確定（顔ID 3022）	ROSTRO	3022	撮影スタッフ	Miembro del equipo de rodaje	FUNCION_EXPLICITA	1703 y 1705: anuncia ensayo, Axel lo llama personal de rodaje; nombre ausente
 PSP	1708	talk17_jp.dat	471	0x1DFEA	16022	2	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
@@ -3198,7 +3198,7 @@ PSP	1708	talk17_jp.dat	471	0x1DFEA	16030	3	話者未確定（顔ID 3022）	ROSTR
 PSP	1708	talk17_jp.dat	471	0x1DFEA	16034	4	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	1708	talk17_jp.dat	471	0x1DFEA	16039	5	話者未確定（顔ID 3022）	ROSTRO	3022	撮影スタッフ	Miembro del equipo de rodaje	FUNCION_EXPLICITA	1703 y 1705: anuncia ensayo, Axel lo llama personal de rodaje; nombre ausente
 PSP	1708	talk17_jp.dat	471	0x1DFEA	16043	6	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-PSP	1708	talk17_jp.dat	471	0x1DFEA	16051	7	話者未確定（顔ID 3020）	ROSTRO	3020	ローザ	Rosa	CANDIDATO	1704/200310x; habla felina, posible Akuranger rosa
+PSP	1708	talk17_jp.dat	471	0x1DFEA	16051	7	話者未確定（顔ID 3020）	ROSTRO	3020	アクピンク	Akuranger rosa	IDENTIDAD_CORROBORADA	1704, JP 15654–15676: se atribuye puesto アクピンク; aviso de incorporación; Rosa como nombre de tabla candidato
 PSP	1709	talk17_jp.dat	473	0x1E340	16057	1	ウサギさん			ウサギさん	ウサギさん	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	1709	talk17_jp.dat	473	0x1E340	16068	2	話者未確定（顔ID 3021）	ROSTRO	3021	勇者その１の役者	Actor de Héroe n.º 1	IDENTIDAD_CORROBORADA	1703, JP 15556–15577: se identifica como intérprete de 勇者その１; nombre personal ausente
 PSP	1709	talk17_jp.dat	473	0x1E340	16075	3	ウサギさん			ウサギさん	ウサギさん	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
@@ -3225,7 +3225,7 @@ PSP	1801	talk18_jp.dat	447	0x1A455	16187	7	アクターレの弟			アクター�
 PSP	1801	talk18_jp.dat	447	0x1A455	16191	8	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	1801	talk18_jp.dat	447	0x1A455	16196	9	アクターレの弟			アクターレの弟	アクターレの弟	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	1802	talk18_jp.dat	449	0x1A7E5	16203	1	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-PSP	1802	talk18_jp.dat	449	0x1A7E5	16207	2	話者未確定（顔ID 3020）	ROSTRO	3020	ローザ	Rosa	CANDIDATO	1704/200310x; habla felina, posible Akuranger rosa
+PSP	1802	talk18_jp.dat	449	0x1A7E5	16207	2	話者未確定（顔ID 3020）	ROSTRO	3020	アクピンク	Akuranger rosa	IDENTIDAD_CORROBORADA	1704, JP 15654–15676: se atribuye puesto アクピンク; aviso de incorporación; Rosa como nombre de tabla candidato
 PSP	1802	talk18_jp.dat	449	0x1A7E5	16211	3	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	1802	talk18_jp.dat	449	0x1A7E5	16215	4	プリニー			プリニー	プリニー	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	1802	talk18_jp.dat	449	0x1A7E5	16219	5	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
@@ -3241,51 +3241,51 @@ PSP	1802	talk18_jp.dat	449	0x1A7E5	16262	14	プリニー			プリニー	プリ�
 PSP	1803	talk18_jp.dat	451	0x1AD2D	16269	1	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	1803	talk18_jp.dat	451	0x1AD2D	16274	2	話者未確定（顔ID 2092）	ROSTRO	2092	グロサワ監督	Director Gurosawa	IDENTIDAD_CORROBORADA	1802, líneas JP 16223–16239: el Prinny lo llama グロサワ監督; responde como director
 PSP	1803	talk18_jp.dat	451	0x1AD2D	16278	3	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-PSP	1803	talk18_jp.dat	451	0x1AD2D	16283	4	話者未確定（顔ID 3020）	ROSTRO	3020	ローザ	Rosa	CANDIDATO	1704/200310x; habla felina, posible Akuranger rosa
+PSP	1803	talk18_jp.dat	451	0x1AD2D	16283	4	話者未確定（顔ID 3020）	ROSTRO	3020	アクピンク	Akuranger rosa	IDENTIDAD_CORROBORADA	1704, JP 15654–15676: se atribuye puesto アクピンク; aviso de incorporación; Rosa como nombre de tabla candidato
 PSP	1803	talk18_jp.dat	451	0x1AD2D	16287	5	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-PSP	1803	talk18_jp.dat	451	0x1AD2D	16294	6	話者未確定（顔ID 3020）	ROSTRO	3020	ローザ	Rosa	CANDIDATO	1704/200310x; habla felina, posible Akuranger rosa
+PSP	1803	talk18_jp.dat	451	0x1AD2D	16294	6	話者未確定（顔ID 3020）	ROSTRO	3020	アクピンク	Akuranger rosa	IDENTIDAD_CORROBORADA	1704, JP 15654–15676: se atribuye puesto アクピンク; aviso de incorporación; Rosa como nombre de tabla candidato
 PSP	1803	talk18_jp.dat	451	0x1AD2D	16299	7	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	1803	talk18_jp.dat	451	0x1AD2D	16305	8	プリニー			プリニー	プリニー	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	1803	talk18_jp.dat	451	0x1AD2D	16309	9	話者未確定（顔ID 2092）	ROSTRO	2092	グロサワ監督	Director Gurosawa	IDENTIDAD_CORROBORADA	1802, líneas JP 16223–16239: el Prinny lo llama グロサワ監督; responde como director
 PSP	1804	talk18_jp.dat	453	0x1B151	16316	1	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-PSP	1804	talk18_jp.dat	453	0x1B151	16321	2	話者未確定（顔ID 3020）	ROSTRO	3020	ローザ	Rosa	CANDIDATO	1704/200310x; habla felina, posible Akuranger rosa
+PSP	1804	talk18_jp.dat	453	0x1B151	16321	2	話者未確定（顔ID 3020）	ROSTRO	3020	アクピンク	Akuranger rosa	IDENTIDAD_CORROBORADA	1704, JP 15654–15676: se atribuye puesto アクピンク; aviso de incorporación; Rosa como nombre de tabla candidato
 PSP	1804	talk18_jp.dat	453	0x1B151	16327	3	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-PSP	1804	talk18_jp.dat	453	0x1B151	16336	4	話者未確定（顔ID 3020）	ROSTRO	3020	ローザ	Rosa	CANDIDATO	1704/200310x; habla felina, posible Akuranger rosa
+PSP	1804	talk18_jp.dat	453	0x1B151	16336	4	話者未確定（顔ID 3020）	ROSTRO	3020	アクピンク	Akuranger rosa	IDENTIDAD_CORROBORADA	1704, JP 15654–15676: se atribuye puesto アクピンク; aviso de incorporación; Rosa como nombre de tabla candidato
 PSP	1805	talk18_jp.dat	455	0x1B419	16342	1	話者未確定（顔ID 2092）	ROSTRO	2092	グロサワ監督	Director Gurosawa	IDENTIDAD_CORROBORADA	1802, líneas JP 16223–16239: el Prinny lo llama グロサワ監督; responde como director
-PSP	1805	talk18_jp.dat	455	0x1B419	16347	2	話者未確定（顔ID 3020）	ROSTRO	3020	ローザ	Rosa	CANDIDATO	1704/200310x; habla felina, posible Akuranger rosa
+PSP	1805	talk18_jp.dat	455	0x1B419	16347	2	話者未確定（顔ID 3020）	ROSTRO	3020	アクピンク	Akuranger rosa	IDENTIDAD_CORROBORADA	1704, JP 15654–15676: se atribuye puesto アクピンク; aviso de incorporación; Rosa como nombre de tabla candidato
 PSP	1805	talk18_jp.dat	455	0x1B419	16351	3	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	1805	talk18_jp.dat	455	0x1B419	16356	4	話者未確定（顔ID 2092）	ROSTRO	2092	グロサワ監督	Director Gurosawa	IDENTIDAD_CORROBORADA	1802, líneas JP 16223–16239: el Prinny lo llama グロサワ監督; responde como director
-PSP	1805	talk18_jp.dat	455	0x1B419	16361	5	話者未確定（顔ID 3023）	ROSTRO	3023	大女優	Gran actriz	CANDIDATO	1805; etiqueta de incorporación próxima
+PSP	1805	talk18_jp.dat	455	0x1B419	16361	5	話者未確定（顔ID 3023）	ROSTRO	3023	大女優	Gran actriz	IDENTIDAD_CORROBORADA	1805, JP 16403–16411: se denomina 大女優 y aviso de incorporación
 PSP	1805	talk18_jp.dat	455	0x1B419	16366	6	話者未確定（顔ID 2092）	ROSTRO	2092	グロサワ監督	Director Gurosawa	IDENTIDAD_CORROBORADA	1802, líneas JP 16223–16239: el Prinny lo llama グロサワ監督; responde como director
-PSP	1805	talk18_jp.dat	455	0x1B419	16371	7	話者未確定（顔ID 3023）	ROSTRO	3023	大女優	Gran actriz	CANDIDATO	1805; etiqueta de incorporación próxima
+PSP	1805	talk18_jp.dat	455	0x1B419	16371	7	話者未確定（顔ID 3023）	ROSTRO	3023	大女優	Gran actriz	IDENTIDAD_CORROBORADA	1805, JP 16403–16411: se denomina 大女優 y aviso de incorporación
 PSP	1805	talk18_jp.dat	455	0x1B419	16376	8	話者未確定（顔ID 2092）	ROSTRO	2092	グロサワ監督	Director Gurosawa	IDENTIDAD_CORROBORADA	1802, líneas JP 16223–16239: el Prinny lo llama グロサワ監督; responde como director
-PSP	1805	talk18_jp.dat	455	0x1B419	16381	9	話者未確定（顔ID 3023）	ROSTRO	3023	大女優	Gran actriz	CANDIDATO	1805; etiqueta de incorporación próxima
-PSP	1805	talk18_jp.dat	455	0x1B419	16389	10	話者未確定（顔ID 3020）	ROSTRO	3020	ローザ	Rosa	CANDIDATO	1704/200310x; habla felina, posible Akuranger rosa
-PSP	1805	talk18_jp.dat	455	0x1B419	16394	11	話者未確定（顔ID 3023）	ROSTRO	3023	大女優	Gran actriz	CANDIDATO	1805; etiqueta de incorporación próxima
+PSP	1805	talk18_jp.dat	455	0x1B419	16381	9	話者未確定（顔ID 3023）	ROSTRO	3023	大女優	Gran actriz	IDENTIDAD_CORROBORADA	1805, JP 16403–16411: se denomina 大女優 y aviso de incorporación
+PSP	1805	talk18_jp.dat	455	0x1B419	16389	10	話者未確定（顔ID 3020）	ROSTRO	3020	アクピンク	Akuranger rosa	IDENTIDAD_CORROBORADA	1704, JP 15654–15676: se atribuye puesto アクピンク; aviso de incorporación; Rosa como nombre de tabla candidato
+PSP	1805	talk18_jp.dat	455	0x1B419	16394	11	話者未確定（顔ID 3023）	ROSTRO	3023	大女優	Gran actriz	IDENTIDAD_CORROBORADA	1805, JP 16403–16411: se denomina 大女優 y aviso de incorporación
 PSP	1805	talk18_jp.dat	455	0x1B419	16399	12	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-PSP	1805	talk18_jp.dat	455	0x1B419	16404	13	話者未確定（顔ID 3023）	ROSTRO	3023	大女優	Gran actriz	CANDIDATO	1805; etiqueta de incorporación próxima
+PSP	1805	talk18_jp.dat	455	0x1B419	16404	13	話者未確定（顔ID 3023）	ROSTRO	3023	大女優	Gran actriz	IDENTIDAD_CORROBORADA	1805, JP 16403–16411: se denomina 大女優 y aviso de incorporación
 PSP	1805	talk18_jp.dat	455	0x1B419	16409	14	話者未確定	SIN_ID		表示文	Mensaje de sistema	NO_INTERLOCUTOR	Fórmula de incorporación, recompensa, transición o aviso; sin atribuir a personaje
 PSP	1805	talk18_jp.dat	455	0x1B419	16413	15	話者未確定（顔ID 2092）	ROSTRO	2092	グロサワ監督	Director Gurosawa	IDENTIDAD_CORROBORADA	1802, líneas JP 16223–16239: el Prinny lo llama グロサワ監督; responde como director
 PSP	1805	talk18_jp.dat	455	0x1B419	16417	16	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-PSP	1805	talk18_jp.dat	455	0x1B419	16423	17	話者未確定（顔ID 3020）	ROSTRO	3020	ローザ	Rosa	CANDIDATO	1704/200310x; habla felina, posible Akuranger rosa
-PSP	1805	talk18_jp.dat	455	0x1B419	16427	18	話者未確定（顔ID 3023）	ROSTRO	3023	大女優	Gran actriz	CANDIDATO	1805; etiqueta de incorporación próxima
+PSP	1805	talk18_jp.dat	455	0x1B419	16423	17	話者未確定（顔ID 3020）	ROSTRO	3020	アクピンク	Akuranger rosa	IDENTIDAD_CORROBORADA	1704, JP 15654–15676: se atribuye puesto アクピンク; aviso de incorporación; Rosa como nombre de tabla candidato
+PSP	1805	talk18_jp.dat	455	0x1B419	16427	18	話者未確定（顔ID 3023）	ROSTRO	3023	大女優	Gran actriz	IDENTIDAD_CORROBORADA	1805, JP 16403–16411: se denomina 大女優 y aviso de incorporación
 PSP	1806	talk18_jp.dat	457	0x1BBC9	16433	1	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-PSP	1806	talk18_jp.dat	457	0x1BBC9	16437	2	話者未確定（顔ID 3023）	ROSTRO	3023	大女優	Gran actriz	CANDIDATO	1805; etiqueta de incorporación próxima
-PSP	1806	talk18_jp.dat	457	0x1BBC9	16441	3	話者未確定（顔ID 3020）	ROSTRO	3020	ローザ	Rosa	CANDIDATO	1704/200310x; habla felina, posible Akuranger rosa
-PSP	1806	talk18_jp.dat	457	0x1BBC9	16446	4	話者未確定（顔ID 3023）	ROSTRO	3023	大女優	Gran actriz	CANDIDATO	1805; etiqueta de incorporación próxima
+PSP	1806	talk18_jp.dat	457	0x1BBC9	16437	2	話者未確定（顔ID 3023）	ROSTRO	3023	大女優	Gran actriz	IDENTIDAD_CORROBORADA	1805, JP 16403–16411: se denomina 大女優 y aviso de incorporación
+PSP	1806	talk18_jp.dat	457	0x1BBC9	16441	3	話者未確定（顔ID 3020）	ROSTRO	3020	アクピンク	Akuranger rosa	IDENTIDAD_CORROBORADA	1704, JP 15654–15676: se atribuye puesto アクピンク; aviso de incorporación; Rosa como nombre de tabla candidato
+PSP	1806	talk18_jp.dat	457	0x1BBC9	16446	4	話者未確定（顔ID 3023）	ROSTRO	3023	大女優	Gran actriz	IDENTIDAD_CORROBORADA	1805, JP 16403–16411: se denomina 大女優 y aviso de incorporación
 PSP	1806	talk18_jp.dat	457	0x1BBC9	16450	5	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	1806	talk18_jp.dat	457	0x1BBC9	16454	6	話者未確定	SIN_ID		アサギ	Asagi	IDENTIDAD_CORROBORADA	JP 16454–16466: aparición y autodenominación inmediata
 PSP	1806	talk18_jp.dat	457	0x1BBC9	16459	7	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	1806	talk18_jp.dat	457	0x1BBC9	16464	8	話者未確定（顔ID 840）	ROSTRO	840	アサギ	Asagi	IDENTIDAD_CORROBORADA	1806: autodenominación
 PSP	1806	talk18_jp.dat	457	0x1BBC9	16469	9	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	1806	talk18_jp.dat	457	0x1BBC9	16474	10	話者未確定（顔ID 840）	ROSTRO	840	アサギ	Asagi	IDENTIDAD_CORROBORADA	1806: autodenominación
-PSP	1806	talk18_jp.dat	457	0x1BBC9	16479	11	話者未確定（顔ID 3023）	ROSTRO	3023	大女優	Gran actriz	CANDIDATO	1805; etiqueta de incorporación próxima
-PSP	1806	talk18_jp.dat	457	0x1BBC9	16483	12	話者未確定（顔ID 3020）	ROSTRO	3020	ローザ	Rosa	CANDIDATO	1704/200310x; habla felina, posible Akuranger rosa
+PSP	1806	talk18_jp.dat	457	0x1BBC9	16479	11	話者未確定（顔ID 3023）	ROSTRO	3023	大女優	Gran actriz	IDENTIDAD_CORROBORADA	1805, JP 16403–16411: se denomina 大女優 y aviso de incorporación
+PSP	1806	talk18_jp.dat	457	0x1BBC9	16483	12	話者未確定（顔ID 3020）	ROSTRO	3020	アクピンク	Akuranger rosa	IDENTIDAD_CORROBORADA	1704, JP 15654–15676: se atribuye puesto アクピンク; aviso de incorporación; Rosa como nombre de tabla candidato
 PSP	1806	talk18_jp.dat	457	0x1BBC9	16487	13	話者未確定（顔ID 2092）	ROSTRO	2092	グロサワ監督	Director Gurosawa	IDENTIDAD_CORROBORADA	1802, líneas JP 16223–16239: el Prinny lo llama グロサワ監督; responde como director
 PSP	1806	talk18_jp.dat	457	0x1BBC9	16492	14	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	1806	talk18_jp.dat	457	0x1BBC9	16496	15	話者未確定（顔ID 840）	ROSTRO	840	アサギ	Asagi	IDENTIDAD_CORROBORADA	1806: autodenominación
 PSP	1806	talk18_jp.dat	457	0x1BBC9	16501	16	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-PSP	1806	talk18_jp.dat	457	0x1BBC9	16506	17	話者未確定（顔ID 3023）	ROSTRO	3023	大女優	Gran actriz	CANDIDATO	1805; etiqueta de incorporación próxima
+PSP	1806	talk18_jp.dat	457	0x1BBC9	16506	17	話者未確定（顔ID 3023）	ROSTRO	3023	大女優	Gran actriz	IDENTIDAD_CORROBORADA	1805, JP 16403–16411: se denomina 大女優 y aviso de incorporación
 PSP	1806	talk18_jp.dat	457	0x1BBC9	16511	18	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	1807	talk18_jp.dat	459	0x1C248	16518	1	話者未確定（顔ID 2092）	ROSTRO	2092	グロサワ監督	Director Gurosawa	IDENTIDAD_CORROBORADA	1802, líneas JP 16223–16239: el Prinny lo llama グロサワ監督; responde como director
 PSP	1807	talk18_jp.dat	459	0x1C248	16522	2	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
@@ -3293,8 +3293,8 @@ PSP	1807	talk18_jp.dat	459	0x1C248	16527	3	話者未確定（顔ID 2092）	ROSTR
 PSP	1807	talk18_jp.dat	459	0x1C248	16531	4	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	1807	talk18_jp.dat	459	0x1C248	16536	5	話者未確定（顔ID 2092）	ROSTRO	2092	グロサワ監督	Director Gurosawa	IDENTIDAD_CORROBORADA	1802, líneas JP 16223–16239: el Prinny lo llama グロサワ監督; responde como director
 PSP	1807	talk18_jp.dat	459	0x1C248	16540	6	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-PSP	1807	talk18_jp.dat	459	0x1C248	16547	7	話者未確定（顔ID 3023）	ROSTRO	3023	大女優	Gran actriz	CANDIDATO	1805; etiqueta de incorporación próxima
-PSP	1807	talk18_jp.dat	459	0x1C248	16551	8	話者未確定（顔ID 3020）	ROSTRO	3020	ローザ	Rosa	CANDIDATO	1704/200310x; habla felina, posible Akuranger rosa
+PSP	1807	talk18_jp.dat	459	0x1C248	16547	7	話者未確定（顔ID 3023）	ROSTRO	3023	大女優	Gran actriz	IDENTIDAD_CORROBORADA	1805, JP 16403–16411: se denomina 大女優 y aviso de incorporación
+PSP	1807	talk18_jp.dat	459	0x1C248	16551	8	話者未確定（顔ID 3020）	ROSTRO	3020	アクピンク	Akuranger rosa	IDENTIDAD_CORROBORADA	1704, JP 15654–15676: se atribuye puesto アクピンク; aviso de incorporación; Rosa como nombre de tabla candidato
 PSP	1808	talk18_jp.dat	461	0x1C596	16557	1	ウサギさん			ウサギさん	ウサギさん	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	1808	talk18_jp.dat	461	0x1C596	16570	2	話者未確定（顔ID 840）	ROSTRO	840	アサギ	Asagi	IDENTIDAD_CORROBORADA	1806: autodenominación
 PSP	1808	talk18_jp.dat	461	0x1C596	16574	3	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
@@ -3311,42 +3311,42 @@ PSP	1901	talk19_jp.dat	447	0x1A455	16641	5	アクターレの弟			アクター�
 PSP	1901	talk19_jp.dat	447	0x1A455	16646	6	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	1901	talk19_jp.dat	447	0x1A455	16654	7	アクターレの弟			アクターレの弟	アクターレの弟	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	1901	talk19_jp.dat	447	0x1A455	16662	8	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-PSP	1901	talk19_jp.dat	447	0x1A455	16670	9	話者未確定（顔ID 3023）	ROSTRO	3023	大女優	Gran actriz	CANDIDATO	1805; etiqueta de incorporación próxima
-PSP	1901	talk19_jp.dat	447	0x1A455	16675	10	話者未確定（顔ID 3020）	ROSTRO	3020	ローザ	Rosa	CANDIDATO	1704/200310x; habla felina, posible Akuranger rosa
-PSP	1901	talk19_jp.dat	447	0x1A455	16679	11	話者未確定（顔ID 3023）	ROSTRO	3023	大女優	Gran actriz	CANDIDATO	1805; etiqueta de incorporación próxima
+PSP	1901	talk19_jp.dat	447	0x1A455	16670	9	話者未確定（顔ID 3023）	ROSTRO	3023	大女優	Gran actriz	IDENTIDAD_CORROBORADA	1805, JP 16403–16411: se denomina 大女優 y aviso de incorporación
+PSP	1901	talk19_jp.dat	447	0x1A455	16675	10	話者未確定（顔ID 3020）	ROSTRO	3020	アクピンク	Akuranger rosa	IDENTIDAD_CORROBORADA	1704, JP 15654–15676: se atribuye puesto アクピンク; aviso de incorporación; Rosa como nombre de tabla candidato
+PSP	1901	talk19_jp.dat	447	0x1A455	16679	11	話者未確定（顔ID 3023）	ROSTRO	3023	大女優	Gran actriz	IDENTIDAD_CORROBORADA	1805, JP 16403–16411: se denomina 大女優 y aviso de incorporación
 PSP	1901	talk19_jp.dat	447	0x1A455	16684	12	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-PSP	1901	talk19_jp.dat	447	0x1A455	16691	13	話者未確定（顔ID 3023）	ROSTRO	3023	大女優	Gran actriz	CANDIDATO	1805; etiqueta de incorporación próxima
+PSP	1901	talk19_jp.dat	447	0x1A455	16691	13	話者未確定（顔ID 3023）	ROSTRO	3023	大女優	Gran actriz	IDENTIDAD_CORROBORADA	1805, JP 16403–16411: se denomina 大女優 y aviso de incorporación
 PSP	1902	talk19_jp.dat	449	0x1AAC7	16698	1	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	1902	talk19_jp.dat	449	0x1AAC7	16703	2	話者未確定（顔ID 3036）	ROSTRO	3036	ディナーショー司会	Presentador de la cena espectáculo	FUNCION_EXPLICITA	1902: bienvenida; función o categoría, no nombre individual
 PSP	1902	talk19_jp.dat	449	0x1AAC7	16713	3	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-PSP	1902	talk19_jp.dat	449	0x1AAC7	16717	4	話者未確定（顔ID 3024）	ROSTRO	3024	主役Ｂ	Protagonista B	CANDIDATO	1902; etiqueta incorporación 1905
+PSP	1902	talk19_jp.dat	449	0x1AAC7	16717	4	話者未確定（顔ID 3024）	ROSTRO	3024	主役Ｂ	Protagonista B	IDENTIDAD_CORROBORADA	1905, JP 16854–16865: aviso de incorporación identifica 主役Ｂ
 PSP	1902	talk19_jp.dat	449	0x1AAC7	16721	5	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-PSP	1902	talk19_jp.dat	449	0x1AAC7	16726	6	話者未確定（顔ID 3024）	ROSTRO	3024	主役Ｂ	Protagonista B	CANDIDATO	1902; etiqueta incorporación 1905
+PSP	1902	talk19_jp.dat	449	0x1AAC7	16726	6	話者未確定（顔ID 3024）	ROSTRO	3024	主役Ｂ	Protagonista B	IDENTIDAD_CORROBORADA	1905, JP 16854–16865: aviso de incorporación identifica 主役Ｂ
 PSP	1902	talk19_jp.dat	449	0x1AAC7	16731	7	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-PSP	1902	talk19_jp.dat	449	0x1AAC7	16737	8	話者未確定（顔ID 3024）	ROSTRO	3024	主役Ｂ	Protagonista B	CANDIDATO	1902; etiqueta incorporación 1905
-PSP	1902	talk19_jp.dat	449	0x1AAC7	16742	9	話者未確定（顔ID 3020）	ROSTRO	3020	ローザ	Rosa	CANDIDATO	1704/200310x; habla felina, posible Akuranger rosa
-PSP	1902	talk19_jp.dat	449	0x1AAC7	16747	10	話者未確定（顔ID 3023）	ROSTRO	3023	大女優	Gran actriz	CANDIDATO	1805; etiqueta de incorporación próxima
+PSP	1902	talk19_jp.dat	449	0x1AAC7	16737	8	話者未確定（顔ID 3024）	ROSTRO	3024	主役Ｂ	Protagonista B	IDENTIDAD_CORROBORADA	1905, JP 16854–16865: aviso de incorporación identifica 主役Ｂ
+PSP	1902	talk19_jp.dat	449	0x1AAC7	16742	9	話者未確定（顔ID 3020）	ROSTRO	3020	アクピンク	Akuranger rosa	IDENTIDAD_CORROBORADA	1704, JP 15654–15676: se atribuye puesto アクピンク; aviso de incorporación; Rosa como nombre de tabla candidato
+PSP	1902	talk19_jp.dat	449	0x1AAC7	16747	10	話者未確定（顔ID 3023）	ROSTRO	3023	大女優	Gran actriz	IDENTIDAD_CORROBORADA	1805, JP 16403–16411: se denomina 大女優 y aviso de incorporación
 PSP	1902	talk19_jp.dat	449	0x1AAC7	16752	11	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-PSP	1902	talk19_jp.dat	449	0x1AAC7	16756	12	話者未確定（顔ID 3024）	ROSTRO	3024	主役Ｂ	Protagonista B	CANDIDATO	1902; etiqueta incorporación 1905
+PSP	1902	talk19_jp.dat	449	0x1AAC7	16756	12	話者未確定（顔ID 3024）	ROSTRO	3024	主役Ｂ	Protagonista B	IDENTIDAD_CORROBORADA	1905, JP 16854–16865: aviso de incorporación identifica 主役Ｂ
 PSP	1902	talk19_jp.dat	449	0x1AAC7	16760	13	話者未確定（顔ID 3036）	ROSTRO	3036	ディナーショー司会	Presentador de la cena espectáculo	FUNCION_EXPLICITA	1902: bienvenida; función o categoría, no nombre individual
-PSP	1902	talk19_jp.dat	449	0x1AAC7	16765	14	話者未確定（顔ID 3024）	ROSTRO	3024	主役Ｂ	Protagonista B	CANDIDATO	1902; etiqueta incorporación 1905
+PSP	1902	talk19_jp.dat	449	0x1AAC7	16765	14	話者未確定（顔ID 3024）	ROSTRO	3024	主役Ｂ	Protagonista B	IDENTIDAD_CORROBORADA	1905, JP 16854–16865: aviso de incorporación identifica 主役Ｂ
 PSP	1902	talk19_jp.dat	449	0x1AAC7	16769	15	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	1902	talk19_jp.dat	449	0x1AAC7	16774	16	話者未確定（顔ID 3036）	ROSTRO	3036	ディナーショー司会	Presentador de la cena espectáculo	FUNCION_EXPLICITA	1902: bienvenida; función o categoría, no nombre individual
-PSP	1903	talk19_jp.dat	451	0x1B23F	16781	1	話者未確定（顔ID 3024）	ROSTRO	3024	主役Ｂ	Protagonista B	CANDIDATO	1902; etiqueta incorporación 1905
+PSP	1903	talk19_jp.dat	451	0x1B23F	16781	1	話者未確定（顔ID 3024）	ROSTRO	3024	主役Ｂ	Protagonista B	IDENTIDAD_CORROBORADA	1905, JP 16854–16865: aviso de incorporación identifica 主役Ｂ
 PSP	1903	talk19_jp.dat	451	0x1B23F	16785	2	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	1903	talk19_jp.dat	451	0x1B23F	16789	3	話者未確定（顔ID 3036）	ROSTRO	3036	ディナーショー司会	Presentador de la cena espectáculo	FUNCION_EXPLICITA	1902: bienvenida; función o categoría, no nombre individual
 PSP	1903	talk19_jp.dat	451	0x1B23F	16794	4	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-PSP	1903	talk19_jp.dat	451	0x1B23F	16802	5	話者未確定（顔ID 3020）	ROSTRO	3020	ローザ	Rosa	CANDIDATO	1704/200310x; habla felina, posible Akuranger rosa
+PSP	1903	talk19_jp.dat	451	0x1B23F	16802	5	話者未確定（顔ID 3020）	ROSTRO	3020	アクピンク	Akuranger rosa	IDENTIDAD_CORROBORADA	1704, JP 15654–15676: se atribuye puesto アクピンク; aviso de incorporación; Rosa como nombre de tabla candidato
 PSP	1904	talk19_jp.dat	453	0x1B530	16808	1	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	1904	talk19_jp.dat	453	0x1B530	16816	2	話者未確定（顔ID 3036）	ROSTRO	3036	ディナーショー司会	Presentador de la cena espectáculo	FUNCION_EXPLICITA	1902: bienvenida; función o categoría, no nombre individual
-PSP	1904	talk19_jp.dat	453	0x1B530	16821	3	話者未確定（顔ID 3024）	ROSTRO	3024	主役Ｂ	Protagonista B	CANDIDATO	1902; etiqueta incorporación 1905
+PSP	1904	talk19_jp.dat	453	0x1B530	16821	3	話者未確定（顔ID 3024）	ROSTRO	3024	主役Ｂ	Protagonista B	IDENTIDAD_CORROBORADA	1905, JP 16854–16865: aviso de incorporación identifica 主役Ｂ
 PSP	1904	talk19_jp.dat	453	0x1B530	16825	4	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	1905	talk19_jp.dat	455	0x1B7C6	16832	1	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-PSP	1905	talk19_jp.dat	455	0x1B7C6	16837	2	話者未確定（顔ID 3024）	ROSTRO	3024	主役Ｂ	Protagonista B	CANDIDATO	1902; etiqueta incorporación 1905
+PSP	1905	talk19_jp.dat	455	0x1B7C6	16837	2	話者未確定（顔ID 3024）	ROSTRO	3024	主役Ｂ	Protagonista B	IDENTIDAD_CORROBORADA	1905, JP 16854–16865: aviso de incorporación identifica 主役Ｂ
 PSP	1905	talk19_jp.dat	455	0x1B7C6	16842	3	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-PSP	1905	talk19_jp.dat	455	0x1B7C6	16847	4	話者未確定（顔ID 3024）	ROSTRO	3024	主役Ｂ	Protagonista B	CANDIDATO	1902; etiqueta incorporación 1905
-PSP	1905	talk19_jp.dat	455	0x1B7C6	16852	5	話者未確定（顔ID 3020）	ROSTRO	3020	ローザ	Rosa	CANDIDATO	1704/200310x; habla felina, posible Akuranger rosa
-PSP	1905	talk19_jp.dat	455	0x1B7C6	16856	6	話者未確定（顔ID 3024）	ROSTRO	3024	主役Ｂ	Protagonista B	CANDIDATO	1902; etiqueta incorporación 1905
+PSP	1905	talk19_jp.dat	455	0x1B7C6	16847	4	話者未確定（顔ID 3024）	ROSTRO	3024	主役Ｂ	Protagonista B	IDENTIDAD_CORROBORADA	1905, JP 16854–16865: aviso de incorporación identifica 主役Ｂ
+PSP	1905	talk19_jp.dat	455	0x1B7C6	16852	5	話者未確定（顔ID 3020）	ROSTRO	3020	アクピンク	Akuranger rosa	IDENTIDAD_CORROBORADA	1704, JP 15654–15676: se atribuye puesto アクピンク; aviso de incorporación; Rosa como nombre de tabla candidato
+PSP	1905	talk19_jp.dat	455	0x1B7C6	16856	6	話者未確定（顔ID 3024）	ROSTRO	3024	主役Ｂ	Protagonista B	IDENTIDAD_CORROBORADA	1905, JP 16854–16865: aviso de incorporación identifica 主役Ｂ
 PSP	1905	talk19_jp.dat	455	0x1B7C6	16862	7	話者未確定	SIN_ID		表示文	Mensaje de sistema	NO_INTERLOCUTOR	Fórmula de incorporación, recompensa, transición o aviso; sin atribuir a personaje
 PSP	1905	talk19_jp.dat	455	0x1B7C6	16866	8	話者未確定（顔ID 3036）	ROSTRO	3036	ディナーショー司会	Presentador de la cena espectáculo	FUNCION_EXPLICITA	1902: bienvenida; función o categoría, no nombre individual
 PSP	1905	talk19_jp.dat	455	0x1B7C6	16871	9	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
@@ -3354,21 +3354,21 @@ PSP	1905	talk19_jp.dat	455	0x1B7C6	16879	10	話者未確定（顔ID 3036）	ROST
 PSP	1906	talk19_jp.dat	457	0x1BC9C	16886	1	話者未確定（顔ID 3036）	ROSTRO	3036	ディナーショー司会	Presentador de la cena espectáculo	FUNCION_EXPLICITA	1902: bienvenida; función o categoría, no nombre individual
 PSP	1906	talk19_jp.dat	457	0x1BC9C	16894	2	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	1906	talk19_jp.dat	457	0x1BC9C	16901	3	話者未確定（顔ID 3036）	ROSTRO	3036	ディナーショー司会	Presentador de la cena espectáculo	FUNCION_EXPLICITA	1902: bienvenida; función o categoría, no nombre individual
-PSP	1906	talk19_jp.dat	457	0x1BC9C	16906	4	話者未確定（顔ID 3020）	ROSTRO	3020	ローザ	Rosa	CANDIDATO	1704/200310x; habla felina, posible Akuranger rosa
+PSP	1906	talk19_jp.dat	457	0x1BC9C	16906	4	話者未確定（顔ID 3020）	ROSTRO	3020	アクピンク	Akuranger rosa	IDENTIDAD_CORROBORADA	1704, JP 15654–15676: se atribuye puesto アクピンク; aviso de incorporación; Rosa como nombre de tabla candidato
 PSP	1906	talk19_jp.dat	457	0x1BC9C	16911	5	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-PSP	1906	talk19_jp.dat	457	0x1BC9C	16915	6	話者未確定（顔ID 3023）	ROSTRO	3023	大女優	Gran actriz	CANDIDATO	1805; etiqueta de incorporación próxima
-PSP	1906	talk19_jp.dat	457	0x1BC9C	16920	7	話者未確定（顔ID 3020）	ROSTRO	3020	ローザ	Rosa	CANDIDATO	1704/200310x; habla felina, posible Akuranger rosa
-PSP	1906	talk19_jp.dat	457	0x1BC9C	16925	8	話者未確定（顔ID 3024）	ROSTRO	3024	主役Ｂ	Protagonista B	CANDIDATO	1902; etiqueta incorporación 1905
+PSP	1906	talk19_jp.dat	457	0x1BC9C	16915	6	話者未確定（顔ID 3023）	ROSTRO	3023	大女優	Gran actriz	IDENTIDAD_CORROBORADA	1805, JP 16403–16411: se denomina 大女優 y aviso de incorporación
+PSP	1906	talk19_jp.dat	457	0x1BC9C	16920	7	話者未確定（顔ID 3020）	ROSTRO	3020	アクピンク	Akuranger rosa	IDENTIDAD_CORROBORADA	1704, JP 15654–15676: se atribuye puesto アクピンク; aviso de incorporación; Rosa como nombre de tabla candidato
+PSP	1906	talk19_jp.dat	457	0x1BC9C	16925	8	話者未確定（顔ID 3024）	ROSTRO	3024	主役Ｂ	Protagonista B	IDENTIDAD_CORROBORADA	1905, JP 16854–16865: aviso de incorporación identifica 主役Ｂ
 PSP	1906	talk19_jp.dat	457	0x1BC9C	16929	9	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-PSP	1906	talk19_jp.dat	457	0x1BC9C	16934	10	話者未確定（顔ID 3020）	ROSTRO	3020	ローザ	Rosa	CANDIDATO	1704/200310x; habla felina, posible Akuranger rosa
+PSP	1906	talk19_jp.dat	457	0x1BC9C	16934	10	話者未確定（顔ID 3020）	ROSTRO	3020	アクピンク	Akuranger rosa	IDENTIDAD_CORROBORADA	1704, JP 15654–15676: se atribuye puesto アクピンク; aviso de incorporación; Rosa como nombre de tabla candidato
 PSP	1906	talk19_jp.dat	457	0x1BC9C	16938	11	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	1906	talk19_jp.dat	457	0x1BC9C	16942	12	話者未確定（顔ID 3036）	ROSTRO	3036	ディナーショー司会	Presentador de la cena espectáculo	FUNCION_EXPLICITA	1902: bienvenida; función o categoría, no nombre individual
 PSP	1907	talk19_jp.dat	459	0x1C188	16949	1	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-PSP	1907	talk19_jp.dat	459	0x1C188	16960	2	話者未確定（顔ID 3024）	ROSTRO	3024	主役Ｂ	Protagonista B	CANDIDATO	1902; etiqueta incorporación 1905
+PSP	1907	talk19_jp.dat	459	0x1C188	16960	2	話者未確定（顔ID 3024）	ROSTRO	3024	主役Ｂ	Protagonista B	IDENTIDAD_CORROBORADA	1905, JP 16854–16865: aviso de incorporación identifica 主役Ｂ
 PSP	1907	talk19_jp.dat	459	0x1C188	16968	3	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-PSP	1907	talk19_jp.dat	459	0x1C188	16977	4	話者未確定（顔ID 3023）	ROSTRO	3023	大女優	Gran actriz	CANDIDATO	1805; etiqueta de incorporación próxima
-PSP	1907	talk19_jp.dat	459	0x1C188	16981	5	話者未確定（顔ID 3020）	ROSTRO	3020	ローザ	Rosa	CANDIDATO	1704/200310x; habla felina, posible Akuranger rosa
-PSP	1907	talk19_jp.dat	459	0x1C188	16986	6	話者未確定（顔ID 3024）	ROSTRO	3024	主役Ｂ	Protagonista B	CANDIDATO	1902; etiqueta incorporación 1905
+PSP	1907	talk19_jp.dat	459	0x1C188	16977	4	話者未確定（顔ID 3023）	ROSTRO	3023	大女優	Gran actriz	IDENTIDAD_CORROBORADA	1805, JP 16403–16411: se denomina 大女優 y aviso de incorporación
+PSP	1907	talk19_jp.dat	459	0x1C188	16981	5	話者未確定（顔ID 3020）	ROSTRO	3020	アクピンク	Akuranger rosa	IDENTIDAD_CORROBORADA	1704, JP 15654–15676: se atribuye puesto アクピンク; aviso de incorporación; Rosa como nombre de tabla candidato
+PSP	1907	talk19_jp.dat	459	0x1C188	16986	6	話者未確定（顔ID 3024）	ROSTRO	3024	主役Ｂ	Protagonista B	IDENTIDAD_CORROBORADA	1905, JP 16854–16865: aviso de incorporación identifica 主役Ｂ
 PSP	1908	talk19_jp.dat	461	0x1C5C2	16993	1	ウサギさん			ウサギさん	ウサギさん	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	1908	talk19_jp.dat	461	0x1C5C2	17007	2	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	1908	talk19_jp.dat	461	0x1C5C2	17014	3	ディレクター			ディレクター	ディレクター	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
@@ -3390,23 +3390,23 @@ PSP	2001	talk20_jp.dat	447	0x1A475	17105	10	アクターレの母			アクター
 PSP	2001	talk20_jp.dat	447	0x1A475	17109	11	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	2001	talk20_jp.dat	447	0x1A475	17114	12	アクターレの母			アクターレの母	アクターレの母	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	2001	talk20_jp.dat	447	0x1A475	17119	13	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-PSP	2001	talk20_jp.dat	447	0x1A475	17123	14	話者未確定（顔ID 3023）	ROSTRO	3023	大女優	Gran actriz	CANDIDATO	1805; etiqueta de incorporación próxima
-PSP	2001	talk20_jp.dat	447	0x1A475	17128	15	話者未確定（顔ID 3020）	ROSTRO	3020	ローザ	Rosa	CANDIDATO	1704/200310x; habla felina, posible Akuranger rosa
-PSP	2001	talk20_jp.dat	447	0x1A475	17132	16	話者未確定（顔ID 3023）	ROSTRO	3023	大女優	Gran actriz	CANDIDATO	1805; etiqueta de incorporación próxima
-PSP	2001	talk20_jp.dat	447	0x1A475	17137	17	話者未確定（顔ID 3024）	ROSTRO	3024	主役Ｂ	Protagonista B	CANDIDATO	1902; etiqueta incorporación 1905
-PSP	2001	talk20_jp.dat	447	0x1A475	17144	18	話者未確定（顔ID 3020）	ROSTRO	3020	ローザ	Rosa	CANDIDATO	1704/200310x; habla felina, posible Akuranger rosa
+PSP	2001	talk20_jp.dat	447	0x1A475	17123	14	話者未確定（顔ID 3023）	ROSTRO	3023	大女優	Gran actriz	IDENTIDAD_CORROBORADA	1805, JP 16403–16411: se denomina 大女優 y aviso de incorporación
+PSP	2001	talk20_jp.dat	447	0x1A475	17128	15	話者未確定（顔ID 3020）	ROSTRO	3020	アクピンク	Akuranger rosa	IDENTIDAD_CORROBORADA	1704, JP 15654–15676: se atribuye puesto アクピンク; aviso de incorporación; Rosa como nombre de tabla candidato
+PSP	2001	talk20_jp.dat	447	0x1A475	17132	16	話者未確定（顔ID 3023）	ROSTRO	3023	大女優	Gran actriz	IDENTIDAD_CORROBORADA	1805, JP 16403–16411: se denomina 大女優 y aviso de incorporación
+PSP	2001	talk20_jp.dat	447	0x1A475	17137	17	話者未確定（顔ID 3024）	ROSTRO	3024	主役Ｂ	Protagonista B	IDENTIDAD_CORROBORADA	1905, JP 16854–16865: aviso de incorporación identifica 主役Ｂ
+PSP	2001	talk20_jp.dat	447	0x1A475	17144	18	話者未確定（顔ID 3020）	ROSTRO	3020	アクピンク	Akuranger rosa	IDENTIDAD_CORROBORADA	1704, JP 15654–15676: se atribuye puesto アクピンク; aviso de incorporación; Rosa como nombre de tabla candidato
 PSP	2001	talk20_jp.dat	447	0x1A475	17149	19	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-PSP	2001	talk20_jp.dat	447	0x1A475	17154	20	話者未確定（顔ID 3023）	ROSTRO	3023	大女優	Gran actriz	CANDIDATO	1805; etiqueta de incorporación próxima
+PSP	2001	talk20_jp.dat	447	0x1A475	17154	20	話者未確定（顔ID 3023）	ROSTRO	3023	大女優	Gran actriz	IDENTIDAD_CORROBORADA	1805, JP 16403–16411: se denomina 大女優 y aviso de incorporación
 PSP	2001	talk20_jp.dat	447	0x1A475	17159	21	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	2002	talk20_jp.dat	449	0x1AD40	17166	1	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-PSP	2002	talk20_jp.dat	449	0x1AD40	17170	2	話者未確定（顔ID 3023）	ROSTRO	3023	大女優	Gran actriz	CANDIDATO	1805; etiqueta de incorporación próxima
-PSP	2002	talk20_jp.dat	449	0x1AD40	17175	3	話者未確定（顔ID 3020）	ROSTRO	3020	ローザ	Rosa	CANDIDATO	1704/200310x; habla felina, posible Akuranger rosa
+PSP	2002	talk20_jp.dat	449	0x1AD40	17170	2	話者未確定（顔ID 3023）	ROSTRO	3023	大女優	Gran actriz	IDENTIDAD_CORROBORADA	1805, JP 16403–16411: se denomina 大女優 y aviso de incorporación
+PSP	2002	talk20_jp.dat	449	0x1AD40	17175	3	話者未確定（顔ID 3020）	ROSTRO	3020	アクピンク	Akuranger rosa	IDENTIDAD_CORROBORADA	1704, JP 15654–15676: se atribuye puesto アクピンク; aviso de incorporación; Rosa como nombre de tabla candidato
 PSP	2002	talk20_jp.dat	449	0x1AD40	17179	4	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-PSP	2002	talk20_jp.dat	449	0x1AD40	17186	5	話者未確定（顔ID 3023）	ROSTRO	3023	大女優	Gran actriz	CANDIDATO	1805; etiqueta de incorporación próxima
-PSP	2002	talk20_jp.dat	449	0x1AD40	17191	6	話者未確定（顔ID 3020）	ROSTRO	3020	ローザ	Rosa	CANDIDATO	1704/200310x; habla felina, posible Akuranger rosa
-PSP	2002	talk20_jp.dat	449	0x1AD40	17195	7	話者未確定（顔ID 3024）	ROSTRO	3024	主役Ｂ	Protagonista B	CANDIDATO	1902; etiqueta incorporación 1905
+PSP	2002	talk20_jp.dat	449	0x1AD40	17186	5	話者未確定（顔ID 3023）	ROSTRO	3023	大女優	Gran actriz	IDENTIDAD_CORROBORADA	1805, JP 16403–16411: se denomina 大女優 y aviso de incorporación
+PSP	2002	talk20_jp.dat	449	0x1AD40	17191	6	話者未確定（顔ID 3020）	ROSTRO	3020	アクピンク	Akuranger rosa	IDENTIDAD_CORROBORADA	1704, JP 15654–15676: se atribuye puesto アクピンク; aviso de incorporación; Rosa como nombre de tabla candidato
+PSP	2002	talk20_jp.dat	449	0x1AD40	17195	7	話者未確定（顔ID 3024）	ROSTRO	3024	主役Ｂ	Protagonista B	IDENTIDAD_CORROBORADA	1905, JP 16854–16865: aviso de incorporación identifica 主役Ｂ
 PSP	2002	talk20_jp.dat	449	0x1AD40	17200	8	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-PSP	2002	talk20_jp.dat	449	0x1AD40	17208	9	話者未確定（顔ID 3024）	ROSTRO	3024	主役Ｂ	Protagonista B	CANDIDATO	1902; etiqueta incorporación 1905
+PSP	2002	talk20_jp.dat	449	0x1AD40	17208	9	話者未確定（顔ID 3024）	ROSTRO	3024	主役Ｂ	Protagonista B	IDENTIDAD_CORROBORADA	1905, JP 16854–16865: aviso de incorporación identifica 主役Ｂ
 PSP	2002	talk20_jp.dat	449	0x1AD40	17212	10	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	2003	talk20_jp.dat	451	0x1B1E9	17219	1	話者未確定（顔ID 3025）	ROSTRO	3025	ワルサスキー	Warusasukī	CANDIDATO	2003; dos niños mencionados por docente; asignación individual pendiente
 PSP	2003	talk20_jp.dat	451	0x1B1E9	17223	2	話者未確定（顔ID 3026）	ROSTRO	3026	ダダコ	Dadako	CANDIDATO	2003; dos niños mencionados por docente; asignación individual pendiente
@@ -3417,9 +3417,9 @@ PSP	2003	talk20_jp.dat	451	0x1B1E9	17242	6	アクターレ			アクターレ	ア
 PSP	2003	talk20_jp.dat	451	0x1B1E9	17247	7	話者未確定（顔ID 3035）	ROSTRO	3035	ハウスの先生	Responsable de la casa infantil	FUNCION_EXPLICITA	2003–2005; función o categoría, no nombre individual
 PSP	2003	talk20_jp.dat	451	0x1B1E9	17251	8	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	2003	talk20_jp.dat	451	0x1B1E9	17256	9	話者未確定（顔ID 3035）	ROSTRO	3035	ハウスの先生	Responsable de la casa infantil	FUNCION_EXPLICITA	2003–2005; función o categoría, no nombre individual
-PSP	2003	talk20_jp.dat	451	0x1B1E9	17261	10	話者未確定（顔ID 3020）	ROSTRO	3020	ローザ	Rosa	CANDIDATO	1704/200310x; habla felina, posible Akuranger rosa
-PSP	2003	talk20_jp.dat	451	0x1B1E9	17265	11	話者未確定（顔ID 3023）	ROSTRO	3023	大女優	Gran actriz	CANDIDATO	1805; etiqueta de incorporación próxima
-PSP	2003	talk20_jp.dat	451	0x1B1E9	17270	12	話者未確定（顔ID 3024）	ROSTRO	3024	主役Ｂ	Protagonista B	CANDIDATO	1902; etiqueta incorporación 1905
+PSP	2003	talk20_jp.dat	451	0x1B1E9	17261	10	話者未確定（顔ID 3020）	ROSTRO	3020	アクピンク	Akuranger rosa	IDENTIDAD_CORROBORADA	1704, JP 15654–15676: se atribuye puesto アクピンク; aviso de incorporación; Rosa como nombre de tabla candidato
+PSP	2003	talk20_jp.dat	451	0x1B1E9	17265	11	話者未確定（顔ID 3023）	ROSTRO	3023	大女優	Gran actriz	IDENTIDAD_CORROBORADA	1805, JP 16403–16411: se denomina 大女優 y aviso de incorporación
+PSP	2003	talk20_jp.dat	451	0x1B1E9	17270	12	話者未確定（顔ID 3024）	ROSTRO	3024	主役Ｂ	Protagonista B	IDENTIDAD_CORROBORADA	1905, JP 16854–16865: aviso de incorporación identifica 主役Ｂ
 PSP	2004	talk20_jp.dat	453	0x1B696	17277	1	話者未確定（顔ID 3026）	ROSTRO	3026	ダダコ	Dadako	CANDIDATO	2003; dos niños mencionados por docente; asignación individual pendiente
 PSP	2004	talk20_jp.dat	453	0x1B696	17282	2	話者未確定（顔ID 3025）	ROSTRO	3025	ワルサスキー	Warusasukī	CANDIDATO	2003; dos niños mencionados por docente; asignación individual pendiente
 PSP	2004	talk20_jp.dat	453	0x1B696	17287	3	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
@@ -3434,9 +3434,9 @@ PSP	2004	talk20_jp.dat	453	0x1B696	17330	11	アクターレの弟			アクター
 PSP	2004	talk20_jp.dat	453	0x1B696	17335	12	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	2004	talk20_jp.dat	453	0x1B696	17339	13	アクターレの弟			アクターレの弟	アクターレの弟	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	2004	talk20_jp.dat	453	0x1B696	17344	14	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-PSP	2004	talk20_jp.dat	453	0x1B696	17351	15	話者未確定（顔ID 3023）	ROSTRO	3023	大女優	Gran actriz	CANDIDATO	1805; etiqueta de incorporación próxima
+PSP	2004	talk20_jp.dat	453	0x1B696	17351	15	話者未確定（顔ID 3023）	ROSTRO	3023	大女優	Gran actriz	IDENTIDAD_CORROBORADA	1805, JP 16403–16411: se denomina 大女優 y aviso de incorporación
 PSP	2004	talk20_jp.dat	453	0x1B696	17356	16	話者未確定（顔ID 3027）	ROSTRO	3027	ハウスの襲撃者	Atacante de la casa infantil	FUNCION_EXPLICITA	2004–2006; voz でガス; función o categoría, no nombre individual
-PSP	2004	talk20_jp.dat	453	0x1B696	17361	17	話者未確定（顔ID 3020）	ROSTRO	3020	ローザ	Rosa	CANDIDATO	1704/200310x; habla felina, posible Akuranger rosa
+PSP	2004	talk20_jp.dat	453	0x1B696	17361	17	話者未確定（顔ID 3020）	ROSTRO	3020	アクピンク	Akuranger rosa	IDENTIDAD_CORROBORADA	1704, JP 15654–15676: se atribuye puesto アクピンク; aviso de incorporación; Rosa como nombre de tabla candidato
 PSP	2004	talk20_jp.dat	453	0x1B696	17365	18	話者未確定（顔ID 3035）	ROSTRO	3035	ハウスの先生	Responsable de la casa infantil	FUNCION_EXPLICITA	2003–2005; función o categoría, no nombre individual
 PSP	2004	talk20_jp.dat	453	0x1B696	17370	19	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	2004	talk20_jp.dat	453	0x1B696	17375	20	話者未確定（顔ID 3025）	ROSTRO	3025	ワルサスキー	Warusasukī	CANDIDATO	2003; dos niños mencionados por docente; asignación individual pendiente
@@ -3446,7 +3446,7 @@ PSP	2004	talk20_jp.dat	453	0x1B696	17393	23	話者未確定（顔ID 3027）	ROST
 PSP	2004	talk20_jp.dat	453	0x1B696	17397	24	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	2004	talk20_jp.dat	453	0x1B696	17401	25	話者未確定（顔ID 3027）	ROSTRO	3027	ハウスの襲撃者	Atacante de la casa infantil	FUNCION_EXPLICITA	2004–2006; voz でガス; función o categoría, no nombre individual
 PSP	2004	talk20_jp.dat	453	0x1B696	17406	26	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-PSP	2004	talk20_jp.dat	453	0x1B696	17411	27	話者未確定（顔ID 3024）	ROSTRO	3024	主役Ｂ	Protagonista B	CANDIDATO	1902; etiqueta incorporación 1905
+PSP	2004	talk20_jp.dat	453	0x1B696	17411	27	話者未確定（顔ID 3024）	ROSTRO	3024	主役Ｂ	Protagonista B	IDENTIDAD_CORROBORADA	1905, JP 16854–16865: aviso de incorporación identifica 主役Ｂ
 PSP	2005	talk20_jp.dat	455	0x1C04C	17417	1	話者未確定（顔ID 3035）	ROSTRO	3035	ハウスの先生	Responsable de la casa infantil	FUNCION_EXPLICITA	2003–2005; función o categoría, no nombre individual
 PSP	2005	talk20_jp.dat	455	0x1C04C	17421	2	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	2005	talk20_jp.dat	455	0x1C04C	17426	3	話者未確定（顔ID 3035）	ROSTRO	3035	ハウスの先生	Responsable de la casa infantil	FUNCION_EXPLICITA	2003–2005; función o categoría, no nombre individual
@@ -3458,25 +3458,25 @@ PSP	2005	talk20_jp.dat	455	0x1C04C	17450	8	話者未確定（顔ID 3035）	ROSTR
 PSP	2005	talk20_jp.dat	455	0x1C04C	17454	9	話者未確定（顔ID 3026）	ROSTRO	3026	ダダコ	Dadako	CANDIDATO	2003; dos niños mencionados por docente; asignación individual pendiente
 PSP	2005	talk20_jp.dat	455	0x1C04C	17458	10	話者未確定（顔ID 3035）	ROSTRO	3035	ハウスの先生	Responsable de la casa infantil	FUNCION_EXPLICITA	2003–2005; función o categoría, no nombre individual
 PSP	2005	talk20_jp.dat	455	0x1C04C	17463	11	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-PSP	2005	talk20_jp.dat	455	0x1C04C	17470	12	話者未確定（顔ID 3020）	ROSTRO	3020	ローザ	Rosa	CANDIDATO	1704/200310x; habla felina, posible Akuranger rosa
+PSP	2005	talk20_jp.dat	455	0x1C04C	17470	12	話者未確定（顔ID 3020）	ROSTRO	3020	アクピンク	Akuranger rosa	IDENTIDAD_CORROBORADA	1704, JP 15654–15676: se atribuye puesto アクピンク; aviso de incorporación; Rosa como nombre de tabla candidato
 PSP	2005	talk20_jp.dat	455	0x1C04C	17474	13	話者未確定（顔ID 3035）	ROSTRO	3035	ハウスの先生	Responsable de la casa infantil	FUNCION_EXPLICITA	2003–2005; función o categoría, no nombre individual
-PSP	2005	talk20_jp.dat	455	0x1C04C	17482	14	話者未確定（顔ID 3023）	ROSTRO	3023	大女優	Gran actriz	CANDIDATO	1805; etiqueta de incorporación próxima
+PSP	2005	talk20_jp.dat	455	0x1C04C	17482	14	話者未確定（顔ID 3023）	ROSTRO	3023	大女優	Gran actriz	IDENTIDAD_CORROBORADA	1805, JP 16403–16411: se denomina 大女優 y aviso de incorporación
 PSP	2005	talk20_jp.dat	455	0x1C04C	17486	15	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-PSP	2005	talk20_jp.dat	455	0x1C04C	17493	16	話者未確定（顔ID 3024）	ROSTRO	3024	主役Ｂ	Protagonista B	CANDIDATO	1902; etiqueta incorporación 1905
+PSP	2005	talk20_jp.dat	455	0x1C04C	17493	16	話者未確定（顔ID 3024）	ROSTRO	3024	主役Ｂ	Protagonista B	IDENTIDAD_CORROBORADA	1905, JP 16854–16865: aviso de incorporación identifica 主役Ｂ
 PSP	2005	talk20_jp.dat	455	0x1C04C	17497	17	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	2005	talk20_jp.dat	455	0x1C04C	17502	18	話者未確定（顔ID 3025）	ROSTRO	3025	ワルサスキー	Warusasukī	CANDIDATO	2003; dos niños mencionados por docente; asignación individual pendiente
 PSP	2005	talk20_jp.dat	455	0x1C04C	17507	19	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	2005	talk20_jp.dat	455	0x1C04C	17512	20	話者未確定（顔ID 3026）	ROSTRO	3026	ダダコ	Dadako	CANDIDATO	2003; dos niños mencionados por docente; asignación individual pendiente
 PSP	2006	talk20_jp.dat	457	0x1C8FD	17518	1	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	2006	talk20_jp.dat	457	0x1C8FD	17522	2	話者未確定（顔ID 3027）	ROSTRO	3027	ハウスの襲撃者	Atacante de la casa infantil	FUNCION_EXPLICITA	2004–2006; voz でガス; función o categoría, no nombre individual
-PSP	2006	talk20_jp.dat	457	0x1C8FD	17527	3	話者未確定（顔ID 3024）	ROSTRO	3024	主役Ｂ	Protagonista B	CANDIDATO	1902; etiqueta incorporación 1905
-PSP	2006	talk20_jp.dat	457	0x1C8FD	17531	4	話者未確定（顔ID 3023）	ROSTRO	3023	大女優	Gran actriz	CANDIDATO	1805; etiqueta de incorporación próxima
-PSP	2006	talk20_jp.dat	457	0x1C8FD	17536	5	話者未確定（顔ID 3020）	ROSTRO	3020	ローザ	Rosa	CANDIDATO	1704/200310x; habla felina, posible Akuranger rosa
+PSP	2006	talk20_jp.dat	457	0x1C8FD	17527	3	話者未確定（顔ID 3024）	ROSTRO	3024	主役Ｂ	Protagonista B	IDENTIDAD_CORROBORADA	1905, JP 16854–16865: aviso de incorporación identifica 主役Ｂ
+PSP	2006	talk20_jp.dat	457	0x1C8FD	17531	4	話者未確定（顔ID 3023）	ROSTRO	3023	大女優	Gran actriz	IDENTIDAD_CORROBORADA	1805, JP 16403–16411: se denomina 大女優 y aviso de incorporación
+PSP	2006	talk20_jp.dat	457	0x1C8FD	17536	5	話者未確定（顔ID 3020）	ROSTRO	3020	アクピンク	Akuranger rosa	IDENTIDAD_CORROBORADA	1704, JP 15654–15676: se atribuye puesto アクピンク; aviso de incorporación; Rosa como nombre de tabla candidato
 PSP	2006	talk20_jp.dat	457	0x1C8FD	17541	6	話者未確定（顔ID 3027）	ROSTRO	3027	ハウスの襲撃者	Atacante de la casa infantil	FUNCION_EXPLICITA	2004–2006; voz でガス; función o categoría, no nombre individual
 PSP	2006	talk20_jp.dat	457	0x1C8FD	17546	7	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-PSP	2006	talk20_jp.dat	457	0x1C8FD	17554	8	話者未確定（顔ID 3023）	ROSTRO	3023	大女優	Gran actriz	CANDIDATO	1805; etiqueta de incorporación próxima
-PSP	2006	talk20_jp.dat	457	0x1C8FD	17559	9	話者未確定（顔ID 3024）	ROSTRO	3024	主役Ｂ	Protagonista B	CANDIDATO	1902; etiqueta incorporación 1905
-PSP	2006	talk20_jp.dat	457	0x1C8FD	17564	10	話者未確定（顔ID 3020）	ROSTRO	3020	ローザ	Rosa	CANDIDATO	1704/200310x; habla felina, posible Akuranger rosa
+PSP	2006	talk20_jp.dat	457	0x1C8FD	17554	8	話者未確定（顔ID 3023）	ROSTRO	3023	大女優	Gran actriz	IDENTIDAD_CORROBORADA	1805, JP 16403–16411: se denomina 大女優 y aviso de incorporación
+PSP	2006	talk20_jp.dat	457	0x1C8FD	17559	9	話者未確定（顔ID 3024）	ROSTRO	3024	主役Ｂ	Protagonista B	IDENTIDAD_CORROBORADA	1905, JP 16854–16865: aviso de incorporación identifica 主役Ｂ
+PSP	2006	talk20_jp.dat	457	0x1C8FD	17564	10	話者未確定（顔ID 3020）	ROSTRO	3020	アクピンク	Akuranger rosa	IDENTIDAD_CORROBORADA	1704, JP 15654–15676: se atribuye puesto アクピンク; aviso de incorporación; Rosa como nombre de tabla candidato
 PSP	2006	talk20_jp.dat	457	0x1C8FD	17568	11	話者未確定（顔ID 3027）	ROSTRO	3027	ハウスの襲撃者	Atacante de la casa infantil	FUNCION_EXPLICITA	2004–2006; voz でガス; función o categoría, no nombre individual
 PSP	2006	talk20_jp.dat	457	0x1C8FD	17573	12	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	2006	talk20_jp.dat	457	0x1C8FD	17578	13	話者未確定（顔ID 3027）	ROSTRO	3027	ハウスの襲撃者	Atacante de la casa infantil	FUNCION_EXPLICITA	2004–2006; voz でガス; función o categoría, no nombre individual
@@ -3487,9 +3487,9 @@ PSP	2006	talk20_jp.dat	457	0x1C8FD	17599	17	アクターレの弟			アクター
 PSP	2006	talk20_jp.dat	457	0x1C8FD	17603	18	話者未確定（顔ID 3027）	ROSTRO	3027	ハウスの襲撃者	Atacante de la casa infantil	FUNCION_EXPLICITA	2004–2006; voz でガス; función o categoría, no nombre individual
 PSP	2006	talk20_jp.dat	457	0x1C8FD	17610	19	アクターレの弟			アクターレの弟	アクターレの弟	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	2006	talk20_jp.dat	457	0x1C8FD	17615	20	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-PSP	2006	talk20_jp.dat	457	0x1C8FD	17619	21	話者未確定（顔ID 3023）	ROSTRO	3023	大女優	Gran actriz	CANDIDATO	1805; etiqueta de incorporación próxima
-PSP	2006	talk20_jp.dat	457	0x1C8FD	17624	22	話者未確定（顔ID 3024）	ROSTRO	3024	主役Ｂ	Protagonista B	CANDIDATO	1902; etiqueta incorporación 1905
-PSP	2006	talk20_jp.dat	457	0x1C8FD	17629	23	話者未確定（顔ID 3020）	ROSTRO	3020	ローザ	Rosa	CANDIDATO	1704/200310x; habla felina, posible Akuranger rosa
+PSP	2006	talk20_jp.dat	457	0x1C8FD	17619	21	話者未確定（顔ID 3023）	ROSTRO	3023	大女優	Gran actriz	IDENTIDAD_CORROBORADA	1805, JP 16403–16411: se denomina 大女優 y aviso de incorporación
+PSP	2006	talk20_jp.dat	457	0x1C8FD	17624	22	話者未確定（顔ID 3024）	ROSTRO	3024	主役Ｂ	Protagonista B	IDENTIDAD_CORROBORADA	1905, JP 16854–16865: aviso de incorporación identifica 主役Ｂ
+PSP	2006	talk20_jp.dat	457	0x1C8FD	17629	23	話者未確定（顔ID 3020）	ROSTRO	3020	アクピンク	Akuranger rosa	IDENTIDAD_CORROBORADA	1704, JP 15654–15676: se atribuye puesto アクピンク; aviso de incorporación; Rosa como nombre de tabla candidato
 PSP	2006	talk20_jp.dat	457	0x1C8FD	17634	24	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	2006	talk20_jp.dat	457	0x1C8FD	17643	25	アクターレの弟			アクターレの弟	アクターレの弟	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	2006	talk20_jp.dat	457	0x1C8FD	17648	26	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
@@ -3510,10 +3510,10 @@ PSP	2007	talk20_jp.dat	459	0x1D646	17726	5	アクターレの弟			アクター�
 PSP	2007	talk20_jp.dat	459	0x1D646	17731	6	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	2007	talk20_jp.dat	459	0x1D646	17735	7	アクターレの弟			アクターレの弟	アクターレの弟	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	2007	talk20_jp.dat	459	0x1D646	17740	8	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-PSP	2007	talk20_jp.dat	459	0x1D646	17745	9	話者未確定（顔ID 3023）	ROSTRO	3023	大女優	Gran actriz	CANDIDATO	1805; etiqueta de incorporación próxima
-PSP	2007	talk20_jp.dat	459	0x1D646	17749	10	話者未確定（顔ID 3024）	ROSTRO	3024	主役Ｂ	Protagonista B	CANDIDATO	1902; etiqueta incorporación 1905
-PSP	2007	talk20_jp.dat	459	0x1D646	17753	11	話者未確定（顔ID 3020）	ROSTRO	3020	ローザ	Rosa	CANDIDATO	1704/200310x; habla felina, posible Akuranger rosa
-PSP	2007	talk20_jp.dat	459	0x1D646	17758	12	話者未確定（顔ID 3023）	ROSTRO	3023	大女優	Gran actriz	CANDIDATO	1805; etiqueta de incorporación próxima
+PSP	2007	talk20_jp.dat	459	0x1D646	17745	9	話者未確定（顔ID 3023）	ROSTRO	3023	大女優	Gran actriz	IDENTIDAD_CORROBORADA	1805, JP 16403–16411: se denomina 大女優 y aviso de incorporación
+PSP	2007	talk20_jp.dat	459	0x1D646	17749	10	話者未確定（顔ID 3024）	ROSTRO	3024	主役Ｂ	Protagonista B	IDENTIDAD_CORROBORADA	1905, JP 16854–16865: aviso de incorporación identifica 主役Ｂ
+PSP	2007	talk20_jp.dat	459	0x1D646	17753	11	話者未確定（顔ID 3020）	ROSTRO	3020	アクピンク	Akuranger rosa	IDENTIDAD_CORROBORADA	1704, JP 15654–15676: se atribuye puesto アクピンク; aviso de incorporación; Rosa como nombre de tabla candidato
+PSP	2007	talk20_jp.dat	459	0x1D646	17758	12	話者未確定（顔ID 3023）	ROSTRO	3023	大女優	Gran actriz	IDENTIDAD_CORROBORADA	1805, JP 16403–16411: se denomina 大女優 y aviso de incorporación
 PSP	2007	talk20_jp.dat	459	0x1D646	17763	13	ディレクター			ディレクター	ディレクター	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	2007	talk20_jp.dat	459	0x1D646	17768	14	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	2007	talk20_jp.dat	459	0x1D646	17773	15	ディレクター			ディレクター	ディレクター	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
@@ -3523,9 +3523,9 @@ PSP	2007	talk20_jp.dat	459	0x1D646	17786	18	アクターレ			アクターレ	�
 PSP	2007	talk20_jp.dat	459	0x1D646	17794	19	ディレクター			ディレクター	ディレクター	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	2007	talk20_jp.dat	459	0x1D646	17802	20	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	2007	talk20_jp.dat	459	0x1D646	17807	21	ディレクター			ディレクター	ディレクター	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-PSP	2007	talk20_jp.dat	459	0x1D646	17812	22	話者未確定（顔ID 3023）	ROSTRO	3023	大女優	Gran actriz	CANDIDATO	1805; etiqueta de incorporación próxima
-PSP	2007	talk20_jp.dat	459	0x1D646	17817	23	話者未確定（顔ID 3024）	ROSTRO	3024	主役Ｂ	Protagonista B	CANDIDATO	1902; etiqueta incorporación 1905
-PSP	2007	talk20_jp.dat	459	0x1D646	17822	24	話者未確定（顔ID 3020）	ROSTRO	3020	ローザ	Rosa	CANDIDATO	1704/200310x; habla felina, posible Akuranger rosa
+PSP	2007	talk20_jp.dat	459	0x1D646	17812	22	話者未確定（顔ID 3023）	ROSTRO	3023	大女優	Gran actriz	IDENTIDAD_CORROBORADA	1805, JP 16403–16411: se denomina 大女優 y aviso de incorporación
+PSP	2007	talk20_jp.dat	459	0x1D646	17817	23	話者未確定（顔ID 3024）	ROSTRO	3024	主役Ｂ	Protagonista B	IDENTIDAD_CORROBORADA	1905, JP 16854–16865: aviso de incorporación identifica 主役Ｂ
+PSP	2007	talk20_jp.dat	459	0x1D646	17822	24	話者未確定（顔ID 3020）	ROSTRO	3020	アクピンク	Akuranger rosa	IDENTIDAD_CORROBORADA	1704, JP 15654–15676: se atribuye puesto アクピンク; aviso de incorporación; Rosa como nombre de tabla candidato
 PSP	2007	talk20_jp.dat	459	0x1D646	17826	25	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	2007	talk20_jp.dat	459	0x1D646	17834	26	アクターレの母			アクターレの母	アクターレの母	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	2007	talk20_jp.dat	459	0x1D646	17839	27	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
@@ -3537,9 +3537,9 @@ PSP	2007	talk20_jp.dat	459	0x1D646	17865	32	アクターレの弟			アクター
 PSP	2007	talk20_jp.dat	459	0x1D646	17870	33	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	2007	talk20_jp.dat	459	0x1D646	17880	34	アクターレの弟			アクターレの弟	アクターレの弟	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	2009	talk20_jp.dat	462	0x1E3CE	17887	1	ウサギさん			ウサギさん	ウサギさん	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-PSP	2009	talk20_jp.dat	462	0x1E3CE	17897	2	話者未確定（顔ID 3023）	ROSTRO	3023	大女優	Gran actriz	CANDIDATO	1805; etiqueta de incorporación próxima
-PSP	2009	talk20_jp.dat	462	0x1E3CE	17902	3	話者未確定（顔ID 3024）	ROSTRO	3024	主役Ｂ	Protagonista B	CANDIDATO	1902; etiqueta incorporación 1905
-PSP	2009	talk20_jp.dat	462	0x1E3CE	17907	4	話者未確定（顔ID 3020）	ROSTRO	3020	ローザ	Rosa	CANDIDATO	1704/200310x; habla felina, posible Akuranger rosa
+PSP	2009	talk20_jp.dat	462	0x1E3CE	17897	2	話者未確定（顔ID 3023）	ROSTRO	3023	大女優	Gran actriz	IDENTIDAD_CORROBORADA	1805, JP 16403–16411: se denomina 大女優 y aviso de incorporación
+PSP	2009	talk20_jp.dat	462	0x1E3CE	17902	3	話者未確定（顔ID 3024）	ROSTRO	3024	主役Ｂ	Protagonista B	IDENTIDAD_CORROBORADA	1905, JP 16854–16865: aviso de incorporación identifica 主役Ｂ
+PSP	2009	talk20_jp.dat	462	0x1E3CE	17907	4	話者未確定（顔ID 3020）	ROSTRO	3020	アクピンク	Akuranger rosa	IDENTIDAD_CORROBORADA	1704, JP 15654–15676: se atribuye puesto アクピンク; aviso de incorporación; Rosa como nombre de tabla candidato
 EXTRA	2602001	talk00.dat	811	0x12471	17917	1	話者未確定	SIN_ID		プリニー	Prinny	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
 EXTRA	2602011	talk00.dat	812	0x1251E	17925	1	話者未確定	SIN_ID		プリニー	Prinny	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
 EXTRA	2602021	talk00.dat	813	0x12564	17930	1	話者未確定	SIN_ID		プリニー	Prinny	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
@@ -3588,70 +3588,70 @@ EXTRA	2620021	talk00.dat	864	0x13F4D	18212	1	話者未確定	SIN_ID				PENDIENTE
 EXTRA	2621001	talk00.dat	865	0x13FAD	18218	1	話者未確定	SIN_ID		フロン	Flonne	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
 EXTRA	2621011	talk00.dat	866	0x1404A	18226	1	話者未確定	SIN_ID		フロン	Flonne	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
 EXTRA	2621021	talk00.dat	867	0x140CE	18233	1	話者未確定	SIN_ID		フロン	Flonne	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
-EXTRA	2640001	talk00.dat	868	0x1413E	18240	1	話者未確定	SIN_ID		鍛冶屋	Herrero de Shura	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
-EXTRA	2640011	talk00.dat	869	0x14224	18250	1	話者未確定	SIN_ID		鍛冶屋	Herrero de Shura	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
-EXTRA	2640021	talk00.dat	870	0x1427A	18256	1	話者未確定	SIN_ID		鍛冶屋	Herrero de Shura	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
-EXTRA	2640101	talk00.dat	871	0x142CE	18262	1	話者未確定	SIN_ID		鍛冶屋	Herrero de Shura	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
-EXTRA	2640111	talk00.dat	872	0x1438D	18271	1	話者未確定	SIN_ID		鍛冶屋	Herrero de Shura	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
-EXTRA	2640121	talk00.dat	873	0x143EB	18277	1	話者未確定	SIN_ID		鍛冶屋	Herrero de Shura	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
-EXTRA	2640201	talk00.dat	874	0x1443D	18283	1	話者未確定	SIN_ID		鍛冶屋	Herrero de Shura	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
-EXTRA	2640211	talk00.dat	875	0x14585	18295	1	話者未確定	SIN_ID		鍛冶屋	Herrero de Shura	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
-EXTRA	2640221	talk00.dat	876	0x145E9	18301	1	話者未確定	SIN_ID		鍛冶屋	Herrero de Shura	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
-EXTRA	2650001	talk00.dat	877	0x14651	18307	1	話者未確定	SIN_ID		コタロウ	Kotaro	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
-EXTRA	2650011	talk00.dat	878	0x1475F	18318	1	話者未確定	SIN_ID		コタロウ	Kotaro	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
-EXTRA	2650021	talk00.dat	879	0x147B9	18324	1	話者未確定	SIN_ID		コタロウ	Kotaro	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
-EXTRA	2650101	talk00.dat	880	0x1481B	18330	1	話者未確定	SIN_ID		コタロウ	Kotaro	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
-EXTRA	2650111	talk00.dat	881	0x14976	18343	1	話者未確定	SIN_ID		コタロウ	Kotaro	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
-EXTRA	2650121	talk00.dat	882	0x149E8	18350	1	話者未確定	SIN_ID		コタロウ	Kotaro	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
-EXTRA	2650201	talk00.dat	883	0x14A4A	18356	1	話者未確定	SIN_ID		コタロウ	Kotaro	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
-EXTRA	2650211	talk00.dat	884	0x14B6D	18367	1	話者未確定	SIN_ID		コタロウ	Kotaro	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
-EXTRA	2650221	talk00.dat	885	0x14BD9	18373	1	話者未確定	SIN_ID		コタロウ	Kotaro	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
-EXTRA	2650301	talk00.dat	886	0x14C3B	18379	1	話者未確定	SIN_ID		コタロウ	Kotaro	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
-EXTRA	2650311	talk00.dat	887	0x14D94	18392	1	話者未確定	SIN_ID		コタロウ	Kotaro	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
-EXTRA	2650321	talk00.dat	888	0x14E24	18399	1	話者未確定	SIN_ID		コタロウ	Kotaro	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
-EXTRA	2650401	talk00.dat	889	0x14E86	18405	1	話者未確定	SIN_ID		コタロウ	Kotaro	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
-EXTRA	2650411	talk00.dat	890	0x14FC9	18417	1	話者未確定	SIN_ID		コタロウ	Kotaro	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
-EXTRA	2650421	talk00.dat	891	0x15057	18424	1	話者未確定	SIN_ID		コタロウ	Kotaro	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
-EXTRA	2650501	talk00.dat	892	0x150B9	18430	1	話者未確定	SIN_ID		コタロウ	Kotaro	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
-EXTRA	2650511	talk00.dat	893	0x15244	18443	1	話者未確定	SIN_ID		コタロウ	Kotaro	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
-EXTRA	2650521	talk00.dat	894	0x152DA	18450	1	話者未確定	SIN_ID		コタロウ	Kotaro	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
-EXTRA	2650601	talk00.dat	895	0x1533C	18456	1	話者未確定	SIN_ID		コタロウ	Kotaro	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
-EXTRA	2650611	talk00.dat	896	0x15489	18468	1	話者未確定	SIN_ID		コタロウ	Kotaro	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
-EXTRA	2650621	talk00.dat	897	0x15515	18475	1	話者未確定	SIN_ID		コタロウ	Kotaro	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
-EXTRA	2650701	talk00.dat	898	0x15577	18481	1	話者未確定	SIN_ID		コタロウ	Kotaro	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
-EXTRA	2650711	talk00.dat	899	0x15707	18495	1	話者未確定	SIN_ID		コタロウ	Kotaro	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
-EXTRA	2650721	talk00.dat	900	0x157A1	18502	1	話者未確定	SIN_ID		コタロウ	Kotaro	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
-EXTRA	2650801	talk00.dat	901	0x15803	18508	1	話者未確定	SIN_ID		コタロウ	Kotaro	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
-EXTRA	2650811	talk00.dat	902	0x15919	18518	1	話者未確定	SIN_ID		コタロウ	Kotaro	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
-EXTRA	2650821	talk00.dat	903	0x159AB	18525	1	話者未確定	SIN_ID		コタロウ	Kotaro	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
-EXTRA	2650901	talk00.dat	904	0x15A0D	18531	1	話者未確定	SIN_ID		コタロウ	Kotaro	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
-EXTRA	2650911	talk00.dat	905	0x15B38	18543	1	話者未確定	SIN_ID		コタロウ	Kotaro	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
-EXTRA	2650921	talk00.dat	906	0x15BD2	18550	1	話者未確定	SIN_ID		コタロウ	Kotaro	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
+EXTRA	2640001	talk00.dat	868	0x1413E	18240	1	話者未確定	SIN_ID		鍛冶屋	Herrero de Shura	FUNCION_EXPLICITA	2640001: 天下無双の鍛冶屋; oficio explícito; respuestas agrupadas por familia, no comando de voz verificado
+EXTRA	2640011	talk00.dat	869	0x14224	18250	1	話者未確定	SIN_ID		鍛冶屋	Herrero de Shura	FUNCION_EXPLICITA	2640001: 天下無双の鍛冶屋; oficio explícito; respuestas agrupadas por familia, no comando de voz verificado
+EXTRA	2640021	talk00.dat	870	0x1427A	18256	1	話者未確定	SIN_ID		鍛冶屋	Herrero de Shura	FUNCION_EXPLICITA	2640001: 天下無双の鍛冶屋; oficio explícito; respuestas agrupadas por familia, no comando de voz verificado
+EXTRA	2640101	talk00.dat	871	0x142CE	18262	1	話者未確定	SIN_ID		鍛冶屋	Herrero de Shura	FUNCION_EXPLICITA	2640001: 天下無双の鍛冶屋; oficio explícito; respuestas agrupadas por familia, no comando de voz verificado
+EXTRA	2640111	talk00.dat	872	0x1438D	18271	1	話者未確定	SIN_ID		鍛冶屋	Herrero de Shura	FUNCION_EXPLICITA	2640001: 天下無双の鍛冶屋; oficio explícito; respuestas agrupadas por familia, no comando de voz verificado
+EXTRA	2640121	talk00.dat	873	0x143EB	18277	1	話者未確定	SIN_ID		鍛冶屋	Herrero de Shura	FUNCION_EXPLICITA	2640001: 天下無双の鍛冶屋; oficio explícito; respuestas agrupadas por familia, no comando de voz verificado
+EXTRA	2640201	talk00.dat	874	0x1443D	18283	1	話者未確定	SIN_ID		鍛冶屋	Herrero de Shura	FUNCION_EXPLICITA	2640001: 天下無双の鍛冶屋; oficio explícito; respuestas agrupadas por familia, no comando de voz verificado
+EXTRA	2640211	talk00.dat	875	0x14585	18295	1	話者未確定	SIN_ID		鍛冶屋	Herrero de Shura	FUNCION_EXPLICITA	2640001: 天下無双の鍛冶屋; oficio explícito; respuestas agrupadas por familia, no comando de voz verificado
+EXTRA	2640221	talk00.dat	876	0x145E9	18301	1	話者未確定	SIN_ID		鍛冶屋	Herrero de Shura	FUNCION_EXPLICITA	2640001: 天下無双の鍛冶屋; oficio explícito; respuestas agrupadas por familia, no comando de voz verificado
+EXTRA	2650001	talk00.dat	877	0x14651	18307	1	話者未確定	SIN_ID		コタロウ	Kotaro	IDENTIDAD_CORROBORADA	2650001: コタロウ, misma serie de peticiones; respuestas agrupadas por familia, no comando de voz verificado
+EXTRA	2650011	talk00.dat	878	0x1475F	18318	1	話者未確定	SIN_ID		コタロウ	Kotaro	IDENTIDAD_CORROBORADA	2650001: コタロウ, misma serie de peticiones; respuestas agrupadas por familia, no comando de voz verificado
+EXTRA	2650021	talk00.dat	879	0x147B9	18324	1	話者未確定	SIN_ID		コタロウ	Kotaro	IDENTIDAD_CORROBORADA	2650001: コタロウ, misma serie de peticiones; respuestas agrupadas por familia, no comando de voz verificado
+EXTRA	2650101	talk00.dat	880	0x1481B	18330	1	話者未確定	SIN_ID		コタロウ	Kotaro	IDENTIDAD_CORROBORADA	2650001: コタロウ, misma serie de peticiones; respuestas agrupadas por familia, no comando de voz verificado
+EXTRA	2650111	talk00.dat	881	0x14976	18343	1	話者未確定	SIN_ID		コタロウ	Kotaro	IDENTIDAD_CORROBORADA	2650001: コタロウ, misma serie de peticiones; respuestas agrupadas por familia, no comando de voz verificado
+EXTRA	2650121	talk00.dat	882	0x149E8	18350	1	話者未確定	SIN_ID		コタロウ	Kotaro	IDENTIDAD_CORROBORADA	2650001: コタロウ, misma serie de peticiones; respuestas agrupadas por familia, no comando de voz verificado
+EXTRA	2650201	talk00.dat	883	0x14A4A	18356	1	話者未確定	SIN_ID		コタロウ	Kotaro	IDENTIDAD_CORROBORADA	2650001: コタロウ, misma serie de peticiones; respuestas agrupadas por familia, no comando de voz verificado
+EXTRA	2650211	talk00.dat	884	0x14B6D	18367	1	話者未確定	SIN_ID		コタロウ	Kotaro	IDENTIDAD_CORROBORADA	2650001: コタロウ, misma serie de peticiones; respuestas agrupadas por familia, no comando de voz verificado
+EXTRA	2650221	talk00.dat	885	0x14BD9	18373	1	話者未確定	SIN_ID		コタロウ	Kotaro	IDENTIDAD_CORROBORADA	2650001: コタロウ, misma serie de peticiones; respuestas agrupadas por familia, no comando de voz verificado
+EXTRA	2650301	talk00.dat	886	0x14C3B	18379	1	話者未確定	SIN_ID		コタロウ	Kotaro	IDENTIDAD_CORROBORADA	2650001: コタロウ, misma serie de peticiones; respuestas agrupadas por familia, no comando de voz verificado
+EXTRA	2650311	talk00.dat	887	0x14D94	18392	1	話者未確定	SIN_ID		コタロウ	Kotaro	IDENTIDAD_CORROBORADA	2650001: コタロウ, misma serie de peticiones; respuestas agrupadas por familia, no comando de voz verificado
+EXTRA	2650321	talk00.dat	888	0x14E24	18399	1	話者未確定	SIN_ID		コタロウ	Kotaro	IDENTIDAD_CORROBORADA	2650001: コタロウ, misma serie de peticiones; respuestas agrupadas por familia, no comando de voz verificado
+EXTRA	2650401	talk00.dat	889	0x14E86	18405	1	話者未確定	SIN_ID		コタロウ	Kotaro	IDENTIDAD_CORROBORADA	2650001: コタロウ, misma serie de peticiones; respuestas agrupadas por familia, no comando de voz verificado
+EXTRA	2650411	talk00.dat	890	0x14FC9	18417	1	話者未確定	SIN_ID		コタロウ	Kotaro	IDENTIDAD_CORROBORADA	2650001: コタロウ, misma serie de peticiones; respuestas agrupadas por familia, no comando de voz verificado
+EXTRA	2650421	talk00.dat	891	0x15057	18424	1	話者未確定	SIN_ID		コタロウ	Kotaro	IDENTIDAD_CORROBORADA	2650001: コタロウ, misma serie de peticiones; respuestas agrupadas por familia, no comando de voz verificado
+EXTRA	2650501	talk00.dat	892	0x150B9	18430	1	話者未確定	SIN_ID		コタロウ	Kotaro	IDENTIDAD_CORROBORADA	2650001: コタロウ, misma serie de peticiones; respuestas agrupadas por familia, no comando de voz verificado
+EXTRA	2650511	talk00.dat	893	0x15244	18443	1	話者未確定	SIN_ID		コタロウ	Kotaro	IDENTIDAD_CORROBORADA	2650001: コタロウ, misma serie de peticiones; respuestas agrupadas por familia, no comando de voz verificado
+EXTRA	2650521	talk00.dat	894	0x152DA	18450	1	話者未確定	SIN_ID		コタロウ	Kotaro	IDENTIDAD_CORROBORADA	2650001: コタロウ, misma serie de peticiones; respuestas agrupadas por familia, no comando de voz verificado
+EXTRA	2650601	talk00.dat	895	0x1533C	18456	1	話者未確定	SIN_ID		コタロウ	Kotaro	IDENTIDAD_CORROBORADA	2650001: コタロウ, misma serie de peticiones; respuestas agrupadas por familia, no comando de voz verificado
+EXTRA	2650611	talk00.dat	896	0x15489	18468	1	話者未確定	SIN_ID		コタロウ	Kotaro	IDENTIDAD_CORROBORADA	2650001: コタロウ, misma serie de peticiones; respuestas agrupadas por familia, no comando de voz verificado
+EXTRA	2650621	talk00.dat	897	0x15515	18475	1	話者未確定	SIN_ID		コタロウ	Kotaro	IDENTIDAD_CORROBORADA	2650001: コタロウ, misma serie de peticiones; respuestas agrupadas por familia, no comando de voz verificado
+EXTRA	2650701	talk00.dat	898	0x15577	18481	1	話者未確定	SIN_ID		コタロウ	Kotaro	IDENTIDAD_CORROBORADA	2650001: コタロウ, misma serie de peticiones; respuestas agrupadas por familia, no comando de voz verificado
+EXTRA	2650711	talk00.dat	899	0x15707	18495	1	話者未確定	SIN_ID		コタロウ	Kotaro	IDENTIDAD_CORROBORADA	2650001: コタロウ, misma serie de peticiones; respuestas agrupadas por familia, no comando de voz verificado
+EXTRA	2650721	talk00.dat	900	0x157A1	18502	1	話者未確定	SIN_ID		コタロウ	Kotaro	IDENTIDAD_CORROBORADA	2650001: コタロウ, misma serie de peticiones; respuestas agrupadas por familia, no comando de voz verificado
+EXTRA	2650801	talk00.dat	901	0x15803	18508	1	話者未確定	SIN_ID		コタロウ	Kotaro	IDENTIDAD_CORROBORADA	2650001: コタロウ, misma serie de peticiones; respuestas agrupadas por familia, no comando de voz verificado
+EXTRA	2650811	talk00.dat	902	0x15919	18518	1	話者未確定	SIN_ID		コタロウ	Kotaro	IDENTIDAD_CORROBORADA	2650001: コタロウ, misma serie de peticiones; respuestas agrupadas por familia, no comando de voz verificado
+EXTRA	2650821	talk00.dat	903	0x159AB	18525	1	話者未確定	SIN_ID		コタロウ	Kotaro	IDENTIDAD_CORROBORADA	2650001: コタロウ, misma serie de peticiones; respuestas agrupadas por familia, no comando de voz verificado
+EXTRA	2650901	talk00.dat	904	0x15A0D	18531	1	話者未確定	SIN_ID		コタロウ	Kotaro	IDENTIDAD_CORROBORADA	2650001: コタロウ, misma serie de peticiones; respuestas agrupadas por familia, no comando de voz verificado
+EXTRA	2650911	talk00.dat	905	0x15B38	18543	1	話者未確定	SIN_ID		コタロウ	Kotaro	IDENTIDAD_CORROBORADA	2650001: コタロウ, misma serie de peticiones; respuestas agrupadas por familia, no comando de voz verificado
+EXTRA	2650921	talk00.dat	906	0x15BD2	18550	1	話者未確定	SIN_ID		コタロウ	Kotaro	IDENTIDAD_CORROBORADA	2650001: コタロウ, misma serie de peticiones; respuestas agrupadas por familia, no comando de voz verificado
 EXTRA	2690001	talk00.dat	907	0x15C44	18557	1	話者未確定	SIN_ID		議員	Senador que solicita soborno	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
 EXTRA	2660001	talk00.dat	908	0x15CD9	18565	1	話者未確定	SIN_ID		マオ	Mao	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
 EXTRA	2660011	talk00.dat	909	0x15D6A	18573	1	話者未確定	SIN_ID		マオ	Mao	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
 EXTRA	2660021	talk00.dat	910	0x15E06	18580	1	話者未確定	SIN_ID		マオ	Mao	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
-EXTRA	2661001	talk00.dat	911	0x15E5A	18586	1	話者未確定	SIN_ID		ラズベリル	Raspberyl	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
-EXTRA	2661011	talk00.dat	912	0x15F1F	18594	1	話者未確定	SIN_ID		ラズベリル	Raspberyl	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
-EXTRA	2661021	talk00.dat	913	0x15F93	18601	1	話者未確定	SIN_ID		ラズベリル	Raspberyl	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
+EXTRA	2661001	talk00.dat	911	0x15E5A	18586	1	話者未確定	SIN_ID		ラズベリル	Raspberyl	IDENTIDAD_CORROBORADA	2661001: ベリル先生; respuestas agrupadas por familia, no comando de voz verificado
+EXTRA	2661011	talk00.dat	912	0x15F1F	18594	1	話者未確定	SIN_ID		ラズベリル	Raspberyl	IDENTIDAD_CORROBORADA	2661001: ベリル先生; respuestas agrupadas por familia, no comando de voz verificado
+EXTRA	2661021	talk00.dat	913	0x15F93	18601	1	話者未確定	SIN_ID		ラズベリル	Raspberyl	IDENTIDAD_CORROBORADA	2661001: ベリル先生; respuestas agrupadas por familia, no comando de voz verificado
 EXTRA	2662001	talk00.dat	914	0x16021	18608	1	話者未確定	SIN_ID		さかきばら	Champloo	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
 EXTRA	2662011	talk00.dat	915	0x160F2	18618	1	話者未確定	SIN_ID		さかきばら	Champloo	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
 EXTRA	2662021	talk00.dat	916	0x16158	18624	1	話者未確定	SIN_ID		さかきばら	Champloo	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
-EXTRA	2663001	talk00.dat	917	0x161E4	18631	1	話者未確定	SIN_ID		ローザ	Rosa	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
-EXTRA	2663011	talk00.dat	918	0x16275	18639	1	話者未確定	SIN_ID		ローザ	Rosa	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
-EXTRA	2663021	talk00.dat	919	0x1632C	18648	1	話者未確定	SIN_ID		ローザ	Rosa	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
-EXTRA	2664001	talk00.dat	920	0x163A0	18655	1	話者未確定	SIN_ID		大女優	Gran actriz	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
-EXTRA	2664011	talk00.dat	921	0x16485	18665	1	話者未確定	SIN_ID		大女優	Gran actriz	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
-EXTRA	2664021	talk00.dat	922	0x1653C	18674	1	話者未確定	SIN_ID		大女優	Gran actriz	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
-EXTRA	2665001	talk00.dat	923	0x165E5	18683	1	話者未確定	SIN_ID		主役Ｂ	Protagonista B	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
-EXTRA	2665011	talk00.dat	924	0x166CF	18693	1	話者未確定	SIN_ID		主役Ｂ	Protagonista B	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
-EXTRA	2665021	talk00.dat	925	0x1679C	18702	1	話者未確定	SIN_ID		主役Ｂ	Protagonista B	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
-EXTRA	2666001	talk00.dat	926	0x16802	18708	1	話者未確定	SIN_ID		トロ	Toro	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
-EXTRA	2666011	talk00.dat	927	0x168C1	18717	1	話者未確定	SIN_ID		トロ	Toro	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
-EXTRA	2666021	talk00.dat	928	0x1690C	18723	1	話者未確定	SIN_ID		トロ	Toro	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
-EXTRA	2667001	talk00.dat	929	0x16942	18728	1	話者未確定	SIN_ID		クロ	Kuro	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
-EXTRA	2667011	talk00.dat	930	0x16A13	18737	1	話者未確定	SIN_ID		クロ	Kuro	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
-EXTRA	2667021	talk00.dat	931	0x16A8C	18744	1	話者未確定	SIN_ID		クロ	Kuro	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
+EXTRA	2663001	talk00.dat	917	0x161E4	18631	1	話者未確定	SIN_ID		アクピンク	Akuranger rosa	IDENTIDAD_CORROBORADA	2663 reclutamiento; 1704 declara アクピンク; respuestas agrupadas por familia, no comando de voz verificado
+EXTRA	2663011	talk00.dat	918	0x16275	18639	1	話者未確定	SIN_ID		アクピンク	Akuranger rosa	IDENTIDAD_CORROBORADA	2663 reclutamiento; 1704 declara アクピンク; respuestas agrupadas por familia, no comando de voz verificado
+EXTRA	2663021	talk00.dat	919	0x1632C	18648	1	話者未確定	SIN_ID		アクピンク	Akuranger rosa	IDENTIDAD_CORROBORADA	2663 reclutamiento; 1704 declara アクピンク; respuestas agrupadas por familia, no comando de voz verificado
+EXTRA	2664001	talk00.dat	920	0x163A0	18655	1	話者未確定	SIN_ID		大女優	Gran actriz	IDENTIDAD_CORROBORADA	2664; 1805 incorporación explícita; respuestas agrupadas por familia, no comando de voz verificado
+EXTRA	2664011	talk00.dat	921	0x16485	18665	1	話者未確定	SIN_ID		大女優	Gran actriz	IDENTIDAD_CORROBORADA	2664; 1805 incorporación explícita; respuestas agrupadas por familia, no comando de voz verificado
+EXTRA	2664021	talk00.dat	922	0x1653C	18674	1	話者未確定	SIN_ID		大女優	Gran actriz	IDENTIDAD_CORROBORADA	2664; 1805 incorporación explícita; respuestas agrupadas por familia, no comando de voz verificado
+EXTRA	2665001	talk00.dat	923	0x165E5	18683	1	話者未確定	SIN_ID		主役Ｂ	Protagonista B	IDENTIDAD_CORROBORADA	2665; 1905 incorporación explícita; respuestas agrupadas por familia, no comando de voz verificado
+EXTRA	2665011	talk00.dat	924	0x166CF	18693	1	話者未確定	SIN_ID		主役Ｂ	Protagonista B	IDENTIDAD_CORROBORADA	2665; 1905 incorporación explícita; respuestas agrupadas por familia, no comando de voz verificado
+EXTRA	2665021	talk00.dat	925	0x1679C	18702	1	話者未確定	SIN_ID		主役Ｂ	Protagonista B	IDENTIDAD_CORROBORADA	2665; 1905 incorporación explícita; respuestas agrupadas por familia, no comando de voz verificado
+EXTRA	2666001	talk00.dat	926	0x16802	18708	1	話者未確定	SIN_ID		トロ	Toro	IDENTIDAD_CORROBORADA	2666001: 井上トロ; respuestas agrupadas por familia, no comando de voz verificado
+EXTRA	2666011	talk00.dat	927	0x168C1	18717	1	話者未確定	SIN_ID		トロ	Toro	IDENTIDAD_CORROBORADA	2666001: 井上トロ; respuestas agrupadas por familia, no comando de voz verificado
+EXTRA	2666021	talk00.dat	928	0x1690C	18723	1	話者未確定	SIN_ID		トロ	Toro	IDENTIDAD_CORROBORADA	2666001: 井上トロ; respuestas agrupadas por familia, no comando de voz verificado
+EXTRA	2667001	talk00.dat	929	0x16942	18728	1	話者未確定	SIN_ID		クロ	Kuro	IDENTIDAD_CORROBORADA	2667001: クロっていうみャ; respuestas agrupadas por familia, no comando de voz verificado
+EXTRA	2667011	talk00.dat	930	0x16A13	18737	1	話者未確定	SIN_ID		クロ	Kuro	IDENTIDAD_CORROBORADA	2667001: クロっていうみャ; respuestas agrupadas por familia, no comando de voz verificado
+EXTRA	2667021	talk00.dat	931	0x16A8C	18744	1	話者未確定	SIN_ID		クロ	Kuro	IDENTIDAD_CORROBORADA	2667001: クロっていうみャ; respuestas agrupadas por familia, no comando de voz verificado
 EXTRA	2668001	talk00.dat	932	0x16AF2	18750	1	話者未確定	SIN_ID		トロ	Toro	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
 EXTRA	2668011	talk00.dat	933	0x16B99	18758	1	話者未確定	SIN_ID		トロ	Toro	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
 EXTRA	2668021	talk00.dat	934	0x16C11	18765	1	話者未確定	SIN_ID		トロ	Toro	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
@@ -3673,21 +3673,21 @@ EXTRA	2673021	talk00.dat	949	0x1727A	18862	1	話者未確定	SIN_ID		トロ	Toro
 EXTRA	2674001	talk00.dat	950	0x172B6	18867	1	話者未確定	SIN_ID		クロ	Kuro	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
 EXTRA	2674011	talk00.dat	951	0x17359	18875	1	話者未確定	SIN_ID		クロ	Kuro	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
 EXTRA	2674021	talk00.dat	952	0x173B9	18881	1	話者未確定	SIN_ID		クロ	Kuro	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
-EXTRA	2677001	talk00.dat	953	0x173F1	18886	1	話者未確定	SIN_ID		ヴィーネ	Viene	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
-EXTRA	2677011	talk00.dat	954	0x175ED	18905	1	話者未確定	SIN_ID		ヴィーネ	Viene	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
-EXTRA	2677021	talk00.dat	955	0x176C7	18915	1	話者未確定	SIN_ID		ヴィーネ	Viene	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
+EXTRA	2677001	talk00.dat	953	0x173F1	18886	1	話者未確定	SIN_ID		ヴィーネ	Viene	IDENTIDAD_CORROBORADA	2677001: わたしはヴィーネ; respuestas agrupadas por familia, no comando de voz verificado
+EXTRA	2677011	talk00.dat	954	0x175ED	18905	1	話者未確定	SIN_ID		ヴィーネ	Viene	IDENTIDAD_CORROBORADA	2677001: わたしはヴィーネ; respuestas agrupadas por familia, no comando de voz verificado
+EXTRA	2677021	talk00.dat	955	0x176C7	18915	1	話者未確定	SIN_ID		ヴィーネ	Viene	IDENTIDAD_CORROBORADA	2677001: わたしはヴィーネ; respuestas agrupadas por familia, no comando de voz verificado
 EXTRA	2678001	talk00.dat	956	0x17713	18922	1	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
 EXTRA	2678011	talk00.dat	957	0x177B7	18931	1	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
 EXTRA	2678021	talk00.dat	958	0x178AC	18940	1	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
-EXTRA	2679001	talk00.dat	959	0x17928	18947	1	話者未確定	SIN_ID		各務	Kagami	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
-EXTRA	2679011	talk00.dat	960	0x17AA6	18961	1	話者未確定	SIN_ID		各務	Kagami	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
-EXTRA	2679021	talk00.dat	961	0x17B87	18970	1	話者未確定	SIN_ID		各務	Kagami	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
-EXTRA	2680001	talk00.dat	962	0x17BB9	18975	1	話者未確定	SIN_ID		賀茂泉かごめ	Kagome Kamoizumi	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
-EXTRA	2680011	talk00.dat	963	0x17D73	18991	1	話者未確定	SIN_ID		賀茂泉かごめ	Kagome Kamoizumi	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
-EXTRA	2680021	talk00.dat	964	0x17F02	19009	1	話者未確定	SIN_ID		賀茂泉かごめ	Kagome Kamoizumi	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
-EXTRA	2682001	talk00.dat	965	0x17F99	19019	1	話者未確定	SIN_ID		賀茂泉かごめ	Kagome Kamoizumi	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
-EXTRA	2682011	talk00.dat	966	0x1823D	19043	1	話者未確定	SIN_ID		賀茂泉かごめ	Kagome Kamoizumi	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
-EXTRA	2682021	talk00.dat	967	0x1835F	19057	1	話者未確定	SIN_ID		賀茂泉かごめ	Kagome Kamoizumi	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
+EXTRA	2679001	talk00.dat	959	0x17928	18947	1	話者未確定	SIN_ID		各務	Kagami	IDENTIDAD_CORROBORADA	2679001: 私は名を各務と申します; respuestas agrupadas por familia, no comando de voz verificado
+EXTRA	2679011	talk00.dat	960	0x17AA6	18961	1	話者未確定	SIN_ID		各務	Kagami	IDENTIDAD_CORROBORADA	2679001: 私は名を各務と申します; respuestas agrupadas por familia, no comando de voz verificado
+EXTRA	2679021	talk00.dat	961	0x17B87	18970	1	話者未確定	SIN_ID		各務	Kagami	IDENTIDAD_CORROBORADA	2679001: 私は名を各務と申します; respuestas agrupadas por familia, no comando de voz verificado
+EXTRA	2680001	talk00.dat	962	0x17BB9	18975	1	話者未確定	SIN_ID		賀茂泉かごめ	Kagome Kamoizumi	IDENTIDAD_CORROBORADA	2680001: autodenominación; respuestas agrupadas por familia, no comando de voz verificado
+EXTRA	2680011	talk00.dat	963	0x17D73	18991	1	話者未確定	SIN_ID		賀茂泉かごめ	Kagome Kamoizumi	IDENTIDAD_CORROBORADA	2680001: autodenominación; respuestas agrupadas por familia, no comando de voz verificado
+EXTRA	2680021	talk00.dat	964	0x17F02	19009	1	話者未確定	SIN_ID		賀茂泉かごめ	Kagome Kamoizumi	IDENTIDAD_CORROBORADA	2680001: autodenominación; respuestas agrupadas por familia, no comando de voz verificado
+EXTRA	2682001	talk00.dat	965	0x17F99	19019	1	話者未確定	SIN_ID		賀茂泉かごめ	Kagome Kamoizumi	IDENTIDAD_CORROBORADA	2682001: autodenominación; respuestas agrupadas por familia, no comando de voz verificado
+EXTRA	2682011	talk00.dat	966	0x1823D	19043	1	話者未確定	SIN_ID		賀茂泉かごめ	Kagome Kamoizumi	IDENTIDAD_CORROBORADA	2682001: autodenominación; respuestas agrupadas por familia, no comando de voz verificado
+EXTRA	2682021	talk00.dat	967	0x1835F	19057	1	話者未確定	SIN_ID		賀茂泉かごめ	Kagome Kamoizumi	IDENTIDAD_CORROBORADA	2682001: autodenominación; respuestas agrupadas por familia, no comando de voz verificado
 EXTRA	2685001	talk00.dat	968	0x183F6	19066	1	話者未確定	SIN_ID		アサギ	Asagi	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
 EXTRA	2685011	talk00.dat	969	0x1847F	19073	1	話者未確定	SIN_ID		アサギ	Asagi	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
 EXTRA	2685021	talk00.dat	970	0x1853E	19082	1	話者未確定	SIN_ID		アサギ	Asagi	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
@@ -3706,12 +3706,12 @@ EXTRA	2687021	talk00.dat	982	0x18C6F	19178	1	話者未確定	SIN_ID				PENDIENTE
 EXTRA	2688001	talk00.dat	983	0x18CC5	19184	1	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
 EXTRA	2688011	talk00.dat	984	0x18D27	19190	1	話者未確定	SIN_ID		表示文	Mensaje de sistema	NO_INTERLOCUTOR	Fórmula de incorporación, recompensa, transición o aviso; sin atribuir a personaje
 EXTRA	2688021	talk00.dat	985	0x18DBC	19198	1	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
-EXTRA	2689001	talk00.dat	986	0x18DEA	19203	1	話者未確定	SIN_ID		中ボス	Vyers	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
-EXTRA	2689011	talk00.dat	987	0x18E4C	19209	1	話者未確定	SIN_ID		中ボス	Vyers	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
-EXTRA	2689021	talk00.dat	988	0x18F9D	19223	1	話者未確定	SIN_ID		中ボス	Vyers	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
-EXTRA	2693001	talk00.dat	989	0x1900B	19230	1	話者未確定	SIN_ID		ゴードン	Gordon	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
-EXTRA	2693011	talk00.dat	990	0x190B6	19238	1	話者未確定	SIN_ID		ゴードン	Gordon	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
-EXTRA	2693021	talk00.dat	991	0x191D0	19249	1	話者未確定	SIN_ID		ゴードン	Gordon	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
+EXTRA	2689001	talk00.dat	986	0x18DEA	19203	1	話者未確定	SIN_ID		中ボス	Vyers	IDENTIDAD_CORROBORADA	2689001: ビューティー男爵バイア; respuestas agrupadas por familia, no comando de voz verificado
+EXTRA	2689011	talk00.dat	987	0x18E4C	19209	1	話者未確定	SIN_ID		中ボス	Vyers	IDENTIDAD_CORROBORADA	2689001: ビューティー男爵バイア; respuestas agrupadas por familia, no comando de voz verificado
+EXTRA	2689021	talk00.dat	988	0x18F9D	19223	1	話者未確定	SIN_ID		中ボス	Vyers	IDENTIDAD_CORROBORADA	2689001: ビューティー男爵バイア; respuestas agrupadas por familia, no comando de voz verificado
+EXTRA	2693001	talk00.dat	989	0x1900B	19230	1	話者未確定	SIN_ID		ゴードン	Gordon	IDENTIDAD_CORROBORADA	2693001: 地球勇者キャプテンゴードン; respuestas agrupadas por familia, no comando de voz verificado
+EXTRA	2693011	talk00.dat	990	0x190B6	19238	1	話者未確定	SIN_ID		ゴードン	Gordon	IDENTIDAD_CORROBORADA	2693001: 地球勇者キャプテンゴードン; respuestas agrupadas por familia, no comando de voz verificado
+EXTRA	2693021	talk00.dat	991	0x191D0	19249	1	話者未確定	SIN_ID		ゴードン	Gordon	IDENTIDAD_CORROBORADA	2693001: 地球勇者キャプテンゴードン; respuestas agrupadas por familia, no comando de voz verificado
 EXTRA	2691001	talk00.dat	992	0x19222	19255	1	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
 EXTRA	2691011	talk00.dat	993	0x192B1	19263	1	話者未確定	SIN_ID		表示文	Mensaje de sistema	NO_INTERLOCUTOR	Fórmula de incorporación, recompensa, transición o aviso; sin atribuir a personaje
 EXTRA	2691021	talk00.dat	994	0x193A1	19273	1	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
@@ -4844,25 +4844,25 @@ EXTRA	2003012	talk17_jp.dat	21	0x41EE	28548	2	話者未確定（顔ID 2989）	RO
 EXTRA	2003013	talk17_jp.dat	22	0x42D8	28555	1	話者未確定（顔ID 2989）	ROSTRO	2989	お隣さん	Vecino de Axel	IDENTIDAD_CORROBORADA	2003019 lápida; vecino explícito; familia de eventos talk17
 EXTRA	2003013	talk17_jp.dat	22	0x42D8	28560	2	話者未確定（顔ID 2983）	ROSTRO	2983			PENDIENTE_ID	Rostro 2983 fuera de familia 200308x; no propagar identidad
 EXTRA	2003014	talk17_jp.dat	23	0x4390	28565	1	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-EXTRA	2003014	talk17_jp.dat	23	0x4390	28569	2	話者未確定（顔ID 3020）	ROSTRO	3020	ローザ	Rosa	CANDIDATO	1704/200310x; habla felina, posible Akuranger rosa
+EXTRA	2003014	talk17_jp.dat	23	0x4390	28569	2	話者未確定（顔ID 3020）	ROSTRO	3020	アクピンク	Akuranger rosa	IDENTIDAD_CORROBORADA	1704, JP 15654–15676: se atribuye puesto アクピンク; aviso de incorporación; Rosa como nombre de tabla candidato
 EXTRA	2003015	talk17_jp.dat	24	0x4425	28575	1	話者未確定（顔ID 2989）	ROSTRO	2989	お隣さん	Vecino de Axel	IDENTIDAD_CORROBORADA	2003019 lápida; vecino explícito; familia de eventos talk17
 EXTRA	2003016	talk17_jp.dat	25	0x44C3	28583	1	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-EXTRA	2003016	talk17_jp.dat	25	0x44C3	28586	2	話者未確定（顔ID 3023）	ROSTRO	3023	大女優	Gran actriz	CANDIDATO	1805; etiqueta de incorporación próxima
+EXTRA	2003016	talk17_jp.dat	25	0x44C3	28586	2	話者未確定（顔ID 3023）	ROSTRO	3023	大女優	Gran actriz	IDENTIDAD_CORROBORADA	1805, JP 16403–16411: se denomina 大女優 y aviso de incorporación
 EXTRA	2003017	talk17_jp.dat	26	0x45B9	28595	1	話者未確定（顔ID 2989）	ROSTRO	2989	お隣さん	Vecino de Axel	IDENTIDAD_CORROBORADA	2003019 lápida; vecino explícito; familia de eventos talk17
-EXTRA	2003018	talk17_jp.dat	27	0x4634	28602	1	話者未確定（顔ID 3024）	ROSTRO	3024	主役Ｂ	Protagonista B	CANDIDATO	1902; etiqueta incorporación 1905
+EXTRA	2003018	talk17_jp.dat	27	0x4634	28602	1	話者未確定（顔ID 3024）	ROSTRO	3024	主役Ｂ	Protagonista B	IDENTIDAD_CORROBORADA	1905, JP 16854–16865: aviso de incorporación identifica 主役Ｂ
 EXTRA	2003029	talk17_jp.dat	33	0x46ED	28609	1	話者未確定	SIN_ID		表示文	Texto de inspección/narración	NO_INTERLOCUTOR	Enunciado descriptivo de objeto/evento
 EXTRA	2003021	talk17_jp.dat	34	0x473C	28616	1	話者未確定（顔ID 2990）	ROSTRO	2990	ミリィ	Milly	IDENTIDAD_CORROBORADA	2003029 lápida; familia de eventos talk17
 EXTRA	2003022	talk17_jp.dat	35	0x4800	28625	1	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 EXTRA	2003023	talk17_jp.dat	36	0x4896	28632	1	話者未確定（顔ID 2990）	ROSTRO	2990	ミリィ	Milly	IDENTIDAD_CORROBORADA	2003029 lápida; familia de eventos talk17
 EXTRA	2003024	talk17_jp.dat	37	0x4909	28639	1	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 EXTRA	2003024	talk17_jp.dat	37	0x4909	28643	2	話者未確定（顔ID 2990）	ROSTRO	2990	ミリィ	Milly	IDENTIDAD_CORROBORADA	2003029 lápida; familia de eventos talk17
-EXTRA	2003024	talk17_jp.dat	37	0x4909	28649	3	話者未確定（顔ID 3020）	ROSTRO	3020	ローザ	Rosa	CANDIDATO	1704/200310x; habla felina, posible Akuranger rosa
+EXTRA	2003024	talk17_jp.dat	37	0x4909	28649	3	話者未確定（顔ID 3020）	ROSTRO	3020	アクピンク	Akuranger rosa	IDENTIDAD_CORROBORADA	1704, JP 15654–15676: se atribuye puesto アクピンク; aviso de incorporación; Rosa como nombre de tabla candidato
 EXTRA	2003025	talk17_jp.dat	38	0x4A3C	28655	1	話者未確定（顔ID 2990）	ROSTRO	2990	ミリィ	Milly	IDENTIDAD_CORROBORADA	2003029 lápida; familia de eventos talk17
-EXTRA	2003026	talk17_jp.dat	39	0x4A9B	28662	1	話者未確定（顔ID 3023）	ROSTRO	3023	大女優	Gran actriz	CANDIDATO	1805; etiqueta de incorporación próxima
+EXTRA	2003026	talk17_jp.dat	39	0x4A9B	28662	1	話者未確定（顔ID 3023）	ROSTRO	3023	大女優	Gran actriz	IDENTIDAD_CORROBORADA	1805, JP 16403–16411: se denomina 大女優 y aviso de incorporación
 EXTRA	2003026	talk17_jp.dat	39	0x4A9B	28666	2	話者未確定（顔ID 2990）	ROSTRO	2990	ミリィ	Milly	IDENTIDAD_CORROBORADA	2003029 lápida; familia de eventos talk17
 EXTRA	2003027	talk17_jp.dat	40	0x4B34	28671	1	話者未確定（顔ID 2990）	ROSTRO	2990	ミリィ	Milly	IDENTIDAD_CORROBORADA	2003029 lápida; familia de eventos talk17
 EXTRA	2003028	talk17_jp.dat	41	0x4BB1	28678	1	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-EXTRA	2003028	talk17_jp.dat	41	0x4BB1	28682	2	話者未確定（顔ID 3020）	ROSTRO	3020	ローザ	Rosa	CANDIDATO	1704/200310x; habla felina, posible Akuranger rosa
+EXTRA	2003028	talk17_jp.dat	41	0x4BB1	28682	2	話者未確定（顔ID 3020）	ROSTRO	3020	アクピンク	Akuranger rosa	IDENTIDAD_CORROBORADA	1704, JP 15654–15676: se atribuye puesto アクピンク; aviso de incorporación; Rosa como nombre de tabla candidato
 EXTRA	2003039	talk17_jp.dat	47	0x4C83	28688	1	話者未確定	SIN_ID		表示文	Texto de inspección/narración	NO_INTERLOCUTOR	Enunciado descriptivo de objeto/evento
 EXTRA	2003031	talk17_jp.dat	48	0x4CD6	28695	1	話者未確定（顔ID 2991）	ROSTRO	2991	リチャード	Richard	IDENTIDAD_CORROBORADA	2003039 lápida; familia de eventos talk17
 EXTRA	2003032	talk17_jp.dat	49	0x4D51	28702	1	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
@@ -4879,7 +4879,7 @@ EXTRA	2003042	talk17_jp.dat	61	0x51F5	28762	1	アクターレ			アクターレ	
 EXTRA	2003042	talk17_jp.dat	61	0x51F5	28767	2	話者未確定（顔ID 2992）	ROSTRO	2992	大家さん	Casera de Axel	IDENTIDAD_CORROBORADA	2003049 lápida; 大家 explícito; familia de eventos talk17
 EXTRA	2003043	talk17_jp.dat	62	0x52E4	28773	1	話者未確定（顔ID 2992）	ROSTRO	2992	大家さん	Casera de Axel	IDENTIDAD_CORROBORADA	2003049 lápida; 大家 explícito; familia de eventos talk17
 EXTRA	2003044	talk17_jp.dat	63	0x5359	28779	1	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-EXTRA	2003044	talk17_jp.dat	63	0x5359	28784	2	話者未確定（顔ID 3020）	ROSTRO	3020	ローザ	Rosa	CANDIDATO	1704/200310x; habla felina, posible Akuranger rosa
+EXTRA	2003044	talk17_jp.dat	63	0x5359	28784	2	話者未確定（顔ID 3020）	ROSTRO	3020	アクピンク	Akuranger rosa	IDENTIDAD_CORROBORADA	1704, JP 15654–15676: se atribuye puesto アクピンク; aviso de incorporación; Rosa como nombre de tabla candidato
 EXTRA	2003045	talk17_jp.dat	64	0x5424	28790	1	話者未確定（顔ID 2992）	ROSTRO	2992	大家さん	Casera de Axel	IDENTIDAD_CORROBORADA	2003049 lápida; 大家 explícito; familia de eventos talk17
 EXTRA	2003046	talk17_jp.dat	65	0x5491	28796	1	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 EXTRA	2003046	talk17_jp.dat	65	0x5491	28799	2	話者未確定（顔ID 2992）	ROSTRO	2992	大家さん	Casera de Axel	IDENTIDAD_CORROBORADA	2003049 lápida; 大家 explícito; familia de eventos talk17
@@ -4897,7 +4897,7 @@ EXTRA	2003054	talk17_jp.dat	76	0x590B	28860	1	アクターレ			アクターレ	
 EXTRA	2003054	talk17_jp.dat	76	0x590B	28865	2	話者未確定（顔ID 2980）	ROSTRO	2980	アクタレヨ	Madre de Axel	IDENTIDAD_CORROBORADA	2003051–2003055; diálogo filial y char.dat 443; familia de eventos talk17
 EXTRA	2003055	talk17_jp.dat	77	0x59F6	28872	1	話者未確定（顔ID 2980）	ROSTRO	2980	アクタレヨ	Madre de Axel	IDENTIDAD_CORROBORADA	2003051–2003055; diálogo filial y char.dat 443; familia de eventos talk17
 EXTRA	2003056	talk17_jp.dat	78	0x5A9A	28880	1	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-EXTRA	2003056	talk17_jp.dat	78	0x5A9A	28884	2	話者未確定（顔ID 3023）	ROSTRO	3023	大女優	Gran actriz	CANDIDATO	1805; etiqueta de incorporación próxima
+EXTRA	2003056	talk17_jp.dat	78	0x5A9A	28884	2	話者未確定（顔ID 3023）	ROSTRO	3023	大女優	Gran actriz	IDENTIDAD_CORROBORADA	1805, JP 16403–16411: se denomina 大女優 y aviso de incorporación
 EXTRA	2003056	talk17_jp.dat	78	0x5A9A	28889	3	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 EXTRA	2003069	talk17_jp.dat	82	0x5B79	28894	1	話者未確定	SIN_ID		表示文	Texto de inspección/narración	NO_INTERLOCUTOR	Enunciado descriptivo de objeto/evento
 EXTRA	2003061	talk17_jp.dat	83	0x5BC8	28900	1	話者未確定（顔ID 2981）	ROSTRO	2981	アクタレオ	Aktareo	IDENTIDAD_CORROBORADA	2003069 lápida y diálogos hermano; familia de eventos talk17
@@ -4931,7 +4931,7 @@ EXTRA	2003085	talk17_jp.dat	111	0x6614	29049	1	話者未確定（顔ID 2983）	R
 EXTRA	2003086	talk17_jp.dat	112	0x665B	29054	1	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 EXTRA	2003087	talk17_jp.dat	113	0x66E5	29061	1	話者未確定（顔ID 2983）	ROSTRO	2983	アクタレン	Aktaren	IDENTIDAD_CORROBORADA	2003089 lápida; restringir a 200308x; familia de eventos talk17
 EXTRA	2003088	talk17_jp.dat	114	0x676C	29068	1	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-EXTRA	2003088	talk17_jp.dat	114	0x676C	29073	2	話者未確定（顔ID 3024）	ROSTRO	3024	主役Ｂ	Protagonista B	CANDIDATO	1902; etiqueta incorporación 1905
+EXTRA	2003088	talk17_jp.dat	114	0x676C	29073	2	話者未確定（顔ID 3024）	ROSTRO	3024	主役Ｂ	Protagonista B	IDENTIDAD_CORROBORADA	1905, JP 16854–16865: aviso de incorporación identifica 主役Ｂ
 EXTRA	2003099	talk17_jp.dat	120	0x687E	29079	1	話者未確定	SIN_ID		表示文	Texto de inspección/narración	NO_INTERLOCUTOR	Enunciado descriptivo de objeto/evento
 EXTRA	2003091	talk17_jp.dat	121	0x68CD	29085	1	話者未確定（顔ID 2984）	ROSTRO	2984	アクターロ	Aktaro	IDENTIDAD_CORROBORADA	2003099 lápida; habla infantil; familia de eventos talk17
 EXTRA	2003092	talk17_jp.dat	122	0x6900	29090	1	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
@@ -4945,13 +4945,13 @@ EXTRA	2003109	talk17_jp.dat	134	0x6BDD	29134	1	話者未確定	SIN_ID		表示文
 EXTRA	2003101	talk17_jp.dat	135	0x6C32	29141	1	話者未確定（顔ID 6430）	ROSTRO	6430	ネコサーベル	Nekosaber	CANDIDATO	200310x; lápida 2003109, habla felina
 EXTRA	2003102	talk17_jp.dat	136	0x6C71	29146	1	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 EXTRA	2003103	talk17_jp.dat	137	0x6CD5	29152	1	話者未確定（顔ID 6430）	ROSTRO	6430	ネコサーベル	Nekosaber	CANDIDATO	200310x; lápida 2003109, habla felina
-EXTRA	2003104	talk17_jp.dat	138	0x6D14	29157	1	話者未確定（顔ID 3020）	ROSTRO	3020	ローザ	Rosa	CANDIDATO	1704/200310x; habla felina, posible Akuranger rosa
+EXTRA	2003104	talk17_jp.dat	138	0x6D14	29157	1	話者未確定（顔ID 3020）	ROSTRO	3020	アクピンク	Akuranger rosa	IDENTIDAD_CORROBORADA	1704, JP 15654–15676: se atribuye puesto アクピンク; aviso de incorporación; Rosa como nombre de tabla candidato
 EXTRA	2003104	talk17_jp.dat	138	0x6D14	29160	2	話者未確定（顔ID 6430）	ROSTRO	6430	ネコサーベル	Nekosaber	CANDIDATO	200310x; lápida 2003109, habla felina
 EXTRA	2003105	talk17_jp.dat	139	0x6DF0	29169	1	話者未確定（顔ID 6430）	ROSTRO	6430	ネコサーベル	Nekosaber	CANDIDATO	200310x; lápida 2003109, habla felina
 EXTRA	2003106	talk17_jp.dat	140	0x6E79	29176	1	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-EXTRA	2003106	talk17_jp.dat	140	0x6E79	29180	2	話者未確定（顔ID 3020）	ROSTRO	3020	ローザ	Rosa	CANDIDATO	1704/200310x; habla felina, posible Akuranger rosa
+EXTRA	2003106	talk17_jp.dat	140	0x6E79	29180	2	話者未確定（顔ID 3020）	ROSTRO	3020	アクピンク	Akuranger rosa	IDENTIDAD_CORROBORADA	1704, JP 15654–15676: se atribuye puesto アクピンク; aviso de incorporación; Rosa como nombre de tabla candidato
 EXTRA	2003107	talk17_jp.dat	141	0x6F24	29186	1	話者未確定（顔ID 6430）	ROSTRO	6430	ネコサーベル	Nekosaber	CANDIDATO	200310x; lápida 2003109, habla felina
-EXTRA	2003108	talk17_jp.dat	142	0x6F77	29191	1	話者未確定（顔ID 3023）	ROSTRO	3023	大女優	Gran actriz	CANDIDATO	1805; etiqueta de incorporación próxima
+EXTRA	2003108	talk17_jp.dat	142	0x6F77	29191	1	話者未確定（顔ID 3023）	ROSTRO	3023	大女優	Gran actriz	IDENTIDAD_CORROBORADA	1805, JP 16403–16411: se denomina 大女優 y aviso de incorporación
 EXTRA	2003108	talk17_jp.dat	142	0x6F77	29196	2	話者未確定（顔ID 6430）	ROSTRO	6430	ネコサーベル	Nekosaber	CANDIDATO	200310x; lápida 2003109, habla felina
 EXTRA	2003209	talk17_jp.dat	145	0x7060	29202	1	話者未確定	SIN_ID		表示文	Texto de inspección/narración	NO_INTERLOCUTOR	Enunciado descriptivo de objeto/evento
 EXTRA	2003201	talk17_jp.dat	146	0x70AD	29208	1	話者未確定（顔ID 3061）	ROSTRO	3061	テンペー	Tenpē	IDENTIDAD_CORROBORADA	Familia de servicio 音楽屋 y lápida 2003209; nombre JP asociado por contexto, no lectura de tabla de rostros
