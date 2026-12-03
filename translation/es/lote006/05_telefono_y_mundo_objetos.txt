@@ -1,0 +1,380 @@
+DISGAEA 2 PORTABLE — LOTE 006 — Parte 5
+Fuente: líneas 20917–21995. Versión de lectura; revisión técnica pendiente.
+Los hablantes sin etiqueta están indeterminados en la fuente.
+
+[Evento 2701001 | talk00.dat | registro 1171 | 0x2543F | 1 ocurrencias]
+¡Has llamado a un número cualquiera de la agenda del móvil!
+Riiing, riiing, riiing...
+Clic.
+«¿Diga? Aquí el cuartel general del Escuadrón Arcoíris. ¡¿Qué?! ¡¿Necesitas ayuda?!»
+«¡Defensores de la justicia, Escuadrón Arcoíris Nijiranger! ¡Si nos llamas, acudimos el mismo día!»
+«¡Vamos para allá! ¡Espéranos! ¡No se te ocurra resolverlo por tu cuenta!»
+[Evento 2702001 | talk00.dat | registro 1172 | 0x255B1 | 1 ocurrencias]
+¡Has llamado a al héroe de la Tierra usando la agenda del móvil!
+Riiing, riiing, riiing...
+Clic.
+«¿Diga? Soy Kurtis, el 38.º héroe de la Tierra. ¡¿Qué?! ¡¿Pides ayuda?!»
+«No. Cada cual debe resolver sus propios combates.»
+«...Eso quisiera decir, pero abandonar a quien está en apuros deshonraría el nombre del héroe de la Tierra.»
+«¡Iré a ayudarte enseguida, así que espera!»
+[Evento 2702002 | talk00.dat | registro 1173 | 0x2574D | 1 ocurrencias]
+¡Has llamado a al héroe de la Tierra usando la agenda del móvil!
+Riiing, riiing, riiing...
+Clic.
+«¿Diga? Soy Kurtis, el 38.º héroe de la Tierra. ¡¿Qué?! ¡¿Otra vez necesitas ayuda?!»
+«¿No te dije que cada cual debe resolver sus propios combates?»
+«Si dependes de los demás, nunca llegarás a valerte por ti mismo.»
+«Bueno, da igual. Ayudar a los débiles también es deber del héroe de la Tierra.»
+«¡Iré a ayudarte enseguida, así que espera! ¡No se te ocurra morir!»
+[Evento 2702003 | talk00.dat | registro 1174 | 0x25916 | 1 ocurrencias]
+¡Has llamado a al héroe de la Tierra usando la agenda del móvil!
+Riiing, riiing, riiing...
+Clic.
+«¿Diga? Soy Kurtis, el 38.º héroe de la Tierra. ¡¿Qué?! ¡¿Otra vez vosotros?!»
+«En fin... ¿Hasta cuándo pensáis obligarme a cuidar de unos mocosos?»
+«...Aunque tampoco es desagradable que cuenten conmigo.»
+«¡Muy bien! ¡Voy a ayudaros ahora mismo!»
+[Evento 2702004 | talk00.dat | registro 1175 | 0x25A9A | 1 ocurrencias]
+¡Has llamado a un número cualquiera de la agenda del móvil!
+Riiing, riiing, riiing...
+Clic.
+«¿Diga? Soy Kurtis, el 38.º héroe de la Tierra. ¡¿Qué?! ¡¿Necesitáis ayuda?!»
+«¿Pero qué pasa? ¡Qué poco valor tenéis!»
+«¡No recuerdo haber hecho amistad con tipos tan lamentables que se acobardan antes de empezar a luchar!»
+[Evento 2703001 | talk00.dat | registro 1176 | 0x25BFA | 1 ocurrencias]
+¡Has llamado a al héroe oscuro para gastarle una broma telefónica usando la agenda del móvil!
+Riiing, riiing, riiing...
+Clic.
+«¡Aquí habla la admiración de todos, nuestra peor pesadilla! ¡El gran Axel, el héroe oscuro!»
+«¡¿Eh?! ¡¿Necesitáis ayuda?!»
+«¡Entendido! ¡Pero lamentablemente no puedo ir enseguida!»
+«¡¿Por qué?! ¡Porque los héroes siempre llegan tarde!»
+(Je, je, je... Aunque diga eso, ¡voy enseguida porque quiero salir en escena!)
+[Evento 2711001 | talk00.dat | registro 1177 | 0x25DD4 | 1 ocurrencias]
+¡Has llamado a «Pizza Demoníaca» usando la agenda del móvil!
+Riiing, riiing, riiing...
+Clic.
+«¡Aquí Pizza Demoníaca! ¿Una pizza a domicilio? ¡Entendido!»
+«Nuestra única virtud es la rapidez, ¡así que se la llevaremos enseguida!»
+[Evento 2721001 | talk00.dat | registro 1178 | 0x25EED | 1 ocurrencias]
+¡Has llamado a «Financiera Zenisky» usando la agenda del móvil!
+Riiing, riiing, riiing...
+Clic.
+«Aquí Financiera Zenisky, los usureros sin escrúpulos que prestan a cualquiera en cualquier momento, moneditas.»
+«¡Je, je, je! ¡Vas a devolvernos hasta la última moneda del dinero que te prestamos el mes pasado, moneditas!»
+[Evento 2722001 | talk00.dat | registro 1179 | 0x2602E | 1 ocurrencias]
+¡Has llamado a «Financiera Zenisky» usando la agenda del móvil!
+Riiing, riiing, riiing...
+Clic.
+«Aquí Financiera Zenisky, los usureros sin escrúpulos que prestan a cualquiera en cualquier momento, moneditas.»
+«Ah, eres tú. Aceptamos el préstamo que solicitaste, moneditas.»
+«A cambio, algún día tendrás que devolverlo con todos sus intereses, ¿eh, moneditas?»
+[Evento 2731001 | talk00.dat | registro 1180 | 0x261A6 | 1 ocurrencias]
+¡Has llamado a la sede del Partido de los Fantasmas de la Asamblea Oscura usando la agenda del móvil!
+Riiing, riiing, riiing...
+Clic.
+«Aquí la sede del Partido de los Fantasmas, aficionados a las siestas.»
+«Sí, sí... Comprendo. ¿La próxima propuesta de la Asamblea Oscura es “Permitir las siestas durante las sesiones”?»
+«Entendido. Informaré a los diputados del partido para que voten a favor. Gracias por haberse tomado la molestia de darnos el chivatazo.»
+[Evento 2732001 | talk00.dat | registro 1181 | 0x2633A | 1 ocurrencias]
+¡Has llamado a la sede del Partido de los Orcos Pequeños de la Asamblea Oscura usando la agenda del móvil!
+Riiing, riiing, riiing...
+Clic.
+«¡Aquí la sede del Partido de los Orcos Pequeños, grandes aficionados a las chicas!»
+«Oinc, oinc... ¡Comprendo! ¡¿La próxima propuesta de la Asamblea Oscura es “Quiero que todos los personajes femeninos lleven traje de baño”?!»
+«¡Naturalmente que votaremos a favor! ¡Se lo comunicaré sin falta a todos nuestros diputados! ¡Qué ganas, oinc!»
+[Evento 2733001 | talk00.dat | registro 1182 | 0x264EE | 1 ocurrencias]
+¡Has llamado a la sede del Partido de los Dragones Blancos de la Asamblea Oscura usando la agenda del móvil!
+Riiing, riiing, riiing...
+Clic.
+«Aquí la sede del Partido de los Dragones Blancos, célebre por amar la justicia y no tolerar la corrupción.»
+«¿Qué? ¿La próxima propuesta de la Asamblea es “Desterrar para siempre la corrupción de la Asamblea”?»
+«¡Qué magnífico deseo ha formulado esa persona! ¡Hemos de lograr que se apruebe sin falta!»
+«¡Gracias por avisarnos! ¡En la próxima sesión, nuestro partido votará a favor!»
+[Evento 2734001 | talk00.dat | registro 1183 | 0x266BD | 1 ocurrencias]
+¡Has llamado a la sede del Partido de los Hombres Polilla de la Asamblea Oscura usando la agenda del móvil!
+Riiing, riiing, riiing...
+Clic.
+«Sí, ¿diga? Aquí la sede del Partido de los Hombres Polilla, orgullosos de nuestra posición mediocre en la Asamblea Oscura.»
+«¡¿Q-q-qué dice?! ¡¿La próxima propuesta es “Elevar la posición del Partido de los Hombres Polilla”?!»
+«¡Llevamos miles de años en una posición mediocre! ¡Por fin ha llegado la hora de que nuestro partido vea la luz! ¡Qué emoción!»
+«¡Por supuesto, los hombres polilla votaremos a favor en la próxima sesión! ¡Gracias por tan buenas noticias!»
+[Evento 2735001 | talk00.dat | registro 1184 | 0x268E6 | 1 ocurrencias]
+¡Has llamado a la sede del Partido de los Gólems de Madera de la Asamblea Oscura usando la agenda del móvil!
+Riiing, riiing, riiing...
+Clic.
+«Aquí la sede del Partido de los Gólems de Madera, que cuenta con una fuerza enorme en la Asamblea Oscura. ¿Qué quieres?»
+«¡¿QUÉ?! ¡¿La próxima propuesta es “Expulsar para siempre al Partido de los Bakiel”?!»
+«¡Entendido! ¡Por el nombre de nuestro partido, los expulsaremos sin falta!»
+[Evento 2736001 | talk00.dat | registro 1185 | 0x26A70 | 1 ocurrencias]
+¡Has llamado a la sede del Partido de los Bakiel de la Asamblea Oscura usando la agenda del móvil!
+Riiing, riiing, riiing...
+Clic.
+«¿Quién eres? ¿Sabes que has llamado a la sede del Partido de los Bakiel, que hace callar hasta a los niños que lloran?»
+«¡¿Qué?! ¡¿La próxima propuesta es “Exterminar al Partido de los Gólems de Madera”?!»
+«¡Ja, ja, ja, ja! ¡Ese sí que es un deseo genial!»
+«¡Por supuesto, nosotros votaremos a favor! ¡Déjalo en nuestras manos!»
+[Evento 2791001 | talk00.dat | registro 1186 | 0x26C39 | 1 ocurrencias]
+¡Has llamado a un número cualquiera de la agenda del móvil!
+Riiing, riiing, riiing...
+Riiing, riiing, riiing...
+Clic.
+«...¡¡Has fallado!!»
+[Evento 2792001 | talk00.dat | registro 1187 | 0x26D0A | 1 ocurrencias]
+¡Has llamado a «Satoru» usando la agenda del móvil!
+Riiing, riiing, riiing...
+Riiing, riiing, riiing...
+Clic.
+«...Soy Satoru. Te diré tu futuro.»
+«Tu futuro es...»
+[Evento 2793001 | talk00.dat | registro 1188 | 0x26E18 | 1 ocurrencias]
+¡Has llamado a un número cualquiera de la agenda del móvil!
+Riiing, riiing, riiing...
+Riiing, riiing, riiing...
+Clic.
+Parece que la llamada no conecta...
+[Evento 2799001 | talk00.dat | registro 1189 | 0x26EF3 | 1 ocurrencias]
+¡Has llamado a un número cualquiera de la agenda del móvil!
+Riiing, riiing, riiing...
+Riiing, riiing, riiing...
+Parece que dentro de la Asamblea no hay conexión telefónica...
+[Evento 3000001 | talk00.dat | registro 1250 | 0x271F8 | 1 ocurrencias]
+Interlocutor no identificado (rostro 2010): ¿Quieres volver al Mundo de los Objetos?
+Interlocutor no identificado:
+・Volver al Mundo de los Objetos
+・Quedarse aquí
+[Evento 3001001 | talk00.dat | registro 1251 | 0x27266 | 1 ocurrencias]
+Interlocutor no identificado (rostro 2140): Bienvenido al hospital del Mundo de los Objetos.
+[Evento 3002001 | talk00.dat | registro 1252 | 0x272AA | 1 ocurrencias]
+Interlocutor no identificado (rostro 2160): Bienvenido. Te damos la bienvenida a la sucursal de la Compañía Rosen Queen en el Mundo de los Objetos. Solo podrás comprar una vez. Procura comprar todo lo que necesites para no arrepentirte después.
+[Evento 3002002 | talk00.dat | registro 1253 | 0x27371 | 1 ocurrencias]
+Interlocutor no identificado (rostro 2160): Gracias por tu visita. Esperamos volver a verte.
+[Evento 3003001 | talk00.dat | registro 1254 | 0x273D1 | 1 ocurrencias]
+Prinny: Bienvenido, colega. ¡Bienvenido a la tienda de móviles, colega! Solo podrás comprar una vez, colega. Compra todo lo que necesites para no arrepentirte después, colega.
+[Evento 3003002 | talk00.dat | registro 1255 | 0x2748E | 1 ocurrencias]
+Prinny: Gracias por tu visita, colega. Esperamos volver a verte, colega.
+[Evento 3003003 | talk00.dat | registro 1256 | 0x274FE | 1 ocurrencias]
+Prinny: ¡No sé qué hacer si me hablas tanto, colega!
+[Evento 3003004 | talk00.dat | registro 1257 | 0x27548 | 1 ocurrencias]
+Prinny: ...
+[Evento 3003005 | talk00.dat | registro 1258 | 0x2757E | 1 ocurrencias]
+Prinny: ¡Ya no aguanto más, colega! ¡Rebelión, colega! ¡Revolución, colega! ¡A derrocar a los de arriba, colega!
+[Evento 3004001 | talk00.dat | registro 1259 | 0x275EA | 1 ocurrencias]
+Interlocutor no identificado (rostro 2030): Bienvenido. Te damos la bienvenida a la tienda especializada en sobornos. Solo podrás comprar una vez. Procura comprar todo lo que necesites para no arrepentirte después.
+[Evento 3004002 | talk00.dat | registro 1260 | 0x27699 | 1 ocurrencias]
+Interlocutor no identificado (rostro 2030): Gracias por tu visita. Esperamos volver a verte.
+[Evento 3010001 | talk00.dat | registro 1261 | 0x276FF | 1 ocurrencias]
+Interlocutor no identificado (rostro 1032): Bienvenido. Te damos la bienvenida a la tienda de pociones de maná. Solo podrás comprar una vez. Procura comprar todo lo que necesites para no arrepentirte después.
+[Evento 3010002 | talk00.dat | registro 1262 | 0x277B2 | 1 ocurrencias]
+Interlocutor no identificado (rostro 1032): Gracias por tu visita. Esperamos volver a verte.
+[Evento 3005001 | talk00.dat | registro 1263 | 0x27818 | 1 ocurrencias]
+Interlocutor no identificado (rostro 2040): Bienvenido. Te damos la bienvenida al paraíso de ensueño, «La habitación de Empusa». [￥] Te haremos soñar largo y tendido con cosas divertidas. [￥] Por cierto, ¿cómo prefieres pagar?
+Interlocutor no identificado:
+・10 000 HL
+・Trabajo físico
+・Salir corriendo
+[Evento 3005002 | talk00.dat | registro 1264 | 0x27926 | 1 ocurrencias]
+Interlocutor no identificado (rostro 2040): Vuelve pronto. Je, je. [￥]
+[Evento 3005003 | talk00.dat | registro 1265 | 0x27962 | 1 ocurrencias]
+Interlocutor no identificado (rostro 2040): ¡A nadie le gustan los hombres pesados! ¡Te daré un escarmiento con el servicio superduro!
+[Evento 3005011 | talk00.dat | registro 1266 | 0x279D6 | 1 ocurrencias]
+Interlocutor no identificado (rostro 2040): Tómate tu tiempo y diviértete. Je, je. [￥]
+[Evento 3005012 | talk00.dat | registro 1267 | 0x27A23 | 1 ocurrencias]
+Interlocutor no identificado (rostro 2040): Vaya, parece que no tienes suficientes HL. Lávate la cara y vuelve a intentarlo. Je, je. [￥]
+[Evento 3005021 | talk00.dat | registro 1268 | 0x27A87 | 1 ocurrencias]
+Interlocutor no identificado (rostro 2040): Diviértete mucho. Je, je. [￥]
+[Evento 3005031 | talk00.dat | registro 1269 | 0x27AD4 | 1 ocurrencias]
+Interlocutor no identificado (rostro 2040): Vuelve pronto. Je, je. [￥]
+[Evento 3005041 | talk00.dat | registro 1270 | 0x27B0C | 1 ocurrencias]
+Interlocutor no identificado (rostro 2042): Hoy voy a mimarte mucho. No te dejaré marchar hasta mañana por la mañana. [￥]
+[Evento 3005051 | talk00.dat | registro 1271 | 0x27B68 | 1 ocurrencias]
+Interlocutor no identificado (rostro 2054): Te haré tener dulces sueños. No tienes nada que temer, relájate... [￥]
+[Evento 3005061 | talk00.dat | registro 1272 | 0x27BC6 | 1 ocurrencias]
+Interlocutor no identificado (rostro 2140): Je, je. [￥] Bienvenido al país de los sueños.
+[Evento 3006001 | talk00.dat | registro 1273 | 0x27C08 | 1 ocurrencias]
+Interlocutor no identificado (rostro 1110): Bienvenido. Soy un adivino que predice la fortuna de los objetos. Te adivinaré la fortuna del objeto en el que ahora mismo estás adentrándote... ¿Deseas que lo haga?
+Interlocutor no identificado:
+・Sí, por favor
+・No, gracias
+[Evento 3006010 | talk00.dat | registro 1274 | 0x27CF2 | 1 ocurrencias]
+Interlocutor no identificado (rostro 1110): Mmm... La fortuna de este objeto es... ¡Gran fortuna! Vuelve cuando quieras.
+[Evento 3006011 | talk00.dat | registro 1275 | 0x27D67 | 1 ocurrencias]
+Interlocutor no identificado (rostro 1110): Qué lástima... Vuelve cuando te apetezca.
+[Evento 3006012 | talk00.dat | registro 1276 | 0x27DBD | 1 ocurrencias]
+Interlocutor no identificado (rostro 1110): Por hoy he cerrado la tienda. Vuelve cuando quieras.
+[Evento 3006013 | talk00.dat | registro 1277 | 0x27E0B | 1 ocurrencias]
+Interlocutor no identificado (rostro 1110): ¡Ya te he dicho que regreses en otra ocasión! ¡A alguien como tú le espera un CASTIGO DIVINO!
+[Evento 3007001 | talk00.dat | registro 1278 | 0x27E85 | 1 ocurrencias]
+Interlocutor no identificado (rostro 1110): Bienvenido. Soy un adivino que predice la fortuna de los objetos. Te adivinaré la fortuna del objeto en el que ahora mismo estás adentrándote... ¿Deseas que lo haga?
+Interlocutor no identificado:
+・Sí, por favor
+・No, gracias
+[Evento 3007010 | talk00.dat | registro 1279 | 0x27F6F | 1 ocurrencias]
+Interlocutor no identificado (rostro 1110): Mmm... La fortuna de este objeto es... ¡Pequeña fortuna! Vuelve cuando quieras.
+[Evento 3007011 | talk00.dat | registro 1280 | 0x27FE4 | 1 ocurrencias]
+Interlocutor no identificado (rostro 1110): Qué lástima... Vuelve cuando te apetezca.
+[Evento 3008001 | talk00.dat | registro 1281 | 0x2803A | 1 ocurrencias]
+Interlocutor no identificado (rostro 1110): Bienvenido. Soy un adivino que predice la fortuna de los objetos. Te adivinaré la fortuna del objeto en el que ahora mismo estás adentrándote... ¿Deseas que lo haga?
+Interlocutor no identificado:
+・Sí, por favor
+・No, gracias
+[Evento 3008010 | talk00.dat | registro 1282 | 0x28124 | 1 ocurrencias]
+Interlocutor no identificado (rostro 1110): Mmm... La fortuna de este objeto es... ¡Infortunio! Vuelve cuando quieras.
+[Evento 3008011 | talk00.dat | registro 1283 | 0x28197 | 1 ocurrencias]
+Interlocutor no identificado (rostro 1110): Qué lástima... Vuelve cuando te apetezca.
+[Evento 3009001 | talk00.dat | registro 1284 | 0x281ED | 1 ocurrencias]
+Interlocutor no identificado (rostro 1110): Bienvenido. Soy un adivino que predice la fortuna de los objetos. Te adivinaré la fortuna del objeto en el que ahora mismo estás adentrándote... ¿Deseas que lo haga?
+Interlocutor no identificado:
+・Sí, por favor
+・No, gracias
+[Evento 3009010 | talk00.dat | registro 1285 | 0x282D7 | 1 ocurrencias]
+Interlocutor no identificado (rostro 1110): Mmm... La fortuna de este objeto es... ¡Gran infortunio! Vuelve cuando quieras.
+[Evento 3009011 | talk00.dat | registro 1286 | 0x2834C | 1 ocurrencias]
+Interlocutor no identificado (rostro 1110): Qué lástima... Vuelve cuando te apetezca.
+[Evento 3014001 | talk00.dat | registro 1287 | 0x283A2 | 1 ocurrencias]
+Interlocutor no identificado (rostro 2060): ¡¡JA, JA, JA, JA!! ¡Soy el Rey de los Guardianes del Cofre de Mi Corazón! ¡Joven temerario! ¡Derrótame y hazte dignamente con el cofre! ...Por supuesto que vas a desafiarme, ¿verdad?
+Interlocutor no identificado:
+・Por supuesto, luchar
+・No, gracias
+[Evento 3014010 | talk00.dat | registro 1288 | 0x284C0 | 1 ocurrencias]
+Interlocutor no identificado (rostro 2060): ¡Eso sí que es ser un hombre! ¡Luchemos en buena lid!
+[Evento 3014011 | talk00.dat | registro 1289 | 0x2851A | 1 ocurrencias]
+Interlocutor no identificado (rostro 2060): ¡Cobarde! ¡Vuelve a intentarlo en otra ocasión!
+[Evento 3014101 | talk00.dat | registro 1290 | 0x28574 | 1 ocurrencias]
+El cofre está cerrado con llave...
+[Evento 3014102 | talk00.dat | registro 1291 | 0x285BA | 1 ocurrencias]
+El cofre está cerrado con llave...
+Interlocutor no identificado (rostro 2060): No me ignores, por fiiis... [￥]
+[Evento 3014103 | talk00.dat | registro 1292 | 0x28631 | 1 ocurrencias]
+El cofre está cerrado con llave...
+[Evento 3015000 | talk00.dat | registro 1293 | 0x28673 | 1 ocurrencias]
+Interlocutor no identificado (rostro 3512): ¡Eh, eh, eh, eh! ¡Hay que tener valor para entrar en nuestro territorio! ¿Nos estás subestimando porque nos crees unos enclenques? ¡Comprueba con tus propios ojos si lo somos!
+[Evento 3015100 | talk00.dat | registro 1294 | 0x2874D | 1 ocurrencias]
+Interlocutor no identificado (rostro 3512): ¡Eh, eh, eh, eh! ¿Qué tal? Ya habrás comprendido muy bien de lo que somos capaces, ¿verdad? Por hoy te dejaremos en paz. ¡No vuelvas a mostrarnos esa cara!
+[Evento 3016000 | talk00.dat | registro 1295 | 0x28812 | 1 ocurrencias]
+Interlocutor no identificado (rostro 3513): Aah, uuh. Quiero comer carne... Déjame comer tu carne...
+[Evento 3016100 | talk00.dat | registro 1296 | 0x2887C | 1 ocurrencias]
+Interlocutor no identificado (rostro 3513): Aah, uuh. No sabéis nada bien... Quiero comer carne más sabrosa...
+[Evento 3017000 | talk00.dat | registro 1297 | 0x288EB | 1 ocurrencias]
+Interlocutor no identificado (rostro 3514): ¿Vaya? Entrar en la habitación de una dama sin llamar... Qué persona tan descortés. Te daré un escarmiento. [￥]
+[Evento 3017100 | talk00.dat | registro 1298 | 0x28979 | 1 ocurrencias]
+Interlocutor no identificado (rostro 3514): ¿Te ha gustado mi escarmiento? Si quieres más, la próxima vez te daré una clase particular. [￥]
+[Evento 3018000 | talk00.dat | registro 1299 | 0x28A06 | 1 ocurrencias]
+Interlocutor no identificado (rostro 3515): ¡¿MIAAAU?! ¡Espiar de repente la habitación de una chica! ¡Pervertido! ¡Descarado! ¡Ahora ya no podré casarme! ¡¡Hazte responsable!!
+[Evento 3018100 | talk00.dat | registro 1300 | 0x28ABA | 1 ocurrencias]
+Interlocutor no identificado (rostro 3515): Miaaau, qué alivio. Ya me he desahogado bastante y no eres mi tipo, así que puedes marcharte.
+[Evento 3019000 | talk00.dat | registro 1301 | 0x28B3D | 1 ocurrencias]
+Interlocutor no identificado (rostro 3516): ¿Quién osa perturbar mi sueño...? Necio humano. Lamenta tu ignorancia y tu temeridad...
+[Evento 3019100 | talk00.dat | registro 1302 | 0x28BC1 | 1 ocurrencias]
+Interlocutor no identificado (rostro 3516): Admirable... Has resistido nuestro furioso ataque... Joven humano... Te reconozco como un guerrero hecho y derecho...
+[Evento 3020000 | talk00.dat | registro 1303 | 0x28C54 | 1 ocurrencias]
+Interlocutor no identificado (rostro 3517): ¡M-menudo susto, colega! ¿Acaso habéis visto lo que llevamos dentro...? ¡Ahora que conocéis nuestro secreto, no podemos dejaros marchar con vida, colega!
+Interlocutor no identificado: ¡Entregadnos vuestras vidas, colega!
+[Evento 3020100 | talk00.dat | registro 1304 | 0x28D2E | 1 ocurrencias]
+Interlocutor no identificado (rostro 3517): Uf... Uf... ¿Eh? ¿Por qué estamos luchando, colega? A ver... ...Ya se me ha olvidado, colega. Seguro que no era nada importante, colega.
+[Evento 3021000 | talk00.dat | registro 1305 | 0x28DE3 | 1 ocurrencias]
+Interlocutor no identificado (rostro 3518): ¡Oinc! ¡Oinc, oinc! (¡Enemigos! ¡Han llegado los enemigos!) ¡Oinc, oinc, oinc! ¡OINC! (¡A los puestos de combate! ¡¡Al ataque!!)
+[Evento 3021100 | talk00.dat | registro 1306 | 0x28E8D | 1 ocurrencias]
+Interlocutor no identificado (rostro 3518): ¡Oinc, oinc! ¡Oinc, oinc, oinc! (¡No está mal! ¡Veo que no eres cualquiera!) ¡Oinc, oinc, oinc! ¡Oinc, oinc! (¡Me habría gustado conocerte en otro lugar! ¡Hasta otra, camarada!)
+[Evento 3022000 | talk00.dat | registro 1307 | 0x28F58 | 1 ocurrencias]
+Interlocutor no identificado (rostro 3519): Venir hasta aquí... Sí que os sobra el tiempo. Me dais pena, así que os haré compañía.
+[Evento 3022100 | talk00.dat | registro 1308 | 0x28FDE | 1 ocurrencias]
+Interlocutor no identificado (rostro 3519): ¿Habéis conseguido matar el aburrimiento? Cuando volváis a aburriros, venid a jugar.
+[Evento 3023000 | talk00.dat | registro 1309 | 0x29043 | 1 ocurrencias]
+Interlocutor no identificado (rostro 3520): Qué buena es esta sensación viscosa. Pegajoso, viscoso, resbaladizo... Habéis venido a robarme mi viscosidad, ¿verdad? No pienso permitirlo...
+[Evento 3023100 | talk00.dat | registro 1310 | 0x29101 | 1 ocurrencias]
+Interlocutor no identificado (rostro 3520): Mmm... Vosotros también sois bastante viscosos. No sois unos cualquiera... Para no quedarme atrás, yo también seguiré por la senda de la viscosidad hasta cotas todavía más altas...
+[Evento 3024000 | talk00.dat | registro 1311 | 0x291BA | 1 ocurrencias]
+Interlocutor no identificado (rostro 3521): ¡¡Meee habéis vistooo!! Ya que os habéis entrometido en mi vida privada... ¡No puedo dejaros vivir!
+[Evento 3024100 | talk00.dat | registro 1312 | 0x29246 | 1 ocurrencias]
+Interlocutor no identificado (rostro 3521): He sentido tu mirada ardiente durante la lucha. Lo he comprendido todo... ...Te has enamorado de mí, ¿verdad?
+[Evento 3025000 | talk00.dat | registro 1313 | 0x292D9 | 1 ocurrencias]
+Interlocutor no identificado (rostro 3522): Vaya, vaya, gatito. ¿Te has perdido? Entonces este perro policía... ¡te detendrá!
+[Evento 3025100 | talk00.dat | registro 1314 | 0x2936D | 1 ocurrencias]
+Interlocutor no identificado (rostro 3522): Me tomo la molestia de detenerte y encima te resistes. Inadmisible. ¡No quiero volver a verte la cara! ¡Vete!
+[Evento 3026000 | talk00.dat | registro 1315 | 0x293F4 | 1 ocurrencias]
+Interlocutor no identificado (rostro 3523): Es peligroso andar por el Mundo de los Objetos creyéndote invencible... ¡Porque acaban pasándote cosas como esta!
+[Evento 3026100 | talk00.dat | registro 1316 | 0x2947E | 1 ocurrencias]
+Interlocutor no identificado (rostro 3523): Eres un adversario formidable. Pero recuerda que siempre hay alguien superior a ti. Je, je, je...
+[Evento 3027000 | talk00.dat | registro 1317 | 0x29501 | 1 ocurrencias]
+Interlocutor no identificado (rostro 3524): Has hecho bien en llegar hasta aquí... Juzgaré con mis propios ojos si tu valor es verdadero...
+[Evento 3027100 | talk00.dat | registro 1318 | 0x2958D | 1 ocurrencias]
+Interlocutor no identificado (rostro 3524): He sido testigo de tu valor... Es un honor haber combatido contra un héroe como tú. Si se presenta la ocasión, volveremos a vernos...
+[Evento 3028000 | talk00.dat | registro 1319 | 0x2961C | 1 ocurrencias]
+Interlocutor no identificado (rostro 3525): Rotos los sueños, perduran montes y ríos... Desafié a la Tierra de los Shura, mas mis fuerzas no estuvieron a la altura... Si también aspiras a alcanzar cimas más altas, demuestra que puedes derrotarme con facilidad...
+[Evento 3028100 | talk00.dat | registro 1320 | 0x296E4 | 1 ocurrencias]
+Interlocutor no identificado (rostro 3525): Sí, admirable... Con tu poder quizá seas capaz de hacer temblar aquella Tierra de los Shura...
+[Evento 3029000 | talk00.dat | registro 1321 | 0x2976F | 1 ocurrencias]
+Interlocutor no identificado (rostro 3526): En medio de combates interminables, a veces me pregunto: ¿para qué habré nacido? Pero no encuentro respuesta. ...¡Después de todo, no tengo más que la lucha! ¡Lucharé, lucharé y seguiré luchando!
+Interlocutor no identificado: ¡¡YUJUÚÚÚ!!
+[Evento 3029100 | talk00.dat | registro 1322 | 0x2986F | 1 ocurrencias]
+Interlocutor no identificado (rostro 3526): ¡Qué divertido es luchar! ¡Por eso no puedo dejar de ser un demonio! ¡¡SER DEMONIO ES LO MEJOR!!
+[Evento 3030000 | talk00.dat | registro 1323 | 0x298F2 | 1 ocurrencias]
+Interlocutor no identificado (rostro 3527): Chúpame hasta los huesos. [￥] Vamos, no tengas reparos. [￥]
+[Evento 3030100 | talk00.dat | registro 1324 | 0x2994A | 1 ocurrencias]
+Interlocutor no identificado (rostro 3527): ¿Qué tal ha estado? [￥] ¿Había algo de sustancia? [￥] Si te ha gustado, vuelve a probarme. [￥]
+[Evento 3031000 | talk00.dat | registro 1325 | 0x299BF | 1 ocurrencias]
+Interlocutor no identificado (rostro 3528): ¡Quiquiriquííí! No me asustes así. ¡Casi me hago encima!
+[Evento 3031100 | talk00.dat | registro 1326 | 0x29A35 | 1 ocurrencias]
+Interlocutor no identificado (rostro 3528): ¡Quiquiriquííí! La próxima vez ataca sin dejar que perciban tu presencia. ¡Es el mínimo de cortesía exigible a un demonio!
+[Evento 3032001 | talk00.dat | registro 1327 | 0x29ABA | 1 ocurrencias]
+Interlocutor no identificado (rostro 3529): ¡Saludos! ¡Bienvenido al dojo Rosen Queen! ¡Si pagas, obtendrás el certificado de maestro el mismo día! ¡Peeero solo tienes una oportunidad!
+[Evento 3032002 | talk00.dat | registro 1328 | 0x29B5B | 1 ocurrencias]
+Interlocutor no identificado (rostro 3529): ¡El camino del entrenamiento no tiene fin! ¡Sigue perfeccionando tus técnicas!
+[Evento 3033000 | talk00.dat | registro 1329 | 0x29BBD | 1 ocurrencias]
+Interlocutor no identificado (rostro 3530): ¡Oinc, oinc! Hoy descansamos de nuestro oficio de piratas dimensionales. Tampoco está mal olvidarse de la lucha de vez en cuando y pasar el rato tranquilamente.
+[Evento 3033100 | talk00.dat | registro 1330 | 0x29C4E | 1 ocurrencias]
+Interlocutor no identificado (rostro 3531): ¡Oinc, oinc! Os daré información útil a vosotros, que recorréis el Mundo de los Objetos. Si queréis encontrar a los Piratas Orcos, adentraos en una escayola. Es nuestro territorio.
+[Evento 3033101 | talk00.dat | registro 1331 | 0x29D0D | 1 ocurrencias]
+Interlocutor no identificado (rostro 3531): ¡Oinc, oinc! Hace tiempo me contó el jefe que el Pirata Prinny aparece más fácilmente si os adentráis en un arma de fuego. Viaja completamente solo. ¡Qué valor tiene!
+[Evento 3033102 | talk00.dat | registro 1332 | 0x29DCA | 1 ocurrencias]
+Interlocutor no identificado (rostro 3531): ¡Oinc, oinc! Hace tiempo me contó el jefe que los Piratas Ranger aparecen más fácilmente si os adentráis en una espada. Su nombre oficial es Escuadrón Arcoíris Nijiranger.
+[Evento 3033103 | talk00.dat | registro 1333 | 0x29E87 | 1 ocurrencias]
+Interlocutor no identificado (rostro 3531): ¡Oinc, oinc! Hace tiempo me contó el jefe que los Piratas Gallina aparecen más fácilmente si os adentráis en un hacha. Ese tipo lleva un montón de cofres.
+[Evento 3033104 | talk00.dat | registro 1334 | 0x29F34 | 1 ocurrencias]
+Interlocutor no identificado (rostro 3531): ¡Oinc, oinc! Hace tiempo me contó el jefe que los Piratas Z recorren toda clase de Mundos de los Objetos, así que no hay ningún objeto en el que aparezcan con mayor facilidad.
+[Evento 3033105 | talk00.dat | registro 1335 | 0x29FE9 | 1 ocurrencias]
+Interlocutor no identificado (rostro 3531): ¡Oinc, oinc! Hace tiempo me contó el jefe que los Piratas Bailarines aparecen más fácilmente si os adentráis en un arco. A mí también me gustaría bailar con ellos.
+[Evento 3033106 | talk00.dat | registro 1336 | 0x2A08E | 1 ocurrencias]
+Interlocutor no identificado (rostro 3531): ¡Oinc, oinc! Hace tiempo me contó el jefe que los Piratas Monjes aparecen más fácilmente si os adentráis en un bastón. ¡Qué geniales son los monjes guerreros!
+[Evento 3033107 | talk00.dat | registro 1337 | 0x2A133 | 1 ocurrencias]
+Interlocutor no identificado (rostro 3531): ¡Oinc, oinc! Hace tiempo me contó el jefe que los Piratas Cazadores aparecen más fácilmente si os adentráis en una armadura. Dicen que se dedican a capturar Inocentes.
+[Evento 3033108 | talk00.dat | registro 1338 | 0x2A1EC | 1 ocurrencias]
+Interlocutor no identificado (rostro 3531): ¡Oinc, oinc! Hace tiempo me contó el jefe que los Piratas Animales aparecen más fácilmente si os adentráis en armas para monstruos. Dicen que son irresistibles para los amantes de los perros.
+[Evento 3033109 | talk00.dat | registro 1339 | 0x2A29B | 1 ocurrencias]
+Interlocutor no identificado (rostro 3531): ¡Oinc, oinc! Hace tiempo me contó el jefe que los Piratas Curvilíneos aparecen más fácilmente si os adentráis en un objeto de tipo Músculo. Todo hombre debería verlos al menos una vez.
+[Evento 3033110 | talk00.dat | registro 1340 | 0x2A34A | 1 ocurrencias]
+Interlocutor no identificado (rostro 3531): ¡Oinc, oinc! Hace tiempo me contó el jefe que los Piratas Náufragos vagan por toda clase de Mundos de los Objetos, así que no hay ningún objeto en el que aparezcan con mayor facilidad.
+[Evento 3033111 | talk00.dat | registro 1341 | 0x2A3FD | 1 ocurrencias]
+Interlocutor no identificado (rostro 3531): ¡Oinc, oinc! Hace tiempo me contó el jefe que los Piratas Tímidos son hábiles con la magia. ¡Aparecen más fácilmente si os adentráis en unas gafas!
+[Evento 3033112 | talk00.dat | registro 1342 | 0x2A498 | 1 ocurrencias]
+Interlocutor no identificado (rostro 3531): ¡Oinc, oinc! Hace tiempo me contó el jefe que los Piratas Ninja aparecen más fácilmente si os adentráis en un arma de puño. Son muchos, así que deben de dar bastante trabajo.
+[Evento 3033113 | talk00.dat | registro 1343 | 0x2A53F | 1 ocurrencias]
+Interlocutor no identificado (rostro 3531): ¡Oinc, oinc! Hace tiempo me contó el jefe que los Piratas de la Puerta aparecen más fácilmente si os adentráis en una lanza. ¡Dicen que la puerta que poseen es impresionante!
+[Evento 3033114 | talk00.dat | registro 1344 | 0x2A5F0 | 1 ocurrencias]
+Interlocutor no identificado (rostro 3531): ¡Oinc, oinc! Hace tiempo me contó el jefe que los Piratas Nuevos Ricos aparecen más fácilmente si os adentráis en un tesoro secreto. Qué bien se vive siendo rico.
+[Evento 3033115 | talk00.dat | registro 1345 | 0x2A691 | 1 ocurrencias]
+Interlocutor no identificado (rostro 3531): ¡Oinc, oinc! Hace tiempo me contó el jefe que los Piratas Rojos aparecen más fácilmente si os adentráis en unos zapatos. Dicen que se entusiasman tanto que dan miedo...
+[Evento 3033200 | talk00.dat | registro 1346 | 0x2A73A | 1 ocurrencias]
+Interlocutor no identificado (rostro 3531): ¡Oinc, oinc! Algún día quisiera ser un hombre elegante y lleno de distinción como el jefe.
+[Evento 3033300 | talk00.dat | registro 1347 | 0x2A7B4 | 1 ocurrencias]
+Interlocutor no identificado (rostro 3531): ¡Oinc! Se rumorea que en las profundidades del Mundo de los Objetos hay un pirata del nivel de un Superrey Demonio. Como compañero de oficio, quisiera medir mis fuerzas con él al menos una vez.
+[Evento 3033400 | talk00.dat | registro 1348 | 0x2A855 | 1 ocurrencias]
+Interlocutor no identificado (rostro 3531): ¡Oinc, oinc, oinc! Qué divertido es ser pirata dimensional. ¡Porque no hace falta estudiar!
+[Evento 3034000 | talk00.dat | registro 1349 | 0x2A8C5 | 1 ocurrencias]
+Interlocutor no identificado (rostro 3532): ¿Conoces la Tierra de los Shura? Si quieres forjar tu carácter de hombre, ve allí... ¿Quieres saber cómo llegar? Reúne todos los fragmentos del mapa.
+[Evento 3035001 | talk00.dat | registro 1350 | 0x2A95E | 1 ocurrencias]
+Interlocutor no identificado (rostro 3533): ¡Bienvenido! ¡Bienvenido a los Grandes Almacenes Galácticos!
+[Evento 3035002 | talk00.dat | registro 1351 | 0x2A9C0 | 1 ocurrencias]
+Interlocutor no identificado (rostro 3533): Es hora de cerrar. ¡Por favor, retírate!
+[Evento 3036001 | talk00.dat | registro 1352 | 0x2AA12 | 1 ocurrencias]
+Soy un Inocente errante. Mi oficio es especialista en rareza. Ya estoy cansado de vagar por ahí. ¿Puedo mudarme a tu objeto?
+¿Trasladar al especialista en rareza?
+・Sí, por favor
+・No, gracias
+[Evento 3036002 | talk00.dat | registro 1353 | 0x2AB0A | 1 ocurrencias]
+¡Trabajaré diligentemente como Inocente!
+[Evento 3036010 | talk00.dat | registro 1354 | 0x2AB50 | 1 ocurrencias]
+Gracias. ¡A partir de ahora trabajaré diligentemente como Inocente!
+[Evento 3036011 | talk00.dat | registro 1355 | 0x2ABB1 | 1 ocurrencias]
+No pasa nada, no pasa nada... Seguiré vagando por ahí un poco más...
