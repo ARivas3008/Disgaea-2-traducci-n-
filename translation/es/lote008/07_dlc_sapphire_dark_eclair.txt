@@ -1,0 +1,178 @@
+DISGAEA 2 PORTABLE — LOTE 008 — Parte 7
+Fuente: líneas 31675–32483. DLC auténticos; variantes conservadas por registro y desplazamiento.
+
+[DLC04] Sapphire
+[Evento 1455 | talk00.dat | registro 1663 | 0x41D6F | DL_JP_00.EDAT]
+Hanako: ¡Hermano!
+Adell: ¡S-sí!
+Hanako: ¿Sabes que hoy Hanako va en serio? ¿Qué clase de adversario fuerte dejaría satisfecho a mi hermano? ¡Llevo toda una semana pensando sin dormir, mientras dormía, y por fin he llegado a una respuesta! ¡Y esta es la respuesta!
+Adell: ¿A qué clase de tipo increíble habrás invocado?
+Rozalin: ¿Esta mujer es una adversaria poderosa?
+Hanako: ¡Sí! ¡He invocado para mi hermano a la princesa más fuerte del universo!
+Adell: Está bien que sea la más fuerte del universo, pero... ¿por qué una princesa?
+Hanako: Porque a ti te gustan las princesas, ¿no, hermano? Ya que iba a invocar a alguien fuerte, pensé que te gustaría que fuera un personaje de princesa.
+Rozalin: Vaya. ¿Así que era eso? Que te gusten tanto las princesas revela unos gustos bastante nobles.
+Adell: ¡No, no! ¡Yo nunca he dicho eso!
+[Evento 1455 | talk00.dat | registro 1665 | 0x420ED | DL_JP_00.EDAT]
+Hanako: ¡Hermano!
+Adell: ¡S-sí!
+Hanako: ¿Sabes que hoy Hanako va en serio? ¿Qué clase de adversario fuerte dejaría satisfecho a mi hermano? ¡Llevo toda una semana pensando sin dormir, mientras dormía, y por fin he llegado a una respuesta! ¡Y esta es la respuesta!
+Adell: ¿A qué clase de tipo increíble habrás invocado?
+Rozalin: ¿Esta mujer es una adversaria poderosa?
+Hanako: ¡Sí! ¡He invocado para mi hermano a la princesa más fuerte del universo!
+Almaz: ¿A-alteza...? ¿Por qué está aquí?
+Sapphire: Oh, ¡pero si es Almaz! Por fin te he encontrado.
+Almaz: Eeeh... Me alegra mucho encontrarla, princesa, pero ¿por qué es usted la «princesa más fuerte del universo»?
+Hanako: ¡Naturalmente, porque a mi hermano le gustan las princesas! Ya que iba a invocar a alguien fuerte, pensé que sería mejor que fuera un personaje de princesa.
+Almaz: ¡¿Eeeh?! ¿E-en serio...?
+Rozalin: Vaya. ¿Así que era eso? Que te gusten tanto las princesas revela unos gustos bastante nobles.
+Adell: ¡No, no! ¡Yo nunca he dicho eso!
+[Evento 1474 | talk00.dat | registro 1667 | 0x42544 | DL_JP_00.EDAT]
+Adell: ...A-además, no es que me gusten las princesas, sino que tú...
+Rozalin: ¡N-necio! ¡¿A qué viene decir eso tan de repente?!
+Hanako: Sí, sí, ya sabemos que sois una pareja de tórtolos idiotas. ¿Podrías ocuparte de esta princesa?
+[Evento 1474 | talk00.dat | registro 1669 | 0x4269B | DL_JP_00.EDAT]
+Adell: No es que me gusten las princesas. Intentábamos invocar al rey demonio Zenon y, por casualidad, apareció esta...
+Rozalin: Mmm. Eso suena mucho a excusa. Si me invocaste para satisfacer tus propios gustos (deseos), tendré que cambiar la opinión que tengo de ti.
+Hanako: Sí, será mejor que tengas cuidado. Parece que los hombres tienen debilidad por los uniformes, las princesas, las hermanitas y esas cosas.
+Rozalin: Como tú también eres una hermana pequeña, ten cuidado.
+Hanako: ¡Sí!
+Adell: ¡¡NO DIGAS QUE SÍ!! ¡¡Yo no tengo esos gustos!!
+[Evento 1474 | talk00.dat | registro 1671 | 0x4291E | DL_JP_00.EDAT]
+Adell: No es que me gusten las princesas. Intentábamos invocar al rey demonio Zenon y, por casualidad, apareció esta...
+Rozalin: Mmm. Eso suena mucho a excusa. Si me invocaste para satisfacer tus propios gustos (deseos), tendré que cambiar la opinión que tengo de ti.
+Almaz: Vaya, qué bajeza. Señorita Rozy, señorita Hanako, tengan cuidado.
+Hanako: Parece que los hombres tienen debilidad por los uniformes, las princesas, las hermanitas y esas cosas. Habrá que tener cuidado.
+Rozalin: Como tú también eres una hermana pequeña, ten cuidado.
+Hanako: ¡Sí!
+Adell: ¡¡NO DIGAS QUE SÍ!! ¡¡Yo no tengo esos gustos!!
+[Evento 1475 | talk00.dat | registro 1673 | 0x42BE8 | DL_JP_00.EDAT]
+Sapphire: ...Oíd, ¿hasta cuándo vais a dejarme aquí de lado después de invocarme a vuestro antojo? No sé dónde estoy ni quiénes sois, mas mi credo es asestar el golpe decisivo primero. ¡Acabaré con vosotros sin discusión antes de que acabéis conmigo! ¡Preparaos!
+[Evento 1475 | talk00.dat | registro 1675 | 0x42D34 | DL_JP_00.EDAT]
+Sapphire: ...Oye, ¿hasta cuándo vas a dejarme de lado después de invocarme a vuestro antojo, Almaz?
+Almaz: ¿Eh, alteza? Percibo una fuerza extraña en su voz, o más bien una presión tremenda...
+Sapphire: Habías desaparecido sin que me diera cuenta y llevo muchísimo tiempo buscándote. Y resulta que estás aquí divirtiéndote...
+Almaz: ¡P-perdón! Alteza, hay un motivo muy serio para esto...
+Sapphire: Hay que tener valor para abandonar a tu esposa siendo recién casados...
+Adell: ¿Qué? ¿Recién casados? Eso significa que... ¡¿estáis casados?!
+Rozalin: Vaya. Casarse con una princesa... Almaz es bastante hábil, pese a las apariencias.
+Sapphire: He recorrido todo el mundo demoníaco para encontrarte. Me he hecho considerablemente más fuerte que antes, ¿sabes?
+Almaz: ¡¿A-alteza?! Esa postura es... ¡¡el Golpe Infernal!!
+[Evento 1456 | talk00.dat | registro 1677 | 0x43096 | DL_JP_00.EDAT]
+Adell: ...Eres fuerte. ¿No se supone que normalmente las princesas son las que reciben protección?
+Sapphire: Soy una princesa de armas tomar, algo distinta de las princesas corrientes.
+Adell: ¿D-de armas tomar?
+Sapphire: Soy una princesa. Y lo habitual es que un rey demonio rapte a las princesas. Mas quedarse sentada esperando a que me rapten no va con mi carácter. Por ello he decidido buscar yo misma a los reyes demonio e ir derrotándolos.
+Rozalin: Qué princesa tan combativa. Tendré que seguir su ejemplo.
+Adell: No, no hace falta que sigas su ejemplo.
+Hanako: Oye, hermano, ¿por qué no dejas que esta princesa se una al grupo? Si quiere derrotar a los reyes demonio, ¡vuestro objetivo es el mismo!
+Adell: S-supongo que puede ser verdad...
+Hanako: ¡Mira! ¡La invocación de Hanako sí que es increíble! ¡Ha dejado satisfecho a su hermano!
+Adell: Bueno, satisfecho, lo que se dice satisfecho... ¿verdad?
+Rozalin: No me lo preguntes a mí. Mas para ti, que tanto adoras a las princesas, será un resultado satisfactorio, ¿no?
+Adell: ¡Q-que ya te he dicho que no tengo esos gustos!
+Texto de sistema [inferido]: ¡La princesa Sapphire, uno de esos personajes de princesa que tanto le gustan a Adell, se ha unido al grupo!
+Adell: ¡¡ES UN MALENTENDIDOOOO!!
+[Evento 1456 | talk00.dat | registro 1679 | 0x43537 | DL_JP_00.EDAT]
+Sapphire: Almaz, ¿también tú has estado entrenando mientras yo no estaba?
+Almaz: Por supuesto, alteza... Cof, cof. Mi misión es protegerla durante toda mi vida.
+Sapphire: ...Pues para ser así, me has dejado abandonada durante bastante tiempo.
+Almaz: P-pero ya le digo que hay circunstancias que...
+Adell: Oye... Eres fuerte. ¿No se supone que normalmente las princesas son las que reciben protección?
+Sapphire: Sí. Soy una princesa de armas tomar, algo distinta de las princesas corrientes.
+Adell: ¿D-de armas tomar?
+Sapphire: Soy una princesa. Y lo habitual es que un rey demonio rapte a las princesas. Mas quedarse sentada esperando a que me rapten no va con mi carácter. Por ello he decidido buscar yo misma a los reyes demonio e ir derrotándolos.
+Rozalin: Qué princesa tan combativa. Tendré que seguir su ejemplo.
+Adell: No, no hace falta que sigas su ejemplo.
+Almaz: Así es. Si la princesa es tan fuerte, ¿qué será de mi papel como su protector...? Snif.
+Sapphire: Bien, ahora que he encontrado a Almaz, ¿regresamos ya a nuestro mundo?
+Almaz: Ah, princesa... En realidad, la señorita Hanako solo sabe invocar, así que no podemos regresar a nuestro mundo. Por eso, por mucho que quisiera verla, no podía...
+Sapphire: Vaya, ¿eso era todo? Entonces ya no hay problema, ¿verdad?
+Almaz: ¿Eh? ¿Que no hay problema?
+Sapphire: Aunque no podamos volver a nuestro mundo, estamos juntos, ¿no? [￥]
+Almaz: ¡Es verdad, tiene razón! [￥]
+Texto de sistema [inferido]: ¡Como Almaz estaba aquí, la princesa Sapphire se ha unido al grupo por su cuenta!
+Hanako: Uaaah. Hay una pareja de tórtolos idiotas... Qué pena para ti, hermano, que la princesa esté casada.
+Adell: ¿Qué quieres decir con eso...?
+Hanako: Pero, si el objetivo de la princesa es derrotar a un rey demonio, es el mismo que el tuyo, ¿verdad? ¡Qué bien que se haya unido a nosotros!
+Adell: S-supongo que puede ser verdad...
+Hanako: ¡Mira! ¡La invocación de Hanako sí que es increíble! ¡Ha dejado satisfecho a su hermano!
+Adell: Bueno, satisfecho, lo que se dice satisfecho... ¿verdad?
+Rozalin: No me lo preguntes a mí. Mas para ti, que tanto adoras a las princesas, será un resultado satisfactorio aunque esté casada, ¿no?
+Almaz: Vaya, lo de las princesas pase, pero que te gusten las mujeres casadas es un delito...
+Adell: ¡¡No he dicho ni una sola vez que me gusten las mujeres casadas!!
+Sapphire: Mmm. Que también te gusten las casadas... Tienes un abanico de gustos bastante amplio.
+Adell: ¡Q-que ya te he dicho que no tengo esos gustos!
+Texto de sistema [inferido]: ¡La princesa Sapphire, uno de esos personajes de princesa casada que tanto le gustan a Adell, se ha unido al grupo!
+Adell: ¡¡ES UN MALENTENDIDOOOO!!
+
+[DLC05] Dark Eclair
+[Evento 1457 | talk00.dat | registro 1682 | 0x43F0F | DL_JP_00.EDAT]
+Adell: Oye, ¿por qué se te ha ocurrido que quieres invocar a la princesa de otro país?
+Rozalin: Existen incontables mundos demoníacos, con naciones y culturas muy diversas. Me ha entrado curiosidad por saber qué otras princesas y damas de sangre real existen aparte de mí.
+[Evento 1476 | talk00.dat | registro 1684 | 0x4403B | DL_JP_00.EDAT]
+Adell: Sapphire, a quien invocamos el otro día, también es una princesa. ¿Todavía quieres ver a otras?
+Rozalin: Las guerreras como esa se apartan de la verdadera senda. Una princesa es alguien que, como yo, posee delicadeza, modales impecables y una belleza que todos envidian. Para restaurar el honor de las princesas del mundo, esta vez hemos de invocar a una princesa como es debido.
+Adell: Una princesa como es debido, ¿eh...?
+[Evento 1476 | talk00.dat | registro 1686 | 0x44222 | DL_JP_00.EDAT]
+Adell: Una princesa, ¿eh...? No tengo ni idea, porque nunca he conocido a ninguna princesa ni dama de sangre real aparte de ti.
+[Evento 1477 | talk00.dat | registro 1688 | 0x442EB | DL_JP_00.EDAT]
+Adell: Si vienen muchas como tú, solo me traerán más problemas...
+Rozalin: ¿Me invocas a tu antojo y ahora dices que soy un estorbo?
+Adell: ¡N-no es eso! No tenemos cosas lujosas, la casa es pequeña y, además, si vienen todavía más mujeres...
+Hanako: ¡Rozalin, ya está todo listo! Mira, según el último ingrediente que añadamos, cambiará la personalidad de la princesa que invoquemos. ¿Qué quieres añadir? A ver... Si añades esto, tendrá una personalidad delicada y...
+Rozalin: Mmm... Pues echaré esto.
+Hanako: ¡¿Uoh?! ¡Hay que tener valor para elegir eso!
+Adell: Oye, oye... ¿Qué has echado?
+Rozalin: He echado algo parecido a una estatua que había al lado...
+Hanako: Sí. Era un objeto maldito.
+Adell: ...Ya tiene delito quien lo echa, pero ¿por qué te molestas tú en poner algo así entre los ingredientes?
+Dark Eclair: ...¿Quiénes sois vosotros? Nunca os había visto...
+Rozalin: H-hemos invocado a una princesa que muestra muchísima piel.
+Adell: ¿Es una princesa del mundo demoníaco?
+Hanako: ¿No es demasiado negra su ropa? ¿No se supone que las princesas llevan vestidos de colores más alegres?
+Rozalin: ¿De qué país eres princesa?
+Dark Eclair: Princesa... Alteza... ¡¡¡CALLAOOOOS!!!
+[Evento 1458 | talk00.dat | registro 1690 | 0x447EC | DL_JP_00.EDAT]
+Hanako: Parece que el último ingrediente que añadimos la inclinó un poco hacia el lado oscuro.
+Rozalin: Perdona. Le pedí a Hanako que realizara una invocación porque quería conocer a una princesa de otro país. Mas parece que, por haber añadido yo un objeto extraño, te hemos invocado a ti, que nada tenías que ver. Lo siento de veras.
+Dark Eclair: No, perdóname tú. Al oír que hasta unos desconocidos me llamaban princesa, no pude contenerme...
+Rozalin: Mas tú no eres una princesa, ¿verdad?
+Dark Eclair: No, soy Eclair, princesa del reino de Paprika. Pero yo no soy la verdadera Eclair. Soy otra personalidad que Eclair creó al no poder soportar la presión de las expectativas depositadas en ella como futura reina, entre otras cosas.
+Rozalin: Parece que tienes una personalidad distinta, mas eras una princesa de verdad.
+Hanako: Por culpa del último ingrediente, invocamos a su otra personalidad.
+Adell: Hasta entre las princesas hay gente que pasa por dificultades, ¿eh?
+Rozalin: ¿Es eso una indirecta hacia mí?
+Dark Eclair: Esto... Mi hermana mayor me está esperando. ¿Puedo volver a mi mundo?
+[Evento 1478 | talk00.dat | registro 1692 | 0x44C18 | DL_JP_00.EDAT]
+Reina demonio Priere: ¿Eclair...?
+Dark Eclair: ¡Hermana mayor! ¡Hermana! ¿Qué te ha pasado? Con ese aspecto...
+Reina demonio Priere: Bueno, estaba viajando un poco por el mundo demoníaco y acabé con este aspecto.
+Adell: ¡¿Con «hermana mayor» te referías a la reina demonio Priere?!
+Dark Eclair: ¿Reina demonio? No, mi hermana pertenece a La Pucelle, que se dedica a exorcizar demonios.
+Adell: Pero yo la encontré en las ruinas del reino de Paprika.
+Reina demonio Priere: ¡Eso no fue obra mía, eh! Cuando me hice más fuerte, conseguí el título de reina demonio y regresé, ya estaba así.
+Rozalin: ¿Caíste en la senda demoníaca por buscar demasiado poder...?
+Dark Eclair: ¿El reino en ruinas? ¿Mi hermana convertida en reina demonio? Pero hasta hace un momento yo estaba en el castillo, y mi hermana también... ¿Qué está ocurriendo?
+Hanako: ¿No será eso que llaman un mundo paralelo?
+Reina demonio Priere: Quizá. Hasta yo he empezado a hablar de repente y mi imagen ha cambiado. Bueno, no te preocupes por los detalles. ¿Por qué no te quedas aquí a divertirte un tiempo, Eclair? ¡Lo pasarás bien!
+Dark Eclair: Pero, si no regreso a mi mundo, mi hermana de siempre...
+Hanako: En ese caso no hay problema. Hanako todavía está aprendiendo, así que solo sabe invocar.
+Dark Eclair: ¿De verdad se puede decir que no hay problema...?
+Reina demonio Priere: ¡Pues decidido! Justo estaba pensando en ir a entrenar. ¡Ven conmigo, Eclair!
+Dark Eclair: ¿Eh? ¡S-sí!
+Texto de sistema [inferido]: ¡La reina demonio Priere ha obligado a Dark Eclair a unirse al grupo!
+Hanako: ¡Ah, espera! ¡Hanako también va a entrenar!
+Rozalin: ¿Habrá sido mejor que ocurriera así?
+Adell: ¿De verdad lo crees? Yo ya estoy empezando a cansarme de la vida...
+[Evento 1478 | talk00.dat | registro 1694 | 0x45263 | DL_JP_00.EDAT]
+Hanako: Esto... Perdón. Hanako todavía está estudiando, así que solo sabe invocar.
+Dark Eclair: ¡No puede ser...!
+Rozalin: Perdona, Eclair. Durante un tiempo permaneceré a tu lado y cuidaré de ti. Así que no llores.
+Dark Eclair: ¿Seguro que podré volver a mi mundo? ¿Podré ver a mi hermana?
+Rozalin: Por supuesto. Te devolveré a tu mundo sin falta y haré que vuelvas a ver a esa hermana tuya. Es una promesa entre tú y yo.
+Dark Eclair: ¡Sí!
+Rozalin: Bien, es la primera vez que vienes a este mundo. ¿Qué tal si empezamos haciendo turismo por distintos lugares? Tendrás recuerdos que contarle a tu hermana.
+Texto de sistema [inferido]: ¡Dark Eclair se ha unido al grupo!
+Hanako: ¡Hermano, Hanako va a estudiar mucho, mucho más! ¡Bien, me voy a leer ahora mismo!
+Adell: Sí, ánimo, Hanako. Procura no concentrarte tanto que se te estropee la vista.
