@@ -1,0 +1,6 @@
+lote	recurso	registro	campo	offset	japones	es_v2	es_preferido	regla
+SISTEMA_ES_V2_lote07c.tsv	base/mitem.dat	341	0	0x9FE0	堕落の石版	Lápida de la degradación	Lápida de la depravación	DEPRAVACION
+SISTEMA_ES_V2_lote07e.tsv	base/mitem.dat	491	1	0xE645	武器・バトン：魔王プリエ愛用の武器。聖女会時代のもの	Arma · Bastón de mando: Arma predilecta de Priére, de sus tiempos en la orden de santas	Arma · Bastón de mando: Arma predilecta de Priere, de sus tiempos en la orden de santas	PRIERE
+SISTEMA_ES_V2_lote07e.tsv	base/mitem.dat	564	0	0x10868	罪状	Cargo	Acusación	ACUSACION
+SISTEMA_ES_V2_lote07e.tsv	base/mitem.dat	593	0	0x11600	プリエメイス	Maza de Priére	Maza de Priere	PRIERE
+SISTEMA_ES_V2_lote07e.tsv	base/mitem.dat	593	1	0x11615	武器・斧：プリエが頑張っています	Arma · Hacha: Priére se esfuerza	Arma · Hacha: Priere se esfuerza	PRIERE
