@@ -1,0 +1,163 @@
+tipo_id	id	intervenciones	identidad_jp	identidad_es_o_referencia	estado	evidencia	primer_evento	primera_linea
+ROSTRO	2921	23	ピツゴロ	Pitsugoro	IDENTIDAD_CORROBORADA	JP lápida 2002516 en familia NPC; diálogo equivalente CM110, referencia inglesa 580–640 (Piggolo, fantasma)	2002321	639
+ROSTRO	2900	28	エウリノメ	Eurinome	IDENTIDAD_CORROBORADA	JP lápida 2002512 en familia NPC; diálogo equivalente CM110, referencia inglesa 580–640 (Bridget, alraune)	2002241	666
+ROSTRO	2903	20	ソレイユ	Soleil	IDENTIDAD_CORROBORADA	JP lápida 2002511 en familia NPC; diálogo equivalente CM110, referencia inglesa 580–640 (Solei, felynn)	2002221	684
+ROSTRO	2902	24	ムーチョ	Mūcho	IDENTIDAD_CORROBORADA	JP lápida 2002510 en familia NPC; diálogo equivalente CM110, referencia inglesa 580–640 (Moocho, orco pequeño)	2002201	703
+ROSTRO	2904	18	カイン	Cain	IDENTIDAD_CORROBORADA	JP lápida 2002513 en familia NPC; diálogo equivalente CM110, referencia inglesa 580–640 (Caine, gólem)	2002261	722
+ROSTRO	2920	24	ジェームス	James	IDENTIDAD_CORROBORADA	JP lápida 2002515 en familia NPC; diálogo equivalente CM110, referencia inglesa 580–640 (James, mothman)	2002301	744
+ROSTRO	2901	24	マリオ丸	Mariomaru	IDENTIDAD_CORROBORADA	JP lápida 2002509 en familia NPC; diálogo equivalente CM110, referencia inglesa 580–640 (Mario Boy, marioneta)	2002181	760
+ROSTRO	2905	22	ゾンちゃん三世	Zon-chan III	IDENTIDAD_CORROBORADA	JP lápida 2002514 en familia NPC; diálogo equivalente CM110, referencia inglesa 580–640 (Zommie III, zombi)	2002281	776
+ROSTRO	2906	18	アモス	Amos	IDENTIDAD_CORROBORADA	JP lápida 2002508 en familia NPC; diálogo equivalente CM110, referencia inglesa 580–640 (Amos, Prinny)	2002161	794
+ROSTRO	1010	3	アルダス	Aldus	IDENTIDAD_CORROBORADA	Familia de servicio 武器屋 y lápida 2002503; nombre JP asociado por contexto, no lectura de tabla de rostros	2002041	1060
+ROSTRO	6330	13	プレネール	Pleinair	IDENTIDAD_CORROBORADA	1216, CM1230: dos pausas; referencia inglesa 8986–9001, informe V9/V6	111	1745
+NOMBRE	22	4			REVISAR_POR_INTERVENCION	Consultar mapa; rostro no resuelto o reutilizado	411	4835
+ROSTRO	1120	7			REVISAR_POR_INTERVENCION	Consultar mapa; rostro no resuelto o reutilizado	604	6416
+ROSTRO	2969	4	闘技場の重騎士	Caballero pesado (Kajibilofski en EN)	FUNCION_EXPLICITA	Evento 2002341; concordancia CM62B 4819–4900 / CM710 5390–5460; nombre JP no demostrado	2002341	6534
+ROSTRO	2944	5	闘技場の女性魔物	Combatiente felynn (Kaleido en EN)	FUNCION_EXPLICITA	Evento 2002351; concordancia CM62B 4819–4900 / CM710 5390–5460; nombre JP no demostrado	2002351	6567
+ROSTRO	2949	4	エトナのプリニー	Prinny de Etna (Manty en EN)	FUNCION_EXPLICITA	Evento 2002361; concordancia CM62B 4819–4900 / CM710 5390–5460; nombre JP no demostrado	2002361	6603
+ROSTRO	2951	2	エトナのプリニー	Prinny de Etna (Drutch en EN)	FUNCION_EXPLICITA	Evento 2002371; concordancia CM62B 4819–4900 / CM710 5390–5460; nombre JP no demostrado	2002371	6633
+ROSTRO	2946	3	闘技場の女戦士	Guerrera del torneo (Laphine en EN)	FUNCION_EXPLICITA	Evento 2002381; concordancia CM62B 4819–4900 / CM710 5390–5460; nombre JP no demostrado	2002381	6647
+ROSTRO	2965	5	クーシー	Cu Sith (Sanchez en EN)	FUNCION_EXPLICITA	Evento 2002391; concordancia CM62B 4819–4900 / CM710 5390–5460; nombre JP no demostrado	2002391	6671
+ROSTRO	1110	24			REVISAR_POR_INTERVENCION	Consultar mapa; rostro no resuelto o reutilizado	606	6713
+ROSTRO	2042	8			REVISAR_POR_INTERVENCION	Consultar mapa; rostro no resuelto o reutilizado	608	6916
+ROSTRO	2970	4	闘技場の重騎士	Caballero pesado (Raininjan en EN)	FUNCION_EXPLICITA	Evento 2002346; concordancia CM62B 4819–4900 / CM710 5390–5460; nombre JP no demostrado	2002346	7462
+ROSTRO	2947	4	闘技場の魔法使い	Maga del torneo (Rose en EN)	FUNCION_EXPLICITA	Evento 2002356; concordancia CM62B 4819–4900 / CM710 5390–5460; nombre JP no demostrado	2002356	7507
+ROSTRO	2950	4	エトナのプリニー	Prinny de Etna (Golek en EN)	FUNCION_EXPLICITA	Evento 2002366; concordancia CM62B 4819–4900 / CM710 5390–5460; nombre JP no demostrado	2002366	7542
+ROSTRO	2945	3	闘技場の戦士	Guerrero del torneo (Lambda en EN)	FUNCION_EXPLICITA	Evento 2002376; concordancia CM62B 4819–4900 / CM710 5390–5460; nombre JP no demostrado	2002376	7573
+ROSTRO	2962	2	魔物使い	Domadora de monstruos (Pamela en EN)	FUNCION_EXPLICITA	Evento 2002386; concordancia CM62B 4819–4900 / CM710 5390–5460; nombre JP no demostrado	2002386	7597
+ROSTRO	2963	4	ゴースト	Fantasma (Johnny en EN)	FUNCION_EXPLICITA	Evento 2002396; concordancia CM62B 4819–4900 / CM710 5390–5460; nombre JP no demostrado	2002396	7612
+ROSTRO	680	7			REVISAR_POR_INTERVENCION	Consultar mapa; rostro no resuelto o reutilizado	704	7683
+ROSTRO	6300	17	パパ	Papá	CANDIDATO	2002113, diálogo de familia; 2002109; no mapa facial binario	2002109	9135
+ROSTRO	6540	1			REVISAR_POR_INTERVENCION	Consultar mapa; rostro no resuelto o reutilizado	1009	10571
+ROSTRO	500	37	真の魔王ゼノン	Zenon verdadero	CANDIDATO	1111 / 1407; identidad narrativa por contexto, revisar retrato	1111	11483
+ROSTRO	2065	1	魔竜王ドラゴ	Drago, rey dragón demoníaco	IDENTIDAD_CORROBORADA	1211: autodenominación	1211	12204
+ROSTRO	2045	1	魔王姫ヒルダ	Hilda, reina demonio	IDENTIDAD_CORROBORADA	1211: autodenominación	1211	12208
+ROSTRO	1075	1	黒勇者ジェダ	Jeda, héroe oscuro	IDENTIDAD_CORROBORADA	1211: autodenominación	1211	12212
+ROSTRO	230	5	魔王プリエ	Priere	CANDIDATO	1423 y 1447; diálogo sobre Priere	1423	14299
+ROSTRO	220	4	マージョリー	Marjoly	CANDIDATO	1414 y 1447; diálogo sobre Marjoly, no autodenominación	1414	14373
+ROSTRO	690	7			REVISAR_POR_INTERVENCION	Consultar mapa; rostro no resuelto o reutilizado	1401	14637
+ROSTRO	700	7			REVISAR_POR_INTERVENCION	Consultar mapa; rostro no resuelto o reutilizado	1401	14641
+ROSTRO	710	10			REVISAR_POR_INTERVENCION	Consultar mapa; rostro no resuelto o reutilizado	1412	14749
+ROSTRO	740	9			REVISAR_POR_INTERVENCION	Consultar mapa; rostro no resuelto o reutilizado	1421	14966
+ROSTRO	730	2			REVISAR_POR_INTERVENCION	Consultar mapa; rostro no resuelto o reutilizado	1421	14978
+ROSTRO	720	1			REVISAR_POR_INTERVENCION	Consultar mapa; rostro no resuelto o reutilizado	1421	14987
+ROSTRO	3019	1	修羅のプリニー	Prinny de Shura	FUNCION_EXPLICITA	2002451; función o categoría, no nombre individual	2002451	15240
+ROSTRO	3021	8			REVISAR_POR_INTERVENCION	Consultar mapa; rostro no resuelto o reutilizado	1703	15556
+ROSTRO	3022	8			REVISAR_POR_INTERVENCION	Consultar mapa; rostro no resuelto o reutilizado	1703	15625
+ROSTRO	3020	60	ローザ	Rosa	CANDIDATO	1704/200310x; habla felina, posible Akuranger rosa	1704	15641
+ROSTRO	3033	3			REVISAR_POR_INTERVENCION	Consultar mapa; rostro no resuelto o reutilizado	1720	15679
+ROSTRO	2040	8			REVISAR_POR_INTERVENCION	Consultar mapa; rostro no resuelto o reutilizado	1705	15904
+ROSTRO	2051	1			REVISAR_POR_INTERVENCION	Consultar mapa; rostro no resuelto o reutilizado	1705	15909
+ROSTRO	2092	14			REVISAR_POR_INTERVENCION	Consultar mapa; rostro no resuelto o reutilizado	1802	16223
+ROSTRO	3023	36	大女優	Gran actriz	CANDIDATO	1805; etiqueta de incorporación próxima	1805	16361
+ROSTRO	840	4	アサギ	Asagi	IDENTIDAD_CORROBORADA	1806: autodenominación	1806	16464
+ROSTRO	3036	10	ディナーショー司会	Presentador de la cena espectáculo	FUNCION_EXPLICITA	1902: bienvenida; función o categoría, no nombre individual	1902	16703
+ROSTRO	3024	27	主役Ｂ	Protagonista B	CANDIDATO	1902; etiqueta incorporación 1905	1902	16717
+ROSTRO	3025	6	ワルサスキー	Warusasukī	CANDIDATO	2003; dos niños mencionados por docente; asignación individual pendiente	2003	17219
+ROSTRO	3026	6	ダダコ	Dadako	CANDIDATO	2003; dos niños mencionados por docente; asignación individual pendiente	2003	17223
+ROSTRO	3035	11	ハウスの先生	Responsable de la casa infantil	FUNCION_EXPLICITA	2003–2005; función o categoría, no nombre individual	2003	17227
+ROSTRO	1091	2			REVISAR_POR_INTERVENCION	Consultar mapa; rostro no resuelto o reutilizado	2004	17296
+ROSTRO	3027	11	ハウスの襲撃者	Atacante de la casa infantil	FUNCION_EXPLICITA	2004–2006; voz でガス; función o categoría, no nombre individual	2004	17356
+ROSTRO	850	18	トロ	Toro	IDENTIDAD_CORROBORADA	2002900–2002904 / 4606; autorreferencia トロ	2002900	19310
+ROSTRO	860	18	クロ	Kuro	IDENTIDAD_CORROBORADA	2002910–2002914 / 4607; variante felina みャ	2002910	19342
+ROSTRO	2010	2	アイテム界案内	Guía de retorno al Mundo de los Objetos	FUNCION_EXPLICITA	3000001/4100001; función o categoría, no nombre individual	3000001	21187
+ROSTRO	2140	2			REVISAR_POR_INTERVENCION	Consultar mapa; rostro no resuelto o reutilizado	3001001	21196
+ROSTRO	2160	2	アイテム界支店	Comerciante del Mundo de los Objetos	FUNCION_EXPLICITA	3002001; función o categoría, no nombre individual	3002001	21201
+ROSTRO	2030	2	ワイロ専門店	Vendedor de sobornos	FUNCION_EXPLICITA	3004001; función o categoría, no nombre individual	3004001	21246
+ROSTRO	1032	2	マナポーション屋	Vendedor de pociones de maná	FUNCION_EXPLICITA	3010001; función o categoría, no nombre individual	3010001	21260
+ROSTRO	2054	1			REVISAR_POR_INTERVENCION	Consultar mapa; rostro no resuelto o reutilizado	3005051	21327
+ROSTRO	2060	4	宝箱の守護者	Rey guardián de cofres	FUNCION_EXPLICITA	3014001: autodenominación; función o categoría, no nombre individual	3014001	21457
+ROSTRO	3512	2	アイテム界の遭遇NPC	NPC de encuentro del Mundo de los Objetos, rostro 3512	FUNCION_EXPLICITA	Familia 3015–3041; V9; retrato individual sin nombre certificado	3015000	21500
+ROSTRO	3513	2	アイテム界の遭遇NPC	NPC de encuentro del Mundo de los Objetos, rostro 3513	FUNCION_EXPLICITA	Familia 3015–3041; V9; retrato individual sin nombre certificado	3016000	21518
+ROSTRO	3514	2	アイテム界の遭遇NPC	NPC de encuentro del Mundo de los Objetos, rostro 3514	FUNCION_EXPLICITA	Familia 3015–3041; V9; retrato individual sin nombre certificado	3017000	21530
+ROSTRO	3515	2	アイテム界の遭遇NPC	NPC de encuentro del Mundo de los Objetos, rostro 3515	FUNCION_EXPLICITA	Familia 3015–3041; V9; retrato individual sin nombre certificado	3018000	21545
+ROSTRO	3516	2	アイテム界の遭遇NPC	NPC de encuentro del Mundo de los Objetos, rostro 3516	FUNCION_EXPLICITA	Familia 3015–3041; V9; retrato individual sin nombre certificado	3019000	21561
+ROSTRO	3517	2	アイテム界の遭遇NPC	NPC de encuentro del Mundo de los Objetos, rostro 3517	FUNCION_EXPLICITA	Familia 3015–3041; V9; retrato individual sin nombre certificado	3020000	21576
+ROSTRO	3518	2	アイテム界の遭遇NPC	NPC de encuentro del Mundo de los Objetos, rostro 3518	FUNCION_EXPLICITA	Familia 3015–3041; V9; retrato individual sin nombre certificado	3021000	21597
+ROSTRO	3519	2	アイテム界の遭遇NPC	NPC de encuentro del Mundo de los Objetos, rostro 3519	FUNCION_EXPLICITA	Familia 3015–3041; V9; retrato individual sin nombre certificado	3022000	21614
+ROSTRO	3520	2	アイテム界の遭遇NPC	NPC de encuentro del Mundo de los Objetos, rostro 3520	FUNCION_EXPLICITA	Familia 3015–3041; V9; retrato individual sin nombre certificado	3023000	21627
+ROSTRO	3521	2	アイテム界の遭遇NPC	NPC de encuentro del Mundo de los Objetos, rostro 3521	FUNCION_EXPLICITA	Familia 3015–3041; V9; retrato individual sin nombre certificado	3024000	21644
+ROSTRO	3522	2	アイテム界の遭遇NPC	NPC de encuentro del Mundo de los Objetos, rostro 3522	FUNCION_EXPLICITA	Familia 3015–3041; V9; retrato individual sin nombre certificado	3025000	21658
+ROSTRO	3523	2	アイテム界の遭遇NPC	NPC de encuentro del Mundo de los Objetos, rostro 3523	FUNCION_EXPLICITA	Familia 3015–3041; V9; retrato individual sin nombre certificado	3026000	21672
+ROSTRO	3524	2	アイテム界の遭遇NPC	NPC de encuentro del Mundo de los Objetos, rostro 3524	FUNCION_EXPLICITA	Familia 3015–3041; V9; retrato individual sin nombre certificado	3027000	21686
+ROSTRO	3525	2	アイテム界の遭遇NPC	NPC de encuentro del Mundo de los Objetos, rostro 3525	FUNCION_EXPLICITA	Familia 3015–3041; V9; retrato individual sin nombre certificado	3028000	21700
+ROSTRO	3526	2	アイテム界の遭遇NPC	NPC de encuentro del Mundo de los Objetos, rostro 3526	FUNCION_EXPLICITA	Familia 3015–3041; V9; retrato individual sin nombre certificado	3029000	21716
+ROSTRO	3527	2	アイテム界の遭遇NPC	NPC de encuentro del Mundo de los Objetos, rostro 3527	FUNCION_EXPLICITA	Familia 3015–3041; V9; retrato individual sin nombre certificado	3030000	21735
+ROSTRO	3528	2	アイテム界の遭遇NPC	NPC de encuentro del Mundo de los Objetos, rostro 3528	FUNCION_EXPLICITA	Familia 3015–3041; V9; retrato individual sin nombre certificado	3031000	21748
+ROSTRO	3529	2	道場の師範	Maestro de dojo	FUNCION_EXPLICITA	3032001: ローゼンクイーン道場; función o categoría, no nombre individual	3032001	21762
+ROSTRO	3530	1	界賊	Pirata orco	FUNCION_EXPLICITA	3033000; función o categoría, no nombre individual	3033000	21776
+ROSTRO	3531	19	界賊	Pirata orco informante	FUNCION_EXPLICITA	3033100–3033400; función o categoría, no nombre individual	3033100	21784
+ROSTRO	3532	1	修羅への案内人	Informante de Shura	FUNCION_EXPLICITA	3034000; función o categoría, no nombre individual	3034000	21950
+ROSTRO	3533	2	デパート店員	Dependiente de almacenes	FUNCION_EXPLICITA	3035001; función o categoría, no nombre individual	3035001	21958
+ROSTRO	2170	5	カラフル	Colorful	IDENTIDAD_CORROBORADA	Familia de servicio 色替屋 y lápida 2002800; nombre JP asociado por contexto, no lectura de tabla de rostros	3038001	22086
+ROSTRO	3536	2	アイテム界の遭遇NPC	NPC de encuentro del Mundo de los Objetos, rostro 3536	FUNCION_EXPLICITA	Familia 3015–3041; V9; retrato individual sin nombre certificado	3040000	22115
+ROSTRO	3537	2	アイテム界の遭遇NPC	NPC de encuentro del Mundo de los Objetos, rostro 3537	FUNCION_EXPLICITA	Familia 3015–3041; V9; retrato individual sin nombre certificado	3041000	22131
+ROSTRO	2210	3	アイテム議会の係員	Encargado de Asamblea de Objetos	FUNCION_EXPLICITA	4000001/2002655; función o categoría, no nombre individual	4000001	22146
+ROSTRO	7060	1	プリニー（説明役）	Prinny explicativo	CANDIDATO	1447: narración sobre Aramis, no identidad del rostro	1447	23686
+ROSTRO	400	2	プレネール	Pleinair	IDENTIDAD_CORROBORADA	Demo 1451–1470: nombre explícito bajo el rostro; sujeto de prueba, no voz narrativa	1451	23737
+ROSTRO	320	2	アルマース	Almaz	IDENTIDAD_CORROBORADA	Demo 1451–1470: nombre explícito bajo el rostro; sujeto de prueba, no voz narrativa	1453	23769
+ROSTRO	330	2	サファイア	Sapphire	IDENTIDAD_CORROBORADA	Demo 1451–1470: nombre explícito bajo el rostro; sujeto de prueba, no voz narrativa	1455	23801
+ROSTRO	340	2	ダークエクレール	Dark Eclair	IDENTIDAD_CORROBORADA	Demo 1451–1470: nombre explícito bajo el rostro; sujeto de prueba, no voz narrativa	1457	23833
+ROSTRO	350	2	ギグ	Gig	IDENTIDAD_CORROBORADA	Demo 1451–1470: nombre explícito bajo el rostro; sujeto de prueba, no voz narrativa	1459	23865
+ROSTRO	360	2	アッシュ	Ash	IDENTIDAD_CORROBORADA	Demo 1451–1470: nombre explícito bajo el rostro; sujeto de prueba, no voz narrativa	1461	23897
+ROSTRO	410	2	マローネ	Marona	IDENTIDAD_CORROBORADA	Demo 1451–1470: nombre explícito bajo el rostro; sujeto de prueba, no voz narrativa	1463	23929
+ROSTRO	380	2	ミアベル	Maribel	IDENTIDAD_CORROBORADA	Demo 1451–1470: nombre explícito bajo el rostro; sujeto de prueba, no voz narrativa	1465	23961
+ROSTRO	370	2	プラム	Pram	IDENTIDAD_CORROBORADA	Demo 1451–1470: nombre explícito bajo el rostro; sujeto de prueba, no voz narrativa	1467	23993
+ROSTRO	390	2	魔神ハナコ	Hanako, deidad demoníaca	IDENTIDAD_CORROBORADA	Demo 1451–1470: nombre explícito bajo el rostro; sujeto de prueba, no voz narrativa	1469	24025
+ROSTRO	420	2	デモ用顔ID 420	Rostro de prueba 420	FUNCION_EXPLICITA	Demo 1471–1486 sin nombre; identidad del retrato pendiente	1471	24057
+ROSTRO	430	2	デモ用顔ID 430	Rostro de prueba 430	FUNCION_EXPLICITA	Demo 1471–1486 sin nombre; identidad del retrato pendiente	1473	24091
+ROSTRO	440	2	デモ用顔ID 440	Rostro de prueba 440	FUNCION_EXPLICITA	Demo 1471–1486 sin nombre; identidad del retrato pendiente	1475	24125
+ROSTRO	450	2	デモ用顔ID 450	Rostro de prueba 450	FUNCION_EXPLICITA	Demo 1471–1486 sin nombre; identidad del retrato pendiente	1477	24159
+ROSTRO	460	2	デモ用顔ID 460	Rostro de prueba 460	FUNCION_EXPLICITA	Demo 1471–1486 sin nombre; identidad del retrato pendiente	1479	24193
+ROSTRO	470	2	デモ用顔ID 470	Rostro de prueba 470	FUNCION_EXPLICITA	Demo 1471–1486 sin nombre; identidad del retrato pendiente	1481	24227
+ROSTRO	480	2	デモ用顔ID 480	Rostro de prueba 480	FUNCION_EXPLICITA	Demo 1471–1486 sin nombre; identidad del retrato pendiente	1483	24261
+ROSTRO	490	2	デモ用顔ID 490	Rostro de prueba 490	FUNCION_EXPLICITA	Demo 1471–1486 sin nombre; identidad del retrato pendiente	1485	24295
+ROSTRO	2922	9	裏時空ゲートの番人	Guardián del Mundo Oscuro	FUNCION_EXPLICITA	2002083: 裏時空ゲート	2002635	24350
+ROSTRO	1180	13	エメラルディア	Emeraldia	IDENTIDAD_CORROBORADA	Familia de servicio 暗黒議会 y lápida 2002501; nombre JP asociado por contexto, no lectura de tabla de rostros	2002096	24460
+ROSTRO	1140	24	ヴェーネ	Vēne	IDENTIDAD_CORROBORADA	Familia de servicio アイテム界案内所 y lápida 2002502; nombre JP asociado por contexto, no lectura de tabla de rostros	2002090	24842
+ROSTRO	1020	3	ソランジュ	Solange	IDENTIDAD_CORROBORADA	Familia de servicio 防具屋 y lápida 2002504; nombre JP asociado por contexto, no lectura de tabla de rostros	2002048	25376
+ROSTRO	1040	3	ニーナ	Nina	IDENTIDAD_CORROBORADA	Familia de servicio よろず屋 y lápida 2002505; nombre JP asociado por contexto, no lectura de tabla de rostros	2002053	25416
+ROSTRO	1150	2	ティレイファ	Tileyfa	IDENTIDAD_CORROBORADA	Familia de servicio 魔界病院 y lápida 2002506; nombre JP asociado por contexto, no lectura de tabla de rostros	2002056	25707
+ROSTRO	1030	13	ショーン	Sean	IDENTIDAD_CORROBORADA	Familia de servicio 郵便屋 y lápida 2002507; nombre JP asociado por contexto, no lectura de tabla de rostros	2002071	25740
+ROSTRO	3701	2	鍛冶屋	Herrero de Shura	FUNCION_EXPLICITA	2002601/2002602 y V8 selector; función o categoría, no nombre individual	2002601	25964
+ROSTRO	2930	10	地図の旅人	Viajero de los mapas	FUNCION_EXPLICITA	2002671–2002685; autodescripción y barco	2002671	26026
+ROSTRO	2932	2	テンペー	Tenpē	IDENTIDAD_CORROBORADA	Familia de servicio 音楽屋 y lápida 2002698; nombre JP asociado por contexto, no lectura de tabla de rostros	2002698	26150
+ROSTRO	2923	2	ニジレッド	Niji Red	IDENTIDAD_CORROBORADA	Lápida 2002621 contigua al diálogo de miembro Nijiranger	2002620	26863
+ROSTRO	2924	2	ニジブルー	Niji Blue	IDENTIDAD_CORROBORADA	Lápida 2002623 contigua al diálogo de miembro Nijiranger	2002622	26888
+ROSTRO	2925	2	ニジイエロー	Niji Yellow	IDENTIDAD_CORROBORADA	Lápida 2002625 contigua al diálogo de miembro Nijiranger	2002624	26911
+ROSTRO	2926	2	ニジグリーン	Niji Green	IDENTIDAD_CORROBORADA	Lápida 2002627 contigua al diálogo de miembro Nijiranger	2002626	26932
+ROSTRO	2927	2	ニジレンジャー（紫）	Nijiranger púrpura	FUNCION_EXPLICITA	2002628–2002629: reivindica puesto púrpura; nombre personal no consta	2002628	26960
+ROSTRO	2964	3	ゾンビ	Zombi (Dutch Boy en EN)	FUNCION_EXPLICITA	Evento 2002401; concordancia CM62B 4819–4900 / CM710 5390–5460; nombre JP no demostrado	2002401	26981
+ROSTRO	2966	4	ガンナー	Pistolero (Hector en EN)	FUNCION_EXPLICITA	Evento 2002406; concordancia CM62B 4819–4900 / CM710 5390–5460; nombre JP no demostrado	2002406	27010
+ROSTRO	2961	4	サムライ	Samurái (Taizo en EN)	FUNCION_EXPLICITA	Evento 2002411; concordancia CM62B 4819–4900 / CM710 5390–5460; nombre JP no demostrado	2002411	27060
+ROSTRO	3703	2	闘技場の参加者	Participante del torneo	FUNCION_EXPLICITA	2002416: V8 condiciones; función o categoría, no nombre individual	2002416	27099
+ROSTRO	3005	1	修羅のプリニー	Prinny de Shura, rostro 3005	FUNCION_EXPLICITA	2002420–2002426: Shura y habla ッス; nombre individual no consta	2002420	27109
+ROSTRO	3004	1	修羅のプリニー	Prinny de Shura, rostro 3004	FUNCION_EXPLICITA	2002420–2002426: Shura y habla ッス; nombre individual no consta	2002421	27116
+ROSTRO	3002	1	修羅のプリニー	Prinny de Shura, rostro 3002	FUNCION_EXPLICITA	2002420–2002426: Shura y habla ッス; nombre individual no consta	2002422	27123
+ROSTRO	3003	1	修羅のプリニー	Prinny de Shura, rostro 3003	FUNCION_EXPLICITA	2002420–2002426: Shura y habla ッス; nombre individual no consta	2002423	27134
+ROSTRO	3001	1	修羅のプリニー	Prinny de Shura, rostro 3001	FUNCION_EXPLICITA	2002420–2002426: Shura y habla ッス; nombre individual no consta	2002424	27140
+ROSTRO	3000	1	修羅のプリニー	Prinny de Shura, rostro 3000	FUNCION_EXPLICITA	2002420–2002426: Shura y habla ッス; nombre individual no consta	2002425	27151
+ROSTRO	3006	1	修羅のプリニー	Prinny de Shura, rostro 3006	FUNCION_EXPLICITA	2002420–2002426: Shura y habla ッス; nombre individual no consta	2002426	27161
+ROSTRO	2988	8	プリポン	Pripon	IDENTIDAD_CORROBORADA	2003009 lápida; habla de Prinny; familia de eventos talk17	2003001	28457
+ROSTRO	2989	5	お隣さん	Vecino de Axel	IDENTIDAD_CORROBORADA	2003019 lápida; vecino explícito; familia de eventos talk17	2003011	28535
+ROSTRO	2983	7	アクタレン	Aktaren	IDENTIDAD_CORROBORADA	2003089 lápida; restringir a 200308x; familia de eventos talk17	2003013	28560
+ROSTRO	2990	6	ミリィ	Milly	IDENTIDAD_CORROBORADA	2003029 lápida; familia de eventos talk17	2003021	28616
+ROSTRO	2991	6	リチャード	Richard	IDENTIDAD_CORROBORADA	2003039 lápida; familia de eventos talk17	2003031	28695
+ROSTRO	2992	7	大家さん	Casera de Axel	IDENTIDAD_CORROBORADA	2003049 lápida; 大家 explícito; familia de eventos talk17	2003041	28755
+ROSTRO	2980	5	アクタレヨ	Madre de Axel	IDENTIDAD_CORROBORADA	2003051–2003055; diálogo filial y char.dat 443; familia de eventos talk17	2003051	28834
+ROSTRO	2981	4	アクタレオ	Aktareo	IDENTIDAD_CORROBORADA	2003069 lápida y diálogos hermano; familia de eventos talk17	2003061	28900
+ROSTRO	2982	8	アクタレミ	Aktaremi	IDENTIDAD_CORROBORADA	2003079 lápida y diálogo familiar; familia de eventos talk17	2003071	28939
+ROSTRO	2984	4	アクターロ	Aktaro	IDENTIDAD_CORROBORADA	2003099 lápida; habla infantil; familia de eventos talk17	2003091	29085
+ROSTRO	6430	6	ネコサーベル	Nekosaber	CANDIDATO	200310x; lápida 2003109, habla felina	2003101	29141
+ROSTRO	3061	2	テンペー	Tenpē	IDENTIDAD_CORROBORADA	Familia de servicio 音楽屋 y lápida 2003209; nombre JP asociado por contexto, no lectura de tabla de rostros	2003201	29208
+ROSTRO	3062	3	コーレス	Kōresu	IDENTIDAD_CORROBORADA	Familia de servicio 魔界新聞社 y lápida 2003219; nombre JP asociado por contexto, no lectura de tabla de rostros	2003213	29240
+ROSTRO	3050	23	ディレクター	Directora	IDENTIDAD_CORROBORADA	Familia de servicio 行きたい場所 y lápida 2003509; nombre JP asociado por contexto, no lectura de tabla de rostros	2003501	29329
+ROSTRO	3058	9	裏時空ゲートの番人	Guardián del Mundo Oscuro (Axel)	FUNCION_EXPLICITA	2003604: 裏時空ゲート	2003601	29360
+ROSTRO	3056	7	ギガイン	Gigain	IDENTIDAD_CORROBORADA	Familia de servicio 議会 y lápida 2003519; nombre JP asociado por contexto, no lectura de tabla de rostros	2003511	29477
+ROSTRO	3051	6	アイワード	Aiward	IDENTIDAD_CORROBORADA	Familia de servicio アイテム界 y lápida 2003529; nombre JP asociado por contexto, no lectura de tabla de rostros	2002091	29668
+ROSTRO	3052	2	マーニャ	Mānya	IDENTIDAD_CORROBORADA	Familia de servicio 武器屋 y lápida 2003539; nombre JP asociado por contexto, no lectura de tabla de rostros	2003531	29751
+ROSTRO	3053	2	ミーニャ	Mīnya	IDENTIDAD_CORROBORADA	Familia de servicio 防具屋 y lápida 2003549; nombre JP asociado por contexto, no lectura de tabla de rostros	2003541	29782
+ROSTRO	3054	2	ムーニャ	Mūnya	IDENTIDAD_CORROBORADA	Familia de servicio よろず屋 y lápida 2003559; nombre JP asociado por contexto, no lectura de tabla de rostros	2003551	29806
+ROSTRO	3055	2	カメラマン	Cámara / sanitario	IDENTIDAD_CORROBORADA	Familia de servicio 私はカメラマン y lápida 2003569; nombre JP asociado por contexto, no lectura de tabla de rostros	2003561	29829
+ROSTRO	3057	2	メッセン	Messen	IDENTIDAD_CORROBORADA	Familia de servicio 罪状 y lápida 2003579; nombre JP asociado por contexto, no lectura de tabla de rostros	2002086	29854
+ROSTRO	3063	12	ストライク	Strike	IDENTIDAD_CORROBORADA	Familia de servicio 武器について y lápida 2003879; nombre JP asociado por contexto, no lectura de tabla de rostros	2003871	30720
