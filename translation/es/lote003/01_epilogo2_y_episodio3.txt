@@ -1,0 +1,212 @@
+DISGAEA 2 PORTABLE — LOTE 003 — Parte 1
+Fuente: líneas 2591–3466 del guion japonés consolidado. Versión de lectura; revisión técnica pendiente.
+
+[CM230] Epílogo del episodio 2
+[Evento 211 | talk02_jp.dat | registro 940 | 0x2D56A | 1 ocurrencias]
+Señor Conejo: Es la hora de las noticias. Gracias a información confidencial obtenida hace unos instantes por conductos clandestinos, se ha confirmado la existencia del legendario rey demonio Zenon. Según parece, vive discretamente en el remoto mundo de Veldime, donde se dedica, a pequeña escala, a convertir humanos en demonios. Repasemos ahora lo que sabemos acerca del rey demonio Zenon.
+Texto en pantalla [inferido]: [En blanco]
+Señor Conejo: El rey demonio Zenon ha exterminado a mil reyes demonio. Es el rey de reyes demonio, temido como el «Dios de los Reyes Demonio». Nadie que haya contemplado su figura ha regresado con vida; hoy es un rey demonio convertido en leyenda. Hace dieciocho años se encontraron los cadáveres de noventa y nueve reyes demonio, brutalmente asesinados. Se extendió el rumor de que había sido obra de Zenon, aunque la verdad aún no se ha esclarecido. Sin embargo, gracias a esta nueva información, parece que por fin conoceremos su verdadero rostro. No se pierdan nuestras próximas noticias.
+Interlocutor no identificado (rostro 6330): ...
+Texto en pantalla [inferido]: [En blanco]
+Señor Conejo: A continuación, nuestro reportaje de hoy: «Destrucción del medio ambiente». Contaremos como comentarista con el dios de la destrucción Alec..., célebre por enseñarnos a destruir correctamente las ciudades y a devastar con elegancia la naturaleza...
+Rey demonio Zenon: Qué contrariedad... Han descubierto mi existencia... A este paso, bien podrían acudir en tropel los reyes demonio de otros mundos demoníacos... No hay un instante que perder. Debo resolver la situación sin demora...
+[CM300] Episodio 3
+[Evento 301 | talk03_jp.dat | registro 920 | 0x299EB | 1 ocurrencias]
+Rozalin: —Escuchad bien. Cuando os dirijáis a mí, habréis de llamarme «alteza». ¿Entendido?
+Hanako: ¿Eeeh? ¿Por qué? ¡Rozalín está bien! ¡Rozalín!
+Rozalin: De ningún modo. Si os preciáis siquiera de ser demonios, ¿no debéis albergar sentimientos de veneración hacia mi persona, hija de un rey demonio, y mostrarme el debido respeto?
+Hanako: ¡Pero si no has hecho nada que merezca que te respetemos!
+Taro: B-bueno, a mí no me importa llamarte así. Me gusta un poco cómo suena eso de «alteza».
+Adell: Oye, tú. No intentes lavarles el cerebro a mis queridos hermanos con esas tonterías.
+Rozalin: ¡Necio! No es ningún lavado de cerebro. Estoy educándolos para que algún día sean mis vasallos.
+Tink: Vaya, señora. Según tengo entendido, posee un dominio extraordinario de las artes de invocación. Me tiene usted impresionado. Si no le importa, me encantaría que, en algún paraje apartado de miradas indiscretas, me impartiera unas lecciones muy íntimas, cuerpo a cuerpo. ¡Ji, ji, ji!
+Mamá: Ay, qué cosas dices. No te burles así de una mujer de mi edad.
+Tink: ¡Qué dice usted, mademoiselle! Cuando me mira con esos tres ojos tan puros como los de una jovencita, hasta mi corazón mancillado siente la caricia de una brisa...
+Papá: Ja, ja... Hay que tener valor para cortejar a una mujer delante de su marido.
+Adell: ¡Dorāku Tinku Maharāku!
+Tink: ¿Eh? ¿Qué estaba haciendo yo...?
+Adell: Basta de hacer el tonto. Vámonos. Hoy sí que vas a llevarme hasta Zenon.
+Rozalin: Válgame. Qué impaciente eres. ¿Tanta prisa tienes por morir...?
+Mamá: ...Ya se han ido. Ojalá hoy también vuelva sano y salvo.
+Papá: Es duro despedir cada día a un hijo que marcha a la batalla...
+Mamá: Pero me alegra que haya hecho amigos.
+Papá: Sí. Por fuerte que llegue a ser, no debe luchar solo... La soledad acaba endureciendo el corazón.
+Taro: Pues podrían ir a luchar con él...
+Hanako: ¡Mi hermano no está solo! ¡Tiene a Hanako!
+Papá: Así es. Pero lo que podemos hacer ahora es confiar en él y proteger el hogar al que ha de regresar.
+Taro: ¿De verdad es eso lo que debemos hacer?
+Hanako: Mmm... Hanako se aburre si no hace más que esperar.
+[CM310] Conversaciones en la base y preparativos
+[Evento 2002103 | talk01_jp.dat | registro 300 | 0x13D07 | 13 ocurrencias]
+Papá: Parece que se te han unido unos compañeros bastante peculiares.
+Tink: ¿Vaaaya? ¿No estará hablando de mí, por casualidad? ¡Qué cosas tiene usted, señor! Quédese tranquilo: soy un demonio tan puro como un ángel del amor. Ja, ja, ja.
+[Evento 2002103 | talk01_jp.dat | registro 301 | 0x13DF8 | 13 ocurrencias]
+Papá: Parece que se te han unido unos compañeros bastante peculiares.
+[Evento 2002123 | talk01_jp.dat | registro 341 | 0x14E96 | 13 ocurrencias]
+Mamá: Has hecho más amigos y ahora hay mucho más ambiente. ¿No es estupendo, Adell?
+Adell: ¡No son mis amigos y no tiene nada de estupendo! ...¿Cómo hemos acabado así?
+[Evento 2002123 | talk01_jp.dat | registro 342 | 0x14F54 | 13 ocurrencias]
+Mamá: Has hecho más amigos y ahora hay mucho más ambiente. ¿No es estupendo, Adell?
+[Evento 2002153 | talk01_jp.dat | registro 385 | 0x1656F | 13 ocurrencias]
+Hanako: ¿Se podrán comer las ranas?
+Tink: ¡¿Ih?! ¡Qué mirada tan peligrosa! ¡No me mires de esa manera!
+Rozalin: Vamos, Hanako. Si comes semejante cosa, acabarás con dolor de barriga.
+[Evento 2002153 | talk01_jp.dat | registro 386 | 0x16634 | 13 ocurrencias]
+Hanako: ¿Se podrán comer las ranas?
+[Evento 2002143 | talk01_jp.dat | registro 373 | 0x1601E | 13 ocurrencias]
+Taro: A-alteza...
+Rozalin: ¿Hm? ¿Qué sucede, Taro?
+Taro: N-no, nada. Solo quería probar a llamarla así. C-creo que me gusta bastante eso de llamarla «alteza».
+Rozalin: Comprendo. Eres un buen muchacho demonio, Taro. A mí también me complace.
+[Evento 2002323 | talk01_jp.dat | registro 700 | 0x1DFDF | 13 ocurrencias]
+Interlocutor no identificado (rostro 2921): Dicen que el rey demonio Zenon es un demonio despiadado y cruel. Entonces, ¿por qué deja con vida a los humanos?
+Adell: Es verdad... ¿Estará urdiendo alguna conspiración terrible?
+[Evento 2002323 | talk01_jp.dat | registro 701 | 0x1E08B | 13 ocurrencias]
+Interlocutor no identificado (rostro 2921): Dicen que el rey demonio Zenon es un demonio despiadado y cruel. Entonces, ¿por qué deja con vida a los humanos?
+[Evento 2002243 | talk01_jp.dat | registro 553 | 0x1A700 | 13 ocurrencias]
+Interlocutor no identificado (rostro 2900): Vaya, Adell, cariño. ¿Tienes otro compañero? ...Qué aspecto tan peculiar tiene.
+Adell: ...Creo que tú no estás en posición de hablar del aspecto de los demás.
+Tink: Encantado, mademoiselle. Yo soy Tink, el famoso caballero demonio. Espero que de ahora en adelante podamos conocernos muy, muy de cerca.
+Interlocutor no identificado (rostro 2900): Vaya, qué caballero tan galante. Pero soy un hombre.
+Tink (rojo): ¡Maldita sea! ¡No me confundas así, desgraciado! ¡A mí no me gustan las criaturas que tienen pito! ¡¿UNDERSTAND?!
+[Evento 2002243 | talk01_jp.dat | registro 554 | 0x1A8BB | 13 ocurrencias]
+Interlocutor no identificado (rostro 2900): Vaya, Adell, cariño. ¿Tienes otro compañero? ...Qué aspecto tan peculiar tiene.
+[Evento 2002223 | talk01_jp.dat | registro 517 | 0x199A2 | 13 ocurrencias]
+Interlocutor no identificado (rostro 2903): Desde que tengo este cuerpo, estoy calentito en invierno, pero en verano me aso de calor con tanto pelo. Y lo peor es que no puedo quitármelo aunque quiera. Ojalá tuviera una cremallera en la espalda.
+Rozalin: ...Entonces no sería más que un disfraz.
+Tink: En ese caso, ¿por qué no se afeita todo el pelo? Si lo desea, puedo ayudarla, señorita. Ji, ji, ji.
+[Evento 2002223 | talk01_jp.dat | registro 518 | 0x19B00 | 13 ocurrencias]
+Interlocutor no identificado (rostro 2903): Desde que tengo este cuerpo, estoy calentito en invierno, pero en verano me aso de calor con tanto pelo. Y lo peor es que no puedo quitármelo aunque quiera. Ojalá tuviera una cremallera en la espalda.
+[Evento 2002203 | talk01_jp.dat | registro 479 | 0x187AD | 13 ocurrencias]
+Interlocutor no identificado (rostro 2902): Oye, oye, escucha. En la tele dijeron que existen unos «Superreyes Demonio» todavía más fuertes que los «reyes demonio». ¡Deben de ser fortísimos! Siempre te haces el valiente, Adell, pero ¿podrías vencer a un Superrey Demonio?
+Adell: ¿Un S-superrey Demonio...? Parece un adversario difícil. Pero, si llega el momento de luchar, me enfrentaré a él de frente y limpiamente. Jamás saldré huyendo.
+[Evento 2002203 | talk01_jp.dat | registro 480 | 0x18919 | 13 ocurrencias]
+Interlocutor no identificado (rostro 2902): Oye, oye, escucha. Vi en la tele que existen unos «Superreyes Demonio» todavía más fuertes que los «reyes demonio». ¡Deben de ser fortísimos! Siempre te haces el valiente, Adell, pero ¿podrías vencer a un Superrey Demonio?
+[Evento 2002263 | talk01_jp.dat | registro 591 | 0x1B628 | 13 ocurrencias]
+Interlocutor no identificado (rostro 2904): ¿Sabías que puedes atacar a un enemigo mientras sostienes a un aliado? Hay más técnicas que aprovechan las acciones de levantar y lanzar. Experimentar para descubrirlas por tu cuenta también forma parte de la diversión.
+[Evento 2002303 | talk01_jp.dat | registro 662 | 0x1CF1B | 13 ocurrencias]
+Interlocutor no identificado (rostro 2920): Si de repente un día te ves con este aspecto, no sabes ni qué pensar. Pero todo depende de cómo lo mires. ¡Ahora puedo volar!
+Adell: ...Qué optimista. Mi familia es igual. ¿Cómo pueden tomarse las cosas con tanto optimismo después de adquirir el aspecto de un demonio?
+[Evento 2002303 | talk01_jp.dat | registro 663 | 0x1D02C | 13 ocurrencias]
+Interlocutor no identificado (rostro 2920): Si de repente un día te ves con este aspecto, no sabes ni qué pensar. Pero todo depende de cómo lo mires. ¡Ahora puedo volar!
+[Evento 2002183 | talk01_jp.dat | registro 440 | 0x177A1 | 13 ocurrencias]
+Interlocutor no identificado (rostro 2901): ¡Que no le echen la culpa de todo a los videojuegos, caramba!
+Adell: ¿Q-qué te ha dado de repente?
+Interlocutor no identificado (rostro 2901): Bah, solo he dicho en voz alta lo que a los demás les cuesta decir. Como soy un demonio, me da igual que me regañen. ¡Ah, qué a gusto me he quedado!
+[Evento 2002183 | talk01_jp.dat | registro 441 | 0x1789D | 13 ocurrencias]
+Interlocutor no identificado (rostro 2901): ¡Que no le echen la culpa de todo a los videojuegos, caramba!
+[Evento 2002283 | talk01_jp.dat | registro 626 | 0x1C1E4 | 13 ocurrencias]
+Interlocutor no identificado (rostro 2905): El otro día fui a un restaurante de sushi y los muy desgraciados me sirvieron pescado podrido. ¡Hay que ver la rabia que da!, ¿verdad?
+[Evento 2002163 | talk01_jp.dat | registro 407 | 0x169A1 | 13 ocurrencias]
+Interlocutor no identificado (rostro 2906): Quisiera cumplir pronto mi cuota e ir a la «Luna Roja», colega. Pero trabajando para esa ama nuestra, no conseguiré «reencarnarme» ni en cien años, colega.
+[CM320] Mapas de combate y conversaciones durante el viaje
+[Evento 302 | talk03_jp.dat | registro 922 | 0x2A563 | 1 ocurrencias]
+Adell: Bueno, ¿adónde nos vas a llevar esta vez?
+Rozalin: Mmm. Veamos...
+Adell: ...Estás pensándolo ahora mismo, ¿verdad? Tengo que hacer algo antes de que la maldición de Zenon se haga aún más fuerte. Tú también querrás volver pronto con tu padre, ¿no? Entonces tómatelo un poco más en serio.
+Tink: Señor Adell... Después de invocar por la fuerza a la princesa y pedirle que le sirva de guía, ¿no le parece un poco fuera de lugar hablarle así?
+Adell: Grr... Que un demonio tenga que decirme una verdad como un templo...
+Tink: Si tiene tantas ganas de conocer al señor Zenon, yo lo guiaré. Siempre que de verdad tenga el valor de luchar contra él, claro está. ¿Quiere retractarse de lo dicho? Seguimos aceptando solicitudes.
+Adell: ¡Bah! ¡No pienso retractarme! ¡Voy a derrotar a Zenon!
+Rozalin: (Oye, Tink. ¿Puedo dejar esto en tus manos con tranquilidad?)
+Tink: (Claro que sí. Me incorporó al grupo para quitarse de encima al señor Adell definitivamente, ¿no, alteza?)
+Rozalin: (Así es. Confío en tu malicia.)
+Tink: (Pues déjeselo todo a Tink. Ya verá cómo estoy a la altura de sus expectativas.)
+[CM321] El pantano de los insectos venenosos
+[Evento 303 | talk03_jp.dat | registro 924 | 0x2AB63 | 1 ocurrencias]
+Tink: Oiga, señor Adell. Su madre es una invocadora extraordinaria, pese a ser una humana a medio hacer, ¿no le parece?
+Rozalin: En efecto. También a mí me sorprendió que entre los humanos existiera una invocadora de semejante talla.
+Adell: Bueno, parece que de joven era una invocadora bastante conocida. Ella nunca presume de ello, pero, por lo que cuentan los del pueblo, recibía encargos hasta de nobles y miembros de la realeza.
+Rozalin: Oh... ¿Aprendió por su cuenta las artes de invocación?
+Adell: Dice que se las enseñó una gran amistad hace mucho tiempo. Parece que, por culpa de la maldición de Zenon, sus recuerdos del pasado se han desvanecido y no consigue acordarse bien...
+Rozalin: Comprendo. Es una madre de la que puedes enorgullecerte. Sin embargo, si esa persona transmitió sus artes a una invocadora tan extraordinaria, habrá de ser también un hechicero de enorme talento.
+[Evento 304 | talk03_jp.dat | registro 926 | 0x2AEF3 | 1 ocurrencias]
+Adell: No es precisamente el mejor sitio, pero ¿qué tal si comemos algo aquí? Tengo las bolas de arroz que nos preparó Hanako. ¿Quieren un poco?
+Rozalin: ¡I-insolente! ¡Invitar a una dama a comer en semejante lugar! ¿No conoces las reglas de la cortesía?
+Tink: ¡Eso digo yo, señor Adell! ¿Acaso cree que alguien de la categoría de la princesa va a comer en un lugar tan sucio?
+Adell: Entonces no van a comer, ¿no?
+Rozalin: ...Aceptaré.
+Tink: ¡¿Pero va a comer, alteza?!
+Rozalin: Hanako se ha tomado la molestia de preparar esta comida. No sería justo desperdiciarla, ¿no crees? Además, estoy muerta de hambre.
+Adell: Bah... Toma.
+Rozalin: ¿Hm? ¿Esto es lo que llaman «bola de arroz»? Es la primera vez que veo un alimento semejante.
+(...Oye, Tink.)
+Tink: (¿Qué desea, alteza? Si quiere mi bola de arroz, no pienso darle nada.)
+Rozalin: (No se trata de eso. ¿De verdad puedo confiarte esta operación?)
+Tink: (Vaya, qué extraña pregunta. Me ha herido usted profundamente. ¿Es que no se fía de este Tink?)
+Rozalin: (Hablando con franqueza, no me fío en absoluto.)
+Tink: (Qué facilidad tiene para decir cosas difíciles de decir... Está bien, se lo explicaré.) (Este pantano es una zona peligrosa muy conocida en toda la región. Lo más temible son sus monstruos endémicos.) (Dicen que entre los ejemplares más viejos los hay de nivel cien o superior... Aunque nadie lo ha confirmado. Son como los ovnis.) (En resumidas cuentas, el plan consiste en hacer que uno de esos monstruos se coma al señor Adell. Nosotros, naturalmente, no lucharemos: pondremos pies en polvorosa.)
+Rozalin: (Comprendo... En verdad eres todo un malvado.)
+Tink: (No, no, no tanto como usted, alteza... ¡Ja, ja, ja!)
+Rozalin: (A quienes se rebelan contra mi padre solo les aguarda la muerte...) (Él mismo desea desafiarlo en combate, así que no habrá remedio si acaba perdiendo la vida.) (Pero, si así sucede, ¿qué sentirán Taro y Hanako...?)
+[CM322] La zona segura de la locura
+[Evento 305 | talk03_jp.dat | registro 928 | 0x2B7DA | 1 ocurrencias]
+Adell: Oye, acabo de caer en una cosa. ¿Por qué Zenon no viene a rescatarte? A estas alturas ya sabrá que has desaparecido, ¿no? Entonces, ¿por qué no se ha armado un revuelo en todo el mundo ni ha aparecido nadie buscándote?
+Rozalin: ¡Tú! ¡¿Te atreves a burlarte de mí?! ¿Pretendes insinuar que en realidad no soy hija del rey demonio Zenon?
+Adell: ¿Q-qué estás diciendo...?
+Rozalin: ¡Mi padre me aprecia por encima de todas las cosas! ¡La hermosa mansión que hizo construir exclusivamente para mí! ¡Los innumerables muebles que hizo fabricar exclusivamente para mí! ¡Los sirvientes que trabajan exclusivamente para mí! ¡Y los ramos de flores y regalos que me llegan casi a diario! ¡Todo me ha sido concedido a mí y a nadie más! ¿Por quién más haría todo esto alguien de la talla del rey demonio Zenon? ¡¿Eh?! ¡Respóndeme!
+Adell: ¿P-por qué te enfadas? Nadie ha dicho ni una palabra de que no seas su hija. Qué rara eres...
+Rozalin: ...Hum. La culpa es tuya por hacerme preguntas tan impertinentes.
+[Evento 306 | talk03_jp.dat | registro 930 | 0x2BCCA | 1 ocurrencias]
+Adell: ¿Puedo preguntarte una cosa?
+Rozalin: ...
+Adell: ¿Q-qué pasa? ¿Sigues enfadada por lo de antes?
+Rozalin: ...¿Pretendes volver a formular una pregunta impertinente?
+Adell: No es eso. Quería saber qué clase de persona es el rey demonio Zenon. No oigo más que leyendas, y no hay nadie que haya visto al verdadero Zenon, así que no puedo ni imaginarme cómo es...
+Rozalin: Eso... Mi padre es... un hombre bondadoso. Siempre vela por mí con su inmenso poder. No existe nadie tan admirable como él.
+Adell: Mmm... ¿Y tú qué dices, Tink?
+Tink: Nunca he tenido ocasión de conocerlo en persona, pero, por lo visto, es un hombre temible. Su crueldad no conoce límites: ejecuta sin miramientos a quienquiera que desobedezca o no cumpla sus órdenes... Es todo un rey demonio.
+Adell: Vaya dos opiniones tan opuestas... Así que hasta Zenon, temido como el Dios de los Reyes Demonio, es indulgente con su hija... Hum. Quién diría que Zenon es de esos padres que pierden la cabeza por sus hijos.
+Rozalin: ¡Tú! ¡Una cosa es que te burles de mí, mas no consentiré que te burles de mi padre!
+Adell: Que no es eso. Solo me sorprende que hasta un demonio como Zenon sienta afecto por su hija. Resulta que los demonios también tienen familia...
+Rozalin: ¿De veras? ¿También tú lo crees?
+Adell: ¿Q-qué pasa? No te acerques tanto.
+Rozalin: Es tal como dices. Mi padre me ama. Es un vínculo especial que solo existe entre él y yo. ¡El inmenso amor reservado únicamente al padre y a su hija!
+Adell: B-bueno, ya he comprendido que los demonios también sienten afecto...
+(Pero yo tengo que derrotar precisamente a ese padre.)
+(Maldición... No debí haber preguntado. Ahora me va a costar más derrotarlo...)
+[CM323] El jardín de los cadáveres
+[Evento 307 | talk03_jp.dat | registro 932 | 0x2C3D8 | 1 ocurrencias]
+Tink: Vaya, qué extraño. Ya va siendo hora de que haga su aparición el monstruo que tanto esperamos.
+Rozalin: (Oye, que puede oírte. ...¿Y cómo es ese monstruo?) (Dijiste que era una especie endémica de estos pantanos. No irás a decirme ahora que ya se ha extinguido, ¿verdad?)
+Tink: (Ay, qué impaciente es usted. No me intimide de esa manera. No hay por qué precipitarse; tarde o temprano...)
+Ah, sí, por cierto. Se parece precisamente a aquel. Es más... ¡Es exactamente ese!
+Tink (rojo): ¡¡¡Aaaaaah!!! ¡¡¡Ha salido!!! ¡Ay, no! ¡Tonto, que me asustas!
+Adell: ¡¿Otro monstruo?!
+Tink (rojo): ¡Uf! ¡Huyamos, alteza! ¡A toda velocidad! ¡Que solo queden los recuerdos!
+Rozalin: ...Si muere a manos de mi padre, del rey demonio Zenon, seguramente verá colmados sus deseos. Pero perecer, a mitad de su empresa, a manos de un monstruo sin nombre, por más que sea ley de vida, es una suerte desoladora. Si él muere, cuánto habrán de entristecerse Taro y Hanako...
+Tink (rojo): ¡¿Qué son esas ñoñerías?! ¡Alteza! ¡Usted es un demonio! ¡Y encima es hija del señor Zenon! ¡Que los débiles mueran es ley de vida! ¡¿Se acuerda usted siquiera de cuántas rebanadas de pan se ha comido esta mañana?!
+Rozalin: ¿Pan? A mí me gusta más la carne...
+Tink (rojo): ¡¡¡NOOO!!! ¡No es eso! ¡Lo que quiero decir es que para sobrevivir hay que sacrificar siempre algo! ¡Usted está destinada a ocupar algún día la cúspide de los demonios! ¡No podemos permitirnos esas ideas tan empalagosas, propias de un bombón de whisky cubierto de azúcar!
+Rozalin: Pero escucha, Tink. Ese hombre, sin siquiera tomarme como rehén, prometió devolverme junto a mi padre. Y, por extraño que parezca, aún intenta cumplir su promesa. Contraer compromisos con el enemigo, confiar en él... Son cosas que no alcanzo a comprender. Quisiera averiguar cuáles son sus verdaderas intenciones.
+Tink (rojo): ¡¡Alteza!! ¡¡Esas bonitas palabras...!! ¡¿Qué demonios están haciendo?! ¡¿Quién ha sido?! ¡¿Quién es el insensato que acaba de encenderme la mecha?! ¡¡Póngase ahí ahora mismo!! ¡¡¡Dos mil golpes de bate en el trasero!!!
+[Evento 308 | talk03_jp.dat | registro 934 | 0x2CC82 | 1 ocurrencias]
+Rozalin: Uf, qué peligro hemos corrido... Probablemente no era un ejemplar demasiado viejo. Hemos salvado la vida.
+Adell: ¿Así que conocías esta especie?
+Rozalin: B-bueno, sí. Eso es cultura general. Parece que los ejemplares más viejos llegan al nivel cien.
+Adell: Nivel cien... Habrá que tener mucho cuidado la próxima vez que veamos uno.
+Tink: Alteza. Lo de ahora ha sido por causas ajenas a nuestra voluntad, pero la próxima vez me aseguraré de mandar al señor Adell al infierno. ¿De acuerdo? Usted también tenía esa intención desde el principio, ¿no?
+Rozalin: ...Así es. Pero cree en mis palabras, pese a que soy su enemiga, y procura cumplir la promesa que me hizo. Es una conducta que me resulta del todo incomprensible. Precisamente por ello he empezado a desear comprobar con mis propios ojos hasta qué punto habla en serio.
+Tink: Altezaaa... ¿Está bien de la cabeza? ¿No habrá perdido el juicio después de conocer por primera vez la vida en el mundo exterior?
+Rozalin: ...Quizá tengas razón. Puede que no sea más que una ofuscación pasajera. Mas perdóname, Tink. Habrás de acompañarme un poco más.
+Mujer enmascarada: ...Majestad, rey demonio Zenon...
+Rey demonio Zenon: ¿Habéis encontrado a la princesa...?
+Mujer enmascarada: ...No, majestad...
+Rey demonio Zenon: Insensatos... ¿Por qué habéis regresado?
+Hombre enmascarado: ...Mientras buscábamos a la princesa, obtuvimos información que consideramos de interés...
+Rey demonio Zenon: ¿De qué se trata...? Hablad.
+Hombre enmascarado: ...Sí, majestad. Alguien ha atacado el palacio situado en las inmediaciones de la aldea de Horluto...
+Rey demonio Zenon: ¿Obra de esa deidad demoníaca...?
+Mujer enmascarada: ...Es muy probable...
+Rey demonio Zenon: Hum... Pretender desafiar a un rey demonio siendo una mera deidad demoníaca. No sabe cuál es su lugar... Sea, pues... Atraed a esa deidad demoníaca...
+Mujer enmascarada: ...A vuestras órdenes...
+Hombre enmascarado: ...Como ordenéis, majestad...
+[Evento 312 | talk03_jp.dat | registro 944 | 0x2F633 | 1 ocurrencias]
+Adell: ¿Eh? ¿Qué pasa? Nos han devuelto al pueblo por la fuerza.
+Guía dimensional: Lo siento. Parece que necesitan un salvoconducto para ir al siguiente mapa, «La hermosa tierra de la tragedia».
+Rozalin: ¿Un salvoconducto?
+Guía dimensional: Sí. Al parecer, hay algún mecanismo que solo permite pasar a quienes «han cometido un delito».
+Adell: Quienes han cometido un delito...
+Guía dimensional: Así es. Uno de ustedes tendrá que convertirse en un «delincuente con antecedentes».
+Adell: ...No me digas. Es broma, ¿verdad?
+Guía dimensional: Primero reciban del cartero el «Cargo».
