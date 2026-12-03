@@ -1,0 +1,159 @@
+DISGAEA 2 PORTABLE — LOTE 002 — Parte 2
+Fuente: líneas 1088–1758 del guion japonés publicado. Versión de lectura; segmentación técnica pendiente.
+
+[CM122] Tutorial 2
+[Evento 113 | talk01_jp.dat | registro 953 | 0x2FA47 | 1 ocurrencias]
+Sistema [atribución contextual]: Se iniciará el tutorial de combate.
+¿Quieres ver el tutorial?
+Sí
+No
+[Evento 122 | talk01_jp.dat | registro 954 | 0x2FABA | 1 ocurrencias]
+Rozalin: Qué pertinaces son estos pingüinos. ¿Los arrojamos al otro mundo?
+Adell: Bien. Pues arrójalos.
+Rozalin: ¡Necio! Era una manera de hablar. ¿Cómo iba a hacer algo semejante...?
+Adell: [Tutorial: levantar y lanzar]
+Puede que no puedas mandarlos al otro mundo, pero sí puedes «Levantar» y «Lanzar». Por ejemplo, cuando el enemigo está tan lejos que no puedes alcanzarlo con tus ataques. Utiliza la orden «Levantar» para levantarte y...
+Rozalin: ¡I-insolente! ¡Suéltame!
+Adell: Elige la orden «Lanzar» y determina con los botones de dirección la distancia y el rumbo del lanzamiento. ¡Y lánzate junto al enemigo!
+Rozalin: ¡¿Cómo?!
+Adell: ¿Qué te parece? Hemos acortado de golpe la distancia con el enemigo. Ahora ya puedes atacar. Si levantas y lanzas a varios aliados sucesivamente, podrás hacer que lleguen aún más lejos. Es indispensable para cosas como quitar obstáculos distantes, así que recuérdalo. Hay muchas otras aplicaciones de «Levantar» y «Lanzar»...
+Rozalin: ¡¡¡Maldito insolente!!! ¡¿Cómo osas lanzar por los aires a una dama?!
+Adell: U-una última cosa... Si terminas el turno mientras sostienes a un enemigo, recibirás daño. Ten cuidado...
+[CM123] Tutorial 3
+[Evento 114 | talk01_jp.dat | registro 964 | 0x30A7C | 1 ocurrencias]
+Sistema [atribución contextual]: Se iniciará el tutorial de combate.
+¿Quieres ver el tutorial?
+Sí
+No
+[Evento 123 | talk01_jp.dat | registro 965 | 0x30AEF | 1 ocurrencias]
+Rozalin: ¡Oh, esto sí lo conozco! Son los «Geopaneles», terrenos que contienen la esencia espiritual que constituye el mundo, ¿no es cierto? Y también los «Geosímbolos», cristales de dicha esencia. Lo he leído en mis libros de texto.
+Adell: Con solo conocimientos no vas a sobrevivir. El combate real no es tan sencillo.
+[Tutorial: ¿qué son los Geopaneles?]
+Los Geopaneles son el elemento de combate que más exige pensar estratégicamente. Fíjate en las casillas de colores que hay en el mapa. En la pantalla aparece «Panel azul: enemigos +50 %», ¿verdad? Eso quiere decir que, mientras un enemigo esté sobre un panel azul, sus atributos de ataque, defensa y demás aumentarán un 50 %.
+Rozalin: Mmm. Es una considerable desventaja para nuestros aliados.
+Adell: Eso es. Primero, procura no luchar contra los enemigos mientras estén sobre los paneles azules: atráelos hacia otro lugar y enfréntate a ellos allí. Basta con colocar a tus aliados a una casilla de distancia o más de los paneles azules. Además, si observas bien el mapa, verás que hay paneles que benefician a tus aliados, no solo otros que fortalecen a los enemigos. Aprovéchalos en combate.
+[CM124] Tutorial 4 y Asamblea Oscura
+[Evento 116 | talk01_jp.dat | registro 967 | 0x30EE8 | 1 ocurrencias]
+Sistema [atribución contextual]: Se iniciará el tutorial de combate.
+¿Quieres ver el tutorial?
+Sí
+No
+[Evento 124 | talk01_jp.dat | registro 968 | 0x30F5B | 1 ocurrencias]
+Rozalin: Otra vez los Geopaneles... No pretenderás eludirlos también esta vez, ¿verdad?
+Adell: No, eso de andar huyendo no va conmigo. Esta vez vamos a eliminar los efectos de los Geopaneles ocupándonos de los «Geosímbolos».
+[Tutorial: cómo actuar ante los Geosímbolos]
+Primero hay que averiguar de dónde viene el efecto «Enemigos +50 %», el mismo de antes.
+Rozalin: ¿Su origen, dices? Mmm... ¡Sí! ¡Es aquel, ¿no?!
+Adell: Correcto. A este objeto se le llama «Geosímbolo». Mientras esté sobre una casilla de color, aplicará diversos efectos a todas las casillas de ese color.
+Rozalin: Comprendo. Si hay un Geosímbolo sobre un panel azul, su efecto se aplica a todos los paneles azules.
+Adell: Exacto. Ahora prueba a lanzar ese objeto. Bien. El efecto «Enemigos +50 %» que tenían todos los paneles azules ha desaparecido. Pero...
+Rozalin: ¡¿Q-qué?! ¡¿Se ha trasladado el efecto a los paneles rojos?!
+Adell: Eso es. Así estamos en las mismas. En casos como este, lo mejor es destruir el propio Geosímbolo. Vamos a destruir el que produce el efecto «Enemigos +50 %». Antes, fíjate en que se trata de un Geosímbolo de «Cambio a amarillo» y que está sobre un panel rojo.
+Ahora ha desaparecido el efecto «Enemigos +50 %». Y los paneles rojos se han vuelto amarillos. Al destruir un Geosímbolo situado sobre un panel, cambia el color de ese panel. Antes destruimos un Geosímbolo de cambio a amarillo, así que los paneles rojos se volvieron amarillos. Cuando los paneles cambian de color, se produce una explosión que inflige daño a los personajes situados encima, sean amigos o enemigos.
+Rozalin: Comprendo. Así que, al destruir un Geosímbolo, debemos disponer nuestras tropas de modo que no pisen los paneles del mismo color que aquel sobre el cual se encuentra, ¿no es así?
+Adell: Parece que vas entendiéndolo. Los efectos de los Geopaneles y los Geosímbolos reciben en conjunto el nombre de «Geoefectos». Hay otros aspectos de los Geoefectos. Si quieres conocerlos a fondo, lee «Conocimientos de combate» en el menú del botón △.
+Rozalin: Entendido. Te agradezco tan minuciosas explicaciones. Eres sorprendentemente meticuloso.
+Adell: ¡C-cállate! ¡Si me he visto obligado a enseñarte es porque has dicho que nunca habías combatido! ¡Ya es suficiente, ¿no?! ¡Vamos!
+[Evento 105 | talk01_jp.dat | registro 932 | 0x2C4A9 | 1 ocurrencias]
+Adell: De todos modos, tú... ¿Cómo es que eres tan débil siendo hija del rey demonio Zenon?
+Rozalin: ¡C-cállate! ¡Soy la hija de Zenon, el legendario rey demonio! ¡Jamás he tenido necesidad de combatir! ¡Ni una sola vez! ¡He vivido sin privación alguna en una hermosa mansión, con centenares de sirvientes a mi disposición! ¿Qué tiene de extraño que no sepa combatir? ¡Las guerras son asunto de quienes han nacido en la bajeza! ¡A los seres celestiales nos corresponde recoger sus frutos!
+Adell: ...La hija sobreprotegida de un rey demonio. Vaya broma de mal gusto. Zenon debe de apreciarte muchísimo.
+Rozalin: Naturalmente. Mi padre me adora. Pero ¿no sucede lo mismo entre los humanos? He leído sobre ello en mis libros de texto: el amor entre padres e hijos, el amor familiar...
+Adell: ...
+Rozalin: ¿Qué sucede? ¿Acaso me equivoco?
+Adell: ...No, tienes razón. Yo también lucho por mi familia.
+[Evento 118 | talk01_jp.dat | registro 960 | 0x306AB | 1 ocurrencias]
+Mamá: Bienvenido, Adell. Parece que la Asamblea Oscura ya está lista.
+Rozalin: ¿La Asamblea Oscura...? Qué nombre tan sugestivo.
+Mamá: En la Asamblea Oscura puedes presentar toda clase de peticiones, aunque están sujetas a ciertas condiciones. Para empezar, te recomiendo que solicites «Crear un personaje nuevo».
+Papá: ¿No va siendo hora de contar con más fuerzas? Si creas personajes y amplías el grupo, podrás combatir en mejores condiciones. Como ya tienes al Guerrero, al Mago calavera rojo y a la Sanadora... Creo que incorporar a una Guerrera y a un mago azul o verde sería una buena forma de equilibrar el grupo. También podría ser interesante probar a entrenar a un ladrón o a un Prinny.
+[CM130] Mapas de combate
+[Nota de extracción: no se ha identificado un bloque independiente para esta sección. Véanse las secciones contiguas o el apéndice.]
+[CM131] La fuente del espejo de agua
+[Evento 106 | talk01_jp.dat | registro 936 | 0x2C85E | 1 ocurrencias]
+Adell: Oye... ¿De verdad tienes intención de llevarme hasta Zenon?
+Rozalin: ¿Qué disparates dices? Para combatir contra un rey demonio es preciso superar las pruebas que corresponden a semejante empresa. Eso es lo que exige el ritual tradicional, ¿no crees? Si te encontraras con él sin esfuerzo alguno, el encuentro carecería de mérito.
+Adell: A mí me gustan las cosas sencillas. ¿Qué tiene de malo luchar contra el rey demonio desde el principio?
+Rozalin: Eso es lo que cabe esperar de un palurdo incapaz de comprender la estética... Escucha bien. Desde tiempos inmemoriales, el combate contra el rey demonio comienza por el aumento de nivel, que bien puede considerarse una belleza formal...
+Adell: Bah. No tienes ni idea de cómo combatir, pero de conocimientos inútiles vas sobrada.
+Rozalin: Es evidente. El saber es propio de una persona noble.
+Adell: ¡Qué nobleza ni qué demonios! Un demonio es un demonio. Todos son iguales...
+[Evento 107 | talk01_jp.dat | registro 938 | 0x2CB88 | 1 ocurrencias]
+Hombre enmascarado: ...Majestad, rey demonio Zenon. Acabamos de recibir un mensaje urgente del personal de la mansión de la princesa... La princesa ha desaparecido repentinamente. Y ello ante los ojos de numerosos sirvientes...
+Rey demonio Zenon: ¿Qué has dicho...? ¿Es cierto?
+Mujer enmascarada: ...Al parecer, alguien la ha invocado. Debe de tratarse de un invocador de considerable pericia...
+Rey demonio Zenon: ¿Quién habrá sido...? ¿Cómo ha llegado a conocer la existencia de la princesa...?
+Mujer enmascarada: ...Aún no sabemos nada, pero presumimos que es obra de alguien que se opone a vos, señor Zenon...
+Rey demonio Zenon: Daos prisa y averiguad el paradero de la princesa... No permitáis que se vea expuesta a la corrupción del mundo exterior.
+Mujer enmascarada: ...A vuestras órdenes. Pondremos el máximo cuidado en impedir que se divulgue la existencia de la princesa...
+Hombre enmascarado: ...¿Qué medidas debemos tomar contra quienes vigilaban la mansión...?
+Rey demonio Zenon: Matadlos a todos.
+Mujer enmascarada: ...
+Hombre enmascarado: ...Como ordenéis, majestad...
+[Evento 119 | talk01_jp.dat | registro 962 | 0x30940 | 1 ocurrencias]
+Mamá: Bienvenido, Adell. Parece que el encargado del Mundo de los Objetos ya está listo.
+Papá: El Mundo de los Objetos es un mundo distinto que existe dentro de cada objeto. Es indispensable para fortalecerlos, aunque quizá sea un poco pronto para una principiante como la señorita Rozalin.
+Rozalin: ¡I-insolente! ¡No soy ninguna principiante!
+[CM132] El refugio del misántropo
+[Evento 108 | talk01_jp.dat | registro 942 | 0x2D01D | 1 ocurrencias]
+Rozalin: ...Oye, tú. ¿Por qué albergas el temerario propósito de derrotar a mi padre? ¿Crees que la fuerza de un simple humano puede rivalizar con la de un rey demonio? No harás sino recibir la muerte en vano.
+Adell: Por culpa de la maldición de Zenon, los humanos se han convertido en demonios y nuestro mundo se ha transformado en un mundo demoníaco... Los humanos convertidos en demonios pierden sus recuerdos y su conciencia, hasta acabar siendo verdaderos demonios... Desde niño he visto cómo mis padres y hermanos iban convirtiéndose poco a poco en demonios. ¿Puedes hacerte una idea del sufrimiento que supone...?! Si mi familia acaba convirtiéndose en verdaderos demonios... ¡No voy a permitir que eso ocurra! ¡Derrotaré al rey demonio Zenon, cueste lo que cueste! ¡Protegeré a mi familia sea como sea!
+Rozalin: Puedes enardecerte cuanto quieras, pero ¿tienes posibilidades de vencer? Ni siquiera piensas tomar rehenes, ¿no es así?
+Adell: No. ¡Yo venceré!
+Rozalin: V-vaya seguridad con que lo afirmas... ¿De dónde procede tal confianza? Dímelo.
+Adell: Mírame. En todo Veldime, por alguna razón, solo yo conservo mi aspecto humano, sin haber perdido los recuerdos ni la conciencia. Soy el único al que no afecta la maldición del rey demonio Zenon. Sigo siendo humano. Tiene que haber algún significado detrás de todo esto.
+Rozalin: V-vaya... ¿Y?
+Adell: Eso es todo.
+Rozalin: ¿Eh? ¿Eso es todo? ¿Con tan escaso fundamento osas decir una insensatez como que derrotarás al rey demonio Zenon?
+Adell: Sí. ¿Qué tiene de raro?
+Rozalin: No es que sea raro... ¿Eres idiota? ¿No hay algún otro fundamento, como que desciendes de un héroe o que tienes cien millones de niveles? Normalmente, nadie piensa enfrentarse a un enemigo formidable sin razones mucho más claras.
+Adell: Bah. ¿Qué importan las razones? Eso de que no puedes luchar si no tienes motivos para creer que vencerás es la excusa de quienes no tienen voluntad de luchar.
+Rozalin: B-bien podría ser así, pero...
+Adell: ¡Lo importante es tener un espíritu que jamás se rinda! ¡Una voluntad que no se quiebre pase lo que pase! ¡Aunque se me rompan las piernas o me arranquen los brazos, seguiré luchando, luchando hasta el final, sin rendirme jamás! ¡Esa es mi manera de luchar!
+Rozalin: ¿Apelar a la fuerza de voluntad en los tiempos que corren? Quién diría que aún existen personas que creen en algo tan indefinible. Seguramente la maldición de mi padre no surtió efecto por lo recalentado que tienes el seso. Haber sido invocada por un sujeto tan extraño... ¡Es la mayor desgracia de la vida de esta Rozalin!
+(Este individuo... es un idiota de pura cepa. Un necio semejante no merece que mi padre se tome la molestia de ocuparse de él.)
+(Yo misma lo conduciré al infierno. Que se vaya preparando...)
+[CM133] La llanura de los árboles secos
+[Evento 109 | talk01_jp.dat | registro 944 | 0x2D9EB | 1 ocurrencias]
+Axel: ...Hemos llegado al remoto mundo de Veldime, donde, según se dice, acechan héroes feroces... ¡Peeero! Lo que nos aguardaba aquí era, ¡quién lo diría!, ¡una trampa espantosa! ¡Cuidado! ¡Un rayo invisible! ¡Sin duda es un ataque de esos héroes que han detectado la presencia de este gran héroe oscuro! ¡Hiyááá! ¡Miren, miren! ¡He esquivado con elegancia el rayo invisible! ¡No estoy mintiendo, ¿eh?!
+Interlocutor no identificado: ¡¡¡Cooooorte!!!
+Directora: ¡Axel! ¿Cuántas veces tengo que decírtelo? ¡Este es un programa de viajes! ¡Un programa de viajes no necesita escenas de acción! ¡Ni trampas ni enemigos!
+Axel: Pero, mujer... Ya que sale una estrella como yo, seguro que los espectadores esperan ver las espléndidas hazañas del héroe oscuro.
+Directora: ¡Idiota! ¡Nadie espera nada de ti! ¡La época en que triunfabas como héroe oscuro terminó hace muchísimo!
+Adell: ¿Eh? ¿Y esos quiénes son?
+Rozalin: Es aquel. Ese caballero rubio es el rey demonio Zenon. Mi padre.
+Adell: ¡¿C-cómo?! ¿De verdad? ...Pues parece demasiado joven. ¿No te parece que cuesta un poco creerlo?
+Rozalin: Hum. ¿Te has acobardado ahora que lo tienes delante?
+Adell: ¡N-no digas tonterías! ¡Darle la espalda al enemigo va en contra de mi manera de luchar! ¡Me enfrentaré a él de frente, en buena lid!
+Rozalin: ¿Puedes vencer? Tu adversario es un rey demonio conocido como el Dios de los Reyes Demonio.
+Adell: ¡No perderé! ¡Tengo una familia que proteger!
+Rozalin: (Este hombre... En verdad aprecia mucho a su familia.) (Si tanto la aprecia, en lugar de librar una batalla temeraria, debería esconderse junto a todos ellos...) (Nada habrá conseguido si muere. ¡Qué insensato...!) (Combatir es, ciertamente, algo muy triste...)
+Axel: ¡Mira, directora! ¡Hasta en este rincón perdido tengo admiradores! ¡Mi época durará eternamente! Hola, muchachos. ¿Quieren un autógrafo del gran Axel?
+Adell: ¡No quiero tu autógrafo! ¡Lo que quiero es tu vida!
+Axel: ...¿Eh? ¿Esto es una cámara oculta?
+[Evento 110 | talk01_jp.dat | registro 946 | 0x2E217 | 1 ocurrencias]
+Axel: ...¿P-por qué tenía que pasarme esto a mí...?
+Interlocutor no identificado: ...[Se desploma]...
+Rozalin: (Después de todo, era demasiado pretender que un demonio de esa categoría sirviera de sustituto de mi padre...) (En cambio, este tal Adell ha resultado más resistente de lo que esperaba.) (Siendo humano, derrota a los demonios uno tras otro. Aunque sea mi enemigo, es digno de admiración.) (Hum... Así dará gusto matarlo.)
+Adell: ¡Lo he conseguido...! ¡Por fin he derrotado al rey demonio Zenon!
+Rozalin: ¿Hm? No, parece que lo he confundido con otra persona. Ese no es mi padre. Es un simple idiota.
+Adell: ¡¡¡N-no me fastidies!!!
+Rozalin: Vamos, vamos, no te enfades tanto. Cualquiera puede equivocarse. Discúlpame.
+Adell: ...
+Rozalin: ¿Sospechas de mí? ¿Crees que me he equivocado a propósito? Pero soy incapaz de contravenir el contrato. Me pediste que te guiara hasta mi padre, y aquí me tienes, actuando en consecuencia. Me disgustan las sospechas infundadas. Basta.
+Adell: ...De acuerdo. Caray, para un instante que me había alegrado...
+Rozalin: Uf. Estoy algo cansada. ¿No hay algún lugar donde pueda descansar?
+Adell: Tú sí que vas a tu aire... Qué remedio. Volvamos al pueblo por ahora. Además, tengo hambre.
+Rozalin: Me pregunto si la comida del vulgo será de mi agrado. Te advierto de antemano que soy algo exigente con el sabor.
+Adell: Me da igual lo que te guste, pero Hanako cocina mucho mejor que cualquier cocinero de por aquí.
+Rozalin: Mmm. Tengo ganas de probarla. Estoy muerta de hambre.
+Adell: ...Tengo que encontrar a Zenon como sea, antes de que su maldición se haga más fuerte... No me gusta tener que recurrir a un demonio, pero de momento no me queda más que confiar en ella...
+[CM140] Epílogo del episodio 1
+[Evento 111 | talk01_jp.dat | registro 948 | 0x2E8EA | 1 ocurrencias]
+Señor Conejo: Es la hora de las noticias. Este programa llega a todo el mundo demoníaco y a todo el universo por Gigavisión. Esta madrugada, el señor Axel, antiguo héroe oscuro, fue asesinado por un desconocido en el remoto mundo de Veldime.
+Texto en pantalla [inferido]: [En blanco]
+Señor Conejo: Según las informaciones recibidas, el señor Axel fue atacado al azar durante el rodaje de un programa de viajes de baja audiencia. Desconocemos los detalles, pero, como da pereza ir a investigar, la policía demoníaca ha determinado que se trata de un homicidio. Y como no se sabe bien quién es el autor, el caso queda sin resolver. El señor Axel fue en otro tiempo toda una sensación, pero ha caído por completo en desgracia, así que no hay nada que hacer. El funeral se celebró rápidamente, con la asistencia de un reducido número de allegados y sin que se escucharan especiales muestras de pesar. Una buena muestra del carácter del difunto.
+Interlocutor no identificado (rostro 6330): ...
+Señor Conejo: A continuación, nuestro reportaje de hoy: «Educación».
+Texto en pantalla [inferido]: [En blanco]
+Señor Conejo: Ante el problema social que supone que los niños de hoy carezcan de nociones elementales como engañar a los humanos o los métodos de tortura, el Consejo de Educación del Mundo Demoníaco...
