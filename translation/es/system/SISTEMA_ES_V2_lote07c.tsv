@@ -1,0 +1,241 @@
+recurso	registro	campo	offset	japones	espanol_editorial	estado
+base/mitem.dat	240	0	0x7088	アポカリプス	Apocalipsis	PROVISIONAL_SISTEMA
+base/mitem.dat	240	1	0x709D	武器・斧：全てを滅ぼす終末の斧	Arma · Hacha: Hacha del fin que destruye todo	PROVISIONAL_SISTEMA
+base/mitem.dat	241	0	0x7100	夢氷黄泉路	Camino helado al inframundo	PROVISIONAL_SISTEMA
+base/mitem.dat	241	1	0x7115	武器・斧：氷の刃を持つ魔性の斧	Arma · Hacha: Hacha demoníaca con una hoja de hielo	PROVISIONAL_SISTEMA
+base/mitem.dat	242	0	0x7178	見習い杖	Bastón de aprendiz	PROVISIONAL_SISTEMA
+base/mitem.dat	242	1	0x718D	武器・杖：まずはこれで修行しましょう	Arma · Bastón: Empieza a entrenar con esto	PROVISIONAL_SISTEMA
+base/mitem.dat	243	0	0x71F0	木の杖	Bastón de madera	PROVISIONAL_SISTEMA
+base/mitem.dat	243	1	0x7205	武器・杖：硬い木から削りだされた杖。握り心地がいい	Arma · Bastón: Tallado en madera dura. Es agradable al tacto	PROVISIONAL_SISTEMA
+base/mitem.dat	244	0	0x7268	ボーンスタッフ	Bastón de hueso	PROVISIONAL_SISTEMA
+base/mitem.dat	244	1	0x727D	武器・杖：何かの動物の骨を加工した杖	Arma · Bastón: Bastón trabajado a partir del hueso de algún animal	PROVISIONAL_SISTEMA
+base/mitem.dat	245	0	0x72E0	マジシャンロッド	Vara de mago	PROVISIONAL_SISTEMA
+base/mitem.dat	245	1	0x72F5	武器・杖：魔法使いがよく持ってるやつ	Arma · Bastón: La que suelen llevar los magos	PROVISIONAL_SISTEMA
+base/mitem.dat	246	0	0x7358	ピクシーワンド	Varita de hada	PROVISIONAL_SISTEMA
+base/mitem.dat	246	1	0x736D	武器・杖：妖精の魔法がかかっているらしい	Arma · Bastón: Parece estar encantada con magia de hada	PROVISIONAL_SISTEMA
+base/mitem.dat	247	0	0x73D0	神官の杖	Bastón sacerdotal	PROVISIONAL_SISTEMA
+base/mitem.dat	247	1	0x73E5	武器・杖：聖なる儀式に使われるありがたい杖	Arma · Bastón: Bastón venerable utilizado en ritos sagrados	PROVISIONAL_SISTEMA
+base/mitem.dat	248	0	0x7448	ウィッチワンド	Varita de bruja	PROVISIONAL_SISTEMA
+base/mitem.dat	248	1	0x745D	武器・杖：魔女がいたずらする時に使ってます	Arma · Bastón: La usan las brujas para hacer travesuras	PROVISIONAL_SISTEMA
+base/mitem.dat	249	0	0x74C0	クリスタルワンド	Varita de cristal	PROVISIONAL_SISTEMA
+base/mitem.dat	249	1	0x74D5	武器・杖：大地の霊力が宿る杖	Arma · Bastón: Bastón que alberga el poder espiritual de la tierra	PROVISIONAL_SISTEMA
+base/mitem.dat	250	0	0x7538	ルーンスタッフ	Bastón rúnico	PROVISIONAL_SISTEMA
+base/mitem.dat	250	1	0x754D	武器・杖：難しい事が書いてあります…多分	Arma · Bastón: Tiene algo complicado escrito… Probablemente	PROVISIONAL_SISTEMA
+base/mitem.dat	251	0	0x75B0	プリニースタッフ	Bastón Prinny	PROVISIONAL_SISTEMA
+base/mitem.dat	251	1	0x75C5	武器・杖：プリニー村の村おこしグッズ	Arma · Bastón: Artículo promocional de la aldea Prinny	PROVISIONAL_SISTEMA
+base/mitem.dat	252	0	0x7628	ファンシーロッド	Vara fantasiosa	PROVISIONAL_SISTEMA
+base/mitem.dat	252	1	0x763D	武器・杖：頭の中がお花畑になります	Arma · Bastón: Te llena la cabeza de flores	PROVISIONAL_SISTEMA
+base/mitem.dat	253	0	0x76A0	ドルイドの杖	Bastón de druida	PROVISIONAL_SISTEMA
+base/mitem.dat	253	1	0x76B5	武器・杖：大自然の中で暮らしたい…そんなあなたに	Arma · Bastón: Para ti, que sueñas con vivir en plena naturaleza	PROVISIONAL_SISTEMA
+base/mitem.dat	254	0	0x7718	ソーサリーロッド	Vara de hechicero	PROVISIONAL_SISTEMA
+base/mitem.dat	254	1	0x772D	武器・杖：妖術師必携の一本。就職祝いに	Arma · Bastón: Imprescindible para los hechiceros. Regalo para celebrar el empleo	PROVISIONAL_SISTEMA
+base/mitem.dat	255	0	0x7790	古代の杖	Bastón antiguo	PROVISIONAL_SISTEMA
+base/mitem.dat	255	1	0x77A5	武器・杖：古臭いけどまだまだ現役です	Arma · Bastón: Anticuado, pero sigue en activo	PROVISIONAL_SISTEMA
+base/mitem.dat	256	0	0x7808	ジュエルセプター	Cetro de joyas	PROVISIONAL_SISTEMA
+base/mitem.dat	256	1	0x781D	武器・杖：ちょっとゴージャスな杖。ブランド品	Arma · Bastón: Bastón un tanto lujoso. De marca	PROVISIONAL_SISTEMA
+base/mitem.dat	257	0	0x7880	イビルワンド	Varita maligna	PROVISIONAL_SISTEMA
+base/mitem.dat	257	1	0x7895	武器・杖：悪人が持つとそれっぽくなる杖	Arma · Bastón: Da un aire siniestro a quien ya es malvado	PROVISIONAL_SISTEMA
+base/mitem.dat	258	0	0x78F8	大地の杖	Bastón de la tierra	PROVISIONAL_SISTEMA
+base/mitem.dat	258	1	0x790D	武器・杖：地下深くから掘り起こされた杖	Arma · Bastón: Bastón excavado en las profundidades de la tierra	PROVISIONAL_SISTEMA
+base/mitem.dat	259	0	0x7970	ミスリルスタッフ	Bastón de mitrilo	PROVISIONAL_SISTEMA
+base/mitem.dat	259	1	0x7985	武器・杖：軽い割には硬い魔法の金属で作られています	Arma · Bastón: Hecho de un metal mágico, ligero pero duro	PROVISIONAL_SISTEMA
+base/mitem.dat	260	0	0x79E8	月光の杖	Bastón de luz lunar	PROVISIONAL_SISTEMA
+base/mitem.dat	260	1	0x79FD	武器・杖：神秘的な光を放つ美しい杖	Arma · Bastón: Hermoso bastón que emite luz misteriosa	PROVISIONAL_SISTEMA
+base/mitem.dat	261	0	0x7A60	精霊の杖	Bastón de los espíritus	PROVISIONAL_SISTEMA
+base/mitem.dat	261	1	0x7A75	武器・杖：四大元素を自在に操ると言われています	Arma · Bastón: Dicen que domina libremente los cuatro elementos	PROVISIONAL_SISTEMA
+base/mitem.dat	262	0	0x7AD8	フォーススタッフ	Bastón de la fuerza	PROVISIONAL_SISTEMA
+base/mitem.dat	262	1	0x7AED	武器・杖：精神の力を魔力に変換する杖	Arma · Bastón: Convierte la fuerza mental en poder mágico	PROVISIONAL_SISTEMA
+base/mitem.dat	263	0	0x7B50	デーモンスタッフ	Bastón demoníaco	PROVISIONAL_SISTEMA
+base/mitem.dat	263	1	0x7B65	武器・杖：悪魔の手作り民芸品	Arma · Bastón: Artesanía hecha a mano por demonios	PROVISIONAL_SISTEMA
+base/mitem.dat	264	0	0x7BC8	長老の杖	Bastón del anciano	PROVISIONAL_SISTEMA
+base/mitem.dat	264	1	0x7BDD	武器・杖：ふぉっふぉっふぉ	Arma · Bastón: Jo, jo, jo	PROVISIONAL_SISTEMA
+base/mitem.dat	265	0	0x7C40	ラブリーロッド	Vara encantadora	PROVISIONAL_SISTEMA
+base/mitem.dat	265	1	0x7C55	武器・杖：さり気無い愛くるしさを演出	Arma · Bastón: Aporta una discreta dulzura	PROVISIONAL_SISTEMA
+base/mitem.dat	266	0	0x7CB8	クリムゾンワンド	Varita carmesí	PROVISIONAL_SISTEMA
+base/mitem.dat	266	1	0x7CCD	武器・杖：真紅に輝く宝石を設えた杖	Arma · Bastón: Bastón adornado con una gema de brillo carmesí	PROVISIONAL_SISTEMA
+base/mitem.dat	267	0	0x7D30	聖者の杖	Bastón del santo	PROVISIONAL_SISTEMA
+base/mitem.dat	267	1	0x7D45	武器・杖：持つだけで心が洗われるようです	Arma · Bastón: Solo con sostenerlo parece purificarse el corazón	PROVISIONAL_SISTEMA
+base/mitem.dat	268	0	0x7DA8	ウィザードロッド	Vara de archimago	PROVISIONAL_SISTEMA
+base/mitem.dat	268	1	0x7DBD	武器・杖：高位の魔法使い用の杖	Arma · Bastón: Bastón destinado a magos de alto rango	PROVISIONAL_SISTEMA
+base/mitem.dat	269	0	0x7E20	天啓の杖	Bastón de la revelación	PROVISIONAL_SISTEMA
+base/mitem.dat	269	1	0x7E35	武器・杖：死んじゃえって神様がゆってた	Arma · Bastón: Dios ha dicho que te mueras	PROVISIONAL_SISTEMA
+base/mitem.dat	270	0	0x7E98	神秘の錫丈	Cayado misterioso	PROVISIONAL_SISTEMA
+base/mitem.dat	270	1	0x7EAD	武器・杖：何が神秘かって？それは言われへんな～	Arma · Bastón: ¿Qué tiene de misterioso? Eso no te lo puedo decir	PROVISIONAL_SISTEMA
+base/mitem.dat	271	0	0x7F10	死霊の杖	Bastón de los espíritus muertos	PROVISIONAL_SISTEMA
+base/mitem.dat	271	1	0x7F25	武器・杖：自縛霊さんが取り付いている杖	Arma · Bastón: Bastón poseído por un espíritu atado al lugar	PROVISIONAL_SISTEMA
+base/mitem.dat	272	0	0x7F88	ドゥームスタッフ	Bastón de la perdición	PROVISIONAL_SISTEMA
+base/mitem.dat	272	1	0x7F9D	武器・杖：ずばり言うわよ！あんたたち地獄行き	Arma · Bastón: ¡Te lo digo sin rodeos! ¡Os vais al infierno!	PROVISIONAL_SISTEMA
+base/mitem.dat	273	0	0x8000	太陽の杖	Bastón del sol	PROVISIONAL_SISTEMA
+base/mitem.dat	273	1	0x8015	武器・杖：冬でもぽかぽか、あったかい	Arma · Bastón: Calentito incluso en invierno	PROVISIONAL_SISTEMA
+base/mitem.dat	274	0	0x8078	ビーナスワンド	Varita de Venus	PROVISIONAL_SISTEMA
+base/mitem.dat	274	1	0x808D	武器・杖：これで愛の天罰を落としちゃってください	Arma · Bastón: Úsala para infligir el castigo celestial del amor	PROVISIONAL_SISTEMA
+base/mitem.dat	275	0	0x80F0	プリニー棒	Palo Prinny	PROVISIONAL_SISTEMA
+base/mitem.dat	275	1	0x8105	武器・杖：さみしいときに…	Arma · Bastón: Para cuando te sientas solo…	PROVISIONAL_SISTEMA
+base/mitem.dat	276	0	0x8168	森羅万象の杖	Bastón de todas las cosas	PROVISIONAL_SISTEMA
+base/mitem.dat	276	1	0x817D	武器・杖：世の中まるっとお見通し！	Arma · Bastón: ¡Te permite verlo todo en el mundo!	PROVISIONAL_SISTEMA
+base/mitem.dat	277	0	0x81E0	世界樹の枝	Rama del árbol del mundo	PROVISIONAL_SISTEMA
+base/mitem.dat	277	1	0x81F5	武器・杖：微妙に杖じゃない。でもそこがいい	Arma · Bastón: Técnicamente no es un bastón. Ahí está su encanto	PROVISIONAL_SISTEMA
+base/mitem.dat	278	0	0x8258	神罰の杖	Bastón del castigo divino	PROVISIONAL_SISTEMA
+base/mitem.dat	278	1	0x826D	武器・杖：天網恢恢疎にしてもらさずっ	Arma · Bastón: ¡La red del cielo es vasta, pero nada escapa de ella!	PROVISIONAL_SISTEMA
+base/mitem.dat	279	0	0x82D0	賢者の杖	Bastón del sabio	PROVISIONAL_SISTEMA
+base/mitem.dat	279	1	0x82E5	武器・杖：これさえあれば東大合格間違いない！	Arma · Bastón: ¡Con esto, seguro que entras en la Universidad de Tokio!	PROVISIONAL_SISTEMA
+base/mitem.dat	280	0	0x8348	魔王の杖	Bastón del rey demonio	PROVISIONAL_SISTEMA
+base/mitem.dat	280	1	0x835D	武器・杖：別名「まおたんすてっき」	Arma · Bastón: También llamado «varita del rey demonito»	PROVISIONAL_SISTEMA
+base/mitem.dat	281	0	0x83C0	全知全能の杖	Bastón omnisciente y omnipotente	PROVISIONAL_SISTEMA
+base/mitem.dat	281	1	0x83D5	武器・杖：全ての英知を司る杖	Arma · Bastón: Bastón que gobierna toda la sabiduría	PROVISIONAL_SISTEMA
+base/mitem.dat	282	0	0x8438	肉球グローブ	Guantes de almohadillas	PROVISIONAL_SISTEMA
+base/mitem.dat	282	1	0x844D	武器・魔物専用：ぷにぷにのあれです	Arma · Exclusiva de monstruos: Esas cositas blanditas	PROVISIONAL_SISTEMA
+base/mitem.dat	283	0	0x84B0	とがった骨	Hueso puntiagudo	PROVISIONAL_SISTEMA
+base/mitem.dat	283	1	0x84C5	武器・魔物専用：何の骨かはまだ調査中です	Arma · Exclusiva de monstruos: Aún se investiga de qué animal procede	PROVISIONAL_SISTEMA
+base/mitem.dat	284	0	0x8528	ゴブリンの爪	Garras de goblin	PROVISIONAL_SISTEMA
+base/mitem.dat	284	1	0x853D	武器・魔物専用：あまり手を洗わないから、汚い	Arma · Exclusiva de monstruos: Están sucias porque rara vez se lava las manos	PROVISIONAL_SISTEMA
+base/mitem.dat	285	0	0x85A0	オオカミの牙	Colmillo de lobo	PROVISIONAL_SISTEMA
+base/mitem.dat	285	1	0x85B5	武器・魔物専用：物が良く噛めるようになります	Arma · Exclusiva de monstruos: Te permite masticar mejor	PROVISIONAL_SISTEMA
+base/mitem.dat	286	0	0x8618	スライムの粘液	Mucosidad de slime	PROVISIONAL_SISTEMA
+base/mitem.dat	286	1	0x862D	武器・魔物専用：ぬるぬるファッションが今年のトレンド	Arma · Exclusiva de monstruos: La moda viscosa es tendencia este año	PROVISIONAL_SISTEMA
+base/mitem.dat	287	0	0x8690	カニはさみ	Pinza de cangrejo	PROVISIONAL_SISTEMA
+base/mitem.dat	287	1	0x86A5	武器・魔物専用：大事なアレをチョン切ります	Arma · Exclusiva de monstruos: Corta de un tijeretazo esa cosita tan importante	PROVISIONAL_SISTEMA
+base/mitem.dat	288	0	0x8708	サソリのシッポ	Cola de escorpión	PROVISIONAL_SISTEMA
+base/mitem.dat	288	1	0x871D	武器・魔物専用：たまに自分の頭を刺してしまいます	Arma · Exclusiva de monstruos: A veces se pica su propia cabeza	PROVISIONAL_SISTEMA
+base/mitem.dat	289	0	0x8780	あやしい触手	Tentáculo sospechoso	PROVISIONAL_SISTEMA
+base/mitem.dat	289	1	0x8795	武器・魔物専用：ご好評につき２本増量サービス中	Arma · Exclusiva de monstruos: Por su éxito, ahora incluye dos tentáculos extra	PROVISIONAL_SISTEMA
+base/mitem.dat	290	0	0x87F8	ベアークロー	Garra de oso	PROVISIONAL_SISTEMA
+base/mitem.dat	290	1	0x880D	武器・魔物専用：クマカレーっておいしいのかな？	Arma · Exclusiva de monstruos: ¿Estará rico el curry de oso?	PROVISIONAL_SISTEMA
+base/mitem.dat	291	0	0x8870	バイパーバイト	Mordisco de víbora	PROVISIONAL_SISTEMA
+base/mitem.dat	291	1	0x8885	武器・魔物専用：先生！噛みつかれました！	Arma · Exclusiva de monstruos: ¡Profesor! ¡Me han mordido!	PROVISIONAL_SISTEMA
+base/mitem.dat	292	0	0x88E8	野牛のツノ	Cuernos de toro salvaje	PROVISIONAL_SISTEMA
+base/mitem.dat	292	1	0x88FD	武器・魔物専用：赤い物に異常に反応してしまう恐れあり	Arma · Exclusiva de monstruos: Riesgo de reaccionar de forma exagerada ante objetos rojos	PROVISIONAL_SISTEMA
+base/mitem.dat	293	0	0x8960	トゲ甲羅	Caparazón espinoso	PROVISIONAL_SISTEMA
+base/mitem.dat	293	1	0x8975	武器・魔物専用：これぞ攻防一体なり。まいったか！	Arma · Exclusiva de monstruos: ¡Esto sí que combina ataque y defensa! ¿Te rindes?	PROVISIONAL_SISTEMA
+base/mitem.dat	294	0	0x89D8	テンタクラー	Tentaculador	PROVISIONAL_SISTEMA
+base/mitem.dat	294	1	0x89ED	武器・魔物専用：十本の腕が獲物を狙います	Arma · Exclusiva de monstruos: Diez brazos apuntan a la presa	PROVISIONAL_SISTEMA
+base/mitem.dat	295	0	0x8A50	ポイズンニードル	Aguja venenosa	PROVISIONAL_SISTEMA
+base/mitem.dat	295	1	0x8A65	武器・魔物専用：少しチクッとしますがすぐ楽になります	Arma · Exclusiva de monstruos: Sentirás un pequeño pinchazo, pero pronto te aliviarás	PROVISIONAL_SISTEMA
+base/mitem.dat	296	0	0x8AC8	イバラのムチ	Látigo de espinas	PROVISIONAL_SISTEMA
+base/mitem.dat	296	1	0x8ADD	武器・魔物専用：ほ～ら綺麗な血の花が咲いた	Arma · Exclusiva de monstruos: Mira qué bonita flor de sangre ha brotado	PROVISIONAL_SISTEMA
+base/mitem.dat	297	0	0x8B40	幻獣のツノ	Cuerno de bestia mítica	PROVISIONAL_SISTEMA
+base/mitem.dat	297	1	0x8B55	武器・魔物専用：不思議な動物の不思議な角	Arma · Exclusiva de monstruos: Cuerno misterioso de un animal misterioso	PROVISIONAL_SISTEMA
+base/mitem.dat	298	0	0x8BB8	タイガーファング	Colmillo de tigre	PROVISIONAL_SISTEMA
+base/mitem.dat	298	1	0x8BCD	武器・魔物専用：道頓堀から引き上げられました	Arma · Exclusiva de monstruos: Lo sacaron del canal de Dotonbori	PROVISIONAL_SISTEMA
+base/mitem.dat	299	0	0x8C30	ライオンハート	Corazón de león	PROVISIONAL_SISTEMA
+base/mitem.dat	299	1	0x8C45	武器・魔物専用：誇り高い心の持ち主になれます	Arma · Exclusiva de monstruos: Te permite adquirir un corazón orgulloso	PROVISIONAL_SISTEMA
+base/mitem.dat	300	0	0x8CA8	ゴーレムパンチ	Puñetazo de gólem	PROVISIONAL_SISTEMA
+base/mitem.dat	300	1	0x8CBD	武器・魔物専用：ホームラン１００本分のパンチ力	Arma · Exclusiva de monstruos: La potencia de cien jonrones en un puñetazo	PROVISIONAL_SISTEMA
+base/mitem.dat	301	0	0x8D20	ツチノコアタック	Ataque tsuchinoko	PROVISIONAL_SISTEMA
+base/mitem.dat	301	1	0x8D35	武器・魔物専用：実在するのかどうかあやしい	Arma · Exclusiva de monstruos: No está claro siquiera que exista	PROVISIONAL_SISTEMA
+base/mitem.dat	302	0	0x8D98	オーガパワー	Poder de ogro	PROVISIONAL_SISTEMA
+base/mitem.dat	302	1	0x8DAD	武器・魔物専用：背筋がすごい事になっちゃう～っ	Arma · Exclusiva de monstruos: ¡Los músculos de la espalda se te van a poner tremendos!	PROVISIONAL_SISTEMA
+base/mitem.dat	303	0	0x8E10	落し子の烙印	Marca del hijo caído	PROVISIONAL_SISTEMA
+base/mitem.dat	303	1	0x8E25	武器・魔物専用：あんたなんて橋の下で拾った子だよっ	Arma · Exclusiva de monstruos: ¡A ti te recogimos debajo de un puente!	PROVISIONAL_SISTEMA
+base/mitem.dat	304	0	0x8E88	マッドパラサイト	Parásito loco	PROVISIONAL_SISTEMA
+base/mitem.dat	304	1	0x8E9D	武器・魔物専用：元気の出る寄生虫	Arma · Exclusiva de monstruos: Parásito que te llena de energía	PROVISIONAL_SISTEMA
+base/mitem.dat	305	0	0x8F00	ダークオーラ	Aura oscura	PROVISIONAL_SISTEMA
+base/mitem.dat	305	1	0x8F15	武器・魔物専用：なんか話しかけづらい…怒ってる？	Arma · Exclusiva de monstruos: Cuesta hablarle… ¿Estará enfadado?	PROVISIONAL_SISTEMA
+base/mitem.dat	306	0	0x8F78	キメラの遺伝子	Genes de quimera	PROVISIONAL_SISTEMA
+base/mitem.dat	306	1	0x8F8D	武器・魔物専用：まるで自分の体じゃないみたい	Arma · Exclusiva de monstruos: Parece como si no fuera tu propio cuerpo	PROVISIONAL_SISTEMA
+base/mitem.dat	307	0	0x8FF0	ペガサスの蹄	Pezuña de Pegaso	PROVISIONAL_SISTEMA
+base/mitem.dat	307	1	0x9005	武器・魔物専用：普通の馬のとどう違うんだ？	Arma · Exclusiva de monstruos: ¿En qué se distingue de la de un caballo corriente?	PROVISIONAL_SISTEMA
+base/mitem.dat	308	0	0x9068	夢魔の嘶き	Relincho de pesadilla	PROVISIONAL_SISTEMA
+base/mitem.dat	308	1	0x907D	武器・魔物専用：なでると嫌な声が出ます	Arma · Exclusiva de monstruos: Si lo acaricias, emite un sonido desagradable	PROVISIONAL_SISTEMA
+base/mitem.dat	309	0	0x90E0	タイタンフィスト	Puño de titán	PROVISIONAL_SISTEMA
+base/mitem.dat	309	1	0x90F5	武器・魔物専用：かつてなくでかいパンチ	Arma · Exclusiva de monstruos: Un puñetazo de tamaño sin precedentes	PROVISIONAL_SISTEMA
+base/mitem.dat	310	0	0x9158	ドラゴンの怒り	Ira del dragón	PROVISIONAL_SISTEMA
+base/mitem.dat	310	1	0x916D	武器・魔物専用：マグマのごとく煮えたぎる怒り	Arma · Exclusiva de monstruos: Ira que hierve como magma	PROVISIONAL_SISTEMA
+base/mitem.dat	311	0	0x91D0	デーモンの牙	Colmillo demoníaco	PROVISIONAL_SISTEMA
+base/mitem.dat	311	1	0x91E5	武器・魔物専用：ハミガキしないから、ちょっと虫歯ぎみ	Arma · Exclusiva de monstruos: Tiene algo de caries por no cepillarse los dientes	PROVISIONAL_SISTEMA
+base/mitem.dat	312	0	0x9248	死の翼	Ala de muerte	PROVISIONAL_SISTEMA
+base/mitem.dat	312	1	0x925D	武器・魔物専用：王の怒りで呪っちゃいます	Arma · Exclusiva de monstruos: Te maldice con la ira del rey	PROVISIONAL_SISTEMA
+base/mitem.dat	313	0	0x92C0	アシュラアーム	Brazo de Ashura	PROVISIONAL_SISTEMA
+base/mitem.dat	313	1	0x92D5	武器・魔物専用：ネコの手も借りたいアナタに…	Arma · Exclusiva de monstruos: Para ti, que necesitas hasta la ayuda de un gato…	PROVISIONAL_SISTEMA
+base/mitem.dat	314	0	0x9338	逆鱗	Escama invertida	PROVISIONAL_SISTEMA
+base/mitem.dat	314	1	0x934D	武器・魔物専用：そんなとこ、触らないで	Arma · Exclusiva de monstruos: No me toques ahí	PROVISIONAL_SISTEMA
+base/mitem.dat	315	0	0x93B0	デビルマトリクス	Matriz demoníaca	PROVISIONAL_SISTEMA
+base/mitem.dat	315	1	0x93C5	武器・魔物専用：負のエネルギーを増幅します	Arma · Exclusiva de monstruos: Amplifica la energía negativa	PROVISIONAL_SISTEMA
+base/mitem.dat	316	0	0x9428	インサニティアイ	Ojo de la locura	PROVISIONAL_SISTEMA
+base/mitem.dat	316	1	0x943D	武器・魔物専用：第三の目でにらみ殺します	Arma · Exclusiva de monstruos: Mata con la mirada del tercer ojo	PROVISIONAL_SISTEMA
+base/mitem.dat	317	0	0x94A0	獣の刻印	Marca de la bestia	PROVISIONAL_SISTEMA
+base/mitem.dat	317	1	0x94B5	武器・魔物専用：ないしょの数字は６６６	Arma · Exclusiva de monstruos: El número secreto es 666	PROVISIONAL_SISTEMA
+base/mitem.dat	318	0	0x9518	イモータルボディ	Cuerpo inmortal	PROVISIONAL_SISTEMA
+base/mitem.dat	318	1	0x952D	武器・魔物専用：異次元の存在を憑依させます	Arma · Exclusiva de monstruos: Permite que te posea un ser de otra dimensión	PROVISIONAL_SISTEMA
+base/mitem.dat	319	0	0x9590	鳳凰の羽	Pluma de fénix	PROVISIONAL_SISTEMA
+base/mitem.dat	319	1	0x95A5	武器・魔物専用：永遠の命を司る羽	Arma · Exclusiva de monstruos: Pluma que gobierna la vida eterna	PROVISIONAL_SISTEMA
+base/mitem.dat	320	0	0x9608	サタンフォース	Fuerza de Satán	PROVISIONAL_SISTEMA
+base/mitem.dat	320	1	0x961D	武器・魔物専用：魔の力を最大限に引き出します	Arma · Exclusiva de monstruos: Extrae al máximo el poder demoníaco	PROVISIONAL_SISTEMA
+base/mitem.dat	321	0	0x9680	バビロンの王冠	Corona de Babylon	PROVISIONAL_SISTEMA
+base/mitem.dat	321	1	0x9695	武器・魔物専用：最も古き魔王の冠	Arma · Exclusiva de monstruos: Corona del rey demonio más antiguo	PROVISIONAL_SISTEMA
+base/mitem.dat	322	0	0x96F8	弱者の石版	Lápida del débil	PROVISIONAL_SISTEMA
+base/mitem.dat	322	1	0x970D	武器・魔物専用：弱い事はそれだけで罪です	Arma · Exclusiva de monstruos: Ser débil es por sí solo un delito	PROVISIONAL_SISTEMA
+base/mitem.dat	323	0	0x9770	腐食の石版	Lápida de la corrosión	PROVISIONAL_SISTEMA
+base/mitem.dat	323	1	0x9785	武器・魔物専用：石版なのに腐ってるの？	Arma · Exclusiva de monstruos: ¿Es de piedra y aun así se pudre?	PROVISIONAL_SISTEMA
+base/mitem.dat	324	0	0x97E8	死者の石版	Lápida de los muertos	PROVISIONAL_SISTEMA
+base/mitem.dat	324	1	0x97FD	武器・魔物専用：実はただの墓石だったりして	Arma · Exclusiva de monstruos: ¿Y si en realidad solo fuera una lápida funeraria?	PROVISIONAL_SISTEMA
+base/mitem.dat	325	0	0x9860	生贄の石版	Lápida del sacrificio	PROVISIONAL_SISTEMA
+base/mitem.dat	325	1	0x9875	武器・魔物専用：今度は私を召し上がれ	Arma · Exclusiva de monstruos: Esta vez, cómeme a mí	PROVISIONAL_SISTEMA
+base/mitem.dat	326	0	0x98D8	外道の石版	Lápida de la perversidad	PROVISIONAL_SISTEMA
+base/mitem.dat	326	1	0x98ED	武器・魔物専用：て、てめーの血は何色だーっ！	Arma · Exclusiva de monstruos: ¡D-de qué color es tu sangre!	PROVISIONAL_SISTEMA
+base/mitem.dat	327	0	0x9950	下僕の石版	Lápida del siervo	PROVISIONAL_SISTEMA
+base/mitem.dat	327	1	0x9965	武器・魔物専用：今日から私を犬とお呼びください	Arma · Exclusiva de monstruos: A partir de hoy, llámeme perro	PROVISIONAL_SISTEMA
+base/mitem.dat	328	0	0x99C8	傀儡の石版	Lápida de la marioneta	PROVISIONAL_SISTEMA
+base/mitem.dat	328	1	0x99DD	武器・魔物専用：イエスマン人生万歳！	Arma · Exclusiva de monstruos: ¡Viva la vida del que dice sí a todo!	PROVISIONAL_SISTEMA
+base/mitem.dat	329	0	0x9A40	妖魔の石版	Lápida del demonio	PROVISIONAL_SISTEMA
+base/mitem.dat	329	1	0x9A55	武器・魔物専用：名前の通りあやしい石版です	Arma · Exclusiva de monstruos: Una lápida tan misteriosa como su nombre	PROVISIONAL_SISTEMA
+base/mitem.dat	330	0	0x9AB8	幻影の石版	Lápida de la ilusión	PROVISIONAL_SISTEMA
+base/mitem.dat	330	1	0x9ACD	武器・魔物専用：あるようでないようでないようであるようで	Arma · Exclusiva de monstruos: Parece existir y no existir, y no existir y existir	PROVISIONAL_SISTEMA
+base/mitem.dat	331	0	0x9B30	邪眼の石版	Lápida del mal de ojo	PROVISIONAL_SISTEMA
+base/mitem.dat	331	1	0x9B45	武器・魔物専用：そんな目で私を見ないでっ	Arma · Exclusiva de monstruos: ¡No me mires con esos ojos!	PROVISIONAL_SISTEMA
+base/mitem.dat	332	0	0x9BA8	悪夢の石版	Lápida de la pesadilla	PROVISIONAL_SISTEMA
+base/mitem.dat	332	1	0x9BBD	武器・魔物専用：……はっ！夢か……	Arma · Exclusiva de monstruos: … ¡Ah! Era un sueño…	PROVISIONAL_SISTEMA
+base/mitem.dat	333	0	0x9C20	呪怨の石版	Lápida del rencor maldito	PROVISIONAL_SISTEMA
+base/mitem.dat	333	1	0x9C35	武器・魔物専用：最近どうも右肩のあたりが重くて…	Arma · Exclusiva de monstruos: Últimamente siento muy pesado el hombro derecho…	PROVISIONAL_SISTEMA
+base/mitem.dat	334	0	0x9C98	夢幻の石版	Lápida de la fantasía	PROVISIONAL_SISTEMA
+base/mitem.dat	334	1	0x9CAD	武器・魔物専用：おいおい夢オチかよ…	Arma · Exclusiva de monstruos: Venga ya, ¿todo era un sueño?	PROVISIONAL_SISTEMA
+base/mitem.dat	335	0	0x9D10	悲哀の石版	Lápida de la tristeza	PROVISIONAL_SISTEMA
+base/mitem.dat	335	1	0x9D25	武器・魔物専用：おかしいね、もう泣かないって決めたのに	Arma · Exclusiva de monstruos: Qué extraño, si había decidido no llorar más	PROVISIONAL_SISTEMA
+base/mitem.dat	336	0	0x9D88	魅了の石版	Lápida del encanto	PROVISIONAL_SISTEMA
+base/mitem.dat	336	1	0x9D9D	武器・魔物専用：どきっ…なんだこの感情は？	Arma · Exclusiva de monstruos: Tum… ¿Qué sentimiento es este?	PROVISIONAL_SISTEMA
+base/mitem.dat	337	0	0x9E00	恍惚の石版	Lápida del éxtasis	PROVISIONAL_SISTEMA
+base/mitem.dat	337	1	0x9E15	武器・魔物専用：うっとりするほど美しい石版	Arma · Exclusiva de monstruos: Lápida de una belleza hipnótica	PROVISIONAL_SISTEMA
+base/mitem.dat	338	0	0x9E78	錯乱の石版	Lápida de la confusión	PROVISIONAL_SISTEMA
+base/mitem.dat	338	1	0x9E8D	武器・魔物専用：落ち着け、とりあえず落ち着け	Arma · Exclusiva de monstruos: Tranquilo, ante todo tranquilízate	PROVISIONAL_SISTEMA
+base/mitem.dat	339	0	0x9EF0	狂気の石版	Lápida de la locura	PROVISIONAL_SISTEMA
+base/mitem.dat	339	1	0x9F05	武器・魔物専用：もう一つの人格が目を覚ます…	Arma · Exclusiva de monstruos: La otra personalidad despierta…	PROVISIONAL_SISTEMA
+base/mitem.dat	340	0	0x9F68	貪欲の石版	Lápida de la avaricia	PROVISIONAL_SISTEMA
+base/mitem.dat	340	1	0x9F7D	武器・魔物専用：満たされない感情は行動を生む	Arma · Exclusiva de monstruos: Los sentimientos insatisfechos impulsan la acción	PROVISIONAL_SISTEMA
+base/mitem.dat	341	0	0x9FE0	堕落の石版	Lápida de la degradación	PROVISIONAL_SISTEMA
+base/mitem.dat	341	1	0x9FF5	武器・魔物専用：あ～働きたくね～…ゴロゴロ	Arma · Exclusiva de monstruos: Aaah, no quiero trabajar… A vaguear	PROVISIONAL_SISTEMA
+base/mitem.dat	342	0	0xA058	魔性の石版	Lápida de la naturaleza demoníaca	PROVISIONAL_SISTEMA
+base/mitem.dat	342	1	0xA06D	武器・魔物専用：ミステリアスな魅力の虜になります	Arma · Exclusiva de monstruos: Quedarás cautivado por su encanto misterioso	PROVISIONAL_SISTEMA
+base/mitem.dat	343	0	0xA0D0	地獄の石版	Lápida del infierno	PROVISIONAL_SISTEMA
+base/mitem.dat	343	1	0xA0E5	武器・魔物専用：本当の地獄ってやつは身近にあるんだ！	Arma · Exclusiva de monstruos: ¡El verdadero infierno está más cerca de lo que crees!	PROVISIONAL_SISTEMA
+base/mitem.dat	344	0	0xA148	魍魎の石版	Lápida de los espíritus malignos	PROVISIONAL_SISTEMA
+base/mitem.dat	344	1	0xA15D	武器・魔物専用：グロい？キモい？ほっといてくれ！	Arma · Exclusiva de monstruos: ¿Macabro? ¿Repugnante? ¡Déjame en paz!	PROVISIONAL_SISTEMA
+base/mitem.dat	345	0	0xA1C0	災厄の石版	Lápida de la calamidad	PROVISIONAL_SISTEMA
+base/mitem.dat	345	1	0xA1D5	武器・魔物専用：そらあ神様も怒りなさるで	Arma · Exclusiva de monstruos: Así hasta los dioses se enfadarían	PROVISIONAL_SISTEMA
+base/mitem.dat	346	0	0xA238	奈落の石版	Lápida del abismo	PROVISIONAL_SISTEMA
+base/mitem.dat	346	1	0xA24D	武器・魔物専用：落ちる所まで落ちたら這い上がるのみ	Arma · Exclusiva de monstruos: Cuando llegas al fondo, solo queda subir	PROVISIONAL_SISTEMA
+base/mitem.dat	347	0	0xA2B0	暗黒の石版	Lápida de las tinieblas	PROVISIONAL_SISTEMA
+base/mitem.dat	347	1	0xA2C5	武器・魔物専用：真っ暗闇って不思議と安心しませんか？	Arma · Exclusiva de monstruos: ¿No resulta extrañamente tranquilizadora la oscuridad total?	PROVISIONAL_SISTEMA
+base/mitem.dat	348	0	0xA328	断罪の石版	Lápida de la condena	PROVISIONAL_SISTEMA
+base/mitem.dat	348	1	0xA33D	武器・魔物専用：おおっと、勝訴！勝訴です！	Arma · Exclusiva de monstruos: ¡Oh, sentencia favorable! ¡Hemos ganado el juicio!	PROVISIONAL_SISTEMA
+base/mitem.dat	349	0	0xA3A0	黄昏の石版	Lápida del crepúsculo	PROVISIONAL_SISTEMA
+base/mitem.dat	349	1	0xA3B5	武器・魔物専用：暗い所にこそ輝く物もあります	Arma · Exclusiva de monstruos: Hay cosas que solo brillan en la oscuridad	PROVISIONAL_SISTEMA
+base/mitem.dat	350	0	0xA418	傲慢の石版	Lápida de la soberbia	PROVISIONAL_SISTEMA
+base/mitem.dat	350	1	0xA42D	武器・魔物専用：偉そう、じゃない。偉いんだよ	Arma · Exclusiva de monstruos: No me hago el importante. Soy importante	PROVISIONAL_SISTEMA
+base/mitem.dat	351	0	0xA490	深遠の石版	Lápida de lo insondable	PROVISIONAL_SISTEMA
+base/mitem.dat	351	1	0xA4A5	武器・魔物専用：行こか戻ろかアッチの世界	Arma · Exclusiva de monstruos: ¿Ir o volver del otro mundo?	PROVISIONAL_SISTEMA
+base/mitem.dat	352	0	0xA508	悪徳の石版	Lápida del vicio	PROVISIONAL_SISTEMA
+base/mitem.dat	352	1	0xA51D	武器・魔物専用：オヌシも悪よの～	Arma · Exclusiva de monstruos: Tú también eres un malvado, ¿eh?	PROVISIONAL_SISTEMA
+base/mitem.dat	353	0	0xA580	異能の石版	Lápida del don extraordinario	PROVISIONAL_SISTEMA
+base/mitem.dat	353	1	0xA595	武器・魔物専用：個性ばかり主張してちゃいけません	Arma · Exclusiva de monstruos: No puedes pasarte la vida reivindicando tu individualidad	PROVISIONAL_SISTEMA
+base/mitem.dat	354	0	0xA5F8	覚醒の石版	Lápida del despertar	PROVISIONAL_SISTEMA
+base/mitem.dat	354	1	0xA60D	武器・魔物専用：私の本当の恐ろしさを見せてあげましょう	Arma · Exclusiva de monstruos: Te mostraré lo aterrador que soy de verdad	PROVISIONAL_SISTEMA
+base/mitem.dat	355	0	0xA670	滅亡の石版	Lápida de la destrucción	PROVISIONAL_SISTEMA
+base/mitem.dat	355	1	0xA685	武器・魔物専用：も、もうおしまいじゃ～っ	Arma · Exclusiva de monstruos: ¡E-estamos acabados!	PROVISIONAL_SISTEMA
+base/mitem.dat	356	0	0xA6E8	憤怒の石版	Lápida de la ira	PROVISIONAL_SISTEMA
+base/mitem.dat	356	1	0xA6FD	武器・魔物専用：そんなに怒ると血管切れますよ、爺さん	Arma · Exclusiva de monstruos: Si te enfadas tanto, se te romperá un vaso sanguíneo, abuelo	PROVISIONAL_SISTEMA
+base/mitem.dat	357	0	0xA760	運命の石版	Lápida del destino	PROVISIONAL_SISTEMA
+base/mitem.dat	357	1	0xA775	武器・魔物専用：転がる石ころの様な俺の生き様	Arma · Exclusiva de monstruos: Mi vida es como la de una piedra que rueda	PROVISIONAL_SISTEMA
+base/mitem.dat	358	0	0xA7D8	激動の石版	Lápida de la convulsión	PROVISIONAL_SISTEMA
+base/mitem.dat	358	1	0xA7ED	武器・魔物専用：天変地異を呼ぶ神秘の石版	Arma · Exclusiva de monstruos: Lápida misteriosa que provoca cataclismos	PROVISIONAL_SISTEMA
+base/mitem.dat	359	0	0xA850	冥府の石版	Lápida del inframundo	PROVISIONAL_SISTEMA
+base/mitem.dat	359	1	0xA865	武器・魔物専用：死者の国のベストセラー小説	Arma · Exclusiva de monstruos: Novela superventas del país de los muertos	PROVISIONAL_SISTEMA
