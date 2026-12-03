@@ -1,0 +1,231 @@
+DISGAEA 2 PORTABLE — LOTE 006 — Parte 6
+Fuente: líneas 21996–22705. Versión de lectura; revisión técnica pendiente.
+Los hablantes sin etiqueta están indeterminados en la fuente.
+
+[Evento 3037005 | talk00.dat | registro 1356 | 0x2AC0F | 1 ocurrencias]
+Mao: ¡Bienvenidos a mi laboratorio! ¿Hay entre vosotros algún personaje de tipo monstruo al que queráis potenciar? Mediante mis modificaciones, instalaré una nueva habilidad en un personaje de tipo monstruo. Se trata del «Magichange 2», que permite efectuar otro Magichange sobre un personaje que ya ha realizado uno. Su peculiaridad es que se absorben además las características del monstruo que realiza el Magichange 2, ¡y hasta se pueden utilizar sus técnicas especiales! Por supuesto, los tres personajes obtienen experiencia. Mas, cuanto mayor es el poder, mayores son también las desventajas. En primer lugar, el tiempo límite del Magichange se reduce en un turno, y cuando se agota, ninguno de los dos monstruos puede volver a participar en ese combate. Además, si el personaje queda incapacitado durante el Magichange 2, los tres quedan fuera de combate. ...Un gran poder exige sacrificios. Ahora bien, excepcionalmente modificaré a un solo personaje. ¿Quién desea que lo modifique?
+Interlocutor no identificado:
+・Modificar
+・Escuchar la explicación
+・Volver
+[Evento 3037001 | talk00.dat | registro 1357 | 0x2AF41 | 1 ocurrencias]
+Mao: ¡Ja, ja, ja, ja! ¡Bienvenidos a mi laboratorio! Excepcionalmente modificaré a un solo personaje. ¿Quién desea que lo modifique?
+Interlocutor no identificado:
+・Modificar
+・Escuchar la explicación
+・Volver
+[Evento 3037002 | talk00.dat | registro 1358 | 0x2B009 | 1 ocurrencias]
+Mao: Si deseáis que os modifique, volved cuando queráis. Acepto encantado que me proporcionéis sujetos de experimentación. ¡Ja, ja, ja, ja!
+[Evento 3037003 | talk00.dat | registro 1359 | 0x2B07B | 1 ocurrencias]
+Mao: 【Tutorial: laboratorio de modificaciones】
+¿Hay entre vosotros algún personaje de tipo monstruo al que queráis potenciar? Mediante mis modificaciones, instalaré una nueva habilidad en un personaje de tipo monstruo. Se trata del «Magichange 2», que permite efectuar otro Magichange sobre un personaje que ya ha realizado uno. Su peculiaridad es que se absorben además las características del monstruo que realiza el Magichange 2, ¡y hasta se pueden utilizar sus técnicas especiales! Por supuesto, los tres personajes obtienen experiencia. Mas, cuanto mayor es el poder, mayores son también las desventajas. En primer lugar, el tiempo límite del Magichange se reduce en un turno, y cuando se agota, ninguno de los dos monstruos puede volver a participar en ese combate. Además, si el personaje queda incapacitado durante el Magichange 2, los tres quedan fuera de combate. ...Un gran poder exige sacrificios.
+¡Por lo pronto, dejad que os modifique!
+[Evento 3037004 | talk00.dat | registro 1360 | 0x2B34F | 1 ocurrencias]
+Mao: ¿Quién desea que lo modifique?
+Interlocutor no identificado:
+・Modificar
+・Escuchar la explicación
+・Volver
+[Evento 3038001 | talk00.dat | registro 1361 | 0x2B3CD | 1 ocurrencias]
+Interlocutor no identificado (rostro 2170): ¿Qué tal si cambias de color para variar un poco?
+Interlocutor no identificado:
+・Cambiar de color
+・Escuchar la explicación
+・Volver
+[Evento 3038002 | talk00.dat | registro 1362 | 0x2B454 | 1 ocurrencias]
+Interlocutor no identificado (rostro 2170): ¿Te ha venido bien el cambio?
+[Evento 3038003 | talk00.dat | registro 1363 | 0x2B494 | 1 ocurrencias]
+Interlocutor no identificado (rostro 2170): 【Tutorial: cambio de color】
+Aquí puedes cambiar el color del personaje seleccionado. Sin embargo, solo puedes elegir los colores de los rangos que hayas desbloqueado.
+Mientras yo esté aquí, solo podrás hacer un cambio, pero a cambio te lo haré gratis.
+¡Tiñe a tu personaje favorito con el color que más te guste! [￥]
+[Evento 3040000 | talk00.dat | registro 1364 | 0x2B5ED | 1 ocurrencias]
+Interlocutor no identificado (rostro 3536): ¿Miau, miau? ¡Miaaau! (¿Quién eres? ¡Un intruso!) ¡¡¡FSSSS!!! (¡¡¡Te voy a matar!!!)
+[Evento 3040100 | talk00.dat | registro 1365 | 0x2B672 | 1 ocurrencias]
+Interlocutor no identificado (rostro 3536): ¡FSSS! ¡Miau, miau, miaaau! (¡Débiles! ¡Sois demasiado débiles!) ¡Miau! (¡Volved cuando estéis preparados!)
+[Evento 3041000 | talk00.dat | registro 1366 | 0x2B701 | 1 ocurrencias]
+Interlocutor no identificado (rostro 3537): Qué necedad desafiarme a combatir... Muy bien, atacadme por donde queráis.
+[Evento 3041100 | talk00.dat | registro 1367 | 0x2B77D | 1 ocurrencias]
+Interlocutor no identificado (rostro 3537): Hum, pese a que me he contenido, no dais para más. Qué debilidad... Mas, si os entrenáis, quizá algún día me superéis. Esmeraos en ello.
+[Evento 4000001 | talk00.dat | registro 1384 | 0x2B89C | 1 ocurrencias]
+Interlocutor no identificado (rostro 2210): ¡Bienvenido a la Asamblea de Objetos! Aquí puedes presentar una sola propuesta relacionada con el objeto. ¿Tienes algún asunto en la Asamblea de Objetos?
+Interlocutor no identificado:
+・Entrar en la asamblea
+・Volver
+[Evento 4000002 | talk00.dat | registro 1385 | 0x2B95C | 1 ocurrencias]
+Interlocutor no identificado (rostro 2210): La sesión de la Asamblea de Objetos ha concluido. Espera a la próxima ocasión.
+[Evento 4100001 | talk00.dat | registro 1386 | 0x2B9C0 | 1 ocurrencias]
+Interlocutor no identificado (rostro 2010): ¿Quieres volver al Mundo de los Objetos?
+Interlocutor no identificado:
+・Volver al Mundo de los Objetos
+・Salir del Mundo de los Objetos
+・Quedarse aquí
+[Evento 4500001 | talk00.dat | registro 1387 | 0x2BA52 | 1 ocurrencias]
+Dicen que no es ningún sueño infligir más de un millón de puntos de daño de un solo golpe... Pero tú no harías semejante barbaridad, ¿verdad?
+[Evento 4500002 | talk00.dat | registro 1388 | 0x2BAFB | 1 ocurrencias]
+Últimamente me ha dado por ir a la moda.
+[Evento 4500003 | talk00.dat | registro 1389 | 0x2BB3F | 1 ocurrencias]
+¡Me han robado «3000 HL»! ...¡Es broma! [￥]
+[Evento 4500004 | talk00.dat | registro 1390 | 0x2BBBA | 1 ocurrencias]
+Ya estoy empezando a cansarme de vivir en el Mundo de los Objetos. ¿Cuándo podré salir? ¿Acaso está hecho para que no pueda salir en toda mi vida?
+[Evento 4500005 | talk00.dat | registro 1391 | 0x2BC79 | 1 ocurrencias]
+¡Señor magistrado! ¡No cometáis semejante atropello...! ...Ah, era un sueño. Bah.
+[Evento 4500006 | talk00.dat | registro 1392 | 0x2BCF8 | 1 ocurrencias]
+Hace ya bastante tiempo, un demonio raro me obligó a aceptar un cartón con su autógrafo. Su nombre era... ¿Hana-tare? No, ¿sería Baka-tare...? ¡Eso, ya me acuerdo! ¡Axo-tonto!
+[Evento 4500007 | talk00.dat | registro 1393 | 0x2BE04 | 1 ocurrencias]
+Este juego es una obra de ficción.
+[Evento 4500008 | talk00.dat | registro 1394 | 0x2BE46 | 1 ocurrencias]
+Los niños no deben imitar esto bajo ningún concepto.
+[Evento 4500009 | talk00.dat | registro 1395 | 0x2BE90 | 1 ocurrencias]
+Lo cómodo que resulte vivir en el Mundo de los Objetos depende del objeto. El Mundo de las Lombrices Secas es lo peor...
+[Evento 4500010 | talk00.dat | registro 1396 | 0x2BF02 | 1 ocurrencias]
+Este lugar parece bastante desolado, pero, una vez que te acostumbras, resulta sorprendentemente agradable para vivir.
+[Evento 4500011 | talk00.dat | registro 1397 | 0x2BF60 | 1 ocurrencias]
+Precisamente los que dicen «No se me dan bien las mujeres» suelen ser unos pervertidos que lo disimulan. Tú no eres así, ¿verdad?
+[Evento 4500012 | talk00.dat | registro 1398 | 0x2C009 | 1 ocurrencias]
+Eres libre de dedicarle al juego todas las horas que quieras, pero piensa también en los que tenemos que atenderte.
+[Evento 4500013 | talk00.dat | registro 1399 | 0x2C075 | 1 ocurrencias]
+Mis gafas... Mis gafas...
+[Evento 4500014 | talk00.dat | registro 1400 | 0x2C0B3 | 1 ocurrencias]
+¡Por fin he conseguido el móvil que tanto quería! Voy a enviarles enseguida un mensaje en cadena a mis amigos. [￥]
+[Evento 4500015 | talk00.dat | registro 1401 | 0x2C121 | 1 ocurrencias]
+La verdad es que ahora estoy en una pequeña escapada de casa. Quería hacerme el malote.
+[Evento 4500016 | talk00.dat | registro 1402 | 0x2C181 | 1 ocurrencias]
+Ayer le cedí mi asiento a una persona mayor en el tren. ¿Eso me descalifica como demonio?
+[Evento 4500017 | talk00.dat | registro 1403 | 0x2C1F1 | 1 ocurrencias]
+«Ahora que me he convertido en demonio, ¡aspiraré a ser el rey demonio más poderoso!». ...Y ya ha transcurrido un millón de años desde que tomé aquella decisión.
+[Evento 4500018 | talk00.dat | registro 1404 | 0x2C26D | 1 ocurrencias]
+Ni siquiera me lavo las manos después de ir al baño. Eso es calidad demoníaca.
+[Evento 4500019 | talk00.dat | registro 1405 | 0x2C2CB | 1 ocurrencias]
+Me lo contó el amigo de un amigo... ¿Crees que los fantasmas existen de verdad?
+[Evento 4500020 | talk00.dat | registro 1406 | 0x2C32D | 1 ocurrencias]
+¡Gracias por haberse tomado la molestia de venir desde tan lejos, señor!
+[Evento 4500021 | talk00.dat | registro 1407 | 0x2C36D | 1 ocurrencias]
+Los demonios con antecedentes penales sí que molan. Los admiro.
+[Evento 4500022 | talk00.dat | registro 1408 | 0x2C3CD | 1 ocurrencias]
+Para un demonio es importante el espíritu de cometer una maldad cada día. Hay que ir poco a poco, empezando por pequeñas maldades.
+[Evento 4500023 | talk00.dat | registro 1409 | 0x2C439 | 1 ocurrencias]
+A ver... ¿Qué mentira contaré hoy?
+[Evento 4500024 | talk00.dat | registro 1410 | 0x2C485 | 1 ocurrencias]
+Vaaaya, jovencito. [￥] ¿No quieres pasártelo bien conmigo?
+[Evento 4500025 | talk00.dat | registro 1411 | 0x2C4D5 | 1 ocurrencias]
+¡¡TÚ ERES EL CULPABLE!!
+[Evento 4500026 | talk00.dat | registro 1412 | 0x2C50B | 1 ocurrencias]
+¡En contra! ...Ah, esto es el Mundo de los Objetos. Lo confundí con la Asamblea. Je.
+[Evento 4500027 | talk00.dat | registro 1413 | 0x2C575 | 1 ocurrencias]
+¿A ti también te gustan los videojuegos? Je, je, je, eres un buen malhechor.
+[Evento 4500028 | talk00.dat | registro 1414 | 0x2C5D1 | 1 ocurrencias]
+¡No debes dirigirte a cualquiera con tanta familiaridad!
+[Evento 4500029 | talk00.dat | registro 1415 | 0x2C621 | 1 ocurrencias]
+Hace un momento un zombi conocido me dio un «Chicle masticado»... ¿Será una broma pesada? ¿O una declaración de amor?
+[Evento 4500030 | talk00.dat | registro 1416 | 0x2C6C4 | 1 ocurrencias]
+Me perdí en el Mundo de los Objetos y, sin darme cuenta, acabé convirtiéndome en uno de sus habitantes. Ja, ja.
+[Evento 4600011 | talk00.dat | registro 1417 | 0x2C73A | 1 ocurrencias]
+Axel: Je, je, je. ¡Has hecho bien en venir!
+Adell: ¡Tú eres...!
+Axel: ¡Eh, no te confundas! ¡No es que me haya perdido ni mucho menos!
+Adell: ...Te has perdido, ¿verdad?
+Axel: Parece que me estás subestimando, ¡pero eso te costará caro! ¡Juguemos a la pilla! ¡Intenta atrapar al gran Axel!
+[Evento 4600012 | talk00.dat | registro 1418 | 0x2C8DE | 1 ocurrencias]
+Axel: ¡Juguemos a la pilla! ¡Intenta atrapar al gran Axel!
+Adell: Pero si ya te he atrapado... ¿Esto no cuenta?
+[Evento 4600020 | talk00.dat | registro 1419 | 0x2C987 | 1 ocurrencias]
+Axel: ¡Je, je, je! ¡La competición no ha hecho más que empezar! ¡¿Podrás seguir mi supervelocidad?!
+Adell: ...¿Todavía quieres seguir?
+[Evento 4600030 | talk00.dat | registro 1420 | 0x2CA32 | 1 ocurrencias]
+Axel: ¡Uf... Uf...! ¡N-no está nada mal! ¡He cambiado de opinión sobre ti! ¡Pero ahora empieza lo bueno! ¡Vamos! ¡¡MODO SUPERSÓNICO MORTAL!! (Mentira.)
+Adell: No sé por qué, pero al verte se me están humedeciendo los ojos...
+[Evento 4600040 | talk00.dat | registro 1421 | 0x2CB56 | 1 ocurrencias]
+Axel: ¡Uf, uf...! ¡Uf, uf...! ¡Q-qué persistentes sois! ¿Tanto os gusta el gran Axel? ¡Siendo así, voy a ponerme completamente en serio! ¡Con esto decidiré la competición!
+Rozalin: Se te nota a la legua que estás agotado. ¿No acabarás muriéndote?
+[Evento 4600051 | talk00.dat | registro 1422 | 0x2CC9A | 1 ocurrencias]
+Axel: ¡Uf! ¡Uf! ¡P-por hoy te perdonaré! ¡Si seguimos así, tu vida correrá peligro! ¡Agradécemelo!
+Adell: La vida que corre peligro es la tuya... ¿Estás bien?
+Axel: ¡Je, je, je! ¡Ha sido una buena competición! ¡Como recompensa te daré esto! ¡Toma!
+Interlocutor no identificado [texto de sistema inferido]: ¡Adell ha recibido la «Escayola de velocidad mejorada»!
+Axel: ¡Ja, ja, ja! ¡Otro día volveremos a competir a vida o muerte! ¡Hasta entonces, entrena ese cuerpo tan enclenque que tienes! ¡Uf, uf...!
+[Evento 4600052 | talk00.dat | registro 1423 | 0x2CF0D | 1 ocurrencias]
+Axel: ¡Ja, ja, ja! ¡Otro día volveremos a competir a vida o muerte! ¡Hasta entonces, entrena ese cuerpo tan enclenque que tienes! ¡Uf, uf...!
+Adell: Ya he tenido suficiente...
+[Evento 4601010 | talk00.dat | registro 1424 | 0x2CFF7 | 1 ocurrencias]
+Prinny: Hola, colega. Soy el «Prinny del escondite», colega. Si consigues encontrarme diez veces en el Mundo de los Objetos, te daré una recompensa, colega. ¡Que empiece el juego, colega!
+[Evento 4601020 | talk00.dat | registro 1425 | 0x2D0E7 | 1 ocurrencias]
+Prinny: Me has encontrado, colega. Encuéntrame otras 9 veces, por favor, colega.
+[Evento 4601030 | talk00.dat | registro 1426 | 0x2D149 | 1 ocurrencias]
+Prinny: Me has encontrado, colega. Encuéntrame otras 8 veces, por favor, colega.
+[Evento 4601040 | talk00.dat | registro 1427 | 0x2D1AB | 1 ocurrencias]
+Prinny: Me has encontrado, colega. Encuéntrame otras 7 veces, por favor, colega.
+[Evento 4601050 | talk00.dat | registro 1428 | 0x2D20D | 1 ocurrencias]
+Prinny: Me has encontrado, colega. Encuéntrame otras 6 veces, por favor, colega.
+[Evento 4601060 | talk00.dat | registro 1429 | 0x2D26F | 1 ocurrencias]
+Prinny: Me has encontrado, colega. Encuéntrame otras 5 veces, por favor, colega.
+[Evento 4601070 | talk00.dat | registro 1430 | 0x2D2D1 | 1 ocurrencias]
+Prinny: Me has encontrado, colega. Encuéntrame otras 4 veces, por favor, colega.
+[Evento 4601080 | talk00.dat | registro 1431 | 0x2D333 | 1 ocurrencias]
+Prinny: Me has encontrado, colega. Encuéntrame otras 3 veces, por favor, colega.
+[Evento 4601090 | talk00.dat | registro 1432 | 0x2D395 | 1 ocurrencias]
+Prinny: Me has encontrado, colega. Encuéntrame otras 2 veces, por favor, colega.
+[Evento 4601100 | talk00.dat | registro 1433 | 0x2D3F7 | 1 ocurrencias]
+Prinny: Me has encontrado, colega. Encuéntrame una vez más, por favor, colega. ¡Ya casi lo tienes, colega!
+[Evento 4601111 | talk00.dat | registro 1434 | 0x2D469 | 1 ocurrencias]
+Prinny: Ah, al fin me has encontrado diez veces, colega. Has conseguido superar el desafío de este «Prinny del escondite», colega. Lo has hecho muy bien, así que toma esto, colega.
+Interlocutor no identificado [texto de sistema inferido]: ¡Adell ha recibido el «Collar de Pravda»!
+Prinny: Quizá algún día volvamos a encontrarnos en otro Mundo de los Objetos, colega. Entonces volveremos a jugar, colega.
+[Evento 4601112 | talk00.dat | registro 1435 | 0x2D601 | 1 ocurrencias]
+Prinny: Quizá algún día volvamos a encontrarnos en otro Mundo de los Objetos, colega. Entonces volveremos a jugar, colega.
+[Evento 4602010 | talk00.dat | registro 1436 | 0x2D67D | 1 ocurrencias]
+Kurtis: El Mundo de los Objetos es el lugar ideal para forjar el carácter de un hombre. Tú también lo crees, ¿verdad?
+[Evento 4602020 | talk00.dat | registro 1437 | 0x2D6D9 | 1 ocurrencias]
+Kurtis: Maldito Dios de los Objetos... ¿Dónde demonios te has metido?
+[Evento 4602030 | talk00.dat | registro 1438 | 0x2D72F | 1 ocurrencias]
+Kurtis: Aunque tenga este aspecto, sigo siendo un héroe de la Tierra, ¿sabes?
+[Evento 4602040 | talk00.dat | registro 1439 | 0x2D789 | 1 ocurrencias]
+Kurtis: ¿Acabas de reírte al verme?
+[Evento 4602050 | talk00.dat | registro 1440 | 0x2D7CD | 1 ocurrencias]
+Kurtis: Quisiera luchar contra un adversario más fuerte.
+[Evento 4602060 | talk00.dat | registro 1441 | 0x2D811 | 1 ocurrencias]
+Kurtis: No puedo pasar por alto ni la más pequeña maldad... Qué carácter tan problemático tengo.
+[Evento 4602070 | talk00.dat | registro 1442 | 0x2D875 | 1 ocurrencias]
+Kurtis: El próximo combate me está llamando.
+[Evento 4602080 | talk00.dat | registro 1443 | 0x2D8B5 | 1 ocurrencias]
+Kurtis: Salvar a los débiles también es deber del héroe de la Tierra. Eso sí, no pienso prestar ayuda a quien no se esfuerza por seguir viviendo.
+[Evento 4602090 | talk00.dat | registro 1444 | 0x2D931 | 1 ocurrencias]
+Kurtis: ¿Que luchar solo es una temeridad...? Je, temeridad es mi segundo nombre.
+[Evento 4602100 | talk00.dat | registro 1445 | 0x2D995 | 1 ocurrencias]
+Kurtis: Esposa mía, hija mía... ¿Me estáis viendo? Hoy también lucho por la paz.
+[Evento 4603010 | talk00.dat | registro 1446 | 0x2D9FB | 1 ocurrencias]
+Interlocutor no identificado (rostro 690): ¡Oh! ¡Qué problema tener! ¡Yo estar perdido, sííí!
+[Evento 4603020 | talk00.dat | registro 1447 | 0x2DA61 | 1 ocurrencias]
+Interlocutor no identificado (rostro 690): ¡¿Niji Rojo?! ¿Dónde estar? ¡Help me!
+[Evento 4603030 | talk00.dat | registro 1448 | 0x2DAB9 | 1 ocurrencias]
+Interlocutor no identificado (rostro 690): ¿Tú ser samurái? ¿O tú ser geisha?
+[Evento 4603040 | talk00.dat | registro 1449 | 0x2DB1B | 1 ocurrencias]
+Interlocutor no identificado (rostro 690): ¡A mí encantar el sukiyaki, sííí!
+[Evento 4603050 | talk00.dat | registro 1450 | 0x2DB61 | 1 ocurrencias]
+Interlocutor no identificado (rostro 690): ¡Hey, you! ¿Tú creer en Dios?
+[Evento 4604010 | talk00.dat | registro 1451 | 0x2DBB9 | 1 ocurrencias]
+Interlocutor no identificado (rostro 700): Y-yo, bueno, tengo que volver a casa. Mi esposa, esto... me va a regañar...
+[Evento 4604020 | talk00.dat | registro 1452 | 0x2DC23 | 1 ocurrencias]
+Interlocutor no identificado (rostro 700): A-aunque me digan de repente «¡Tú eres Niji Ultramar!», no entiendo qué significa...
+[Evento 4604030 | talk00.dat | registro 1453 | 0x2DC9D | 1 ocurrencias]
+Interlocutor no identificado (rostro 700): Qué problema... No llegaré a tiempo a la reunión. El jefe de departamento volverá a regañarme...
+[Evento 4604040 | talk00.dat | registro 1454 | 0x2DD03 | 1 ocurrencias]
+Interlocutor no identificado (rostro 700): ¡D-déjenme volver a casa cuanto antes! ¡Voy a avisar a la policía! ¡L-lo digo en serio!
+[Evento 4604050 | talk00.dat | registro 1455 | 0x2DD6D | 1 ocurrencias]
+Interlocutor no identificado (rostro 700): ¡¿Por qué tiene que pasarme esto a mí?! ¡Es un sueño! ¡Tiene que ser un sueño!
+[Evento 4605010 | talk00.dat | registro 1456 | 0x2DDCF | 1 ocurrencias]
+Interlocutor no identificado (rostro 680): ¡El amor es mi energía! ¡Aunque mi cuerpo sea de hombre, mi corazón es el de una doncella!
+[Evento 4605020 | talk00.dat | registro 1457 | 0x2DE2B | 1 ocurrencias]
+Interlocutor no identificado (rostro 680): A mi edad no puedo seguir siendo una Nijiranger toda la vida, ¿verdad? Quiero casarme cuanto antes.
+[Evento 4605030 | talk00.dat | registro 1458 | 0x2DECC | 1 ocurrencias]
+Interlocutor no identificado (rostro 680): ¿No habrá algún buen mozo por aquí? ...¡Ah! ¡Ahí hay uno! [￥]
+[Evento 4605040 | talk00.dat | registro 1459 | 0x2DF3D | 1 ocurrencias]
+Interlocutor no identificado (rostro 680): Me he escabullido sin que Rojo me viera para buscar novio a escondidas. Je. [￥]
+[Evento 4605050 | talk00.dat | registro 1460 | 0x2DF9D | 1 ocurrencias]
+Interlocutor no identificado (rostro 680): Tampoco estaría mal vivir un romance peligroso con un monstruo enemigo, ¿verdad?
+[Evento 4700001 | talk00.dat | registro 1461 | 0x2DFFB | 1 ocurrencias]
+No hay respuesta.
+Parece ser un simple Geosímbolo.
+[Evento 4800001 | talk00.dat | registro 1462 | 0x2E047 | 1 ocurrencias]
+Parece que se está celebrando una boda. En medio de un ambiente solemne, resuenan las palabras de los votos...
+Novio y novia: «Juramos ayudarnos tanto en la salud como en la enfermedad y amarnos sin cambiar durante toda la vida».
