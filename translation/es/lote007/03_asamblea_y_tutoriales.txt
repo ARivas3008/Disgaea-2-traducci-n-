@@ -50,7 +50,7 @@ Interlocutor no identificado (rostro 1180): Todos los diputados se han resfriado
 Interlocutor no identificado (rostro 1180): La asamblea está cerrada en estos momentos.
 [Evento 2002501 | talk01_jp.dat | registro 56 | 0x87CD | 13 ocurrencias]
 Hay una tumba.
-«Aquí yace Emeral dia».
+«Aquí yace Emeraldia».
 [Evento 2002022 | talk01_jp.dat | registro 57 | 0x881D | 17 ocurrencias]
 Interlocutor no identificado (rostro 1180): Bienvenido a la Asamblea Oscura. Los miembros de la asamblea van a votar, pero antes conviene hacer algunos preparativos. Estos consisten principalmente en «Ofrecer sobornos». Entrega a los miembros de la asamblea los sobornos que deseen para conseguir su apoyo. Los diputados azules se inclinan a favor y los rojos, en contra. Procura ganarte a los diputados de los partidos (razas) más influyentes para conseguir la aprobación de la propuesta. Si ofreces un soborno a un diputado, también puedes causar la misma impresión en los demás diputados de su partido (raza). No todos los que se inclinen a favor antes de la votación votarán necesariamente a favor. Tenlo presente... Una vez concluidos los preparativos, pulsa el botón △ y elige «Iniciar votación» o «Volver a la base». No recuperarás el maná consumido, pero si no tienes confianza, también es importante saber cuándo volver a la base. De nada sirve si acabas muerto. ¡Bien, que comience la Asamblea Oscura!
 [Evento 2002655 | talk01_jp.dat | registro 58 | 0x8B61 | 17 ocurrencias]
