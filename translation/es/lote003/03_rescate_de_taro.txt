@@ -86,7 +86,7 @@ Adell: Sea o no tu vasallo, ¡ahora es el momento de actuar! ¡Vamos!
 Hanako: ¡Espera, hermano! ¡Hanako también va!
 Adell: ¡No! ¡Quédate aquí! ¡Puede que tengamos que entrar en la gran caverna!
 Hanako: ¡Pues con más razón voy! ¡Te voy a demostrar lo útil que puede ser Hanako!
-Rozalin: ¡Adell! ¡No es momento de discutir! ¡Acabas de decir que debemos actuar!
+Rozalin: ¡Adell! ¡No es momento de discutir! ¡Ahora debemos actuar, como tú mismo has dicho!
 Adell: ...¡E-está bien! Pero vas a obedecer lo que te diga, ¿entendido, Hanako?
 Hanako: ¡Siiií! [￥]
 Interlocutor no identificado [texto de sistema inferido]: ¡«Hanako» se ha unido al grupo por la fuerza!
@@ -133,7 +133,7 @@ Rozalin: Vaya. Un torneo de combate...
 [Evento 2002205 | talk01_jp.dat | registro 484 | 0x18C0B | 13 ocurrencias]
 Interlocutor no identificado (rostro 2902): Oye, oye, escucha. Dicen que dentro de poco se celebrará un gran torneo de combate por esta zona. ¡Voy a reunir compañeros y participar! ¡Mi objetivo es quedar campeón!
 [Evento 2002265 | talk01_jp.dat | registro 593 | 0x1B7C4 | 13 ocurrencias]
-Interlocutor no identificado (rostro 2904): Si acumulas pecados (antecedentes penales), te convertirás en alguien importante... En muchos sentidos.
+Interlocutor no identificado (rostro 2904): Si cargas con delitos (antecedentes penales), te convertirás en alguien importante... En muchos sentidos.
 Rozalin: ¿Q-qué insinúas con semejantes palabras? ¿Se activa algún mecanismo cuando uno adquiere antecedentes?
 [Evento 2002265 | talk01_jp.dat | registro 594 | 0x1B886 | 13 ocurrencias]
 Interlocutor no identificado (rostro 2904): Si acumulas pecados (antecedentes penales), te convertirás en alguien importante... En muchos sentidos.
