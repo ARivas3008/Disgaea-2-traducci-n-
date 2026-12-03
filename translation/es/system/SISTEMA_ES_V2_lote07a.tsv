@@ -1,0 +1,241 @@
+recurso	registro	campo	offset	japones	espanol_editorial	estado
+base/mitem.dat	0	0	0x8	へっぽこグローブ	Guantes de pacotilla	PROVISIONAL_SISTEMA
+base/mitem.dat	0	1	0x1D	武器・拳：無いよりはマシ…なグローブ	Arma · Puño: Guantes que son mejor que nada…	PROVISIONAL_SISTEMA
+base/mitem.dat	1	0	0x80	ハッスル軍手	Guantes de trabajo enérgicos	PROVISIONAL_SISTEMA
+base/mitem.dat	1	1	0x95	武器・拳：香ばしいニホヒがします	Arma · Puño: Desprenden un olorcillo tostado	PROVISIONAL_SISTEMA
+base/mitem.dat	2	0	0xF8	往復ビンタ	Bofetada de ida y vuelta	PROVISIONAL_SISTEMA
+base/mitem.dat	2	1	0x10D	武器・拳：ごめんよ母ちゃん、もう浮気しないから	Arma · Puño: Perdóname, cariño, no volveré a ser infiel	PROVISIONAL_SISTEMA
+base/mitem.dat	3	0	0x170	メリケンサック	Puño americano	PROVISIONAL_SISTEMA
+base/mitem.dat	3	1	0x185	武器・拳：右ポケットに忍ばせて…	Arma · Puño: Escóndelo en el bolsillo derecho…	PROVISIONAL_SISTEMA
+base/mitem.dat	4	0	0x1E8	タコなぐり	Paliza de pulpo	PROVISIONAL_SISTEMA
+base/mitem.dat	4	1	0x1FD	武器・拳：野郎、今日こそボッコボコにしてやる	Arma · Puño: ¡Hoy sí que voy a darle una paliza a ese tipo!	PROVISIONAL_SISTEMA
+base/mitem.dat	5	0	0x260	だだっこパンチ	Puñetazo de berrinche	PROVISIONAL_SISTEMA
+base/mitem.dat	5	1	0x275	武器・拳：ポカポカポカポカポカポカポカ！	Arma · Puño: ¡Pum pum pum pum pum pum pum!	PROVISIONAL_SISTEMA
+base/mitem.dat	6	0	0x2D8	ボクサーグローブ	Guantes de boxeo	PROVISIONAL_SISTEMA
+base/mitem.dat	6	1	0x2ED	武器・拳：困ったな…お箸が持てないよ	Arma · Puño: Qué problema… No puedo sostener los palillos	PROVISIONAL_SISTEMA
+base/mitem.dat	7	0	0x350	指パッチン	Chasquido de dedos	PROVISIONAL_SISTEMA
+base/mitem.dat	7	1	0x365	武器・拳：リズミカルに、そして華麗に…	Arma · Puño: Con ritmo y elegancia…	PROVISIONAL_SISTEMA
+base/mitem.dat	8	0	0x3C8	おやじのげんこつ	Puñetazo de papá	PROVISIONAL_SISTEMA
+base/mitem.dat	8	1	0x3DD	武器・拳：若者たちよ、団塊世代の怒りを食らえ！	Arma · Puño: ¡Jóvenes, reciban la ira de la generación del baby boom!	PROVISIONAL_SISTEMA
+base/mitem.dat	9	0	0x440	スパイクグローブ	Guantes de púas	PROVISIONAL_SISTEMA
+base/mitem.dat	9	1	0x455	武器・拳：そんな物で殴らないで。痛いから	Arma · Puño: No me pegues con eso. Duele	PROVISIONAL_SISTEMA
+base/mitem.dat	10	0	0x4B8	しっぺ返し	Represalia	PROVISIONAL_SISTEMA
+base/mitem.dat	10	1	0x4CD	武器・拳：何か間違ってる気もするが…まあいいか	Arma · Puño: Algo no me cuadra… Bueno, da igual	PROVISIONAL_SISTEMA
+base/mitem.dat	11	0	0x530	鉄のつめ	Garras de hierro	PROVISIONAL_SISTEMA
+base/mitem.dat	11	1	0x545	武器・拳：背中を掻くのに丁度いい。んなわけあるか！	Arma · Puño: Perfectas para rascarse la espalda. ¡Ni hablar!	PROVISIONAL_SISTEMA
+base/mitem.dat	12	0	0x5A8	番長フィスト	Puño del líder de pandilla	PROVISIONAL_SISTEMA
+base/mitem.dat	12	1	0x5BD	武器・拳：番長ってまだ存在するの？	Arma · Puño: ¿Todavía existen los líderes de pandillas?	PROVISIONAL_SISTEMA
+base/mitem.dat	13	0	0x620	アイアンパンチ	Puño de hierro	PROVISIONAL_SISTEMA
+base/mitem.dat	13	1	0x635	武器・拳：欠点、重くて肩がこる	Arma · Puño: Desventaja: pesa tanto que carga los hombros	PROVISIONAL_SISTEMA
+base/mitem.dat	14	0	0x698	肩たたき拳	Puño masajeador	PROVISIONAL_SISTEMA
+base/mitem.dat	14	1	0x6AD	武器・拳：僧帽筋に大ダメージを与えます	Arma · Puño: Inflige gran daño al músculo trapecio	PROVISIONAL_SISTEMA
+base/mitem.dat	15	0	0x710	ラブスパンキング	Azote amoroso	PROVISIONAL_SISTEMA
+base/mitem.dat	15	1	0x725	武器・拳：いかん！だんだんクセになってきた	Arma · Puño: ¡No puede ser! Cada vez me gusta más	PROVISIONAL_SISTEMA
+base/mitem.dat	16	0	0x788	てぢから	Poder de las manos	PROVISIONAL_SISTEMA
+base/mitem.dat	16	1	0x79D	武器・拳：トリック＋マジック÷２＝てぢから	Arma · Puño: Truco + magia ÷ 2 = poder de las manos	PROVISIONAL_SISTEMA
+base/mitem.dat	17	0	0x800	空手チョップ	Golpe de karate	PROVISIONAL_SISTEMA
+base/mitem.dat	17	1	0x815	武器・拳：かわらわり…って言いにくいですよね	Arma · Puño: «Romper tejas»… cuesta decirlo, ¿verdad?	PROVISIONAL_SISTEMA
+base/mitem.dat	18	0	0x878	ナックルボンバー	Puño bomba	PROVISIONAL_SISTEMA
+base/mitem.dat	18	1	0x88D	武器・拳：拳爆弾…これあぶなくね？	Arma · Puño: Bomba de puño… ¿no es peligroso?	PROVISIONAL_SISTEMA
+base/mitem.dat	19	0	0x8F0	超デコピン	Supercapón	PROVISIONAL_SISTEMA
+base/mitem.dat	19	1	0x905	武器・拳：あまりの衝撃に脳震盪起こします	Arma · Puño: La fuerza del impacto provoca una conmoción cerebral	PROVISIONAL_SISTEMA
+base/mitem.dat	20	0	0x968	ふくろだたき	Paliza colectiva	PROVISIONAL_SISTEMA
+base/mitem.dat	20	1	0x97D	武器・拳：これ、武器なんですか？答えてくださいよ総理！	Arma · Puño: ¿Esto es un arma? ¡Conteste, señor primer ministro!	PROVISIONAL_SISTEMA
+base/mitem.dat	21	0	0x9E0	パタ	Pata	PROVISIONAL_SISTEMA
+base/mitem.dat	21	1	0x9F5	武器・拳：インドで使われたちょっと風変わりな武器	Arma · Puño: Arma algo peculiar utilizada en la India	PROVISIONAL_SISTEMA
+base/mitem.dat	22	0	0xA58	どすこいつっぱり	Empujón de sumo	PROVISIONAL_SISTEMA
+base/mitem.dat	22	1	0xA6D	武器・拳：チャンコエネルギーオーバードライブ！	Arma · Puño: ¡Sobrecarga de energía del guiso chanko!	PROVISIONAL_SISTEMA
+base/mitem.dat	23	0	0xAD0	バグナグ	Bagh nakh	PROVISIONAL_SISTEMA
+base/mitem.dat	23	1	0xAE5	武器・拳：虎の爪…って意味でしたっけ、教授？	Arma · Puño: Significaba «garras de tigre», ¿no, profesor?	PROVISIONAL_SISTEMA
+base/mitem.dat	24	0	0xB48	クロスカウンター	Contragolpe cruzado	PROVISIONAL_SISTEMA
+base/mitem.dat	24	1	0xB5D	武器・拳：決まる瞬間はなぜかスローモーション	Arma · Puño: Por alguna razón, al acertar todo va a cámara lenta	PROVISIONAL_SISTEMA
+base/mitem.dat	25	0	0xBC0	ブッチャーハンド	Mano de carnicero	PROVISIONAL_SISTEMA
+base/mitem.dat	25	1	0xBD5	武器・拳：学校にこんな物持ってきちゃいけませんっ	Arma · Puño: ¡No se puede traer algo así a la escuela!	PROVISIONAL_SISTEMA
+base/mitem.dat	26	0	0xC38	毒手	Mano venenosa	PROVISIONAL_SISTEMA
+base/mitem.dat	26	1	0xC4D	武器・拳：いけね！指舐めちゃった	Arma · Puño: ¡Vaya! Me he chupado el dedo	PROVISIONAL_SISTEMA
+base/mitem.dat	27	0	0xCB0	ビチャッワ	Bichwa	PROVISIONAL_SISTEMA
+base/mitem.dat	27	1	0xCC5	武器・拳：正確には拳じゃないんだけど…許して	Arma · Puño: Técnicamente no es un puño… Perdóname	PROVISIONAL_SISTEMA
+base/mitem.dat	28	0	0xD28	バーニングブロウ	Golpe ardiente	PROVISIONAL_SISTEMA
+base/mitem.dat	28	1	0xD3D	武器・拳：熱い思いで燃え上がる拳です	Arma · Puño: Puño que arde de sentimientos apasionados	PROVISIONAL_SISTEMA
+base/mitem.dat	29	0	0xDA0	地獄突き	Estocada infernal	PROVISIONAL_SISTEMA
+base/mitem.dat	29	1	0xDB5	武器・拳：打点すべてが急所となる。ヒドイ	Arma · Puño: Cada punto golpeado se convierte en punto vital. Qué cruel	PROVISIONAL_SISTEMA
+base/mitem.dat	30	0	0xE18	デスガントレット	Guantelete mortal	PROVISIONAL_SISTEMA
+base/mitem.dat	30	1	0xE2D	武器・拳：死の呪いが込められた小手	Arma · Puño: Guantelete imbuido de una maldición de muerte	PROVISIONAL_SISTEMA
+base/mitem.dat	31	0	0xE90	怒りの鉄拳	Puño de la ira	PROVISIONAL_SISTEMA
+base/mitem.dat	31	1	0xEA5	武器・拳：散っていった者達の想いを乗せて！	Arma · Puño: ¡Lleva consigo los sentimientos de quienes cayeron!	PROVISIONAL_SISTEMA
+base/mitem.dat	32	0	0xF08	七年殺し	Muerte en siete años	PROVISIONAL_SISTEMA
+base/mitem.dat	32	1	0xF1D	武器・拳：もう少し即効性があるほうがうれしいな	Arma · Puño: Preferiría algo que surtiera efecto un poco antes	PROVISIONAL_SISTEMA
+base/mitem.dat	33	0	0xF80	男のグーパン	Puñetazo de hombre	PROVISIONAL_SISTEMA
+base/mitem.dat	33	1	0xF95	武器・拳：最後に頼れるのはこれしかない	Arma · Puño: Al final, solo puedes confiar en esto	PROVISIONAL_SISTEMA
+base/mitem.dat	34	0	0xFF8	極楽掌	Palma del paraíso	PROVISIONAL_SISTEMA
+base/mitem.dat	34	1	0x100D	武器・拳：こ…この手の動きはっ！？	Arma · Puño: ¿¡E-ese movimiento de manos!?	PROVISIONAL_SISTEMA
+base/mitem.dat	35	0	0x1070	黄金の右	Derechazo de oro	PROVISIONAL_SISTEMA
+base/mitem.dat	35	1	0x1085	武器・拳：見せてやるよ…俺のとっておきを！	Arma · Puño: Te mostraré… ¡mi mejor golpe!	PROVISIONAL_SISTEMA
+base/mitem.dat	36	0	0x10E8	百烈拳	Cien puñetazos	PROVISIONAL_SISTEMA
+base/mitem.dat	36	1	0x10FD	武器・拳：７５…８７…９３…まだ増えるだと！？	Arma · Puño: 75… 87… 93… ¿¡Sigue aumentando!?	PROVISIONAL_SISTEMA
+base/mitem.dat	37	0	0x1160	スターブレイカー	Rompeestrellas	PROVISIONAL_SISTEMA
+base/mitem.dat	37	1	0x1175	武器・拳：星すらも砕くパンチが撃てます	Arma · Puño: Permite asestar puñetazos capaces de romper estrellas	PROVISIONAL_SISTEMA
+base/mitem.dat	38	0	0x11D8	ゴッドハンド	Mano de dios	PROVISIONAL_SISTEMA
+base/mitem.dat	38	1	0x11ED	武器・拳：殴った瞬間ビッグバン	Arma · Puño: Big Bang en el instante del golpe	PROVISIONAL_SISTEMA
+base/mitem.dat	39	0	0x1250	アムルテン	Amurten	PROVISIONAL_SISTEMA
+base/mitem.dat	39	1	0x1265	武器・拳：すべての頂点に立つ拳	Arma · Puño: El puño que se alza por encima de todos	PROVISIONAL_SISTEMA
+base/mitem.dat	40	0	0x12C8	なまくらソード	Espada desafilada	PROVISIONAL_SISTEMA
+base/mitem.dat	40	1	0x12DD	武器・剣：頑張って高い武器を買いましょう	Arma · Espada: Esfuérzate y compra un arma más cara	PROVISIONAL_SISTEMA
+base/mitem.dat	41	0	0x1340	ブロードソード	Espada ancha	PROVISIONAL_SISTEMA
+base/mitem.dat	41	1	0x1355	武器・剣：平凡な幅広の剣。威力はそこそこ	Arma · Espada: Espada ancha corriente. Su potencia es aceptable	PROVISIONAL_SISTEMA
+base/mitem.dat	42	0	0x13B8	レイピア	Estoque	PROVISIONAL_SISTEMA
+base/mitem.dat	42	1	0x13CD	武器・剣：細身の剣。プスプス刺して使います	Arma · Espada: Espada fina. Se utiliza dando estocadas	PROVISIONAL_SISTEMA
+base/mitem.dat	43	0	0x1430	青龍刀	Sable del dragón azul	PROVISIONAL_SISTEMA
+base/mitem.dat	43	1	0x1445	武器・剣：カンフー映画とかでたまに見かける	Arma · Espada: A veces aparece en películas de kung-fu	PROVISIONAL_SISTEMA
+base/mitem.dat	44	0	0x14A8	シャムシール	Shamshir	PROVISIONAL_SISTEMA
+base/mitem.dat	44	1	0x14BD	武器・剣：刀身が反っている剣。アラビア～ン	Arma · Espada: Espada de hoja curvada. ¡Aráabiga!	PROVISIONAL_SISTEMA
+base/mitem.dat	45	0	0x1520	ナイトソード	Espada de caballero	PROVISIONAL_SISTEMA
+base/mitem.dat	45	1	0x1535	武器・剣：騎士が愛用した剣。かっこいい	Arma · Espada: Espada predilecta de los caballeros. Qué elegante	PROVISIONAL_SISTEMA
+base/mitem.dat	46	0	0x1598	スパタ	Spatha	PROVISIONAL_SISTEMA
+base/mitem.dat	46	1	0x15AD	武器・剣：歴史のある剣。大事に使ってね	Arma · Espada: Espada histórica. Cuídala mucho	PROVISIONAL_SISTEMA
+base/mitem.dat	47	0	0x1610	カタナ	Katana	PROVISIONAL_SISTEMA
+base/mitem.dat	47	1	0x1625	武器・剣：切れ味抜群の日本刀です	Arma · Espada: Espada japonesa de filo extraordinario	PROVISIONAL_SISTEMA
+base/mitem.dat	48	0	0x1688	バスタードソード	Espada bastarda	PROVISIONAL_SISTEMA
+base/mitem.dat	48	1	0x169D	武器・剣：無骨だけど頼れる奴です	Arma · Espada: Tosca, pero muy fiable	PROVISIONAL_SISTEMA
+base/mitem.dat	49	0	0x1700	ヘビーソード	Espada pesada	PROVISIONAL_SISTEMA
+base/mitem.dat	49	1	0x1715	武器・剣：重いだけあって破壊力抜群	Arma · Espada: Su gran peso se traduce en una potencia destructiva extraordinaria	PROVISIONAL_SISTEMA
+base/mitem.dat	50	0	0x1778	クノイチブレード	Hoja kunoichi	PROVISIONAL_SISTEMA
+base/mitem.dat	50	1	0x178D	武器・剣：クナイを改良して作りました	Arma · Espada: Fabricada a partir de un kunai mejorado	PROVISIONAL_SISTEMA
+base/mitem.dat	51	0	0x17F0	ニンジャブレード	Hoja ninja	PROVISIONAL_SISTEMA
+base/mitem.dat	51	1	0x1805	武器・剣：闇討ち御免っ！	Arma · Espada: ¡Perdón por atacar desde las sombras!	PROVISIONAL_SISTEMA
+base/mitem.dat	52	0	0x1868	ベカトワ	Beccatois	PROVISIONAL_SISTEMA
+base/mitem.dat	52	1	0x187D	武器・剣：質素だけど使いやすい剣です	Arma · Espada: Espada sencilla, pero fácil de manejar	PROVISIONAL_SISTEMA
+base/mitem.dat	53	0	0x18E0	カッツバルゲル	Katzbalger	PROVISIONAL_SISTEMA
+base/mitem.dat	53	1	0x18F5	武器・剣：名前の響きがかっこいい	Arma · Espada: El nombre suena genial	PROVISIONAL_SISTEMA
+base/mitem.dat	54	0	0x1958	狂戦士の剣	Espada del berserker	PROVISIONAL_SISTEMA
+base/mitem.dat	54	1	0x196D	武器・剣：見境無く斬りかかります。迷惑な事だ…	Arma · Espada: Arremete indiscriminadamente. Qué molestia…	PROVISIONAL_SISTEMA
+base/mitem.dat	55	0	0x19D0	イビルバスター	Azote del mal	PROVISIONAL_SISTEMA
+base/mitem.dat	55	1	0x19E5	武器・剣：邪悪な者を断ち切る剣	Arma · Espada: Espada que corta a los seres malvados	PROVISIONAL_SISTEMA
+base/mitem.dat	56	0	0x1A48	コリシュマルド	Colichemarde	PROVISIONAL_SISTEMA
+base/mitem.dat	56	1	0x1A5D	武器・剣：優雅に、そして華麗に…斬る！	Arma · Espada: Con gracia y elegancia… ¡corta!	PROVISIONAL_SISTEMA
+base/mitem.dat	57	0	0x1AC0	ファルシオン	Bracamarte	PROVISIONAL_SISTEMA
+base/mitem.dat	57	1	0x1AD5	武器・剣：この切れ味！どうですか奥さん！	Arma · Espada: ¡Qué filo! ¿Qué le parece, señora?	PROVISIONAL_SISTEMA
+base/mitem.dat	58	0	0x1B38	マンイーター	Devorahombres	PROVISIONAL_SISTEMA
+base/mitem.dat	58	1	0x1B4D	武器・剣：人の命を食らう魔剣。ナマンダブ	Arma · Espada: Espada demoníaca que devora vidas humanas. Que descansen en paz	PROVISIONAL_SISTEMA
+base/mitem.dat	59	0	0x1BB0	ナイトメアソード	Espada de pesadilla	PROVISIONAL_SISTEMA
+base/mitem.dat	59	1	0x1BC5	武器・剣：切られると悪夢にうなされるとか…	Arma · Espada: Dicen que quien recibe un corte sufre pesadillas…	PROVISIONAL_SISTEMA
+base/mitem.dat	60	0	0x1C28	阿修羅の剣	Espada de Ashura	PROVISIONAL_SISTEMA
+base/mitem.dat	60	1	0x1C3D	武器・剣：戦う事が生きがいのあなたに…	Arma · Espada: Para ti, que vives para combatir…	PROVISIONAL_SISTEMA
+base/mitem.dat	61	0	0x1CA0	ダマスカスソード	Espada de Damasco	PROVISIONAL_SISTEMA
+base/mitem.dat	61	1	0x1CB5	武器・剣：虹色に輝く不思議な剣	Arma · Espada: Espada misteriosa que brilla con los colores del arcoíris	PROVISIONAL_SISTEMA
+base/mitem.dat	62	0	0x1D18	ルーンセイバー	Sable rúnico	PROVISIONAL_SISTEMA
+base/mitem.dat	62	1	0x1D2D	武器・剣：地味に見えるけど魔力がこめられてるんだ！	Arma · Espada: Parece sencillo, ¡pero está imbuido de magia!	PROVISIONAL_SISTEMA
+base/mitem.dat	63	0	0x1D90	エグゼクター	Ejecutor	PROVISIONAL_SISTEMA
+base/mitem.dat	63	1	0x1DA5	武器・剣：「処刑用の剣じゃ」その時村長はつぶやいた	Arma · Espada: «Es una espada de ejecución», murmuró entonces el jefe de la aldea	PROVISIONAL_SISTEMA
+base/mitem.dat	64	0	0x1E08	クリスタルソード	Espada de cristal	PROVISIONAL_SISTEMA
+base/mitem.dat	64	1	0x1E1D	武器・剣：天然水晶を切り出して作りました	Arma · Espada: Tallada en cristal natural	PROVISIONAL_SISTEMA
+base/mitem.dat	65	0	0x1E80	羅刹の剣	Espada de Rakshasa	PROVISIONAL_SISTEMA
+base/mitem.dat	65	1	0x1E95	武器・剣：あかんあかん！刃物振り回したらあかんで～	Arma · Espada: ¡No, no! ¡No vayas blandiendo armas blancas!	PROVISIONAL_SISTEMA
+base/mitem.dat	66	0	0x1EF8	殺生丸	Sesshomaru	PROVISIONAL_SISTEMA
+base/mitem.dat	66	1	0x1F0D	武器・剣：お命頂戴つかまつるっ！	Arma · Espada: ¡Vengo a por vuestra vida!	PROVISIONAL_SISTEMA
+base/mitem.dat	67	0	0x1F70	薄刃陽炎	Hoja fina de espejismo	PROVISIONAL_SISTEMA
+base/mitem.dat	67	1	0x1F85	武器・剣：怪しく輝く幻の忍者刀	Arma · Espada: Legendaria espada ninja de brillo misterioso	PROVISIONAL_SISTEMA
+base/mitem.dat	68	0	0x1FE8	レーザーブレード	Hoja láser	PROVISIONAL_SISTEMA
+base/mitem.dat	68	1	0x1FFD	武器・剣：悪を滅ぼす光の刃	Arma · Espada: Hoja de luz que destruye el mal	PROVISIONAL_SISTEMA
+base/mitem.dat	69	0	0x2060	九龍刀	Sable de los nueve dragones	PROVISIONAL_SISTEMA
+base/mitem.dat	69	1	0x2075	武器・剣：地脈を司る龍の力が封じられています	Arma · Espada: Contiene sellado el poder del dragón que gobierna las venas de la tierra	PROVISIONAL_SISTEMA
+base/mitem.dat	70	0	0x20D8	ドラゴンバスター	Matadragones	PROVISIONAL_SISTEMA
+base/mitem.dat	70	1	0x20ED	武器・剣：かつてドラゴンを倒したとされる剣	Arma · Espada: Espada que supuestamente derrotó a un dragón antaño	PROVISIONAL_SISTEMA
+base/mitem.dat	71	0	0x2150	デュランダル	Durandal	PROVISIONAL_SISTEMA
+base/mitem.dat	71	1	0x2165	武器・剣：伝説の騎士が使ったとされる聖剣	Arma · Espada: Espada sagrada que habría utilizado un caballero legendario	PROVISIONAL_SISTEMA
+base/mitem.dat	72	0	0x21C8	バルムンク	Balmung	PROVISIONAL_SISTEMA
+base/mitem.dat	72	1	0x21DD	武器・剣：多くの英雄を死に至らしめた魔剣	Arma · Espada: Espada demoníaca que llevó a muchos héroes a la muerte	PROVISIONAL_SISTEMA
+base/mitem.dat	73	0	0x2240	ティルフィング	Tyrfing	PROVISIONAL_SISTEMA
+base/mitem.dat	73	1	0x2255	武器・剣：持ち主を勝利へと導く幸運の剣	Arma · Espada: Espada afortunada que guía a su dueño hacia la victoria	PROVISIONAL_SISTEMA
+base/mitem.dat	74	0	0x22B8	武神の剣	Espada del dios marcial	PROVISIONAL_SISTEMA
+base/mitem.dat	74	1	0x22CD	武器・剣：その刃は幾万の戦いによって磨かれている	Arma · Espada: Su filo se ha pulido en decenas de miles de batallas	PROVISIONAL_SISTEMA
+base/mitem.dat	75	0	0x2330	妖刀村正	Espada maldita Muramasa	PROVISIONAL_SISTEMA
+base/mitem.dat	75	1	0x2345	武器・剣：一振りすれば血の雨が降る。いにしえの刀	Arma · Espada: Un solo tajo hace llover sangre. Espada de tiempos remotos	PROVISIONAL_SISTEMA
+base/mitem.dat	76	0	0x23A8	サンライズソード	Espada del amanecer	PROVISIONAL_SISTEMA
+base/mitem.dat	76	1	0x23BD	武器・剣：日輪の輝きを発する光の剣	Arma · Espada: Espada luminosa que emite el resplandor del sol	PROVISIONAL_SISTEMA
+base/mitem.dat	77	0	0x2420	魔王の剣	Espada del rey demonio	PROVISIONAL_SISTEMA
+base/mitem.dat	77	1	0x2435	武器・剣：魔王一族代々に継承される剣	Arma · Espada: Espada transmitida por generaciones en el linaje del rey demonio	PROVISIONAL_SISTEMA
+base/mitem.dat	78	0	0x2498	エクスカリバー	Excalibur	PROVISIONAL_SISTEMA
+base/mitem.dat	78	1	0x24AD	武器・剣：ロストテクノロジーによって作られた伝説の剣	Arma · Espada: Espada legendaria creada mediante tecnología perdida	PROVISIONAL_SISTEMA
+base/mitem.dat	79	0	0x2510	魔剣良綱	Espada demoníaca Yoshitsuna	PROVISIONAL_SISTEMA
+base/mitem.dat	79	1	0x2525	武器・剣：銀河宇宙世界最強の伝説剣	Arma · Espada: La espada legendaria más fuerte de la galaxia y del universo	PROVISIONAL_SISTEMA
+base/mitem.dat	80	0	0x2588	無敵ソード	Espada invencible	PROVISIONAL_SISTEMA
+base/mitem.dat	80	1	0x259D	武器・剣：この世に斬れるもの無し！	Arma · Espada: ¡Nada en el mundo puede cortarla!	PROVISIONAL_SISTEMA
+base/mitem.dat	81	0	0x2600	レプリカスピア	Lanza réplica	PROVISIONAL_SISTEMA
+base/mitem.dat	81	1	0x2615	武器・槍：見た目だけ立派な槍	Arma · Lanza: Lanza impresionante solo de aspecto	PROVISIONAL_SISTEMA
+base/mitem.dat	82	0	0x2678	十字槍	Lanza cruciforme	PROVISIONAL_SISTEMA
+base/mitem.dat	82	1	0x268D	武器・槍：昔僧兵が使ってたんだってさ	Arma · Lanza: Dicen que la usaban antiguos monjes guerreros	PROVISIONAL_SISTEMA
+base/mitem.dat	83	0	0x26F0	パイク	Pica	PROVISIONAL_SISTEMA
+base/mitem.dat	83	1	0x2705	武器・槍：戦闘用に改良された槍。実用性が高い	Arma · Lanza: Lanza mejorada para combate. Muy práctica	PROVISIONAL_SISTEMA
+base/mitem.dat	84	0	0x2768	なぎなた	Naginata	PROVISIONAL_SISTEMA
+base/mitem.dat	84	1	0x277D	武器・槍：女性にも扱えるように工夫されています	Arma · Lanza: Diseñada para que también puedan manejarla las mujeres	PROVISIONAL_SISTEMA
+base/mitem.dat	85	0	0x27E0	黒曜石の槍	Lanza de obsidiana	PROVISIONAL_SISTEMA
+base/mitem.dat	85	1	0x27F5	武器・槍：原始的ですがなかなかの威力	Arma · Lanza: Primitiva, pero de considerable potencia	PROVISIONAL_SISTEMA
+base/mitem.dat	86	0	0x2858	足軽の槍	Lanza de infantería	PROVISIONAL_SISTEMA
+base/mitem.dat	86	1	0x286D	武器・槍：敵将討ち取ったり～とか言ってみる	Arma · Lanza: Prueba a decir: «¡He derrotado al general enemigo!»	PROVISIONAL_SISTEMA
+base/mitem.dat	87	0	0x28D0	ベクドコルバン	Bec de corbin	PROVISIONAL_SISTEMA
+base/mitem.dat	87	1	0x28E5	武器・槍：なんか強そうな名前の槍	Arma · Lanza: Lanza con un nombre que suena poderoso	PROVISIONAL_SISTEMA
+base/mitem.dat	88	0	0x2948	ドゥ・サンガ	De sanga	PROVISIONAL_SISTEMA
+base/mitem.dat	88	1	0x295D	武器・槍：ちょっと変わった形をしていますが槍です	Arma · Lanza: Tiene una forma peculiar, pero es una lanza	PROVISIONAL_SISTEMA
+base/mitem.dat	89	0	0x29C0	武将の槍	Lanza del general	PROVISIONAL_SISTEMA
+base/mitem.dat	89	1	0x29D5	武器・槍：これで一騎打ちも怖くない	Arma · Lanza: Con esto ya no temerás los duelos	PROVISIONAL_SISTEMA
+base/mitem.dat	90	0	0x2A38	スコーピオン	Escorpión	PROVISIONAL_SISTEMA
+base/mitem.dat	90	1	0x2A4D	武器・槍：サソリの尾のように尖ってます	Arma · Lanza: Puntiaguda como la cola de un escorpión	PROVISIONAL_SISTEMA
+base/mitem.dat	91	0	0x2AB0	トライデント	Tridente	PROVISIONAL_SISTEMA
+base/mitem.dat	91	1	0x2AC5	武器・槍：でっかいフォークとか言うな	Arma · Lanza: No la llames tenedor gigante	PROVISIONAL_SISTEMA
+base/mitem.dat	92	0	0x2B28	ボーンスピア	Lanza de hueso	PROVISIONAL_SISTEMA
+base/mitem.dat	92	1	0x2B3D	武器・槍：見た目はグロいけど使いやすいよ	Arma · Lanza: Tiene un aspecto macabro, pero es fácil de usar	PROVISIONAL_SISTEMA
+base/mitem.dat	93	0	0x2BA0	ベンケイグレイブ	Guja de Benkei	PROVISIONAL_SISTEMA
+base/mitem.dat	93	1	0x2BB5	武器・槍：弁慶お気に入りの一本	Arma · Lanza: La favorita de Benkei	PROVISIONAL_SISTEMA
+base/mitem.dat	94	0	0x2C18	方天戟	Ji de punta cuadrada	PROVISIONAL_SISTEMA
+base/mitem.dat	94	1	0x2C2D	武器・槍：中国の兵士が使ってた槍アル	Arma · Lanza: Lanza que usaban los soldados chinos	PROVISIONAL_SISTEMA
+base/mitem.dat	95	0	0x2C90	ショヴスリ	Chauve-souris	PROVISIONAL_SISTEMA
+base/mitem.dat	95	1	0x2CA5	武器・槍：コウモリの羽をモチーフにして作られた槍	Arma · Lanza: Lanza diseñada tomando como modelo alas de murciélago	PROVISIONAL_SISTEMA
+base/mitem.dat	96	0	0x2D08	ダイミョースピア	Lanza daimyo	PROVISIONAL_SISTEMA
+base/mitem.dat	96	1	0x2D1D	武器・槍：参勤交代のお供に…	Arma · Lanza: Para acompañarte en el viaje de residencia alterna…	PROVISIONAL_SISTEMA
+base/mitem.dat	97	0	0x2D80	金剛槍	Lanza de diamante	PROVISIONAL_SISTEMA
+base/mitem.dat	97	1	0x2D95	武器・槍：金剛ってダイヤモンドの事か。初めて知った	Arma · Lanza: ¿Así que kongo significa diamante? No lo sabía	PROVISIONAL_SISTEMA
+base/mitem.dat	98	0	0x2DF8	デーモンスピア	Lanza demoníaca	PROVISIONAL_SISTEMA
+base/mitem.dat	98	1	0x2E0D	武器・槍：悪魔が持つとさまになるかもしれない槍	Arma · Lanza: Quizá quede impresionante en manos de un demonio	PROVISIONAL_SISTEMA
+base/mitem.dat	99	0	0x2E70	ツインランサー	Lanza doble	PROVISIONAL_SISTEMA
+base/mitem.dat	99	1	0x2E85	武器・槍：何かが２倍お得な槍	Arma · Lanza: Una lanza que ofrece el doble de algo	PROVISIONAL_SISTEMA
+base/mitem.dat	100	0	0x2EE8	ハルバード	Alabarda	PROVISIONAL_SISTEMA
+base/mitem.dat	100	1	0x2EFD	武器・槍：刺して良し、斬って良しの万能槍	Arma · Lanza: Lanza versátil, buena tanto para clavar como para cortar	PROVISIONAL_SISTEMA
+base/mitem.dat	101	0	0x2F60	ブレイブランス	Lanza valiente	PROVISIONAL_SISTEMA
+base/mitem.dat	101	1	0x2F75	武器・槍：勇者が地方巡業してた時持ってた槍	Arma · Lanza: Lanza que llevaba un héroe en sus giras por provincias	PROVISIONAL_SISTEMA
+base/mitem.dat	102	0	0x2FD8	ブラッディクロス	Cruz sangrienta	PROVISIONAL_SISTEMA
+base/mitem.dat	102	1	0x2FED	武器・槍：返り血を浴びすぎて真っ赤になっちゃったの	Arma · Lanza: Se puso roja de tanta sangre salpicada	PROVISIONAL_SISTEMA
+base/mitem.dat	103	0	0x3050	バルキリーの槍	Lanza de valquiria	PROVISIONAL_SISTEMA
+base/mitem.dat	103	1	0x3065	武器・槍：戦乙女達が携える槍	Arma · Lanza: Lanza que portan las doncellas guerreras	PROVISIONAL_SISTEMA
+base/mitem.dat	104	0	0x30C8	エルダースピア	Lanza ancestral	PROVISIONAL_SISTEMA
+base/mitem.dat	104	1	0x30DD	武器・槍：古代都市から発掘された謎の槍	Arma · Lanza: Lanza misteriosa desenterrada en una ciudad antigua	PROVISIONAL_SISTEMA
+base/mitem.dat	105	0	0x3140	ヘルフォーク	Tridente infernal	PROVISIONAL_SISTEMA
+base/mitem.dat	105	1	0x3155	武器・槍：地獄の鬼が食事するとき使うのかも	Arma · Lanza: Quizá lo usen los ogros del infierno para comer	PROVISIONAL_SISTEMA
+base/mitem.dat	106	0	0x31B8	死者の槍	Lanza de los muertos	PROVISIONAL_SISTEMA
+base/mitem.dat	106	1	0x31CD	武器・槍：死者の怨念がまとわりついています	Arma · Lanza: Está envuelta en el rencor de los muertos	PROVISIONAL_SISTEMA
+base/mitem.dat	107	0	0x3230	雷鳴の槍	Lanza del trueno	PROVISIONAL_SISTEMA
+base/mitem.dat	107	1	0x3245	武器・槍：まるで雷のごとく敵を貫きます	Arma · Lanza: Atraviesa al enemigo como un relámpago	PROVISIONAL_SISTEMA
+base/mitem.dat	108	0	0x32A8	トリトンランス	Lanza de Tritón	PROVISIONAL_SISTEMA
+base/mitem.dat	108	1	0x32BD	武器・槍：海神の恩恵が受けられます	Arma · Lanza: Permite recibir el favor del dios marino	PROVISIONAL_SISTEMA
+base/mitem.dat	109	0	0x3320	原始の槍	Lanza primigenia	PROVISIONAL_SISTEMA
+base/mitem.dat	109	1	0x3335	武器・槍：世界で最も古い槍。なぜだか強い	Arma · Lanza: La lanza más antigua del mundo. Por algún motivo, es fuerte	PROVISIONAL_SISTEMA
+base/mitem.dat	110	0	0x3398	無双槍	Lanza sin igual	PROVISIONAL_SISTEMA
+base/mitem.dat	110	1	0x33AD	武器・槍：波乱の時代を駆け抜けた名槍	Arma · Lanza: Lanza célebre que atravesó una época turbulenta	PROVISIONAL_SISTEMA
+base/mitem.dat	111	0	0x3410	堕天使の槍	Lanza del ángel caído	PROVISIONAL_SISTEMA
+base/mitem.dat	111	1	0x3425	武器・槍：神に反逆したくなった時に使ってね	Arma · Lanza: Úsala cuando sientas ganas de rebelarte contra Dios	PROVISIONAL_SISTEMA
+base/mitem.dat	112	0	0x3488	エメラルドランス	Lanza esmeralda	PROVISIONAL_SISTEMA
+base/mitem.dat	112	1	0x349D	武器・槍：緑色に輝く精霊の槍	Arma · Lanza: Lanza espiritual que brilla de color verde	PROVISIONAL_SISTEMA
+base/mitem.dat	113	0	0x3500	ブリューナク	Brionac	PROVISIONAL_SISTEMA
+base/mitem.dat	113	1	0x3515	武器・槍：魔人を倒したとされる光の槍	Arma · Lanza: Lanza luminosa que supuestamente derrotó a un Majin	PROVISIONAL_SISTEMA
+base/mitem.dat	114	0	0x3578	グングニル	Gungnir	PROVISIONAL_SISTEMA
+base/mitem.dat	114	1	0x358D	武器・槍：投げても戻ってくるので有名な槍	Arma · Lanza: Lanza famosa porque regresa al lanzarla	PROVISIONAL_SISTEMA
+base/mitem.dat	115	0	0x35F0	魔王の槍	Lanza del rey demonio	PROVISIONAL_SISTEMA
+base/mitem.dat	115	1	0x3605	武器・槍：魔王が持つにふさわしい槍	Arma · Lanza: Lanza digna de un rey demonio	PROVISIONAL_SISTEMA
+base/mitem.dat	116	0	0x3668	ピナカ	Pinaka	PROVISIONAL_SISTEMA
+base/mitem.dat	116	1	0x367D	武器・槍：稲妻を起こす破壊神の槍	Arma · Lanza: Lanza del dios destructor que provoca relámpagos	PROVISIONAL_SISTEMA
+base/mitem.dat	117	0	0x36E0	ガイアの槍	Lanza de Gaia	PROVISIONAL_SISTEMA
+base/mitem.dat	117	1	0x36F5	武器・槍：荒ぶる大地のパワーを秘めた槍	Arma · Lanza: Lanza que encierra el poder de la tierra enfurecida	PROVISIONAL_SISTEMA
+base/mitem.dat	118	0	0x3758	ビームジャベリン	Jabalina de energía	PROVISIONAL_SISTEMA
+base/mitem.dat	118	1	0x376D	武器・槍：最新の技術の導入によりついに完成しました	Arma · Lanza: Por fin se completó gracias a la tecnología más reciente	PROVISIONAL_SISTEMA
+base/mitem.dat	119	0	0x37D0	神槍ロンギヌス	Lanza divina Longinos	PROVISIONAL_SISTEMA
+base/mitem.dat	119	1	0x37E5	武器・槍：神を傷つける事が出来る唯一の槍	Arma · Lanza: La única lanza capaz de herir a un dios	PROVISIONAL_SISTEMA
