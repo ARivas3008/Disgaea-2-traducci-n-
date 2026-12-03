@@ -19,5 +19,5 @@ Se revisaron los 43 casos de certeza media de V6, verificando fragmentos japones
 
 1092 claves únicas; cero diferencias de orden o encabezados JP/ES; 43 registros de evidencia individual. No se alteraron los guiones. No se pudo acceder al entorno de ejecución para examinar los binarios originales ni ejecutar PPSSPP. Se requiere tabla de llamadas a eventos o comprobación durante el juego para cerrar las 35 incertidumbres; la activación y los demos permanecen pendientes.
 
-- Mapa V7: blob 103a81bc9e99fc75794b60795b437d809d51c42b
+- Mapa V7: blob 08443e9a75ceeceeb4313626b1255047f42659f0
 - Registro de revisión: blob 9266956bf2d9ecb9cf36d4accccfa6e71b3a9763
