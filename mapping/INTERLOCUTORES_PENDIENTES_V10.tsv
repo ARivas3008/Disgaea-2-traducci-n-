@@ -1,0 +1,354 @@
+seccion	evento	archivo	registro	offset	linea_jp	turno	etiqueta_original	tipo_id	id	identidad_jp	identidad_es_o_referencia	estado	evidencia
+CMP02	101	talk01_jp.dat	920	0x29CEB	243	12	話者未確定	SIN_ID		ママ	Mamá	CANDIDATO	Contexto de escena y expresión; falta contraste binario
+CM133	109	talk01_jp.dat	944	0x2D9EB	1570	2	話者未確定	SIN_ID		ディレクター	Director	CANDIDATO	Contexto de escena y expresión; falta contraste binario
+CM133	110	talk01_jp.dat	946	0x2E217	1646	2	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
+CM220	202	talk02_jp.dat	922	0x2A406	2073	4	話者未確定	SIN_ID		アデル	Adell	CANDIDATO	Contexto de escena y expresión; falta contraste binario
+CM220	202	talk02_jp.dat	922	0x2A406	2085	7	話者未確定	SIN_ID		アデル	Adell	CANDIDATO	Contexto de escena y expresión; falta contraste binario
+CM221	203	talk02_jp.dat	924	0x2A8F6	2141	8	話者未確定	SIN_ID		ロザリンド	Rozalin	CANDIDATO	Contexto de escena y expresión; falta contraste binario
+CM222	205	talk02_jp.dat	928	0x2B001	2244	12	話者未確定	SIN_ID		アデル	Adell	CANDIDATO	Contexto de escena y expresión; falta contraste binario
+CM224	209	talk02_jp.dat	936	0x2C58D	2471	15	話者未確定	SIN_ID		アクターレ	Axel	CANDIDATO	Contexto de escena y expresión; falta contraste binario
+CM324	309	talk03_jp.dat	938	0x2D4AB	3619	33	話者未確定	SIN_ID		アクターレ	Axel	CANDIDATO	Contexto de escena y expresión; falta contraste binario
+CM423	407	talk04_jp.dat	932	0x2C0F2	4623	21	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
+CM430	411	talk04_jp.dat	940	0x2DEE6	4835	2	話者未確定（名前ID 22）	NOMBRE	22	レポーター	Reportero	CANDIDATO	NombreID 22; autorreferencia en reportaje, identidad nominal no validada
+CM430	411	talk04_jp.dat	940	0x2DEE6	4849	4	話者未確定（名前ID 22）	NOMBRE	22	レポーター	Reportero	CANDIDATO	NombreID 22; autorreferencia en reportaje, identidad nominal no validada
+CM523	506	talk05_jp.dat	930	0x2BB31	5514	6	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
+CM620	602	talk06_jp.dat	922	0x2A0A4	6076	6	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
+CM620	603	talk06_jp.dat	924	0x2B316	6244	6	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
+CM721	704	talk07_jp.dat	926	0x2B112	7687	10	話者未確定	SIN_ID		ニジレンジャー	Nijirangers	CANDIDATO	Contexto de escena y expresión; falta contraste binario
+CM723	708	talk07_jp.dat	934	0x2D70B	8115	16	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
+CM810	802	talk08_jp.dat	922	0x2A05D	8405	2	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
+CM810	803	talk08_jp.dat	924	0x2AF4C	8614	12	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
+CM830	806	talk08_jp.dat	934	0x2CB1D	8924	8	話者未確定	SIN_ID		ラハール	Laharl	CANDIDATO	Contexto de escena y expresión; falta contraste binario
+CM900	901	talk09_jp.dat	920	0x2996B	8939	1	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
+CM910	2002109	talk01_jp.dat	311	0x143A7	9135	1	話者未確定（顔ID 6300）	ROSTRO	6300	パパ	Papá	CANDIDATO	2002113, diálogo de familia; 2002109; no mapa facial binario
+CM921	904	talk09_jp.dat	926	0x2ACA6	9457	15	話者未確定（顔ID 6300）	ROSTRO	6300	パパ	Papá	CANDIDATO	2002113, diálogo de familia; 2002109; no mapa facial binario
+CM922	906	talk09_jp.dat	930	0x2B9D9	9584	8	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
+CM1010	2002110	talk01_jp.dat	312	0x14480	10026	3	話者未確定（顔ID 6300）	ROSTRO	6300	パパ	Papá	CANDIDATO	2002113, diálogo de familia; 2002109; no mapa facial binario
+CM1022	1006	talk10_jp.dat	930	0x2B6DD	10418	3	話者未確定（顔ID 6300）	ROSTRO	6300	パパ	Papá	CANDIDATO	2002113, diálogo de familia; 2002109; no mapa facial binario
+CM1024	1010	talk10_jp.dat	938	0x2CC2C	10675	6	話者未確定	SIN_ID		斧雪	Fubuki	CANDIDATO	Contexto de escena y expresión; falta contraste binario
+CM1110	2002111	talk01_jp.dat	314	0x145B2	10823	2	話者未確定（顔ID 6300）	ROSTRO	6300	パパ	Papá	CANDIDATO	2002113, diálogo de familia; 2002109; no mapa facial binario
+CM1110	2002111	talk01_jp.dat	314	0x145B2	10829	4	話者未確定	SIN_ID		アデル	Adell	CANDIDATO	Contexto de escena y expresión; falta contraste binario
+CM1110	2002111	talk01_jp.dat	315	0x146E6	10843	2	話者未確定（顔ID 6300）	ROSTRO	6300	パパ	Papá	CANDIDATO	2002113, diálogo de familia; 2002109; no mapa facial binario
+CM1110	2002111	talk01_jp.dat	316	0x14786	10848	1	話者未確定（顔ID 6300）	ROSTRO	6300	パパ	Papá	CANDIDATO	2002113, diálogo de familia; 2002109; no mapa facial binario
+CM1110	2002111	talk01_jp.dat	316	0x14786	10854	3	話者未確定（顔ID 6300）	ROSTRO	6300	パパ	Papá	CANDIDATO	2002113, diálogo de familia; 2002109; no mapa facial binario
+CM1123	1109	talk11_jp.dat	932	0x2B7AD	11276	5	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
+CM1123	1109	talk11_jp.dat	932	0x2B7AD	11307	13	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
+CM1123	1109	talk11_jp.dat	932	0x2B7AD	11318	16	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
+CM1127	1110	talk11_jp.dat	934	0x2BD01	11348	3	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
+CM1127	1111	talk11_jp.dat	936	0x2C4F4	11440	3	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
+CM1127	1111	talk11_jp.dat	936	0x2C4F4	11469	11	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
+CM1127	1111	talk11_jp.dat	936	0x2C4F4	11483	15	話者未確定（顔ID 500）	ROSTRO	500	真の魔王ゼノン	Zenon verdadero	CANDIDATO	1111 / 1407; identidad narrativa por contexto, revisar retrato
+CM1127	1111	talk11_jp.dat	936	0x2C4F4	11489	17	話者未確定（顔ID 500）	ROSTRO	500	真の魔王ゼノン	Zenon verdadero	CANDIDATO	1111 / 1407; identidad narrativa por contexto, revisar retrato
+CM1127	1111	talk11_jp.dat	936	0x2C4F4	11503	21	話者未確定（顔ID 500）	ROSTRO	500	真の魔王ゼノン	Zenon verdadero	CANDIDATO	1111 / 1407; identidad narrativa por contexto, revisar retrato
+CM1127	1111	talk11_jp.dat	936	0x2C4F4	11510	23	話者未確定（顔ID 500）	ROSTRO	500	真の魔王ゼノン	Zenon verdadero	CANDIDATO	1111 / 1407; identidad narrativa por contexto, revisar retrato
+CM1127	1112	talk11_jp.dat	938	0x2CBEB	11539	4	話者未確定（顔ID 500）	ROSTRO	500	真の魔王ゼノン	Zenon verdadero	CANDIDATO	1111 / 1407; identidad narrativa por contexto, revisar retrato
+CM1127	1112	talk11_jp.dat	938	0x2CBEB	11546	6	話者未確定（顔ID 500）	ROSTRO	500	真の魔王ゼノン	Zenon verdadero	CANDIDATO	1111 / 1407; identidad narrativa por contexto, revisar retrato
+CM1127	1112	talk11_jp.dat	938	0x2CBEB	11559	10	話者未確定（顔ID 500）	ROSTRO	500	真の魔王ゼノン	Zenon verdadero	CANDIDATO	1111 / 1407; identidad narrativa por contexto, revisar retrato
+CM1127	1112	talk11_jp.dat	938	0x2CBEB	11569	13	話者未確定（顔ID 500）	ROSTRO	500	真の魔王ゼノン	Zenon verdadero	CANDIDATO	1111 / 1407; identidad narrativa por contexto, revisar retrato
+CM1210	2002112	talk01_jp.dat	317	0x14855	11779	1	話者未確定（顔ID 6300）	ROSTRO	6300	パパ	Papá	CANDIDATO	2002113, diálogo de familia; 2002109; no mapa facial binario
+CM1210	2002112	talk01_jp.dat	318	0x148FD	11789	1	話者未確定（顔ID 6300）	ROSTRO	6300	パパ	Papá	CANDIDATO	2002113, diálogo de familia; 2002109; no mapa facial binario
+CM1225	1212	talk12_jp.dat	942	0x2C12D	12257	7	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
+CM1226	1215	talk12_jp.dat	948	0x2D0D3	12504	24	話者未確定（顔ID 6300）	ROSTRO	6300	パパ	Papá	CANDIDATO	2002113, diálogo de familia; 2002109; no mapa facial binario
+CM1303	1305	talk13_jp.dat	928	0x2AB4F	12813	23	話者未確定	SIN_ID		雪丸	Yukimaru	CANDIDATO	Contexto de escena y expresión; falta contraste binario
+CM1304	1307	talk13_jp.dat	932	0x2B692	12865	2	話者未確定	SIN_ID		アクターレ	Axel	CANDIDATO	Contexto de escena y expresión; falta contraste binario
+CM1305	1309	talk13_jp.dat	936	0x2C1DF	13030	18	話者未確定（顔ID 500）	ROSTRO	500	真の魔王ゼノン	Zenon verdadero	CANDIDATO	1111 / 1407; identidad narrativa por contexto, revisar retrato
+CM1305	1309	talk13_jp.dat	936	0x2C1DF	13044	21	話者未確定（顔ID 500）	ROSTRO	500	真の魔王ゼノン	Zenon verdadero	CANDIDATO	1111 / 1407; identidad narrativa por contexto, revisar retrato
+CM1305	1309	talk13_jp.dat	936	0x2C1DF	13065	23	話者未確定（顔ID 500）	ROSTRO	500	真の魔王ゼノン	Zenon verdadero	CANDIDATO	1111 / 1407; identidad narrativa por contexto, revisar retrato
+CM1305	1309	talk13_jp.dat	936	0x2C1DF	13071	25	話者未確定（顔ID 500）	ROSTRO	500	真の魔王ゼノン	Zenon verdadero	CANDIDATO	1111 / 1407; identidad narrativa por contexto, revisar retrato
+CM1305	1309	talk13_jp.dat	936	0x2C1DF	13082	27	話者未確定（顔ID 500）	ROSTRO	500	真の魔王ゼノン	Zenon verdadero	CANDIDATO	1111 / 1407; identidad narrativa por contexto, revisar retrato
+CM1305	1309	talk13_jp.dat	936	0x2C1DF	13089	29	話者未確定（顔ID 500）	ROSTRO	500	真の魔王ゼノン	Zenon verdadero	CANDIDATO	1111 / 1407; identidad narrativa por contexto, revisar retrato
+CM1305	1309	talk13_jp.dat	936	0x2C1DF	13098	31	話者未確定（顔ID 500）	ROSTRO	500	真の魔王ゼノン	Zenon verdadero	CANDIDATO	1111 / 1407; identidad narrativa por contexto, revisar retrato
+CM1305	1309	talk13_jp.dat	936	0x2C1DF	13105	33	話者未確定（顔ID 500）	ROSTRO	500	真の魔王ゼノン	Zenon verdadero	CANDIDATO	1111 / 1407; identidad narrativa por contexto, revisar retrato
+CM1305	1309	talk13_jp.dat	936	0x2C1DF	13112	35	話者未確定（顔ID 500）	ROSTRO	500	真の魔王ゼノン	Zenon verdadero	CANDIDATO	1111 / 1407; identidad narrativa por contexto, revisar retrato
+CM1305	1309	talk13_jp.dat	936	0x2C1DF	13119	37	話者未確定（顔ID 500）	ROSTRO	500	真の魔王ゼノン	Zenon verdadero	CANDIDATO	1111 / 1407; identidad narrativa por contexto, revisar retrato
+CM1305	1309	talk13_jp.dat	936	0x2C1DF	13129	39	話者未確定（顔ID 500）	ROSTRO	500	真の魔王ゼノン	Zenon verdadero	CANDIDATO	1111 / 1407; identidad narrativa por contexto, revisar retrato
+CM1305	1309	talk13_jp.dat	936	0x2C1DF	13136	41	話者未確定（顔ID 500）	ROSTRO	500	真の魔王ゼノン	Zenon verdadero	CANDIDATO	1111 / 1407; identidad narrativa por contexto, revisar retrato
+CM1305	1309	talk13_jp.dat	936	0x2C1DF	13145	43	話者未確定（顔ID 500）	ROSTRO	500	真の魔王ゼノン	Zenon verdadero	CANDIDATO	1111 / 1407; identidad narrativa por contexto, revisar retrato
+CM1305	1309	talk13_jp.dat	936	0x2C1DF	13154	45	話者未確定（顔ID 500）	ROSTRO	500	真の魔王ゼノン	Zenon verdadero	CANDIDATO	1111 / 1407; identidad narrativa por contexto, revisar retrato
+CM1305	1309	talk13_jp.dat	936	0x2C1DF	13162	47	話者未確定（顔ID 500）	ROSTRO	500	真の魔王ゼノン	Zenon verdadero	CANDIDATO	1111 / 1407; identidad narrativa por contexto, revisar retrato
+CMTBE	1431	talk00.dat	1644	0x39D4F	13364	18	話者未確定（顔ID 500）	ROSTRO	500	真の魔王ゼノン	Zenon verdadero	CANDIDATO	1111 / 1407; identidad narrativa por contexto, revisar retrato
+CMTBE	1431	talk00.dat	1644	0x39D4F	13378	21	話者未確定（顔ID 500）	ROSTRO	500	真の魔王ゼノン	Zenon verdadero	CANDIDATO	1111 / 1407; identidad narrativa por contexto, revisar retrato
+CMTBE	1431	talk00.dat	1644	0x39D4F	13399	23	話者未確定（顔ID 500）	ROSTRO	500	真の魔王ゼノン	Zenon verdadero	CANDIDATO	1111 / 1407; identidad narrativa por contexto, revisar retrato
+CMTBE	1431	talk00.dat	1644	0x39D4F	13405	25	話者未確定（顔ID 500）	ROSTRO	500	真の魔王ゼノン	Zenon verdadero	CANDIDATO	1111 / 1407; identidad narrativa por contexto, revisar retrato
+CMTBE	1431	talk00.dat	1644	0x39D4F	13416	27	話者未確定（顔ID 500）	ROSTRO	500	真の魔王ゼノン	Zenon verdadero	CANDIDATO	1111 / 1407; identidad narrativa por contexto, revisar retrato
+CMTBE	1431	talk00.dat	1644	0x39D4F	13423	29	話者未確定（顔ID 500）	ROSTRO	500	真の魔王ゼノン	Zenon verdadero	CANDIDATO	1111 / 1407; identidad narrativa por contexto, revisar retrato
+CMTBE	1431	talk00.dat	1644	0x39D4F	13429	31	話者未確定（顔ID 500）	ROSTRO	500	真の魔王ゼノン	Zenon verdadero	CANDIDATO	1111 / 1407; identidad narrativa por contexto, revisar retrato
+CMTBE	1431	talk00.dat	1644	0x39D4F	13436	33	話者未確定（顔ID 500）	ROSTRO	500	真の魔王ゼノン	Zenon verdadero	CANDIDATO	1111 / 1407; identidad narrativa por contexto, revisar retrato
+CMTWE	1407	talk00.dat	1590	0x323E0	13535	18	話者未確定（顔ID 500）	ROSTRO	500	真の魔王ゼノン	Zenon verdadero	CANDIDATO	1111 / 1407; identidad narrativa por contexto, revisar retrato
+CMTWE	1407	talk00.dat	1590	0x323E0	13549	21	話者未確定（顔ID 500）	ROSTRO	500	真の魔王ゼノン	Zenon verdadero	CANDIDATO	1111 / 1407; identidad narrativa por contexto, revisar retrato
+CMTWE	1407	talk00.dat	1590	0x323E0	13570	23	話者未確定（顔ID 500）	ROSTRO	500	真の魔王ゼノン	Zenon verdadero	CANDIDATO	1111 / 1407; identidad narrativa por contexto, revisar retrato
+CMTWE	1407	talk00.dat	1590	0x323E0	13576	25	話者未確定（顔ID 500）	ROSTRO	500	真の魔王ゼノン	Zenon verdadero	CANDIDATO	1111 / 1407; identidad narrativa por contexto, revisar retrato
+CMTWE	1407	talk00.dat	1590	0x323E0	13587	27	話者未確定（顔ID 500）	ROSTRO	500	真の魔王ゼノン	Zenon verdadero	CANDIDATO	1111 / 1407; identidad narrativa por contexto, revisar retrato
+CMTWE	1407	talk00.dat	1590	0x323E0	13594	29	話者未確定（顔ID 500）	ROSTRO	500	真の魔王ゼノン	Zenon verdadero	CANDIDATO	1111 / 1407; identidad narrativa por contexto, revisar retrato
+CMTWE	1437	talk00.dat	1594	0x33137	13604	2	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
+CMTWE	1437	talk00.dat	1594	0x33137	13610	4	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
+CMLA2	1418	talk00.dat	1616	0x3562E	13706	1	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
+CMFLO	1426	talk00.dat	1632	0x37E3A	13939	21	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
+CMFLO	1434	talk00.dat	1634	0x3866D	13978	8	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
+CMHFG	1403	talk00.dat	1582	0x31032	14174	1	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
+CMUFM	1423	talk00.dat	1626	0x37202	14299	1	話者未確定（顔ID 230）	ROSTRO	230	魔王プリエ	Priere	CANDIDATO	1423 y 1447; diálogo sobre Priere
+CMUFM	1423	talk00.dat	1626	0x37202	14308	4	話者未確定（顔ID 230）	ROSTRO	230	魔王プリエ	Priere	CANDIDATO	1423 y 1447; diálogo sobre Priere
+CMUFM	1424	talk00.dat	1628	0x373A5	14333	3	話者未確定（顔ID 230）	ROSTRO	230	魔王プリエ	Priere	CANDIDATO	1423 y 1447; diálogo sobre Priere
+CMUFM	1424	talk00.dat	1628	0x373A5	14339	5	話者未確定（顔ID 230）	ROSTRO	230	魔王プリエ	Priere	CANDIDATO	1423 y 1447; diálogo sobre Priere
+CMTMS	1414	talk00.dat	1608	0x34ADB	14373	3	話者未確定（顔ID 220）	ROSTRO	220	マージョリー	Marjoly	CANDIDATO	1414 y 1447; diálogo sobre Marjoly, no autodenominación
+CMTMS	1414	talk00.dat	1608	0x34ADB	14392	7	話者未確定（顔ID 220）	ROSTRO	220	マージョリー	Marjoly	CANDIDATO	1414 y 1447; diálogo sobre Marjoly, no autodenominación
+CMTMS	1415	talk00.dat	1610	0x34EB6	14420	2	話者未確定（顔ID 220）	ROSTRO	220	マージョリー	Marjoly	CANDIDATO	1414 y 1447; diálogo sobre Marjoly, no autodenominación
+CMTSO	1405	talk00.dat	1586	0x31AAC	14445	1	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
+CMTSO	1405	talk00.dat	1586	0x31AAC	14454	3	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
+CMRPR	1401	talk00.dat	1578	0x305DA	14648	8	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
+CMDON	2601001	talk00.dat	808	0x122E2	15274	1	話者未確定	SIN_ID		ロザリンド	Rozalin	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
+CMDON	2601011	talk00.dat	809	0x1239B	15283	1	話者未確定	SIN_ID		ロザリンド	Rozalin	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
+CMDON	2601021	talk00.dat	810	0x123F1	15289	1	話者未確定	SIN_ID		ロザリンド	Rozalin	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
+CMLPA	2610001	talk00.dat	835	0x13065	15352	1	話者未確定	SIN_ID		ラハール	Laharl	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
+CMLPA	2610011	talk00.dat	836	0x1314C	15362	1	話者未確定	SIN_ID		ラハール	Laharl	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
+CMLPA	2610021	talk00.dat	837	0x13232	15371	1	話者未確定	SIN_ID		ラハール	Laharl	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
+PSP	1701	talk17_jp.dat	447	0x1A5D5	15382	1	話者未確定（名前ID 22）	NOMBRE	22	レポーター	Reportero	CANDIDATO	NombreID 22; autorreferencia en reportaje, identidad nominal no validada
+PSP	1701	talk17_jp.dat	447	0x1A5D5	15403	3	話者未確定（名前ID 22）	NOMBRE	22	レポーター	Reportero	CANDIDATO	NombreID 22; autorreferencia en reportaje, identidad nominal no validada
+PSP	1720	talk17_jp.dat	455	0x1C127	15679	1	話者未確定（顔ID 3033）	ROSTRO	3033	出演者	Intérprete (rostro 3033)	CANDIDATO	1720–1725, familia de rodaje; nombre no demostrado
+PSP	1720	talk17_jp.dat	455	0x1C127	15692	3	話者未確定（顔ID 3033）	ROSTRO	3033	出演者	Intérprete (rostro 3033)	CANDIDATO	1720–1725, familia de rodaje; nombre no demostrado
+PSP	1725	talk17_jp.dat	462	0x1C798	15879	17	話者未確定（顔ID 3033）	ROSTRO	3033	出演者	Intérprete (rostro 3033)	CANDIDATO	1720–1725, familia de rodaje; nombre no demostrado
+PSP	2003	talk20_jp.dat	451	0x1B1E9	17219	1	話者未確定（顔ID 3025）	ROSTRO	3025	ワルサスキー	Warusasukī	CANDIDATO	2003; dos niños mencionados por docente; asignación individual pendiente
+PSP	2003	talk20_jp.dat	451	0x1B1E9	17223	2	話者未確定（顔ID 3026）	ROSTRO	3026	ダダコ	Dadako	CANDIDATO	2003; dos niños mencionados por docente; asignación individual pendiente
+PSP	2004	talk20_jp.dat	453	0x1B696	17277	1	話者未確定（顔ID 3026）	ROSTRO	3026	ダダコ	Dadako	CANDIDATO	2003; dos niños mencionados por docente; asignación individual pendiente
+PSP	2004	talk20_jp.dat	453	0x1B696	17282	2	話者未確定（顔ID 3025）	ROSTRO	3025	ワルサスキー	Warusasukī	CANDIDATO	2003; dos niños mencionados por docente; asignación individual pendiente
+PSP	2004	talk20_jp.dat	453	0x1B696	17375	20	話者未確定（顔ID 3025）	ROSTRO	3025	ワルサスキー	Warusasukī	CANDIDATO	2003; dos niños mencionados por docente; asignación individual pendiente
+PSP	2004	talk20_jp.dat	453	0x1B696	17380	21	話者未確定（顔ID 3026）	ROSTRO	3026	ダダコ	Dadako	CANDIDATO	2003; dos niños mencionados por docente; asignación individual pendiente
+PSP	2005	talk20_jp.dat	455	0x1C04C	17445	7	話者未確定（顔ID 3025）	ROSTRO	3025	ワルサスキー	Warusasukī	CANDIDATO	2003; dos niños mencionados por docente; asignación individual pendiente
+PSP	2005	talk20_jp.dat	455	0x1C04C	17454	9	話者未確定（顔ID 3026）	ROSTRO	3026	ダダコ	Dadako	CANDIDATO	2003; dos niños mencionados por docente; asignación individual pendiente
+PSP	2005	talk20_jp.dat	455	0x1C04C	17502	18	話者未確定（顔ID 3025）	ROSTRO	3025	ワルサスキー	Warusasukī	CANDIDATO	2003; dos niños mencionados por docente; asignación individual pendiente
+PSP	2005	talk20_jp.dat	455	0x1C04C	17512	20	話者未確定（顔ID 3026）	ROSTRO	3026	ダダコ	Dadako	CANDIDATO	2003; dos niños mencionados por docente; asignación individual pendiente
+PSP	2007	talk20_jp.dat	459	0x1D646	17713	2	話者未確定（顔ID 3025）	ROSTRO	3025	ワルサスキー	Warusasukī	CANDIDATO	2003; dos niños mencionados por docente; asignación individual pendiente
+PSP	2007	talk20_jp.dat	459	0x1D646	17718	3	話者未確定（顔ID 3026）	ROSTRO	3026	ダダコ	Dadako	CANDIDATO	2003; dos niños mencionados por docente; asignación individual pendiente
+EXTRA	2602001	talk00.dat	811	0x12471	17917	1	話者未確定	SIN_ID		プリニー	Prinny	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
+EXTRA	2602011	talk00.dat	812	0x1251E	17925	1	話者未確定	SIN_ID		プリニー	Prinny	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
+EXTRA	2602021	talk00.dat	813	0x12564	17930	1	話者未確定	SIN_ID		プリニー	Prinny	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
+EXTRA	2603001	talk00.dat	814	0x125BA	17936	1	話者未確定	SIN_ID		ニジレンジャー（赤）	Nijiranger rojo	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
+EXTRA	2603011	talk00.dat	815	0x1266B	17944	1	話者未確定	SIN_ID		ニジレンジャー（赤）	Nijiranger rojo	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
+EXTRA	2603021	talk00.dat	816	0x126FB	17951	1	話者未確定	SIN_ID		ニジレンジャー（赤）	Nijiranger rojo	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
+EXTRA	2604001	talk00.dat	817	0x12757	17957	1	話者未確定	SIN_ID		ニジレンジャー（青）	Nijiranger azul	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
+EXTRA	2604011	talk00.dat	818	0x127E8	17964	1	話者未確定	SIN_ID		ニジレンジャー（青）	Nijiranger azul	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
+EXTRA	2604021	talk00.dat	819	0x12852	17970	1	話者未確定	SIN_ID		ニジレンジャー（青）	Nijiranger azul	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
+EXTRA	2605001	talk00.dat	820	0x1289A	17975	1	話者未確定	SIN_ID		ニジレンジャー（黄）	Nijiranger amarillo	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
+EXTRA	2605011	talk00.dat	821	0x12903	17981	1	話者未確定	SIN_ID		ニジレンジャー（黄）	Nijiranger amarillo	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
+EXTRA	2605021	talk00.dat	822	0x1294F	17986	1	話者未確定	SIN_ID		ニジレンジャー（黄）	Nijiranger amarillo	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
+EXTRA	2606001	talk00.dat	823	0x129AF	17992	1	話者未確定	SIN_ID		ニジレンジャー（緑）	Nijiranger verde	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
+EXTRA	2606011	talk00.dat	824	0x12A56	18000	1	話者未確定	SIN_ID		ニジレンジャー（緑）	Nijiranger verde	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
+EXTRA	2606021	talk00.dat	825	0x12AC2	18007	1	話者未確定	SIN_ID		ニジレンジャー（緑）	Nijiranger verde	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
+EXTRA	2607001	talk00.dat	826	0x12B0C	18012	1	話者未確定	SIN_ID		ニジレンジャー（紫）	Nijiranger púrpura	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
+EXTRA	2607011	talk00.dat	827	0x12BA3	18019	1	話者未確定	SIN_ID		ニジレンジャー（紫）	Nijiranger púrpura	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
+EXTRA	2607021	talk00.dat	828	0x12C2F	18026	1	話者未確定	SIN_ID		ニジレンジャー（紫）	Nijiranger púrpura	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
+EXTRA	2614001	talk00.dat	844	0x135A4	18075	1	話者未確定	SIN_ID		ゴースト党	Representante del partido fantasma	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
+EXTRA	2614011	talk00.dat	845	0x13643	18083	1	話者未確定	SIN_ID		ゴースト党	Representante del partido fantasma	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
+EXTRA	2614021	talk00.dat	846	0x136A9	18089	1	話者未確定	SIN_ID		ゴースト党	Representante del partido fantasma	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
+EXTRA	2615001	talk00.dat	847	0x136ED	18094	1	話者未確定	SIN_ID		プチオーク党	Representante orco	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
+EXTRA	2615011	talk00.dat	848	0x137B6	18104	1	話者未確定	SIN_ID		プチオーク党	Representante orco	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
+EXTRA	2615021	talk00.dat	849	0x13822	18111	1	話者未確定	SIN_ID		プチオーク党	Representante orco	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
+EXTRA	2616001	talk00.dat	850	0x13892	18118	1	話者未確定	SIN_ID		白竜党	Representante del dragón blanco	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
+EXTRA	2616011	talk00.dat	851	0x13937	18126	1	話者未確定	SIN_ID		白竜党	Representante del dragón blanco	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
+EXTRA	2616021	talk00.dat	852	0x1399D	18132	1	話者未確定	SIN_ID		白竜党	Representante del dragón blanco	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
+EXTRA	2617001	talk00.dat	853	0x139E9	18137	1	話者未確定	SIN_ID		モスマン党	Representante mothman	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
+EXTRA	2617011	talk00.dat	854	0x13A92	18145	1	話者未確定	SIN_ID		モスマン党	Representante mothman	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
+EXTRA	2617021	talk00.dat	855	0x13B1A	18152	1	話者未確定	SIN_ID		モスマン党	Representante mothman	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
+EXTRA	2618001	talk00.dat	856	0x13B7A	18158	1	話者未確定	SIN_ID		木ゴーレム党	Representante gólem de madera	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
+EXTRA	2618011	talk00.dat	857	0x13C39	18166	1	話者未確定	SIN_ID		木ゴーレム党	Representante gólem de madera	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
+EXTRA	2618021	talk00.dat	858	0x13C99	18172	1	話者未確定	SIN_ID		木ゴーレム党	Representante gólem de madera	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
+EXTRA	2619001	talk00.dat	859	0x13CFB	18178	1	話者未確定	SIN_ID		バキエル党	Representante Bakiel	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
+EXTRA	2619011	talk00.dat	860	0x13D7A	18185	1	話者未確定	SIN_ID		バキエル党	Representante Bakiel	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
+EXTRA	2619021	talk00.dat	861	0x13DCC	18191	1	話者未確定	SIN_ID		バキエル党	Representante Bakiel	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
+EXTRA	2620001	talk00.dat	862	0x13E24	18197	1	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
+EXTRA	2620011	talk00.dat	863	0x13EC5	18205	1	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
+EXTRA	2620021	talk00.dat	864	0x13F4D	18212	1	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
+EXTRA	2621001	talk00.dat	865	0x13FAD	18218	1	話者未確定	SIN_ID		フロン	Flonne	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
+EXTRA	2621011	talk00.dat	866	0x1404A	18226	1	話者未確定	SIN_ID		フロン	Flonne	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
+EXTRA	2621021	talk00.dat	867	0x140CE	18233	1	話者未確定	SIN_ID		フロン	Flonne	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
+EXTRA	2690001	talk00.dat	907	0x15C44	18557	1	話者未確定	SIN_ID		議員	Senador que solicita soborno	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
+EXTRA	2660001	talk00.dat	908	0x15CD9	18565	1	話者未確定	SIN_ID		マオ	Mao	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
+EXTRA	2660011	talk00.dat	909	0x15D6A	18573	1	話者未確定	SIN_ID		マオ	Mao	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
+EXTRA	2660021	talk00.dat	910	0x15E06	18580	1	話者未確定	SIN_ID		マオ	Mao	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
+EXTRA	2662001	talk00.dat	914	0x16021	18608	1	話者未確定	SIN_ID		さかきばら	Champloo	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
+EXTRA	2662011	talk00.dat	915	0x160F2	18618	1	話者未確定	SIN_ID		さかきばら	Champloo	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
+EXTRA	2662021	talk00.dat	916	0x16158	18624	1	話者未確定	SIN_ID		さかきばら	Champloo	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
+EXTRA	2668001	talk00.dat	932	0x16AF2	18750	1	話者未確定	SIN_ID		トロ	Toro	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
+EXTRA	2668011	talk00.dat	933	0x16B99	18758	1	話者未確定	SIN_ID		トロ	Toro	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
+EXTRA	2668021	talk00.dat	934	0x16C11	18765	1	話者未確定	SIN_ID		トロ	Toro	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
+EXTRA	2669001	talk00.dat	935	0x16C49	18770	1	話者未確定	SIN_ID		クロ	Kuro	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
+EXTRA	2669011	talk00.dat	936	0x16CDB	18777	1	話者未確定	SIN_ID		クロ	Kuro	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
+EXTRA	2669021	talk00.dat	937	0x16D49	18783	1	話者未確定	SIN_ID		クロ	Kuro	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
+EXTRA	2670001	talk00.dat	938	0x16D8D	18789	1	話者未確定	SIN_ID		トロ	Toro	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
+EXTRA	2670011	talk00.dat	939	0x16E0F	18796	1	話者未確定	SIN_ID		トロ	Toro	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
+EXTRA	2670021	talk00.dat	940	0x16E87	18803	1	話者未確定	SIN_ID		トロ	Toro	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
+EXTRA	2671001	talk00.dat	941	0x16EC3	18808	1	話者未確定	SIN_ID		トロ	Toro	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
+EXTRA	2671011	talk00.dat	942	0x16F66	18816	1	話者未確定	SIN_ID		トロ	Toro	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
+EXTRA	2671021	talk00.dat	943	0x16FC0	18822	1	話者未確定	SIN_ID		トロ	Toro	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
+EXTRA	2672001	talk00.dat	944	0x16FEA	18827	1	話者未確定	SIN_ID		クロ	Kuro	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
+EXTRA	2672011	talk00.dat	945	0x170A9	18836	1	話者未確定	SIN_ID		クロ	Kuro	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
+EXTRA	2672021	talk00.dat	946	0x17115	18842	1	話者未確定	SIN_ID		クロ	Kuro	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
+EXTRA	2673001	talk00.dat	947	0x17155	18847	1	話者未確定	SIN_ID		トロ	Toro	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
+EXTRA	2673011	talk00.dat	948	0x17202	18855	1	話者未確定	SIN_ID		トロ	Toro	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
+EXTRA	2673021	talk00.dat	949	0x1727A	18862	1	話者未確定	SIN_ID		トロ	Toro	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
+EXTRA	2674001	talk00.dat	950	0x172B6	18867	1	話者未確定	SIN_ID		クロ	Kuro	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
+EXTRA	2674011	talk00.dat	951	0x17359	18875	1	話者未確定	SIN_ID		クロ	Kuro	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
+EXTRA	2674021	talk00.dat	952	0x173B9	18881	1	話者未確定	SIN_ID		クロ	Kuro	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
+EXTRA	2678001	talk00.dat	956	0x17713	18922	1	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
+EXTRA	2678011	talk00.dat	957	0x177B7	18931	1	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
+EXTRA	2678021	talk00.dat	958	0x178AC	18940	1	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
+EXTRA	2685001	talk00.dat	968	0x183F6	19066	1	話者未確定	SIN_ID		アサギ	Asagi	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
+EXTRA	2685011	talk00.dat	969	0x1847F	19073	1	話者未確定	SIN_ID		アサギ	Asagi	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
+EXTRA	2685021	talk00.dat	970	0x1853E	19082	1	話者未確定	SIN_ID		アサギ	Asagi	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
+EXTRA	2686001	talk00.dat	977	0x1891B	19136	1	話者未確定	SIN_ID		ゼタ	Zetta	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
+EXTRA	2686021	talk00.dat	979	0x18A30	19151	1	話者未確定	SIN_ID		ゼタ	Zetta	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
+EXTRA	2687001	talk00.dat	980	0x18AA0	19158	1	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
+EXTRA	2687021	talk00.dat	982	0x18C6F	19178	1	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
+EXTRA	2688001	talk00.dat	983	0x18CC5	19184	1	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
+EXTRA	2688021	talk00.dat	985	0x18DBC	19198	1	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
+EXTRA	2691001	talk00.dat	992	0x19222	19255	1	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
+EXTRA	2691021	talk00.dat	994	0x193A1	19273	1	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
+EXTRA	2681001	talk00.dat	995	0x19434	19282	1	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
+EXTRA	2681011	talk00.dat	996	0x194E6	19291	1	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
+EXTRA	2681021	talk00.dat	997	0x19658	19304	1	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
+EXTRA	2900001	talk00.dat	1080	0x1D938	19861	1	話者未確定	SIN_ID		トロ／裁判長	Toro, juez	CANDIDATO	Variante felina de juicio 29; identidad inferida por habla
+EXTRA	2900002	talk00.dat	1081	0x1DADF	19877	1	話者未確定	SIN_ID		トロ／裁判長	Toro, juez	CANDIDATO	Variante felina de juicio 29; identidad inferida por habla
+EXTRA	2901001	talk00.dat	1082	0x1DC8D	19893	1	話者未確定	SIN_ID		トロ／裁判長	Toro, juez	CANDIDATO	Variante felina de juicio 29; identidad inferida por habla
+EXTRA	2901002	talk00.dat	1083	0x1DE94	19912	1	話者未確定	SIN_ID		トロ／裁判長	Toro, juez	CANDIDATO	Variante felina de juicio 29; identidad inferida por habla
+EXTRA	2902001	talk00.dat	1084	0x1E0A2	19931	1	話者未確定	SIN_ID		トロ／裁判長	Toro, juez	CANDIDATO	Variante felina de juicio 29; identidad inferida por habla
+EXTRA	2902002	talk00.dat	1085	0x1E2B1	19950	1	話者未確定	SIN_ID		トロ／裁判長	Toro, juez	CANDIDATO	Variante felina de juicio 29; identidad inferida por habla
+EXTRA	2903001	talk00.dat	1086	0x1E4C7	19969	1	話者未確定	SIN_ID		トロ／裁判長	Toro, juez	CANDIDATO	Variante felina de juicio 29; identidad inferida por habla
+EXTRA	2903002	talk00.dat	1087	0x1E711	19990	1	話者未確定	SIN_ID		トロ／裁判長	Toro, juez	CANDIDATO	Variante felina de juicio 29; identidad inferida por habla
+EXTRA	2910001	talk00.dat	1088	0x1E962	20011	1	話者未確定	SIN_ID		トロ／裁判長	Toro, juez	CANDIDATO	Variante felina de juicio 29; identidad inferida por habla
+EXTRA	2911001	talk00.dat	1089	0x1EBA2	20031	1	話者未確定	SIN_ID		トロ／裁判長	Toro, juez	CANDIDATO	Variante felina de juicio 29; identidad inferida por habla
+EXTRA	2912001	talk00.dat	1090	0x1EE42	20054	1	話者未確定	SIN_ID		トロ／裁判長	Toro, juez	CANDIDATO	Variante felina de juicio 29; identidad inferida por habla
+EXTRA	2913001	talk00.dat	1091	0x1F0F0	20077	1	話者未確定	SIN_ID		トロ／裁判長	Toro, juez	CANDIDATO	Variante felina de juicio 29; identidad inferida por habla
+EXTRA	2920001	talk00.dat	1092	0x1F3D9	20102	1	話者未確定	SIN_ID		トロ／裁判長	Toro, juez	CANDIDATO	Variante felina de juicio 29; identidad inferida por habla
+EXTRA	2921001	talk00.dat	1093	0x1F620	20123	1	話者未確定	SIN_ID		トロ／裁判長	Toro, juez	CANDIDATO	Variante felina de juicio 29; identidad inferida por habla
+EXTRA	2922001	talk00.dat	1094	0x1F8C7	20147	1	話者未確定	SIN_ID		トロ／裁判長	Toro, juez	CANDIDATO	Variante felina de juicio 29; identidad inferida por habla
+EXTRA	2923001	talk00.dat	1095	0x1FB7A	20171	1	話者未確定	SIN_ID		トロ／裁判長	Toro, juez	CANDIDATO	Variante felina de juicio 29; identidad inferida por habla
+EXTRA	2930001	talk00.dat	1096	0x1FE68	20197	1	話者未確定	SIN_ID		トロ／裁判長	Toro, juez	CANDIDATO	Variante felina de juicio 29; identidad inferida por habla
+EXTRA	2931001	talk00.dat	1097	0x20107	20220	1	話者未確定	SIN_ID		トロ／裁判長	Toro, juez	CANDIDATO	Variante felina de juicio 29; identidad inferida por habla
+EXTRA	2932001	talk00.dat	1098	0x20406	20246	1	話者未確定	SIN_ID		トロ／裁判長	Toro, juez	CANDIDATO	Variante felina de juicio 29; identidad inferida por habla
+EXTRA	2933001	talk00.dat	1099	0x20711	20272	1	話者未確定	SIN_ID		トロ／裁判長	Toro, juez	CANDIDATO	Variante felina de juicio 29; identidad inferida por habla
+EXTRA	2904001	talk00.dat	1128	0x21706	20390	1	話者未確定	SIN_ID		クロ／裁判長	Kuro, juez	CANDIDATO	Variante felina de juicio 29; identidad inferida por habla
+EXTRA	2904002	talk00.dat	1129	0x218AD	20406	1	話者未確定	SIN_ID		クロ／裁判長	Kuro, juez	CANDIDATO	Variante felina de juicio 29; identidad inferida por habla
+EXTRA	2905001	talk00.dat	1130	0x21A5B	20422	1	話者未確定	SIN_ID		クロ／裁判長	Kuro, juez	CANDIDATO	Variante felina de juicio 29; identidad inferida por habla
+EXTRA	2905002	talk00.dat	1131	0x21C62	20441	1	話者未確定	SIN_ID		クロ／裁判長	Kuro, juez	CANDIDATO	Variante felina de juicio 29; identidad inferida por habla
+EXTRA	2906001	talk00.dat	1132	0x21E70	20460	1	話者未確定	SIN_ID		クロ／裁判長	Kuro, juez	CANDIDATO	Variante felina de juicio 29; identidad inferida por habla
+EXTRA	2906002	talk00.dat	1133	0x2207F	20479	1	話者未確定	SIN_ID		クロ／裁判長	Kuro, juez	CANDIDATO	Variante felina de juicio 29; identidad inferida por habla
+EXTRA	2907001	talk00.dat	1134	0x22295	20498	1	話者未確定	SIN_ID		クロ／裁判長	Kuro, juez	CANDIDATO	Variante felina de juicio 29; identidad inferida por habla
+EXTRA	2907002	talk00.dat	1135	0x224DF	20519	1	話者未確定	SIN_ID		クロ／裁判長	Kuro, juez	CANDIDATO	Variante felina de juicio 29; identidad inferida por habla
+EXTRA	2914001	talk00.dat	1136	0x22730	20540	1	話者未確定	SIN_ID		クロ／裁判長	Kuro, juez	CANDIDATO	Variante felina de juicio 29; identidad inferida por habla
+EXTRA	2915001	talk00.dat	1137	0x22970	20560	1	話者未確定	SIN_ID		クロ／裁判長	Kuro, juez	CANDIDATO	Variante felina de juicio 29; identidad inferida por habla
+EXTRA	2916001	talk00.dat	1138	0x22C10	20583	1	話者未確定	SIN_ID		クロ／裁判長	Kuro, juez	CANDIDATO	Variante felina de juicio 29; identidad inferida por habla
+EXTRA	2917001	talk00.dat	1139	0x22EBE	20606	1	話者未確定	SIN_ID		クロ／裁判長	Kuro, juez	CANDIDATO	Variante felina de juicio 29; identidad inferida por habla
+EXTRA	2924001	talk00.dat	1140	0x231A7	20631	1	話者未確定	SIN_ID		クロ／裁判長	Kuro, juez	CANDIDATO	Variante felina de juicio 29; identidad inferida por habla
+EXTRA	2925001	talk00.dat	1141	0x233EE	20652	1	話者未確定	SIN_ID		クロ／裁判長	Kuro, juez	CANDIDATO	Variante felina de juicio 29; identidad inferida por habla
+EXTRA	2926001	talk00.dat	1142	0x23695	20676	1	話者未確定	SIN_ID		クロ／裁判長	Kuro, juez	CANDIDATO	Variante felina de juicio 29; identidad inferida por habla
+EXTRA	2927001	talk00.dat	1143	0x23948	20700	1	話者未確定	SIN_ID		クロ／裁判長	Kuro, juez	CANDIDATO	Variante felina de juicio 29; identidad inferida por habla
+EXTRA	2934001	talk00.dat	1144	0x23C36	20726	1	話者未確定	SIN_ID		クロ／裁判長	Kuro, juez	CANDIDATO	Variante felina de juicio 29; identidad inferida por habla
+EXTRA	2935001	talk00.dat	1145	0x23ED5	20749	1	話者未確定	SIN_ID		クロ／裁判長	Kuro, juez	CANDIDATO	Variante felina de juicio 29; identidad inferida por habla
+EXTRA	2936001	talk00.dat	1146	0x241D4	20775	1	話者未確定	SIN_ID		クロ／裁判長	Kuro, juez	CANDIDATO	Variante felina de juicio 29; identidad inferida por habla
+EXTRA	2937001	talk00.dat	1147	0x244DF	20801	1	話者未確定	SIN_ID		クロ／裁判長	Kuro, juez	CANDIDATO	Variante felina de juicio 29; identidad inferida por habla
+EXTRA	2701001	talk00.dat	1171	0x2543F	20919	1	話者未確定	SIN_ID		電話イベント（複合）	Narración de llamada y posibles voces telefónicas	MIXTO_PENDIENTE	Familia 27: el bloque puede reunir narración, interlocutor entre comillas y aviso de sistema; requiere desglose
+EXTRA	2702001	talk00.dat	1172	0x255B1	20933	1	話者未確定	SIN_ID		電話イベント（複合）	Narración de llamada y posibles voces telefónicas	MIXTO_PENDIENTE	Familia 27: el bloque puede reunir narración, interlocutor entre comillas y aviso de sistema; requiere desglose
+EXTRA	2702002	talk00.dat	1173	0x2574D	20948	1	話者未確定	SIN_ID		電話イベント（複合）	Narración de llamada y posibles voces telefónicas	MIXTO_PENDIENTE	Familia 27: el bloque puede reunir narración, interlocutor entre comillas y aviso de sistema; requiere desglose
+EXTRA	2702003	talk00.dat	1174	0x25916	20965	1	話者未確定	SIN_ID		電話イベント（複合）	Narración de llamada y posibles voces telefónicas	MIXTO_PENDIENTE	Familia 27: el bloque puede reunir narración, interlocutor entre comillas y aviso de sistema; requiere desglose
+EXTRA	2702004	talk00.dat	1175	0x25A9A	20979	1	話者未確定	SIN_ID		電話イベント（複合）	Narración de llamada y posibles voces telefónicas	MIXTO_PENDIENTE	Familia 27: el bloque puede reunir narración, interlocutor entre comillas y aviso de sistema; requiere desglose
+EXTRA	2703001	talk00.dat	1176	0x25BFA	20993	1	話者未確定	SIN_ID		電話イベント（複合）	Narración de llamada y posibles voces telefónicas	MIXTO_PENDIENTE	Familia 27: el bloque puede reunir narración, interlocutor entre comillas y aviso de sistema; requiere desglose
+EXTRA	2711001	talk00.dat	1177	0x25DD4	21010	1	話者未確定	SIN_ID		電話イベント（複合）	Narración de llamada y posibles voces telefónicas	MIXTO_PENDIENTE	Familia 27: el bloque puede reunir narración, interlocutor entre comillas y aviso de sistema; requiere desglose
+EXTRA	2721001	talk00.dat	1178	0x25EED	21022	1	話者未確定	SIN_ID		電話イベント（複合）	Narración de llamada y posibles voces telefónicas	MIXTO_PENDIENTE	Familia 27: el bloque puede reunir narración, interlocutor entre comillas y aviso de sistema; requiere desglose
+EXTRA	2722001	talk00.dat	1179	0x2602E	21034	1	話者未確定	SIN_ID		電話イベント（複合）	Narración de llamada y posibles voces telefónicas	MIXTO_PENDIENTE	Familia 27: el bloque puede reunir narración, interlocutor entre comillas y aviso de sistema; requiere desglose
+EXTRA	2731001	talk00.dat	1180	0x261A6	21048	1	話者未確定	SIN_ID		電話イベント（複合）	Narración de llamada y posibles voces telefónicas	MIXTO_PENDIENTE	Familia 27: el bloque puede reunir narración, interlocutor entre comillas y aviso de sistema; requiere desglose
+EXTRA	2732001	talk00.dat	1181	0x2633A	21063	1	話者未確定	SIN_ID		電話イベント（複合）	Narración de llamada y posibles voces telefónicas	MIXTO_PENDIENTE	Familia 27: el bloque puede reunir narración, interlocutor entre comillas y aviso de sistema; requiere desglose
+EXTRA	2733001	talk00.dat	1182	0x264EE	21079	1	話者未確定	SIN_ID		電話イベント（複合）	Narración de llamada y posibles voces telefónicas	MIXTO_PENDIENTE	Familia 27: el bloque puede reunir narración, interlocutor entre comillas y aviso de sistema; requiere desglose
+EXTRA	2734001	talk00.dat	1183	0x266BD	21095	1	話者未確定	SIN_ID		電話イベント（複合）	Narración de llamada y posibles voces telefónicas	MIXTO_PENDIENTE	Familia 27: el bloque puede reunir narración, interlocutor entre comillas y aviso de sistema; requiere desglose
+EXTRA	2735001	talk00.dat	1184	0x268E6	21114	1	話者未確定	SIN_ID		電話イベント（複合）	Narración de llamada y posibles voces telefónicas	MIXTO_PENDIENTE	Familia 27: el bloque puede reunir narración, interlocutor entre comillas y aviso de sistema; requiere desglose
+EXTRA	2736001	talk00.dat	1185	0x26A70	21129	1	話者未確定	SIN_ID		電話イベント（複合）	Narración de llamada y posibles voces telefónicas	MIXTO_PENDIENTE	Familia 27: el bloque puede reunir narración, interlocutor entre comillas y aviso de sistema; requiere desglose
+EXTRA	2791001	talk00.dat	1186	0x26C39	21146	1	話者未確定	SIN_ID		電話イベント（複合）	Narración de llamada y posibles voces telefónicas	MIXTO_PENDIENTE	Familia 27: el bloque puede reunir narración, interlocutor entre comillas y aviso de sistema; requiere desglose
+EXTRA	2792001	talk00.dat	1187	0x26D0A	21156	1	話者未確定	SIN_ID		電話イベント（複合）	Narración de llamada y posibles voces telefónicas	MIXTO_PENDIENTE	Familia 27: el bloque puede reunir narración, interlocutor entre comillas y aviso de sistema; requiere desglose
+EXTRA	2793001	talk00.dat	1188	0x26E18	21168	1	話者未確定	SIN_ID		電話イベント（複合）	Narración de llamada y posibles voces telefónicas	MIXTO_PENDIENTE	Familia 27: el bloque puede reunir narración, interlocutor entre comillas y aviso de sistema; requiere desglose
+EXTRA	2799001	talk00.dat	1189	0x26EF3	21178	1	話者未確定	SIN_ID		電話イベント（複合）	Narración de llamada y posibles voces telefónicas	MIXTO_PENDIENTE	Familia 27: el bloque puede reunir narración, interlocutor entre comillas y aviso de sistema; requiere desglose
+EXTRA	3029000	talk00.dat	1321	0x2976F	21723	2	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
+EXTRA	4800001	talk00.dat	1462	0x2E047	22698	1	話者未確定	SIN_ID		結婚式（複合）	Narración de boda y votos de participantes	MIXTO_PENDIENTE	Familia 4800: narración y citas del novio/novia en la misma etiqueta
+EXTRA	4800002	talk00.dat	1463	0x2E154	22708	1	話者未確定	SIN_ID		結婚式（複合）	Narración de boda y votos de participantes	MIXTO_PENDIENTE	Familia 4800: narración y citas del novio/novia en la misma etiqueta
+EXTRA	4800003	talk00.dat	1464	0x2E269	22718	1	話者未確定	SIN_ID		結婚式（複合）	Narración de boda y votos de participantes	MIXTO_PENDIENTE	Familia 4800: narración y citas del novio/novia en la misma etiqueta
+EXTRA	4800004	talk00.dat	1465	0x2E376	22728	1	話者未確定	SIN_ID		結婚式（複合）	Narración de boda y votos de participantes	MIXTO_PENDIENTE	Familia 4800: narración y citas del novio/novia en la misma etiqueta
+EXTRA	4800005	talk00.dat	1466	0x2E485	22738	1	話者未確定	SIN_ID		結婚式（複合）	Narración de boda y votos de participantes	MIXTO_PENDIENTE	Familia 4800: narración y citas del novio/novia en la misma etiqueta
+EXTRA	4800006	talk00.dat	1467	0x2E594	22748	1	話者未確定	SIN_ID		結婚式（複合）	Narración de boda y votos de participantes	MIXTO_PENDIENTE	Familia 4800: narración y citas del novio/novia en la misma etiqueta
+EXTRA	4800007	talk00.dat	1468	0x2E69F	22758	1	話者未確定	SIN_ID		結婚式（複合）	Narración de boda y votos de participantes	MIXTO_PENDIENTE	Familia 4800: narración y citas del novio/novia en la misma etiqueta
+EXTRA	4800008	talk00.dat	1469	0x2E7AA	22768	1	話者未確定	SIN_ID		結婚式（複合）	Narración de boda y votos de participantes	MIXTO_PENDIENTE	Familia 4800: narración y citas del novio/novia en la misma etiqueta
+EXTRA	4800009	talk00.dat	1470	0x2E89F	22778	1	話者未確定	SIN_ID		結婚式（複合）	Narración de boda y votos de participantes	MIXTO_PENDIENTE	Familia 4800: narración y citas del novio/novia en la misma etiqueta
+EXTRA	4800010	talk00.dat	1471	0x2E996	22788	1	話者未確定	SIN_ID		結婚式（複合）	Narración de boda y votos de participantes	MIXTO_PENDIENTE	Familia 4800: narración y citas del novio/novia en la misma etiqueta
+EXTRA	1443	talk00.dat	1662	0x3BEBB	23384	1	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
+EXTRA	1447	talk00.dat	1671	0x3D562	23686	4	話者未確定（顔ID 7060）	ROSTRO	7060	プリニー（説明役）	Prinny explicativo	CANDIDATO	1447: narración sobre Aramis, no identidad del rostro
+EXTRA	1447	talk00.dat	1671	0x3D562	23691	5	話者未確定（顔ID 230）	ROSTRO	230	魔王プリエ	Priere	CANDIDATO	1423 y 1447; diálogo sobre Priere
+EXTRA	1447	talk00.dat	1671	0x3D562	23696	6	話者未確定（顔ID 220）	ROSTRO	220	マージョリー	Marjoly	CANDIDATO	1414 y 1447; diálogo sobre Marjoly, no autodenominación
+EXTRA	2002520	talk01_jp.dat	168	0xEDD4	25455	1	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
+EXTRA	2002113	talk01_jp.dat	319	0x1495D	26371	1	話者未確定（顔ID 6300）	ROSTRO	6300	パパ	Papá	CANDIDATO	2002113, diálogo de familia; 2002109; no mapa facial binario
+EXTRA	2002113	talk01_jp.dat	319	0x1495D	26378	3	話者未確定（顔ID 6300）	ROSTRO	6300	パパ	Papá	CANDIDATO	2002113, diálogo de familia; 2002109; no mapa facial binario
+EXTRA	2002113	talk01_jp.dat	320	0x14A43	26387	1	話者未確定（顔ID 6300）	ROSTRO	6300	パパ	Papá	CANDIDATO	2002113, diálogo de familia; 2002109; no mapa facial binario
+EXTRA	2002113	talk01_jp.dat	321	0x14AA9	26393	1	話者未確定（顔ID 6300）	ROSTRO	6300	パパ	Papá	CANDIDATO	2002113, diálogo de familia; 2002109; no mapa facial binario
+EXTRA	2002113	talk01_jp.dat	321	0x14AA9	26401	3	話者未確定（顔ID 6300）	ROSTRO	6300	パパ	Papá	CANDIDATO	2002113, diálogo de familia; 2002109; no mapa facial binario
+EXTRA	2002113	talk01_jp.dat	322	0x14B95	26409	1	話者未確定（顔ID 6300）	ROSTRO	6300	パパ	Papá	CANDIDATO	2002113, diálogo de familia; 2002109; no mapa facial binario
+EXTRA	2002881	talk01_jp.dat	865	0x22481	27312	1	話者未確定	SIN_ID		パパ	Papá	CANDIDATO	Menú de armas de Papá 2002850/2002880/2002890; comprobar voz
+EXTRA	2002882	talk01_jp.dat	866	0x227C5	27340	1	話者未確定	SIN_ID		パパ	Papá	CANDIDATO	Menú de armas de Papá 2002850/2002880/2002890; comprobar voz
+EXTRA	2002883	talk01_jp.dat	867	0x228F0	27351	1	話者未確定	SIN_ID		パパ	Papá	CANDIDATO	Menú de armas de Papá 2002850/2002880/2002890; comprobar voz
+EXTRA	2002884	talk01_jp.dat	868	0x22B6D	27372	1	話者未確定	SIN_ID		パパ	Papá	CANDIDATO	Menú de armas de Papá 2002850/2002880/2002890; comprobar voz
+EXTRA	2002885	talk01_jp.dat	869	0x22E61	27395	1	話者未確定	SIN_ID		パパ	Papá	CANDIDATO	Menú de armas de Papá 2002850/2002880/2002890; comprobar voz
+EXTRA	2002886	talk01_jp.dat	870	0x231A6	27421	1	話者未確定	SIN_ID		パパ	Papá	CANDIDATO	Menú de armas de Papá 2002850/2002880/2002890; comprobar voz
+EXTRA	2002887	talk01_jp.dat	871	0x2358D	27453	1	話者未確定	SIN_ID		パパ	Papá	CANDIDATO	Menú de armas de Papá 2002850/2002880/2002890; comprobar voz
+EXTRA	2002888	talk01_jp.dat	872	0x2381A	27475	1	話者未確定	SIN_ID		パパ	Papá	CANDIDATO	Menú de armas de Papá 2002850/2002880/2002890; comprobar voz
+EXTRA	2002889	talk01_jp.dat	873	0x23A1E	27492	1	話者未確定	SIN_ID		パパ	Papá	CANDIDATO	Menú de armas de Papá 2002850/2002880/2002890; comprobar voz
+EXTRA	2003013	talk17_jp.dat	22	0x42D8	28560	2	話者未確定（顔ID 2983）	ROSTRO	2983			PENDIENTE_ID	Rostro 2983 fuera de familia 200308x; no propagar identidad
+EXTRA	2003101	talk17_jp.dat	135	0x6C32	29141	1	話者未確定（顔ID 6430）	ROSTRO	6430	ネコサーベル	Nekosaber	CANDIDATO	200310x; lápida 2003109, habla felina
+EXTRA	2003103	talk17_jp.dat	137	0x6CD5	29152	1	話者未確定（顔ID 6430）	ROSTRO	6430	ネコサーベル	Nekosaber	CANDIDATO	200310x; lápida 2003109, habla felina
+EXTRA	2003104	talk17_jp.dat	138	0x6D14	29160	2	話者未確定（顔ID 6430）	ROSTRO	6430	ネコサーベル	Nekosaber	CANDIDATO	200310x; lápida 2003109, habla felina
+EXTRA	2003105	talk17_jp.dat	139	0x6DF0	29169	1	話者未確定（顔ID 6430）	ROSTRO	6430	ネコサーベル	Nekosaber	CANDIDATO	200310x; lápida 2003109, habla felina
+EXTRA	2003107	talk17_jp.dat	141	0x6F24	29186	1	話者未確定（顔ID 6430）	ROSTRO	6430	ネコサーベル	Nekosaber	CANDIDATO	200310x; lápida 2003109, habla felina
+EXTRA	2003108	talk17_jp.dat	142	0x6F77	29196	2	話者未確定（顔ID 6430）	ROSTRO	6430	ネコサーベル	Nekosaber	CANDIDATO	200310x; lápida 2003109, habla felina
+EXTRA	2003886	talk17_jp.dat	443	0x19A58	30892	2	話者未確定（顔ID 3050）	ROSTRO	3050	ディレクター	Directora	CANDIDATO	Rostro 3050; evento fuera de familia de dirección
+DLC14	2900001	talk00.dat	1036	0x1DC93	34218	1	トロ／裁判長（推定）			トロ／裁判長（推定）	トロ／裁判長（推定）	CANDIDATO_PREVIO	Etiqueta previa explícitamente inferida
+DLC14	2900002	talk00.dat	1037	0x1DE8A	34236	1	トロ／裁判長（推定）			トロ／裁判長（推定）	トロ／裁判長（推定）	CANDIDATO_PREVIO	Etiqueta previa explícitamente inferida
+DLC14	2901001	talk00.dat	1038	0x1E088	34254	1	トロ／裁判長（推定）			トロ／裁判長（推定）	トロ／裁判長（推定）	CANDIDATO_PREVIO	Etiqueta previa explícitamente inferida
+DLC14	2901002	talk00.dat	1039	0x1E2DB	34275	1	トロ／裁判長（推定）			トロ／裁判長（推定）	トロ／裁判長（推定）	CANDIDATO_PREVIO	Etiqueta previa explícitamente inferida
+DLC14	2902001	talk00.dat	1040	0x1E535	34296	1	トロ／裁判長（推定）			トロ／裁判長（推定）	トロ／裁判長（推定）	CANDIDATO_PREVIO	Etiqueta previa explícitamente inferida
+DLC14	2902002	talk00.dat	1041	0x1E7A0	34318	1	トロ／裁判長（推定）			トロ／裁判長（推定）	トロ／裁判長（推定）	CANDIDATO_PREVIO	Etiqueta previa explícitamente inferida
+DLC14	2903001	talk00.dat	1042	0x1EA12	34340	1	トロ／裁判長（推定）			トロ／裁判長（推定）	トロ／裁判長（推定）	CANDIDATO_PREVIO	Etiqueta previa explícitamente inferida
+DLC14	2903002	talk00.dat	1043	0x1ECB2	34364	1	トロ／裁判長（推定）			トロ／裁判長（推定）	トロ／裁判長（推定）	CANDIDATO_PREVIO	Etiqueta previa explícitamente inferida
+DLC14	2910001	talk00.dat	1044	0x1EF59	34388	1	トロ／裁判長（推定）			トロ／裁判長（推定）	トロ／裁判長（推定）	CANDIDATO_PREVIO	Etiqueta previa explícitamente inferida
+DLC14	2911001	talk00.dat	1045	0x1F1F7	34411	1	トロ／裁判長（推定）			トロ／裁判長（推定）	トロ／裁判長（推定）	CANDIDATO_PREVIO	Etiqueta previa explícitamente inferida
+DLC14	2912001	talk00.dat	1046	0x1F4FD	34438	1	トロ／裁判長（推定）			トロ／裁判長（推定）	トロ／裁判長（推定）	CANDIDATO_PREVIO	Etiqueta previa explícitamente inferida
+DLC14	2913001	talk00.dat	1047	0x1F7F7	34464	1	トロ／裁判長（推定）			トロ／裁判長（推定）	トロ／裁判長（推定）	CANDIDATO_PREVIO	Etiqueta previa explícitamente inferida
+DLC14	2920001	talk00.dat	1048	0x1FB4C	34493	1	トロ／裁判長（推定）			トロ／裁判長（推定）	トロ／裁判長（推定）	CANDIDATO_PREVIO	Etiqueta previa explícitamente inferida
+DLC14	2921001	talk00.dat	1049	0x1FE0A	34519	1	トロ／裁判長（推定）			トロ／裁判長（推定）	トロ／裁判長（推定）	CANDIDATO_PREVIO	Etiqueta previa explícitamente inferida
+DLC14	2922001	talk00.dat	1050	0x2012E	34548	1	トロ／裁判長（推定）			トロ／裁判長（推定）	トロ／裁判長（推定）	CANDIDATO_PREVIO	Etiqueta previa explícitamente inferida
+DLC14	2923001	talk00.dat	1051	0x20450	34577	1	トロ／裁判長（推定）			トロ／裁判長（推定）	トロ／裁判長（推定）	CANDIDATO_PREVIO	Etiqueta previa explícitamente inferida
+DLC14	2930001	talk00.dat	1052	0x207A4	34608	1	トロ／裁判長（推定）			トロ／裁判長（推定）	トロ／裁判長（推定）	CANDIDATO_PREVIO	Etiqueta previa explícitamente inferida
+DLC14	2931001	talk00.dat	1053	0x20A87	34634	1	トロ／裁判長（推定）			トロ／裁判長（推定）	トロ／裁判長（推定）	CANDIDATO_PREVIO	Etiqueta previa explícitamente inferida
+DLC14	2932001	talk00.dat	1054	0x20DC4	34663	1	トロ／裁判長（推定）			トロ／裁判長（推定）	トロ／裁判長（推定）	CANDIDATO_PREVIO	Etiqueta previa explícitamente inferida
+DLC14	2933001	talk00.dat	1055	0x21113	34693	1	トロ／裁判長（推定）			トロ／裁判長（推定）	トロ／裁判長（推定）	CANDIDATO_PREVIO	Etiqueta previa explícitamente inferida
+DLC14	2940001	talk00.dat	1056	0x214A3	34725	1	トロ／裁判長（推定）			トロ／裁判長（推定）	トロ／裁判長（推定）	CANDIDATO_PREVIO	Etiqueta previa explícitamente inferida
+DLC14	2941001	talk00.dat	1057	0x21790	34748	1	トロ／裁判長（推定）			トロ／裁判長（推定）	トロ／裁判長（推定）	CANDIDATO_PREVIO	Etiqueta previa explícitamente inferida
+DLC14	2942001	talk00.dat	1058	0x21ADE	34774	1	トロ／裁判長（推定）			トロ／裁判長（推定）	トロ／裁判長（推定）	CANDIDATO_PREVIO	Etiqueta previa explícitamente inferida
+DLC14	2943001	talk00.dat	1059	0x21E30	34800	1	トロ／裁判長（推定）			トロ／裁判長（推定）	トロ／裁判長（推定）	CANDIDATO_PREVIO	Etiqueta previa explícitamente inferida
+DLC14	2904001	talk00.dat	1084	0x222B6	34826	1	クロ／裁判長（推定）			クロ／裁判長（推定）	クロ／裁判長（推定）	CANDIDATO_PREVIO	Etiqueta previa explícitamente inferida
+DLC14	2904002	talk00.dat	1085	0x2247B	34843	1	クロ／裁判長（推定）			クロ／裁判長（推定）	クロ／裁判長（推定）	CANDIDATO_PREVIO	Etiqueta previa explícitamente inferida
+DLC14	2905001	talk00.dat	1086	0x22647	34860	1	クロ／裁判長（推定）			クロ／裁判長（推定）	クロ／裁判長（推定）	CANDIDATO_PREVIO	Etiqueta previa explícitamente inferida
+DLC14	2905002	talk00.dat	1087	0x22876	34881	1	クロ／裁判長（推定）			クロ／裁判長（推定）	クロ／裁判長（推定）	CANDIDATO_PREVIO	Etiqueta previa explícitamente inferida
+DLC14	2906001	talk00.dat	1088	0x22AAC	34902	1	クロ／裁判長（推定）			クロ／裁判長（推定）	クロ／裁判長（推定）	CANDIDATO_PREVIO	Etiqueta previa explícitamente inferida
+DLC14	2906002	talk00.dat	1089	0x22CD1	34922	1	クロ／裁判長（推定）			クロ／裁判長（推定）	クロ／裁判長（推定）	CANDIDATO_PREVIO	Etiqueta previa explícitamente inferida
+DLC14	2907001	talk00.dat	1090	0x22EFD	34942	1	クロ／裁判長（推定）			クロ／裁判長（推定）	クロ／裁判長（推定）	CANDIDATO_PREVIO	Etiqueta previa explícitamente inferida
+DLC14	2907002	talk00.dat	1091	0x2315D	34964	1	クロ／裁判長（推定）			クロ／裁判長（推定）	クロ／裁判長（推定）	CANDIDATO_PREVIO	Etiqueta previa explícitamente inferida
+DLC14	2914001	talk00.dat	1092	0x233C4	34986	1	クロ／裁判長（推定）			クロ／裁判長（推定）	クロ／裁判長（推定）	CANDIDATO_PREVIO	Etiqueta previa explícitamente inferida
+DLC14	2915001	talk00.dat	1093	0x23633	35008	1	クロ／裁判長（推定）			クロ／裁判長（推定）	クロ／裁判長（推定）	CANDIDATO_PREVIO	Etiqueta previa explícitamente inferida
+DLC14	2916001	talk00.dat	1094	0x23902	35034	1	クロ／裁判長（推定）			クロ／裁判長（推定）	クロ／裁判長（推定）	CANDIDATO_PREVIO	Etiqueta previa explícitamente inferida
+DLC14	2917001	talk00.dat	1095	0x23BDF	35060	1	クロ／裁判長（推定）			クロ／裁判長（推定）	クロ／裁判長（推定）	CANDIDATO_PREVIO	Etiqueta previa explícitamente inferida
+DLC14	2924001	talk00.dat	1096	0x23EC6	35086	1	クロ／裁判長（推定）			クロ／裁判長（推定）	クロ／裁判長（推定）	CANDIDATO_PREVIO	Etiqueta previa explícitamente inferida
+DLC14	2925001	talk00.dat	1097	0x24155	35111	1	クロ／裁判長（推定）			クロ／裁判長（推定）	クロ／裁判長（推定）	CANDIDATO_PREVIO	Etiqueta previa explícitamente inferida
+DLC14	2926001	talk00.dat	1098	0x24460	35140	1	クロ／裁判長（推定）			クロ／裁判長（推定）	クロ／裁判長（推定）	CANDIDATO_PREVIO	Etiqueta previa explícitamente inferida
+DLC14	2927001	talk00.dat	1099	0x24751	35168	1	クロ／裁判長（推定）			クロ／裁判長（推定）	クロ／裁判長（推定）	CANDIDATO_PREVIO	Etiqueta previa explícitamente inferida
+DLC14	2934001	talk00.dat	1100	0x24A58	35197	1	クロ／裁判長（推定）			クロ／裁判長（推定）	クロ／裁判長（推定）	CANDIDATO_PREVIO	Etiqueta previa explícitamente inferida
+DLC14	2935001	talk00.dat	1101	0x24D1B	35222	1	クロ／裁判長（推定）			クロ／裁判長（推定）	クロ／裁判長（推定）	CANDIDATO_PREVIO	Etiqueta previa explícitamente inferida
+DLC14	2936001	talk00.dat	1102	0x2503C	35250	1	クロ／裁判長（推定）			クロ／裁判長（推定）	クロ／裁判長（推定）	CANDIDATO_PREVIO	Etiqueta previa explícitamente inferida
+DLC14	2937001	talk00.dat	1103	0x25351	35278	1	クロ／裁判長（推定）			クロ／裁判長（推定）	クロ／裁判長（推定）	CANDIDATO_PREVIO	Etiqueta previa explícitamente inferida
+DLC14	2944001	talk00.dat	1104	0x2569E	35308	1	クロ／裁判長（推定）			クロ／裁判長（推定）	クロ／裁判長（推定）	CANDIDATO_PREVIO	Etiqueta previa explícitamente inferida
+DLC14	2945001	talk00.dat	1105	0x259A9	35332	1	クロ／裁判長（推定）			クロ／裁判長（推定）	クロ／裁判長（推定）	CANDIDATO_PREVIO	Etiqueta previa explícitamente inferida
+DLC14	2946001	talk00.dat	1106	0x25D13	35359	1	クロ／裁判長（推定）			クロ／裁判長（推定）	クロ／裁判長（推定）	CANDIDATO_PREVIO	Etiqueta previa explícitamente inferida
+DLC14	2947001	talk00.dat	1107	0x26087	35386	1	クロ／裁判長（推定）			クロ／裁判長（推定）	クロ／裁判長（推定）	CANDIDATO_PREVIO	Etiqueta previa explícitamente inferida
