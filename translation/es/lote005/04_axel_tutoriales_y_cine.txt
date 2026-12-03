@@ -1,0 +1,213 @@
+DISGAEA 2 PORTABLE — LOTE 005 — Parte 4
+Fuente: líneas 15677–16613 del guion japonés consolidado. Versión de lectura; revisión técnica pendiente.
+
+[Evento 1720 | talk17_jp.dat | registro 455 | 0x1C127 | 1 ocurrencias]
+Interlocutor no identificado (rostro 3033): ¡Holaaa! Se me han pegado las sábanas sin querer. Pero llegar media hora tarde es lo más normal para un demonio, ¿no? [￥] Ya lo decía una celebridad de otros tiempos. ¿Eh? ¿Qué les ha pasado a los demás?
+Interlocutor no identificado (rostro 3020): Verde, siempre llegas tarde, miau. El señor Axel ya ha derrotado a casi todos, miau.
+Interlocutor no identificado (rostro 3033): ¿Eeeh? ¿De verdad? Entonces quizá me vuelva a casa.
+Axel: Oigan, oigan, los del público. ¡Cuánto ruido hacen! ¡¡Uooooh!! ¡Un monstruo tan enorme a tan poca distancia! ¿Q-qué hago? ¡Me ataque por donde me ataque, no hay adónde moverme!
+Interlocutor no identificado (rostro 3020): Cálmese, señor Axel, miau. Este es uno de nosotros, los Akuranger, miau.
+Axel: Aquí lo mejor sería acercarme fingiendo ser su amigo y escabullirme discretamente, o adelantarme y asestarle uno de mis golpes demoledores, o quizá hacer aquello... (murmullos).
+Interlocutor no identificado (rostro 3020): ¿No me escucha, miau? ...Bueno, qué más da. [￥] Lo siento por Verde, pero Rosa ha decidido seguir al señor Axel, miau. ¡No se preocupe, señor Axel! Hay una forma de alejar a los monstruos peligrosos, miau.
+[Evento 1721 | talk17_jp.dat | registro 457 | 0x1C53A | 1 ocurrencias]
+Axel: ¡¿Qué?!
+Interlocutor no identificado:
+・¡¡Enséñame ese método!!
+・Tranquilo. ¡El gran Axel tiene un plan secreto!
+[Evento 1722 | talk17_jp.dat | registro 458 | 0x1C5C5 | 1 ocurrencias]
+Axel: ¡Contempla mi «Operación Ultra Súper Galaxia»! ¡Acabaré con cualquier malhechor de un solo golpe!
+Interlocutor no identificado (rostro 3020): No esperaba menos del señor Axel, miau. Solo por el nombre ya se nota a la legua que en realidad no ha pensado en nada, miau. [￥]
+[Evento 1723 | talk17_jp.dat | registro 460 | 0x1C6FE | 1 ocurrencias]
+Interlocutor no identificado (rostro 3020): ¿Quiere saberlo, miau? Al señor Axel se lo enseñaré gratis, miau. [￥]
+[Evento 1725 | talk17_jp.dat | registro 462 | 0x1C798 | 1 ocurrencias]
+Interlocutor no identificado (rostro 3020): 【Tutorial: recepción de lanzamiento】
+Los personajes de tipo monstruo no pueden usar «Levantar» ni «Lanzar», pero en su lugar pueden utilizar la «Recepción de lanzamiento», miau.
+Esta habilidad permite rebotar y enviar todavía más lejos a un personaje que haya sido lanzado hacia un monstruo aliado, miau.
+Puedes comprobar la distancia de lanzamiento en el atributo «TW», miau.
+La dirección del rebote es aquella hacia la que mira el monstruo, así que también debes prestar atención a su orientación cuando quieras que reciba un lanzamiento, miau.
+¡Probémoslo enseguida, miau!
+Yo me alejaré y quiero que el señor Axel levante a ese monstruo, miau.
+Axel: Ya lo he levantado.
+Interlocutor no identificado (rostro 3020): Entonces láncelo hacia mí, miau. No se contenga, miau. [￥]
+Axel: ¡Bien, allá va! ¡Oh! ¡En un abrir y cerrar de ojos se ha ido lejísimos! ¡Ahora puedo moverme tranquilo!
+Interlocutor no identificado (rostro 3020): ¡Qué alegría que le haya gustado al señor Axel, miau! [￥]
+La recepción no cuenta como una acción, así que puedes utilizarla tantas veces como quieras. Si colocas bien a los personajes de tipo monstruo, podrás alcanzar lugares más distantes que con un lanzamiento normal, miau.
+Axel: «Recepción de lanzamiento», ¿eh? Parece que se le pueden dar muchos usos interesantes. Bien, gracias a que he alejado al monstruo, he podido prepararme tranquilamente para combatir. Voy a derrotarlo de una vez. ¡! ¡O-oye! ¿No es un poco fuerte ese monstruo?
+Interlocutor no identificado (rostro 3020): Es verdad, miau. Pero si el señor Axel ya está preparado para combatir...
+Axel: ...¡Uy! Acabo de recordar que tengo un asunto importante que atender. ¡Me voy antes que ustedes!
+Interlocutor no identificado (rostro 3020): Intentar huir de repente... No esperaba menos del señor Axel, miau. [￥] ¡Si tiene problemas con un enemigo fuerte, vuelve a ser mi turno, miau!
+Axel: Uuh... Ese golpe ha dolido. ...Y bien, ¿qué pasa? ¿Tenéis alguna otra habilidad especial?
+Interlocutor no identificado (rostro 3020): Naturalmente, miau. El arma secreta de los personajes de tipo monstruo... ¡El Magichange, miau!
+Axel: ...¿Magi... qué?
+Interlocutor no identificado (rostro 3020): 【Tutorial: Magichange】
+Al usar esta habilidad, un personaje de tipo monstruo se transforma en un arma y se fusiona con uno humanoide para combatir juntos, miau.
+¡Probémoslo enseguida, el señor Axel y yo, miau! [￥]
+Selecciona «Magichange» en mi menú de órdenes y elige al compañero con el que me fusionaré, miau.
+¡Así es como me transformo, miau!
+Yo me convierto en un arma de «Puño», miau. ¡La misma especialidad del señor Axel, miau! [￥]
+El arma en la que se transforma cada tipo de monstruo es fija, y muchas tienen un aspecto divertido. Prueba muchas hasta encontrar tu favorita, miau.
+Las características del arma dependen de los atributos del monstruo, así que cuanto más lo entrenes, más poderosa será el arma, miau. [￥]
+¡Probemos ahora una técnica increíble que solo puede utilizarse durante el Magichange, miau! Esta vez haré una excepción, miau.
+Axel: ¡Qué potencia! ¡Un monstruo tan fuerte ya está al borde de la muerte! ¡No esperaba menos de mí!
+Interlocutor no identificado (rostro 3020): ¡Me alegra muchísimo que le guste al señor Axel, miau! [￥]
+El «Magichange» tiene tres ventajas:
+・Absorbes las características propias del personaje de tipo monstruo.
+・Puedes usar técnicas especiales exclusivas del Magichange.
+・Ambos personajes obtienen experiencia.
+Las técnicas de Magichange se aprenden conforme subes de nivel, así que tienes motivos para ilusionarte, miau.
+Las desventajas son que el Magichange solo dura dos turnos y que dos personajes pasan a ocupar el lugar de uno, miau.
+Si un personaje queda incapacitado durante el Magichange, ambos quedan fuera de combate. ¡Ten mucho cuidado, miau!
+Axel: Si tiene tantas limitaciones, parece que conviene utilizarlo en el momento decisivo, en situaciones como esta.
+Interlocutor no identificado (rostro 3033): Jo, ¿qué haces así de repente? ¡Me ha dolido un poco!
+Axel: ¿Oh? ¿Todavía te quedan fuerzas para hablar estando medio muerto? Vaya tipo tan resistente. ...Je, je, je. ¡La transformación y la fusión son el sueño de todo héroe! ¡Te daré el golpe de gracia con mucho estilo!
+Interlocutor no identificado (rostro 3020): Atacar sin piedad hasta a un enemigo debilitado... ¡No esperaba menos del señor Axel, miau! [￥]
+[Evento 1726 | talk17_jp.dat | registro 464 | 0x1D57D | 1 ocurrencias]
+Interlocutor no identificado:
+¿Quieres ver el tutorial?
+Sí
+No
+[Evento 1705 | talk17_jp.dat | registro 465 | 0x1D5F7 | 1 ocurrencias]
+Interlocutor no identificado (rostro 2040): Oye, ¿todavía no llega Rojo?
+Interlocutor no identificado (rostro 2051): ¿Será que Negro ya ha entrado?
+Axel: Hola, hola, hola. ¿Sois las chicas que me esperaban a la entrada? Vaya, ya me han atrapado nada más llegar.
+Interlocutor no identificado (rostro 3020): Dar por hecho que son admiradoras suyas... No esperaba menos del señor Axel, miau. [￥]
+Axel: Pero no puedo despreciar los sentimientos de mis admiradoras... Esperad, no os trataré mal. ¡Personal! ¡¡Personal!!
+Interlocutor no identificado (rostro 3022): ¡Ah, tú...!
+Axel: Hola, tú. Lleva a estas chicas a mi camerino.
+Interlocutor no identificado (rostro 3022): ¡Hay que tener descaro para aparecer tan campante, «Héroe número 2»! ¡Por tu culpa, los Akuranger están aterrados y no podemos ensayar! ¡Y encima has seducido a Aku Rosa, la ídolo de todos!
+Axel: Oye, oye, parece que hay algún malentendido. ¡El gran Axel está dispuesto a interpretar el papel de Akuranger en cualquier momento!
+Interlocutor no identificado (rostro 3022): ¡Todos, echad a este tipo de aquí!
+[Evento 1706 | talk17_jp.dat | registro 467 | 0x1D9FF | 1 ocurrencias]
+Axel: ¡Maldición! ¡Cómo he podido hacer algo así...! Sin querer he mostrado demasiada fuerza y he acabado con todos los miembros del equipo...
+Interlocutor no identificado (rostro 3022): ¡Basta, estás despedido! ¡¡Despedido!! ¡Hay sustitutos para tipos como tú por todas partes!
+Axel: ¡Imposible! ¿Despedido...? Un sustituto para mí, ¿eh...? Por muchas veces que lo oiga, esas palabras se me clavan en el corazón...
+Interlocutor no identificado (rostro 3020): No le dé importancia, miau. [￥] No hay en todo el mundo demoníaco otro artista con un estilo como el del señor Axel, miau. [￥]
+[Evento 1707 | talk17_jp.dat | registro 469 | 0x1DC41 | 1 ocurrencias]
+Axel: ¡Eso es, no puede ser que hayan despedido al gran Axel! ¡Voy a comprobarlo una vez más! ¡Aquello no fue culpa mía! ¡Seguro que fue un malentendido del personal!
+Interlocutor no identificado (rostro 3020): Sí, sí. Echarles la culpa a los demás es propio del señor Axel, el héroe oscuro, miau. [￥]
+Interlocutor no identificado (rostro 3021): ¡¡Uaaaaah!! ¡Socorro!
+Axel: ...¡Eso es, lo he comprendido! ¡El despido era parte del espectáculo! ¡Todo esto era un ingenioso programa de cámara oculta concebido para poner a prueba al popularísimo Axel!
+Interlocutor no identificado (rostro 3020): Esa imaginación de otra dimensión que le permite creerse que esto es una cámara oculta... No esperaba menos del señor Axel, miau. [￥]
+Axel: Vaya, si era eso, podrían habérmelo dicho antes. Qué maliciosos son los de la cadena. La cámara está detrás de aquel objeto, ¿verdad? Bien, fingiré que me han engañado... ¡Alto, alto ahí! ¡Quien salvará a estos tipos y se embolsará una generosa recompensa será el gran Axel!
+[Evento 1708 | talk17_jp.dat | registro 471 | 0x1DFEA | 1 ocurrencias]
+Interlocutor no identificado (rostro 3022): He cambiado de opinión sobre ti, «Héroe número 2». ¡Tú sí que eres un verdadero héroe! ¡No, un héroe oscuro!
+Axel: Je, je, je... ¡Aunque un poco tarde, parece que por fin has reconocido mi talento! Y bien, ¿qué color me toca? ¿Rojo? ¿Negro? ¿O un nuevo color, dorado?
+Interlocutor no identificado (rostro 3022): Ah, olvidé decirte una cosa: el espectáculo de héroes se ha cancelado.
+Axel: ¡¡¡¿Q-QUÉÉÉ?!!!
+Interlocutor no identificado (rostro 3022): Los monstruos de antes han destrozado el lugar.
+Axel: Ya veo, entonces no hay remedio... ¡Pero a partir de ahora quizá aumenten los trabajos de héroe! ¡Después de lo mucho que me he lucido!
+Interlocutor no identificado (rostro 3020): No esperaba menos del señor Axel, miau. [￥] Qué maravilloso es que pueda ser optimista sin motivo alguno, miau. [￥]
+[Evento 1709 | talk17_jp.dat | registro 473 | 0x1E340 | 1 ocurrencias]
+Señor Conejo: Esta mañana, a primera hora, un monstruo peligroso en busca y captura irrumpió repentinamente durante el ensayo de un espectáculo de héroes y fue repelido tras un encarnizado combate. Lo sorprendente es que quien lo derrotó no fue un héroe, sino un demonio que interpretaba a un héroe enemigo de poca monta. Y, según parece, fue en otro tiempo una celebridad muy popular. Veamos ahora su entrevista.
+Interlocutor no identificado (rostro 3021): Mientras los demás actores huían despavoridos, yo me lucía agarrando y lanzando enemigos uno tras otro... Cuánto me habría gustado llevar mi figura heroica hasta los hogares de nuestros espectadores. Es una auténtica pena que no hubiera cámaras de televisión...
+Señor Conejo: Hasta aquí las fanfarronadas propias de un antiguo miembro de Los Pillos.
+Axel: ...¿Qué conspiración es esta? ¿Por qué el Héroe número 1 se ha convertido en el héroe? ¡Ah! ¿Se habrá promocionado él mismo...? No... No creo que ese tipo tenga tanta influencia. ¡Eso es! ¡Tiene que ser una conspiración de los de la cadena para tenderme una trampa! ¡Malditos sean los de la televisión! ¡Hay cosas que se pueden inventar y cosas que no!
+Hermano de Axel: ¿Qué te pasa, hermano?
+Axel: Ah, no, Aktareon. No es nada. Estaba ensayando una interpretación muy convincente.
+Directora: Axel, ¿tienes un momento?
+Axel: Vaya, esa voz es de la directora. Tu hermano va a hablar de trabajo. ¿Podrías dejarnos un momento?
+Hermano de Axel: Entendido, hermano. Me voy a jugar fuera.
+Directora: Alégrate, Axel. ¡Te ha salido un trabajo en el cine!
+Axel: ¿En el cine?
+Directora: Anda, ¿conoces esa superproducción de acción de la que se lleva hablando unos cien años, «Guerras del mundo demoníaco»?
+Axel: ¡¡UOOOOOH, POR FIIIIIN!! ¡Hablar de «Guerras del mundo demoníaco» es hablar del director Kurosawa demoníaco! ¡Así que el gran Kurosawa demoníaco, de fama mundial, me ha considerado digno! ¡No esperaba menos de mí!
+Directora: Pero parece que no es un papel de héroe oscuro. ¿Te parece bien?
+Axel: ¡Sí, sí! ¡Con esto, Aktareon podrá presumir de mí ante sus amigos con la cabeza bien alta! ¡Voy a practicar enseguida la dicción! ¡Para llamar la atención, el gran Axel no escatima esfuerzos! A, e, i, u, e, o, a, o...
+Directora: ...Ay. ¿Debería comprar ya los billetes para Veldime? ¿Qué hago...?
+Campaña de Axel — Episodio 2
+[Evento 1801 | talk18_jp.dat | registro 447 | 0x1A455 | 1 ocurrencias]
+Hermano de Axel: Oye, hermano. Nunca sales en la tele. ¿Se habrá estropeado nuestra televisión?
+Axel: No, la tele no tiene nada de malo. Verás, tu hermano va a salir en una película. ¡La televisión no tiene ni punto de comparación!
+Hermano de Axel: ¿Eh? ¿No vas a salir en la tele...?
+Axel: ¿Hm? ¿Qué te pasa, Aktareon?
+Hermano de Axel: ...Mis amigos no paran de molestarme. Dicen que, si Axel es tan increíble, se lo demuestre viéndolo en la tele.
+Axel: Ja, ja, ja. ¡En mi próximo trabajo soy el protagonista de una película! Las apariciones en televisión vendrán después... Supongo que pronto celebraremos una rueda de prensa.
+Hermano de Axel: ¡¿De verdad?! ¡Entonces puedo presumir de ti ante mis amigos!
+Axel: ¡Sí, presume cuanto quieras! ...Vaya, es hora de trabajar. ¡Me voy!
+Hermano de Axel: ¡Yo estaré animándote!
+[Evento 1802 | talk18_jp.dat | registro 449 | 0x1A7E5 | 1 ocurrencias]
+Axel: Hola, hola, hola. Buen trabajo. ¡Hagamos entre todos una buena película!
+Interlocutor no identificado (rostro 3020): ¡Señor Axel, por aquí, por aquí, miau! Le han preparado una silla, miau.
+Axel: Oh, justo me apetecía sentarme. Naturalmente, esta silla con reposabrazos es la mía, ¿no?
+Prinny: Ese es el asiento del protagonista, colega. No es un sitio donde pueda sentarse usted.
+Axel: ¿Qué dices, ayudante de dirección? ¡Si el protagonista soy yo!
+Interlocutor no identificado (rostro 2092): ¿A qué viene tanto alboroto?
+Prinny: Ah, director Kurosawa demoníaco. Este tipo insiste en que es el protagonista y quiere sentarse ahí, colega.
+Interlocutor no identificado (rostro 2092): Ah, eres tú. Tú eres el especialista de acción. Te lo digo yo, el director, así que no hay error posible.
+Axel: ¡¿E-el gran Axel es un especialista de acción?! ¡Imposible! ¡No puede ser! Aquí mismo pone «protagonista»...
+Interlocutor no identificado (rostro 2092): También debe de figurar en ese contrato. Al lado de «protagonista», en letra muuuy pequeñita, pone «(doble de acción)», ¿ves? [￥]
+Axel: E-es verdad... ¡No esperaba menos del mundialmente famoso Kurosawa demoníaco! ¡Qué artimañas tan rastreras y mezquinas!
+Prinny: ¿Está listo para la escena de acción, colega?
+Axel: ¡E-espera! Todavía no estoy preparado ni física ni mentalmente...
+Prinny: No podemos esperar, colega. Escena 1: «Atacado por monstruos, contraataca». Cinco, cuatro, tres... ...¡Acción, colega!
+[Evento 1803 | talk18_jp.dat | registro 451 | 0x1AD2D | 1 ocurrencias]
+Axel: Uf... De alguna manera he salido de esta...
+Interlocutor no identificado (rostro 2092): Vaya, muchacho. Has representado muy bien eso de temblar de miedo.
+Axel: Je, je, je... ¡Que el mundialmente famoso Kurosawa demoníaco elogie mi interpretación! ¡El gran Axel sí que tiene talento!
+Interlocutor no identificado (rostro 3020): ¡El señor Axel está lleno de entusiasmo, miau! [￥]
+Axel: Naturalmente. Es una superproducción que también esperan con ilusión los pequeños. Cuando Aktareon la vea, seguro que comprenderá lo insignificante que es salir en televisión.
+Interlocutor no identificado (rostro 3020): ¿Aktareon es su hermano pequeño, miau? Qué raro en un demonio que el señor Axel se preocupe tanto por su familia, miau.
+Axel: ¡N-no es nada de eso! Yo solo... B-bueno, más importante, ¡voy a lucirme todo lo que pueda para que me elijan como protagonista!
+Prinny: La próxima escena, la número 2, se rodará dentro de cuatro horas en el acantilado que hay más adelante, colega.
+Interlocutor no identificado (rostro 2092): Acorralado, confiesa el crimen y después se zambulle con la heroína desde lo alto del acantilado, sin cuerda de seguridad. ¡Plaf! ¡Así voy a dirigir la escena!
+[Evento 1804 | talk18_jp.dat | registro 453 | 0x1B151 | 1 ocurrencias]
+Axel: Aquí es donde se va a rodar la próxima escena, ¿verdad?
+Interlocutor no identificado (rostro 3020): Parece que no hay nadie, miau. ¿Habremos llegado demasiado pronto? ¡Miaaau! ¡Un monstruo de aspecto aterrador! ¿Qué hacemos? ¡Está mirándonos con ferocidad, miau!
+Axel: ...¡Grr! ¡Parece que la escena 2 ha empezado sin que me diera cuenta! Según recuerdo, la escena 2 era «El protagonista derrota espectacularmente a los monstruos feroces», ¿verdad? ¡No podemos perder tiempo! ¿Dónde está la cámara? ¡Voy a mostrarles una interpretación de lo más convincente!
+Interlocutor no identificado (rostro 3020): El señor Axel, que adapta por su cuenta el guion del mundialmente famoso director Kurosawa demoníaco, también es maravilloso, miau. [￥]
+[Evento 1805 | talk18_jp.dat | registro 455 | 0x1B419 | 1 ocurrencias]
+Interlocutor no identificado (rostro 2092): ¡P-pero qué has hecho! ¡Ella es la heroína de esta película! ¿Pretendes desfigurar a una gran actriz?
+Interlocutor no identificado (rostro 3020): Ay, ay. Sin querer hemos acabado con la gran actriz y su séquito, miau.
+Axel: Je. Tranquilo, que he golpeado con el lado romo de la espada.
+Interlocutor no identificado (rostro 2092): ¡¿Qué lado romo ni qué nada?! ¡No necesito un doble que le dé una paliza a la heroína! ¡Mañana no hace falta que vengas!
+Interlocutor no identificado (rostro 3023): ¡Esperad, director Kurosawa demoníaco!
+Interlocutor no identificado (rostro 2092): ¿P-por qué me detienes?
+Interlocutor no identificado (rostro 3023): Este caballero es tan fuerte... ¿Qué os parecería contratarlo como mi guardaespaldas?
+Interlocutor no identificado (rostro 2092): ...¿Cómo?
+Interlocutor no identificado (rostro 3023): Esta zona es peligrosa y hemos de ser precavidos... P-pero no vayáis a pensar que soy admiradora de este caballero ni nada semejante. ¡Y, por supuesto, desconozco por completo que desapareciera de la televisión después de aquel programa de hace cuatro años, «42 horas de televisión: el amor no salva al mundo demoníaco»!
+Interlocutor no identificado (rostro 3020): ¡Cuántos detalles sabe, miau! [￥] ¿No será que quiere actuar junto al señor Axel, miau?
+Interlocutor no identificado (rostro 3023): ¡D-de ningún modo! ¡Jamás se me ha pasado por la cabeza el deseo de aparecer como figurante en un programa del señor Axel!
+Axel: ¡Vaya, si se trata de figurantes, son más que bienvenidos! Eso sí... ¡No pago ni un HL de honorarios! ¡Que quede claro!
+Interlocutor no identificado (rostro 3023): ¿H-honorarios...? ¿Acaso no soy una gran actriz de reconocido prestigio? ¡Yo misma rechazo semejante miseria!
+Interlocutor no identificado [texto de sistema inferido]: ¡La gran actriz se ha unido a Axel como figurante, con las mejillas sonrojadas!
+Interlocutor no identificado (rostro 2092): Quién lo habría imaginado. Que una gran actriz se enamore de un especialista de acción...
+Axel: Je. No diría precisamente que tengo una flor en cada mano... Pero no me desagrada estar bien acompañado. ¡Vamos, las dos, hagan cuanto puedan para que el gran Axel brille con todo su esplendor!
+Interlocutor no identificado (rostro 3020): Con esa personalidad egocéntrica ya brilla bastante, miau. [￥]
+Interlocutor no identificado (rostro 3023): Yo también os mostraré mi profesionalidad como gran actriz.
+[Evento 1806 | talk18_jp.dat | registro 457 | 0x1BBC9 | 1 ocurrencias]
+Axel: Bieeen. ¿Qué escena viene ahora? ¡Vamos con todo!
+Interlocutor no identificado (rostro 3023): La próxima escena consiste en que el protagonista repite sus monólogos. No es una escena en la que intervenga el doble de acción.
+Interlocutor no identificado (rostro 3020): Ahora que lo dices, todavía no hemos visto al protagonista, miau.
+Interlocutor no identificado (rostro 3023): Se rumorea que el protagonista es humano... Pero todavía no lo ha conocido nadie.
+Axel: Un protagonista misterioso cuyo rostro nadie conoce... ¡¿Y si su verdadera identidad fuera el gran Axel?!
+Interlocutor no identificado: ¡¡Jo, jo, jo, jo, jo!!
+Axel: ¡¿Quién anda ahí?!
+Interlocutor no identificado (rostro 840): ¡Soy Asagi! ¡Una humana que parece haber nacido para ser protagonista! ¡Llamadme «señora protagonista»!
+Axel: ¿Señora protagonista?
+Interlocutor no identificado (rostro 840): ¡Vamos, vosotros! ¡Que los enclenques se arrodillen en el suelo! ¡Serviréis de peldaños a la señora protagonista!
+Interlocutor no identificado (rostro 3023): J-jamás he visto a una humana tan insolente.
+Interlocutor no identificado (rostro 3020): Oiga, oiga, director. ¿De verdad es esa persona la protagonista de «Guerras del mundo demoníaco», miau?
+Interlocutor no identificado (rostro 2092): No, yo también acabo de conocerla. El productor me la impuso por la fuerza. Quizá hayan ejercido presiones desde algún sitio.
+Axel: Eso significa que ninguno de los presentes sabe si aquella es la verdadera protagonista, ¿no...?
+Interlocutor no identificado (rostro 840): ¡Abran paso a la señora protagonista! ¡Jo, jo, jo, jo, jo! ¡Qué bien se siente una siendo protagonista! ♪
+Axel: ...¡Bien, decidido! Director, ¡esa es una impostora! ¡Sí, sin duda alguna! ¡El gran Axel lo garantiza!
+Interlocutor no identificado (rostro 3023): ¿Q-qué queréis decir?
+Axel: ¡Que al derrotar a esta falsa protagonista voy a exhibir al máximo mi propio encanto! ¿Nadie tiene objeciones? ¡Vamos!
+[Evento 1807 | talk18_jp.dat | registro 459 | 0x1C248 | 1 ocurrencias]
+Interlocutor no identificado (rostro 2092): Vaya, gracias por librarnos de esa humana tan extraña que se hacía llamar protagonista.
+Axel: Está muy bien darme las gracias, pero no olvides la recompensa.
+Interlocutor no identificado (rostro 2092): Mmm, le diré al productor que te tenga en consideración.
+Axel: ¡¡Bieeeen!!
+Interlocutor no identificado (rostro 2092): Pero, como no viene el protagonista, el rodaje queda suspendido temporalmente. Iré a hablar con los patrocinadores.
+Axel: Je, je, je... Con lo mucho que me he lucido, seguro que no es un sueño que me elijan para un gran papel. ¡Eso es, seguro que también me lloverán ofertas de otras películas! ¡Aktareon se alegrará muchísimo!
+Interlocutor no identificado (rostro 3023): Ah... ¿De dónde brotará esa imaginación inagotable del señor Axel...? [sonrojo] [￥]
+Interlocutor no identificado (rostro 3020): Más que imaginación, lo del señor Axel es una espléndida capacidad de delirar, miau. [￥]
+[Evento 1808 | talk18_jp.dat | registro 461 | 0x1C596 | 1 ocurrencias]
+Señor Conejo: ¿Conocen la película «Guerras del mundo demoníaco», cuya finalización espera con tanta impaciencia todo el mundo demoníaco? Parece que una vez más el proyecto ha fracasado. Los responsables se excusan alegando que «la protagonista fue atacada y resultó herida», pero probablemente también esta vez los productores hayan desaparecido con el dinero. Asimismo, parece que han tomado la benévola decisión de expulsar para siempre de la industria cinematográfica al demonio que atacó a la protagonista. Aunque, la verdad, ¿a quién le importa? En cualquier caso, tenemos una entrevista con la autoproclamada protagonista. Véansela sin tragarse todo lo que diga.
+Interlocutor no identificado (rostro 840): ¡Que caiga el castigo divino sobre quien arruinó mi tan ansiado debut como protagonista! ¡No renunciaré a ser la protagonis...!
+Axel: Maldición... Si el cine tampoco funciona, ¿no me queda más remedio que regresar a la televisión, aunque tenga que conformarme con un rodaje de poca monta? Pero... Veldime está muy lejos. No puedo ir y regresar enseguida. No puedo ausentarme de casa durante tanto tiempo...
+Directora: Axel, ¿puedo pasar? Vaya, ¿dónde está tu hermanito?
+Axel: Ah, últimamente vuelve tarde. Parece que siempre regresa cubierto de barro. No me importa que sea travieso, con tal de que crezca fuerte. Así que ya va siendo hora de que me traigas un papel de protagonista en condiciones. Necesito dinero para que se convierta en un demonio admirable.
+Directora: Perdóname. Esta vez sí que vas a ser el protagonista, sin duda alguna. Se trata de un espectáculo con cena en un hotel.
+Axel: Ya veo. Una estrategia para acortar la distancia con los admiradores. Muy diferente del cine. Y además estaré más cerca de ellos que en televisión... ¡Bien, vamos a interpretar a un héroe oscuro cercano a su público! ¡Acepto ese trabajo!
+Directora: ...Todavía tenemos tiempo para responder a la oferta del programa de viajes. Considera también esa posibilidad.
