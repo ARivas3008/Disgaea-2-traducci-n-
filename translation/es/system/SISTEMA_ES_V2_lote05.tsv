@@ -1,0 +1,352 @@
+recurso	registro	campo	offset	japones	espanol_editorial	estado
+base/zukan.dat	0	0	0xC	戦士♂	Guerrero	PROVISIONAL_SISTEMA
+base/zukan.dat	0	1	0x21	戦う事を職業にし、戦神『グランデル』と	Se llama «guerrero» a quien hace del combate su oficio	PROVISIONAL_SISTEMA
+base/zukan.dat	0	2	0x4E	契約を結んだ者を『戦士』と呼ぶ。　魔界	y pacta con el dios de la guerra, Grandel. En el mundo demoníaco,	PROVISIONAL_SISTEMA
+base/zukan.dat	0	3	0x7B	では争いなど日常茶飯事のため、傭兵とし	donde las disputas son cosa de todos los días,	PROVISIONAL_SISTEMA
+base/zukan.dat	0	4	0xA8	て常に戦いの中に身を寄せている。	los mercenarios viven siempre entre batallas.	PROVISIONAL_SISTEMA
+base/zukan.dat	0	5	0xD5	軽装だが『気』による肉体硬化能力により、	Aunque llevan armadura ligera, endurecen su cuerpo con el ki	PROVISIONAL_SISTEMA
+base/zukan.dat	0	6	0x102	刀剣の斬撃にも対応できる。　また、剣や	y pueden resistir los tajos de las espadas. Además,	PROVISIONAL_SISTEMA
+base/zukan.dat	0	7	0x12F	斧の扱いも得意であるため、攻守共に優れ	manejan bien espadas y hachas, por lo que destacan	PROVISIONAL_SISTEMA
+base/zukan.dat	0	8	0x15C	た戦闘の要ともいえよう。	tanto en ataque como en defensa y son pilares del combate.	PROVISIONAL_SISTEMA
+base/zukan.dat	1	0	0x190	戦士♀	Guerrera	PROVISIONAL_SISTEMA
+base/zukan.dat	1	1	0x1A5	魔族の少女が戦士としての素質を持つ事は	Son pocas las jóvenes demonio con aptitudes de guerrera.	PROVISIONAL_SISTEMA
+base/zukan.dat	1	2	0x1D2	少なく、幼少の頃に素質を見出された者は、	Cuando se les descubre el talento en la infancia,	PROVISIONAL_SISTEMA
+base/zukan.dat	1	3	0x1FF	一流の女戦士に弟子として引き取られる。	una guerrera de élite las acoge como discípulas.	PROVISIONAL_SISTEMA
+base/zukan.dat	1	4	0x22C	弟子は『リーベ』と呼ばれ、師弟二人きり	Las discípulas se llaman «Liebe» y viven a solas	PROVISIONAL_SISTEMA
+base/zukan.dat	1	5	0x259	の生活を送りながら、戦闘技術と生きる知	con su maestra, que les inculca rigurosamente	PROVISIONAL_SISTEMA
+base/zukan.dat	1	6	0x286	恵を徹底的に叩き込まれる。	las técnicas de combate y la sabiduría para sobrevivir.	PROVISIONAL_SISTEMA
+base/zukan.dat	1	7	0x2B3	厳しい修行の為、勝気で男勝りな性格の者	Por la dureza del entrenamiento, muchas son decididas	PROVISIONAL_SISTEMA
+base/zukan.dat	1	8	0x2E0	が多く、ひ弱な男は苦手のようだ。	y de carácter fuerte; no parecen soportar a hombres débiles.	PROVISIONAL_SISTEMA
+base/zukan.dat	2	0	0x314	魔法使い♂	Mago calavera	PROVISIONAL_SISTEMA
+base/zukan.dat	2	1	0x329	不思議な力に魅せられた少年達は魔道塾に	Los muchachos fascinados por poderes misteriosos	PROVISIONAL_SISTEMA
+base/zukan.dat	2	2	0x356	通い、勉学に励む。　厳しい競争を勝ち抜	asisten a academias de magia y estudian con tesón. A quienes	PROVISIONAL_SISTEMA
+base/zukan.dat	2	3	0x383	いた少年達には、魔道協会より精神力を高	superan la dura competencia, la Asociación de Magia	PROVISIONAL_SISTEMA
+base/zukan.dat	2	4	0x3B0	める伝統衣装と、魔力を補う眼鏡（猛勉強	les entrega un atuendo tradicional que fortalece la mente	PROVISIONAL_SISTEMA
+base/zukan.dat	2	5	0x3DD	により落ちた視力を補う為でもある）を与	y gafas que complementan su magia (y corrigen la vista	PROVISIONAL_SISTEMA
+base/zukan.dat	2	6	0x40A	えられ、魔法使いとして名乗る事を許され	deteriorada por tanto estudiar), autorizándolos a	PROVISIONAL_SISTEMA
+base/zukan.dat	2	7	0x437	る。　修行中だが魔法に関する知識は深く、	llamarse magos. Aunque todavía se están formando,	PROVISIONAL_SISTEMA
+base/zukan.dat	2	8	0x464	さまざまな魔法を習得出来る。	poseen profundos conocimientos y aprenden diversos hechizos.	PROVISIONAL_SISTEMA
+base/zukan.dat	3	0	0x498	魔法使い♀	Maga	PROVISIONAL_SISTEMA
+base/zukan.dat	3	1	0x4AD	魔族の少女の多くは、生まれつき魔法の才	Muchas jóvenes demonio nacen dotadas	PROVISIONAL_SISTEMA
+base/zukan.dat	3	2	0x4DA	能に恵まれている。　そのため容易に魔法	de talento mágico, por lo que llegan fácilmente	PROVISIONAL_SISTEMA
+base/zukan.dat	3	3	0x507	使いになれるが、魔力の扱いに不慣れだと	a ser magas. Pero si no dominan su magia,	PROVISIONAL_SISTEMA
+base/zukan.dat	3	4	0x534	力を暴発させる危険がある。　魔道協会は	corren el riesgo de perder el control de su poder.	PROVISIONAL_SISTEMA
+base/zukan.dat	3	5	0x561	それを防ぐ為、魔法に関する知識を、脳に	Para evitarlo, la Asociación de Magia les entrega	PROVISIONAL_SISTEMA
+base/zukan.dat	3	6	0x58E	直接伝える特殊なリボンを支給している。	lazos especiales que transmiten conocimientos mágicos al cerebro.	PROVISIONAL_SISTEMA
+base/zukan.dat	3	7	0x5BB	勉強せずとも知識を得る事が出来る為か、	Quizá porque pueden aprender sin estudiar,	PROVISIONAL_SISTEMA
+base/zukan.dat	3	8	0x5E8	能天気で楽観的な性格の者が多い。	muchas son despreocupadas y optimistas.	PROVISIONAL_SISTEMA
+base/zukan.dat	4	0	0x61C	忍者♂	Ninja	PROVISIONAL_SISTEMA
+base/zukan.dat	4	1	0x631	闇の刺客と恐れられる戦闘集団の構成員。	Miembros de un grupo de combate temido como asesinos de las sombras.	PROVISIONAL_SISTEMA
+base/zukan.dat	4	2	0x65E	主に暗殺を生業とし、任務を淡々と遂行す	Se ganan la vida principalmente con asesinatos y cumplen	PROVISIONAL_SISTEMA
+base/zukan.dat	4	3	0x68B	る。　彼らは隠密行動を基本とした戦闘術	sus misiones con serenidad. Dominan artes de combate	PROVISIONAL_SISTEMA
+base/zukan.dat	4	4	0x6B8	を扱い、これを『忍法』と呼ぶ。	basadas en el sigilo, conocidas como ninjutsu.	PROVISIONAL_SISTEMA
+base/zukan.dat	4	5	0x6E5	闇に紛れ、静かに止めを刺す技術は驚異的	Su extraordinaria destreza para ocultarse en las tinieblas	PROVISIONAL_SISTEMA
+base/zukan.dat	4	6	0x712	であり、権力者達から恐れられている。	y asestar silenciosamente el golpe final aterra a los poderosos.	PROVISIONAL_SISTEMA
+base/zukan.dat	4	7	0x73F	厳しい戒律を持ち、これを破る者には容赦	Se rigen por un código estricto, y quienes lo infringen	PROVISIONAL_SISTEMA
+base/zukan.dat	4	8	0x76C	なく罰が下る。	son castigados sin piedad.	PROVISIONAL_SISTEMA
+base/zukan.dat	5	0	0x7A0	忍者♀	Kunoichi	PROVISIONAL_SISTEMA
+base/zukan.dat	5	1	0x7B5	美しい容姿とは裏腹に、鋭い殺意を秘めた	Asesinas de belleza cautivadora que ocultan	PROVISIONAL_SISTEMA
+base/zukan.dat	5	2	0x7E2	女刺客。　標的となった男達は皆その色香	una aguda intención homicida. Los hombres elegidos como blanco	PROVISIONAL_SISTEMA
+base/zukan.dat	5	3	0x80F	に惑わされ、命を落とす。　体力は若干頼	sucumben a sus encantos y pierden la vida. Aunque su vitalidad	PROVISIONAL_SISTEMA
+base/zukan.dat	5	4	0x83C	りないが、スピードは魔界随一。　闇に紛	es algo escasa, su velocidad no tiene igual en el mundo demoníaco.	PROVISIONAL_SISTEMA
+base/zukan.dat	5	5	0x869	れて風のごとく駆けるその姿は、黒豹に例	Al ocultarse en las sombras y correr como el viento,	PROVISIONAL_SISTEMA
+base/zukan.dat	5	6	0x896	えられる。　地味で暗い色合いの服装を義	recuerdan a panteras negras. Quizá porque deben vestir	PROVISIONAL_SISTEMA
+base/zukan.dat	5	7	0x8C3	務付けられているせいか、魔法使いの服装	ropas discretas y oscuras, muchas jóvenes	PROVISIONAL_SISTEMA
+base/zukan.dat	5	8	0x8F0	に憧れている少女が多いようだ。	sueñan con llevar los atuendos de las magas.	PROVISIONAL_SISTEMA
+base/zukan.dat	6	0	0x924	魔人	Majin	PROVISIONAL_SISTEMA
+base/zukan.dat	6	1	0x939	正確には職業ではない。　彼らは魔界でも	En rigor, no es una profesión. Incluso en el mundo demoníaco	PROVISIONAL_SISTEMA
+base/zukan.dat	6	2	0x966	百年に一度と言われる逸材であり、生まれ	son talentos excepcionales, de los que nace uno cada siglo.	PROVISIONAL_SISTEMA
+base/zukan.dat	6	3	0x993	つき強靭な肉体、恐るべき怪力、身辺にオ	Nacen con cuerpos robustos, una fuerza temible y tanta magia	PROVISIONAL_SISTEMA
+base/zukan.dat	6	4	0x9C0	ーラとして視認出来るほど高い魔力を保有	que su aura resulta visible a su alrededor.	PROVISIONAL_SISTEMA
+base/zukan.dat	6	5	0x9ED	している。　強者と闘う事を至上の喜びと	Su mayor placer es combatir contra rivales poderosos,	PROVISIONAL_SISTEMA
+base/zukan.dat	6	6	0xA1A	しているが、己の力の使い方をわきまえて	pero saben cómo deben emplear sus propias fuerzas.	PROVISIONAL_SISTEMA
+base/zukan.dat	6	7	0xA47	いる。　貴重な人材として暗黒議会の名簿	Como individuos de gran valor, figuran en los registros	PROVISIONAL_SISTEMA
+base/zukan.dat	6	8	0xA74	に登録されている。	de la Asamblea Oscura.	PROVISIONAL_SISTEMA
+base/zukan.dat	7	0	0xAA8	重騎士	Caballero pesado	PROVISIONAL_SISTEMA
+base/zukan.dat	7	1	0xABD	騎士養成所の卒業生。　この養成所は魔界	Graduados de la escuela de caballería, fundada	PROVISIONAL_SISTEMA
+base/zukan.dat	7	2	0xAEA	貴族を護衛する為の騎士を育成する為に設	para formar caballeros que protejan a la nobleza demoníaca.	PROVISIONAL_SISTEMA
+base/zukan.dat	7	3	0xB17	立された。　騎士に憧れる少年達は幼少の	Los niños que aspiran a ser caballeros ingresan desde pequeños	PROVISIONAL_SISTEMA
+base/zukan.dat	7	4	0xB44	頃に入学し、必要な戦闘知識と礼儀、勇気	y adquieren conocimientos de combate, cortesía y valor.	PROVISIONAL_SISTEMA
+base/zukan.dat	7	5	0xB71	を身につける。　卒業と同時に騎士として	Al graduarse, reciben el nombramiento de caballero	PROVISIONAL_SISTEMA
+base/zukan.dat	7	6	0xB9E	就任し、特別な鎧が贈られる。　敏捷性に	y una armadura especial. Aunque limita su agilidad,	PROVISIONAL_SISTEMA
+base/zukan.dat	7	7	0xBCB	は欠けるものの、高い防御力を保有してい	esta armadura ofrece una gran defensa	PROVISIONAL_SISTEMA
+base/zukan.dat	7	8	0xBF8	るこの鎧は、彼らの必需品である。	y constituye una parte indispensable de su equipo.	PROVISIONAL_SISTEMA
+base/zukan.dat	8	0	0xC2C	咎人	Pecador	PROVISIONAL_SISTEMA
+base/zukan.dat	8	1	0xC41	魔界でも特に凶悪な罪を犯した者達の事を	Se llama «pecadores» a quienes han cometido	PROVISIONAL_SISTEMA
+base/zukan.dat	8	2	0xC6E	『咎人』と言う。　魔界でも特殊な刑務所	delitos especialmente atroces en el mundo demoníaco.	PROVISIONAL_SISTEMA
+base/zukan.dat	8	3	0xC9B	で日々過酷な肉体労働をしており、罪を償	Cumplen trabajos físicos extenuantes en prisiones especiales	PROVISIONAL_SISTEMA
+base/zukan.dat	8	4	0xCC8	う為に魔界裁判所の命令で戦場に参加する。	y van al campo de batalla por orden del Tribunal para expiar sus delitos.	PROVISIONAL_SISTEMA
+base/zukan.dat	8	5	0xCF5	脱走等を防ぐため、武器や魔法を禁止し、	Para impedir fugas, se les prohíben armas y magia	PROVISIONAL_SISTEMA
+base/zukan.dat	8	6	0xD22	素手での戦闘のみを許される。	y solo se les permite combatir con las manos desnudas.	PROVISIONAL_SISTEMA
+base/zukan.dat	8	7	0xD4F	制限はあるものの、刑務所での肉体労働よ	Pese a estas restricciones, parecen divertirse más	PROVISIONAL_SISTEMA
+base/zukan.dat	8	8	0xD7C	りは戦場で拳を振るう方が楽しいようだ。	luchando a puñetazos que trabajando en prisión.	PROVISIONAL_SISTEMA
+base/zukan.dat	9	0	0xDB0	賢者	Sabio	PROVISIONAL_SISTEMA
+base/zukan.dat	9	1	0xDC5	『ジオクリスタル』と呼ばれる鉱物を頭に	Se llama sabios a quienes se implantan en la cabeza	PROVISIONAL_SISTEMA
+base/zukan.dat	9	2	0xDF2	埋め込み、地形を操る能力を得た者達の事	un mineral llamado «Geocristal» y adquieren	PROVISIONAL_SISTEMA
+base/zukan.dat	9	3	0xE1F	を賢者と言う。　この鉱物は魔力を持って	el poder de controlar el terreno. El mineral posee magia	PROVISIONAL_SISTEMA
+base/zukan.dat	9	4	0xE4C	おり、力を与える代わりに若さを奪う。	y otorga poder a cambio de arrebatar la juventud.	PROVISIONAL_SISTEMA
+base/zukan.dat	9	5	0xE79	彼らが一様に老人なのは、この為である。	Por eso todos tienen aspecto de ancianos.	PROVISIONAL_SISTEMA
+base/zukan.dat	9	6	0xEA6	見た目に反して実際の年齢は若く、時おり	Pese a su apariencia, en realidad son jóvenes y a veces	PROVISIONAL_SISTEMA
+base/zukan.dat	9	7	0xED3	歳相応の勢いを発揮し、周囲に驚かれるよ	sorprenden a quienes los rodean al desplegar una energía	PROVISIONAL_SISTEMA
+base/zukan.dat	9	8	0xF00	うだ。	propia de su edad.	PROVISIONAL_SISTEMA
+base/zukan.dat	10	0	0xF34	侍♂	Samurái	PROVISIONAL_SISTEMA
+base/zukan.dat	10	1	0xF49	遥か東の辺境魔界で己の武士道を究めんと	En un remoto mundo demoníaco oriental, pasan los días	PROVISIONAL_SISTEMA
+base/zukan.dat	10	2	0xF76	修行の日々を続け、独特の風貌と言葉遣い	entrenándose para perfeccionar su propio bushido. Por su	PROVISIONAL_SISTEMA
+base/zukan.dat	10	3	0xFA3	から『侍』と呼ばれている。	aspecto y habla peculiares, se los llama samuráis.	PROVISIONAL_SISTEMA
+base/zukan.dat	10	4	0xFD0	彼らの出身地は、魔界一般では珍しいほど	Su tierra natal conoce muy pocas disputas, algo insólito	PROVISIONAL_SISTEMA
+base/zukan.dat	10	5	0xFFD	争いが少なく、そこに生活する人々は義理	entre los mundos demoníacos, y sus habitantes rebosan	PROVISIONAL_SISTEMA
+base/zukan.dat	10	6	0x102A	と人情に溢れている。	sentido del deber y humanidad.	PROVISIONAL_SISTEMA
+base/zukan.dat	10	7	0x1057	礼節を重んじ、忠義心が厚いため、魔界	Por su respeto a la etiqueta y su gran lealtad, suelen	PROVISIONAL_SISTEMA
+base/zukan.dat	10	8	0x1084	貴族達の護衛として仕えている事が多い。	servir como guardaespaldas de la nobleza demoníaca.	PROVISIONAL_SISTEMA
+base/zukan.dat	11	0	0x10B8	侍♀	Samurái femenina	PROVISIONAL_SISTEMA
+base/zukan.dat	11	1	0x10CD	魔界の各地に点在する聖域（魔界と他の世	Linaje guardián de los santuarios dispersos por el mundo demoníaco	PROVISIONAL_SISTEMA
+base/zukan.dat	11	2	0x10FA	界を繋ぐ扉）の守護者として、永きに渡り	que conectan este mundo con otros, y que durante siglos	PROVISIONAL_SISTEMA
+base/zukan.dat	11	3	0x1127	侵入者を退けてきた一族。　その実力に惚	ha rechazado a los intrusos. Muchos nobles demoníacos,	PROVISIONAL_SISTEMA
+base/zukan.dat	11	4	0x1154	れ込み、部下として従えたいと思う魔界貴	impresionados por su poder, desean tenerlas a su servicio.	PROVISIONAL_SISTEMA
+base/zukan.dat	11	5	0x1181	族達が多い。　このため職業剣士として生	Por ello algunas se ganan la vida como espadachinas,	PROVISIONAL_SISTEMA
+base/zukan.dat	11	6	0x11AE	きる者もいるが、剣への志と誇りは彼女達	pero llevan grabados en el corazón la vocación por la espada	PROVISIONAL_SISTEMA
+base/zukan.dat	11	7	0x11DB	の胸に刻まれている。　『ブシロード』と	y su orgullo. Al parecer, profesan una fe propia	PROVISIONAL_SISTEMA
+base/zukan.dat	11	8	0x1208	いう独自の信仰を持っているようだ。	llamada «Bushiroad».	PROVISIONAL_SISTEMA
+base/zukan.dat	12	0	0x123C	ガンナー	Pistolero	PROVISIONAL_SISTEMA
+base/zukan.dat	12	1	0x1251	銃の扱いに長けた魔界の狩人。　他人と群	Cazadores del mundo demoníaco expertos con las armas de fuego.	PROVISIONAL_SISTEMA
+base/zukan.dat	12	2	0x127E	れる事を嫌い、単独で魔界中を放浪する。	Detestan ir en grupo y vagan solos por todo el mundo demoníaco.	PROVISIONAL_SISTEMA
+base/zukan.dat	12	3	0x12AB	魔法使いを凌駕する集中力により、標的へ	Con una concentración superior a la de los magos,	PROVISIONAL_SISTEMA
+base/zukan.dat	12	4	0x12D8	の狙いを外す事は、まず無い。	casi nunca fallan al apuntar a un blanco.	PROVISIONAL_SISTEMA
+base/zukan.dat	12	5	0x1305	前髪に隠れた右の瞳は『魔眼』と呼ばれ、	El ojo derecho oculto bajo el flequillo se llama «ojo demoníaco»	PROVISIONAL_SISTEMA
+base/zukan.dat	12	6	0x1332	標的の位置を距離や障害物を無視して正確	y les permite localizar con exactitud el objetivo	PROVISIONAL_SISTEMA
+base/zukan.dat	12	7	0x135F	に把握することが出来る。	sin importar la distancia ni los obstáculos.	PROVISIONAL_SISTEMA
+base/zukan.dat	12	8	0x138C	彼らに狙われたが最後、逃げ場は無い。	Una vez que te tienen en la mira, no hay escapatoria.	PROVISIONAL_SISTEMA
+base/zukan.dat	13	0	0x13C0	盗賊	Ladrón	PROVISIONAL_SISTEMA
+base/zukan.dat	13	1	0x13D5	盗みは古来より模範的行為として受け継が	Desde antiguo, el robo se transmite como conducta ejemplar.	PROVISIONAL_SISTEMA
+base/zukan.dat	13	2	0x1402	れており、『盗賊』という職業は伝統的な	El oficio de ladrón está reconocido como una	PROVISIONAL_SISTEMA
+base/zukan.dat	13	3	0x142F	専門職として認められている。　盗賊ギル	profesión tradicional. Hay gremios de ladrones,	PROVISIONAL_SISTEMA
+base/zukan.dat	13	4	0x145C	ドや専門学校、もちろん情報誌も存在する。	escuelas especializadas y, por supuesto, revistas del ramo.	PROVISIONAL_SISTEMA
+base/zukan.dat	13	5	0x1489	近年は個人の感情や能力など、目に見えな	En los últimos años se han desarrollado técnicas para robar	PROVISIONAL_SISTEMA
+base/zukan.dat	13	6	0x14B6	いものを盗む技術も開発されており、この	cosas invisibles, como emociones o capacidades personales.	PROVISIONAL_SISTEMA
+base/zukan.dat	13	7	0x14E3	限りない可能性を秘めた彼らの動向に注目	Sus posibilidades parecen ilimitadas, y todos	PROVISIONAL_SISTEMA
+base/zukan.dat	13	8	0x1510	が集まっている。	siguen con atención sus avances.	PROVISIONAL_SISTEMA
+base/zukan.dat	14	0	0x1544	僧侶	Sanadora	PROVISIONAL_SISTEMA
+base/zukan.dat	14	1	0x1559	元は天界から追放された堕天使が癒しの魔	Se dice que todo comenzó cuando ángeles caídos expulsados	PROVISIONAL_SISTEMA
+base/zukan.dat	14	2	0x1586	法を広めたのが始まりと言われている。	del cielo difundieron la magia curativa.	PROVISIONAL_SISTEMA
+base/zukan.dat	14	3	0x15B3	魔界では異端とされる癒しの力を必要だと	Consideran necesario el poder de sanar, tenido por herético	PROVISIONAL_SISTEMA
+base/zukan.dat	14	4	0x15E0	考え、能力を伸ばすことに積極的。　この	en el mundo demoníaco, y se esfuerzan en perfeccionarlo.	PROVISIONAL_SISTEMA
+base/zukan.dat	14	5	0x160D	ため女僧侶専門の魔法学校は数千年の歴史	Por eso las escuelas de magia para sanadoras cuentan	PROVISIONAL_SISTEMA
+base/zukan.dat	14	6	0x163A	を誇る。　彼女達が常に目を閉じているの	con una historia de milenios. Si mantienen siempre	PROVISIONAL_SISTEMA
+base/zukan.dat	14	7	0x1667	は『ヴィナヤ』と呼ばれる僧侶の規則に従	los ojos cerrados, es porque observan las reglas	PROVISIONAL_SISTEMA
+base/zukan.dat	14	8	0x1694	っているためである。	monásticas conocidas como «Vinaya».	PROVISIONAL_SISTEMA
+base/zukan.dat	15	0	0x16C8	アーチャー	Arquera	PROVISIONAL_SISTEMA
+base/zukan.dat	15	1	0x16DD	女だけが住む氷の山村『パドル』出身。	Proceden de Paddle, aldea de montañas heladas habitada solo por mujeres.	PROVISIONAL_SISTEMA
+base/zukan.dat	15	2	0x170A	村全体が風の精霊に守護されており、彼女	El espíritu del viento protege toda la aldea y, gracias	PROVISIONAL_SISTEMA
+base/zukan.dat	15	3	0x1737	達も精霊の祝福を受け、天気や空気の流れ	a su bendición, ellas pueden interpretar el tiempo	PROVISIONAL_SISTEMA
+base/zukan.dat	15	4	0x1764	を読む能力を持っている。　また、弓は至	y las corrientes de aire. Consideran que el arco	PROVISIONAL_SISTEMA
+base/zukan.dat	15	5	0x1791	高の武器という考えのため、弓以外の武器	es el arma suprema, por lo que sienten gran aversión	PROVISIONAL_SISTEMA
+base/zukan.dat	15	6	0x17BE	を極端に嫌う。　弓を射るのに邪魔になる	a cualquier otra arma. Se cuenta que los pechos,	PROVISIONAL_SISTEMA
+base/zukan.dat	15	7	0x17EB	胸は、一族の長い歴史の中で徐々に淘汰さ	que estorbaban al disparar el arco, fueron desapareciendo	PROVISIONAL_SISTEMA
+base/zukan.dat	15	8	0x1818	れたと言い伝えられている。	gradualmente durante la larga historia de su linaje.	PROVISIONAL_SISTEMA
+base/zukan.dat	16	0	0x184C	魔物使い	Domadora de monstruos	PROVISIONAL_SISTEMA
+base/zukan.dat	16	1	0x1861	魔物の扱いに優れたトップブリーダー。　	Criadoras de élite que sobresalen en el trato con monstruos.	PROVISIONAL_SISTEMA
+base/zukan.dat	16	2	0x188E	彼女達が培ってきた豊富な知識と技術は最	Los abundantes conocimientos y técnicas que han adquirido	PROVISIONAL_SISTEMA
+base/zukan.dat	16	3	0x18BB	高の魔物を育て上げることに特化している。	se especializan en criar monstruos de la mejor calidad.	PROVISIONAL_SISTEMA
+base/zukan.dat	16	4	0x18E8	魔物達の事をよく知る為に長年魔物との共	Quizá por haber convivido con ellos durante años para conocerlos,	PROVISIONAL_SISTEMA
+base/zukan.dat	16	5	0x1915	同生活を送ってきたせいか『人』に対して	muestran extrema cautela hacia las «personas»	PROVISIONAL_SISTEMA
+base/zukan.dat	16	6	0x1942	極度の警戒を示し、容易には信用しない。	y no confían en ellas con facilidad.	PROVISIONAL_SISTEMA
+base/zukan.dat	16	7	0x196F	だが、一度心を許せば、明るく元気な本来	Pero, una vez que abren su corazón, muestran	PROVISIONAL_SISTEMA
+base/zukan.dat	16	8	0x199C	の性格を見せてくれる。	su verdadero carácter alegre y animado.	PROVISIONAL_SISTEMA
+base/zukan.dat	17	0	0x19D0	魔法剣士	Espadachina mágica	PROVISIONAL_SISTEMA
+base/zukan.dat	17	1	0x19E5	剣士でありながら魔法も操る事の出来る異	Seres de facultades extraordinarias capaces de manejar espada y magia.	PROVISIONAL_SISTEMA
+base/zukan.dat	17	2	0x1A12	能力者。　魔族の少女の中でも一握りとい	Incluso entre las jóvenes demonio, solo unas pocas poseen	PROVISIONAL_SISTEMA
+base/zukan.dat	17	3	0x1A3F	う稀有な存在である。　また、彼女達は宇	este don excepcional. También buscan las verdades	PROVISIONAL_SISTEMA
+base/zukan.dat	17	4	0x1A6C	宙真理の探求者でもあり、その瞳には未来	del universo y, según se dice, en sus ojos reside	PROVISIONAL_SISTEMA
+base/zukan.dat	17	5	0x1A99	を見通す『ゾーン』と呼ばれる神秘の力が	un poder misterioso llamado «Zona»,	PROVISIONAL_SISTEMA
+base/zukan.dat	17	6	0x1AC6	宿っているという。　悪魔ながら忠義を重	que permite ver el futuro. Aunque son demonios, valoran la lealtad.	PROVISIONAL_SISTEMA
+base/zukan.dat	17	7	0x1AF3	んじ、彼女達の戒律『剣の誓い』に背く事	Desobedecer su código, el «Juramento de la espada»,	PROVISIONAL_SISTEMA
+base/zukan.dat	17	8	0x1B20	は、すなわち死を意味する。	equivale a la muerte.	PROVISIONAL_SISTEMA
+base/zukan.dat	18	0	0x1B54	天使兵	Soldado angelical	PROVISIONAL_SISTEMA
+base/zukan.dat	18	1	0x1B69	天界の秩序を守る兵士。　天使達の中でも	Soldados que mantienen el orden celestial. Es una profesión	PROVISIONAL_SISTEMA
+base/zukan.dat	18	2	0x1B96	戦闘に秀でた者が、更なる英才教育を受け	a la que acceden los ángeles destacados en combate	PROVISIONAL_SISTEMA
+base/zukan.dat	18	3	0x1BC3	てなれる職業である。　霊力によって位付	tras recibir educación de élite. Su rango se establece	PROVISIONAL_SISTEMA
+base/zukan.dat	18	4	0x1BF0	けされ、その力は翼の数や大きさに比例し	por su poder espiritual, proporcional al número	PROVISIONAL_SISTEMA
+base/zukan.dat	18	5	0x1C1D	ている。　天使に逆らう者は誰であろうと	y tamaño de sus alas. No perdonan a nadie que se oponga	PROVISIONAL_SISTEMA
+base/zukan.dat	18	6	0x1C4A	容赦はせず、悪と決め付けて排除する。　	a los ángeles: lo declaran malvado y lo eliminan.	PROVISIONAL_SISTEMA
+base/zukan.dat	18	7	0x1C77	この強い意志は心強いが、融通がきかない	Esta firme voluntad resulta tranquilizadora, pero su inflexibilidad	PROVISIONAL_SISTEMA
+base/zukan.dat	18	8	0x1CA4	面もあるため、大天使の頭痛の種のようだ。	parece ser un quebradero de cabeza para los arcángeles.	PROVISIONAL_SISTEMA
+base/zukan.dat	19	0	0x1CD8	妖霊族	Espíritu	PROVISIONAL_SISTEMA
+base/zukan.dat	19	1	0x1CED	数多の悪魔の中でも最も不可思議な存在が	Entre la multitud de demonios, los seres más enigmáticos	PROVISIONAL_SISTEMA
+base/zukan.dat	19	2	0x1D1A	この妖霊族である。	son los de este linaje de espíritus.	PROVISIONAL_SISTEMA
+base/zukan.dat	19	3	0x1D47	魔界学者の間でも見識が分かれる所である	Los estudiosos del mundo demoníaco discrepan sobre ellos,	PROVISIONAL_SISTEMA
+base/zukan.dat	19	4	0x1D74	が、罪を償う為にやって来た魂がプリニー	pero se dice que son almas llegadas para expiar sus pecados	PROVISIONAL_SISTEMA
+base/zukan.dat	19	5	0x1DA1	に入りそこない、魔界を彷徨う存在になっ	que no lograron entrar en un Prinny y acabaron	PROVISIONAL_SISTEMA
+base/zukan.dat	19	6	0x1DCE	たものと言われている。　魔界で最も数の	vagando por el mundo demoníaco. Aunque constituyen	PROVISIONAL_SISTEMA
+base/zukan.dat	19	7	0x1DFB	多い種族だが、魂だけのか弱い存在のため、	el linaje más numeroso, son frágiles al carecer de cuerpo	PROVISIONAL_SISTEMA
+base/zukan.dat	19	8	0x1E28	集団で行動することが多い。	y suelen actuar en grupo.	PROVISIONAL_SISTEMA
+base/zukan.dat	20	0	0x1E5C	屍族	Cadáver	PROVISIONAL_SISTEMA
+base/zukan.dat	20	1	0x1E71	死んだ人間が魔界にはびこる瘴気で蘇った	Humanos muertos que revivieron por el miasma	PROVISIONAL_SISTEMA
+base/zukan.dat	20	2	0x1E9E	モノ。　全身腐乱状態のため強烈な腐臭を	que infesta el mundo demoníaco. Como todo su cuerpo se pudre,	PROVISIONAL_SISTEMA
+base/zukan.dat	20	3	0x1ECB	常に漂わせている。　脳の腐敗により知能	desprenden constantemente un hedor intenso. La descomposición	PROVISIONAL_SISTEMA
+base/zukan.dat	20	4	0x1EF8	は低く、人間だった頃の記憶を持つ者は少	del cerebro reduce su inteligencia, y pocos conservan	PROVISIONAL_SISTEMA
+base/zukan.dat	20	5	0x1F25	ない。　生前の能力で強さに個体差はある	recuerdos de su vida humana. Su fuerza varía según	PROVISIONAL_SISTEMA
+base/zukan.dat	20	6	0x1F52	が、所詮は人間なので高が知れている。	sus capacidades en vida, pero al fin y al cabo eran humanos.	PROVISIONAL_SISTEMA
+base/zukan.dat	20	7	0x1F7F	稀に死亡した魔族が蘇り、魔神にも匹敵す	En raras ocasiones revive un demonio muerto y llega	PROVISIONAL_SISTEMA
+base/zukan.dat	20	8	0x1FAC	る力と高い知能を持つ者も存在するようだ。	a poseer inteligencia y fuerza comparables a una deidad demoníaca.	PROVISIONAL_SISTEMA
+base/zukan.dat	21	0	0x1FE0	夜魔族	Demonio nocturno	PROVISIONAL_SISTEMA
+base/zukan.dat	21	1	0x1FF5	妖しい美貌で男を誘惑する、女だけの一族。	Linaje exclusivamente femenino que seduce hombres con su belleza hechizante.	PROVISIONAL_SISTEMA
+base/zukan.dat	21	2	0x2022	あらゆる男を堕落させることで生きる糧を	Se sustenta llevando a la perdición	PROVISIONAL_SISTEMA
+base/zukan.dat	21	3	0x204F	得ている。　官能的な外見とは裏腹に、高	a toda clase de hombres. Pese a su aspecto sensual,	PROVISIONAL_SISTEMA
+base/zukan.dat	21	4	0x207C	い戦闘能力も保有しているため、彼女らへ	también poseen una elevada capacidad de combate,	PROVISIONAL_SISTEMA
+base/zukan.dat	21	5	0x20A9	の抵抗は意味を成さないだろう。	de modo que resistirse a ellas sería inútil.	PROVISIONAL_SISTEMA
+base/zukan.dat	21	6	0x20D6	誘惑する男が持つ理想の女性像で現れるた	Adoptan la imagen de la mujer ideal del hombre al que seducen,	PROVISIONAL_SISTEMA
+base/zukan.dat	21	7	0x2103	め、彼女達の本当の姿を誰も見た事が無い	por lo que se dice que nadie ha visto	PROVISIONAL_SISTEMA
+base/zukan.dat	21	8	0x2130	と言われている。	su verdadero aspecto.	PROVISIONAL_SISTEMA
+base/zukan.dat	22	0	0x2164	猫娘族	Chica gato	PROVISIONAL_SISTEMA
+base/zukan.dat	22	1	0x2179	格闘技に秀でたオテンバな一族。　代々一	Linaje revoltoso que sobresale en las artes marciales.	PROVISIONAL_SISTEMA
+base/zukan.dat	22	2	0x21A6	族に伝わる秘技を習得しており、魔法等で	Aprenden técnicas secretas transmitidas por generaciones	PROVISIONAL_SISTEMA
+base/zukan.dat	22	3	0x21D3	の遠隔攻撃より肉弾戦が得意。	y prefieren el combate cuerpo a cuerpo a la magia a distancia.	PROVISIONAL_SISTEMA
+base/zukan.dat	22	4	0x2200	人間界で歳月を重ね、魔力を持つに至った	Se dice que su origen son gatos que, tras vivir mucho tiempo	PROVISIONAL_SISTEMA
+base/zukan.dat	22	5	0x222D	『猫』が悪魔化したのが起源と言われるが	en el mundo humano y adquirir poderes mágicos, se volvieron demonios,	PROVISIONAL_SISTEMA
+base/zukan.dat	22	6	0x225A	真偽は定かでは無い。	aunque no se sabe con certeza.	PROVISIONAL_SISTEMA
+base/zukan.dat	22	7	0x2287	蛇足ではあるが、悪魔らしからぬ独特の風	Por cierto, su peculiar aspecto, poco demoníaco,	PROVISIONAL_SISTEMA
+base/zukan.dat	22	8	0x22B4	貌は魔族の間でも人気が高いそうだ。	parece gozar de gran popularidad incluso entre los demonios.	PROVISIONAL_SISTEMA
+base/zukan.dat	23	0	0x22E8	邪竜族	Dragón maligno	PROVISIONAL_SISTEMA
+base/zukan.dat	23	1	0x22FD	魔界でも古くから存在し、最高クラスの能	Habitan el mundo demoníaco desde tiempos remotos	PROVISIONAL_SISTEMA
+base/zukan.dat	23	2	0x232A	力を持つ魔族として知らぬ者はいない。	y todos los conocen como demonios de capacidades excepcionales.	PROVISIONAL_SISTEMA
+base/zukan.dat	23	3	0x2357	神竜と呼ばれ伝説として語り継がれている	Algunos dragones, llamados dragones divinos, se transmiten	PROVISIONAL_SISTEMA
+base/zukan.dat	23	4	0x2384	竜もおり、その圧倒的な力は天界や人間界	como leyendas, y su poder abrumador es temido	PROVISIONAL_SISTEMA
+base/zukan.dat	23	5	0x23B1	でも非常に恐れられている。　彼らを召喚	tanto en el cielo como en el mundo humano.	PROVISIONAL_SISTEMA
+base/zukan.dat	23	6	0x23DE	する術はあるが、仮に召喚出来たとしても、	Existen artes para invocarlos, pero aun si se logra hacerlo,	PROVISIONAL_SISTEMA
+base/zukan.dat	23	7	0x240B	誇り高き竜が自分より下位の者に服従など	es impensable que un dragón tan orgulloso	PROVISIONAL_SISTEMA
+base/zukan.dat	23	8	0x2438	するはずが無いだろう。	se someta a alguien de rango inferior.	PROVISIONAL_SISTEMA
+base/zukan.dat	24	0	0x246C	プリニー族	Prinny	PROVISIONAL_SISTEMA
+base/zukan.dat	24	1	0x2481	正確には悪魔ではなく、人間界で罪を犯し	En rigor no son demonios: albergan almas	PROVISIONAL_SISTEMA
+base/zukan.dat	24	2	0x24AE	た者の魂が中に入っている。　魔界で働き	de quienes delinquieron en el mundo humano. Cuando terminan	PROVISIONAL_SISTEMA
+base/zukan.dat	24	3	0x24DB	ながら罪を償い終えると、赤い月に導かれ	de expiar sus delitos trabajando en el mundo demoníaco,	PROVISIONAL_SISTEMA
+base/zukan.dat	24	4	0x2508	転生し、次の人生を送る。　天界にもプリ	la Luna roja los guía a reencarnar y vivir otra vida.	PROVISIONAL_SISTEMA
+base/zukan.dat	24	5	0x2535	ニーがいるようだが、伝説と呼ばれている。	Al parecer también hay Prinnies en el cielo, aunque son legendarios.	PROVISIONAL_SISTEMA
+base/zukan.dat	24	6	0x2562	投げると爆発するので取り扱いには注意が	Hay que manipularlos con cuidado porque explotan	PROVISIONAL_SISTEMA
+base/zukan.dat	24	7	0x258F	必要だ。　なお、なぜ爆発するのかは未だ	al lanzarlos. Por cierto, aún no se ha aclarado	PROVISIONAL_SISTEMA
+base/zukan.dat	24	8	0x25BC	に解明されていない。	por qué explotan.	PROVISIONAL_SISTEMA
+base/zukan.dat	25	0	0x25F0	猪人族	Hombre jabalí	PROVISIONAL_SISTEMA
+base/zukan.dat	25	1	0x2605	悪魔の中でも比較的力が強く、気性の激し	Linaje relativamente fuerte entre los demonios	PROVISIONAL_SISTEMA
+base/zukan.dat	25	2	0x2632	い一族。　厳格な身分制度があり、上の者	y de temperamento violento. Tienen una jerarquía rígida	PROVISIONAL_SISTEMA
+base/zukan.dat	25	3	0x265F	には絶対服従。　単独行動は許されず、部	y obedecen absolutamente a sus superiores. No se les permite	PROVISIONAL_SISTEMA
+base/zukan.dat	25	4	0x268C	隊に分かれて隊長に従う。　その統率力は	actuar solos: se dividen en unidades y siguen a sus capitanes.	PROVISIONAL_SISTEMA
+base/zukan.dat	25	5	0x26B9	他の魔族も舌を巻く。　彼ら曰く興奮する	Su disciplina deja atónitos a otros demonios.	PROVISIONAL_SISTEMA
+base/zukan.dat	25	6	0x26E6	と隊列が乱れるのは仕方が無いとの事。	Según dicen, no pueden evitar romper filas cuando se excitan.	PROVISIONAL_SISTEMA
+base/zukan.dat	25	7	0x2713	小柄のため「プチオーク」と呼ばれる事も	Por su pequeña estatura, a veces los llaman «pequeños orcos»,	PROVISIONAL_SISTEMA
+base/zukan.dat	25	8	0x2740	あるが、この呼称を彼らは嫌いのようだ。	pero no parece gustarles ese nombre.	PROVISIONAL_SISTEMA
+base/zukan.dat	26	0	0x2774	魔翔族	Demonio alado	PROVISIONAL_SISTEMA
+base/zukan.dat	26	1	0x2789	低級魔族ではあるが魔界でも数少ない飛行	Aunque son demonios de rango inferior, poseen la rara	PROVISIONAL_SISTEMA
+base/zukan.dat	26	2	0x27B6	能力を持っており、主に郵便事業に従事す	capacidad de volar, por lo que suelen dedicarse al correo.	PROVISIONAL_SISTEMA
+base/zukan.dat	26	3	0x27E3	る事が多い。　危険な場所にも配達しに行	Llevan correspondencia incluso a lugares peligrosos	PROVISIONAL_SISTEMA
+base/zukan.dat	26	4	0x2810	くため、魔界の住人に重宝がられている。	y los habitantes del mundo demoníaco los aprecian.	PROVISIONAL_SISTEMA
+base/zukan.dat	26	5	0x283D	意外に臆病で、身の危険を感じるとリンプ	Son sorprendentemente cobardes: cuando sienten peligro,	PROVISIONAL_SISTEMA
+base/zukan.dat	26	6	0x286A	ンを撒き散らして一目散に逃げる。　機動	esparcen escamas pulverulentas y huyen a toda prisa.	PROVISIONAL_SISTEMA
+base/zukan.dat	26	7	0x2897	力も上がるため、一度逃げられると捕らえ	Como aumenta su movilidad, una vez que escapan	PROVISIONAL_SISTEMA
+base/zukan.dat	26	8	0x28C4	る事は難しいとされている。	resulta difícil atraparlos.	PROVISIONAL_SISTEMA
+base/zukan.dat	27	0	0x28F8	水魔族	Demonio acuático	PROVISIONAL_SISTEMA
+base/zukan.dat	27	1	0x290D	水底に棲む変わった悪魔の一族。　長く水	Linaje de extraños demonios que vive en el fondo del agua.	PROVISIONAL_SISTEMA
+base/zukan.dat	27	2	0x293A	中で暮す間に目は退化したが、頭と背中に	Tras vivir mucho tiempo sumergidos, sus ojos se atrofiaron,	PROVISIONAL_SISTEMA
+base/zukan.dat	27	3	0x2967	生えている角（触覚器官）で水の流れなど	pero los cuernos de cabeza y espalda, órganos sensoriales,	PROVISIONAL_SISTEMA
+base/zukan.dat	27	4	0x2994	様々な動きを感じ取る事ができ、体内には	les permiten percibir corrientes y otros movimientos del agua.	PROVISIONAL_SISTEMA
+base/zukan.dat	27	5	0x29C1	電気を発生する器官を持つ。　水と同化し	En su cuerpo tienen órganos que generan electricidad. Se funden	PROVISIONAL_SISTEMA
+base/zukan.dat	27	6	0x29EE	て気配を隠し、水辺に近づく無用心な旅人	con el agua para ocultarse y devorar enteros a viajeros	PROVISIONAL_SISTEMA
+base/zukan.dat	27	7	0x2A1B	を丸呑みにする。　その姿から、カエルが	imprudentes que se acercan a la orilla. Por su aspecto,	PROVISIONAL_SISTEMA
+base/zukan.dat	27	8	0x2A48	突然変異したのではないかと噂されている。	se rumorea que son ranas que sufrieron una mutación.	PROVISIONAL_SISTEMA
+base/zukan.dat	28	0	0x2A7C	妖花族	Flor demoníaca	PROVISIONAL_SISTEMA
+base/zukan.dat	28	1	0x2A91	植物から生まれた森の精とも言われる魔界	Una flor del mundo demoníaco, nacida de una planta	PROVISIONAL_SISTEMA
+base/zukan.dat	28	2	0x2ABE	に咲く一輪の花。	y conocida también como espíritu del bosque.	PROVISIONAL_SISTEMA
+base/zukan.dat	28	3	0x2AEB	可愛らしい見た目は敵を油断させるための	Su apariencia adorable es un señuelo	PROVISIONAL_SISTEMA
+base/zukan.dat	28	4	0x2B18	オトリである。　少女の甘い香りに誘われ	para que sus enemigos bajen la guardia. Atrae a sus víctimas	PROVISIONAL_SISTEMA
+base/zukan.dat	28	5	0x2B45	て近づいた者は鋭いツルで息の根を止める。	con su dulce aroma de muchacha y las mata con lianas afiladas.	PROVISIONAL_SISTEMA
+base/zukan.dat	28	6	0x2B72	まれに、一日中花びらに閉じこもるほどの	Rara vez hay ejemplares tan tímidos que permanecen	PROVISIONAL_SISTEMA
+base/zukan.dat	28	7	0x2B9F	人見知りもいるようだ。	todo el día encerrados entre sus pétalos.	PROVISIONAL_SISTEMA
+base/zukan.dat	28	8	0x2BCC	植物なので、もちろん種から育つ。	Como son plantas, naturalmente crecen de semillas.	PROVISIONAL_SISTEMA
+base/zukan.dat	29	0	0x2C00	幻獣族	Bestia mítica	PROVISIONAL_SISTEMA
+base/zukan.dat	29	1	0x2C15	鋭い角を持ち、風を操る事ができる魔物。	Monstruos de cuernos afilados que dominan el viento.	PROVISIONAL_SISTEMA
+base/zukan.dat	29	2	0x2C42	風をまとい、駿足を生かして魔界中を駆け	Se envuelven en él y recorren el mundo demoníaco	PROVISIONAL_SISTEMA
+base/zukan.dat	29	3	0x2C6F	るその姿から、疾風の化身と呼ばれている。	a gran velocidad, de ahí el nombre de encarnaciones del vendaval.	PROVISIONAL_SISTEMA
+base/zukan.dat	29	4	0x2C9C	魔物には珍しく親子の情が深く、親は子供	Algo raro entre monstruos, los lazos de padres e hijos son profundos,	PROVISIONAL_SISTEMA
+base/zukan.dat	29	5	0x2CC9	のためなら命を賭す覚悟でいる。　草原を	y los padres arriesgarían su vida por sus crías. A veces	PROVISIONAL_SISTEMA
+base/zukan.dat	29	6	0x2CF6	親子で駆ける姿も時折見かけるが、教育方	se los ve correr juntos por las praderas, pero su crianza	PROVISIONAL_SISTEMA
+base/zukan.dat	29	7	0x2D23	針はスパルタ。　ひとたび戦いが起これば	es espartana: en cuanto estalla una batalla,	PROVISIONAL_SISTEMA
+base/zukan.dat	29	8	0x2D50	子供でも戦場へ送り出す。	envían incluso a los pequeños al campo de combate.	PROVISIONAL_SISTEMA
+base/zukan.dat	30	0	0x2D84	傀儡族	Marioneta	PROVISIONAL_SISTEMA
+base/zukan.dat	30	1	0x2D99	禁呪によって命を得た操り人形で、ナイフ	Títeres animados por conjuros prohibidos y expertos	PROVISIONAL_SISTEMA
+base/zukan.dat	30	2	0x2DC6	扱う事が得意。　自分の手足をバラバラに	en el manejo de cuchillos. Como pueden separar sus extremidades,	PROVISIONAL_SISTEMA
+base/zukan.dat	30	3	0x2DF3	出来るため、あちこちにナイフを隠し持っ	son seres peligrosos que esconden cuchillos por todo el cuerpo.	PROVISIONAL_SISTEMA
+base/zukan.dat	30	4	0x2E20	ている危険な存在。　別名『沈黙の暗殺者』	También se los conoce como «asesinos silenciosos».	PROVISIONAL_SISTEMA
+base/zukan.dat	30	5	0x2E4D	と呼ばれている。　頭上に操り糸などは存	No hay hilos sobre sus cabezas; se mueven	PROVISIONAL_SISTEMA
+base/zukan.dat	30	6	0x2E7A	在せず、何らかの見えない動力で動いてい	por alguna fuerza motriz invisible.	PROVISIONAL_SISTEMA
+base/zukan.dat	30	7	0x2EA7	る。　命を得てなどおらず、実は未だに操	Quizá nunca hayan cobrado vida y en realidad	PROVISIONAL_SISTEMA
+base/zukan.dat	30	8	0x2ED4	られているのかもしれない。	sigan siendo manipulados.	PROVISIONAL_SISTEMA
+base/zukan.dat	31	0	0x2F08	聖竜族	Dragón sagrado	PROVISIONAL_SISTEMA
+base/zukan.dat	31	1	0x2F1D	天空を駆ける聖なる飛竜。　悪魔ではある	Dragones sagrados alados que surcan los cielos. Son demonios,	PROVISIONAL_SISTEMA
+base/zukan.dat	31	2	0x2F4A	が他種族と異なり真面目で従順な者が多い。	pero, a diferencia de otros linajes, suelen ser serios y dóciles.	PROVISIONAL_SISTEMA
+base/zukan.dat	31	3	0x2F77	そのため、魔物の中でも矛盾の多い種族と	Por ello se los conoce como uno de los linajes más contradictorios	PROVISIONAL_SISTEMA
+base/zukan.dat	31	4	0x2FA4	して知られており、専門学者も多数いる。	de monstruos, y hay muchos estudiosos especializados en ellos.	PROVISIONAL_SISTEMA
+base/zukan.dat	31	5	0x2FD1	天界に住み着いた邪竜族が、善良な天使達	Se dice que dragones malignos instalados en el cielo,	PROVISIONAL_SISTEMA
+base/zukan.dat	31	6	0x2FFE	と触れ合ううちに、いつしか身も心も変異	al convivir con ángeles bondadosos, acabaron por transformar	PROVISIONAL_SISTEMA
+base/zukan.dat	31	7	0x302B	したのではないかと言われている。　羽が	su cuerpo y su espíritu. Probablemente por eso	PROVISIONAL_SISTEMA
+base/zukan.dat	31	8	0x3058	天使の翼と酷似しているのもその為だろう。	sus alas son tan parecidas a las de los ángeles.	PROVISIONAL_SISTEMA
+base/zukan.dat	32	0	0x308C	樹巨人族	Gigante arbóreo	PROVISIONAL_SISTEMA
+base/zukan.dat	32	1	0x30A1	何万年も生きる妖樹族の中でも特に長寿の	Entre los árboles demoníacos que viven decenas de milenios,	PROVISIONAL_SISTEMA
+base/zukan.dat	32	2	0x30CE	者が、大地の祝福を受けて巨人化した。	los más longevos se volvieron gigantes gracias a la bendición de la tierra.	PROVISIONAL_SISTEMA
+base/zukan.dat	32	3	0x30FB	基本的に寛容な性格ではあるが、自然の事	Son de carácter tolerante por lo general, pero cuando se trata	PROVISIONAL_SISTEMA
+base/zukan.dat	32	4	0x3128	となると愚直なまでに真っ直ぐで、自然を	de la naturaleza, su rectitud raya en la obstinación y no perdonan	PROVISIONAL_SISTEMA
+base/zukan.dat	32	5	0x3155	破壊する者共に容赦はしない。	a quienes destruyen el entorno.	PROVISIONAL_SISTEMA
+base/zukan.dat	32	6	0x3182	悪魔達から恐れられている自然の守護者だ	Son guardianes de la naturaleza temidos por los demonios,	PROVISIONAL_SISTEMA
+base/zukan.dat	32	7	0x31AF	が、木漏れ日の中で鳥と歌い、植物と語り	pero verlos cantar con pájaros y conversar con plantas	PROVISIONAL_SISTEMA
+base/zukan.dat	32	8	0x31DC	合うその姿は神秘的でさえある。	bajo la luz que se filtra entre las hojas resulta casi místico.	PROVISIONAL_SISTEMA
+base/zukan.dat	33	0	0x3210	銃魔神族	Demonio artillero	PROVISIONAL_SISTEMA
+base/zukan.dat	33	1	0x3225	破壊と混沌を好む上級悪魔。　元々能力が	Demonios superiores amantes de la destrucción y el caos. Desde siempre	PROVISIONAL_SISTEMA
+base/zukan.dat	33	2	0x3252	高く、博識で自身の力の向上に余念が無い。	poseen grandes capacidades, vasta erudición y afán de mejorar.	PROVISIONAL_SISTEMA
+base/zukan.dat	33	3	0x327F	とある人間界を滅ぼした際、最先端の科学	Al destruir cierto mundo humano, se apoderaron	PROVISIONAL_SISTEMA
+base/zukan.dat	33	4	0x32AC	技術を奪い、それらを応用して自らに取り	de su ciencia más avanzada y aplicaron esa tecnología	PROVISIONAL_SISTEMA
+base/zukan.dat	33	5	0x32D9	込んだ。　腹部のコアや腕と一体化した銃	a sus propios cuerpos. El núcleo abdominal y las armas	PROVISIONAL_SISTEMA
+base/zukan.dat	33	6	0x3306	は彼らの研究の成果である。　戦闘能力で	integradas en los brazos son fruto de sus investigaciones.	PROVISIONAL_SISTEMA
+base/zukan.dat	33	7	0x3333	は他を圧倒し、一族の者全てが魔神並みの	Superan a otros en combate: forman un grupo de élite	PROVISIONAL_SISTEMA
+base/zukan.dat	33	8	0x3360	実力を保有しているエリート集団だ。	cuyos miembros tienen capacidades comparables a una deidad demoníaca.	PROVISIONAL_SISTEMA
+base/zukan.dat	34	0	0x3394	死竜族	Dragón muerto	PROVISIONAL_SISTEMA
+base/zukan.dat	34	1	0x33A9	位の高い竜が死ぬと、その魔力の高さゆえ	Cuando muere un dragón de alto rango, su elevado poder mágico	PROVISIONAL_SISTEMA
+base/zukan.dat	34	2	0x33D6	に肉体は滅びても魂が残り、骨となって生	permite que su alma permanezca aunque su cuerpo perezca,	PROVISIONAL_SISTEMA
+base/zukan.dat	34	3	0x3403	き続ける事がある。　それが死竜族だ。	y a veces sigue viviendo como esqueleto. Es un dragón muerto.	PROVISIONAL_SISTEMA
+base/zukan.dat	34	4	0x3430	竜族だった頃と比べ、肉が削ぎ落ちて身軽	En comparación con su anterior forma, ha perdido la carne	PROVISIONAL_SISTEMA
+base/zukan.dat	34	5	0x345D	になり、骨はより強固になったため戦闘力	y ganado ligereza; sus huesos se han endurecido y su capacidad	PROVISIONAL_SISTEMA
+base/zukan.dat	34	6	0x348A	が大幅に上がった。　また、知力は落ちた	de combate ha aumentado considerablemente. Su inteligencia ha disminuido,	PROVISIONAL_SISTEMA
+base/zukan.dat	34	7	0x34B7	が物事を深く考えなくなったので、陽気な	pero como ya no piensa mucho en las cosas,	PROVISIONAL_SISTEMA
+base/zukan.dat	34	8	0x34E4	者が多い事でも知られている。	muchos son conocidos por su carácter alegre.	PROVISIONAL_SISTEMA
+base/zukan.dat	35	0	0x3518	怪鳥族	Ave monstruosa	PROVISIONAL_SISTEMA
+base/zukan.dat	35	1	0x352D	実験中の突然変異で生まれたが、失敗作と	Nacieron por mutación durante un experimento, pero fueron	PROVISIONAL_SISTEMA
+base/zukan.dat	35	2	0x355A	されその日に捨てられた。　だが、生命力	considerados un fracaso y desechados ese mismo día. Sin embargo,	PROVISIONAL_SISTEMA
+base/zukan.dat	35	3	0x3587	が凄まじく、単独でも繁殖可能のため瞬く	su vitalidad es formidable y pueden reproducirse solos,	PROVISIONAL_SISTEMA
+base/zukan.dat	35	4	0x35B4	間に増殖し、魔界全土に住み着いた。	por lo que proliferaron rápidamente por todo el mundo demoníaco.	PROVISIONAL_SISTEMA
+base/zukan.dat	35	5	0x35E1	害獣として駆除され続けるうちに、不快な	Al ser exterminados como plagas, adquirieron la capacidad especial	PROVISIONAL_SISTEMA
+base/zukan.dat	35	6	0x360E	臭気を撒き散らす特殊能力を身に着けた為、	de desprender un olor desagradable,	PROVISIONAL_SISTEMA
+base/zukan.dat	35	7	0x363B	今度は戦いの捨て駒として使われ始めた。	y empezaron a utilizarse como piezas sacrificables en combate.	PROVISIONAL_SISTEMA
+base/zukan.dat	35	8	0x3668	彼らの不幸な境遇には同情する者も多い。	Muchos se compadecen de su desdichada situación.	PROVISIONAL_SISTEMA
+base/zukan.dat	36	0	0x369C	邪猫族	Gato maligno	PROVISIONAL_SISTEMA
+base/zukan.dat	36	1	0x36B1	彼らを研究する学者は多いが、起源は未だ	Aunque muchos estudiosos los investigan, su origen	PROVISIONAL_SISTEMA
+base/zukan.dat	36	2	0x36DE	解明されておらず、謎に満ちている。	sigue sin aclararse y está lleno de misterios.	PROVISIONAL_SISTEMA
+base/zukan.dat	36	3	0x370B	性格は温厚で気まぐれ。　愛くるしい鳴き	Son dóciles y caprichosos. Por sus maullidos adorables	PROVISIONAL_SISTEMA
+base/zukan.dat	36	4	0x3738	声と、柔らかな毛並みを持つため、魔界の	y su pelaje suave, se utilizan por todo el mundo demoníaco	PROVISIONAL_SISTEMA
+base/zukan.dat	36	5	0x3765	住人達の荒れた心を癒すペットとして各地	como mascotas que alivian los corazones agitados	PROVISIONAL_SISTEMA
+base/zukan.dat	36	6	0x3792	で活躍している。	de sus habitantes.	PROVISIONAL_SISTEMA
+base/zukan.dat	36	7	0x37BF	悪魔としての位が高くなるにつれて残忍な	Cuanto más ascienden de rango demoníaco, más crueles se vuelven,	PROVISIONAL_SISTEMA
+base/zukan.dat	36	8	0x37EC	性格となるため、飼う際に注意が必要だ。	así que hay que tener cuidado al criarlos.	PROVISIONAL_SISTEMA
+base/zukan.dat	37	0	0x3820	炎帝族	Emperador de las llamas	PROVISIONAL_SISTEMA
+base/zukan.dat	37	1	0x3835	竜族の中でも頂点に君臨する最強の魔族。	El linaje demoníaco más fuerte, en la cima de los dragones.	PROVISIONAL_SISTEMA
+base/zukan.dat	37	2	0x3862	この魔界にはあまり生息しておらず生態は	Escasean en este mundo demoníaco y su biología es desconocida,	PROVISIONAL_SISTEMA
+base/zukan.dat	37	3	0x388F	不明だが、通常の武器では強靭な皮膚を傷	pero se dice que es imposible herir su piel robusta	PROVISIONAL_SISTEMA
+base/zukan.dat	37	4	0x38BC	付ける事は不可能と言われており、魔神、	con armas normales. Ni siquiera las deidades demoníacas	PROVISIONAL_SISTEMA
+base/zukan.dat	37	5	0x38E9	魔王ですら手を出さない。	o los reyes demonio se atreven a enfrentarse a ellos.	PROVISIONAL_SISTEMA
+base/zukan.dat	37	6	0x3916	この一族の力を比べる事など無意味であり、	Comparar las fuerzas de este linaje carece de sentido;	PROVISIONAL_SISTEMA
+base/zukan.dat	37	7	0x3943	ましてや彼らに戦いを挑むなど、己の脆弱	mucho menos desafiarlos a combatir, pues solo conseguirías	PROVISIONAL_SISTEMA
+base/zukan.dat	37	8	0x3970	さを思い知るだけだろう。	descubrir tu propia debilidad.	PROVISIONAL_SISTEMA
+base/zukan.dat	38	0	0x39A4	量産型兵器	Arma de producción en serie	PROVISIONAL_SISTEMA
+base/zukan.dat	38	1	0x39B9	見た目はカーチスだが中身はロボット。	Tiene el aspecto de Kurtis, pero por dentro es un robot.	PROVISIONAL_SISTEMA
+base/zukan.dat	38	2	0x39E6	悪に染まった地球防衛軍が、サイボーグだ	La Fuerza de Defensa de la Tierra, corrompida por el mal,	PROVISIONAL_SISTEMA
+base/zukan.dat	38	3	0x3A13	った地球勇者カーチスの情報を悪用し、量	usó indebidamente los datos del héroe terrestre cíborg Kurtis	PROVISIONAL_SISTEMA
+base/zukan.dat	38	4	0x3A40	産型の兵器として作り出した物。	para fabricar armas en serie.	PROVISIONAL_SISTEMA
+base/zukan.dat	38	5	0x3A6D	大事な心が欠けているとして欠陥品の烙印	Al carecer del corazón indispensable, se le tildó de defectuoso;	PROVISIONAL_SISTEMA
+base/zukan.dat	38	6	0x3A9A	を押され、怒りに任せてカーチスを執念深	lleno de ira, persigue obstinadamente a Kurtis.	PROVISIONAL_SISTEMA
+base/zukan.dat	38	7	0x3AC7	く追う。　地球勇者達との激しい戦いの中	En medio de intensos combates contra los héroes de la Tierra,	PROVISIONAL_SISTEMA
+base/zukan.dat	38	8	0x3AF4	で、心とは何なのかを知る。	descubre qué significa tener corazón.	PROVISIONAL_SISTEMA
