@@ -1,0 +1,2262 @@
+recurso	registro	campo	offset	japones	espanol_editorial	estado
+base/HABIT.dat	0	0	0x8	無職	Sin oficio	PROVISIONAL_SISTEMA
+base/HABIT.dat	1	0	0x48	ＨＰ屋	Especialista en HP	PROVISIONAL_SISTEMA
+base/HABIT.dat	2	0	0x88	ＳＰ屋	Especialista en SP	PROVISIONAL_SISTEMA
+base/HABIT.dat	3	0	0xC8	ＡＴＫ屋	Especialista en ATK	PROVISIONAL_SISTEMA
+base/HABIT.dat	4	0	0x108	ＤＥＦ屋	Especialista en DEF	PROVISIONAL_SISTEMA
+base/HABIT.dat	5	0	0x148	ＩＮＴ屋	Especialista en INT	PROVISIONAL_SISTEMA
+base/HABIT.dat	6	0	0x188	ＳＰＤ屋	Especialista en SPD	PROVISIONAL_SISTEMA
+base/HABIT.dat	7	0	0x1C8	ＨＩＴ屋	Especialista en HIT	PROVISIONAL_SISTEMA
+base/HABIT.dat	8	0	0x208	ＲＥＳ屋	Especialista en RES	PROVISIONAL_SISTEMA
+base/HABIT.dat	9	0	0x248	たくましい屋	Especialista en vigor	PROVISIONAL_SISTEMA
+base/HABIT.dat	10	0	0x288	すばしっこい屋	Especialista en agilidad	PROVISIONAL_SISTEMA
+base/HABIT.dat	11	0	0x2C8	あたまいい屋	Especialista en intelecto	PROVISIONAL_SISTEMA
+base/HABIT.dat	12	0	0x308	がんばり屋	Especialista en esfuerzo	PROVISIONAL_SISTEMA
+base/HABIT.dat	13	0	0x348	がまんづよい屋	Especialista en resistencia	PROVISIONAL_SISTEMA
+base/HABIT.dat	14	0	0x388	ねらいうち屋	Especialista en puntería	PROVISIONAL_SISTEMA
+base/HABIT.dat	15	0	0x3C8	毒屋	Especialista en veneno	PROVISIONAL_SISTEMA
+base/HABIT.dat	16	0	0x408	眠り屋	Especialista en sueño	PROVISIONAL_SISTEMA
+base/HABIT.dat	17	0	0x448	マヒ屋	Especialista en parálisis	PROVISIONAL_SISTEMA
+base/HABIT.dat	18	0	0x488	ド忘れ屋	Especialista en olvido	PROVISIONAL_SISTEMA
+base/HABIT.dat	19	0	0x4C8	堕落屋	Especialista en depravación	REVISION_TERMINO_V22
+base/HABIT.dat	20	0	0x508	クリティカル屋	Especialista en críticos	PROVISIONAL_SISTEMA
+base/HABIT.dat	21	0	0x548	レアリティ屋	Especialista en rareza	PROVISIONAL_SISTEMA
+base/HABIT.dat	22	0	0x588	レアリティ屋	Especialista en rareza	PROVISIONAL_SISTEMA
+base/HABIT.dat	23	0	0x5C8	レアリティ屋	Especialista en rareza	PROVISIONAL_SISTEMA
+base/HABIT.dat	24	0	0x608	レアリティ屋	Especialista en rareza	PROVISIONAL_SISTEMA
+base/HABIT.dat	25	0	0x648	耐毒屋	Resistencia al veneno	PROVISIONAL_SISTEMA
+base/HABIT.dat	26	0	0x688	耐眠り屋	Resistencia al sueño	PROVISIONAL_SISTEMA
+base/HABIT.dat	27	0	0x6C8	耐マヒ屋	Resistencia a la parálisis	PROVISIONAL_SISTEMA
+base/HABIT.dat	28	0	0x708	耐ド忘れ屋	Resistencia al olvido	PROVISIONAL_SISTEMA
+base/HABIT.dat	29	0	0x748	耐堕落屋	Resistencia a la depravación	REVISION_TERMINO_V22
+base/HABIT.dat	30	0	0x788	耐炎屋	Resistencia al fuego	PROVISIONAL_SISTEMA
+base/HABIT.dat	31	0	0x7C8	耐風屋	Resistencia al viento	PROVISIONAL_SISTEMA
+base/HABIT.dat	32	0	0x808	耐水屋	Resistencia al agua	PROVISIONAL_SISTEMA
+base/HABIT.dat	33	0	0x848	ヘル増加屋	Aumento de HL	PROVISIONAL_SISTEMA
+base/HABIT.dat	34	0	0x888	ＥＸＰ増加屋	Aumento de EXP	PROVISIONAL_SISTEMA
+base/HABIT.dat	35	0	0x8C8	マナ増加屋	Aumento de maná	PROVISIONAL_SISTEMA
+base/HABIT.dat	36	0	0x908	武器上達屋	Maestría de armas	PROVISIONAL_SISTEMA
+base/HABIT.dat	37	0	0x948	技上達屋	Dominio de habilidades	PROVISIONAL_SISTEMA
+base/HABIT.dat	38	0	0x988	限界上昇屋	Aumento del límite	PROVISIONAL_SISTEMA
+base/HABIT.dat	39	0	0x9C8	ＳＴ屋ブースト屋	Potenciador de ST	PROVISIONAL_SISTEMA
+base/HABIT.dat	40	0	0xA08	仲人屋	Casamentero	PROVISIONAL_SISTEMA
+base/HABIT.dat	41	0	0xA48	イノセント教師屋	Instructor de Inocentes	PROVISIONAL_SISTEMA
+base/HABIT.dat	42	0	0xA88	界賊屋	Especialista en piratas	PROVISIONAL_SISTEMA
+base/HABIT.dat	43	0	0xAC8	アイテム将軍	General de objeto	PROVISIONAL_SISTEMA
+base/HABIT.dat	44	0	0xB08	アイテム大王	Rey de objeto	PROVISIONAL_SISTEMA
+base/HABIT.dat	45	0	0xB48	アイテム神	Dios de objeto	PROVISIONAL_SISTEMA
+base/HABIT.dat	46	0	0xB88	アイテム神２	Dios de objeto 2	PROVISIONAL_SISTEMA
+base/HABIT.dat	47	0	0xBC8	裁判屋	Especialista en juicios	PROVISIONAL_SISTEMA
+base/HABIT.dat	48	0	0xC08	魔チェンジ屋	Especialista en Magichange	PROVISIONAL_SISTEMA
+base/HABIT.dat	49	0	0xC48	アデル大好き屋	Fan de Adell	PROVISIONAL_NOMBRE_CLASE
+base/HABIT.dat	50	0	0xC88	ロザリー大好き屋	Fan de Rozy	PROVISIONAL_NOMBRE_CLASE
+base/HABIT.dat	51	0	0xCC8	アクターレ大好き屋	Fan de Axel	PROVISIONAL_NOMBRE_CLASE
+base/HABIT.dat	52	0	0xD08	エトナ大好き屋	Fan de Etna	PROVISIONAL_NOMBRE_CLASE
+base/HABIT.dat	53	0	0xD48	雪丸大好き屋	Fan de Yukimaru	PROVISIONAL_NOMBRE_CLASE
+base/HABIT.dat	54	0	0xD88	斧雪大好き屋	Fan de Fubuki	PROVISIONAL_NOMBRE_CLASE
+base/HABIT.dat	55	0	0xDC8	ラハール大好き屋	Fan de Laharl	PROVISIONAL_NOMBRE_CLASE
+base/HABIT.dat	56	0	0xE08	フロン大好き屋	Fan de Flonne	PROVISIONAL_NOMBRE_CLASE
+base/HABIT.dat	57	0	0xE48	タロー大好き屋	Fan de Taro	PROVISIONAL_NOMBRE_CLASE
+base/HABIT.dat	58	0	0xE88	ハナコ大好き屋	Fan de Hanako	PROVISIONAL_NOMBRE_CLASE
+base/HABIT.dat	59	0	0xEC8	ティンク大好き屋	Fan de Tink	PROVISIONAL_NOMBRE_CLASE
+base/HABIT.dat	60	0	0xF08	チビアサギ大好き屋	Fan de Asagi pequeña	PROVISIONAL_NOMBRE_CLASE
+base/HABIT.dat	61	0	0xF48	ゼタ大好き屋	Fan de Zetta	PROVISIONAL_NOMBRE_CLASE
+base/HABIT.dat	62	0	0xF88	マージョリ大好き屋	Fan de Marjoly	PROVISIONAL_NOMBRE_CLASE
+base/HABIT.dat	63	0	0xFC8	プリエ大好き屋	Fan de Priere	REVISION_TERMINO_V22
+base/HABIT.dat	64	0	0x1008	バール大好き屋	Fan de Baal	PROVISIONAL_NOMBRE_CLASE
+base/HABIT.dat	65	0	0x1048	ニジレッド大好き屋	Fan de Nijiranger rojo	PROVISIONAL_NOMBRE_CLASE
+base/HABIT.dat	66	0	0x1088	カーチス大好き屋	Fan de Kurtis	PROVISIONAL_NOMBRE_CLASE
+base/HABIT.dat	67	0	0x10C8	バイアス大好き屋	Fan de Bias	PROVISIONAL_NOMBRE_CLASE
+base/HABIT.dat	68	0	0x1108	ゴードン大好き屋	Fan de Gordon	PROVISIONAL_NOMBRE_CLASE
+base/HABIT.dat	69	0	0x1148	マオ大好き屋	Fan de Mao	PROVISIONAL_NOMBRE_CLASE
+base/HABIT.dat	70	0	0x1188	ラズベリル大好き屋	Fan de Raspberyl	PROVISIONAL_NOMBRE_CLASE
+base/HABIT.dat	71	0	0x11C8	チャンプル大好き屋	Fan de Champloo	PROVISIONAL_NOMBRE_CLASE
+base/HABIT.dat	72	0	0x1208	アルマース大好き屋	Fan de Almaz	PROVISIONAL_NOMBRE_CLASE
+base/HABIT.dat	73	0	0x1248	サファイア大好き屋	Fan de Sapphire	PROVISIONAL_NOMBRE_CLASE
+base/HABIT.dat	74	0	0x1288	エクレール大好き屋	Fan de Eclair	PROVISIONAL_NOMBRE_CLASE
+base/HABIT.dat	75	0	0x12C8	ギグ大好き屋	Fan de Gig	PROVISIONAL_NOMBRE_CLASE
+base/HABIT.dat	76	0	0x1308	アッシュ大好き屋	Fan de Ash	PROVISIONAL_NOMBRE_CLASE
+base/HABIT.dat	77	0	0x1348	プラム大好き屋	Fan de Pram	PROVISIONAL_NOMBRE_CLASE
+base/HABIT.dat	78	0	0x1388	ミアベル大好き屋	Fan de Miabel	PROVISIONAL_NOMBRE_CLASE
+base/HABIT.dat	79	0	0x13C8	魔神ハナコ大好き屋	Fan de Deidad demoníaca Hanako	PROVISIONAL_NOMBRE_CLASE
+base/HABIT.dat	80	0	0x1408	プレネール大好き屋	Fan de Pleinair	PROVISIONAL_NOMBRE_CLASE
+base/HABIT.dat	81	0	0x1448	マローネ大好き屋	Fan de Marona	PROVISIONAL_NOMBRE_CLASE
+base/HABIT.dat	82	0	0x1488	アサギ大好き屋	Fan de Asagi	PROVISIONAL_NOMBRE_CLASE
+base/HABIT.dat	83	0	0x14C8	男戦士大好き屋	Fan de Guerrero	PROVISIONAL_NOMBRE_CLASE
+base/HABIT.dat	84	0	0x1508	女戦士大好き屋	Fan de Guerrera	PROVISIONAL_NOMBRE_CLASE
+base/HABIT.dat	85	0	0x1548	ドクロ大好き屋	Fan de Mago calavera	PROVISIONAL_NOMBRE_CLASE
+base/HABIT.dat	86	0	0x1588	女魔法使い大好き屋	Fan de Maga	PROVISIONAL_NOMBRE_CLASE
+base/HABIT.dat	87	0	0x15C8	男忍者大好き屋	Fan de Ninja	PROVISIONAL_NOMBRE_CLASE
+base/HABIT.dat	88	0	0x1608	女忍者大好き屋	Fan de Kunoichi	PROVISIONAL_NOMBRE_CLASE
+base/HABIT.dat	89	0	0x1648	魔人大好き屋	Fan de Majin	PROVISIONAL_NOMBRE_CLASE
+base/HABIT.dat	90	0	0x1688	重騎士大好き屋	Fan de Caballero pesado	PROVISIONAL_NOMBRE_CLASE
+base/HABIT.dat	91	0	0x16C8	咎人大好き屋	Fan de Pecador	PROVISIONAL_NOMBRE_CLASE
+base/HABIT.dat	92	0	0x1708	賢者大好き屋	Fan de Sabio	PROVISIONAL_NOMBRE_CLASE
+base/HABIT.dat	93	0	0x1748	男侍大好き屋	Fan de Samurái	PROVISIONAL_NOMBRE_CLASE
+base/HABIT.dat	94	0	0x1788	ガンナー大好き屋	Fan de Pistolero	PROVISIONAL_NOMBRE_CLASE
+base/HABIT.dat	95	0	0x17C8	盗賊大好き屋	Fan de Ladrón	PROVISIONAL_NOMBRE_CLASE
+base/HABIT.dat	96	0	0x1808	僧侶大好き屋	Fan de Sanadora	PROVISIONAL_NOMBRE_CLASE
+base/HABIT.dat	97	0	0x1848	アーチャー大好き屋	Fan de Arquera	PROVISIONAL_NOMBRE_CLASE
+base/HABIT.dat	98	0	0x1888	魔物使い大好き屋	Fan de Domador de monstruos	PROVISIONAL_NOMBRE_CLASE
+base/HABIT.dat	99	0	0x18C8	魔法剣士大好き屋	Fan de Espadachín mágico	PROVISIONAL_NOMBRE_CLASE
+base/HABIT.dat	100	0	0x1908	女侍大好き屋	Fan de Samurái femenina	PROVISIONAL_NOMBRE_CLASE
+base/HABIT.dat	101	0	0x1948	天使兵大好き屋	Fan de Soldado angelical	PROVISIONAL_NOMBRE_CLASE
+base/HABIT.dat	102	0	0x1988	妖霊族大好き屋	Fan de Espíritu	PROVISIONAL_NOMBRE_CLASE
+base/HABIT.dat	103	0	0x19C8	屍族大好き屋	Fan de Cadáver	PROVISIONAL_NOMBRE_CLASE
+base/HABIT.dat	104	0	0x1A08	夜魔族大好き屋	Fan de Demonio nocturno	PROVISIONAL_NOMBRE_CLASE
+base/HABIT.dat	105	0	0x1A48	猫娘族大好き屋	Fan de Chica gato	PROVISIONAL_NOMBRE_CLASE
+base/HABIT.dat	106	0	0x1A88	邪竜族大好き屋	Fan de Dragón maligno	PROVISIONAL_NOMBRE_CLASE
+base/HABIT.dat	107	0	0x1AC8	プリニー族大好き屋	Fan de Prinny	PROVISIONAL_NOMBRE_CLASE
+base/HABIT.dat	108	0	0x1B08	猪人族大好き屋	Fan de Hombre jabalí	PROVISIONAL_NOMBRE_CLASE
+base/HABIT.dat	109	0	0x1B48	魔翔族大好き屋	Fan de Demonio alado	PROVISIONAL_NOMBRE_CLASE
+base/HABIT.dat	110	0	0x1B88	水魔族大好き屋	Fan de Demonio acuático	PROVISIONAL_NOMBRE_CLASE
+base/HABIT.dat	111	0	0x1BC8	妖花族大好き屋	Fan de Flor demoníaca	PROVISIONAL_NOMBRE_CLASE
+base/HABIT.dat	112	0	0x1C08	幻獣族大好き屋	Fan de Bestia mítica	PROVISIONAL_NOMBRE_CLASE
+base/HABIT.dat	113	0	0x1C48	傀儡族大好き屋	Fan de Marioneta	PROVISIONAL_NOMBRE_CLASE
+base/HABIT.dat	114	0	0x1C88	聖龍族大好き屋	Fan de Dragón sagrado	PROVISIONAL_NOMBRE_CLASE
+base/HABIT.dat	115	0	0x1CC8	樹巨人族大好き屋	Fan de Gigante arbóreo	PROVISIONAL_NOMBRE_CLASE
+base/HABIT.dat	116	0	0x1D08	銃魔神族大好き屋	Fan de Demonio artillero	PROVISIONAL_NOMBRE_CLASE
+base/HABIT.dat	117	0	0x1D48	死竜族大好き屋	Fan de Dragón muerto	PROVISIONAL_NOMBRE_CLASE
+base/HABIT.dat	118	0	0x1D88	怪鳥族大好き屋	Fan de Ave monstruosa	PROVISIONAL_NOMBRE_CLASE
+base/HABIT.dat	119	0	0x1DC8	邪猫族大好き屋	Fan de Gato maligno	PROVISIONAL_NOMBRE_CLASE
+base/HABIT.dat	120	0	0x1E08	炎帝族大好き屋	Fan de Emperador de las llamas	PROVISIONAL_NOMBRE_CLASE
+base/HABIT.dat	121	0	0x1E48	量産型兵器大好き屋	Fan de Arma de producción en serie	PROVISIONAL_NOMBRE_CLASE
+base/HABIT.dat	122	0	0x1E88	ピンク大好き屋	Fan de Rosa	PROVISIONAL_NOMBRE_CLASE
+base/HABIT.dat	123	0	0x1EC8	大女優大好き屋	Fan de Gran actriz	PROVISIONAL_NOMBRE_CLASE
+base/HABIT.dat	124	0	0x1F08	主役Ｂ大好き屋	Fan de Protagonista B	PROVISIONAL_NOMBRE_CLASE
+base/THIEF.dat	0	0	0x8	夢	Sueño	PROVISIONAL_SISTEMA
+base/THIEF.dat	1	0	0x24	希望	Esperanza	PROVISIONAL_SISTEMA
+base/THIEF.dat	2	0	0x40	元気	Ánimo	PROVISIONAL_SISTEMA
+base/THIEF.dat	3	0	0x5C	ファイト	Espíritu de lucha	PROVISIONAL_SISTEMA
+base/THIEF.dat	4	0	0x78	行動力	Iniciativa	PROVISIONAL_SISTEMA
+base/THIEF.dat	5	0	0x94	から元気	Ánimo fingido	PROVISIONAL_SISTEMA
+base/THIEF.dat	6	0	0xB0	スタミナ	Aguante	PROVISIONAL_SISTEMA
+base/THIEF.dat	7	0	0xCC	タフガイさ	Dureza	PROVISIONAL_SISTEMA
+base/THIEF.dat	8	0	0xE8	愛情	Afecto	PROVISIONAL_SISTEMA
+base/THIEF.dat	9	0	0x104	やさしさ	Bondad	PROVISIONAL_SISTEMA
+base/THIEF.dat	10	0	0x120	ぬくもり	Calidez	PROVISIONAL_SISTEMA
+base/THIEF.dat	11	0	0x13C	ほほえみ	Sonrisa	PROVISIONAL_SISTEMA
+base/THIEF.dat	12	0	0x158	しあわせ	Felicidad	PROVISIONAL_SISTEMA
+base/THIEF.dat	13	0	0x174	あの子の笑顔	La sonrisa de esa persona	PROVISIONAL_SISTEMA
+base/THIEF.dat	14	0	0x190	包容力	Comprensión	PROVISIONAL_SISTEMA
+base/THIEF.dat	15	0	0x1AC	心の扉	Puerta del corazón	PROVISIONAL_SISTEMA
+base/THIEF.dat	16	0	0x1C8	熱き魂	Alma ardiente	PROVISIONAL_SISTEMA
+base/THIEF.dat	17	0	0x1E4	情熱	Pasión	PROVISIONAL_SISTEMA
+base/THIEF.dat	18	0	0x200	男気	Hombría	PROVISIONAL_SISTEMA
+base/THIEF.dat	19	0	0x21C	めくるめく想い	Sentimientos vertiginosos	PROVISIONAL_SISTEMA
+base/THIEF.dat	20	0	0x238	下心	Segundas intenciones	PROVISIONAL_SISTEMA
+base/THIEF.dat	21	0	0x254	欲望	Deseo	PROVISIONAL_SISTEMA
+base/THIEF.dat	22	0	0x270	ジェラシー	Celos	PROVISIONAL_SISTEMA
+base/THIEF.dat	23	0	0x28C	ダンディズム	Elegancia	PROVISIONAL_SISTEMA
+base/THIEF.dat	24	0	0x2A8	困った性癖	Inclinación problemática	PROVISIONAL_SISTEMA
+base/THIEF.dat	25	0	0x2C4	根性	Tesón	PROVISIONAL_SISTEMA
+base/THIEF.dat	26	0	0x2E0	勇気	Valor	PROVISIONAL_SISTEMA
+base/THIEF.dat	27	0	0x2FC	努力	Esfuerzo	PROVISIONAL_SISTEMA
+base/THIEF.dat	28	0	0x318	プライド	Orgullo	PROVISIONAL_SISTEMA
+base/THIEF.dat	29	0	0x334	信念	Convicción	PROVISIONAL_SISTEMA
+base/THIEF.dat	30	0	0x350	意地	Obstinación	PROVISIONAL_SISTEMA
+base/THIEF.dat	31	0	0x36C	ガッツ	Agallas	PROVISIONAL_SISTEMA
+base/THIEF.dat	32	0	0x388	みなぎる何か	Algo rebosante	PROVISIONAL_SISTEMA
+base/THIEF.dat	33	0	0x3A4	地位	Posición social	PROVISIONAL_SISTEMA
+base/THIEF.dat	34	0	0x3C0	悲しみ	Tristeza	PROVISIONAL_SISTEMA
+base/THIEF.dat	35	0	0x3DC	不安	Inquietud	PROVISIONAL_SISTEMA
+base/THIEF.dat	36	0	0x3F8	たそがれ	Crepúsculo	PROVISIONAL_SISTEMA
+base/THIEF.dat	37	0	0x414	せつない気持ち	Melancolía	PROVISIONAL_SISTEMA
+base/THIEF.dat	38	0	0x430	涙	Lágrimas	PROVISIONAL_SISTEMA
+base/THIEF.dat	39	0	0x44C	トラウマ	Trauma	PROVISIONAL_SISTEMA
+base/THIEF.dat	40	0	0x468	哀愁	Nostalgia	PROVISIONAL_SISTEMA
+base/THIEF.dat	41	0	0x484	恥じらい	Timidez	PROVISIONAL_SISTEMA
+base/THIEF.dat	42	0	0x4A0	輝き	Brillo	PROVISIONAL_SISTEMA
+base/THIEF.dat	43	0	0x4BC	美しさ	Belleza	PROVISIONAL_SISTEMA
+base/THIEF.dat	44	0	0x4D8	かっこよさ	Estilo	PROVISIONAL_SISTEMA
+base/THIEF.dat	45	0	0x4F4	かわいさ	Ternura	PROVISIONAL_SISTEMA
+base/THIEF.dat	46	0	0x510	セクシーさ	Sensualidad	PROVISIONAL_SISTEMA
+base/THIEF.dat	47	0	0x52C	エキゾチックさ	Exotismo	PROVISIONAL_SISTEMA
+base/THIEF.dat	48	0	0x548	カリスマ性	Carisma	PROVISIONAL_SISTEMA
+base/THIEF.dat	49	0	0x564	スター性	Madera de estrella	PROVISIONAL_SISTEMA
+base/THIEF.dat	50	0	0x580	ハート	Corazón	PROVISIONAL_SISTEMA
+base/THIEF.dat	51	0	0x59C	くちびる	Labios	PROVISIONAL_SISTEMA
+base/THIEF.dat	52	0	0x5B8	甘いキス	Beso dulce	PROVISIONAL_SISTEMA
+base/THIEF.dat	53	0	0x5D4	恋の予感	Presentimiento de amor	PROVISIONAL_SISTEMA
+base/THIEF.dat	54	0	0x5F0	胸の高鳴り	Palpitaciones	PROVISIONAL_SISTEMA
+base/THIEF.dat	55	0	0x60C	あふれる想い	Sentimientos desbordantes	PROVISIONAL_SISTEMA
+base/THIEF.dat	56	0	0x628	乙女心	Corazón de doncella	PROVISIONAL_SISTEMA
+base/THIEF.dat	57	0	0x644	一途な想い	Amor incondicional	PROVISIONAL_SISTEMA
+base/THIEF.dat	58	0	0x660	あこがれ	Admiración	PROVISIONAL_SISTEMA
+base/THIEF.dat	59	0	0x67C	初恋	Primer amor	PROVISIONAL_SISTEMA
+base/THIEF.dat	60	0	0x698	友情	Amistad	PROVISIONAL_SISTEMA
+base/THIEF.dat	61	0	0x6B4	ピュアな気持ち	Sentimientos puros	PROVISIONAL_SISTEMA
+base/THIEF.dat	62	0	0x6D0	青春	Juventud	PROVISIONAL_SISTEMA
+base/THIEF.dat	63	0	0x6EC	ヒミツ￥	Secreto￥	PROVISIONAL_SISTEMA
+base/THIEF.dat	64	0	0x708	若気のいたり	Locura juvenil	PROVISIONAL_SISTEMA
+base/THIEF.dat	65	0	0x724	恋人	Pareja	PROVISIONAL_SISTEMA
+base/THIEF.dat	66	0	0x740	ほとばしる何か	Algo que brota a raudales	PROVISIONAL_SISTEMA
+base/THIEF.dat	67	0	0x75C	人生	Vida	PROVISIONAL_SISTEMA
+base/THIEF.dat	68	0	0x778	未来	Futuro	PROVISIONAL_SISTEMA
+base/THIEF.dat	69	0	0x794	思い出	Recuerdos	PROVISIONAL_SISTEMA
+base/THIEF.dat	70	0	0x7B0	きずな	Lazos	PROVISIONAL_SISTEMA
+base/THIEF.dat	71	0	0x7CC	過去	Pasado	PROVISIONAL_SISTEMA
+base/THIEF.dat	72	0	0x7E8	年齢	Edad	PROVISIONAL_SISTEMA
+base/THIEF.dat	73	0	0x804	家族	Familia	PROVISIONAL_SISTEMA
+base/THIEF.dat	74	0	0x820	生き様	Forma de vivir	PROVISIONAL_SISTEMA
+base/THIEF.dat	75	0	0x83C	へそくり	Ahorros secretos	PROVISIONAL_SISTEMA
+base/THIEF.dat	76	0	0x858	金銭欲	Codicia	PROVISIONAL_SISTEMA
+base/THIEF.dat	77	0	0x874	おこづかい	Dinero de bolsillo	PROVISIONAL_SISTEMA
+base/pirate.dat	0	0	0x8	オーク界賊団	Piratas orcos	PROVISIONAL_SISTEMA
+base/pirate.dat	1	0	0x82	プリニー界賊団	Piratas Prinny	PROVISIONAL_SISTEMA
+base/pirate.dat	2	0	0xFC	レンジャー界賊団	Piratas Ranger	PROVISIONAL_SISTEMA
+base/pirate.dat	3	0	0x176	ニワトリ界賊団	Piratas gallina	PROVISIONAL_SISTEMA
+base/pirate.dat	4	0	0x1F0	界賊団Ｚ	Piratas Z	PROVISIONAL_SISTEMA
+base/pirate.dat	5	0	0x26A	ダンス界賊団	Piratas bailarines	PROVISIONAL_SISTEMA
+base/pirate.dat	6	0	0x2E4	お坊さん界賊団	Piratas monjes	PROVISIONAL_SISTEMA
+base/pirate.dat	7	0	0x35E	ハンター界賊団	Piratas cazadores	PROVISIONAL_SISTEMA
+base/pirate.dat	8	0	0x3D8	アニマル界賊団	Piratas animales	PROVISIONAL_SISTEMA
+base/pirate.dat	9	0	0x452	ムチムチ界賊団	Piratas voluptuosos	PROVISIONAL_SISTEMA
+base/pirate.dat	10	0	0x4CC	漂流界賊団	Piratas náufragos	PROVISIONAL_SISTEMA
+base/pirate.dat	11	0	0x546	もじもじ界賊団	Piratas tímidos	PROVISIONAL_SISTEMA
+base/pirate.dat	12	0	0x5C0	忍者界賊団	Piratas ninja	PROVISIONAL_SISTEMA
+base/pirate.dat	13	0	0x63A	ゲート界賊団	Piratas del portal	PROVISIONAL_SISTEMA
+base/pirate.dat	14	0	0x6B4	成金界賊団	Piratas nuevos ricos	PROVISIONAL_SISTEMA
+base/pirate.dat	15	0	0x72E	赤い界賊団	Piratas rojos	PROVISIONAL_SISTEMA
+base/pirate.dat	16	0	0x7A8	バール界賊団	Piratas de Baal	PROVISIONAL_SISTEMA
+base/pirate.dat	17	0	0x822	プリニー界賊団	Piratas Prinny	PROVISIONAL_SISTEMA
+base/room.dat	0	0	0x8	病院部屋	Sala del hospital	PROVISIONAL_SISTEMA
+base/room.dat	1	0	0x48	ボーナスアイテム屋	Tienda de objetos de bonificación	PROVISIONAL_SISTEMA
+base/room.dat	2	0	0x88	携帯電話屋	Tienda de teléfonos móviles	PROVISIONAL_SISTEMA
+base/room.dat	3	0	0xC8	議会アイテム屋	Tienda de objetos de la Asamblea	PROVISIONAL_SISTEMA
+base/room.dat	4	0	0x108	ぼったくりバー	Bar de estafadores	PROVISIONAL_SISTEMA
+base/room.dat	5	0	0x148	おみくじ部屋（大吉）	Sala de la fortuna (gran suerte)	PROVISIONAL_SISTEMA
+base/room.dat	6	0	0x188	おみくじ部屋（吉）	Sala de la fortuna (suerte)	PROVISIONAL_SISTEMA
+base/room.dat	7	0	0x1C8	おみくじ部屋（凶）	Sala de la fortuna (mala suerte)	PROVISIONAL_SISTEMA
+base/room.dat	8	0	0x208	おみくじ部屋（大凶）	Sala de la fortuna (gran desgracia)	PROVISIONAL_SISTEMA
+base/room.dat	9	0	0x248	マナポーション屋	Tienda de pociones de maná	PROVISIONAL_SISTEMA
+base/room.dat	10	0	0x288	お宝番人部屋（小）	Sala del guardián del tesoro (pequeña)	PROVISIONAL_SISTEMA
+base/room.dat	11	0	0x2C8	お宝番人部屋（中）	Sala del guardián del tesoro (mediana)	PROVISIONAL_SISTEMA
+base/room.dat	12	0	0x308	お宝番人部屋（大）	Sala del guardián del tesoro (grande)	PROVISIONAL_SISTEMA
+base/room.dat	13	0	0x348	お宝部屋	Sala del tesoro	PROVISIONAL_SISTEMA
+base/room.dat	14	0	0x388	ゴースト部屋	Sala de fantasmas	PROVISIONAL_SISTEMA
+base/room.dat	15	0	0x3C8	ゾンビ部屋	Sala de zombis	PROVISIONAL_SISTEMA
+base/room.dat	16	0	0x408	サキュバス部屋	Sala de súcubos	PROVISIONAL_SISTEMA
+base/room.dat	17	0	0x448	ネコマタ部屋	Sala de chicas gato	PROVISIONAL_SISTEMA
+base/room.dat	18	0	0x488	ドラゴン部屋	Sala de dragones	PROVISIONAL_SISTEMA
+base/room.dat	19	0	0x4C8	プリニー部屋	Sala de Prinnies	PROVISIONAL_SISTEMA
+base/room.dat	20	0	0x508	プチオーク部屋	Sala de pequeños orcos	PROVISIONAL_SISTEMA
+base/room.dat	21	0	0x548	モスマン部屋	Sala de hombres polilla	PROVISIONAL_SISTEMA
+base/room.dat	22	0	0x588	ワースラッグ部屋	Sala de Warslugs	PROVISIONAL_SISTEMA
+base/room.dat	23	0	0x5C8	アルラウネ部屋	Sala de alraunes	PROVISIONAL_SISTEMA
+base/room.dat	24	0	0x608	クーシー部屋	Sala de Cu Sith	PROVISIONAL_SISTEMA
+base/room.dat	25	0	0x648	マリオネット部屋	Sala de marionetas	PROVISIONAL_SISTEMA
+base/room.dat	26	0	0x688	ホーリードラゴン部屋	Sala de dragones sagrados	PROVISIONAL_SISTEMA
+base/room.dat	27	0	0x6C8	木巨人部屋	Sala de gigantes arbóreos	PROVISIONAL_SISTEMA
+base/room.dat	28	0	0x708	銃デーモン部屋	Sala de demonios artilleros	PROVISIONAL_SISTEMA
+base/room.dat	29	0	0x748	骨ドラゴン部屋	Sala de dragones esqueléticos	PROVISIONAL_SISTEMA
+base/room.dat	30	0	0x788	コカトリス部屋	Sala de cocatrices	PROVISIONAL_SISTEMA
+base/room.dat	31	0	0x7C8	奥義書部屋	Sala de manuales de técnicas secretas	PROVISIONAL_SISTEMA
+base/room.dat	32	0	0x808	オーク界賊団アジト	Guarida de los piratas orcos	PROVISIONAL_SISTEMA
+base/room.dat	33	0	0x848	イノ狩り界賊団アジト	Guarida de los piratas cazainocentes	PROVISIONAL_SISTEMA
+base/room.dat	34	0	0x888	宇宙銀河デーパト	Grandes almacenes de la galaxia	PROVISIONAL_SISTEMA
+base/room.dat	35	0	0x8C8	レアリティー屋部屋	Sala del especialista en rareza	PROVISIONAL_SISTEMA
+base/room.dat	36	0	0x908	マオの改造部屋	Taller de modificaciones de Mao	PROVISIONAL_SISTEMA
+base/room.dat	37	0	0x948	色変え部屋	Sala de cambio de color	PROVISIONAL_SISTEMA
+base/room.dat	38	0	0x988	音楽屋	Tienda de música	PROVISIONAL_SISTEMA
+base/room.dat	39	0	0x9C8	デスサーベル部屋	Sala de sables de la muerte	PROVISIONAL_SISTEMA
+base/room.dat	40	0	0xA08	エンテイ部屋	Sala de Entei	PROVISIONAL_SISTEMA
+base/senator.dat	0	0	0x9	うとうと議員	Senador adormilado	PROVISIONAL_SISTEMA
+base/senator.dat	1	0	0x49	昼あんどん議員	Senador apagado	PROVISIONAL_SISTEMA
+base/senator.dat	2	0	0x89	腰ぎんちゃく議員	Senador adulador	PROVISIONAL_SISTEMA
+base/senator.dat	3	0	0xC9	日和見主義議員	Senador oportunista	PROVISIONAL_SISTEMA
+base/senator.dat	4	0	0x109	こうもり議員	Senador veleta	PROVISIONAL_SISTEMA
+base/senator.dat	5	0	0x149	居眠り議員	Senador dormilón	PROVISIONAL_SISTEMA
+base/senator.dat	6	0	0x189	職場放棄議員	Senador absentista	PROVISIONAL_SISTEMA
+base/senator.dat	7	0	0x1C9	小春日和議員	Senador veranillo	PROVISIONAL_SISTEMA
+base/senator.dat	8	0	0x209	春うらら議員	Senador primavera	PROVISIONAL_SISTEMA
+base/senator.dat	9	0	0x249	万年寝太郎	Dormilón perpetuo	PROVISIONAL_SISTEMA
+base/senator.dat	10	0	0x289	オーク太郎議員	Senador Orco Taro	PROVISIONAL_SISTEMA
+base/senator.dat	11	0	0x2C9	オーク二郎議員	Senador Orco Jiro	PROVISIONAL_SISTEMA
+base/senator.dat	12	0	0x309	オーク三郎議員	Senador Orco Saburo	PROVISIONAL_SISTEMA
+base/senator.dat	13	0	0x349	オーク四郎議員	Senador Orco Shiro	PROVISIONAL_SISTEMA
+base/senator.dat	14	0	0x389	オーク五郎議員	Senador Orco Goro	PROVISIONAL_SISTEMA
+base/senator.dat	15	0	0x3C9	オーク六郎議員	Senador Orco Rokuro	PROVISIONAL_SISTEMA
+base/senator.dat	16	0	0x409	オーク七郎議員	Senador Orco Shichiro	PROVISIONAL_SISTEMA
+base/senator.dat	17	0	0x449	オーク八郎議員	Senador Orco Hachiro	PROVISIONAL_SISTEMA
+base/senator.dat	18	0	0x489	オーク九郎議員	Senador Orco Kuro	PROVISIONAL_SISTEMA
+base/senator.dat	19	0	0x4C9	オーク最終郎	Orco Saijuro	PROVISIONAL_SISTEMA
+base/senator.dat	20	0	0x509	まじめ議員	Senador serio	PROVISIONAL_SISTEMA
+base/senator.dat	21	0	0x549	まっとう議員	Senador íntegro	PROVISIONAL_SISTEMA
+base/senator.dat	22	0	0x589	秩序を守る議員	Senador defensor del orden	PROVISIONAL_SISTEMA
+base/senator.dat	23	0	0x5C9	不正許さん議員	Senador enemigo de la corrupción	PROVISIONAL_SISTEMA
+base/senator.dat	24	0	0x609	ワイロ嫌い議員	Senador antisobornos	PROVISIONAL_SISTEMA
+base/senator.dat	25	0	0x649	ジャスティス議員	Senador Justicia	PROVISIONAL_SISTEMA
+base/senator.dat	26	0	0x689	真実一路議員	Senador de la verdad	PROVISIONAL_SISTEMA
+base/senator.dat	27	0	0x6C9	正義の使者議員	Senador justiciero	PROVISIONAL_SISTEMA
+base/senator.dat	28	0	0x709	ヒーロー代表議員	Senador representante de los héroes	PROVISIONAL_SISTEMA
+base/senator.dat	29	0	0x749	魔界風紀委員長	Presidente de disciplina del mundo demoníaco	PROVISIONAL_SISTEMA
+base/senator.dat	30	0	0x789	空飛ぶ議員	Senador volador	PROVISIONAL_SISTEMA
+base/senator.dat	31	0	0x7C9	これでも一応議員	Senador a pesar de todo	PROVISIONAL_SISTEMA
+base/senator.dat	32	0	0x809	飛んでる議員	Senador por las nubes	PROVISIONAL_SISTEMA
+base/senator.dat	33	0	0x849	ヤジ飛ばし要員	Encargado de abuchear	PROVISIONAL_SISTEMA
+base/senator.dat	34	0	0x889	虫のくせに議員	Senador aunque sea un insecto	PROVISIONAL_SISTEMA
+base/senator.dat	35	0	0x8C9	欲しがり議員	Senador pedigüeño	PROVISIONAL_SISTEMA
+base/senator.dat	36	0	0x909	故郷に錦飾る議員	Senador orgullo de su tierra	PROVISIONAL_SISTEMA
+base/senator.dat	37	0	0x949	夢はばたく議員	Senador de sueños alados	PROVISIONAL_SISTEMA
+base/senator.dat	38	0	0x989	天翔ける議員	Senador de los cielos	PROVISIONAL_SISTEMA
+base/senator.dat	39	0	0x9C9	銀河旋風議員	Senador torbellino galáctico	PROVISIONAL_SISTEMA
+base/senator.dat	40	0	0xA09	地元有力議員	Senador influyente local	PROVISIONAL_SISTEMA
+base/senator.dat	41	0	0xA49	二代目議員	Senador de segunda generación	PROVISIONAL_SISTEMA
+base/senator.dat	42	0	0xA89	理論派議員	Senador teórico	PROVISIONAL_SISTEMA
+base/senator.dat	43	0	0xAC9	自然保護派議員	Senador ecologista	PROVISIONAL_SISTEMA
+base/senator.dat	44	0	0xB09	武闘派議員	Senador belicoso	PROVISIONAL_SISTEMA
+base/senator.dat	45	0	0xB49	元芸能人議員	Senador exartista	PROVISIONAL_SISTEMA
+base/senator.dat	46	0	0xB89	スター議員	Senador estrella	PROVISIONAL_SISTEMA
+base/senator.dat	47	0	0xBC9	大物政治家	Político de peso	PROVISIONAL_SISTEMA
+base/senator.dat	48	0	0xC09	国際的政治家	Político internacional	PROVISIONAL_SISTEMA
+base/senator.dat	49	0	0xC49	環境破壊大臣	Ministro de destrucción ambiental	PROVISIONAL_SISTEMA
+base/senator.dat	50	0	0xC89	ほろ酔い議員	Senador achispado	PROVISIONAL_SISTEMA
+base/senator.dat	51	0	0xCC9	飲べえ議員	Senador bebedor	PROVISIONAL_SISTEMA
+base/senator.dat	52	0	0xD09	どぶろく議員	Senador de sake turbio	PROVISIONAL_SISTEMA
+base/senator.dat	53	0	0xD49	赤ちょうちん議員	Senador de taberna	PROVISIONAL_SISTEMA
+base/senator.dat	54	0	0xD89	酔っ払い議員	Senador borracho	PROVISIONAL_SISTEMA
+base/senator.dat	55	0	0xDC9	二日酔い議員	Senador con resaca	PROVISIONAL_SISTEMA
+base/senator.dat	56	0	0xE09	酔いどれ議員	Senador ebrio	PROVISIONAL_SISTEMA
+base/senator.dat	57	0	0xE49	酔拳の達人議員	Senador maestro del puño borracho	PROVISIONAL_SISTEMA
+base/senator.dat	58	0	0xE89	酔っ払い大臣	Ministro borracho	PROVISIONAL_SISTEMA
+base/senator.dat	59	0	0xEC9	酒仙	Sabio del licor	PROVISIONAL_SISTEMA
+base/senator.dat	60	0	0xF09	爆山先生	Maestro Bakuzan	PROVISIONAL_SISTEMA
+base/senator.dat	61	0	0xF49	愛子先生	Maestra Aiko	PROVISIONAL_SISTEMA
+base/senator.dat	62	0	0xF89	夢路先生	Maestro Yumeji	PROVISIONAL_SISTEMA
+base/senator.dat	63	0	0xFC9	天願先生	Maestro Tengan	PROVISIONAL_SISTEMA
+base/darksun2.dat	0	0	0x8	ＨＰ回復	Recuperación de HP	PROVISIONAL_SISTEMA
+base/darksun2.dat	1	0	0x30	ＨＰ全回復	Recuperación total de HP	PROVISIONAL_SISTEMA
+base/darksun2.dat	2	0	0x58	ＳＰ回復	Recuperación de SP	PROVISIONAL_SISTEMA
+base/darksun2.dat	3	0	0x80	ＳＰ全回復	Recuperación total de SP	PROVISIONAL_SISTEMA
+base/darksun2.dat	4	0	0xA8	状態異常回復	Curación de estados alterados	PROVISIONAL_SISTEMA
+base/darksun2.dat	5	0	0xD0	強化	Refuerzo	PROVISIONAL_SISTEMA
+base/darksun2.dat	6	0	0xF8	超強化	Superrefuerzo	PROVISIONAL_SISTEMA
+base/darksun2.dat	7	0	0x120	経験値取得ＵＰ	Aumento de EXP obtenida	PROVISIONAL_SISTEMA
+base/darksun2.dat	8	0	0x148	ヘル取得ＵＰ	Aumento de HL obtenidos	PROVISIONAL_SISTEMA
+base/darksun2.dat	9	0	0x170	マナ取得ＵＰ	Aumento de maná obtenido	PROVISIONAL_SISTEMA
+base/darksun2.dat	10	0	0x198	ＷＰ取得ＵＰ	Aumento de WP obtenidos	PROVISIONAL_SISTEMA
+base/darksun2.dat	11	0	0x1C0	ＨＰダメージ	Daño de HP	PROVISIONAL_SISTEMA
+base/darksun2.dat	12	0	0x1E8	ＨＰ超ダメージ	Daño enorme de HP	PROVISIONAL_SISTEMA
+base/darksun2.dat	13	0	0x210	ＳＰダメージ	Daño de SP	PROVISIONAL_SISTEMA
+base/darksun2.dat	14	0	0x238	ＳＰ超ダメージ	Daño enorme de SP	PROVISIONAL_SISTEMA
+base/darksun2.dat	15	0	0x260	毒攻撃	Ataque venenoso	PROVISIONAL_SISTEMA
+base/darksun2.dat	16	0	0x288	眠り攻撃	Ataque somnífero	PROVISIONAL_SISTEMA
+base/darksun2.dat	17	0	0x2B0	マヒ攻撃	Ataque paralizante	PROVISIONAL_SISTEMA
+base/darksun2.dat	18	0	0x2D8	ド忘れ攻撃	Ataque de olvido	PROVISIONAL_SISTEMA
+base/darksun2.dat	19	0	0x300	堕落攻撃	Ataque de depravación	REVISION_TERMINO_V22
+base/darksun2.dat	20	0	0x328	プリニー病	Enfermedad Prinny	PROVISIONAL_SISTEMA
+base/darksun2.dat	21	0	0x350	呪い攻撃	Ataque de maldición	PROVISIONAL_SISTEMA
+base/darksun2.dat	22	0	0x378	移動禁止	Prohibido moverse	PROVISIONAL_SISTEMA
+base/darksun2.dat	23	0	0x3A0	通常攻撃禁止	Ataque normal prohibido	PROVISIONAL_SISTEMA
+base/darksun2.dat	24	0	0x3C8	特殊攻撃禁止	Ataque especial prohibido	PROVISIONAL_SISTEMA
+base/darksun2.dat	25	0	0x3F0	持ち上げ禁止	Prohibido levantar	PROVISIONAL_SISTEMA
+base/darksun2.dat	26	0	0x418	投げ禁止	Prohibido lanzar	PROVISIONAL_SISTEMA
+base/darksun2.dat	27	0	0x440	天からの贈り物	Regalo del cielo	PROVISIONAL_SISTEMA
+base/darksun2.dat	28	0	0x468	敵ユニット増援	Refuerzos enemigos	PROVISIONAL_SISTEMA
+base/darksun2.dat	29	0	0x490	ジオシンボル増加	Aumento de Geosímbolos	PROVISIONAL_SISTEMA
+base/darksun2.dat	30	0	0x4B8	ベースパネル破壊	Destrucción del Panel base	PROVISIONAL_SISTEMA
+base/darksun2.dat	31	0	0x4E0	ゲームオーバー	Fin de la partida	PROVISIONAL_SISTEMA
+base/darksun2.dat	32	0	0x508	敵ユニット復活	Resurrección de enemigos	PROVISIONAL_SISTEMA
+base/darksun2.dat	33	0	0x530	ダークボム攻撃	Ataque de bomba oscura	PROVISIONAL_SISTEMA
+base/darksun2.dat	34	0	0x558	ダークキャノン攻撃	Ataque de cañón oscuro	PROVISIONAL_SISTEMA
+base/darksun2.dat	35	0	0x580	ダークキャノン攻撃	Ataque de cañón oscuro	PROVISIONAL_SISTEMA
+base/darksun2.dat	36	0	0x5A8	ダークキャノン攻撃	Ataque de cañón oscuro	PROVISIONAL_SISTEMA
+base/darksun2.dat	37	0	0x5D0	ゴースト変化	Transformación en fantasma	PROVISIONAL_SISTEMA
+base/darksun2.dat	38	0	0x5F8	ソンビ変化	Transformación en zombi	PROVISIONAL_SISTEMA
+base/darksun2.dat	39	0	0x620	サキュバス変化	Transformación en súcubo	PROVISIONAL_SISTEMA
+base/darksun2.dat	40	0	0x648	猫娘変化	Transformación en chica gato	PROVISIONAL_SISTEMA
+base/darksun2.dat	41	0	0x670	ドラゴン変化	Transformación en dragón	PROVISIONAL_SISTEMA
+base/darksun2.dat	42	0	0x698	プリニー変化	Transformación en Prinny	PROVISIONAL_SISTEMA
+base/darksun2.dat	43	0	0x6C0	プチオーク変化	Transformación en pequeño orco	PROVISIONAL_SISTEMA
+base/darksun2.dat	44	0	0x6E8	モスマン変化	Transformación en hombre polilla	PROVISIONAL_SISTEMA
+base/darksun2.dat	45	0	0x710	ワースラッグ変化	Transformación en Warslug	PROVISIONAL_SISTEMA
+base/darksun2.dat	46	0	0x738	アルラウネ変化	Transformación en alraune	PROVISIONAL_SISTEMA
+base/darksun2.dat	47	0	0x760	クーシー変化	Transformación en Cu Sith	PROVISIONAL_SISTEMA
+base/darksun2.dat	48	0	0x788	マリオネット変化	Transformación en marioneta	PROVISIONAL_SISTEMA
+base/darksun2.dat	49	0	0x7B0	ホーリードラゴン変化	Transformación en dragón sagrado	PROVISIONAL_SISTEMA
+base/darksun2.dat	50	0	0x7D8	ツリーウォーク変化	Transformación en gigante arbóreo	PROVISIONAL_SISTEMA
+base/darksun2.dat	51	0	0x800	銃悪魔変化	Transformación en demonio artillero	PROVISIONAL_SISTEMA
+base/darksun2.dat	52	0	0x828	骨竜変化	Transformación en dragón esquelético	PROVISIONAL_SISTEMA
+base/darksun2.dat	53	0	0x850	コカトリス変化	Transformación en cocatriz	PROVISIONAL_SISTEMA
+base/darksun2.dat	54	0	0x878	虹レンジャー変化	Transformación en Nijiranger	PROVISIONAL_SISTEMA
+base/darksun2.dat	55	0	0x8A0	ティンク変化	Transformación en Tink	PROVISIONAL_SISTEMA
+base/darksun2.dat	56	0	0x8C8	ジオシンボル変化	Transformación en Geosímbolo	PROVISIONAL_SISTEMA
+base/darksun2.dat	57	0	0x8F0	デスサーベル変化	Transformación en sable de la muerte	PROVISIONAL_SISTEMA
+base/darksun2.dat	58	0	0x918	エンテイ変化	Transformación en Entei	PROVISIONAL_SISTEMA
+base/judgment.dat	0	0	0x8	ＬＶ上げすぎの罪	Cargo por exceso de LV	PROVISIONAL_SISTEMA
+base/judgment.dat	1	0	0x48	ＨＰ多すぎの罪	Cargo por exceso de HP	PROVISIONAL_SISTEMA
+base/judgment.dat	2	0	0x88	ＳＰ多すぎの罪	Cargo por exceso de SP	PROVISIONAL_SISTEMA
+base/judgment.dat	3	0	0xC8	ＡＴＫ多すぎの罪	Cargo por exceso de ATK	PROVISIONAL_SISTEMA
+base/judgment.dat	4	0	0x108	ＤＥＦ多すぎの罪	Cargo por exceso de DEF	PROVISIONAL_SISTEMA
+base/judgment.dat	5	0	0x148	ＩＮＴ多すぎの罪	Cargo por exceso de INT	PROVISIONAL_SISTEMA
+base/judgment.dat	6	0	0x188	ＲＥＳ多すぎの罪	Cargo por exceso de RES	PROVISIONAL_SISTEMA
+base/judgment.dat	7	0	0x1C8	ＨＩＴ多すぎの罪	Cargo por exceso de HIT	PROVISIONAL_SISTEMA
+base/judgment.dat	8	0	0x208	ＳＰＤ多すぎの罪	Cargo por exceso de SPD	PROVISIONAL_SISTEMA
+base/judgment.dat	9	0	0x248	相当ＬＶ上げすぎの罪	Cargo por gran exceso de LV	PROVISIONAL_SISTEMA
+base/judgment.dat	10	0	0x288	相当ＨＰ多すぎの罪	Cargo por gran exceso de HP	PROVISIONAL_SISTEMA
+base/judgment.dat	11	0	0x2C8	相当ＳＰ多すぎの罪	Cargo por gran exceso de SP	PROVISIONAL_SISTEMA
+base/judgment.dat	12	0	0x308	相当ＡＴＫ多すぎの罪	Cargo por gran exceso de ATK	PROVISIONAL_SISTEMA
+base/judgment.dat	13	0	0x348	相当ＤＥＦ多すぎの罪	Cargo por gran exceso de DEF	PROVISIONAL_SISTEMA
+base/judgment.dat	14	0	0x388	相当ＩＮＴ多すぎの罪	Cargo por gran exceso de INT	PROVISIONAL_SISTEMA
+base/judgment.dat	15	0	0x3C8	相当ＲＥＳ多すぎの罪	Cargo por gran exceso de RES	PROVISIONAL_SISTEMA
+base/judgment.dat	16	0	0x408	相当ＨＩＴ多すぎの罪	Cargo por gran exceso de HIT	PROVISIONAL_SISTEMA
+base/judgment.dat	17	0	0x448	相当ＳＰＤ多すぎの罪	Cargo por gran exceso de SPD	PROVISIONAL_SISTEMA
+base/judgment.dat	18	0	0x488	超ＬＶ上げすぎの罪	Cargo por exceso extremo de LV	PROVISIONAL_SISTEMA
+base/judgment.dat	19	0	0x4C8	超ＨＰ多すぎの罪	Cargo por exceso extremo de HP	PROVISIONAL_SISTEMA
+base/judgment.dat	20	0	0x508	超ＳＰ多すぎの罪	Cargo por exceso extremo de SP	PROVISIONAL_SISTEMA
+base/judgment.dat	21	0	0x548	超ＡＴＫ多すぎの罪	Cargo por exceso extremo de ATK	PROVISIONAL_SISTEMA
+base/judgment.dat	22	0	0x588	超ＤＥＦ多すぎの罪	Cargo por exceso extremo de DEF	PROVISIONAL_SISTEMA
+base/judgment.dat	23	0	0x5C8	超ＩＮＴ多すぎの罪	Cargo por exceso extremo de INT	PROVISIONAL_SISTEMA
+base/judgment.dat	24	0	0x608	超ＲＥＳ多すぎの罪	Cargo por exceso extremo de RES	PROVISIONAL_SISTEMA
+base/judgment.dat	25	0	0x648	超ＨＩＴ多すぎの罪	Cargo por exceso extremo de HIT	PROVISIONAL_SISTEMA
+base/judgment.dat	26	0	0x688	超ＳＰＤ多すぎの罪	Cargo por exceso extremo de SPD	PROVISIONAL_SISTEMA
+base/judgment.dat	27	0	0x6C8	敵倒しすぎの罪	Cargo por derrotar demasiados enemigos	PROVISIONAL_SISTEMA
+base/judgment.dat	28	0	0x708	やられすぎの罪	Cargo por sufrir demasiadas derrotas	PROVISIONAL_SISTEMA
+base/judgment.dat	29	0	0x748	味方倒しすぎの罪	Cargo por derrotar demasiados aliados	PROVISIONAL_SISTEMA
+base/judgment.dat	30	0	0x788	連携しすぎの罪	Cargo por demasiados ataques en equipo	REVISION_TERMINO_V22
+base/judgment.dat	31	0	0x7C8	コンボしすぎの罪	Cargo por demasiados combos	PROVISIONAL_SISTEMA
+base/judgment.dat	32	0	0x808	タワー攻撃しすぎの罪	Cargo por demasiados ataques en torre	PROVISIONAL_SISTEMA
+base/judgment.dat	33	0	0x848	プリニー投げすぎの罪	Cargo por lanzar demasiados Prinnies	PROVISIONAL_SISTEMA
+base/judgment.dat	34	0	0x888	パネル破壊しすぎの罪	Cargo por destruir demasiados paneles	PROVISIONAL_SISTEMA
+base/judgment.dat	35	0	0x8C8	ダメージ与えすぎの罪	Cargo por infligir demasiado daño	PROVISIONAL_SISTEMA
+base/judgment.dat	36	0	0x908	男好きの罪	Cargo por afición a los hombres	PROVISIONAL_SISTEMA
+base/judgment.dat	37	0	0x948	女好きの罪	Cargo por afición a las mujeres	PROVISIONAL_SISTEMA
+base/judgment.dat	38	0	0x988	ブリーダーの罪	Cargo de criador	PROVISIONAL_SISTEMA
+base/judgment.dat	39	0	0x9C8	弟子育てすぎの罪	Cargo por entrenar demasiados discípulos	PROVISIONAL_SISTEMA
+base/judgment.dat	40	0	0xA08	トップブリーダーの罪	Cargo de criador de élite	PROVISIONAL_SISTEMA
+base/judgment.dat	41	0	0xA48	拳を極めし罪	Cargo por dominar los puños	PROVISIONAL_SISTEMA
+base/judgment.dat	42	0	0xA88	剣を極めし罪	Cargo por dominar la espada	PROVISIONAL_SISTEMA
+base/judgment.dat	43	0	0xAC8	槍を極めし罪	Cargo por dominar la lanza	PROVISIONAL_SISTEMA
+base/judgment.dat	44	0	0xB08	弓を極めし罪	Cargo por dominar el arco	PROVISIONAL_SISTEMA
+base/judgment.dat	45	0	0xB48	銃を極めし罪	Cargo por dominar las armas de fuego	PROVISIONAL_SISTEMA
+base/judgment.dat	46	0	0xB88	斧を極めし罪	Cargo por dominar el hacha	PROVISIONAL_SISTEMA
+base/judgment.dat	47	0	0xBC8	杖を極めし罪	Cargo por dominar el bastón	PROVISIONAL_SISTEMA
+base/judgment.dat	48	0	0xC08	炎魔法を極めし罪	Cargo por dominar la magia de fuego	PROVISIONAL_SISTEMA
+base/judgment.dat	49	0	0xC48	風魔法を極めし罪	Cargo por dominar la magia de viento	PROVISIONAL_SISTEMA
+base/judgment.dat	50	0	0xC88	水魔法を極めし罪	Cargo por dominar la magia de agua	PROVISIONAL_SISTEMA
+base/judgment.dat	51	0	0xCC8	星魔法を極めし罪	Cargo por dominar la magia estelar	PROVISIONAL_SISTEMA
+base/judgment.dat	52	0	0xD08	回復魔法を極めし罪	Cargo por dominar la magia curativa	PROVISIONAL_SISTEMA
+base/judgment.dat	53	0	0xD48	魔チェンジしすぎの罪	Cargo por abusar de Magichange	PROVISIONAL_SISTEMA
+base/judgment.dat	54	0	0xD88	転生しすぎの罪	Cargo por reencarnar demasiado	PROVISIONAL_SISTEMA
+base/judgment.dat	55	0	0xDC8	存在そのものが罪	Cargo por el mero hecho de existir	PROVISIONAL_SISTEMA
+base/judgment.dat	56	0	0xE08	２周目の罪	Cargo por segunda partida	PROVISIONAL_SISTEMA
+base/judgment.dat	57	0	0xE48	プレイ時間長すぎの罪	Cargo por jugar demasiado tiempo	PROVISIONAL_SISTEMA
+base/judgment.dat	58	0	0xE88	お金持ちの罪	Cargo por ser rico	PROVISIONAL_SISTEMA
+base/judgment.dat	59	0	0xEC8	キャラメイク制覇の罪	Cargo por completar la creación de personajes	PROVISIONAL_SISTEMA
+base/judgment.dat	60	0	0xF08	力ずくで解決しすぎの罪	Cargo por resolver demasiado por la fuerza	PROVISIONAL_SISTEMA
+base/judgment.dat	61	0	0xF48	敵を捕まえすぎの罪	Cargo por capturar demasiados enemigos	PROVISIONAL_SISTEMA
+base/judgment.dat	62	0	0xF88	魔チェンジさせすぎの罪	Cargo por provocar demasiados Magichange	PROVISIONAL_SISTEMA
+base/judgment.dat	63	0	0xFC8	カーチス呼びすぎの罪	Cargo por llamar demasiado a Kurtis	PROVISIONAL_SISTEMA
+base/judgment.dat	64	0	0x1008	虹レンジャー呼びすぎの罪	Cargo por llamar demasiado a los Nijiranger	PROVISIONAL_SISTEMA
+base/judgment.dat	65	0	0x1048	アクターレ呼びすぎの罪	Cargo por llamar demasiado a Axel	PROVISIONAL_SISTEMA
+base/judgment.dat	66	0	0x1088	バール殺しの罪	Cargo por matar a Baal	PROVISIONAL_SISTEMA
+base/darksun1.dat	0	0	0x8	ＡＴＫ好き	Afición a ATK	PROVISIONAL_SISTEMA
+base/darksun1.dat	1	0	0x30	ＤＥＦ好き	Afición a DEF	PROVISIONAL_SISTEMA
+base/darksun1.dat	2	0	0x58	ＩＮＴ好き	Afición a INT	PROVISIONAL_SISTEMA
+base/darksun1.dat	3	0	0x80	ＲＥＳ好き	Afición a RES	PROVISIONAL_SISTEMA
+base/darksun1.dat	4	0	0xA8	ＨＩＴ好き	Afición a HIT	PROVISIONAL_SISTEMA
+base/darksun1.dat	5	0	0xD0	ＳＰＤ好き	Afición a SPD	PROVISIONAL_SISTEMA
+base/darksun1.dat	6	0	0xF8	ＡＴＫ嫌い	Aversión a ATK	PROVISIONAL_SISTEMA
+base/darksun1.dat	7	0	0x120	ＤＥＦ嫌い	Aversión a DEF	PROVISIONAL_SISTEMA
+base/darksun1.dat	8	0	0x148	ＩＮＴ嫌い	Aversión a INT	PROVISIONAL_SISTEMA
+base/darksun1.dat	9	0	0x170	ＲＥＳ嫌い	Aversión a RES	PROVISIONAL_SISTEMA
+base/darksun1.dat	10	0	0x198	ＨＩＴ嫌い	Aversión a HIT	PROVISIONAL_SISTEMA
+base/darksun1.dat	11	0	0x1C0	ＳＰＤ嫌い	Aversión a SPD	PROVISIONAL_SISTEMA
+base/darksun1.dat	12	0	0x1E8	全員	Todos	PROVISIONAL_SISTEMA
+base/darksun1.dat	13	0	0x210	モンスター	Monstruos	PROVISIONAL_SISTEMA
+base/darksun1.dat	14	0	0x238	男	Hombres	PROVISIONAL_SISTEMA
+base/darksun1.dat	15	0	0x260	女	Mujeres	PROVISIONAL_SISTEMA
+base/darksun1.dat	16	0	0x288	前科	Antecedentes penales	PROVISIONAL_SISTEMA
+base/darksun1.dat	17	0	0x2B0	敵全員	Todos los enemigos	PROVISIONAL_SISTEMA
+base/darksun1.dat	18	0	0x2D8	全員	Todos	PROVISIONAL_SISTEMA
+base/darksun1.dat	19	0	0x300	モンスター	Monstruos	PROVISIONAL_SISTEMA
+base/darksun1.dat	20	0	0x328	男	Hombres	PROVISIONAL_SISTEMA
+base/darksun1.dat	21	0	0x350	女	Mujeres	PROVISIONAL_SISTEMA
+base/darksun1.dat	22	0	0x378	前科	Antecedentes penales	PROVISIONAL_SISTEMA
+base/darksun1.dat	23	0	0x3A0	敵全員	Todos los enemigos	PROVISIONAL_SISTEMA
+base/darksun1.dat	24	0	0x3C8	ステージ全体	Todo el escenario	PROVISIONAL_SISTEMA
+base/darksun1.dat	25	0	0x3F0	ステージ全体	Todo el escenario	PROVISIONAL_SISTEMA
+base/darksun1.dat	26	0	0x418	拳	Puño	PROVISIONAL_SISTEMA
+base/darksun1.dat	27	0	0x440	剣	Espada	PROVISIONAL_SISTEMA
+base/darksun1.dat	28	0	0x468	槍	Lanza	PROVISIONAL_SISTEMA
+base/darksun1.dat	29	0	0x490	弓	Arco	PROVISIONAL_SISTEMA
+base/darksun1.dat	30	0	0x4B8	銃	Arma de fuego	PROVISIONAL_SISTEMA
+base/darksun1.dat	31	0	0x4E0	斧	Hacha	PROVISIONAL_SISTEMA
+base/darksun1.dat	32	0	0x508	杖	Bastón	PROVISIONAL_SISTEMA
+base/darksun1.dat	33	0	0x530	拳	Puño	PROVISIONAL_SISTEMA
+base/darksun1.dat	34	0	0x558	剣	Espada	PROVISIONAL_SISTEMA
+base/darksun1.dat	35	0	0x580	槍	Lanza	PROVISIONAL_SISTEMA
+base/darksun1.dat	36	0	0x5A8	弓	Arco	PROVISIONAL_SISTEMA
+base/darksun1.dat	37	0	0x5D0	銃	Arma de fuego	PROVISIONAL_SISTEMA
+base/darksun1.dat	38	0	0x5F8	斧	Hacha	PROVISIONAL_SISTEMA
+base/darksun1.dat	39	0	0x620	杖	Bastón	PROVISIONAL_SISTEMA
+base/darksun1.dat	40	0	0x648	ベルト	Cinturón	PROVISIONAL_SISTEMA
+base/darksun1.dat	41	0	0x670	靴	Calzado	PROVISIONAL_SISTEMA
+base/darksun1.dat	42	0	0x698	オーブ	Orbe	PROVISIONAL_SISTEMA
+base/darksun1.dat	43	0	0x6C0	メガネ	Gafas	PROVISIONAL_SISTEMA
+base/darksun1.dat	44	0	0x6E8	筋肉	Músculo	PROVISIONAL_SISTEMA
+base/darksun1.dat	45	0	0x710	ギブス	Yeso ortopédico	PROVISIONAL_SISTEMA
+base/darksun1.dat	46	0	0x738	ベルト	Cinturón	PROVISIONAL_SISTEMA
+base/darksun1.dat	47	0	0x760	靴	Calzado	PROVISIONAL_SISTEMA
+base/darksun1.dat	48	0	0x788	オーブ	Orbe	PROVISIONAL_SISTEMA
+base/darksun1.dat	49	0	0x7B0	メガネ	Gafas	PROVISIONAL_SISTEMA
+base/darksun1.dat	50	0	0x7D8	筋肉	Músculo	PROVISIONAL_SISTEMA
+base/darksun1.dat	51	0	0x800	ギブス	Yeso ortopédico	PROVISIONAL_SISTEMA
+base/darksun1.dat	52	0	0x828	男戦士好き	Afición: Guerrero	PROVISIONAL_SISTEMA
+base/darksun1.dat	53	0	0x850	女戦士好き	Afición: Guerrera	PROVISIONAL_SISTEMA
+base/darksun1.dat	54	0	0x878	男魔法使い好き	Afición: Mago calavera	PROVISIONAL_SISTEMA
+base/darksun1.dat	55	0	0x8A0	女魔法使い好き	Afición: Maga	PROVISIONAL_SISTEMA
+base/darksun1.dat	56	0	0x8C8	男忍者好き	Afición: Ninja	PROVISIONAL_SISTEMA
+base/darksun1.dat	57	0	0x8F0	女忍者好き	Afición: Kunoichi	PROVISIONAL_SISTEMA
+base/darksun1.dat	58	0	0x918	魔人好き	Afición: Majin	PROVISIONAL_SISTEMA
+base/darksun1.dat	59	0	0x940	重騎士好き	Afición: Caballero pesado	PROVISIONAL_SISTEMA
+base/darksun1.dat	60	0	0x968	咎人好き	Afición: Pecador	PROVISIONAL_SISTEMA
+base/darksun1.dat	61	0	0x990	賢者好き	Afición: Sabio	PROVISIONAL_SISTEMA
+base/darksun1.dat	62	0	0x9B8	侍好き	Afición: Samurái	PROVISIONAL_SISTEMA
+base/darksun1.dat	63	0	0x9E0	ガンナー好き	Afición: Pistolero	PROVISIONAL_SISTEMA
+base/darksun1.dat	64	0	0xA08	盗賊好き	Afición: Ladrón	PROVISIONAL_SISTEMA
+base/darksun1.dat	65	0	0xA30	僧侶好き	Afición: Sanadora	PROVISIONAL_SISTEMA
+base/darksun1.dat	66	0	0xA58	アーチャー好き	Afición: Arquera	PROVISIONAL_SISTEMA
+base/darksun1.dat	67	0	0xA80	魔物使い好き	Afición: Domador de monstruos	PROVISIONAL_SISTEMA
+base/darksun1.dat	68	0	0xAA8	魔法剣士好き	Afición: Espadachín mágico	PROVISIONAL_SISTEMA
+base/darksun1.dat	69	0	0xAD0	妖霊族好き	Afición: Espíritu	PROVISIONAL_SISTEMA
+base/darksun1.dat	70	0	0xAF8	屍族好き	Afición: Cadáver	PROVISIONAL_SISTEMA
+base/darksun1.dat	71	0	0xB20	夜魔族好き	Afición: Demonio nocturno	PROVISIONAL_SISTEMA
+base/darksun1.dat	72	0	0xB48	猫娘族好き	Afición: Chica gato	PROVISIONAL_SISTEMA
+base/darksun1.dat	73	0	0xB70	邪竜族好き	Afición: Dragón maligno	PROVISIONAL_SISTEMA
+base/darksun1.dat	74	0	0xB98	プリニー族好き	Afición: Prinny	PROVISIONAL_SISTEMA
+base/darksun1.dat	75	0	0xBC0	猪人族好き	Afición: Hombre jabalí	PROVISIONAL_SISTEMA
+base/darksun1.dat	76	0	0xBE8	魔翔族好き	Afición: Demonio alado	PROVISIONAL_SISTEMA
+base/darksun1.dat	77	0	0xC10	水魔族好き	Afición: Demonio acuático	PROVISIONAL_SISTEMA
+base/darksun1.dat	78	0	0xC38	妖花族好き	Afición: Flor demoníaca	PROVISIONAL_SISTEMA
+base/darksun1.dat	79	0	0xC60	幻獣族好き	Afición: Bestia mítica	PROVISIONAL_SISTEMA
+base/darksun1.dat	80	0	0xC88	傀儡族好き	Afición: Marioneta	PROVISIONAL_SISTEMA
+base/darksun1.dat	81	0	0xCB0	聖龍族好き	Afición: Dragón sagrado	PROVISIONAL_SISTEMA
+base/darksun1.dat	82	0	0xCD8	樹巨人族好き	Afición: Gigante arbóreo	PROVISIONAL_SISTEMA
+base/darksun1.dat	83	0	0xD00	銃魔神族好き	Afición: Demonio artillero	PROVISIONAL_SISTEMA
+base/darksun1.dat	84	0	0xD28	死竜族好き	Afición: Dragón muerto	PROVISIONAL_SISTEMA
+base/darksun1.dat	85	0	0xD50	怪鳥族好き	Afición: Ave monstruosa	PROVISIONAL_SISTEMA
+base/darksun1.dat	86	0	0xD78	ジオシンボル好き	Afición: Geosímbolo	PROVISIONAL_SISTEMA
+base/darksun1.dat	87	0	0xDA0	男戦士嫌い	Aversión: Guerrero	PROVISIONAL_SISTEMA
+base/darksun1.dat	88	0	0xDC8	女戦士嫌い	Aversión: Guerrera	PROVISIONAL_SISTEMA
+base/darksun1.dat	89	0	0xDF0	男魔法使い嫌い	Aversión: Mago calavera	PROVISIONAL_SISTEMA
+base/darksun1.dat	90	0	0xE18	女魔法使い嫌い	Aversión: Maga	PROVISIONAL_SISTEMA
+base/darksun1.dat	91	0	0xE40	男忍者嫌い	Aversión: Ninja	PROVISIONAL_SISTEMA
+base/darksun1.dat	92	0	0xE68	女忍者嫌い	Aversión: Kunoichi	PROVISIONAL_SISTEMA
+base/darksun1.dat	93	0	0xE90	魔人嫌い	Aversión: Majin	PROVISIONAL_SISTEMA
+base/darksun1.dat	94	0	0xEB8	重騎士嫌い	Aversión: Caballero pesado	PROVISIONAL_SISTEMA
+base/darksun1.dat	95	0	0xEE0	咎人嫌い	Aversión: Pecador	PROVISIONAL_SISTEMA
+base/darksun1.dat	96	0	0xF08	賢者嫌い	Aversión: Sabio	PROVISIONAL_SISTEMA
+base/darksun1.dat	97	0	0xF30	侍嫌い	Aversión: Samurái	PROVISIONAL_SISTEMA
+base/darksun1.dat	98	0	0xF58	ガンナー嫌い	Aversión: Pistolero	PROVISIONAL_SISTEMA
+base/darksun1.dat	99	0	0xF80	盗賊嫌い	Aversión: Ladrón	PROVISIONAL_SISTEMA
+base/darksun1.dat	100	0	0xFA8	僧侶嫌い	Aversión: Sanadora	PROVISIONAL_SISTEMA
+base/darksun1.dat	101	0	0xFD0	アーチャー嫌い	Aversión: Arquera	PROVISIONAL_SISTEMA
+base/darksun1.dat	102	0	0xFF8	魔物使い嫌い	Aversión: Domador de monstruos	PROVISIONAL_SISTEMA
+base/darksun1.dat	103	0	0x1020	魔法剣士嫌い	Aversión: Espadachín mágico	PROVISIONAL_SISTEMA
+base/darksun1.dat	104	0	0x1048	妖霊族嫌い	Aversión: Espíritu	PROVISIONAL_SISTEMA
+base/darksun1.dat	105	0	0x1070	屍族嫌い	Aversión: Cadáver	PROVISIONAL_SISTEMA
+base/darksun1.dat	106	0	0x1098	夜魔族嫌い	Aversión: Demonio nocturno	PROVISIONAL_SISTEMA
+base/darksun1.dat	107	0	0x10C0	猫娘族嫌い	Aversión: Chica gato	PROVISIONAL_SISTEMA
+base/darksun1.dat	108	0	0x10E8	邪竜族嫌い	Aversión: Dragón maligno	PROVISIONAL_SISTEMA
+base/darksun1.dat	109	0	0x1110	プリニー族嫌い	Aversión: Prinny	PROVISIONAL_SISTEMA
+base/darksun1.dat	110	0	0x1138	猪人族嫌い	Aversión: Hombre jabalí	PROVISIONAL_SISTEMA
+base/darksun1.dat	111	0	0x1160	魔翔族嫌い	Aversión: Demonio alado	PROVISIONAL_SISTEMA
+base/darksun1.dat	112	0	0x1188	水魔族嫌い	Aversión: Demonio acuático	PROVISIONAL_SISTEMA
+base/darksun1.dat	113	0	0x11B0	妖花族嫌い	Aversión: Flor demoníaca	PROVISIONAL_SISTEMA
+base/darksun1.dat	114	0	0x11D8	幻獣族嫌い	Aversión: Bestia mítica	PROVISIONAL_SISTEMA
+base/darksun1.dat	115	0	0x1200	傀儡族嫌い	Aversión: Marioneta	PROVISIONAL_SISTEMA
+base/darksun1.dat	116	0	0x1228	聖龍族嫌い	Aversión: Dragón sagrado	PROVISIONAL_SISTEMA
+base/darksun1.dat	117	0	0x1250	樹巨人族嫌い	Aversión: Gigante arbóreo	PROVISIONAL_SISTEMA
+base/darksun1.dat	118	0	0x1278	銃魔神族嫌い	Aversión: Demonio artillero	PROVISIONAL_SISTEMA
+base/darksun1.dat	119	0	0x12A0	死竜族嫌い	Aversión: Dragón muerto	PROVISIONAL_SISTEMA
+base/darksun1.dat	120	0	0x12C8	怪鳥族嫌い	Aversión: Ave monstruosa	PROVISIONAL_SISTEMA
+base/darksun1.dat	121	0	0x12F0	ジオシンボル嫌い	Aversión: Geosímbolo	PROVISIONAL_SISTEMA
+base/dungeon.dat	0	0	0x8	ホルルト村	Aldea de Holt	PROVISIONAL_SISTEMA
+base/dungeon.dat	1	0	0x58	コロシアム控え室	Sala de espera del Coliseo	PROVISIONAL_SISTEMA
+base/dungeon.dat	2	0	0xA8	プリニー駐屯地	Cuartel Prinny	PROVISIONAL_SISTEMA
+base/dungeon.dat	3	0	0xF8	地下闘技場小部屋	Sala pequeña de la arena subterránea	PROVISIONAL_SISTEMA
+base/dungeon.dat	4	0	0x148	アクターレの実家	Casa familiar de Axel	PROVISIONAL_SISTEMA
+base/dungeon.dat	5	0	0x198	ホルルト村（戦闘）	Aldea de Holt (combate)	PROVISIONAL_SISTEMA
+base/dungeon.dat	6	0	0x1E8	アクターレの実家（戦	Casa familiar de Axel (combate	PROVISIONAL_SISTEMA
+base/dungeon.dat	7	0	0x238	チュートリアル１	Tutorial 1	PROVISIONAL_SISTEMA
+base/dungeon.dat	8	0	0x288	チュートリアル２	Tutorial 2	PROVISIONAL_SISTEMA
+base/dungeon.dat	9	0	0x2D8	チュートリアル３	Tutorial 3	PROVISIONAL_SISTEMA
+base/dungeon.dat	10	0	0x328	チュートリアル４	Tutorial 4	PROVISIONAL_SISTEMA
+base/dungeon.dat	11	0	0x378	初心者ヶ原	Campo de principiantes	PROVISIONAL_SISTEMA
+base/dungeon.dat	12	0	0x3C8	水鏡の泉	La fuente del espejo de agua	REVISION_TERMINO_V22
+base/dungeon.dat	13	0	0x418	偏屈者の隠れ家	El refugio del huraño	REVISION_TERMINO_V22
+base/dungeon.dat	14	0	0x468	枯れ木ヶ原	La llanura de los árboles secos	REVISION_TERMINO_V22
+base/dungeon.dat	15	0	0x4B8	初心者ヶ原	Campo de principiantes	PROVISIONAL_SISTEMA
+base/dungeon.dat	16	0	0x508	水鏡の泉	La fuente del espejo de agua	REVISION_TERMINO_V22
+base/dungeon.dat	17	0	0x558	偏屈者の隠れ家	El refugio del huraño	REVISION_TERMINO_V22
+base/dungeon.dat	18	0	0x5A8	枯れ木ヶ原	La llanura de los árboles secos	REVISION_TERMINO_V22
+base/dungeon.dat	19	0	0x5F8	酒池肉林の間	El salón de los festines	REVISION_TERMINO_V22
+base/dungeon.dat	20	0	0x648	鉄拳制裁の間	El salón del castigo a puñetazos	REVISION_TERMINO_V22
+base/dungeon.dat	21	0	0x698	絶体絶命の間	El salón de la situación desesperada	REVISION_TERMINO_V22
+base/dungeon.dat	22	0	0x6E8	完全無欠の間	El salón de la perfección	REVISION_TERMINO_V22
+base/dungeon.dat	23	0	0x738	酒池肉林の間	El salón de los festines	REVISION_TERMINO_V22
+base/dungeon.dat	24	0	0x788	鉄拳制裁の間	El salón del castigo a puñetazos	REVISION_TERMINO_V22
+base/dungeon.dat	25	0	0x7D8	絶体絶命の間	El salón de la situación desesperada	REVISION_TERMINO_V22
+base/dungeon.dat	26	0	0x828	完全無欠の間	El salón de la perfección	REVISION_TERMINO_V22
+base/dungeon.dat	27	0	0x878	蟲毒の沼地	El pantano de los insectos venenosos	REVISION_TERMINO_V22
+base/dungeon.dat	28	0	0x8C8	狂気の安全地帯	La zona segura de la locura	REVISION_TERMINO_V22
+base/dungeon.dat	29	0	0x918	亡き骸の園	El jardín de los cadáveres	REVISION_TERMINO_V22
+base/dungeon.dat	30	0	0x968	麗しの惨劇郷	La hermosa tierra de la tragedia	REVISION_TERMINO_V22
+base/dungeon.dat	31	0	0x9B8	蟲毒の沼地	El pantano de los insectos venenosos	REVISION_TERMINO_V22
+base/dungeon.dat	32	0	0xA08	狂気の安全地帯	La zona segura de la locura	REVISION_TERMINO_V22
+base/dungeon.dat	33	0	0xA58	亡き骸の園	El jardín de los cadáveres	REVISION_TERMINO_V22
+base/dungeon.dat	34	0	0xAA8	麗しの惨劇郷	La hermosa tierra de la tragedia	REVISION_TERMINO_V22
+base/dungeon.dat	35	0	0xAF8	血染めの渓谷	El desfiladero teñido de sangre	REVISION_TERMINO_V22
+base/dungeon.dat	36	0	0xB48	生命の交換場	El lugar del intercambio de vidas	REVISION_TERMINO_V22
+base/dungeon.dat	37	0	0xB98	深紅の滝つぼ	La poza de la cascada carmesí	REVISION_TERMINO_V22
+base/dungeon.dat	38	0	0xBE8	魔竜の大口	Las fauces del dragón demoníaco	REVISION_TERMINO_V22
+base/dungeon.dat	39	0	0xC38	血染めの渓谷	El desfiladero teñido de sangre	REVISION_TERMINO_V22
+base/dungeon.dat	40	0	0xC88	生命の交換場	El lugar del intercambio de vidas	REVISION_TERMINO_V22
+base/dungeon.dat	41	0	0xCD8	深紅の滝つぼ	La poza de la cascada carmesí	REVISION_TERMINO_V22
+base/dungeon.dat	42	0	0xD28	魔竜の大口	Las fauces del dragón demoníaco	REVISION_TERMINO_V22
+base/dungeon.dat	43	0	0xD78	飽食者のアギト	Las fauces del glotón	REVISION_TERMINO_V22
+base/dungeon.dat	44	0	0xDC8	永久なる暗黒	Tinieblas eternas	REVISION_TERMINO_V22
+base/dungeon.dat	45	0	0xE18	亡者の断末魔	La agonía de los difuntos	REVISION_TERMINO_V22
+base/dungeon.dat	46	0	0xE68	闇の歴史跡	Vestigios de la historia oscura	PROVISIONAL_SISTEMA
+base/dungeon.dat	47	0	0xEB8	飽食者のアギト	Las fauces del glotón	REVISION_TERMINO_V22
+base/dungeon.dat	48	0	0xF08	永久なる暗黒	Tinieblas eternas	REVISION_TERMINO_V22
+base/dungeon.dat	49	0	0xF58	亡者の断末魔	La agonía de los difuntos	REVISION_TERMINO_V22
+base/dungeon.dat	50	0	0xFA8	闇の歴史跡	Vestigios de la historia oscura	PROVISIONAL_SISTEMA
+base/dungeon.dat	51	0	0xFF8	第１回戦	Primera ronda	PROVISIONAL_SISTEMA
+base/dungeon.dat	52	0	0x1048	第２回戦	Segunda ronda	PROVISIONAL_SISTEMA
+base/dungeon.dat	53	0	0x1098	第３回戦	Tercera ronda	PROVISIONAL_SISTEMA
+base/dungeon.dat	54	0	0x10E8	第４回戦	Cuarta ronda	PROVISIONAL_SISTEMA
+base/dungeon.dat	55	0	0x1138	第５回戦	Quinta ronda	PROVISIONAL_SISTEMA
+base/dungeon.dat	56	0	0x1188	準決勝戦	Semifinal	PROVISIONAL_SISTEMA
+base/dungeon.dat	57	0	0x11D8	決勝戦	Final	PROVISIONAL_SISTEMA
+base/dungeon.dat	58	0	0x1228	イベント戦闘	Combate de evento	PROVISIONAL_SISTEMA
+base/dungeon.dat	59	0	0x1278	第１回戦	Primera ronda	PROVISIONAL_SISTEMA
+base/dungeon.dat	60	0	0x12C8	第２回戦	Segunda ronda	PROVISIONAL_SISTEMA
+base/dungeon.dat	61	0	0x1318	第３回戦	Tercera ronda	PROVISIONAL_SISTEMA
+base/dungeon.dat	62	0	0x1368	第４回戦	Cuarta ronda	PROVISIONAL_SISTEMA
+base/dungeon.dat	63	0	0x13B8	第５回戦	Quinta ronda	PROVISIONAL_SISTEMA
+base/dungeon.dat	64	0	0x1408	準決勝戦	Semifinal	PROVISIONAL_SISTEMA
+base/dungeon.dat	65	0	0x1458	決勝戦	Final	PROVISIONAL_SISTEMA
+base/dungeon.dat	66	0	0x14A8	イベント戦闘	Combate de evento	PROVISIONAL_SISTEMA
+base/dungeon.dat	67	0	0x14F8	黄泉送り回廊	Corredor hacia el inframundo	PROVISIONAL_SISTEMA
+base/dungeon.dat	68	0	0x1548	敗者断罪場	Lugar de condena de los vencidos	REVISION_TERMINO_V22
+base/dungeon.dat	69	0	0x1598	後悔の語り部	El narrador del arrepentimiento	REVISION_TERMINO_V22
+base/dungeon.dat	70	0	0x15E8	勝者暗殺場	Lugar de asesinato de los vencedores	PROVISIONAL_SISTEMA
+base/dungeon.dat	71	0	0x1638	腐敗する審判室	Sala del juicio corrompido	REVISION_TERMINO_V22
+base/dungeon.dat	72	0	0x1688	闘技場地下祭壇	Altar subterráneo del coliseo	REVISION_TERMINO_V22
+base/dungeon.dat	73	0	0x16D8	黄泉送り回廊	Corredor hacia el inframundo	PROVISIONAL_SISTEMA
+base/dungeon.dat	74	0	0x1728	敗者断罪場	Lugar de condena de los vencidos	REVISION_TERMINO_V22
+base/dungeon.dat	75	0	0x1778	後悔の語り部	El narrador del arrepentimiento	REVISION_TERMINO_V22
+base/dungeon.dat	76	0	0x17C8	勝者暗殺場	Lugar de asesinato de los vencedores	PROVISIONAL_SISTEMA
+base/dungeon.dat	77	0	0x1818	腐敗する審判室	Sala del juicio corrompido	REVISION_TERMINO_V22
+base/dungeon.dat	78	0	0x1868	闘技場地下祭壇	Altar subterráneo del coliseo	REVISION_TERMINO_V22
+base/dungeon.dat	79	0	0x18B8	堕ちた栄都	La ciudad caída	REVISION_TERMINO_V22
+base/dungeon.dat	80	0	0x1908	錬金術の墓場	El cementerio de la alquimia	REVISION_TERMINO_V22
+base/dungeon.dat	81	0	0x1958	改ざんされし街	La ciudad adulterada	REVISION_TERMINO_V22
+base/dungeon.dat	82	0	0x19A8	牙をむく魔都	La capital demoníaca muestra los colmillos	REVISION_TERMINO_V22
+base/dungeon.dat	83	0	0x19F8	堕ちた栄都	La ciudad caída	REVISION_TERMINO_V22
+base/dungeon.dat	84	0	0x1A48	錬金術の墓場	El cementerio de la alquimia	REVISION_TERMINO_V22
+base/dungeon.dat	85	0	0x1A98	改ざんされし街	La ciudad adulterada	REVISION_TERMINO_V22
+base/dungeon.dat	86	0	0x1AE8	牙をむく魔都	La capital demoníaca muestra los colmillos	REVISION_TERMINO_V22
+base/dungeon.dat	87	0	0x1B38	朽ち果てた大地	La tierra devastada	REVISION_TERMINO_V22
+base/dungeon.dat	88	0	0x1B88	悪夢への誘い	Invitación a la pesadilla	PROVISIONAL_SISTEMA
+base/dungeon.dat	89	0	0x1BD8	反逆する精霊	Espíritus rebeldes	PROVISIONAL_SISTEMA
+base/dungeon.dat	90	0	0x1C28	死者どもの息吹	El aliento de los muertos	REVISION_TERMINO_V22
+base/dungeon.dat	91	0	0x1C78	朽ち果てた大地	La tierra devastada	REVISION_TERMINO_V22
+base/dungeon.dat	92	0	0x1CC8	悪夢への誘い	Invitación a la pesadilla	PROVISIONAL_SISTEMA
+base/dungeon.dat	93	0	0x1D18	反逆する精霊	Espíritus rebeldes	PROVISIONAL_SISTEMA
+base/dungeon.dat	94	0	0x1D68	死者どもの息吹	El aliento de los muertos	REVISION_TERMINO_V22
+base/dungeon.dat	95	0	0x1DB8	賢者の挑戦状	El desafío del sabio	REVISION_TERMINO_V22
+base/dungeon.dat	96	0	0x1E08	知恵くらべ	Duelo de ingenio	PROVISIONAL_SISTEMA
+base/dungeon.dat	97	0	0x1E58	諦めには死を	Muerte a quien se rinda	PROVISIONAL_SISTEMA
+base/dungeon.dat	98	0	0x1EA8	冒涜者の野心	La ambición del profanador	REVISION_TERMINO_V22
+base/dungeon.dat	99	0	0x1EF8	邪なる誘惑	Tentación maligna	PROVISIONAL_SISTEMA
+base/dungeon.dat	100	0	0x1F48	ゆがんだ知識渦	Vórtice de conocimiento deforme	REVISION_TERMINO_V22
+base/dungeon.dat	101	0	0x1F98	神の交信塔	Torre de comunión divina	REVISION_TERMINO_V22
+base/dungeon.dat	102	0	0x1FE8	神の交信塔	Torre de comunión divina	REVISION_TERMINO_V22
+base/dungeon.dat	103	0	0x2038	賢者の挑戦状	El desafío del sabio	REVISION_TERMINO_V22
+base/dungeon.dat	104	0	0x2088	知恵くらべ	Duelo de ingenio	PROVISIONAL_SISTEMA
+base/dungeon.dat	105	0	0x20D8	諦めには死を	Muerte a quien se rinda	PROVISIONAL_SISTEMA
+base/dungeon.dat	106	0	0x2128	冒涜者の野心	La ambición del profanador	REVISION_TERMINO_V22
+base/dungeon.dat	107	0	0x2178	邪なる誘惑	Tentación maligna	PROVISIONAL_SISTEMA
+base/dungeon.dat	108	0	0x21C8	ゆがんだ知識渦	Vórtice de conocimiento deforme	REVISION_TERMINO_V22
+base/dungeon.dat	109	0	0x2218	神の交信塔	Torre de comunión divina	REVISION_TERMINO_V22
+base/dungeon.dat	110	0	0x2268	魔王の気配	La presencia del rey demonio	REVISION_TERMINO_V22
+base/dungeon.dat	111	0	0x22B8	魔水晶の迷宮	Laberinto de cristales demoníacos	REVISION_TERMINO_V22
+base/dungeon.dat	112	0	0x2308	神秘の罠	Trampa misteriosa	PROVISIONAL_SISTEMA
+base/dungeon.dat	113	0	0x2358	踊る愚者たち	La danza de los necios	REVISION_TERMINO_V22
+base/dungeon.dat	114	0	0x23A8	死神のあぎと	Las fauces de la muerte	REVISION_TERMINO_V22
+base/dungeon.dat	115	0	0x23F8	ゼノン城城門	Puerta del castillo de Zenon	PROVISIONAL_SISTEMA
+base/dungeon.dat	116	0	0x2448	魔王の気配	La presencia del rey demonio	REVISION_TERMINO_V22
+base/dungeon.dat	117	0	0x2498	魔水晶の迷宮	Laberinto de cristales demoníacos	REVISION_TERMINO_V22
+base/dungeon.dat	118	0	0x24E8	神秘の罠	Trampa misteriosa	PROVISIONAL_SISTEMA
+base/dungeon.dat	119	0	0x2538	踊る愚者たち	La danza de los necios	REVISION_TERMINO_V22
+base/dungeon.dat	120	0	0x2588	死神のあぎと	Las fauces de la muerte	REVISION_TERMINO_V22
+base/dungeon.dat	121	0	0x25D8	ゼノン城城門	Puerta del castillo de Zenon	PROVISIONAL_SISTEMA
+base/dungeon.dat	122	0	0x2628	魔王神の狂宴	El festín demente del Dios de los Reyes Demonio	REVISION_TERMINO_V22
+base/dungeon.dat	123	0	0x2678	試練の刻	La hora de la prueba	REVISION_TERMINO_V22
+base/dungeon.dat	124	0	0x26C8	魔王殺しの回廊	El corredor del matarreyes demonio	REVISION_TERMINO_V22
+base/dungeon.dat	125	0	0x2718	最期の決意	La resolución final	REVISION_TERMINO_V22
+base/dungeon.dat	126	0	0x2768	最期の決意	La resolución final	REVISION_TERMINO_V22
+base/dungeon.dat	127	0	0x27B8	ゼノン城謁見の間	Sala de audiencias del castillo de Zenon	PROVISIONAL_SISTEMA
+base/dungeon.dat	128	0	0x2808	ラストバトル	Batalla final	PROVISIONAL_SISTEMA
+base/dungeon.dat	129	0	0x2858	魔王神の狂宴	El festín demente del Dios de los Reyes Demonio	REVISION_TERMINO_V22
+base/dungeon.dat	130	0	0x28A8	試練の刻	La hora de la prueba	REVISION_TERMINO_V22
+base/dungeon.dat	131	0	0x28F8	魔王殺しの回廊	El corredor del matarreyes demonio	REVISION_TERMINO_V22
+base/dungeon.dat	132	0	0x2948	最期の決意	La resolución final	REVISION_TERMINO_V22
+base/dungeon.dat	133	0	0x2998	最期の決意	La resolución final	REVISION_TERMINO_V22
+base/dungeon.dat	134	0	0x29E8	ゼノン城謁見の間	Sala de audiencias del castillo de Zenon	PROVISIONAL_SISTEMA
+base/dungeon.dat	135	0	0x2A38	リハーサル	Ensayo	PROVISIONAL_SISTEMA
+base/dungeon.dat	136	0	0x2A88	ファンとの触れ合い	Encuentro con los fans	PROVISIONAL_SISTEMA
+base/dungeon.dat	137	0	0x2AD8	始まらないショー	El espectáculo que no empieza	PROVISIONAL_SISTEMA
+base/dungeon.dat	138	0	0x2B28	招かれざる客	Invitados indeseados	PROVISIONAL_SISTEMA
+base/dungeon.dat	139	0	0x2B78	チュートリアル	Tutorial	PROVISIONAL_SISTEMA
+base/dungeon.dat	140	0	0x2BC8	チュートリアルデモ用	Demo del tutorial	PROVISIONAL_SISTEMA
+base/dungeon.dat	141	0	0x2C18	リハーサル	Ensayo	PROVISIONAL_SISTEMA
+base/dungeon.dat	142	0	0x2C68	ファンとの触れ合い	Encuentro con los fans	PROVISIONAL_SISTEMA
+base/dungeon.dat	143	0	0x2CB8	始まらないショー	El espectáculo que no empieza	PROVISIONAL_SISTEMA
+base/dungeon.dat	144	0	0x2D08	招かれざる客	Invitados indeseados	PROVISIONAL_SISTEMA
+base/dungeon.dat	145	0	0x2D58	シーン１　荒野の戦歌	Escena 1: Canto de guerra del páramo	PROVISIONAL_SISTEMA
+base/dungeon.dat	146	0	0x2DA8	シーン２　窮地の二人	Escena 2: Dos en apuros	PROVISIONAL_SISTEMA
+base/dungeon.dat	147	0	0x2DF8	シーン３　殺陣剣舞	Escena 3: Coreografía de espadas	PROVISIONAL_SISTEMA
+base/dungeon.dat	148	0	0x2E48	シーン４　主役登場？	Escena 4: ¿Entra el protagonista?	PROVISIONAL_SISTEMA
+base/dungeon.dat	149	0	0x2E98	シーン１　荒野の戦歌	Escena 1: Canto de guerra del páramo	PROVISIONAL_SISTEMA
+base/dungeon.dat	150	0	0x2EE8	シーン２　窮地の二人	Escena 2: Dos en apuros	PROVISIONAL_SISTEMA
+base/dungeon.dat	151	0	0x2F38	シーン３　殺陣剣舞	Escena 3: Coreografía de espadas	PROVISIONAL_SISTEMA
+base/dungeon.dat	152	0	0x2F88	シーン４　主役登場？	Escena 4: ¿Entra el protagonista?	PROVISIONAL_SISTEMA
+base/dungeon.dat	153	0	0x2FD8	前菜『おどり食い』	Entrante: «Devorado vivo»	PROVISIONAL_SISTEMA
+base/dungeon.dat	154	0	0x3028	刺身『魔体盛り』	Sashimi: «Servido sobre un demonio»	PROVISIONAL_SISTEMA
+base/dungeon.dat	155	0	0x3078	つまみ食い	Picoteo	PROVISIONAL_SISTEMA
+base/dungeon.dat	156	0	0x30C8	メイン『解体ショー』	Plato principal: «Espectáculo de despiece»	PROVISIONAL_SISTEMA
+base/dungeon.dat	157	0	0x3118	前菜『おどり食い』	Entrante: «Devorado vivo»	PROVISIONAL_SISTEMA
+base/dungeon.dat	158	0	0x3168	刺身『魔体盛り』	Sashimi: «Servido sobre un demonio»	PROVISIONAL_SISTEMA
+base/dungeon.dat	159	0	0x31B8	つまみ食い	Picoteo	PROVISIONAL_SISTEMA
+base/dungeon.dat	160	0	0x3208	メイン『解体ショー』	Plato principal: «Espectáculo de despiece»	PROVISIONAL_SISTEMA
+base/dungeon.dat	161	0	0x3258	チビッコと遊ぼう	Juguemos con los pequeños	PROVISIONAL_SISTEMA
+base/dungeon.dat	162	0	0x32A8	園長先生と遊ぼう	Juguemos con el director	PROVISIONAL_SISTEMA
+base/dungeon.dat	163	0	0x32F8	地上げ屋来襲！	¡Ataque de los especuladores!	PROVISIONAL_SISTEMA
+base/dungeon.dat	164	0	0x3348	ダークヒーロー！	¡Héroe oscuro!	PROVISIONAL_SISTEMA
+base/dungeon.dat	165	0	0x3398	チビッコと遊ぼう	Juguemos con los pequeños	PROVISIONAL_SISTEMA
+base/dungeon.dat	166	0	0x33E8	園長先生と遊ぼう	Juguemos con el director	PROVISIONAL_SISTEMA
+base/dungeon.dat	167	0	0x3438	地上げ屋来襲！	¡Ataque de los especuladores!	PROVISIONAL_SISTEMA
+base/dungeon.dat	168	0	0x3488	ダークヒーロー！	¡Héroe oscuro!	PROVISIONAL_SISTEMA
+base/dungeon.dat	169	0	0x34D8	ニジレンジャー再び	Regreso de los Nijiranger	PROVISIONAL_SISTEMA
+base/dungeon.dat	170	0	0x3528	ビューティー男爵	Barón de la belleza	PROVISIONAL_SISTEMA
+base/dungeon.dat	171	0	0x3578	最凶の魔女現る	Aparece la bruja más temible	PROVISIONAL_SISTEMA
+base/dungeon.dat	172	0	0x35C8	ホルルト村にて…	En la aldea de Holt…	PROVISIONAL_SISTEMA
+base/dungeon.dat	173	0	0x3618	ホルルト村にて…	En la aldea de Holt…	PROVISIONAL_SISTEMA
+base/dungeon.dat	174	0	0x3668	ホルルト村にて…	En la aldea de Holt…	PROVISIONAL_SISTEMA
+base/dungeon.dat	175	0	0x36B8	ホルルト村にて…	En la aldea de Holt…	PROVISIONAL_SISTEMA
+base/dungeon.dat	176	0	0x3708	ホルルト村の惨劇	Tragedia en la aldea de Holt	PROVISIONAL_SISTEMA
+base/dungeon.dat	177	0	0x3758	ホルルト村の惨劇	Tragedia en la aldea de Holt	PROVISIONAL_SISTEMA
+base/dungeon.dat	178	0	0x37A8	宇宙最強の魔王！	¡El rey demonio más fuerte del universo!	PROVISIONAL_SISTEMA
+base/dungeon.dat	179	0	0x37F8	堕ちた聖女！	¡La santa caída!	PROVISIONAL_SISTEMA
+base/dungeon.dat	180	0	0x3848	悲劇のヒロイン	Heroína trágica	PROVISIONAL_SISTEMA
+base/dungeon.dat	181	0	0x3898	男の戦場	Campo de batalla de un hombre	PROVISIONAL_SISTEMA
+base/dungeon.dat	182	0	0x38E8	男たちの戦場	Campo de batalla de los hombres	PROVISIONAL_SISTEMA
+base/dungeon.dat	183	0	0x3938	魔王ゼノンとの戦い！	¡Combate contra el rey demonio Zenon!	PROVISIONAL_SISTEMA
+base/dungeon.dat	184	0	0x3988	漢、現る！	¡Aparece un hombre de verdad!	PROVISIONAL_SISTEMA
+base/dungeon.dat	185	0	0x39D8	これぞ禁断の愛	Esto es amor prohibido	PROVISIONAL_SISTEMA
+base/dungeon.dat	186	0	0x3A28	やり込みの終着駅	Última parada del perfeccionista	PROVISIONAL_SISTEMA
+base/dungeon.dat	187	0	0x3A78	真・最終決戦	Verdadero combate final	PROVISIONAL_SISTEMA
+base/dungeon.dat	188	0	0x3AC8	プレネール	Pleinair	PROVISIONAL_SISTEMA
+base/dungeon.dat	189	0	0x3B18	アルマース	Almaz	PROVISIONAL_SISTEMA
+base/dungeon.dat	190	0	0x3B68	サファイア	Sapphire	PROVISIONAL_SISTEMA
+base/dungeon.dat	191	0	0x3BB8	ダークエクレール	Dark Eclair	PROVISIONAL_SISTEMA
+base/dungeon.dat	192	0	0x3C08	ギグ	Gig	PROVISIONAL_SISTEMA
+base/dungeon.dat	193	0	0x3C58	アッシュ	Ash	PROVISIONAL_SISTEMA
+base/dungeon.dat	194	0	0x3CA8	マローネ	Marona	PROVISIONAL_SISTEMA
+base/dungeon.dat	195	0	0x3CF8	ミアベル	Miabel	PROVISIONAL_SISTEMA
+base/dungeon.dat	196	0	0x3D48	プラム	Pram	PROVISIONAL_SISTEMA
+base/dungeon.dat	197	0	0x3D98	魔神ハナコ	Deidad demoníaca Hanako	PROVISIONAL_SISTEMA
+base/dungeon.dat	198	0	0x3DE8	練武の洞窟１	Cueva de entrenamiento 1	PROVISIONAL_SISTEMA
+base/dungeon.dat	199	0	0x3E38	練武の洞窟２	Cueva de entrenamiento 2	PROVISIONAL_SISTEMA
+base/dungeon.dat	200	0	0x3E88	練武の洞窟３	Cueva de entrenamiento 3	PROVISIONAL_SISTEMA
+base/dungeon.dat	201	0	0x3ED8	練武の洞窟４	Cueva de entrenamiento 4	PROVISIONAL_SISTEMA
+base/dungeon.dat	202	0	0x3F28	練武の洞窟５	Cueva de entrenamiento 5	PROVISIONAL_SISTEMA
+base/dungeon.dat	203	0	0x3F78	バール城謁見の間	Sala de audiencias del castillo de Baal	PROVISIONAL_SISTEMA
+base/dungeon.dat	204	0	0x3FC8	不思議な小部屋	Sala misteriosa pequeña	PROVISIONAL_SISTEMA
+base/dungeon.dat	205	0	0x4018	不思議な大部屋	Sala misteriosa grande	PROVISIONAL_SISTEMA
+base/dungeon.dat	206	0	0x4068	不思議な界賊船	Barco pirata misterioso	PROVISIONAL_SISTEMA
+base/dungeon.dat	207	0	0x40B8	不思議なバイキング	Bufé misterioso	PROVISIONAL_SISTEMA
+base/dungeon.dat	208	0	0x4108	不思議なマオ部屋	Sala misteriosa de Mao	PROVISIONAL_SISTEMA
+base/dungeon.dat	209	0	0x4158	不思議なマオ部屋	Sala misteriosa de Mao	PROVISIONAL_SISTEMA
+base/dungeon.dat	210	0	0x41A8	不思議な戦闘	Combate misterioso	PROVISIONAL_SISTEMA
+base/dungeon.dat	211	0	0x41F8	不思議な戦闘	Combate misterioso	PROVISIONAL_SISTEMA
+base/dungeon.dat	212	0	0x4248	アイテム界裁判	Juicio del Mundo de los Objetos	PROVISIONAL_SISTEMA
+base/dungeon.dat	213	0	0x4298	地方議会	Asamblea local	PROVISIONAL_SISTEMA
+base/dungeon.dat	214	0	0x42E8	悪魔裁判	Juicio demoníaco	PROVISIONAL_SISTEMA
+base/dungeon.dat	215	0	0x4338	アクターレデモ用	Demo de Axel	PROVISIONAL_SISTEMA
+base/dungeon.dat	216	0	0x4388	アクターレの実家	Casa familiar de Axel	PROVISIONAL_SISTEMA
+base/dungeon.dat	217	0	0x43D8	アクターレ編拠点仮	Base provisional del modo Axel	PROVISIONAL_SISTEMA
+00/char.dat	403	0	0x1834A	？？？	？？？	MARCADOR_CONSERVADO
+00/char.dat	403	1	0x18361	？？？	？？？	MARCADOR_CONSERVADO
+00/char.dat	404	0	0x18440	？？？	？？？	MARCADOR_CONSERVADO
+00/char.dat	404	1	0x18457	？？？	？？？	MARCADOR_CONSERVADO
+00/char.dat	405	0	0x18536	？？？	？？？	MARCADOR_CONSERVADO
+00/char.dat	405	1	0x1854D	？？？	？？？	MARCADOR_CONSERVADO
+00/char.dat	406	0	0x1862C	？？？	？？？	MARCADOR_CONSERVADO
+00/char.dat	406	1	0x18643	？？？	？？？	MARCADOR_CONSERVADO
+00/char.dat	407	0	0x18722	？？？	？？？	MARCADOR_CONSERVADO
+00/char.dat	407	1	0x18739	？？？	？？？	MARCADOR_CONSERVADO
+00/char.dat	408	0	0x18818	？？？	？？？	MARCADOR_CONSERVADO
+00/char.dat	408	1	0x1882F	？？？	？？？	MARCADOR_CONSERVADO
+00/char.dat	410	0	0x18A04	？？？	？？？	MARCADOR_CONSERVADO
+00/char.dat	410	1	0x18A1B	？？？	？？？	MARCADOR_CONSERVADO
+00/char.dat	497	1	0x1DDB5	まいにちいっしょ	Todos los días juntos	PROVISIONAL_SISTEMA
+00/charhelp.dat	129	0	0x4CA0	？？？	？？？	MARCADOR_CONSERVADO
+00/charhelp.dat	130	0	0x4D38	？？？	？？？	MARCADOR_CONSERVADO
+00/charhelp.dat	131	0	0x4DD0	？？？	？？？	MARCADOR_CONSERVADO
+00/charhelp.dat	132	0	0x4E68	？？？	？？？	MARCADOR_CONSERVADO
+00/charhelp.dat	133	0	0x4F00	？？？	？？？	MARCADOR_CONSERVADO
+00/charhelp.dat	134	0	0x4F98	？？？	？？？	MARCADOR_CONSERVADO
+00/charhelp.dat	136	0	0x50C8	？？？	？？？	MARCADOR_CONSERVADO
+00/dungeon.dat	188	0	0x3AC8	ある意味、史上最強	En cierto sentido, el más fuerte de la historia	PROVISIONAL_SISTEMA
+00/dungeon.dat	189	0	0x3B18	世界最強の剣士	El espadachín más fuerte del mundo	PROVISIONAL_SISTEMA
+00/dungeon.dat	190	0	0x3B68	宇宙最強の姫様	La princesa más fuerte del universo	PROVISIONAL_SISTEMA
+00/dungeon.dat	191	0	0x3BB8	もうひとりの王女	La otra princesa	PROVISIONAL_SISTEMA
+00/dungeon.dat	192	0	0x3C08	この世で一番強いやつ	El más fuerte de este mundo	PROVISIONAL_SISTEMA
+00/magic.dat	211	0	0x5C62	Ｐバーガンディ	P Burgundy	PROVISIONAL_SISTEMA
+00/magic.dat	211	1	0x5C79	π異世界の勇者の必殺技を参考にしました	πInspirado en la técnica definitiva de un héroe de otro mundo	PROVISIONAL_SISTEMA
+00/magic.dat	214	0	0x5DB2	Ｓスプラッシュ	S Splash	PROVISIONAL_SISTEMA
+00/magic.dat	214	1	0x5DC9	πとどけ！わたしのサファイアンスプラッシュ！	π¡Alcanza tu objetivo, mi Sapphire Splash!	PROVISIONAL_SISTEMA
+00/magic.dat	215	0	0x5E22	？？？	？？？	MARCADOR_CONSERVADO
+00/magic.dat	215	1	0x5E39	？？？	？？？	MARCADOR_CONSERVADO
+00/magic.dat	216	0	0x5E92	？？？	？？？	MARCADOR_CONSERVADO
+00/magic.dat	216	1	0x5EA9	？？？	？？？	MARCADOR_CONSERVADO
+00/magic.dat	217	0	0x5F02	？？？	？？？	MARCADOR_CONSERVADO
+00/magic.dat	217	1	0x5F19	？？？	？？？	MARCADOR_CONSERVADO
+00/magic.dat	218	0	0x5F72	？？？	？？？	MARCADOR_CONSERVADO
+00/magic.dat	218	1	0x5F89	？？？	？？？	MARCADOR_CONSERVADO
+00/magic.dat	219	0	0x5FE2	？？？	？？？	MARCADOR_CONSERVADO
+00/magic.dat	219	1	0x5FF9	？？？	？？？	MARCADOR_CONSERVADO
+00/magic.dat	220	0	0x6052	？？？	？？？	MARCADOR_CONSERVADO
+00/magic.dat	220	1	0x6069	？？？	？？？	MARCADOR_CONSERVADO
+00/magic.dat	223	0	0x61A2	ウサギとサメ	El conejo y el tiburón	PROVISIONAL_SISTEMA
+00/magic.dat	223	1	0x61B9	η古くから魔界に伝わるありがたーいお話	ηUna edificante historia transmitida desde antiguo en el mundo demoníaco	PROVISIONAL_SISTEMA
+00/magic.dat	352	0	0x9A12	？？？	？？？	MARCADOR_CONSERVADO
+00/magic.dat	352	1	0x9A29	？？？	？？？	MARCADOR_CONSERVADO
+00/magic.dat	353	0	0x9A82	？？？	？？？	MARCADOR_CONSERVADO
+00/magic.dat	353	1	0x9A99	？？？	？？？	MARCADOR_CONSERVADO
+00/magic.dat	354	0	0x9AF2	？？？	？？？	MARCADOR_CONSERVADO
+00/magic.dat	354	1	0x9B09	？？？	？？？	MARCADOR_CONSERVADO
+00/magic.dat	355	0	0x9B62	？？？	？？？	MARCADOR_CONSERVADO
+00/magic.dat	355	1	0x9B79	？？？	？？？	MARCADOR_CONSERVADO
+00/magic.dat	356	0	0x9BD2	？？？	？？？	MARCADOR_CONSERVADO
+00/magic.dat	356	1	0x9BE9	？？？	？？？	MARCADOR_CONSERVADO
+00/magic.dat	357	0	0x9C42	？？？	？？？	MARCADOR_CONSERVADO
+00/magic.dat	357	1	0x9C59	？？？	？？？	MARCADOR_CONSERVADO
+00/magic.dat	358	0	0x9CB2	？？？	？？？	MARCADOR_CONSERVADO
+00/magic.dat	358	1	0x9CC9	？？？	？？？	MARCADOR_CONSERVADO
+00/magic.dat	359	0	0x9D22	？？？	？？？	MARCADOR_CONSERVADO
+00/magic.dat	359	1	0x9D39	？？？	？？？	MARCADOR_CONSERVADO
+00/magic.dat	360	0	0x9D92	？？？	？？？	MARCADOR_CONSERVADO
+00/magic.dat	360	1	0x9DA9	？？？	？？？	MARCADOR_CONSERVADO
+00/magic.dat	361	0	0x9E02	？？？	？？？	MARCADOR_CONSERVADO
+00/magic.dat	361	1	0x9E19	？？？	？？？	MARCADOR_CONSERVADO
+00/magic.dat	362	0	0x9E72	？？？	？？？	MARCADOR_CONSERVADO
+00/magic.dat	362	1	0x9E89	？？？	？？？	MARCADOR_CONSERVADO
+00/magic.dat	363	0	0x9EE2	？？？	？？？	MARCADOR_CONSERVADO
+00/magic.dat	363	1	0x9EF9	？？？	？？？	MARCADOR_CONSERVADO
+00/magic.dat	364	0	0x9F52	？？？	？？？	MARCADOR_CONSERVADO
+00/magic.dat	364	1	0x9F69	？？？	？？？	MARCADOR_CONSERVADO
+00/magic.dat	365	0	0x9FC2	？？？	？？？	MARCADOR_CONSERVADO
+00/magic.dat	365	1	0x9FD9	？？？	？？？	MARCADOR_CONSERVADO
+00/magic.dat	366	0	0xA032	？？？	？？？	MARCADOR_CONSERVADO
+00/magic.dat	366	1	0xA049	？？？	？？？	MARCADOR_CONSERVADO
+00/magic.dat	367	0	0xA0A2	？？？	？？？	MARCADOR_CONSERVADO
+00/magic.dat	367	1	0xA0B9	？？？	？？？	MARCADOR_CONSERVADO
+00/magic.dat	368	0	0xA112	？？？	？？？	MARCADOR_CONSERVADO
+00/magic.dat	368	1	0xA129	？？？	？？？	MARCADOR_CONSERVADO
+00/mitem.dat	602	0	0x11A38	？？？	？？？	MARCADOR_CONSERVADO
+00/mitem.dat	602	1	0x11A4D	？？？	？？？	MARCADOR_CONSERVADO
+00/mitem.dat	603	0	0x11AB0	？？？	？？？	MARCADOR_CONSERVADO
+00/mitem.dat	603	1	0x11AC5	？？？	？？？	MARCADOR_CONSERVADO
+00/mitem.dat	604	0	0x11B28	？？？	？？？	MARCADOR_CONSERVADO
+00/mitem.dat	604	1	0x11B3D	？？？	？？？	MARCADOR_CONSERVADO
+00/mitem.dat	605	0	0x11BA0	？？？	？？？	MARCADOR_CONSERVADO
+00/mitem.dat	605	1	0x11BB5	？？？	？？？	MARCADOR_CONSERVADO
+00/mitem.dat	606	0	0x11C18	？？？	？？？	MARCADOR_CONSERVADO
+00/mitem.dat	606	1	0x11C2D	？？？	？？？	MARCADOR_CONSERVADO
+00/mitem.dat	607	0	0x11C90	？？？	？？？	MARCADOR_CONSERVADO
+00/mitem.dat	607	1	0x11CA5	？？？	？？？	MARCADOR_CONSERVADO
+05/magic.dat	215	0	0x5E22	オメガランス	Lanza omega	PROVISIONAL_SISTEMA
+05/magic.dat	215	1	0x5E39	πオーラの剣で相手を貫く必殺技	πTécnica definitiva que atraviesa al rival con una espada de aura	PROVISIONAL_SISTEMA
+05/magic.dat	216	0	0x5E92	プラズマボール	Bola de plasma	PROVISIONAL_SISTEMA
+05/magic.dat	216	1	0x5EA9	πプラズマパワーで何でも解決	πEl poder del plasma lo resuelve todo	PROVISIONAL_SISTEMA
+05/magic.dat	217	0	0x5F02	闇影乱舞	Danza de sombras oscuras	PROVISIONAL_SISTEMA
+05/magic.dat	217	1	0x5F19	π残念ながら表の人格は出てきません	πPor desgracia, la personalidad habitual no aparece	PROVISIONAL_SISTEMA
+05/magic.dat	352	0	0x9A12	バイビ～	¡Chao!	PROVISIONAL_SISTEMA
+05/magic.dat	352	1	0x9A29	π粉々にはじけとびな！	π¡Hazte pedazos!	PROVISIONAL_SISTEMA
+05/magic.dat	353	0	0x9A82	俺様の力！	¡Mi poder supremo!	PROVISIONAL_SISTEMA
+05/magic.dat	354	1	0x9B09	π三基の「世界を喰らう者」が一斉に…	πTres «Devoradores de mundos» a la vez…	PROVISIONAL_SISTEMA
+05/magic.dat	355	0	0x9B62	天槌	Martillo celestial	PROVISIONAL_SISTEMA
+05/magic.dat	355	1	0x9B79	魔チェンジ技：π降り注ぐ断罪の閃光	Técnica Magichange: πDestellos de condena que caen del cielo	PROVISIONAL_SISTEMA
+05/magic.dat	356	1	0x9BE9	魔チェンジ技：π闇の力を解放して連撃を叩き込む戦技	Técnica Magichange: πDesata el poder oscuro para asestar golpes sucesivos	PROVISIONAL_SISTEMA
+09/dungeon.dat	193	0	0x3C58	水竜の力！	¡Poder del dragón acuático!	PROVISIONAL_SISTEMA
+09/dungeon.dat	194	0	0x3CA8	奇跡の能力！	¡Capacidad milagrosa!	PROVISIONAL_SISTEMA
+09/dungeon.dat	195	0	0x3CF8	アンティフォナ	Antífona	PROVISIONAL_SISTEMA
+09/dungeon.dat	196	0	0x3D48	すっごい魔王	Rey demonio formidable	PROVISIONAL_SISTEMA
+09/magic.dat	360	0	0x9D92	無限斬	Corte infinito	PROVISIONAL_SISTEMA
+09/magic.dat	360	1	0x9DA9	π無限軌道を描いて繰り出す無数の斬撃	πInnumerables tajos que describen una trayectoria infinita	PROVISIONAL_SISTEMA
+09/magic.dat	361	0	0x9E02	水竜の能力！	¡Poder del dragón acuático!	PROVISIONAL_SISTEMA
+09/magic.dat	361	1	0x9E19	π邪悪なものを打ち倒す能力（ちから）	πPoder para derribar lo maligno	PROVISIONAL_SISTEMA
+09/magic.dat	362	0	0x9E72	昇竜斬	Corte del dragón ascendente	PROVISIONAL_SISTEMA
+09/magic.dat	362	1	0x9E89	π控えめな名前ですが、やってることは大袈裟です	πEl nombre es modesto, pero lo que hace es espectacular	PROVISIONAL_SISTEMA
+09/magic.dat	366	0	0xA032	コンファイン	Confine	PROVISIONAL_SISTEMA
+09/magic.dat	366	1	0xA049	Э強制コンファインで敵の体を乗っ取ります	ЭSe apodera del cuerpo enemigo mediante Confine forzado	PROVISIONAL_SISTEMA
+09/magic.dat	367	0	0xA0A2	奇跡の能力！	¡Capacidad milagrosa!	PROVISIONAL_SISTEMA
+09/magic.dat	367	1	0xA0B9	Э大気に漂うファントムを集めて協力してもらいます	ЭReúne a los fantasmas del aire para que colaboren	PROVISIONAL_SISTEMA
+09/magic.dat	368	0	0xA112	シャルトルーズ	Chartreuse	PROVISIONAL_SISTEMA
+09/magic.dat	368	1	0xA129	Эゴーストの真の力を引き出します	ЭExtrae el verdadero poder del fantasma	PROVISIONAL_SISTEMA
+13/magic.dat	219	0	0x5FE2	フロストチェーン	Cadena de escarcha	PROVISIONAL_SISTEMA
+13/magic.dat	219	1	0x5FF9	Эこの鎖、飾りじゃないのよ（水属性）	ЭEsta cadena no es de adorno (elemento agua)	PROVISIONAL_SISTEMA
+13/magic.dat	357	0	0x9C42	突撃！	¡Carga!	PROVISIONAL_SISTEMA
+13/magic.dat	357	1	0x9C59	π妹キャラの魅力で仲間を寄せ集めます	πReúne aliados con el encanto de una hermanita	PROVISIONAL_SISTEMA
+13/magic.dat	358	0	0x9CB2	でっかいプリン	Flan gigante	PROVISIONAL_SISTEMA
+13/magic.dat	358	1	0x9CC9	π甘いものは別腹！	π¡Siempre hay sitio para el postre!	PROVISIONAL_SISTEMA
+13/magic.dat	359	0	0x9D22	ラブスカイ	Cielo de amor	PROVISIONAL_SISTEMA
+13/magic.dat	359	1	0x9D39	πいつか会える私の王子様	πMi príncipe, al que conoceré algún día	PROVISIONAL_SISTEMA
+17/dungeon.dat	197	0	0x3D98	この世で最もセクシー	La más sensual del mundo	PROVISIONAL_SISTEMA
+17/magic.dat	363	0	0x9EE2	ゲルリンロープ	Cuerda Gelrin	PROVISIONAL_SISTEMA
+17/magic.dat	363	1	0x9EF9	πおっじょうさんっ！おっはいんなさいっ！	π¡Señorita, pase, pase!	PROVISIONAL_SISTEMA
+17/magic.dat	364	0	0x9F52	つぼバキューム	Aspiración de vasija	PROVISIONAL_SISTEMA
+17/magic.dat	364	1	0x9F69	πツボの中の秘密、見せてあげる	πTe mostraré el secreto que guarda la vasija	PROVISIONAL_SISTEMA
+17/magic.dat	365	0	0x9FC2	せくしービーム	Rayo sensual	PROVISIONAL_SISTEMA
+17/magic.dat	365	1	0x9FD9	π立派？に育ったその成果をご覧ください。	πContempla el resultado de haber crecido tan bien (¿?)	PROVISIONAL_SISTEMA
+base/WISH.dat	0	0	0x12	議員一覧を見たい	Ver lista de senadores	PROVISIONAL_SISTEMA
+base/WISH.dat	0	1	0x31	これまで議会に参加した議員の一覧を見ます	Consulta la lista de senadores que han participado en la Asamblea	PROVISIONAL_SISTEMA
+base/WISH.dat	1	0	0x6E	新しいキャラクターを作る	Crear un personaje nuevo	PROVISIONAL_SISTEMA
+base/WISH.dat	1	1	0x8D	新しいキャラクターを作り、弟子にします	Crea un personaje nuevo y hazlo tu discípulo	PROVISIONAL_SISTEMA
+base/WISH.dat	2	0	0xCA	キャラクターを削除する	Eliminar un personaje	PROVISIONAL_SISTEMA
+base/WISH.dat	2	1	0xE9	キャラクターを削除します	Elimina un personaje	PROVISIONAL_SISTEMA
+base/WISH.dat	3	0	0x126	名前を変えたい	Cambiar nombre	PROVISIONAL_SISTEMA
+base/WISH.dat	3	1	0x145	キャラクターの名前を変更します	Cambia el nombre del personaje	PROVISIONAL_SISTEMA
+base/WISH.dat	4	0	0x182	転生する	Reencarnar	PROVISIONAL_SISTEMA
+base/WISH.dat	4	1	0x1A1	生まれ変わって、レベル１からやり直します	Renace y empieza de nuevo desde el nivel 1	PROVISIONAL_SISTEMA
+base/WISH.dat	5	0	0x1DE	転生して罪を償う	Reencarnar para expiar los delitos	PROVISIONAL_SISTEMA
+base/WISH.dat	5	1	0x1FD	生まれ変わって、罪を懺悔します。	Renace y arrepiéntete de tus delitos.	PROVISIONAL_SISTEMA
+base/WISH.dat	6	0	0x23A	プリニー転生して罪を償う	Reencarnar en Prinny para expiar delitos	PROVISIONAL_SISTEMA
+base/WISH.dat	6	1	0x259	プリニーに生まれ変わって、罪を懺悔します。	Renace como Prinny y arrepiéntete de tus delitos.	PROVISIONAL_SISTEMA
+base/WISH.dat	7	0	0x296	プリニー転生を終える	Terminar la reencarnación en Prinny	PROVISIONAL_SISTEMA
+base/WISH.dat	7	1	0x2B5	プリニーとしての懺悔を終え、生まれ変わります。	Termina tu penitencia como Prinny y renace.	PROVISIONAL_SISTEMA
+base/WISH.dat	8	0	0x2F2	お店にもっと高い物が欲しい	Quiero artículos más caros en las tiendas	PROVISIONAL_SISTEMA
+base/WISH.dat	8	1	0x311	高くてもいいので、もっと良い商品を流通させます	Introduce mejores productos, aunque sean más caros	PROVISIONAL_SISTEMA
+base/WISH.dat	9	0	0x34E	お店にもっと安い物が欲しい	Quiero artículos más baratos en las tiendas	PROVISIONAL_SISTEMA
+base/WISH.dat	9	1	0x36D	もっと安くてダメなものを流通させます	Introduce productos más baratos y de peor calidad	PROVISIONAL_SISTEMA
+base/WISH.dat	10	0	0x3AA	敵をもっと強くしてほしい	Quiero enemigos más fuertes	PROVISIONAL_SISTEMA
+base/WISH.dat	10	1	0x3C9	魔界全土のモンスターを強くします	Fortalece a los monstruos de todo el mundo demoníaco	PROVISIONAL_SISTEMA
+base/WISH.dat	11	0	0x406	敵をもっともっと強くしてほしい	Quiero enemigos mucho más fuertes	PROVISIONAL_SISTEMA
+base/WISH.dat	11	1	0x425	魔界全土のモンスターをかなり強くします	Fortalece considerablemente a los monstruos de todo el mundo demoníaco	PROVISIONAL_SISTEMA
+base/WISH.dat	12	0	0x462	敵をもっとも強くしてほしい	Quiero los enemigos más fuertes posibles	PROVISIONAL_SISTEMA
+base/WISH.dat	12	1	0x481	魔界全土のモンスターをもっとも強くします	Lleva al máximo la fuerza de los monstruos de todo el mundo demoníaco	PROVISIONAL_SISTEMA
+base/WISH.dat	13	0	0x4BE	敵をもっと弱くしてほしい	Quiero enemigos más débiles	PROVISIONAL_SISTEMA
+base/WISH.dat	13	1	0x4DD	魔界全土のモンスターを弱くします	Debilita a los monstruos de todo el mundo demoníaco	PROVISIONAL_SISTEMA
+base/WISH.dat	14	0	0x51A	敵をもっともっと弱くしてほしい	Quiero enemigos mucho más débiles	PROVISIONAL_SISTEMA
+base/WISH.dat	14	1	0x539	魔界全土のモンスターをかなり弱くします	Debilita considerablemente a los monstruos de todo el mundo demoníaco	PROVISIONAL_SISTEMA
+base/WISH.dat	15	0	0x576	敵をもっとも弱くしてほしい	Quiero los enemigos más débiles posibles	PROVISIONAL_SISTEMA
+base/WISH.dat	15	1	0x595	魔界全土のモンスターをもっとも弱くします	Lleva al mínimo la fuerza de los monstruos de todo el mundo demoníaco	PROVISIONAL_SISTEMA
+base/WISH.dat	16	0	0x5D2	メガネも買いたい	También quiero comprar gafas	PROVISIONAL_SISTEMA
+base/WISH.dat	16	1	0x5F1	防具屋の販売アイテムにメガネを追加します	Añade gafas a la tienda de armaduras	PROVISIONAL_SISTEMA
+base/WISH.dat	17	0	0x62E	ベルトも買いたい	También quiero comprar cinturones	PROVISIONAL_SISTEMA
+base/WISH.dat	17	1	0x64D	防具屋の販売アイテムにベルトを追加します	Añade cinturones a la tienda de armaduras	PROVISIONAL_SISTEMA
+base/WISH.dat	18	0	0x68A	靴も買いたい	También quiero comprar calzado	PROVISIONAL_SISTEMA
+base/WISH.dat	18	1	0x6A9	防具屋の販売アイテムに靴を追加します	Añade calzado a la tienda de armaduras	PROVISIONAL_SISTEMA
+base/WISH.dat	19	0	0x6E6	ギブスも買いたい	También quiero comprar yesos ortopédicos	PROVISIONAL_SISTEMA
+base/WISH.dat	19	1	0x705	防具屋の販売アイテムにギブスを追加します	Añade yesos ortopédicos a la tienda de armaduras	PROVISIONAL_SISTEMA
+base/WISH.dat	20	0	0x742	拠点マップにアトリエを開きたい	Quiero abrir un taller en la base	PROVISIONAL_SISTEMA
+base/WISH.dat	20	1	0x761	芸術はプリニー爆発だ！！	¡El arte es una explosión Prinny!	PROVISIONAL_SISTEMA
+base/WISH.dat	21	0	0x79E	反撃回数を増やす	Aumentar los contraataques	PROVISIONAL_SISTEMA
+base/WISH.dat	21	1	0x7BD	反撃回数が増えます	Aumenta el número de contraataques	PROVISIONAL_SISTEMA
+base/WISH.dat	22	0	0x7FA	移動力を増やす	Aumentar el movimiento	PROVISIONAL_SISTEMA
+base/WISH.dat	22	1	0x819	移動力が増えます	Aumenta la capacidad de movimiento	PROVISIONAL_SISTEMA
+base/WISH.dat	23	0	0x856	魔チェンジターンを増やす	Aumentar los turnos de Magichange	PROVISIONAL_SISTEMA
+base/WISH.dat	23	1	0x875	魔チェンジターンが増えます	Aumenta los turnos de Magichange	PROVISIONAL_SISTEMA
+base/WISH.dat	24	0	0x8B2	名前に漢字を使いたい	Quiero usar kanji en los nombres	PROVISIONAL_SISTEMA
+base/WISH.dat	24	1	0x8D1	名前に漢字（数は少ないです…）を使用可能にします	Permite usar kanji en los nombres (aunque son pocos…)	PROVISIONAL_SISTEMA
+base/WISH.dat	25	0	0x90E	タフガイを作りたい	Quiero crear un tipo duro	PROVISIONAL_SISTEMA
+base/WISH.dat	25	1	0x92D	タフガイを作れるようにします	Permite crear un tipo duro	PROVISIONAL_SISTEMA
+base/WISH.dat	26	0	0x96A	悪人を作りたい	Quiero crear un malhechor	PROVISIONAL_SISTEMA
+base/WISH.dat	26	1	0x989	悪人を作れるようにします	Permite crear un malhechor	PROVISIONAL_SISTEMA
+base/WISH.dat	27	0	0x9C6	調教師を作りたい	Quiero crear un domador	PROVISIONAL_SISTEMA
+base/WISH.dat	27	1	0x9E5	調教師を作れるようにします	Permite crear un domador	PROVISIONAL_SISTEMA
+base/WISH.dat	28	0	0xA22	怪しいジジイを作りたい	Quiero crear un viejo sospechoso	PROVISIONAL_SISTEMA
+base/WISH.dat	28	1	0xA41	怪しいジジイを作れるようにします	Permite crear un viejo sospechoso	PROVISIONAL_SISTEMA
+base/WISH.dat	29	0	0xA7E	グラマー美女を作りたい	Quiero crear una belleza voluptuosa	PROVISIONAL_SISTEMA
+base/WISH.dat	29	1	0xA9D	グラマー美女を作れるようにします	Permite crear una belleza voluptuosa	PROVISIONAL_SISTEMA
+base/WISH.dat	30	0	0xADA	忍者を作りたいでござる	Deseo crear un ninja, por ventura	PROVISIONAL_SISTEMA
+base/WISH.dat	30	1	0xAF9	忍者を作れるようにします	Permite crear ninjas	PROVISIONAL_SISTEMA
+base/WISH.dat	31	0	0xB36	くの一を作りたいでござる	Deseo crear una kunoichi, por ventura	PROVISIONAL_SISTEMA
+base/WISH.dat	31	1	0xB55	くの一を作れるようにします	Permite crear kunoichis	PROVISIONAL_SISTEMA
+base/WISH.dat	32	0	0xB92	夕日が似合う男を作りたい	Quiero crear un hombre digno del ocaso	PROVISIONAL_SISTEMA
+base/WISH.dat	32	1	0xBB1	夕日が似合う男を作れるようにします	Permite crear un hombre digno del ocaso	PROVISIONAL_SISTEMA
+base/WISH.dat	33	0	0xBEE	東洋の剣士を作りたい	Quiero crear un espadachín oriental	PROVISIONAL_SISTEMA
+base/WISH.dat	33	1	0xC0D	東洋の剣士を作れるようにします	Permite crear un espadachín oriental	PROVISIONAL_SISTEMA
+base/WISH.dat	34	0	0xC4A	愛の狩人を作りたい	Quiero crear un cazador del amor	PROVISIONAL_SISTEMA
+base/WISH.dat	34	1	0xC69	愛の狩人を作れるようにします	Permite crear un cazador del amor	PROVISIONAL_SISTEMA
+base/WISH.dat	35	0	0xCA6	究極の戦士を作りたい	Quiero crear al guerrero definitivo	PROVISIONAL_SISTEMA
+base/WISH.dat	35	1	0xCC5	究極の戦士を作れるようにします	Permite crear al guerrero definitivo	PROVISIONAL_SISTEMA
+base/WISH.dat	36	0	0xD02	経験値を３倍もらう	Obtener el triple de experiencia	PROVISIONAL_SISTEMA
+base/WISH.dat	36	1	0xD21	最初に倒した敵の経験値を３倍にします（１回だけ）	Triplica la experiencia del primer enemigo derrotado (una sola vez)	PROVISIONAL_SISTEMA
+base/WISH.dat	37	0	0xD5E	ボーナスゲージＵＰ	Aumentar el medidor de bonificación	PROVISIONAL_SISTEMA
+base/WISH.dat	37	1	0xD7D	最初からボーナスゲージが溜まっています（１回だけ）	El medidor de bonificación empieza con carga (una sola vez)	PROVISIONAL_SISTEMA
+base/WISH.dat	38	0	0xDBA	プリニーデー	Día Prinny	PROVISIONAL_SISTEMA
+base/WISH.dat	38	1	0xDD9	次の１ＭＡＰだけプリニーしか出撃できません。でも…	Solo podrán salir Prinnies en el siguiente mapa. Pero…	PROVISIONAL_SISTEMA
+base/WISH.dat	39	0	0xE16	軍資金が欲しい	Quiero fondos para el ejército	PROVISIONAL_SISTEMA
+base/WISH.dat	39	1	0xE35	議員のみなさんからヘルを巻き上げます	Arranca unos cuantos HL a los senadores	PROVISIONAL_SISTEMA
+base/WISH.dat	40	0	0xE72	練武の洞窟へのゲートを開く	Abrir el portal a la Cueva de entrenamiento	PROVISIONAL_SISTEMA
+base/WISH.dat	40	1	0xE91	練武の洞窟へ行けるようになります	Permite acceder a la Cueva de entrenamiento	PROVISIONAL_SISTEMA
+base/WISH.dat	41	0	0xECE	修羅の国の封印を解放したい	Quiero romper el sello de la Tierra de los Shura	PROVISIONAL_SISTEMA
+base/WISH.dat	41	1	0xEED	修羅たちが本当の力を発揮します（周回更新で再封印）	Los Shura mostrarán su verdadero poder (se vuelve a sellar al iniciar otro ciclo)	PROVISIONAL_SISTEMA
+base/WISH.dat	42	0	0xF2A	別ゲームの主人公と戦いたい！	¡Quiero luchar contra el protagonista de otro juego!	PROVISIONAL_SISTEMA
+base/WISH.dat	42	1	0xF49	新作（？）ゲームキャラとの戦闘が発生します	Inicia un combate contra un personaje de un juego nuevo (¿?)	PROVISIONAL_SISTEMA
+base/WISH.dat	43	0	0xF86	ニジレンジャー再び	Regreso de los Nijiranger	PROVISIONAL_SISTEMA
+base/WISH.dat	43	1	0xFA5	ニジレンジャーとの感動の再会！！	¡Emotivo reencuentro con los Nijiranger!	PROVISIONAL_SISTEMA
+base/WISH.dat	44	0	0xFE2	エンディングが見たい！	¡Quiero ver el final!	PROVISIONAL_SISTEMA
+base/WISH.dat	44	1	0x1001	あのエンディングを再び見ることができる？	¿Podrás volver a ver aquel final?	PROVISIONAL_SISTEMA
+base/WISH.dat	45	0	0x103E	堕ちた聖女の封印を解く！	¡Romper el sello de la santa caída!	PROVISIONAL_SISTEMA
+base/WISH.dat	45	1	0x105D	堕ちた聖女との戦いにのぞみます	Te enfrentarás a la santa caída	PROVISIONAL_SISTEMA
+base/WISH.dat	46	0	0x109A	別魔界の魔王と戦いたい！	¡Quiero luchar contra un rey demonio de otro mundo!	PROVISIONAL_SISTEMA
+base/WISH.dat	46	1	0x10B9	別魔界の魔王と戦います	Combate contra un rey demonio de otro mundo demoníaco	PROVISIONAL_SISTEMA
+base/WISH.dat	47	0	0x10F6	別魔界の魔王にケンカを売る！	¡Provocar a un rey demonio de otro mundo!	PROVISIONAL_SISTEMA
+base/WISH.dat	47	1	0x1115	別魔界の魔王にケンカを売ります	Provoca a un rey demonio de otro mundo demoníaco	PROVISIONAL_SISTEMA
+base/WISH.dat	48	0	0x1152	謎の封印を解き放ちたい！	¡Quiero romper el misterioso sello!	PROVISIONAL_SISTEMA
+base/WISH.dat	48	1	0x1171	謎の封印を解き放ちます	Rompe el misterioso sello	PROVISIONAL_SISTEMA
+base/WISH.dat	49	0	0x11AE	宇宙最強の魔王に会いたい！！	¡Quiero conocer al rey demonio más fuerte del universo!	PROVISIONAL_SISTEMA
+base/WISH.dat	49	1	0x11CD	宇宙最強の魔王に謁見します	Te concede una audiencia con el rey demonio más fuerte del universo	PROVISIONAL_SISTEMA
+base/WISH.dat	50	0	0x120A	超魔王バールに会いたい！！	¡Quiero conocer al Superrey Demonio Baal!	PROVISIONAL_SISTEMA
+base/WISH.dat	50	1	0x1229	？？？？？？？？？？？？？	？？？？？？？？？？？？？	MARCADOR_CONSERVADO
+base/WISH.dat	51	0	0x1266	やり込み伝道師　チャンプル先生	Maestro del perfeccionamiento: Champloo	PROVISIONAL_SISTEMA
+base/WISH.dat	51	1	0x1285	チャンプル先生にご指導を賜ります	Recibe las enseñanzas del maestro Champloo	PROVISIONAL_SISTEMA
+base/WISH.dat	52	0	0x12C2	やり込み伝道師　ラズベリル	Maestra del perfeccionamiento: Raspberyl	PROVISIONAL_SISTEMA
+base/WISH.dat	52	1	0x12E1	ラズベリルが愛の熱血指導をしてくれます	Raspberyl te dará una apasionada lección de amor	PROVISIONAL_SISTEMA
+base/WISH.dat	53	0	0x131E	やり込み伝道師　マオ	Maestro del perfeccionamiento: Mao	PROVISIONAL_SISTEMA
+base/WISH.dat	53	1	0x133D	マオにやり込みの極意を教えてもらいます	Mao te enseñará los secretos del perfeccionamiento	PROVISIONAL_SISTEMA
+base/WISH.dat	54	0	0x137A	最終決戦に臨みたい！	¡Quiero librar el combate final!	PROVISIONAL_SISTEMA
+base/WISH.dat	54	1	0x1399	？？？？？？？？？？？？？	？？？？？？？？？？？？？	MARCADOR_CONSERVADO
+base/WISH.dat	55	0	0x13D6	議員になりたい	Quiero ser senador	PROVISIONAL_SISTEMA
+base/WISH.dat	55	1	0x13F5	暗黒議員に立候補します	Presenta tu candidatura a la Asamblea Oscura	PROVISIONAL_SISTEMA
+base/WISH.dat	56	0	0x1432	議員としての発言力を上げたい	Quiero tener más influencia como senador	PROVISIONAL_SISTEMA
+base/WISH.dat	56	1	0x1451	暗黒議員としての発言力を上げます	Aumenta tu influencia en la Asamblea Oscura	PROVISIONAL_SISTEMA
+base/WISH.dat	57	0	0x148E	暗黒議会に出席	Asistir a la Asamblea Oscura	PROVISIONAL_SISTEMA
+base/WISH.dat	57	1	0x14AD	他議員の議会召集に参加します	Participa en la Asamblea convocada por otro senador	PROVISIONAL_SISTEMA
+base/WISH.dat	58	0	0x14EA	アイテムの名前を変えたい	Quiero cambiar el nombre de un objeto	PROVISIONAL_SISTEMA
+base/WISH.dat	58	1	0x1509	アイテムの名前を変更します	Cambia el nombre del objeto	PROVISIONAL_SISTEMA
+base/WISH.dat	59	0	0x1546	ＨＰ成長値を少し上げたい	Quiero aumentar un poco el crecimiento de HP	PROVISIONAL_SISTEMA
+base/WISH.dat	59	1	0x1565	アイテムＬＶＵＰ時のＨＰ成長値が少し上がります	Aumenta un poco el crecimiento de HP al subir de nivel el objeto	PROVISIONAL_SISTEMA
+base/WISH.dat	60	0	0x15A2	ＳＰ成長値を少し上げたい	Quiero aumentar un poco el crecimiento de SP	PROVISIONAL_SISTEMA
+base/WISH.dat	60	1	0x15C1	アイテムＬＶＵＰ時のＳＰ成長値が少し上がります	Aumenta un poco el crecimiento de SP al subir de nivel el objeto	PROVISIONAL_SISTEMA
+base/WISH.dat	61	0	0x15FE	ＡＴＫ成長値を少し上げたい	Quiero aumentar un poco el crecimiento de ATK	PROVISIONAL_SISTEMA
+base/WISH.dat	61	1	0x161D	アイテムＬＶＵＰ時のＡＴＫ成長値が少し上がります	Aumenta un poco el crecimiento de ATK al subir de nivel el objeto	PROVISIONAL_SISTEMA
+base/WISH.dat	62	0	0x165A	ＤＥＦ成長値を少し上げたい	Quiero aumentar un poco el crecimiento de DEF	PROVISIONAL_SISTEMA
+base/WISH.dat	62	1	0x1679	アイテムＬＶＵＰ時のＤＥＦ成長値が少し上がります	Aumenta un poco el crecimiento de DEF al subir de nivel el objeto	PROVISIONAL_SISTEMA
+base/WISH.dat	63	0	0x16B6	ＩＮＴ成長値を少し上げたい	Quiero aumentar un poco el crecimiento de INT	PROVISIONAL_SISTEMA
+base/WISH.dat	63	1	0x16D5	アイテムＬＶＵＰ時のＩＮＴ成長値が少し上がります	Aumenta un poco el crecimiento de INT al subir de nivel el objeto	PROVISIONAL_SISTEMA
+base/WISH.dat	64	0	0x1712	ＲＥＳ成長値を少し上げたい	Quiero aumentar un poco el crecimiento de RES	PROVISIONAL_SISTEMA
+base/WISH.dat	64	1	0x1731	アイテムＬＶＵＰ時のＲＥＳ成長値が少し上がります	Aumenta un poco el crecimiento de RES al subir de nivel el objeto	PROVISIONAL_SISTEMA
+base/WISH.dat	65	0	0x176E	ＨＩＴ成長値を少し上げたい	Quiero aumentar un poco el crecimiento de HIT	PROVISIONAL_SISTEMA
+base/WISH.dat	65	1	0x178D	アイテムＬＶＵＰ時のＨＩＴ成長値が少し上がります	Aumenta un poco el crecimiento de HIT al subir de nivel el objeto	PROVISIONAL_SISTEMA
+base/WISH.dat	66	0	0x17CA	ＳＰＤ成長値を少し上げたい	Quiero aumentar un poco el crecimiento de SPD	PROVISIONAL_SISTEMA
+base/WISH.dat	66	1	0x17E9	アイテムＬＶＵＰ時のＳＰＤ成長値が少し上がります	Aumenta un poco el crecimiento de SPD al subir de nivel el objeto	PROVISIONAL_SISTEMA
+base/WISH.dat	67	0	0x1826	ＨＰ成長値を上げたい	Quiero aumentar el crecimiento de HP	PROVISIONAL_SISTEMA
+base/WISH.dat	67	1	0x1845	アイテムＬＶＵＰ時のＨＰ成長値が上がります	Aumenta el crecimiento de HP al subir de nivel el objeto	PROVISIONAL_SISTEMA
+base/WISH.dat	68	0	0x1882	ＳＰ成長値を上げたい	Quiero aumentar el crecimiento de SP	PROVISIONAL_SISTEMA
+base/WISH.dat	68	1	0x18A1	アイテムＬＶＵＰ時のＳＰ成長値が上がります	Aumenta el crecimiento de SP al subir de nivel el objeto	PROVISIONAL_SISTEMA
+base/WISH.dat	69	0	0x18DE	ＡＴＫ成長値を上げたい	Quiero aumentar el crecimiento de ATK	PROVISIONAL_SISTEMA
+base/WISH.dat	69	1	0x18FD	アイテムＬＶＵＰ時のＡＴＫ成長値が上がります	Aumenta el crecimiento de ATK al subir de nivel el objeto	PROVISIONAL_SISTEMA
+base/WISH.dat	70	0	0x193A	ＤＥＦ成長値を上げたい	Quiero aumentar el crecimiento de DEF	PROVISIONAL_SISTEMA
+base/WISH.dat	70	1	0x1959	アイテムＬＶＵＰ時のＤＥＦ成長値が上がります	Aumenta el crecimiento de DEF al subir de nivel el objeto	PROVISIONAL_SISTEMA
+base/WISH.dat	71	0	0x1996	ＩＮＴ成長値を上げたい	Quiero aumentar el crecimiento de INT	PROVISIONAL_SISTEMA
+base/WISH.dat	71	1	0x19B5	アイテムＬＶＵＰ時のＩＮＴ成長値が上がります	Aumenta el crecimiento de INT al subir de nivel el objeto	PROVISIONAL_SISTEMA
+base/WISH.dat	72	0	0x19F2	ＲＥＳ成長値を上げたい	Quiero aumentar el crecimiento de RES	PROVISIONAL_SISTEMA
+base/WISH.dat	72	1	0x1A11	アイテムＬＶＵＰ時のＲＥＳ成長値が上がります	Aumenta el crecimiento de RES al subir de nivel el objeto	PROVISIONAL_SISTEMA
+base/WISH.dat	73	0	0x1A4E	ＨＩＴ成長値を上げたい	Quiero aumentar el crecimiento de HIT	PROVISIONAL_SISTEMA
+base/WISH.dat	73	1	0x1A6D	アイテムＬＶＵＰ時のＨＩＴ成長値が上がります	Aumenta el crecimiento de HIT al subir de nivel el objeto	PROVISIONAL_SISTEMA
+base/WISH.dat	74	0	0x1AAA	ＳＰＤ成長値を上げたい	Quiero aumentar el crecimiento de SPD	PROVISIONAL_SISTEMA
+base/WISH.dat	74	1	0x1AC9	アイテムＬＶＵＰ時のＳＰＤ成長値が上がります	Aumenta el crecimiento de SPD al subir de nivel el objeto	PROVISIONAL_SISTEMA
+base/WISH.dat	75	0	0x1B06	ジャンプ補正値を上げたい	Quiero aumentar la bonificación de salto	PROVISIONAL_SISTEMA
+base/WISH.dat	75	1	0x1B25	アイテムのジャンプ補正値が増えます	Aumenta la bonificación de salto del objeto	PROVISIONAL_SISTEMA
+base/WISH.dat	76	0	0x1B62	移動力補正を上げたい	Quiero aumentar la bonificación de movimiento	PROVISIONAL_SISTEMA
+base/WISH.dat	76	1	0x1B81	アイテムの移動力補正値が増えます	Aumenta la bonificación de movimiento del objeto	PROVISIONAL_SISTEMA
+base/WISH.dat	77	0	0x1BBE	攻撃射程を上げたい	Quiero aumentar el alcance de ataque	PROVISIONAL_SISTEMA
+base/WISH.dat	77	1	0x1BDD	アイテムの攻撃射程が上がります	Aumenta el alcance de ataque del objeto	PROVISIONAL_SISTEMA
+base/WISH.dat	78	0	0x1C1A	反撃回数を増やしたい	Quiero aumentar los contraataques	PROVISIONAL_SISTEMA
+base/WISH.dat	78	1	0x1C39	アイテムの反撃回数を増やします	Aumenta los contraataques del objeto	PROVISIONAL_SISTEMA
+base/WISH.dat	79	0	0x1C76	クリティカル率を上げたい	Quiero aumentar la probabilidad de crítico	PROVISIONAL_SISTEMA
+base/WISH.dat	79	1	0x1C95	アイテムのクリティカル率が上がります	Aumenta la probabilidad de crítico del objeto	PROVISIONAL_SISTEMA
+base/WISH.dat	80	0	0x1CD2	ＰＯＰを増やしたい	Quiero aumentar POP	PROVISIONAL_SISTEMA
+base/WISH.dat	80	1	0x1CF1	アイテムのＰＯＰを増やします	Aumenta POP del objeto	PROVISIONAL_SISTEMA
+base/music.dat	0	0	0x18	ランダム再生	Reproducción aleatoria	PROVISIONAL_SISTEMA
+base/music.dat	0	1	0x30	１階層ごとに曲をランダム再生します。	Reproduce una pista al azar en cada piso.	PROVISIONAL_SISTEMA
+base/music.dat	1	0	0x80	ＢＧＭ０１	BGM01	PROVISIONAL_SISTEMA
+base/music.dat	1	1	0x98	罪深き薔薇の薫り	Aroma de una rosa pecadora	PROVISIONAL_SISTEMA
+base/music.dat	2	0	0xE8	ＢＧＭ０２	BGM02	PROVISIONAL_SISTEMA
+base/music.dat	2	1	0x100	華麗なる闇族　’０５	El esplendor de la estirpe oscura '05	PROVISIONAL_SISTEMA
+base/music.dat	3	0	0x150	ＢＧＭ０３	BGM03	PROVISIONAL_SISTEMA
+base/music.dat	3	1	0x168	Ｗｏｎｄｅｒ　Ｃａｓｔｌｅ	Wonder Castle	PROVISIONAL_SISTEMA
+base/music.dat	4	0	0x1B8	ＢＧＭ０４	BGM04	PROVISIONAL_SISTEMA
+base/music.dat	4	1	0x1D0	冬原哀歌	Elegía del campo invernal	PROVISIONAL_SISTEMA
+base/music.dat	5	0	0x220	ＢＧＭ０５	BGM05	PROVISIONAL_SISTEMA
+base/music.dat	5	1	0x238	Ｄａｗｎ　Ｗｈｉｓｐｅｒ	Dawn Whisper	PROVISIONAL_SISTEMA
+base/music.dat	6	0	0x288	ＢＧＭ０６	BGM06	PROVISIONAL_SISTEMA
+base/music.dat	6	1	0x2A0	ロザリンド	Rozalin	PROVISIONAL_SISTEMA
+base/music.dat	7	0	0x2F0	ＢＧＭ０７	BGM07	PROVISIONAL_SISTEMA
+base/music.dat	7	1	0x308	Ｌｏｎｅｌｙ　Ｒｏｓａｒｙ	Lonely Rosary	PROVISIONAL_SISTEMA
+base/music.dat	8	0	0x358	ＢＧＭ０８	BGM08	PROVISIONAL_SISTEMA
+base/music.dat	8	1	0x370	Ｏｖｅｒ　Ｄｒｉｖｅｒ	Over Driver	PROVISIONAL_SISTEMA
+base/music.dat	9	0	0x3C0	ＢＧＭ０９	BGM09	PROVISIONAL_SISTEMA
+base/music.dat	9	1	0x3D8	Ｂｒｏｔｈｅｒ　＆　Ｓｉｓｔｅｒ	Brother & Sister	PROVISIONAL_SISTEMA
+base/music.dat	10	0	0x428	ＢＧＭ１０	BGM10	PROVISIONAL_SISTEMA
+base/music.dat	10	1	0x440	ＭＡＫＡＩ　ＢＡＮＤ	MAKAI BAND	PROVISIONAL_SISTEMA
+base/music.dat	11	0	0x490	ＢＧＭ１１	BGM11	PROVISIONAL_SISTEMA
+base/music.dat	11	1	0x4A8	この胸のぬくもり	El calor de mi pecho	PROVISIONAL_SISTEMA
+base/music.dat	12	0	0x4F8	ＢＧＭ１２	BGM12	PROVISIONAL_SISTEMA
+base/music.dat	12	1	0x510	Ｈｅｒｏｉｃ　Ｂｌｕｅｓ	Heroic Blues	PROVISIONAL_SISTEMA
+base/music.dat	13	0	0x560	ＢＧＭ１３	BGM13	PROVISIONAL_SISTEMA
+base/music.dat	13	1	0x578	Ｄａｒｋ　Ｚｏｎｅ	Dark Zone	PROVISIONAL_SISTEMA
+base/music.dat	14	0	0x5C8	ＢＧＭ１４	BGM14	PROVISIONAL_SISTEMA
+base/music.dat	14	1	0x5E0	子羊の群れ	Rebaño de corderos	PROVISIONAL_SISTEMA
+base/music.dat	15	0	0x630	ＢＧＭ１５	BGM15	PROVISIONAL_SISTEMA
+base/music.dat	15	1	0x648	聖なる館	Mansión sagrada	PROVISIONAL_SISTEMA
+base/music.dat	16	0	0x698	ＢＧＭ１６	BGM16	PROVISIONAL_SISTEMA
+base/music.dat	16	1	0x6B0	Ｓｏ　Ｌｏｎｇ．．．	So Long...	PROVISIONAL_SISTEMA
+base/music.dat	17	0	0x700	ＢＧＭ１７	BGM17	PROVISIONAL_SISTEMA
+base/music.dat	17	1	0x718	ＭＡＫＡＩ　Ｓｔａｔｉｏｎ	MAKAI Station	PROVISIONAL_SISTEMA
+base/music.dat	18	0	0x768	ＢＧＭ１８	BGM18	PROVISIONAL_SISTEMA
+base/music.dat	18	1	0x780	ロザリンドの宮殿	Palacio de Rozalin	PROVISIONAL_SISTEMA
+base/music.dat	19	0	0x7D0	ＢＧＭ１９	BGM19	PROVISIONAL_SISTEMA
+base/music.dat	19	1	0x7E8	ハラール様の賛美か？	¿Alabanza al señor Hararl?	PROVISIONAL_SISTEMA
+base/music.dat	20	0	0x838	ＢＧＭ２０	BGM20	PROVISIONAL_SISTEMA
+base/music.dat	20	1	0x850	Ａｋｕｍａ　Ｄｒｏｐｓ　ＨＧ	Akuma Drops HG	PROVISIONAL_SISTEMA
+base/music.dat	21	0	0x8A0	ＢＧＭ２１	BGM21	PROVISIONAL_SISTEMA
+base/music.dat	21	1	0x8B8	Ｓｅｃｒｅｔ　Ｃｉｒｃｌｅ	Secret Circle	PROVISIONAL_SISTEMA
+base/music.dat	22	0	0x908	ＢＧＭ２２	BGM22	PROVISIONAL_SISTEMA
+base/music.dat	22	1	0x920	Ｎｉｇｈｔ　Ｈｅａｄ	Night Head	PROVISIONAL_SISTEMA
+base/music.dat	23	0	0x970	ＢＧＭ２３	BGM23	PROVISIONAL_SISTEMA
+base/music.dat	23	1	0x988	忍びの舞	Danza ninja	PROVISIONAL_SISTEMA
+base/music.dat	24	0	0x9D8	ＢＧＭ２４	BGM24	PROVISIONAL_SISTEMA
+base/music.dat	24	1	0x9F0	１ｓｔ　ＳＡＭＵＲＡＩ	1st SAMURAI	PROVISIONAL_SISTEMA
+base/music.dat	25	0	0xA40	ＢＧＭ２５	BGM25	PROVISIONAL_SISTEMA
+base/music.dat	25	1	0xA58	Ｃｙｂｅｒ　Ｄａｎｃｅ	Cyber Dance	PROVISIONAL_SISTEMA
+base/music.dat	26	0	0xAA8	ＢＧＭ２６	BGM26	PROVISIONAL_SISTEMA
+base/music.dat	26	1	0xAC0	Ｔｒａｎｃｅ　ＮＯ．４！	Trance NO.4!	PROVISIONAL_SISTEMA
+base/music.dat	27	0	0xB10	ＢＧＭ２７	BGM27	PROVISIONAL_SISTEMA
+base/music.dat	27	1	0xB28	Ｒ．Ｐ．Ｇ	R.P.G	PROVISIONAL_SISTEMA
+base/music.dat	28	0	0xB78	ＢＧＭ２８	BGM28	PROVISIONAL_SISTEMA
+base/music.dat	28	1	0xB90	プリニー　Ｍｙ　Ｌｏｖｅ	Prinny My Love	PROVISIONAL_SISTEMA
+base/music.dat	29	0	0xBE0	ＢＧＭ２９	BGM29	PROVISIONAL_SISTEMA
+base/music.dat	29	1	0xBF8	Ｈｅａｖｙ　Ｒｏｔａｔｉｏｎ	Heavy Rotation	PROVISIONAL_SISTEMA
+base/music.dat	30	0	0xC48	ＢＧＭ３０	BGM30	PROVISIONAL_SISTEMA
+base/music.dat	30	1	0xC60	Ｖｉｓｕａｌ　Ｓｅｎｓａｔｉｏｎ	Visual Sensation	PROVISIONAL_SISTEMA
+base/music.dat	31	0	0xCB0	ＢＧＭ３１	BGM31	PROVISIONAL_SISTEMA
+base/music.dat	31	1	0xCC8	Ｄａｙｂｒｅａｋ　Ｃｒｙｉｎｇ	Daybreak Crying	PROVISIONAL_SISTEMA
+base/music.dat	32	0	0xD18	ＢＧＭ３２	BGM32	PROVISIONAL_SISTEMA
+base/music.dat	32	1	0xD30	神々の歌	Canto de los dioses	PROVISIONAL_SISTEMA
+base/music.dat	33	0	0xD80	ＢＧＭ３３	BGM33	PROVISIONAL_SISTEMA
+base/music.dat	33	1	0xD98	ディスガイア　ラプソディ	Rapsodia de Disgaea	PROVISIONAL_SISTEMA
+base/music.dat	34	0	0xDE8	ＢＧＭ３４	BGM34	PROVISIONAL_SISTEMA
+base/music.dat	34	1	0xE00	Ｓｐｒｅａｄ　ｙｏｕｒ　ｗｉｎｇｓ	Spread your wings	PROVISIONAL_SISTEMA
+base/music.dat	35	0	0xE50	ＢＧＭ３５	BGM35	PROVISIONAL_SISTEMA
+base/music.dat	35	1	0xE68	悪魔のトリル	Trino del demonio	PROVISIONAL_SISTEMA
+base/music.dat	36	0	0xEB8	ＢＧＭ３６	BGM36	PROVISIONAL_SISTEMA
+base/music.dat	36	1	0xED0	アクターレ・ブルース	Blues de Axel	PROVISIONAL_SISTEMA
+base/music.dat	37	0	0xF20	ＢＧＭ３７	BGM37	PROVISIONAL_SISTEMA
+base/music.dat	37	1	0xF38	Ａｋｕｍａ　Ｄｒｏｐｓ	Akuma Drops	PROVISIONAL_SISTEMA
+base/music.dat	38	0	0xF88	ＢＧＭ３８	BGM38	PROVISIONAL_SISTEMA
+base/music.dat	38	1	0xFA0	Ｗｉｔｃｈ　Ｈｕｎｔｉｎｇ	Witch Hunting	PROVISIONAL_SISTEMA
+base/music.dat	39	0	0xFF0	ＢＧＭ３９	BGM39	PROVISIONAL_SISTEMA
+base/music.dat	39	1	0x1008	麗しの輪舞	Hermoso rondó	PROVISIONAL_SISTEMA
+base/music.dat	40	0	0x1058	ＢＧＭ４０	BGM40	PROVISIONAL_SISTEMA
+base/music.dat	40	1	0x1070	Ｕｎｄｅｒｗｏｒｌｄ	Underworld	PROVISIONAL_SISTEMA
+base/music.dat	41	0	0x10C0	ＢＧＭ４１	BGM41	PROVISIONAL_SISTEMA
+base/music.dat	41	1	0x10D8	グレートワイルダー	Great Wilder	PROVISIONAL_SISTEMA
+base/music.dat	42	0	0x1128	ＢＧＭ４２	BGM42	PROVISIONAL_SISTEMA
+base/music.dat	42	1	0x1140	Ｈｙｓｔｅｒｉｃ　Ｋｉｎｇｄｏｍ	Hysteric Kingdom	PROVISIONAL_SISTEMA
+base/music.dat	43	0	0x1190	ＢＧＭ４３	BGM43	PROVISIONAL_SISTEMA
+base/music.dat	43	1	0x11A8	ディスガイア	Disgaea	PROVISIONAL_SISTEMA
+base/music.dat	44	0	0x11F8	ＢＧＭ４４	BGM44	PROVISIONAL_SISTEMA
+base/music.dat	44	1	0x1210	ラハール様の賛美歌	Himno al señor Laharl	PROVISIONAL_SISTEMA
+base/music.dat	45	0	0x1260	ＢＧＭ４５	BGM45	PROVISIONAL_SISTEMA
+base/music.dat	45	1	0x1278	Ｔｈｅ　Ａｎｔｈｅｍ　Ｏｆ　Ｂｒａｖｅｓ	The Anthem Of Braves	PROVISIONAL_SISTEMA
+base/music.dat	46	0	0x12C8	ＢＧＭ４６	BGM46	PROVISIONAL_SISTEMA
+base/music.dat	46	1	0x12E0	がんばれ女の子	¡Ánimo, chicas!	PROVISIONAL_SISTEMA
+base/music.dat	47	0	0x1330	ＢＧＭ４７	BGM47	PROVISIONAL_SISTEMA
+base/music.dat	47	1	0x1348	赤い月	Luna roja	PROVISIONAL_SISTEMA
+base/music.dat	48	0	0x1398	ＢＧＭ４８	BGM48	PROVISIONAL_SISTEMA
+base/music.dat	48	1	0x13B0	ローゼンクイーン商会魔界支店	Compañía Rosen Queen, sucursal demoníaca	REVISION_TERMINO_V22
+base/music.dat	49	0	0x1400	ＢＧＭ４９	BGM49	PROVISIONAL_SISTEMA
+base/music.dat	49	1	0x1418	Ｍａｒｃｈ　Ｏｆ　Ｔｈｅ　Ｐｌａｎｅｔ　Ｅａｒｔｈ	March Of The Planet Earth	PROVISIONAL_SISTEMA
+base/music.dat	50	0	0x1468	ＢＧＭ５０	BGM50	PROVISIONAL_SISTEMA
+base/music.dat	50	1	0x1480	魔界の囁き　オルゴールバージョン	Susurros del mundo demoníaco (versión de caja musical)	PROVISIONAL_SISTEMA
+base/music.dat	51	0	0x14D0	ＢＧＭ５１	BGM51	PROVISIONAL_SISTEMA
+base/music.dat	51	1	0x14E8	酔いどれＳｔｒｅｅｔ	Calle de borrachos	PROVISIONAL_SISTEMA
+base/music.dat	52	0	0x1538	ＢＧＭ５２	BGM52	PROVISIONAL_SISTEMA
+base/music.dat	52	1	0x1550	Ｗｉｎｄｉｎ’Ｒｉｎｄｉｎｇ	Windin’Rinding	PROVISIONAL_SISTEMA
+base/music.dat	53	0	0x15A0	ＢＧＭ５３	BGM53	PROVISIONAL_SISTEMA
+base/music.dat	53	1	0x15B8	小さなダイアリー	Pequeño diario	PROVISIONAL_SISTEMA
+base/music.dat	54	0	0x1608	ＢＧＭ５４	BGM54	PROVISIONAL_SISTEMA
+base/music.dat	54	1	0x1620	Ｂｒｉｌｌｉａｎｔ　Ｂｌｕｅ	Brilliant Blue	PROVISIONAL_SISTEMA
+base/music.dat	55	0	0x1670	ＢＧＭ５５	BGM55	PROVISIONAL_SISTEMA
+base/music.dat	55	1	0x1688	Ｍｒ．チャンプル	Mr. Champloo	PROVISIONAL_SISTEMA
+base/music.dat	56	0	0x16D8	ＢＧＭ５６	BGM56	PROVISIONAL_SISTEMA
+base/music.dat	56	1	0x16F0	チャイニーズソード	Espada china	PROVISIONAL_SISTEMA
+base/music.dat	57	0	0x1740	ＢＧＭ５７	BGM57	PROVISIONAL_SISTEMA
+base/music.dat	57	1	0x1758	グレートワイルダー～ＰＫアレンジバージョン～	Great Wilder (arreglo PK)	PROVISIONAL_SISTEMA
+base/music.dat	58	0	0x17A8	ＳＯＮＧ０１	SONG01	PROVISIONAL_SISTEMA
+base/music.dat	58	1	0x17C0	戦友よ	Camarada de armas	PROVISIONAL_SISTEMA
+base/music.dat	59	0	0x1810	ＳＯＮＧ０２	SONG02	PROVISIONAL_SISTEMA
+base/music.dat	59	1	0x1828	おお　我が素晴らしき人生よ	Oh, mi maravillosa vida	PROVISIONAL_SISTEMA
+base/music.dat	60	0	0x1878	ＳＯＮＧ０３	SONG03	PROVISIONAL_SISTEMA
+base/music.dat	60	1	0x1890	エトナ・ブギ	Boogie de Etna	PROVISIONAL_SISTEMA
+base/music.dat	61	0	0x18E0	ＳＯＮＧ０４	SONG04	PROVISIONAL_SISTEMA
+base/music.dat	61	1	0x18F8	エトナ　Ｒｏｃｋ	Etna Rock	PROVISIONAL_SISTEMA
+base/music.dat	62	0	0x1948	ＳＯＮＧ０５	SONG05	PROVISIONAL_SISTEMA
+base/music.dat	62	1	0x1960	Ｗｈｉｔｅ　Ｔｉｇｅｒ	White Tiger	PROVISIONAL_SISTEMA
+base/music.dat	63	0	0x19B0	ＳＯＮＧ０６	SONG06	PROVISIONAL_SISTEMA
+base/music.dat	63	1	0x19C8	ラストバトルを踊ろうぜ！	¡Bailemos el combate final!	PROVISIONAL_SISTEMA
+base/music.dat	64	0	0x1A18	ＳＯＮＧ０７	SONG07	PROVISIONAL_SISTEMA
+base/music.dat	64	1	0x1A30	君が教えてくれたもの	Lo que me enseñaste	PROVISIONAL_SISTEMA
+base/music.dat	65	0	0x1A80	ＳＯＮＧ０８	SONG08	PROVISIONAL_SISTEMA
+base/music.dat	65	1	0x1A98	罪な薔薇～インストバージョン～	Rosa pecadora (versión instrumental)	PROVISIONAL_SISTEMA
+base/music.dat	66	0	0x1AE8	ＳＯＮＧ０９	SONG09	PROVISIONAL_SISTEMA
+base/music.dat	66	1	0x1B00	罪な薔薇	Rosa pecadora	PROVISIONAL_SISTEMA
+base/music.dat	67	0	0x1B50	ＳＯＮＧ１０	SONG10	PROVISIONAL_SISTEMA
+base/music.dat	67	1	0x1B68	キラリ☆星になる	Brillaré☆como una estrella	PROVISIONAL_SISTEMA
+base/music.dat	68	0	0x1BB8	配信ＢＧＭ０１	DLC BGM01	PROVISIONAL_SISTEMA
+base/music.dat	68	1	0x1BD0	アルもゆく？	¿Al también va?	PROVISIONAL_SISTEMA
+base/music.dat	69	0	0x1C20	配信ＢＧＭ０２	DLC BGM02	PROVISIONAL_SISTEMA
+base/music.dat	69	1	0x1C38	ＤＥＡＤ　ＥＮＤ	DEAD END	PROVISIONAL_SISTEMA
+base/music.dat	70	0	0x1C88	配信ＢＧＭ０３	DLC BGM03	PROVISIONAL_SISTEMA
+base/music.dat	70	1	0x1CA0	Ｍｏｄｅｒｎ　Ｔｉｍｅｓ	Modern Times	PROVISIONAL_SISTEMA
+base/music.dat	71	0	0x1CF0	配信ＢＧＭ０４	DLC BGM04	PROVISIONAL_SISTEMA
+base/music.dat	71	1	0x1D08	Ｃｏｓｍｉｃ　Ｒａｙｓ	Cosmic Rays	PROVISIONAL_SISTEMA
+base/music.dat	72	0	0x1D58	配信ＢＧＭ０５	DLC BGM05	PROVISIONAL_SISTEMA
+base/music.dat	72	1	0x1D70	グランド　パプリカ	Grand Paprika	PROVISIONAL_SISTEMA
+base/music.dat	73	0	0x1DC0	配信ＢＧＭ０６	DLC BGM06	PROVISIONAL_SISTEMA
+base/music.dat	73	1	0x1DD8	Ｃｒａｚｙ　Ｐｉａｎｉｓｔ	Crazy Pianist	PROVISIONAL_SISTEMA
+base/music.dat	74	0	0x1E28	配信ＢＧＭ０７	DLC BGM07	PROVISIONAL_SISTEMA
+base/music.dat	74	1	0x1E40	デスペラード	Desperado	PROVISIONAL_SISTEMA
+base/music.dat	75	0	0x1E90	配信ＢＧＭ０８	DLC BGM08	PROVISIONAL_SISTEMA
+base/music.dat	75	1	0x1EA8	Ｒｏｃｋ’ｎ　Ｒｏｃｋｓ	Rock’n Rocks	PROVISIONAL_SISTEMA
+base/music.dat	76	0	0x1EF8	配信ＢＧＭ０９	DLC BGM09	PROVISIONAL_SISTEMA
+base/music.dat	76	1	0x1F10	Ｍｙ　Ｌｉｔｔｌｅ　Ｇａｒｄｅｎ	My Little Garden	PROVISIONAL_SISTEMA
+base/music.dat	77	0	0x1F60	配信ＢＧＭ１０	DLC BGM10	PROVISIONAL_SISTEMA
+base/music.dat	77	1	0x1F78	Ｇａｍｅ　Ｂｒｅａｋｅｒ～アレンジバージョン～	Game Breaker (versión arreglada)	PROVISIONAL_SISTEMA
+base/music.dat	78	0	0x1FC8	配信ＢＧＭ１１	DLC BGM11	PROVISIONAL_SISTEMA
+base/music.dat	78	1	0x1FE0	Ｄｅｍｏｎｓ　Ｐａｒｔｙ	Demons Party	PROVISIONAL_SISTEMA
+base/music.dat	79	0	0x2030	配信ＢＧＭ１２	DLC BGM12	PROVISIONAL_SISTEMA
+base/music.dat	79	1	0x2048	Ｂｕｒｎｉｎｇ　Ｆｉｇｈｔｉｎｇ　Ｓｐｉｒｉｔ	Burning Fighting Spirit	PROVISIONAL_SISTEMA
+base/music.dat	80	0	0x2098	配信ＢＧＭ１３	DLC BGM13	PROVISIONAL_SISTEMA
+base/music.dat	80	1	0x20B0	魔立邪悪学園入学希望者募集ＣＭソング	Canción del anuncio de admisión de la Academia Maligna	PROVISIONAL_SISTEMA
+base/music.dat	81	0	0x2100	配信ＢＧＭ１４	DLC BGM14	PROVISIONAL_SISTEMA
+base/music.dat	81	1	0x2118	Ｗｏｏｄ　Ｓｔｉｃｋ	Wood Stick	PROVISIONAL_SISTEMA
+base/music.dat	82	0	0x2168	配信ＢＧＭ１５	DLC BGM15	PROVISIONAL_SISTEMA
+base/music.dat	82	1	0x2180	この熱き思いの果て	Hasta el final de este ardiente sentimiento	PROVISIONAL_SISTEMA
+base/music.dat	83	0	0x21D0	配信ＢＧＭ１６	DLC BGM16	PROVISIONAL_SISTEMA
+base/music.dat	83	1	0x21E8	ニュースＮＯ．３（『まいにちいっしょ』より）	Noticias n.º 3 (de «Todos los días juntos»)	PROVISIONAL_SISTEMA
+base/music.dat	84	0	0x2238	配信ＢＧＭ１７	DLC BGM17	PROVISIONAL_SISTEMA
+base/music.dat	84	1	0x2250	ミアベルその１	Miabel 1	PROVISIONAL_SISTEMA
+base/music.dat	85	0	0x22A0	配信ＢＧＭ１８	DLC BGM18	PROVISIONAL_SISTEMA
+base/music.dat	85	1	0x22B8	ミアベルその２	Miabel 2	PROVISIONAL_SISTEMA
+base/char.dat	0	0	0x8	アデル	Adell	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	0	1	0x1F	デビルバスター	Cazador de demonios	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	1	0	0xFE	ロザリー	Rozy	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	1	1	0x115	魔王の娘	Hija del rey demonio	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	2	0	0x1F4	アクターレ	Axel	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	2	1	0x20B	ダークヒーロー	Héroe oscuro	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	3	0	0x2EA	エトナ	Etna	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	3	1	0x301	魔神	Deidad demoníaca	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	4	0	0x3E0	雪丸	Yukimaru	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	4	1	0x3F7	くの一	Kunoichi	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	5	0	0x4D6	シュラ	Shura	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	5	1	0x4ED	魔将軍	General demoníaco	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	6	0	0x5CC	斧雪	Fubuki	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	6	1	0x5E3	忍者マスター	Maestro ninja	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	7	0	0x6C2	ラハール	Laharl	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	7	1	0x6D9	魔王	Rey demonio	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	8	0	0x7B8	フロン	Flonne	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	8	1	0x7CF	堕天使	Ángel caído	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	9	0	0x8AE	タロー	Taro	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	9	1	0x8C5	アデルの弟	Hermano de Adell	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	10	0	0x9A4	ハナコ	Hanako	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	10	1	0x9BB	アデルの妹	Hermana de Adell	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	11	0	0xA9A	ティンク	Tink	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	11	1	0xAB1	珍妙なカエル	Rana extravagante	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	12	0	0xB90	セリオン	Serion	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	12	1	0xBA7	魔神官	Sacerdote demoníaco	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	13	0	0xC86	魔王ゼノン	Rey demonio Zenon	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	13	1	0xC9D	魔王	Rey demonio	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	14	0	0xD7C	アサギ	Asagi	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	14	1	0xD93	別ゲームの主人公	Protagonista de otro juego	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	15	0	0xE72	ゼタ	Zetta	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	15	1	0xE89	宇宙最強魔王	Rey demonio más fuerte del universo	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	16	0	0xF68	マージョリー	Marjoly	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	16	1	0xF7F	伝説の魔女	Bruja legendaria	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	17	0	0x105E	プリエ	Priere	REVISION_TERMINO_V22
+base/char.dat	17	1	0x1075	魔王	Rey demonio	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	18	0	0x1154	バール	Baal	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	18	1	0x116B	超魔王	Superrey Demonio	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	19	0	0x124A	ニジレンジャー	Nijiranger	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	19	1	0x1261	正義の味方	Aliado de la justicia	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	20	0	0x1340	カーチス	Kurtis	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	20	1	0x1357	地球勇者	Héroe de la Tierra	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	21	0	0x1436	中ボス	Jefe intermedio	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	21	1	0x144D	ビューティー男爵	Barón de la belleza	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	22	0	0x152C	ゴードン	Gordon	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	22	1	0x1543	地球勇者	Héroe de la Tierra	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	23	0	0x1622	ロザリー？	¿Rozy?	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	23	1	0x1639	魔王の娘	Hija del rey demonio	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	24	0	0x1718	アクターレ	Axel	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	24	1	0x172F	ダークヒーロー	Héroe oscuro	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	25	0	0x180E	アクターレ	Axel	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	25	1	0x1825	ダークヒーロー	Héroe oscuro	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	26	0	0x1904	アクターレ	Axel	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	26	1	0x191B	ダークヒーロー	Héroe oscuro	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	27	0	0x19FA	アクターレ	Axel	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	27	1	0x1A11	ダークヒーロー	Héroe oscuro	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	28	0	0x1AF0	エトナ	Etna	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	28	1	0x1B07	魔神	Deidad demoníaca	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	29	0	0x1BE6	雪丸？	¿Yukimaru?	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	29	1	0x1BFD	くの一	Kunoichi	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	30	0	0x1CDC	雪丸	Yukimaru	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	30	1	0x1CF3	くの一	Kunoichi	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	31	0	0x1DD2	斧雪	Fubuki	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	31	1	0x1DE9	忍者マスター	Maestro ninja	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	32	0	0x1EC8	ラハール	Laharl	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	32	1	0x1EDF	魔王	Rey demonio	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	33	0	0x1FBE	ラハール	Laharl	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	33	1	0x1FD5	魔王	Rey demonio	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	34	0	0x20B4	ラハール	Laharl	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	34	1	0x20CB	魔王	Rey demonio	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	35	0	0x21AA	フロン	Flonne	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	35	1	0x21C1	堕天使	Ángel caído	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	36	0	0x22A0	ティンク	Tink	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	36	1	0x22B7	珍妙なカエル	Rana extravagante	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	37	0	0x2396	ニジレッド	Nijiranger rojo	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	37	1	0x23AD	正義の味方	Aliado de la justicia	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	38	0	0x248C	ニジブルー	Nijiranger azul	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	38	1	0x24A3	正義の味方	Aliado de la justicia	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	39	0	0x2582	ニジイエロー	Nijiranger amarillo	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	39	1	0x2599	正義の味方	Aliado de la justicia	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	40	0	0x2678	ニジグリーン	Nijiranger verde	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	40	1	0x268F	正義の味方	Aliado de la justicia	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	41	0	0x276E	ニジパープル	Nijiranger púrpura	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	41	1	0x2785	正義の味方	Aliado de la justicia	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	42	0	0x2864	ニジオレンジ	Nijiranger naranja	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	42	1	0x287B	正義の味方	Aliado de la justicia	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	43	0	0x295A	ニジグンジョウ	Nijiranger añil	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	43	1	0x2971	正義の味方	Aliado de la justicia	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	44	0	0x2A50	カーチス	Kurtis	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	44	1	0x2A67	地球勇者コピー	Copia del héroe de la Tierra	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	45	0	0x2B46	量産型カーチス	Kurtis de serie	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	45	1	0x2B5D	地球勇者コピー	Copia del héroe de la Tierra	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	46	0	0x2C3C	量産型カーチス	Kurtis de serie	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	46	1	0x2C53	地球勇者コピー	Copia del héroe de la Tierra	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	47	0	0x2D32	量産型カーチス	Kurtis de serie	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	47	1	0x2D49	地球勇者コピー	Copia del héroe de la Tierra	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	48	0	0x2E28	無敵	Invencible	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	48	1	0x2E3F	勇者	Héroe	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	49	0	0x2F1E	ジオじいさん	Anciano Geo	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	49	1	0x2F35	ジオマスター	Maestro Geo	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	50	0	0x3014	エレノア	Eleanor	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	50	1	0x302B	予言者	Profeta	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	51	0	0x310A	スーパー銃悪魔	Superdemonio artillero	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	51	1	0x3121	魔神	Deidad demoníaca	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	52	0	0x3200	マイボール１号	My Ball n.º 1	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	52	1	0x3217	プリ兄	Hermano Prinny	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	53	0	0x32F6	プリニーバール	Prinny Baal	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	53	1	0x330D	超魔王	Superrey Demonio	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	54	0	0x33EC	カーチス	Kurtis	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	54	1	0x3403	地球勇者	Héroe de la Tierra	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	55	0	0x34E2	プリニガーＸ・轟	Prinniger X: Trueno	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	55	1	0x34F9	技術の結晶	Culminación de la tecnología	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	56	0	0x35D8	アサギ	Asagi	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	56	1	0x35EF	別ゲームの主人公	Protagonista de otro juego	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	57	0	0x36CE	男戦士	Guerrero	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	57	1	0x36E5	ファイター	Luchador	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	58	0	0x37C4	男戦士	Guerrero	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	58	1	0x37DB	ウォリアー	Combatiente	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	59	0	0x38BA	男戦士	Guerrero	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	59	1	0x38D1	デストロイヤー	Destructor	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	60	0	0x39B0	男戦士	Guerrero	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	60	1	0x39C7	グラディエーター	Gladiador	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	61	0	0x3AA6	男戦士	Guerrero	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	61	1	0x3ABD	ウォーロード	Señor de la guerra	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	62	0	0x3B9C	男戦士	Guerrero	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	62	1	0x3BB3	バトルマスター	Maestro de batalla	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	63	0	0x3C92	女戦士	Guerrera	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	63	1	0x3CA9	レディファイター	Luchadora	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	64	0	0x3D88	女戦士	Guerrera	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	64	1	0x3D9F	レディウォリアー	Combatiente femenina	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	65	0	0x3E7E	女戦士	Guerrera	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	65	1	0x3E95	アイアンメイデン	Doncella de hierro	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	66	0	0x3F74	女戦士	Guerrera	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	66	1	0x3F8B	ヴァルキリー	Valquiria	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	67	0	0x406A	女戦士	Guerrera	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	67	1	0x4081	ミネルバロード	Señora de Minerva	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	68	0	0x4160	女戦士	Guerrera	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	68	1	0x4177	ヴァナディース	Vanadis	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	69	0	0x4256	男魔法使い	Mago calavera	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	69	1	0x426D	赤ドクロ	Calavera roja	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	70	0	0x434C	男魔法使い	Mago calavera	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	70	1	0x4363	緑ドクロ	Calavera verde	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	71	0	0x4442	男魔法使い	Mago calavera	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	71	1	0x4459	青ドクロ	Calavera azul	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	72	0	0x4538	男魔法使い	Mago calavera	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	72	1	0x454F	星ドクロ	Calavera estelar	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	73	0	0x462E	男魔法使い	Mago calavera	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	73	1	0x4645	虹ドクロ	Calavera arcoíris	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	74	0	0x4724	男魔法使い	Mago calavera	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	74	1	0x473B	銀河ドクロ	Calavera galáctica	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	75	0	0x481A	女魔法使い	Maga	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	75	1	0x4831	赤魔法使い	Maga roja	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	76	0	0x4910	女魔法使い	Maga	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	76	1	0x4927	緑魔法使い	Maga verde	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	77	0	0x4A06	女魔法使い	Maga	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	77	1	0x4A1D	青魔法使い	Maga azul	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	78	0	0x4AFC	女魔法使い	Maga	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	78	1	0x4B13	星魔法使い	Maga estelar	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	79	0	0x4BF2	女魔法使い	Maga	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	79	1	0x4C09	虹魔法使い	Maga arcoíris	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	80	0	0x4CE8	女魔法使い	Maga	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	80	1	0x4CFF	銀河魔法使い	Maga galáctica	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	81	0	0x4DDE	男忍者	Ninja	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	81	1	0x4DF5	下忍	Ninja inferior	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	82	0	0x4ED4	男忍者	Ninja	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	82	1	0x4EEB	中忍	Ninja intermedio	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	83	0	0x4FCA	男忍者	Ninja	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	83	1	0x4FE1	上忍	Ninja superior	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	84	0	0x50C0	男忍者	Ninja	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	84	1	0x50D7	お庭番	Guardián secreto	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	85	0	0x51B6	男忍者	Ninja	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	85	1	0x51CD	頭領	Jefe ninja	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	86	0	0x52AC	男忍者	Ninja	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	86	1	0x52C3	マスターシャドウ	Maestro de las sombras	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	87	0	0x53A2	女忍者	Kunoichi	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	87	1	0x53B9	花影	Sombra floral	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	88	0	0x5498	女忍者	Kunoichi	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	88	1	0x54AF	雪影	Sombra nevada	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	89	0	0x558E	女忍者	Kunoichi	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	89	1	0x55A5	星影	Sombra estelar	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	90	0	0x5684	女忍者	Kunoichi	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	90	1	0x569B	月影	Sombra lunar	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	91	0	0x577A	女忍者	Kunoichi	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	91	1	0x5791	宙影	Sombra celeste	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	92	0	0x5870	女忍者	Kunoichi	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	92	1	0x5887	マスタークノイチ	Maestra kunoichi	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	93	0	0x5966	魔人	Majin	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	93	1	0x597D	カオスソルジャー	Soldado del caos	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	94	0	0x5A5C	魔人	Majin	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	94	1	0x5A73	デスアベンジャー	Vengador de la muerte	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	95	0	0x5B52	魔人	Majin	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	95	1	0x5B69	ヴァイオレイター	Transgresor	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	96	0	0x5C48	魔人	Majin	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	96	1	0x5C5F	ラストバタリオン	Último batallón	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	97	0	0x5D3E	魔人	Majin	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	97	1	0x5D55	ゴッドアーミー	Ejército divino	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	98	0	0x5E34	魔人	Majin	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	98	1	0x5E4B	オメガセンチネル	Centinela omega	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	99	0	0x5F2A	重騎士	Caballero pesado	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	99	1	0x5F41	ヘビーナイト	Caballero acorazado	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	100	0	0x6020	重騎士	Caballero pesado	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	100	1	0x6037	アイアンナイト	Caballero de hierro	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	101	0	0x6116	重騎士	Caballero pesado	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	101	1	0x612D	スティールナイト	Caballero de acero	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	102	0	0x620C	重騎士	Caballero pesado	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	102	1	0x6223	ミスリルナイト	Caballero de mitrilo	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	103	0	0x6302	重騎士	Caballero pesado	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	103	1	0x6319	アダマンナイト	Caballero de adamantio	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	104	0	0x63F8	重騎士	Caballero pesado	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	104	1	0x640F	イージスナイト	Caballero égida	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	105	0	0x64EE	咎人	Pecador	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	105	1	0x6505	咎人	Pecador	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	106	0	0x65E4	咎人	Pecador	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	106	1	0x65FB	夜叉	Yaksha	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	107	0	0x66DA	咎人	Pecador	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	107	1	0x66F1	修羅	Shura	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	108	0	0x67D0	咎人	Pecador	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	108	1	0x67E7	羅刹	Rakshasa	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	109	0	0x68C6	咎人	Pecador	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	109	1	0x68DD	武神	Dios marcial	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	110	0	0x69BC	咎人	Pecador	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	110	1	0x69D3	荒人神	Dios encarnado	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	111	0	0x6AB2	賢者	Sabio	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	111	1	0x6AC9	ドルイド	Druida	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	112	0	0x6BA8	賢者	Sabio	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	112	1	0x6BBF	ミスティック	Místico	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	113	0	0x6C9E	賢者	Sabio	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	113	1	0x6CB5	セージ	Erudito	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	114	0	0x6D94	賢者	Sabio	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	114	1	0x6DAB	ハーミット	Ermitaño	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	115	0	0x6E8A	賢者	Sabio	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	115	1	0x6EA1	プロフェット	Profeta	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	116	0	0x6F80	賢者	Sabio	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	116	1	0x6F97	ジオマスター	Maestro Geo	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	117	0	0x7076	侍	Samurái	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	117	1	0x708D	浪人	Ronin	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	118	0	0x716C	侍	Samurái	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	118	1	0x7183	侍	Samurái	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	119	0	0x7262	侍	Samurái	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	119	1	0x7279	武人	Guerrero marcial	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	120	0	0x7358	侍	Samurái	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	120	1	0x736F	剣豪	Espadachín experto	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	121	0	0x744E	侍	Samurái	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	121	1	0x7465	剣聖	Santo de la espada	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	122	0	0x7544	侍	Samurái	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	122	1	0x755B	ソードマスター	Maestro de la espada	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	123	0	0x763A	ガンナー	Pistolero	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	123	1	0x7651	ガンナー	Pistolero	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	124	0	0x7730	ガンナー	Pistolero	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	124	1	0x7747	シューター	Tirador	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	125	0	0x7826	ガンナー	Pistolero	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	125	1	0x783D	アウトロー	Forajido	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	126	0	0x791C	ガンナー	Pistolero	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	126	1	0x7933	ヒットマン	Sicario	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	127	0	0x7A12	ガンナー	Pistolero	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	127	1	0x7A29	スウィーパー	Limpiador	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	128	0	0x7B08	ガンナー	Pistolero	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	128	1	0x7B1F	デスペラード	Desperado	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	129	0	0x7BFE	盗賊	Ladrón	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	129	1	0x7C15	シーフ	Ratero	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	130	0	0x7CF4	盗賊	Ladrón	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	130	1	0x7D0B	ローグ	Pícaro	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	131	0	0x7DEA	盗賊	Ladrón	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	131	1	0x7E01	スカウト	Explorador	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	132	0	0x7EE0	盗賊	Ladrón	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	132	1	0x7EF7	バンデッド	Bandido	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	133	0	0x7FD6	盗賊	Ladrón	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	133	1	0x7FED	トリックスター	Embaucador	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	134	0	0x80CC	盗賊	Ladrón	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	134	1	0x80E3	マスターシーフ	Maestro ladrón	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	135	0	0x81C2	僧侶	Sanadora	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	135	1	0x81D9	ヒーラー	Curandera	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	136	0	0x82B8	僧侶	Sanadora	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	136	1	0x82CF	アコライト	Acólita	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	137	0	0x83AE	僧侶	Sanadora	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	137	1	0x83C5	プリースト	Sacerdotisa	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	138	0	0x84A4	僧侶	Sanadora	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	138	1	0x84BB	ビショップ	Obispa	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	139	0	0x859A	僧侶	Sanadora	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	139	1	0x85B1	カーディナル	Cardenal	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	140	0	0x8690	僧侶	Sanadora	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	140	1	0x86A7	セイント	Santa	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	141	0	0x8786	アーチャー	Arquera	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	141	1	0x879D	アーチャー	Arquera	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	142	0	0x887C	アーチャー	Arquera	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	142	1	0x8893	ハンター	Cazadora	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	143	0	0x8972	アーチャー	Arquera	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	143	1	0x8989	スナイパー	Francotiradora	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	144	0	0x8A68	アーチャー	Arquera	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	144	1	0x8A7F	ボウマスター	Maestra del arco	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	145	0	0x8B5E	アーチャー	Arquera	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	145	1	0x8B75	キューピット	Cupido	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	146	0	0x8C54	アーチャー	Arquera	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	146	1	0x8C6B	プリオール	Priora	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	147	0	0x8D4A	魔物使い	Domador de monstruos	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	147	1	0x8D61	ビーストテイマー	Domador de bestias	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	148	0	0x8E40	魔物使い	Domador de monstruos	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	148	1	0x8E57	ビーストチーフ	Jefe de bestias	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	149	0	0x8F36	魔物使い	Domador de monstruos	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	149	1	0x8F4D	ビーストロード	Señor de bestias	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	150	0	0x902C	魔物使い	Domador de monstruos	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	150	1	0x9043	ビーストクイーン	Reina de bestias	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	151	0	0x9122	魔物使い	Domador de monstruos	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	151	1	0x9139	ビーストマスター	Maestro de bestias	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	152	0	0x9218	魔物使い	Domador de monstruos	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	152	1	0x922F	ビーストセイバー	Salvador de bestias	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	153	0	0x930E	魔法剣士	Espadachín mágico	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	153	1	0x9325	マジックナイト	Caballero mágico	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	154	0	0x9404	魔法剣士	Espadachín mágico	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	154	1	0x941B	ダークナイト	Caballero oscuro	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	155	0	0x94FA	魔法剣士	Espadachín mágico	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	155	1	0x9511	ルーンナイト	Caballero rúnico	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	156	0	0x95F0	魔法剣士	Espadachín mágico	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	156	1	0x9607	エルダーナイト	Caballero ancestral	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	157	0	0x96E6	魔法剣士	Espadachín mágico	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	157	1	0x96FD	フォースナイト	Caballero de la fuerza	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	158	0	0x97DC	魔法剣士	Espadachín mágico	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	158	1	0x97F3	スペースナイト	Caballero espacial	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	159	0	0x98D2	妖霊族	Espíritu	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	159	1	0x98E9	ゴースト	Fantasma	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	160	0	0x99C8	妖霊族	Espíritu	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	160	1	0x99DF	ボガート	Boggart	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	161	0	0x9ABE	妖霊族	Espíritu	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	161	1	0x9AD5	スペクター	Espectro	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	162	0	0x9BB4	妖霊族	Espíritu	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	162	1	0x9BCB	レイス	Aparición	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	163	0	0x9CAA	妖霊族	Espíritu	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	163	1	0x9CC1	フィーンド	Demonio	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	164	0	0x9DA0	妖霊族	Espíritu	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	164	1	0x9DB7	ファントム	Fantasma errante	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	165	0	0x9E96	屍族	Cadáver	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	165	1	0x9EAD	ゾンビ	Zombi	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	166	0	0x9F8C	屍族	Cadáver	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	166	1	0x9FA3	グール	Ghoul	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	167	0	0xA082	屍族	Cadáver	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	167	1	0xA099	コープス	Cadáver animado	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	168	0	0xA178	屍族	Cadáver	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	168	1	0xA18F	ガスト	Ghast	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	169	0	0xA26E	屍族	Cadáver	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	169	1	0xA285	ワイト	Wight	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	170	0	0xA364	屍族	Cadáver	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	170	1	0xA37B	ゾンビキング	Rey zombi	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	171	0	0xA45A	夜魔族	Demonio nocturno	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	171	1	0xA471	エンプーサ	Empusa	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	172	0	0xA550	夜魔族	Demonio nocturno	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	172	1	0xA567	リリム	Lilim	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	173	0	0xA646	夜魔族	Demonio nocturno	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	173	1	0xA65D	サキュバス	Súcubo	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	174	0	0xA73C	夜魔族	Demonio nocturno	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	174	1	0xA753	カーミラ	Carmilla	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	175	0	0xA832	夜魔族	Demonio nocturno	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	175	1	0xA849	ヘカーテ	Hécate	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	176	0	0xA928	夜魔族	Demonio nocturno	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	176	1	0xA93F	リリス	Lilith	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	177	0	0xAA1E	猫娘族	Chica gato	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	177	1	0xAA35	ネコマタ	Nekomata	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	178	0	0xAB14	猫娘族	Chica gato	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	178	1	0xAB2B	ケットシー	Cait Sith	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	179	0	0xAC0A	猫娘族	Chica gato	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	179	1	0xAC21	ワーキャット	Gato licántropo	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	180	0	0xAD00	猫娘族	Chica gato	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	180	1	0xAD17	テイルリング	Tail Ring	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	181	0	0xADF6	猫娘族	Chica gato	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	181	1	0xAE0D	エルバッキー	Elbakky	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	182	0	0xAEEC	猫娘族	Chica gato	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	182	1	0xAF03	バステト	Bastet	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	183	0	0xAFE2	邪竜族	Dragón maligno	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	183	1	0xAFF9	ドラゴン	Dragón	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	184	0	0xB0D8	邪竜族	Dragón maligno	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	184	1	0xB0EF	ファフニール	Fafnir	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	185	0	0xB1CE	邪竜族	Dragón maligno	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	185	1	0xB1E5	ニーズヘッグ	Nidhogg	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	186	0	0xB2C4	邪竜族	Dragón maligno	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	186	1	0xB2DB	アジダカーハ	Azi Dahaka	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	187	0	0xB3BA	邪竜族	Dragón maligno	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	187	1	0xB3D1	ティアマット	Tiamat	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	188	0	0xB4B0	邪竜族	Dragón maligno	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	188	1	0xB4C7	バハムート	Bahamut	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	189	0	0xB5A6	プリニー族	Prinny	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	189	1	0xB5BD	プリニー隊	Escuadrón Prinny	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	190	0	0xB69C	プリニー族	Prinny	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	190	1	0xB6B3	プリニー隊長	Capitán Prinny	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	191	0	0xB792	プリニー族	Prinny	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	191	1	0xB7A9	プリニー参謀	Estratega Prinny	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	192	0	0xB888	プリニー族	Prinny	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	192	1	0xB89F	プリニー将軍	General Prinny	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	193	0	0xB97E	プリニー族	Prinny	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	193	1	0xB995	プリニー大王	Rey Prinny	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	194	0	0xBA74	プリニー族	Prinny	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	194	1	0xBA8B	プリニー神	Dios Prinny	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	195	0	0xBB6A	猪人族	Hombre jabalí	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	195	1	0xBB81	プチオーク	Pequeño orco	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	196	0	0xBC60	猪人族	Hombre jabalí	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	196	1	0xBC77	プチオーク兄貴	Hermano orco	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	197	0	0xBD56	猪人族	Hombre jabalí	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	197	1	0xBD6D	プチオーク親方	Maestro orco	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	198	0	0xBE4C	猪人族	Hombre jabalí	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	198	1	0xBE63	プチオーク幹部	Oficial orco	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	199	0	0xBF42	猪人族	Hombre jabalí	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	199	1	0xBF59	プチオーク首領	Jefe orco	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	200	0	0xC038	猪人族	Hombre jabalí	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	200	1	0xC04F	プチオーク黒幕	Cabecilla orco	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	201	0	0xC12E	魔翔族	Demonio alado	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	201	1	0xC145	モスマン	Hombre polilla	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	202	0	0xC224	魔翔族	Demonio alado	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	202	1	0xC23B	メッセンジャー	Mensajero	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	203	0	0xC31A	魔翔族	Demonio alado	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	203	1	0xC331	ウォッチャー	Vigilante	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	204	0	0xC410	魔翔族	Demonio alado	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	204	1	0xC427	オブザーバー	Observador	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	205	0	0xC506	魔翔族	Demonio alado	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	205	1	0xC51D	ブリンガー	Portador	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	206	0	0xC5FC	魔翔族	Demonio alado	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	206	1	0xC613	アンノウン	Desconocido	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	207	0	0xC6F2	水魔族	Demonio acuático	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	207	1	0xC709	ワースラッグ	Warslug	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	208	0	0xC7E8	水魔族	Demonio acuático	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	208	1	0xC7FF	ヴォジャノーイ	Vodyanói	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	209	0	0xC8DE	水魔族	Demonio acuático	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	209	1	0xC8F5	シーモンク	Monje marino	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	210	0	0xC9D4	水魔族	Demonio acuático	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	210	1	0xC9EB	ディープワン	Profundo	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	211	0	0xCACA	水魔族	Demonio acuático	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	211	1	0xCAE1	カリブデス	Caribdis	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	212	0	0xCBC0	水魔族	Demonio acuático	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	212	1	0xCBD7	ダゴン	Dagon	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	213	0	0xCCB6	妖花族	Flor demoníaca	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	213	1	0xCCCD	アルラウネ	Alraune	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	214	0	0xCDAC	妖花族	Flor demoníaca	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	214	1	0xCDC3	ネモフィラ	Nemophila	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	215	0	0xCEA2	妖花族	Flor demoníaca	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	215	1	0xCEB9	ファルビティス	Pharbitis	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	216	0	0xCF98	妖花族	Flor demoníaca	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	216	1	0xCFAF	ベラドンナ	Belladona	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	217	0	0xD08E	妖花族	Flor demoníaca	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	217	1	0xD0A5	フォティニア	Photinia	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	218	0	0xD184	妖花族	Flor demoníaca	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	218	1	0xD19B	パルセノキッサス	Parthenocissus	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	219	0	0xD27A	幻獣族	Bestia mítica	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	219	1	0xD291	クーシー	Cu Sith	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	220	0	0xD370	幻獣族	Bestia mítica	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	220	1	0xD387	ヘルハウンド	Sabueso infernal	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	221	0	0xD466	幻獣族	Bestia mítica	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	221	1	0xD47D	ブラックドック	Perro negro	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	222	0	0xD55C	幻獣族	Bestia mítica	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	222	1	0xD573	ガルム	Garm	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	223	0	0xD652	幻獣族	Bestia mítica	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	223	1	0xD669	オルトロス	Ortro	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	224	0	0xD748	幻獣族	Bestia mítica	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	224	1	0xD75F	フェンリル	Fenrir	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	225	0	0xD83E	傀儡族	Marioneta	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	225	1	0xD855	マリオネット	Títere articulado	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	226	0	0xD934	傀儡族	Marioneta	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	226	1	0xD94B	キラーパペット	Títere asesino	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	227	0	0xDA2A	傀儡族	Marioneta	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	227	1	0xDA41	アサシンドール	Muñeca asesina	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	228	0	0xDB20	傀儡族	Marioneta	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	228	1	0xDB37	デスコッペリア	Coppelia de la muerte	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	229	0	0xDC16	傀儡族	Marioneta	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	229	1	0xDC2D	マッドジェスター	Bufón loco	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	230	0	0xDD0C	傀儡族	Marioneta	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	230	1	0xDD23	ヘルズクラウン	Bufón infernal	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	231	0	0xDE02	聖竜族	Dragón sagrado	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	231	1	0xDE19	白竜	Dragón blanco	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	232	0	0xDEF8	聖竜族	Dragón sagrado	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	232	1	0xDF0F	仙竜	Dragón inmortal	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	233	0	0xDFEE	聖竜族	Dragón sagrado	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	233	1	0xE005	聖竜	Dragón santo	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	234	0	0xE0E4	聖竜族	Dragón sagrado	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	234	1	0xE0FB	天竜	Dragón celestial	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	235	0	0xE1DA	聖竜族	Dragón sagrado	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	235	1	0xE1F1	光竜	Dragón luminoso	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	236	0	0xE2D0	聖竜族	Dragón sagrado	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	236	1	0xE2E7	神竜	Dragón divino	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	237	0	0xE3C6	樹巨人族	Gigante arbóreo	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	237	1	0xE3DD	ウッドゴーレム	Gólem de madera	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	238	0	0xE4BC	樹巨人族	Gigante arbóreo	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	238	1	0xE4D3	ツリーフォーク	Pueblo arbóreo	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	239	0	0xE5B2	樹巨人族	Gigante arbóreo	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	239	1	0xE5C9	フォレストガード	Guardián del bosque	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	240	0	0xE6A8	樹巨人族	Gigante arbóreo	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	240	1	0xE6BF	グリーンギガント	Gigante verde	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	241	0	0xE79E	樹巨人族	Gigante arbóreo	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	241	1	0xE7B5	ガイアタイタン	Titán de Gaia	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	242	0	0xE894	樹巨人族	Gigante arbóreo	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	242	1	0xE8AB	ドレッドノート	Dreadnought	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	243	0	0xE98A	銃魔神族	Demonio artillero	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	243	1	0xE9A1	バキエル	Bakiel	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	244	0	0xEA80	銃魔神族	Demonio artillero	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	244	1	0xEA97	ガムビエル	Gambiel	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	245	0	0xEB76	銃魔神族	Demonio artillero	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	245	1	0xEB8D	アドナキエル	Adnachiel	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	246	0	0xEC6C	銃魔神族	Demonio artillero	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	246	1	0xEC83	ウェルキエル	Verchiel	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	247	0	0xED62	銃魔神族	Demonio artillero	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	247	1	0xED79	アムブリエル	Ambriel	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	248	0	0xEE58	銃魔神族	Demonio artillero	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	248	1	0xEE6F	マルキダエル	Malchidael	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	249	0	0xEF4E	死竜族	Dragón muerto	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	249	1	0xEF65	骨竜	Dragón esquelético	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	250	0	0xF044	死竜族	Dragón muerto	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	250	1	0xF05B	死竜	Dragón de la muerte	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	251	0	0xF13A	死竜族	Dragón muerto	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	251	1	0xF151	呪竜	Dragón maldito	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	252	0	0xF230	死竜族	Dragón muerto	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	252	1	0xF247	邪竜	Dragón perverso	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	253	0	0xF326	死竜族	Dragón muerto	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	253	1	0xF33D	闇竜	Dragón oscuro	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	254	0	0xF41C	死竜族	Dragón muerto	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	254	1	0xF433	冥竜	Dragón del inframundo	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	255	0	0xF512	怪鳥族	Ave monstruosa	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	255	1	0xF529	コカトリス	Cocatriz	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	256	0	0xF608	怪鳥族	Ave monstruosa	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	256	1	0xF61F	バジリコック	Basilicock	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	257	0	0xF6FE	怪鳥族	Ave monstruosa	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	257	1	0xF715	ペリュトン	Peritón	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	258	0	0xF7F4	怪鳥族	Ave monstruosa	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	258	1	0xF80B	マルファス	Malphas	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	259	0	0xF8EA	怪鳥族	Ave monstruosa	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	259	1	0xF901	フールフール	Furfur	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	260	0	0xF9E0	怪鳥族	Ave monstruosa	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	260	1	0xF9F7	アブラクサス	Abraxas	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	261	0	0xFAD6	ダークキャノン	Cañón oscuro	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	261	1	0xFAED	暗黒砲	Cañón de las tinieblas	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	262	0	0xFBCC	メガ粒子砲	Cañón de megapartículas	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	262	1	0xFBE3	副砲	Cañón secundario	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	263	0	0xFCC2	アストロ粒子砲	Cañón de astropartículas	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	263	1	0xFCD9	主砲	Cañón principal	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	264	0	0xFDB8	ダーク太陽	Sol oscuro	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	264	1	0xFDCF	ダーク太陽	Sol oscuro	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	265	0	0xFEAE	ダーク太陽	Sol oscuro	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	265	1	0xFEC5	ダーク太陽	Sol oscuro	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	266	0	0xFFA4	ダーク太陽	Sol oscuro	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	266	1	0xFFBB	ダーク太陽	Sol oscuro	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	267	0	0x1009A	アイテム神	Dios de objeto	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	267	1	0x100B1	アイテム神	Dios de objeto	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	268	0	0x10190	ジオシンボル	Geosímbolo	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	268	1	0x101A7	ジオシンボル	Geosímbolo	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	269	0	0x10286	ジオシンボル	Geosímbolo	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	269	1	0x1029D	ジオシンボル	Geosímbolo	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	270	0	0x1037C	宝箱	Cofre del tesoro	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	270	1	0x10393	宝箱	Cofre del tesoro	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	271	0	0x10472	エウリノメ	Eurínome	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	271	1	0x10489	アルラウネ	Alraune	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	272	0	0x10568	マリオ丸	Mariomaru	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	272	1	0x1057F	マリオネット	Títere articulado	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	273	0	0x1065E	ムーチョ	Mucho	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	273	1	0x10675	プチオーク	Pequeño orco	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	274	0	0x10754	ソレイユ	Soleil	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	274	1	0x1076B	ネコマタ	Nekomata	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	275	0	0x1084A	カイン	Caine	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	275	1	0x10861	ウッドゴーレム	Gólem de madera	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	276	0	0x10940	ゾンちゃん三世	Zom-chan III	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	276	1	0x10957	ゾンビ	Zombi	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	277	0	0x10A36	アモス	Amos	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	277	1	0x10A4D	謎のプリニー	Prinny misterioso	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	278	0	0x10B2C	メーベル	Mabel	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	278	1	0x10B43	時空の渡し人	Guía dimensional	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	279	0	0x10C22	レイン	Rain	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	279	1	0x10C39	魔法戦士	Guerrero mágico	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	280	0	0x10D18	ヴェーネ	Vene	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	280	1	0x10D2F	アイテム界屋	Guía del Mundo de los Objetos	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	281	0	0x10E0E	アルダス	Aldus	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	281	1	0x10E25	武器屋	Vendedor de armas	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	282	0	0x10F04	ソランジュ	Solange	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	282	1	0x10F1B	防具屋	Vendedora de armaduras	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	283	0	0x10FFA	ニーナ	Nina	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	283	1	0x11011	よろず屋	Comerciante general	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	284	0	0x110F0	ティレイファ	Tileyfa	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	284	1	0x11107	魔界病院	Hospital demoníaco	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	285	0	0x111E6	エメラルディア	Emeraldia	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	285	1	0x111FD	議会書記官	Secretaria de la Asamblea	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	286	0	0x112DC	ショーン	Sean	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	286	1	0x112F3	郵便屋	Cartero	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	287	0	0x113D2	パパ	Papá	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	287	1	0x113E9	アデルの父	Padre de Adell	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	288	0	0x114C8	ママ	Mamá	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	288	1	0x114DF	召喚師	Invocadora	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	289	0	0x115BE	タロー	Taro	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	289	1	0x115D5	アデルの弟	Hermano de Adell	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	290	0	0x116B4	ハナコ	Hanako	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	290	1	0x116CB	アデルの妹	Hermana de Adell	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	291	0	0x117AA	ジェームス	James	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	291	1	0x117C1	モスマン	Hombre polilla	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	292	0	0x118A0	ピツゴロ	Piggolo	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	292	1	0x118B7	ゴースト	Fantasma	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	293	0	0x11996	メーベルＭｋⅡ	Mabel Mk II	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	293	1	0x119AD	裏時空の渡し人	Guía dimensional oscura	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	294	0	0x11A8C	虹レッド	Ranger arcoíris rojo	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	294	1	0x11AA3	アデルの友達	Amigo de Adell	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	295	0	0x11B82	虹ブルー	Ranger arcoíris azul	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	295	1	0x11B99	アデルの友達	Amigo de Adell	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	296	0	0x11C78	虹イエロー	Ranger arcoíris amarillo	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	296	1	0x11C8F	アデルの友達	Amigo de Adell	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	297	0	0x11D6E	虹グリーン	Ranger arcoíris verde	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	297	1	0x11D85	アデルの友達	Amigo de Adell	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	298	0	0x11E64	虹パープル	Ranger arcoíris púrpura	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	298	1	0x11E7B	アデルの友達	Amigo de Adell	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	299	0	0x11F5A	お墓	Tumba	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	299	1	0x11F71	お墓	Tumba	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	300	0	0x12050	時空ゲート	Portal dimensional	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	300	1	0x12067	時空ゲート	Portal dimensional	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	301	0	0x12146	ホークアイ	Hawkeye	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	301	1	0x1215D	冒険家	Aventurero	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	302	0	0x1223C	スイッチ	Interruptor	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	302	1	0x12253	スイッチ	Interruptor	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	303	0	0x12332	テンペー	Tempei	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	303	1	0x12349	音楽屋	Vendedor de música	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	304	0	0x12428	スクリーブ	Scribe	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	304	1	0x1243F	記録屋	Encargado de registros	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	305	0	0x1251E	ムーチョ	Mucho	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	305	1	0x12535	プチオーク	Pequeño orco	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	306	0	0x12614	マリオ丸	Mariomaru	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	306	1	0x1262B	マリオネット	Títere articulado	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	307	0	0x1270A	エウリノメ	Eurínome	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	307	1	0x12721	アルラウネ	Alraune	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	308	0	0x12800	ゴンザレス	González	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	308	1	0x12817	プチオーク	Pequeño orco	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	309	0	0x128F6	カレイド	Kaleido	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	309	1	0x1290D	ネコマタ	Nekomata	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	310	0	0x129EC	ラムダ	Lambda	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	310	1	0x12A03	ファイター	Luchador	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	311	0	0x12AE2	ラフィーネ	Raffine	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	311	1	0x12AF9	レディファイター	Luchadora	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	312	0	0x12BD8	ローザ	Rosa	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	312	1	0x12BEF	魔法使い	Mago	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	313	0	0x12CCE	村人	Aldeano	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	313	1	0x12CE5	プチオーク	Pequeño orco	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	314	0	0x12DC4	マンティ	Manti	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	314	1	0x12DDB	エトナの下僕	Sirviente de Etna	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	315	0	0x12EBA	ゴレック	Gorek	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	315	1	0x12ED1	エトナの下僕	Sirviente de Etna	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	316	0	0x12FB0	ドラッチ	Dratch	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	316	1	0x12FC7	エトナの下僕	Sirviente de Etna	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	317	0	0x130A6	ポンティナ	Pontina	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	317	1	0x130BD	時空の渡し人	Guía dimensional	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	318	0	0x1319C	ライオネル	Lionel	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	318	1	0x131B3	郵便屋	Cartero	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	319	0	0x13292	ミントン	Minton	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	319	1	0x132A9	アイテム界屋	Guía del Mundo de los Objetos	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	320	0	0x13388	オルテガ	Ortega	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	320	1	0x1339F	武器屋	Vendedor de armas	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	321	0	0x1347E	ソーニャ	Sonia	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	321	1	0x13495	防具屋	Vendedora de armaduras	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	322	0	0x13574	ラキア	Lakia	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	322	1	0x1358B	よろず屋	Comerciante general	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	323	0	0x1366A	マドレーヌ	Madeleine	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	323	1	0x13681	魔界病院	Hospital demoníaco	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	324	0	0x13760	エウリディケ	Eurídice	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	324	1	0x13777	議会書記官	Secretaria de la Asamblea	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	325	0	0x13856	ロミオ	Romeo	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	325	1	0x1386D	郵便屋	Cartero	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	326	0	0x1394C	タイゾウ	Taizo	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	326	1	0x13963	浪人	Ronin	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	327	0	0x13A42	パメラ	Pamela	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	327	1	0x13A59	ビーストテイマー	Domador de bestias	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	328	0	0x13B38	ジョニー	Johnny	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	328	1	0x13B4F	ゴースト	Fantasma	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	329	0	0x13C2E	ダッチボーイ	Dutch Boy	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	329	1	0x13C45	ゾンビ	Zombi	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	330	0	0x13D24	サンチェス	Sánchez	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	330	1	0x13D3B	クーシー	Cu Sith	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	331	0	0x13E1A	ヘクター	Héctor	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	331	1	0x13E31	ガンナー	Pistolero	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	332	0	0x13F10	セバスティアン	Sebastián	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	332	1	0x13F27	青ドクロ	Calavera azul	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	333	0	0x14006	ジャクリーン	Jacqueline	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	333	1	0x1401D	ボウマスター	Maestra del arco	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	334	0	0x140FC	カジピロフスキー	Kajipirovsky	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	334	1	0x14113	ヘビーナイト	Caballero acorazado	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	335	0	0x141F2	ライニンジャン	Raininjan	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	335	1	0x14209	ヘビーナイト	Caballero acorazado	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	336	0	0x142E8	エトナ	Etna	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	336	1	0x142FF	魔神	Deidad demoníaca	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	337	0	0x143DE	カーテス	Cartes	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	337	1	0x143F5	プリニー隊	Escuadrón Prinny	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	338	0	0x144D4	オーサム	Awesome	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	338	1	0x144EB	プリニー隊	Escuadrón Prinny	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	339	0	0x145CA	スカディ	Skadi	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	339	1	0x145E1	プリニー隊	Escuadrón Prinny	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	340	0	0x146C0	アイヴァー	Ivar	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	340	1	0x146D7	プリニー隊	Escuadrón Prinny	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	341	0	0x147B6	プリオ	Prio	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	341	1	0x147CD	プリニー参謀	Estratega Prinny	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	342	0	0x148AC	レグルス	Regulus	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	342	1	0x148C3	プリニー隊	Escuadrón Prinny	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	343	0	0x149A2	ローガン	Logan	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	343	1	0x149B9	プリニー隊	Escuadrón Prinny	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	344	0	0x14A98	トミィー	Tommy	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	344	1	0x14AAF	時空の渡し人	Guía dimensional	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	345	0	0x14B8E	ラヴィ	Ravi	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	345	1	0x14BA5	プリニー隊	Escuadrón Prinny	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	346	0	0x14C84	モノトゥ	Monotu	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	346	1	0x14C9B	アイテム界屋	Guía del Mundo de los Objetos	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	347	0	0x14D7A	バントライン	Buntline	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	347	1	0x14D91	武器屋	Vendedor de armas	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	348	0	0x14E70	アーリマン	Ahriman	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	348	1	0x14E87	防具屋	Vendedora de armaduras	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	349	0	0x14F66	ムルキア	Murkia	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	349	1	0x14F7D	よろず屋	Comerciante general	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	350	0	0x1505C	ホライズン	Horizon	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	350	1	0x15073	魔界病院	Hospital demoníaco	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	351	0	0x15152	ドッガー	Dogger	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	351	1	0x15169	議会書記官	Secretaria de la Asamblea	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	352	0	0x15248	ヤン	Yan	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	352	1	0x1525F	郵便屋	Cartero	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	353	0	0x1533E	コリィ	Cory	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	353	1	0x15355	プリニー隊	Escuadrón Prinny	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	354	0	0x15434	アクターレ	Axel	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	354	1	0x1544B	プリニー	Prinny	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	355	0	0x1552A	プリニーカーチス	Prinny Kurtis	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	355	1	0x15541	地球勇者	Héroe de la Tierra	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	356	0	0x15620	トミィーＭｋⅡ	Tommy Mk II	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	356	1	0x15637	裏時空の渡し人	Guía dimensional oscura	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	357	0	0x15716	タップ	Tap	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	357	1	0x1572D	時空の渡し人	Guía dimensional	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	358	0	0x1580C	モモリン	Momorin	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	358	1	0x15823	衛生兵	Sanitario	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	359	0	0x15902	ケージ	Cage	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	359	1	0x15919	行商人	Vendedor ambulante	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	360	0	0x159F8	ユサク	Yusaku	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	360	1	0x15A0F	携帯ショップ	Tienda de móviles	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	361	0	0x15AEE	サメド	Samed	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	361	1	0x15B05	闇商人	Mercader oscuro	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	362	0	0x15BE4	ポリアンヌ	Pollyanne	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	362	1	0x15BFB	ぼったくりバー	Bar de estafadores	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	363	0	0x15CDA	ズアー	Zuar	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	363	1	0x15CF1	易者	Adivino	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	364	0	0x15DD0	ムイシュキン	Myshkin	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	364	1	0x15DE7	マジカル店長	Gerente mágico	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	365	0	0x15EC6	ジュゼッペ	Giuseppe	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	365	1	0x15EDD	お宝番人	Guardián del tesoro	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	366	0	0x15FBC	夜魔族	Demonio nocturno	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	366	1	0x15FD3	サキュバス	Súcubo	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	367	0	0x160B2	猫娘族	Chica gato	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	367	1	0x160C9	エルバッキー	Elbakky	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	368	0	0x161A8	妖花族	Flor demoníaca	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	368	1	0x161BF	アルラウネ	Alraune	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	369	0	0x1629E	妖霊族	Espíritu	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	369	1	0x162B5	ゴースト	Fantasma	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	370	0	0x16394	屍族	Cadáver	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	370	1	0x163AB	ゾンビ	Zombi	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	371	0	0x1648A	夜魔族	Demonio nocturno	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	371	1	0x164A1	エンプーサ	Empusa	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	372	0	0x16580	猫娘族	Chica gato	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	372	1	0x16597	ネコマタ	Nekomata	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	373	0	0x16676	邪竜族	Dragón maligno	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	373	1	0x1668D	ドラゴン	Dragón	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	374	0	0x1676C	プリニー族	Prinny	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	374	1	0x16783	プリニー隊	Escuadrón Prinny	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	375	0	0x16862	猪人族	Hombre jabalí	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	375	1	0x16879	プチオーク	Pequeño orco	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	376	0	0x16958	魔翔族	Demonio alado	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	376	1	0x1696F	モスマン	Hombre polilla	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	377	0	0x16A4E	水魔族	Demonio acuático	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	377	1	0x16A65	ワースラッグ	Warslug	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	378	0	0x16B44	妖花族	Flor demoníaca	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	378	1	0x16B5B	アルラウネ	Alraune	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	379	0	0x16C3A	幻獣族	Bestia mítica	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	379	1	0x16C51	クーシー	Cu Sith	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	380	0	0x16D30	傀儡族	Marioneta	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	380	1	0x16D47	マリオネット	Títere articulado	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	381	0	0x16E26	聖龍族	Dragón sagrado	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	381	1	0x16E3D	白竜	Dragón blanco	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	382	0	0x16F1C	樹巨人族	Gigante arbóreo	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	382	1	0x16F33	ウッドゴーレム	Gólem de madera	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	383	0	0x17012	銃魔神族	Demonio artillero	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	383	1	0x17029	バキエル	Bakiel	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	384	0	0x17108	死竜族	Dragón muerto	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	384	1	0x1711F	骨竜	Dragón esquelético	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	385	0	0x171FE	怪鳥族	Ave monstruosa	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	385	1	0x17215	コカトリス	Cocatriz	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	386	0	0x172F4	セルジオ	Sergio	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	386	1	0x1730B	咎人	Pecador	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	387	0	0x173EA	猪人族	Hombre jabalí	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	387	1	0x17401	オーク界賊団長	Capitán de los piratas orcos	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	388	0	0x174E0	猪人族	Hombre jabalí	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	388	1	0x174F7	オーク界賊団員	Pirata orco	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	389	0	0x175D6	重騎士	Caballero pesado	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	389	1	0x175ED	孤高の狩人	Cazador solitario	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	390	0	0x176CC	ライム	Lime	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	390	1	0x176E3	デパートガール	Dependienta de almacenes	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	391	0	0x177C2	ヴァンダム	Vandamme	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	391	1	0x177D9	議会書記官	Secretaria de la Asamblea	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	392	0	0x178B8	アストロＺ	Astro Z	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	392	1	0x178CF	地球防衛軍	Fuerza de Defensa de la Tierra	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	393	0	0x179AE	サスガ・マサムネ	Sasuga Masamune	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	393	1	0x179C5	流浪の鍛冶屋	Herrero errante	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	394	0	0x17AA4	コタロウ	Kotaro	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	394	1	0x17ABB	自称勇者	Autoproclamado héroe	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	395	0	0x17B9A	ガルガンチュワ	Gargantúa	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	395	1	0x17BB1	次元船	Nave dimensional	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	396	0	0x17C90	ガルガンチュワ	Gargantúa	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	396	1	0x17CA7	次元船	Nave dimensional	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	397	0	0x17D86	界賊船	Barco pirata	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	397	1	0x17D9D	界賊船	Barco pirata	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	398	0	0x17E7C	マオ	Mao	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	398	1	0x17E93	邪悪学園理事長	Director de la Academia Maligna	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	399	0	0x17F72	ラズベリル	Raspberyl	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	399	1	0x17F89	Ｎｏ．１の不良	Delincuente n.º 1	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	400	0	0x18068	チャンプル	Champloo	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	400	1	0x1807F	家諦科凶師	Profesor infernal de economía doméstica	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	401	0	0x1815E	アルマース	Almaz	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	401	1	0x18175	自称勇者	Autoproclamado héroe	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	402	0	0x18254	サファイア	Sapphire	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	402	1	0x1826B	ごんぶとな姫様	Princesa de armas tomar	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	403	0	0x1834A	ダークエクレール	Dark Eclair	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	403	1	0x18361	パプリカ王国王女	Princesa del reino de Paprika	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	404	0	0x18440	ギグ	Gig	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	404	1	0x18457	死を統べる者	Señor de la muerte	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	405	0	0x18536	アッシュ	Ash	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	405	1	0x1854D	ファントム	Fantasma errante	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	406	0	0x1862C	プラム	Pram	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	406	1	0x18643	予言者	Profeta	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	407	0	0x18722	ミアベル	Miabel	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	407	1	0x18739	チェレスタの一員	Miembro de Celesta	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	408	0	0x18818	ハナコ	Hanako	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	408	1	0x1882F	魔神	Deidad demoníaca	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	409	0	0x1890E	プレネール	Pleinair	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	409	1	0x18925	看板娘	Imagen de la casa	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	410	0	0x18A04	マローネ	Marona	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	410	1	0x18A1B	クローム	Chrome	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	411	0	0x18AFA	マオ	Mao	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	411	1	0x18B11	改造屋	Taller de modificaciones	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	412	0	0x18BF0	カラフル	Colorful	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	412	1	0x18C07	色替屋	Encargado de recolorear	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	413	0	0x18CE6	ヴィーネ	Vine	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	413	1	0x18CFD	妹姫	Princesa hermanita	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	414	0	0x18DDC	かごめ	Kagome	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	414	1	0x18DF3	警部補	Subinspectora	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	415	0	0x18ED2	アラミス	Aramis	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	415	1	0x18EE9	エトナの家来	Sirviente de Etna	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	416	0	0x18FC8	各務	Kagami	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	416	1	0x18FDF	灯籠世界の住人	Habitante del mundo de los faroles	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	417	0	0x190BE	デスサーベル	Sable de la muerte	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	417	1	0x190D5	デスサーベル	Sable de la muerte	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	418	0	0x191B4	エンテイ	Entei	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	418	1	0x191CB	イフリート	Ifrit	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	419	0	0x192AA	女侍	Samurái femenina	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	419	1	0x192C1	退魔士	Exorcista	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	420	0	0x193A0	女侍	Samurái femenina	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	420	1	0x193B7	鬼道衆	Adepta de las artes demoníacas	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	421	0	0x19496	女侍	Samurái femenina	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	421	1	0x194AD	神剣士	Espadachina divina	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	422	0	0x1958C	女侍	Samurái femenina	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	422	1	0x195A3	戦巫女	Sacerdotisa guerrera	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	423	0	0x19682	女侍	Samurái femenina	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	423	1	0x19699	修羅姫	Princesa Shura	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	424	0	0x19778	女侍	Samurái femenina	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	424	1	0x1978F	ブレードマスター	Maestra de la espada	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	425	0	0x1986E	天使兵	Soldado angelical	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	425	1	0x19885	天使兵見習い	Soldado angelical aprendiz	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	426	0	0x19964	天使兵	Soldado angelical	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	426	1	0x1997B	下級天使兵	Soldado angelical inferior	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	427	0	0x19A5A	天使兵	Soldado angelical	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	427	1	0x19A71	中級天使兵	Soldado angelical intermedio	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	428	0	0x19B50	天使兵	Soldado angelical	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	428	1	0x19B67	上級天使兵	Soldado angelical superior	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	429	0	0x19C46	天使兵	Soldado angelical	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	429	1	0x19C5D	大天使兵	Gran soldado angelical	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	430	0	0x19D3C	天使兵	Soldado angelical	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	430	1	0x19D53	超天使兵	Supersoldado angelical	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	431	0	0x19E32	デスサーベル	Sable de la muerte	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	431	1	0x19E49	デスサーベル	Sable de la muerte	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	432	0	0x19F28	デスサーベル	Sable de la muerte	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	432	1	0x19F3F	シャオマオ	Xiaomao	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	433	0	0x1A01E	デスサーベル	Sable de la muerte	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	433	1	0x1A035	カラカル	Caracal	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	434	0	0x1A114	デスサーベル	Sable de la muerte	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	434	1	0x1A12B	オセロット	Ocelote	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	435	0	0x1A20A	デスサーベル	Sable de la muerte	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	435	1	0x1A221	アビシニアン	Abisinio	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	436	0	0x1A300	デスサーベル	Sable de la muerte	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	436	1	0x1A317	デヴォンレックス	Devon Rex	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	437	0	0x1A3F6	エンテイ	Entei	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	437	1	0x1A40D	イフリート	Ifrit	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	438	0	0x1A4EC	エンテイ	Entei	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	438	1	0x1A503	シャイターン	Shaitán	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	439	0	0x1A5E2	エンテイ	Entei	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	439	1	0x1A5F9	マリード	Marid	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	440	0	0x1A6D8	エンテイ	Entei	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	440	1	0x1A6EF	フラムベルグ	Flamberge	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	441	0	0x1A7CE	エンテイ	Entei	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	441	1	0x1A7E5	スルスト	Surtr	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	442	0	0x1A8C4	エンテイ	Entei	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	442	1	0x1A8DB	ヒノカグツチ	Hinokagutsuchi	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	443	0	0x1A9BA	アクタレヨ	Aktareyo	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	443	1	0x1A9D1	アクターレの母	Madre de Axel	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	444	0	0x1AAB0	アクタレオ	Aktareon	REVISION_TERMINO_V22
+base/char.dat	444	1	0x1AAC7	アクターレの弟	Hermano de Axel	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	445	0	0x1ABA6	アクタレミ	Aktaremi	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	445	1	0x1ABBD	アクターレの妹	Hermana de Axel	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	446	0	0x1AC9C	アクタレン	Aktaren	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	446	1	0x1ACB3	アクターレの弟	Hermano de Axel	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	447	0	0x1AD92	アクターロ	Aktaro	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	447	1	0x1ADA9	アクターレの弟	Hermano de Axel	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	448	0	0x1AE88	ディレクター	Directora	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	448	1	0x1AE9F	敏腕ディレクター	Directora competente	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	449	0	0x1AF7E	カメラマン	Camarógrafo	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	449	1	0x1AF95	敏腕カメラマン	Camarógrafo competente	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	450	0	0x1B074	ネコサーベル	Gato sable	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	450	1	0x1B08B	できたペット？	¿Mascota ejemplar?	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	451	0	0x1B16A	プリポン	Pripon	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	451	1	0x1B181	長屋の雑用係	Mozo de la pensión	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	452	0	0x1B260	お隣さん	Vecino	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	452	1	0x1B277	ギャンブラー	Jugador de apuestas	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	453	0	0x1B356	ミリィ	Milly	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	453	1	0x1B36D	ミーハー	Seguidora de modas	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	454	0	0x1B44C	リチャード	Richard	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	454	1	0x1B463	元金持ち	Antiguo ricachón	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	455	0	0x1B542	大家さん	Casera	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	455	1	0x1B559	長屋の管理人	Administradora de la pensión	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	456	0	0x1B638	ピンク	Rosa	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	456	1	0x1B64F	アクレンジャー	Akuranger	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	457	0	0x1B72E	勇者その１	Héroe n.º 1	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	457	1	0x1B745	元ワルガキ隊	Exmiembro de la pandilla	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	458	0	0x1B824	スタッフ	Personal	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	458	1	0x1B83B	スタッフ	Personal	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	459	0	0x1B91A	大女優	Gran actriz	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	459	1	0x1B931	トップスター	Superestrella	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	460	0	0x1BA10	主役Ｂ	Protagonista B	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	460	1	0x1BA27	マゾ天使	Ángel masoquista	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	461	0	0x1BB06	ワルサスキー	Warusaski	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	461	1	0x1BB1D	チビッコ	Pequeñín	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	462	0	0x1BBFC	ダダコ	Dadako	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	462	1	0x1BC13	チビッコ	Pequeñín	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	463	0	0x1BCF2	地上げ屋	Especulador inmobiliario	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	463	1	0x1BD09	ボス	Jefe	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	464	0	0x1BDE8	地上げ屋部下	Subordinado del especulador	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	464	1	0x1BDFF	部下	Subordinado	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	465	0	0x1BEDE	ブラック	Negro	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	465	1	0x1BEF5	アクレンジャー	Akuranger	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	466	0	0x1BFD4	レッド	Rojo	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	466	1	0x1BFEB	アクレンジャー	Akuranger	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	467	0	0x1C0CA	ブルー	Azul	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	467	1	0x1C0E1	アクレンジャー	Akuranger	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	468	0	0x1C1C0	イエロー	Amarillo	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	468	1	0x1C1D7	アクレンジャー	Akuranger	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	469	0	0x1C2B6	グリーン	Verde	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	469	1	0x1C2CD	アクレンジャー	Akuranger	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	470	0	0x1C3AC	責任者	Responsable	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	470	1	0x1C3C3	チーフ	Jefe de equipo	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	471	0	0x1C4A2	タカクラ	Takakura	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	471	1	0x1C4B9	園長先生	Director de guardería	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	472	0	0x1C598	マイク	Mike	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	472	1	0x1C5AF	司会者	Presentador	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	473	0	0x1C68E	プリニーテンペー	Prinny Tempei	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	473	1	0x1C6A5	音楽屋	Vendedor de música	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	474	0	0x1C784	スパイカー	Spiker	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	474	1	0x1C79B	記録屋	Encargado de registros	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	475	0	0x1C87A	ヒュー	Hugh	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	475	1	0x1C891	色替屋	Encargado de recolorear	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	476	0	0x1C970	ディレクター	Directora	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	476	1	0x1C987	時空の渡し人	Guía dimensional	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	477	0	0x1CA66	アイワード	Iward	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	477	1	0x1CA7D	アイテム界屋	Guía del Mundo de los Objetos	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	478	0	0x1CB5C	マーニャ	Manya	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	478	1	0x1CB73	武器屋	Vendedor de armas	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	479	0	0x1CC52	ミーニャ	Minya	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	479	1	0x1CC69	防具屋	Vendedora de armaduras	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	480	0	0x1CD48	ムーニャ	Munya	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	480	1	0x1CD5F	よろず屋	Comerciante general	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	481	0	0x1CE3E	カメラマン	Camarógrafo	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	481	1	0x1CE55	魔界病院	Hospital demoníaco	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	482	0	0x1CF34	ギガイン	Gigain	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	482	1	0x1CF4B	議会書記官	Secretaria de la Asamblea	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	483	0	0x1D02A	メッセン	Messen	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	483	1	0x1D041	郵便屋	Cartero	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	484	0	0x1D120	メーベルＭｋⅡ	Mabel Mk II	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	484	1	0x1D137	裏時空の渡し人	Guía dimensional oscura	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	485	0	0x1D216	時空ゲート	Portal dimensional	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	485	1	0x1D22D	時空ゲート	Portal dimensional	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	486	0	0x1D30C	リバティー	Liberty	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	486	1	0x1D323	冒険家	Aventurero	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	487	0	0x1D402	テンペー	Tempei	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	487	1	0x1D419	音楽屋	Vendedor de música	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	488	0	0x1D4F8	コーレス	Chorus	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	488	1	0x1D50F	記録屋	Encargado de registros	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	489	0	0x1D5EE	ストライク	Strike	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	489	1	0x1D605	武器マニア	Fanático de las armas	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	490	0	0x1D6E4	量産型兵器	Arma de producción en serie	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	490	1	0x1D6FB	コピーロボット	Robot de copia	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	491	0	0x1D7DA	量産型兵器	Arma de producción en serie	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	491	1	0x1D7F1	アンドロイド	Androide	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	492	0	0x1D8D0	量産型兵器	Arma de producción en serie	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	492	1	0x1D8E7	サイボーグ	Cíborg	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	493	0	0x1D9C6	量産型兵器	Arma de producción en serie	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	493	1	0x1D9DD	ホムンクルス	Homúnculo	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	494	0	0x1DABC	量産型兵器	Arma de producción en serie	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	494	1	0x1DAD3	バイオロイド	Bioroide	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	495	0	0x1DBB2	量産型兵器	Arma de producción en serie	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	495	1	0x1DBC9	ジーンリッチ	Gene Rich	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	496	0	0x1DCA8	トロ	Toro	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	496	1	0x1DCBF	どこでもいっしょ	Juntos en cualquier lugar	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	497	0	0x1DD9E	クロ	Kuro	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	497	1	0x1DDB5	いつでもいっしょ	Juntos en todo momento	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	498	0	0x1DE94	レベルスフィア	Esfera de nivel	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	498	1	0x1DEAB	レベルスフィア	Esfera de nivel	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	499	0	0x1DF8A	ゼタ	Zetta	PROVISIONAL_NOMBRE_CLASE
+base/char.dat	499	1	0x1DFA1	宇宙最強魔王	Rey demonio más fuerte del universo	PROVISIONAL_NOMBRE_CLASE
