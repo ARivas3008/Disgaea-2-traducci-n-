@@ -1,0 +1,153 @@
+DISGAEA 2 PORTABLE — LOTE 002 — Parte 1
+Fuente: líneas 554–1087 del guion japonés publicado. Versión de lectura; segmentación técnica pendiente.
+
+[CM110] Conversaciones en la base (continuación)
+[Evento 2002101 | talk01_jp.dat | registro 296 | 0x139CA | 13 ocurrencias]
+Papá: El trébol es el símbolo del rey demonio Zenon. Allí donde ha ejercido su influencia queda grabado ese símbolo. No solo en los edificios: también en nuestros cuerpos, desde que su maldición nos convirtió en demonios...
+Rozalin: Oh. ¿Y en qué parte del cuerpo lo llevas tú?
+Papá: Verás... Delante de una dama, me da un poco de vergüenza...
+[Evento 2002101 | talk01_jp.dat | registro 297 | 0x13AF8 | 13 ocurrencias]
+Papá: El trébol es el símbolo del rey demonio Zenon. Allí donde ha ejercido su influencia queda grabado ese símbolo. No solo en los edificios: también en nuestros cuerpos, desde que su maldición nos convirtió en demonios...
+[Evento 2002121 | talk01_jp.dat | registro 337 | 0x14C41 | 13 ocurrencias]
+Mamá: ¡Quince años buscándolo y seguimos sin encontrarlo! ¿Dónde se habrá metido el rey demonio Zenon?
+Rozalin: ¡Hum! ¿Creéis que mi padre va a aparecer tan fácilmente ante unos humanos a medio hacer como vosotros?
+Adell: Bah, quién sabe. ¿Y si resulta que no es más que un cobarde?
+[Evento 2002121 | talk01_jp.dat | registro 338 | 0x14D46 | 13 ocurrencias]
+Mamá: ¡Quince años buscándolo y seguimos sin encontrarlo! ¿Dónde se habrá metido el rey demonio Zenon?
+[Evento 2002151 | talk01_jp.dat | registro 381 | 0x162EB | 13 ocurrencias]
+Hanako: ¡Hanako también quiere ir contigo, hermano! ¡Llévame!
+Adell: Sí, sí, algún día. Cuando seas mayor y te hayas hecho más fuerte, te llevaré conmigo.
+Hanako: ¡Buuu! ¡Siempre dices lo mismo! ¡Hanako ya es mayor y fuerte!
+[Evento 2002151 | talk01_jp.dat | registro 382 | 0x163F2 | 13 ocurrencias]
+Hanako: ¡Hanako también quiere ir contigo, hermano! ¡Llévame!
+[Evento 2002141 | talk01_jp.dat | registro 369 | 0x15DD4 | 13 ocurrencias]
+Taro: ¿Por qué solo tú sigues siendo humano, Adell? ¿Porque eres el protagonista?
+Rozalin: ...¿Es por eso?
+Adell: ...Claro que no.
+[Evento 2002141 | talk01_jp.dat | registro 370 | 0x15E67 | 13 ocurrencias]
+Taro: ¿Por qué solo tú sigues siendo humano, Adell? ¿Porque eres el protagonista?
+[Evento 2002321 | talk01_jp.dat | registro 696 | 0x1DC75 | 13 ocurrencias]
+Interlocutor no identificado (rostro 2921): Desde que la maldición de Zenon me quitó la conciencia, puedo vivir sin que nada me ate. No estoy del todo conforme con este aspecto, pero eso de vivir en libertad no está nada mal.
+Adell: ...
+Rozalin: ¡Hum! Ya ves que hay quienes celebran los actos de mi padre. ¿No es así?
+Adell: ¡No eligió ser libre por voluntad propia! ¡Eso no es libertad en el verdadero sentido de la palabra!
+[Evento 2002321 | talk01_jp.dat | registro 697 | 0x1DDEC | 13 ocurrencias]
+Interlocutor no identificado (rostro 2921): Desde que la maldición de Zenon me quitó la conciencia, puedo vivir sin que nada me ate. No estoy del todo conforme con este aspecto, pero eso de vivir en libertad no está nada mal.
+[Evento 2002241 | talk01_jp.dat | registro 549 | 0x1A4AB | 13 ocurrencias]
+Interlocutor no identificado (rostro 2900): ¡Adell, cariño! ¿Por qué apartas la mirada de mí?
+Adell: ¿Q-que por qué? ¡Con esas pintas...!
+Interlocutor no identificado (rostro 2900): Tranquilo. Soy un hombre.
+[Evento 2002241 | talk01_jp.dat | registro 550 | 0x1A556 | 13 ocurrencias]
+Interlocutor no identificado (rostro 2900): ¡Adell, cariño! ¿Por qué apartas la mirada de mí?
+[Evento 2002221 | talk01_jp.dat | registro 513 | 0x1975A | 13 ocurrencias]
+Interlocutor no identificado (rostro 2903): ¿Por qué no te conviertes en demonio, Adell? ¡Vamos, seamos demonios juntos!
+Adell: ¡Ni hablar! ¡No pienso convertirme en un demonio!
+Rozalin: Vamos, no digas eso. De todo se aprende. Probarlo podría resultar divertido.
+[Evento 2002221 | talk01_jp.dat | registro 514 | 0x19835 | 13 ocurrencias]
+Interlocutor no identificado (rostro 2903): ¿Por qué no te conviertes en demonio, Adell? ¡Vamos, seamos demonios juntos!
+[Evento 2002201 | talk01_jp.dat | registro 475 | 0x18449 | 13 ocurrencias]
+Interlocutor no identificado (rostro 2902): Oye, oye, escucha. El otro día le levanté la falda a una chica. ¡Menudo demonio estoy hecho!, ¿eh? De mayor voy a ser un gran héroe oscuro.
+Rozalin: Bien. Persevera.
+[Evento 2002201 | talk01_jp.dat | registro 476 | 0x18514 | 13 ocurrencias]
+Interlocutor no identificado (rostro 2902): Oye, oye, escucha. El otro día le levanté la falda a una chica. ¡Menudo demonio estoy hecho!, ¿eh? De mayor voy a ser un gran héroe oscuro.
+[Evento 2002261 | talk01_jp.dat | registro 588 | 0x1B36A | 13 ocurrencias]
+Interlocutor no identificado (rostro 2904): Los atributos de los premios del hospital cambian al entrar y salir, igual que los de los artículos de las tiendas. A diferencia de estos últimos, los premios del hospital pueden salir de rareza «Raro». Pruébalo.
+Rozalin: ¡Qué amable eres para ser un demonio! Si eres un demonio, compórtate como tal.
+[Evento 2002261 | talk01_jp.dat | registro 589 | 0x1B489 | 13 ocurrencias]
+Interlocutor no identificado (rostro 2904): Los atributos de los premios del hospital cambian al entrar y salir, igual que los de los artículos de las tiendas. A diferencia de estos últimos, los premios del hospital pueden salir de rareza «Raro». Pruébalo.
+[Evento 2002301 | talk01_jp.dat | registro 659 | 0x1CDA5 | 13 ocurrencias]
+Interlocutor no identificado (rostro 2920): Qué raro es ver a Adell en compañía de una muchacha.
+Adell: ¡C-cállate! ¡Ni que estuviera con ella porque quiero!
+[Evento 2002301 | talk01_jp.dat | registro 660 | 0x1CE49 | 13 ocurrencias]
+Interlocutor no identificado (rostro 2920): Qué raro es ver a Adell en compañía de una muchacha.
+[Evento 2002181 | talk01_jp.dat | registro 437 | 0x175CA | 13 ocurrencias]
+Interlocutor no identificado (rostro 2901): Una vez que te conviertes en demonio, no está tan mal. Ya nadie me regaña si me escaqueo del trabajo.
+Adell: Y pensar que antes tenías fama de trabajador... Todo esto es culpa de la maldición de Zenon.
+[Evento 2002181 | talk01_jp.dat | registro 438 | 0x17682 | 13 ocurrencias]
+Interlocutor no identificado (rostro 2901): Una vez que te conviertes en demonio, no está tan mal. Ya nadie me regaña si me escaqueo del trabajo.
+[Evento 2002281 | talk01_jp.dat | registro 622 | 0x1BF5A | 13 ocurrencias]
+Interlocutor no identificado (rostro 2905): La sociedad demoníaca se rige por contratos. Tanto el uso de la magia como la invocación de compañeros se fundamentan en contratos.
+Rozalin: Y gracias a ello he perdido mi libertad. En verdad, los contratos son un engorro.
+[Evento 2002281 | talk01_jp.dat | registro 623 | 0x1C024 | 13 ocurrencias]
+Interlocutor no identificado (rostro 2905): La sociedad demoníaca se rige por contratos. Tanto el uso de la magia como la invocación de compañeros se fundamentan en contratos.
+[Evento 2002161 | talk01_jp.dat | registro 405 | 0x16860 | 13 ocurrencias]
+Interlocutor no identificado (rostro 2906): ¡¿Dónde anda el rey demonio Zenon, colega?! ¡Si está por aquí, que salga, colega!
+[CM120] Tutorial de combate
+[Nota de extracción: no se ha identificado un bloque independiente para esta sección. Véanse las secciones contiguas o el apéndice.]
+[CM121] Tutorial 1
+[Evento 104 | talk01_jp.dat | registro 928 | 0x2BF6E | 1 ocurrencias]
+Adell: Hasta en un sitio como este han venido a instalarse los demonios... ¿Estará ganando fuerza la maldición de Zenon? Si no me doy prisa, les arrebatará a todos los recuerdos, la conciencia, todo... Y acabarán convirtiéndose en verdaderos demonios.
+Rozalin: (¡Hum, pobre necio! ¿Pretende que lo guíe hasta mi padre? ¿Acaso creyó que obedecería dócilmente?) (A mis enemigos solo les aguarda la muerte. ¡Que sirvas de alimento a esos demonios inferiores!) (¡Y al fin quedaré libre de tan injusto contrato! ¡Ja, ja, ja!)
+Adell: Oh. Golpe crítico.
+Rozalin: ¡¿Q-q-qué hacéis, villanos?! ¡Soy la hija del rey demonio Zenon! ¿Creéis que semejante ultraje quedará impune?
+Prinny: Eso a nosotros nos da igual, colega. Es más, el rey demonio Zenon es precisamente el objetivo de nuestra ama.
+Rozalin: ¡¿Cómo decís?! ¿Sois acaso los secuaces de esa insolente deidad demoníaca que pretende arrebatarle la vida a mi padre?
+Prinny: ¡Correcto, colega! Encontrarnos con la hija de Zenon en un sitio como este... ¡Menudo golpe de suerte, colega!
+Rozalin: ...O-oye, ¿qué haremos?
+Adell: ¡Lo de siempre: acabar con ellos!
+Rozalin: Bien. Pero hay un pequeño inconveniente.
+Adell: ¿Cuál?
+Rozalin: ...No sé combatir.
+Adell: ...Es broma, ¿no?
+Rozalin: Va en serio.
+[Evento 112 | talk01_jp.dat | registro 950 | 0x2ED07 | 1 ocurrencias]
+Sistema [atribución contextual]: Se iniciará el tutorial de combate.
+¿Quieres ver el tutorial?
+Sí
+No
+[Evento 121 | talk01_jp.dat | registro 951 | 0x2ED7A | 1 ocurrencias]
+Adell: ¿De verdad no sabes combatir?
+Rozalin: En efecto, no lo sé.
+Adell: No me queda otra... Bien, ¿preparada? Escucha atentamente.
+[Tutorial: fundamentos del combate]
+Empezaré por enseñarte los fundamentos del combate.
+Sistema [atribución contextual]: Durante el tutorial se modificará el equipo de tus aliados con fines explicativos. Al terminar la demostración, se restaurará automáticamente el equipo original.
+Adell: Coloca el cursor sobre el «Panel base» del mapa y pulsa ○.
+Rozalin: ¿Así?
+Adell: Exacto. Después elige con ○ al personaje que quieras hacer participar en el combate y sácalo al campo. Si has sacado a alguien por error, coloca el cursor sobre ese personaje y pulsa ×. Así podrás cancelar su salida.
+Ahora dale una orden al personaje que has sacado. A mí se me da bien el combate cuerpo a cuerpo, así que muéveme junto al enemigo...
+Una vez que hayas terminado de moverme, selecciona la orden «Atacar». Con eso queda registrada la acción. Pero el ataque no se ejecuta de inmediato.
+Rozalin: ¿Qué quieres decir?
+Adell: Para ejecutar las acciones registradas, pulsa △ para abrir el menú y selecciona «Iniciar ataque» o «Terminar turno». Aquí vamos a elegir «Iniciar ataque». Con eso termina toda la secuencia de acciones.
+«Registrar acción → botón △ → Iniciar ataque». Recuerda bien estos pasos.
+Rozalin: Parece algo engorroso. ¿Por qué motivo no podemos atacar de inmediato?
+Adell: Porque así es más fácil preparar estrategias con los «Combos», que se activan al atacar repetidamente al mismo enemigo, y los «Ataques conjuntos», que permiten atacar en cooperación con los aliados adyacentes.
+Rozalin: ¿¿¿...? No he entendido absolutamente nada.
+Adell: Entonces te lo demostraré. Primero, igual que antes, registraré un ataque contra esa cosa que parece un pingüino. Después registra tú también un ataque contra el mismo enemigo.
+Cuando un aliado ataca a un enemigo desde una casilla adyacente y tiene a otro aliado a su lado, existe la posibilidad de que se active un «Ataque conjunto». Además, al atacar consecutivamente al mismo personaje podemos activar un «Combo» y aumentar el daño infligido al enemigo.
+Mira bien. Más o menos así funciona.
+Si tienes varios personajes aliados, actuarán en el orden en que les hayas dado las instrucciones. Ten cuidado: una vez ejecutadas las acciones «Atacar», «Especial» y demás mediante «Iniciar ataque», no podrás cancelarlas.
+Rozalin: Mmm, comprendo. ¿Es importante, pues, elaborar una estrategia?
+Adell: Eso es. Aprendes bastante rápido.
+Rozalin: Naturalmente. Soy la hija del rey demonio Zenon. ...Por cierto, ¿qué sucede si selecciono «Terminar turno»?
+Adell: ¡Ah! ¡No termines el turno por tu cuenta...! ...Esto es lo que pasa cuando terminas el turno sin pensar.
+Rozalin: Comprendo. Ha sido una buena lección.
+Adell: ...Lo has hecho a propósito, ¿verdad?
+Rozalin: No, no; son imaginaciones tuyas. ¿Qué debemos hacer si alguien queda fuera de combate?
+Adell: Puedes revivir a los personajes incapacitados en el hospital del pueblo pagando HL (dinero). Pero si todos los personajes disponibles para desplegar quedan fuera de combate, se acaba la partida. Tenlo muy en cuenta.
+Rozalin: Mmm. Parece que lo mejor en batalla será abalanzarse entre todos sobre un solo enemigo y molerlo a golpes.
+Adell: Suena un poco a juego sucio, pero tienes razón. Es una táctica especialmente eficaz contra enemigos más fuertes. Y una cosa más: al atacar, causarás más daño desde un costado que de frente, y aún más desde atrás que desde un costado. Recuérdalo.
+Rozalin: Entendido. ¡Pues bien, marchemos a la batalla!
+Adell: Si tienes alguna otra duda, lee «Conocimientos de combate» en el menú del botón △. ¿Entendido?
+[Evento 117 | talk01_jp.dat | registro 958 | 0x30379 | 1 ocurrencias]
+Mamá: Bienvenido a casa, Adell. Parece que las tiendas ya están listas.
+Rozalin: ¿Tiendas, dices...?
+Mamá: ¿Ah? ¿No sabes qué son las tiendas, Rozy? Entonces te lo explicaré.
+Rozalin: Bien, tienes mi venia. Te escucho.
+Mamá: Tenemos una armería, una tienda de armaduras y una tienda de artículos variados; en ellas puedes comprar y vender objetos. Claro que para comprar objetos necesitas dinero. ¿Por qué no mejoras tu equipo para la próxima batalla?
+Rozalin: Mmm, así que hace falta dinero. Jamás he realizado eso que llaman ir de compras. ¡Qué emocionante!
+Adell: Oye, no se te ocurra derrochar demasiado.
+Papá: Tu forma de combatir puede cambiar bastante según des prioridad a las armas o a las armaduras. Por cierto, cada personaje solo puede equipar un arma, pero hasta tres piezas de protección.
+Mamá: Y no olvides recuperar a tus compañeros heridos en el hospital.
+Rozalin: Entendido. Pues bien, en marcha.
+[Evento 2002041 | talk01_jp.dat | registro 141 | 0xE455 | 13 ocurrencias]
+Interlocutor no identificado (rostro 1010): [Armería]
+Bienvenido. Le damos la bienvenida a la casa comercial Rosen Queen.
+Al equipar armas, le recomendamos que elija aquellas con las que cada personaje tenga mayor aptitud. Por ejemplo, si un personaje diestro con la espada combate equipado con una, aumentará su dominio y aprenderá técnicas especiales exclusivas de espada. (Dominio de armas).
+Incluso los personajes que no sobresalen en el uso de la espada pueden aprender sus técnicas exclusivas, aunque tardarán más tiempo en hacerlo.
+Independientemente de su aptitud, si se quita la espada, ya no podrá usar las técnicas exclusivas de espada. (Podrá volver a usarlas al equiparse una espada.)
+Al principio, lo mejor es equipar el arma que mejor domine el personaje...
+Interlocutor no identificado: ...y centrarse en perfeccionar su uso.
+[Evento 2002042 | talk01_jp.dat | registro 142 | 0xE6AB | 13 ocurrencias]
+Interlocutor no identificado (rostro 1010): [Armería]
+Bienvenido. Le damos la bienvenida a la casa comercial Rosen Queen.
