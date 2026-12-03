@@ -1,0 +1,688 @@
+recurso	registro	campo	offset	japones	espanol_editorial	estado
+base/dungeon.dat	0	0	0x8	ホルルト村	Aldea de Holt	PROVISIONAL_SISTEMA
+base/dungeon.dat	1	0	0x58	コロシアム控え室	Sala de espera del Coliseo	PROVISIONAL_SISTEMA
+base/dungeon.dat	2	0	0xA8	プリニー駐屯地	Cuartel Prinny	PROVISIONAL_SISTEMA
+base/dungeon.dat	3	0	0xF8	地下闘技場小部屋	Sala pequeña de la arena subterránea	PROVISIONAL_SISTEMA
+base/dungeon.dat	4	0	0x148	アクターレの実家	Casa familiar de Axel	PROVISIONAL_SISTEMA
+base/dungeon.dat	5	0	0x198	ホルルト村（戦闘）	Aldea de Holt (combate)	PROVISIONAL_SISTEMA
+base/dungeon.dat	6	0	0x1E8	アクターレの実家（戦	Casa familiar de Axel (combate	PROVISIONAL_SISTEMA
+base/dungeon.dat	7	0	0x238	チュートリアル１	Tutorial 1	PROVISIONAL_SISTEMA
+base/dungeon.dat	8	0	0x288	チュートリアル２	Tutorial 2	PROVISIONAL_SISTEMA
+base/dungeon.dat	9	0	0x2D8	チュートリアル３	Tutorial 3	PROVISIONAL_SISTEMA
+base/dungeon.dat	10	0	0x328	チュートリアル４	Tutorial 4	PROVISIONAL_SISTEMA
+base/dungeon.dat	11	0	0x378	初心者ヶ原	Campo de principiantes	PROVISIONAL_SISTEMA
+base/dungeon.dat	12	0	0x3C8	水鏡の泉	Manantial del espejo de agua	PROVISIONAL_SISTEMA
+base/dungeon.dat	13	0	0x418	偏屈者の隠れ家	Guarida del excéntrico	PROVISIONAL_SISTEMA
+base/dungeon.dat	14	0	0x468	枯れ木ヶ原	Campo de árboles secos	PROVISIONAL_SISTEMA
+base/dungeon.dat	15	0	0x4B8	初心者ヶ原	Campo de principiantes	PROVISIONAL_SISTEMA
+base/dungeon.dat	16	0	0x508	水鏡の泉	Manantial del espejo de agua	PROVISIONAL_SISTEMA
+base/dungeon.dat	17	0	0x558	偏屈者の隠れ家	Guarida del excéntrico	PROVISIONAL_SISTEMA
+base/dungeon.dat	18	0	0x5A8	枯れ木ヶ原	Campo de árboles secos	PROVISIONAL_SISTEMA
+base/dungeon.dat	19	0	0x5F8	酒池肉林の間	Sala de los excesos	PROVISIONAL_SISTEMA
+base/dungeon.dat	20	0	0x648	鉄拳制裁の間	Sala del castigo a puñetazos	PROVISIONAL_SISTEMA
+base/dungeon.dat	21	0	0x698	絶体絶命の間	Sala de la desesperación	PROVISIONAL_SISTEMA
+base/dungeon.dat	22	0	0x6E8	完全無欠の間	Sala de la perfección	PROVISIONAL_SISTEMA
+base/dungeon.dat	23	0	0x738	酒池肉林の間	Sala de los excesos	PROVISIONAL_SISTEMA
+base/dungeon.dat	24	0	0x788	鉄拳制裁の間	Sala del castigo a puñetazos	PROVISIONAL_SISTEMA
+base/dungeon.dat	25	0	0x7D8	絶体絶命の間	Sala de la desesperación	PROVISIONAL_SISTEMA
+base/dungeon.dat	26	0	0x828	完全無欠の間	Sala de la perfección	PROVISIONAL_SISTEMA
+base/dungeon.dat	27	0	0x878	蟲毒の沼地	Pantano de insectos venenosos	PROVISIONAL_SISTEMA
+base/dungeon.dat	28	0	0x8C8	狂気の安全地帯	Refugio de la locura	PROVISIONAL_SISTEMA
+base/dungeon.dat	29	0	0x918	亡き骸の園	Jardín de cadáveres	PROVISIONAL_SISTEMA
+base/dungeon.dat	30	0	0x968	麗しの惨劇郷	Hermosa tierra de tragedia	PROVISIONAL_SISTEMA
+base/dungeon.dat	31	0	0x9B8	蟲毒の沼地	Pantano de insectos venenosos	PROVISIONAL_SISTEMA
+base/dungeon.dat	32	0	0xA08	狂気の安全地帯	Refugio de la locura	PROVISIONAL_SISTEMA
+base/dungeon.dat	33	0	0xA58	亡き骸の園	Jardín de cadáveres	PROVISIONAL_SISTEMA
+base/dungeon.dat	34	0	0xAA8	麗しの惨劇郷	Hermosa tierra de tragedia	PROVISIONAL_SISTEMA
+base/dungeon.dat	35	0	0xAF8	血染めの渓谷	Valle teñido de sangre	PROVISIONAL_SISTEMA
+base/dungeon.dat	36	0	0xB48	生命の交換場	Lugar de intercambio de vidas	PROVISIONAL_SISTEMA
+base/dungeon.dat	37	0	0xB98	深紅の滝つぼ	Poza de la cascada carmesí	PROVISIONAL_SISTEMA
+base/dungeon.dat	38	0	0xBE8	魔竜の大口	Fauces del dragón demoníaco	PROVISIONAL_SISTEMA
+base/dungeon.dat	39	0	0xC38	血染めの渓谷	Valle teñido de sangre	PROVISIONAL_SISTEMA
+base/dungeon.dat	40	0	0xC88	生命の交換場	Lugar de intercambio de vidas	PROVISIONAL_SISTEMA
+base/dungeon.dat	41	0	0xCD8	深紅の滝つぼ	Poza de la cascada carmesí	PROVISIONAL_SISTEMA
+base/dungeon.dat	42	0	0xD28	魔竜の大口	Fauces del dragón demoníaco	PROVISIONAL_SISTEMA
+base/dungeon.dat	43	0	0xD78	飽食者のアギト	Fauces del glotón	PROVISIONAL_SISTEMA
+base/dungeon.dat	44	0	0xDC8	永久なる暗黒	Oscuridad eterna	PROVISIONAL_SISTEMA
+base/dungeon.dat	45	0	0xE18	亡者の断末魔	Estertor de los muertos	PROVISIONAL_SISTEMA
+base/dungeon.dat	46	0	0xE68	闇の歴史跡	Vestigios de la historia oscura	PROVISIONAL_SISTEMA
+base/dungeon.dat	47	0	0xEB8	飽食者のアギト	Fauces del glotón	PROVISIONAL_SISTEMA
+base/dungeon.dat	48	0	0xF08	永久なる暗黒	Oscuridad eterna	PROVISIONAL_SISTEMA
+base/dungeon.dat	49	0	0xF58	亡者の断末魔	Estertor de los muertos	PROVISIONAL_SISTEMA
+base/dungeon.dat	50	0	0xFA8	闇の歴史跡	Vestigios de la historia oscura	PROVISIONAL_SISTEMA
+base/dungeon.dat	51	0	0xFF8	第１回戦	Primera ronda	PROVISIONAL_SISTEMA
+base/dungeon.dat	52	0	0x1048	第２回戦	Segunda ronda	PROVISIONAL_SISTEMA
+base/dungeon.dat	53	0	0x1098	第３回戦	Tercera ronda	PROVISIONAL_SISTEMA
+base/dungeon.dat	54	0	0x10E8	第４回戦	Cuarta ronda	PROVISIONAL_SISTEMA
+base/dungeon.dat	55	0	0x1138	第５回戦	Quinta ronda	PROVISIONAL_SISTEMA
+base/dungeon.dat	56	0	0x1188	準決勝戦	Semifinal	PROVISIONAL_SISTEMA
+base/dungeon.dat	57	0	0x11D8	決勝戦	Final	PROVISIONAL_SISTEMA
+base/dungeon.dat	58	0	0x1228	イベント戦闘	Combate de evento	PROVISIONAL_SISTEMA
+base/dungeon.dat	59	0	0x1278	第１回戦	Primera ronda	PROVISIONAL_SISTEMA
+base/dungeon.dat	60	0	0x12C8	第２回戦	Segunda ronda	PROVISIONAL_SISTEMA
+base/dungeon.dat	61	0	0x1318	第３回戦	Tercera ronda	PROVISIONAL_SISTEMA
+base/dungeon.dat	62	0	0x1368	第４回戦	Cuarta ronda	PROVISIONAL_SISTEMA
+base/dungeon.dat	63	0	0x13B8	第５回戦	Quinta ronda	PROVISIONAL_SISTEMA
+base/dungeon.dat	64	0	0x1408	準決勝戦	Semifinal	PROVISIONAL_SISTEMA
+base/dungeon.dat	65	0	0x1458	決勝戦	Final	PROVISIONAL_SISTEMA
+base/dungeon.dat	66	0	0x14A8	イベント戦闘	Combate de evento	PROVISIONAL_SISTEMA
+base/dungeon.dat	67	0	0x14F8	黄泉送り回廊	Corredor hacia el inframundo	PROVISIONAL_SISTEMA
+base/dungeon.dat	68	0	0x1548	敗者断罪場	Patíbulo de los vencidos	PROVISIONAL_SISTEMA
+base/dungeon.dat	69	0	0x1598	後悔の語り部	Cronista del arrepentimiento	PROVISIONAL_SISTEMA
+base/dungeon.dat	70	0	0x15E8	勝者暗殺場	Lugar de asesinato de los vencedores	PROVISIONAL_SISTEMA
+base/dungeon.dat	71	0	0x1638	腐敗する審判室	Sala del juicio corrupto	PROVISIONAL_SISTEMA
+base/dungeon.dat	72	0	0x1688	闘技場地下祭壇	Altar subterráneo de la arena	PROVISIONAL_SISTEMA
+base/dungeon.dat	73	0	0x16D8	黄泉送り回廊	Corredor hacia el inframundo	PROVISIONAL_SISTEMA
+base/dungeon.dat	74	0	0x1728	敗者断罪場	Patíbulo de los vencidos	PROVISIONAL_SISTEMA
+base/dungeon.dat	75	0	0x1778	後悔の語り部	Cronista del arrepentimiento	PROVISIONAL_SISTEMA
+base/dungeon.dat	76	0	0x17C8	勝者暗殺場	Lugar de asesinato de los vencedores	PROVISIONAL_SISTEMA
+base/dungeon.dat	77	0	0x1818	腐敗する審判室	Sala del juicio corrupto	PROVISIONAL_SISTEMA
+base/dungeon.dat	78	0	0x1868	闘技場地下祭壇	Altar subterráneo de la arena	PROVISIONAL_SISTEMA
+base/dungeon.dat	79	0	0x18B8	堕ちた栄都	Capital caída	PROVISIONAL_SISTEMA
+base/dungeon.dat	80	0	0x1908	錬金術の墓場	Cementerio de la alquimia	PROVISIONAL_SISTEMA
+base/dungeon.dat	81	0	0x1958	改ざんされし街	Ciudad adulterada	PROVISIONAL_SISTEMA
+base/dungeon.dat	82	0	0x19A8	牙をむく魔都	Capital demoníaca que muestra los colmillos	PROVISIONAL_SISTEMA
+base/dungeon.dat	83	0	0x19F8	堕ちた栄都	Capital caída	PROVISIONAL_SISTEMA
+base/dungeon.dat	84	0	0x1A48	錬金術の墓場	Cementerio de la alquimia	PROVISIONAL_SISTEMA
+base/dungeon.dat	85	0	0x1A98	改ざんされし街	Ciudad adulterada	PROVISIONAL_SISTEMA
+base/dungeon.dat	86	0	0x1AE8	牙をむく魔都	Capital demoníaca que muestra los colmillos	PROVISIONAL_SISTEMA
+base/dungeon.dat	87	0	0x1B38	朽ち果てた大地	Tierra en descomposición	PROVISIONAL_SISTEMA
+base/dungeon.dat	88	0	0x1B88	悪夢への誘い	Invitación a la pesadilla	PROVISIONAL_SISTEMA
+base/dungeon.dat	89	0	0x1BD8	反逆する精霊	Espíritus rebeldes	PROVISIONAL_SISTEMA
+base/dungeon.dat	90	0	0x1C28	死者どもの息吹	Aliento de los muertos	PROVISIONAL_SISTEMA
+base/dungeon.dat	91	0	0x1C78	朽ち果てた大地	Tierra en descomposición	PROVISIONAL_SISTEMA
+base/dungeon.dat	92	0	0x1CC8	悪夢への誘い	Invitación a la pesadilla	PROVISIONAL_SISTEMA
+base/dungeon.dat	93	0	0x1D18	反逆する精霊	Espíritus rebeldes	PROVISIONAL_SISTEMA
+base/dungeon.dat	94	0	0x1D68	死者どもの息吹	Aliento de los muertos	PROVISIONAL_SISTEMA
+base/dungeon.dat	95	0	0x1DB8	賢者の挑戦状	Desafío del sabio	PROVISIONAL_SISTEMA
+base/dungeon.dat	96	0	0x1E08	知恵くらべ	Duelo de ingenio	PROVISIONAL_SISTEMA
+base/dungeon.dat	97	0	0x1E58	諦めには死を	Muerte a quien se rinda	PROVISIONAL_SISTEMA
+base/dungeon.dat	98	0	0x1EA8	冒涜者の野心	Ambición del profanador	PROVISIONAL_SISTEMA
+base/dungeon.dat	99	0	0x1EF8	邪なる誘惑	Tentación maligna	PROVISIONAL_SISTEMA
+base/dungeon.dat	100	0	0x1F48	ゆがんだ知識渦	Vórtice de saber deformado	PROVISIONAL_SISTEMA
+base/dungeon.dat	101	0	0x1F98	神の交信塔	Torre de comunicación divina	PROVISIONAL_SISTEMA
+base/dungeon.dat	102	0	0x1FE8	神の交信塔	Torre de comunicación divina	PROVISIONAL_SISTEMA
+base/dungeon.dat	103	0	0x2038	賢者の挑戦状	Desafío del sabio	PROVISIONAL_SISTEMA
+base/dungeon.dat	104	0	0x2088	知恵くらべ	Duelo de ingenio	PROVISIONAL_SISTEMA
+base/dungeon.dat	105	0	0x20D8	諦めには死を	Muerte a quien se rinda	PROVISIONAL_SISTEMA
+base/dungeon.dat	106	0	0x2128	冒涜者の野心	Ambición del profanador	PROVISIONAL_SISTEMA
+base/dungeon.dat	107	0	0x2178	邪なる誘惑	Tentación maligna	PROVISIONAL_SISTEMA
+base/dungeon.dat	108	0	0x21C8	ゆがんだ知識渦	Vórtice de saber deformado	PROVISIONAL_SISTEMA
+base/dungeon.dat	109	0	0x2218	神の交信塔	Torre de comunicación divina	PROVISIONAL_SISTEMA
+base/dungeon.dat	110	0	0x2268	魔王の気配	Presencia del rey demonio	PROVISIONAL_SISTEMA
+base/dungeon.dat	111	0	0x22B8	魔水晶の迷宮	Laberinto de cristal demoníaco	PROVISIONAL_SISTEMA
+base/dungeon.dat	112	0	0x2308	神秘の罠	Trampa misteriosa	PROVISIONAL_SISTEMA
+base/dungeon.dat	113	0	0x2358	踊る愚者たち	Danza de los necios	PROVISIONAL_SISTEMA
+base/dungeon.dat	114	0	0x23A8	死神のあぎと	Fauces de la muerte	PROVISIONAL_SISTEMA
+base/dungeon.dat	115	0	0x23F8	ゼノン城城門	Puerta del castillo de Zenon	PROVISIONAL_SISTEMA
+base/dungeon.dat	116	0	0x2448	魔王の気配	Presencia del rey demonio	PROVISIONAL_SISTEMA
+base/dungeon.dat	117	0	0x2498	魔水晶の迷宮	Laberinto de cristal demoníaco	PROVISIONAL_SISTEMA
+base/dungeon.dat	118	0	0x24E8	神秘の罠	Trampa misteriosa	PROVISIONAL_SISTEMA
+base/dungeon.dat	119	0	0x2538	踊る愚者たち	Danza de los necios	PROVISIONAL_SISTEMA
+base/dungeon.dat	120	0	0x2588	死神のあぎと	Fauces de la muerte	PROVISIONAL_SISTEMA
+base/dungeon.dat	121	0	0x25D8	ゼノン城城門	Puerta del castillo de Zenon	PROVISIONAL_SISTEMA
+base/dungeon.dat	122	0	0x2628	魔王神の狂宴	Festín delirante del Dios de los Reyes Demonio	PROVISIONAL_SISTEMA
+base/dungeon.dat	123	0	0x2678	試練の刻	Hora de la prueba	PROVISIONAL_SISTEMA
+base/dungeon.dat	124	0	0x26C8	魔王殺しの回廊	Corredor del matarreyes demoníacos	PROVISIONAL_SISTEMA
+base/dungeon.dat	125	0	0x2718	最期の決意	Resolución final	PROVISIONAL_SISTEMA
+base/dungeon.dat	126	0	0x2768	最期の決意	Resolución final	PROVISIONAL_SISTEMA
+base/dungeon.dat	127	0	0x27B8	ゼノン城謁見の間	Sala de audiencias del castillo de Zenon	PROVISIONAL_SISTEMA
+base/dungeon.dat	128	0	0x2808	ラストバトル	Batalla final	PROVISIONAL_SISTEMA
+base/dungeon.dat	129	0	0x2858	魔王神の狂宴	Festín delirante del Dios de los Reyes Demonio	PROVISIONAL_SISTEMA
+base/dungeon.dat	130	0	0x28A8	試練の刻	Hora de la prueba	PROVISIONAL_SISTEMA
+base/dungeon.dat	131	0	0x28F8	魔王殺しの回廊	Corredor del matarreyes demoníacos	PROVISIONAL_SISTEMA
+base/dungeon.dat	132	0	0x2948	最期の決意	Resolución final	PROVISIONAL_SISTEMA
+base/dungeon.dat	133	0	0x2998	最期の決意	Resolución final	PROVISIONAL_SISTEMA
+base/dungeon.dat	134	0	0x29E8	ゼノン城謁見の間	Sala de audiencias del castillo de Zenon	PROVISIONAL_SISTEMA
+base/dungeon.dat	135	0	0x2A38	リハーサル	Ensayo	PROVISIONAL_SISTEMA
+base/dungeon.dat	136	0	0x2A88	ファンとの触れ合い	Encuentro con los fans	PROVISIONAL_SISTEMA
+base/dungeon.dat	137	0	0x2AD8	始まらないショー	El espectáculo que no empieza	PROVISIONAL_SISTEMA
+base/dungeon.dat	138	0	0x2B28	招かれざる客	Invitados indeseados	PROVISIONAL_SISTEMA
+base/dungeon.dat	139	0	0x2B78	チュートリアル	Tutorial	PROVISIONAL_SISTEMA
+base/dungeon.dat	140	0	0x2BC8	チュートリアルデモ用	Demo del tutorial	PROVISIONAL_SISTEMA
+base/dungeon.dat	141	0	0x2C18	リハーサル	Ensayo	PROVISIONAL_SISTEMA
+base/dungeon.dat	142	0	0x2C68	ファンとの触れ合い	Encuentro con los fans	PROVISIONAL_SISTEMA
+base/dungeon.dat	143	0	0x2CB8	始まらないショー	El espectáculo que no empieza	PROVISIONAL_SISTEMA
+base/dungeon.dat	144	0	0x2D08	招かれざる客	Invitados indeseados	PROVISIONAL_SISTEMA
+base/dungeon.dat	145	0	0x2D58	シーン１　荒野の戦歌	Escena 1: Canto de guerra del páramo	PROVISIONAL_SISTEMA
+base/dungeon.dat	146	0	0x2DA8	シーン２　窮地の二人	Escena 2: Dos en apuros	PROVISIONAL_SISTEMA
+base/dungeon.dat	147	0	0x2DF8	シーン３　殺陣剣舞	Escena 3: Coreografía de espadas	PROVISIONAL_SISTEMA
+base/dungeon.dat	148	0	0x2E48	シーン４　主役登場？	Escena 4: ¿Entra el protagonista?	PROVISIONAL_SISTEMA
+base/dungeon.dat	149	0	0x2E98	シーン１　荒野の戦歌	Escena 1: Canto de guerra del páramo	PROVISIONAL_SISTEMA
+base/dungeon.dat	150	0	0x2EE8	シーン２　窮地の二人	Escena 2: Dos en apuros	PROVISIONAL_SISTEMA
+base/dungeon.dat	151	0	0x2F38	シーン３　殺陣剣舞	Escena 3: Coreografía de espadas	PROVISIONAL_SISTEMA
+base/dungeon.dat	152	0	0x2F88	シーン４　主役登場？	Escena 4: ¿Entra el protagonista?	PROVISIONAL_SISTEMA
+base/dungeon.dat	153	0	0x2FD8	前菜『おどり食い』	Entrante: «Devorado vivo»	PROVISIONAL_SISTEMA
+base/dungeon.dat	154	0	0x3028	刺身『魔体盛り』	Sashimi: «Servido sobre un demonio»	PROVISIONAL_SISTEMA
+base/dungeon.dat	155	0	0x3078	つまみ食い	Picoteo	PROVISIONAL_SISTEMA
+base/dungeon.dat	156	0	0x30C8	メイン『解体ショー』	Plato principal: «Espectáculo de despiece»	PROVISIONAL_SISTEMA
+base/dungeon.dat	157	0	0x3118	前菜『おどり食い』	Entrante: «Devorado vivo»	PROVISIONAL_SISTEMA
+base/dungeon.dat	158	0	0x3168	刺身『魔体盛り』	Sashimi: «Servido sobre un demonio»	PROVISIONAL_SISTEMA
+base/dungeon.dat	159	0	0x31B8	つまみ食い	Picoteo	PROVISIONAL_SISTEMA
+base/dungeon.dat	160	0	0x3208	メイン『解体ショー』	Plato principal: «Espectáculo de despiece»	PROVISIONAL_SISTEMA
+base/dungeon.dat	161	0	0x3258	チビッコと遊ぼう	Juguemos con los pequeños	PROVISIONAL_SISTEMA
+base/dungeon.dat	162	0	0x32A8	園長先生と遊ぼう	Juguemos con el director	PROVISIONAL_SISTEMA
+base/dungeon.dat	163	0	0x32F8	地上げ屋来襲！	¡Ataque de los especuladores!	PROVISIONAL_SISTEMA
+base/dungeon.dat	164	0	0x3348	ダークヒーロー！	¡Héroe oscuro!	PROVISIONAL_SISTEMA
+base/dungeon.dat	165	0	0x3398	チビッコと遊ぼう	Juguemos con los pequeños	PROVISIONAL_SISTEMA
+base/dungeon.dat	166	0	0x33E8	園長先生と遊ぼう	Juguemos con el director	PROVISIONAL_SISTEMA
+base/dungeon.dat	167	0	0x3438	地上げ屋来襲！	¡Ataque de los especuladores!	PROVISIONAL_SISTEMA
+base/dungeon.dat	168	0	0x3488	ダークヒーロー！	¡Héroe oscuro!	PROVISIONAL_SISTEMA
+base/dungeon.dat	169	0	0x34D8	ニジレンジャー再び	Regreso de los Nijiranger	PROVISIONAL_SISTEMA
+base/dungeon.dat	170	0	0x3528	ビューティー男爵	Barón de la belleza	PROVISIONAL_SISTEMA
+base/dungeon.dat	171	0	0x3578	最凶の魔女現る	Aparece la bruja más temible	PROVISIONAL_SISTEMA
+base/dungeon.dat	172	0	0x35C8	ホルルト村にて…	En la aldea de Holt…	PROVISIONAL_SISTEMA
+base/dungeon.dat	173	0	0x3618	ホルルト村にて…	En la aldea de Holt…	PROVISIONAL_SISTEMA
+base/dungeon.dat	174	0	0x3668	ホルルト村にて…	En la aldea de Holt…	PROVISIONAL_SISTEMA
+base/dungeon.dat	175	0	0x36B8	ホルルト村にて…	En la aldea de Holt…	PROVISIONAL_SISTEMA
+base/dungeon.dat	176	0	0x3708	ホルルト村の惨劇	Tragedia en la aldea de Holt	PROVISIONAL_SISTEMA
+base/dungeon.dat	177	0	0x3758	ホルルト村の惨劇	Tragedia en la aldea de Holt	PROVISIONAL_SISTEMA
+base/dungeon.dat	178	0	0x37A8	宇宙最強の魔王！	¡El rey demonio más fuerte del universo!	PROVISIONAL_SISTEMA
+base/dungeon.dat	179	0	0x37F8	堕ちた聖女！	¡La santa caída!	PROVISIONAL_SISTEMA
+base/dungeon.dat	180	0	0x3848	悲劇のヒロイン	Heroína trágica	PROVISIONAL_SISTEMA
+base/dungeon.dat	181	0	0x3898	男の戦場	Campo de batalla de un hombre	PROVISIONAL_SISTEMA
+base/dungeon.dat	182	0	0x38E8	男たちの戦場	Campo de batalla de los hombres	PROVISIONAL_SISTEMA
+base/dungeon.dat	183	0	0x3938	魔王ゼノンとの戦い！	¡Combate contra el rey demonio Zenon!	PROVISIONAL_SISTEMA
+base/dungeon.dat	184	0	0x3988	漢、現る！	¡Aparece un hombre de verdad!	PROVISIONAL_SISTEMA
+base/dungeon.dat	185	0	0x39D8	これぞ禁断の愛	Esto es amor prohibido	PROVISIONAL_SISTEMA
+base/dungeon.dat	186	0	0x3A28	やり込みの終着駅	Última parada del perfeccionista	PROVISIONAL_SISTEMA
+base/dungeon.dat	187	0	0x3A78	真・最終決戦	Verdadero combate final	PROVISIONAL_SISTEMA
+base/dungeon.dat	188	0	0x3AC8	プレネール	Pleinair	PROVISIONAL_SISTEMA
+base/dungeon.dat	189	0	0x3B18	アルマース	Almaz	PROVISIONAL_SISTEMA
+base/dungeon.dat	190	0	0x3B68	サファイア	Sapphire	PROVISIONAL_SISTEMA
+base/dungeon.dat	191	0	0x3BB8	ダークエクレール	Dark Eclair	PROVISIONAL_SISTEMA
+base/dungeon.dat	192	0	0x3C08	ギグ	Gig	PROVISIONAL_SISTEMA
+base/dungeon.dat	193	0	0x3C58	アッシュ	Ash	PROVISIONAL_SISTEMA
+base/dungeon.dat	194	0	0x3CA8	マローネ	Marona	PROVISIONAL_SISTEMA
+base/dungeon.dat	195	0	0x3CF8	ミアベル	Miabel	PROVISIONAL_SISTEMA
+base/dungeon.dat	196	0	0x3D48	プラム	Pram	PROVISIONAL_SISTEMA
+base/dungeon.dat	197	0	0x3D98	魔神ハナコ	Deidad demoníaca Hanako	PROVISIONAL_SISTEMA
+base/dungeon.dat	198	0	0x3DE8	練武の洞窟１	Cueva de entrenamiento 1	PROVISIONAL_SISTEMA
+base/dungeon.dat	199	0	0x3E38	練武の洞窟２	Cueva de entrenamiento 2	PROVISIONAL_SISTEMA
+base/dungeon.dat	200	0	0x3E88	練武の洞窟３	Cueva de entrenamiento 3	PROVISIONAL_SISTEMA
+base/dungeon.dat	201	0	0x3ED8	練武の洞窟４	Cueva de entrenamiento 4	PROVISIONAL_SISTEMA
+base/dungeon.dat	202	0	0x3F28	練武の洞窟５	Cueva de entrenamiento 5	PROVISIONAL_SISTEMA
+base/dungeon.dat	203	0	0x3F78	バール城謁見の間	Sala de audiencias del castillo de Baal	PROVISIONAL_SISTEMA
+base/dungeon.dat	204	0	0x3FC8	不思議な小部屋	Sala misteriosa pequeña	PROVISIONAL_SISTEMA
+base/dungeon.dat	205	0	0x4018	不思議な大部屋	Sala misteriosa grande	PROVISIONAL_SISTEMA
+base/dungeon.dat	206	0	0x4068	不思議な界賊船	Barco pirata misterioso	PROVISIONAL_SISTEMA
+base/dungeon.dat	207	0	0x40B8	不思議なバイキング	Bufé misterioso	PROVISIONAL_SISTEMA
+base/dungeon.dat	208	0	0x4108	不思議なマオ部屋	Sala misteriosa de Mao	PROVISIONAL_SISTEMA
+base/dungeon.dat	209	0	0x4158	不思議なマオ部屋	Sala misteriosa de Mao	PROVISIONAL_SISTEMA
+base/dungeon.dat	210	0	0x41A8	不思議な戦闘	Combate misterioso	PROVISIONAL_SISTEMA
+base/dungeon.dat	211	0	0x41F8	不思議な戦闘	Combate misterioso	PROVISIONAL_SISTEMA
+base/dungeon.dat	212	0	0x4248	アイテム界裁判	Juicio del Mundo de los Objetos	PROVISIONAL_SISTEMA
+base/dungeon.dat	213	0	0x4298	地方議会	Asamblea local	PROVISIONAL_SISTEMA
+base/dungeon.dat	214	0	0x42E8	悪魔裁判	Juicio demoníaco	PROVISIONAL_SISTEMA
+base/dungeon.dat	215	0	0x4338	アクターレデモ用	Demo de Axel	PROVISIONAL_SISTEMA
+base/dungeon.dat	216	0	0x4388	アクターレの実家	Casa familiar de Axel	PROVISIONAL_SISTEMA
+base/dungeon.dat	217	0	0x43D8	アクターレ編拠点仮	Base provisional del modo Axel	PROVISIONAL_SISTEMA
+00/char.dat	403	0	0x1834A	？？？	？？？	MARCADOR_CONSERVADO
+00/char.dat	403	1	0x18361	？？？	？？？	MARCADOR_CONSERVADO
+00/char.dat	404	0	0x18440	？？？	？？？	MARCADOR_CONSERVADO
+00/char.dat	404	1	0x18457	？？？	？？？	MARCADOR_CONSERVADO
+00/char.dat	405	0	0x18536	？？？	？？？	MARCADOR_CONSERVADO
+00/char.dat	405	1	0x1854D	？？？	？？？	MARCADOR_CONSERVADO
+00/char.dat	406	0	0x1862C	？？？	？？？	MARCADOR_CONSERVADO
+00/char.dat	406	1	0x18643	？？？	？？？	MARCADOR_CONSERVADO
+00/char.dat	407	0	0x18722	？？？	？？？	MARCADOR_CONSERVADO
+00/char.dat	407	1	0x18739	？？？	？？？	MARCADOR_CONSERVADO
+00/char.dat	408	0	0x18818	？？？	？？？	MARCADOR_CONSERVADO
+00/char.dat	408	1	0x1882F	？？？	？？？	MARCADOR_CONSERVADO
+00/char.dat	410	0	0x18A04	？？？	？？？	MARCADOR_CONSERVADO
+00/char.dat	410	1	0x18A1B	？？？	？？？	MARCADOR_CONSERVADO
+00/char.dat	497	1	0x1DDB5	まいにちいっしょ	Todos los días juntos	PROVISIONAL_SISTEMA
+00/charhelp.dat	129	0	0x4CA0	？？？	？？？	MARCADOR_CONSERVADO
+00/charhelp.dat	130	0	0x4D38	？？？	？？？	MARCADOR_CONSERVADO
+00/charhelp.dat	131	0	0x4DD0	？？？	？？？	MARCADOR_CONSERVADO
+00/charhelp.dat	132	0	0x4E68	？？？	？？？	MARCADOR_CONSERVADO
+00/charhelp.dat	133	0	0x4F00	？？？	？？？	MARCADOR_CONSERVADO
+00/charhelp.dat	134	0	0x4F98	？？？	？？？	MARCADOR_CONSERVADO
+00/charhelp.dat	136	0	0x50C8	？？？	？？？	MARCADOR_CONSERVADO
+00/dungeon.dat	188	0	0x3AC8	ある意味、史上最強	En cierto sentido, el más fuerte de la historia	PROVISIONAL_SISTEMA
+00/dungeon.dat	189	0	0x3B18	世界最強の剣士	El espadachín más fuerte del mundo	PROVISIONAL_SISTEMA
+00/dungeon.dat	190	0	0x3B68	宇宙最強の姫様	La princesa más fuerte del universo	PROVISIONAL_SISTEMA
+00/dungeon.dat	191	0	0x3BB8	もうひとりの王女	La otra princesa	PROVISIONAL_SISTEMA
+00/dungeon.dat	192	0	0x3C08	この世で一番強いやつ	El más fuerte de este mundo	PROVISIONAL_SISTEMA
+00/magic.dat	211	0	0x5C62	Ｐバーガンディ	P Burgundy	PROVISIONAL_SISTEMA
+00/magic.dat	211	1	0x5C79	π異世界の勇者の必殺技を参考にしました	πInspirado en la técnica definitiva de un héroe de otro mundo	PROVISIONAL_SISTEMA
+00/magic.dat	214	0	0x5DB2	Ｓスプラッシュ	S Splash	PROVISIONAL_SISTEMA
+00/magic.dat	214	1	0x5DC9	πとどけ！わたしのサファイアンスプラッシュ！	π¡Alcanza tu objetivo, mi Sapphire Splash!	PROVISIONAL_SISTEMA
+00/magic.dat	215	0	0x5E22	？？？	？？？	MARCADOR_CONSERVADO
+00/magic.dat	215	1	0x5E39	？？？	？？？	MARCADOR_CONSERVADO
+00/magic.dat	216	0	0x5E92	？？？	？？？	MARCADOR_CONSERVADO
+00/magic.dat	216	1	0x5EA9	？？？	？？？	MARCADOR_CONSERVADO
+00/magic.dat	217	0	0x5F02	？？？	？？？	MARCADOR_CONSERVADO
+00/magic.dat	217	1	0x5F19	？？？	？？？	MARCADOR_CONSERVADO
+00/magic.dat	218	0	0x5F72	？？？	？？？	MARCADOR_CONSERVADO
+00/magic.dat	218	1	0x5F89	？？？	？？？	MARCADOR_CONSERVADO
+00/magic.dat	219	0	0x5FE2	？？？	？？？	MARCADOR_CONSERVADO
+00/magic.dat	219	1	0x5FF9	？？？	？？？	MARCADOR_CONSERVADO
+00/magic.dat	220	0	0x6052	？？？	？？？	MARCADOR_CONSERVADO
+00/magic.dat	220	1	0x6069	？？？	？？？	MARCADOR_CONSERVADO
+00/magic.dat	223	0	0x61A2	ウサギとサメ	El conejo y el tiburón	PROVISIONAL_SISTEMA
+00/magic.dat	223	1	0x61B9	η古くから魔界に伝わるありがたーいお話	ηUna edificante historia transmitida desde antiguo en el mundo demoníaco	PROVISIONAL_SISTEMA
+00/magic.dat	352	0	0x9A12	？？？	？？？	MARCADOR_CONSERVADO
+00/magic.dat	352	1	0x9A29	？？？	？？？	MARCADOR_CONSERVADO
+00/magic.dat	353	0	0x9A82	？？？	？？？	MARCADOR_CONSERVADO
+00/magic.dat	353	1	0x9A99	？？？	？？？	MARCADOR_CONSERVADO
+00/magic.dat	354	0	0x9AF2	？？？	？？？	MARCADOR_CONSERVADO
+00/magic.dat	354	1	0x9B09	？？？	？？？	MARCADOR_CONSERVADO
+00/magic.dat	355	0	0x9B62	？？？	？？？	MARCADOR_CONSERVADO
+00/magic.dat	355	1	0x9B79	？？？	？？？	MARCADOR_CONSERVADO
+00/magic.dat	356	0	0x9BD2	？？？	？？？	MARCADOR_CONSERVADO
+00/magic.dat	356	1	0x9BE9	？？？	？？？	MARCADOR_CONSERVADO
+00/magic.dat	357	0	0x9C42	？？？	？？？	MARCADOR_CONSERVADO
+00/magic.dat	357	1	0x9C59	？？？	？？？	MARCADOR_CONSERVADO
+00/magic.dat	358	0	0x9CB2	？？？	？？？	MARCADOR_CONSERVADO
+00/magic.dat	358	1	0x9CC9	？？？	？？？	MARCADOR_CONSERVADO
+00/magic.dat	359	0	0x9D22	？？？	？？？	MARCADOR_CONSERVADO
+00/magic.dat	359	1	0x9D39	？？？	？？？	MARCADOR_CONSERVADO
+00/magic.dat	360	0	0x9D92	？？？	？？？	MARCADOR_CONSERVADO
+00/magic.dat	360	1	0x9DA9	？？？	？？？	MARCADOR_CONSERVADO
+00/magic.dat	361	0	0x9E02	？？？	？？？	MARCADOR_CONSERVADO
+00/magic.dat	361	1	0x9E19	？？？	？？？	MARCADOR_CONSERVADO
+00/magic.dat	362	0	0x9E72	？？？	？？？	MARCADOR_CONSERVADO
+00/magic.dat	362	1	0x9E89	？？？	？？？	MARCADOR_CONSERVADO
+00/magic.dat	363	0	0x9EE2	？？？	？？？	MARCADOR_CONSERVADO
+00/magic.dat	363	1	0x9EF9	？？？	？？？	MARCADOR_CONSERVADO
+00/magic.dat	364	0	0x9F52	？？？	？？？	MARCADOR_CONSERVADO
+00/magic.dat	364	1	0x9F69	？？？	？？？	MARCADOR_CONSERVADO
+00/magic.dat	365	0	0x9FC2	？？？	？？？	MARCADOR_CONSERVADO
+00/magic.dat	365	1	0x9FD9	？？？	？？？	MARCADOR_CONSERVADO
+00/magic.dat	366	0	0xA032	？？？	？？？	MARCADOR_CONSERVADO
+00/magic.dat	366	1	0xA049	？？？	？？？	MARCADOR_CONSERVADO
+00/magic.dat	367	0	0xA0A2	？？？	？？？	MARCADOR_CONSERVADO
+00/magic.dat	367	1	0xA0B9	？？？	？？？	MARCADOR_CONSERVADO
+00/magic.dat	368	0	0xA112	？？？	？？？	MARCADOR_CONSERVADO
+00/magic.dat	368	1	0xA129	？？？	？？？	MARCADOR_CONSERVADO
+00/mitem.dat	602	0	0x11A38	？？？	？？？	MARCADOR_CONSERVADO
+00/mitem.dat	602	1	0x11A4D	？？？	？？？	MARCADOR_CONSERVADO
+00/mitem.dat	603	0	0x11AB0	？？？	？？？	MARCADOR_CONSERVADO
+00/mitem.dat	603	1	0x11AC5	？？？	？？？	MARCADOR_CONSERVADO
+00/mitem.dat	604	0	0x11B28	？？？	？？？	MARCADOR_CONSERVADO
+00/mitem.dat	604	1	0x11B3D	？？？	？？？	MARCADOR_CONSERVADO
+00/mitem.dat	605	0	0x11BA0	？？？	？？？	MARCADOR_CONSERVADO
+00/mitem.dat	605	1	0x11BB5	？？？	？？？	MARCADOR_CONSERVADO
+00/mitem.dat	606	0	0x11C18	？？？	？？？	MARCADOR_CONSERVADO
+00/mitem.dat	606	1	0x11C2D	？？？	？？？	MARCADOR_CONSERVADO
+00/mitem.dat	607	0	0x11C90	？？？	？？？	MARCADOR_CONSERVADO
+00/mitem.dat	607	1	0x11CA5	？？？	？？？	MARCADOR_CONSERVADO
+05/magic.dat	215	0	0x5E22	オメガランス	Lanza omega	PROVISIONAL_SISTEMA
+05/magic.dat	215	1	0x5E39	πオーラの剣で相手を貫く必殺技	πTécnica definitiva que atraviesa al rival con una espada de aura	PROVISIONAL_SISTEMA
+05/magic.dat	216	0	0x5E92	プラズマボール	Bola de plasma	PROVISIONAL_SISTEMA
+05/magic.dat	216	1	0x5EA9	πプラズマパワーで何でも解決	πEl poder del plasma lo resuelve todo	PROVISIONAL_SISTEMA
+05/magic.dat	217	0	0x5F02	闇影乱舞	Danza de sombras oscuras	PROVISIONAL_SISTEMA
+05/magic.dat	217	1	0x5F19	π残念ながら表の人格は出てきません	πPor desgracia, la personalidad habitual no aparece	PROVISIONAL_SISTEMA
+05/magic.dat	352	0	0x9A12	バイビ～	¡Chao!	PROVISIONAL_SISTEMA
+05/magic.dat	352	1	0x9A29	π粉々にはじけとびな！	π¡Hazte pedazos!	PROVISIONAL_SISTEMA
+05/magic.dat	353	0	0x9A82	俺様の力！	¡Mi poder supremo!	PROVISIONAL_SISTEMA
+05/magic.dat	354	1	0x9B09	π三基の「世界を喰らう者」が一斉に…	πTres «Devoradores de mundos» a la vez…	PROVISIONAL_SISTEMA
+05/magic.dat	355	0	0x9B62	天槌	Martillo celestial	PROVISIONAL_SISTEMA
+05/magic.dat	355	1	0x9B79	魔チェンジ技：π降り注ぐ断罪の閃光	Técnica Magichange: πDestellos de condena que caen del cielo	PROVISIONAL_SISTEMA
+05/magic.dat	356	1	0x9BE9	魔チェンジ技：π闇の力を解放して連撃を叩き込む戦技	Técnica Magichange: πDesata el poder oscuro para asestar golpes sucesivos	PROVISIONAL_SISTEMA
+09/dungeon.dat	193	0	0x3C58	水竜の力！	¡Poder del dragón acuático!	PROVISIONAL_SISTEMA
+09/dungeon.dat	194	0	0x3CA8	奇跡の能力！	¡Capacidad milagrosa!	PROVISIONAL_SISTEMA
+09/dungeon.dat	195	0	0x3CF8	アンティフォナ	Antífona	PROVISIONAL_SISTEMA
+09/dungeon.dat	196	0	0x3D48	すっごい魔王	Rey demonio formidable	PROVISIONAL_SISTEMA
+09/magic.dat	360	0	0x9D92	無限斬	Corte infinito	PROVISIONAL_SISTEMA
+09/magic.dat	360	1	0x9DA9	π無限軌道を描いて繰り出す無数の斬撃	πInnumerables tajos que describen una trayectoria infinita	PROVISIONAL_SISTEMA
+09/magic.dat	361	0	0x9E02	水竜の能力！	¡Poder del dragón acuático!	PROVISIONAL_SISTEMA
+09/magic.dat	361	1	0x9E19	π邪悪なものを打ち倒す能力（ちから）	πPoder para derribar lo maligno	PROVISIONAL_SISTEMA
+09/magic.dat	362	0	0x9E72	昇竜斬	Corte del dragón ascendente	PROVISIONAL_SISTEMA
+09/magic.dat	362	1	0x9E89	π控えめな名前ですが、やってることは大袈裟です	πEl nombre es modesto, pero lo que hace es espectacular	PROVISIONAL_SISTEMA
+09/magic.dat	366	0	0xA032	コンファイン	Confine	PROVISIONAL_SISTEMA
+09/magic.dat	366	1	0xA049	Э強制コンファインで敵の体を乗っ取ります	ЭSe apodera del cuerpo enemigo mediante Confine forzado	PROVISIONAL_SISTEMA
+09/magic.dat	367	0	0xA0A2	奇跡の能力！	¡Capacidad milagrosa!	PROVISIONAL_SISTEMA
+09/magic.dat	367	1	0xA0B9	Э大気に漂うファントムを集めて協力してもらいます	ЭReúne a los fantasmas del aire para que colaboren	PROVISIONAL_SISTEMA
+09/magic.dat	368	0	0xA112	シャルトルーズ	Chartreuse	PROVISIONAL_SISTEMA
+09/magic.dat	368	1	0xA129	Эゴーストの真の力を引き出します	ЭExtrae el verdadero poder del fantasma	PROVISIONAL_SISTEMA
+13/magic.dat	219	0	0x5FE2	フロストチェーン	Cadena de escarcha	PROVISIONAL_SISTEMA
+13/magic.dat	219	1	0x5FF9	Эこの鎖、飾りじゃないのよ（水属性）	ЭEsta cadena no es de adorno (elemento agua)	PROVISIONAL_SISTEMA
+13/magic.dat	357	0	0x9C42	突撃！	¡Carga!	PROVISIONAL_SISTEMA
+13/magic.dat	357	1	0x9C59	π妹キャラの魅力で仲間を寄せ集めます	πReúne aliados con el encanto de una hermanita	PROVISIONAL_SISTEMA
+13/magic.dat	358	0	0x9CB2	でっかいプリン	Flan gigante	PROVISIONAL_SISTEMA
+13/magic.dat	358	1	0x9CC9	π甘いものは別腹！	π¡Siempre hay sitio para el postre!	PROVISIONAL_SISTEMA
+13/magic.dat	359	0	0x9D22	ラブスカイ	Cielo de amor	PROVISIONAL_SISTEMA
+13/magic.dat	359	1	0x9D39	πいつか会える私の王子様	πMi príncipe, al que conoceré algún día	PROVISIONAL_SISTEMA
+17/dungeon.dat	197	0	0x3D98	この世で最もセクシー	La más sensual del mundo	PROVISIONAL_SISTEMA
+17/magic.dat	363	0	0x9EE2	ゲルリンロープ	Cuerda Gelrin	PROVISIONAL_SISTEMA
+17/magic.dat	363	1	0x9EF9	πおっじょうさんっ！おっはいんなさいっ！	π¡Señorita, pase, pase!	PROVISIONAL_SISTEMA
+17/magic.dat	364	0	0x9F52	つぼバキューム	Aspiración de vasija	PROVISIONAL_SISTEMA
+17/magic.dat	364	1	0x9F69	πツボの中の秘密、見せてあげる	πTe mostraré el secreto que guarda la vasija	PROVISIONAL_SISTEMA
+17/magic.dat	365	0	0x9FC2	せくしービーム	Rayo sensual	PROVISIONAL_SISTEMA
+17/magic.dat	365	1	0x9FD9	π立派？に育ったその成果をご覧ください。	πContempla el resultado de haber crecido tan bien (¿?)	PROVISIONAL_SISTEMA
+base/WISH.dat	0	0	0x12	議員一覧を見たい	Ver lista de senadores	PROVISIONAL_SISTEMA
+base/WISH.dat	0	1	0x31	これまで議会に参加した議員の一覧を見ます	Consulta la lista de senadores que han participado en la Asamblea	PROVISIONAL_SISTEMA
+base/WISH.dat	1	0	0x6E	新しいキャラクターを作る	Crear un personaje nuevo	PROVISIONAL_SISTEMA
+base/WISH.dat	1	1	0x8D	新しいキャラクターを作り、弟子にします	Crea un personaje nuevo y hazlo tu discípulo	PROVISIONAL_SISTEMA
+base/WISH.dat	2	0	0xCA	キャラクターを削除する	Eliminar un personaje	PROVISIONAL_SISTEMA
+base/WISH.dat	2	1	0xE9	キャラクターを削除します	Elimina un personaje	PROVISIONAL_SISTEMA
+base/WISH.dat	3	0	0x126	名前を変えたい	Cambiar nombre	PROVISIONAL_SISTEMA
+base/WISH.dat	3	1	0x145	キャラクターの名前を変更します	Cambia el nombre del personaje	PROVISIONAL_SISTEMA
+base/WISH.dat	4	0	0x182	転生する	Reencarnar	PROVISIONAL_SISTEMA
+base/WISH.dat	4	1	0x1A1	生まれ変わって、レベル１からやり直します	Renace y empieza de nuevo desde el nivel 1	PROVISIONAL_SISTEMA
+base/WISH.dat	5	0	0x1DE	転生して罪を償う	Reencarnar para expiar los delitos	PROVISIONAL_SISTEMA
+base/WISH.dat	5	1	0x1FD	生まれ変わって、罪を懺悔します。	Renace y arrepiéntete de tus delitos.	PROVISIONAL_SISTEMA
+base/WISH.dat	6	0	0x23A	プリニー転生して罪を償う	Reencarnar en Prinny para expiar delitos	PROVISIONAL_SISTEMA
+base/WISH.dat	6	1	0x259	プリニーに生まれ変わって、罪を懺悔します。	Renace como Prinny y arrepiéntete de tus delitos.	PROVISIONAL_SISTEMA
+base/WISH.dat	7	0	0x296	プリニー転生を終える	Terminar la reencarnación en Prinny	PROVISIONAL_SISTEMA
+base/WISH.dat	7	1	0x2B5	プリニーとしての懺悔を終え、生まれ変わります。	Termina tu penitencia como Prinny y renace.	PROVISIONAL_SISTEMA
+base/WISH.dat	8	0	0x2F2	お店にもっと高い物が欲しい	Quiero artículos más caros en las tiendas	PROVISIONAL_SISTEMA
+base/WISH.dat	8	1	0x311	高くてもいいので、もっと良い商品を流通させます	Introduce mejores productos, aunque sean más caros	PROVISIONAL_SISTEMA
+base/WISH.dat	9	0	0x34E	お店にもっと安い物が欲しい	Quiero artículos más baratos en las tiendas	PROVISIONAL_SISTEMA
+base/WISH.dat	9	1	0x36D	もっと安くてダメなものを流通させます	Introduce productos más baratos y de peor calidad	PROVISIONAL_SISTEMA
+base/WISH.dat	10	0	0x3AA	敵をもっと強くしてほしい	Quiero enemigos más fuertes	PROVISIONAL_SISTEMA
+base/WISH.dat	10	1	0x3C9	魔界全土のモンスターを強くします	Fortalece a los monstruos de todo el mundo demoníaco	PROVISIONAL_SISTEMA
+base/WISH.dat	11	0	0x406	敵をもっともっと強くしてほしい	Quiero enemigos mucho más fuertes	PROVISIONAL_SISTEMA
+base/WISH.dat	11	1	0x425	魔界全土のモンスターをかなり強くします	Fortalece considerablemente a los monstruos de todo el mundo demoníaco	PROVISIONAL_SISTEMA
+base/WISH.dat	12	0	0x462	敵をもっとも強くしてほしい	Quiero los enemigos más fuertes posibles	PROVISIONAL_SISTEMA
+base/WISH.dat	12	1	0x481	魔界全土のモンスターをもっとも強くします	Lleva al máximo la fuerza de los monstruos de todo el mundo demoníaco	PROVISIONAL_SISTEMA
+base/WISH.dat	13	0	0x4BE	敵をもっと弱くしてほしい	Quiero enemigos más débiles	PROVISIONAL_SISTEMA
+base/WISH.dat	13	1	0x4DD	魔界全土のモンスターを弱くします	Debilita a los monstruos de todo el mundo demoníaco	PROVISIONAL_SISTEMA
+base/WISH.dat	14	0	0x51A	敵をもっともっと弱くしてほしい	Quiero enemigos mucho más débiles	PROVISIONAL_SISTEMA
+base/WISH.dat	14	1	0x539	魔界全土のモンスターをかなり弱くします	Debilita considerablemente a los monstruos de todo el mundo demoníaco	PROVISIONAL_SISTEMA
+base/WISH.dat	15	0	0x576	敵をもっとも弱くしてほしい	Quiero los enemigos más débiles posibles	PROVISIONAL_SISTEMA
+base/WISH.dat	15	1	0x595	魔界全土のモンスターをもっとも弱くします	Lleva al mínimo la fuerza de los monstruos de todo el mundo demoníaco	PROVISIONAL_SISTEMA
+base/WISH.dat	16	0	0x5D2	メガネも買いたい	También quiero comprar gafas	PROVISIONAL_SISTEMA
+base/WISH.dat	16	1	0x5F1	防具屋の販売アイテムにメガネを追加します	Añade gafas a la tienda de armaduras	PROVISIONAL_SISTEMA
+base/WISH.dat	17	0	0x62E	ベルトも買いたい	También quiero comprar cinturones	PROVISIONAL_SISTEMA
+base/WISH.dat	17	1	0x64D	防具屋の販売アイテムにベルトを追加します	Añade cinturones a la tienda de armaduras	PROVISIONAL_SISTEMA
+base/WISH.dat	18	0	0x68A	靴も買いたい	También quiero comprar calzado	PROVISIONAL_SISTEMA
+base/WISH.dat	18	1	0x6A9	防具屋の販売アイテムに靴を追加します	Añade calzado a la tienda de armaduras	PROVISIONAL_SISTEMA
+base/WISH.dat	19	0	0x6E6	ギブスも買いたい	También quiero comprar yesos ortopédicos	PROVISIONAL_SISTEMA
+base/WISH.dat	19	1	0x705	防具屋の販売アイテムにギブスを追加します	Añade yesos ortopédicos a la tienda de armaduras	PROVISIONAL_SISTEMA
+base/WISH.dat	20	0	0x742	拠点マップにアトリエを開きたい	Quiero abrir un taller en la base	PROVISIONAL_SISTEMA
+base/WISH.dat	20	1	0x761	芸術はプリニー爆発だ！！	¡El arte es una explosión Prinny!	PROVISIONAL_SISTEMA
+base/WISH.dat	21	0	0x79E	反撃回数を増やす	Aumentar los contraataques	PROVISIONAL_SISTEMA
+base/WISH.dat	21	1	0x7BD	反撃回数が増えます	Aumenta el número de contraataques	PROVISIONAL_SISTEMA
+base/WISH.dat	22	0	0x7FA	移動力を増やす	Aumentar el movimiento	PROVISIONAL_SISTEMA
+base/WISH.dat	22	1	0x819	移動力が増えます	Aumenta la capacidad de movimiento	PROVISIONAL_SISTEMA
+base/WISH.dat	23	0	0x856	魔チェンジターンを増やす	Aumentar los turnos de Magichange	PROVISIONAL_SISTEMA
+base/WISH.dat	23	1	0x875	魔チェンジターンが増えます	Aumenta los turnos de Magichange	PROVISIONAL_SISTEMA
+base/WISH.dat	24	0	0x8B2	名前に漢字を使いたい	Quiero usar kanji en los nombres	PROVISIONAL_SISTEMA
+base/WISH.dat	24	1	0x8D1	名前に漢字（数は少ないです…）を使用可能にします	Permite usar kanji en los nombres (aunque son pocos…)	PROVISIONAL_SISTEMA
+base/WISH.dat	25	0	0x90E	タフガイを作りたい	Quiero crear un tipo duro	PROVISIONAL_SISTEMA
+base/WISH.dat	25	1	0x92D	タフガイを作れるようにします	Permite crear un tipo duro	PROVISIONAL_SISTEMA
+base/WISH.dat	26	0	0x96A	悪人を作りたい	Quiero crear un malhechor	PROVISIONAL_SISTEMA
+base/WISH.dat	26	1	0x989	悪人を作れるようにします	Permite crear un malhechor	PROVISIONAL_SISTEMA
+base/WISH.dat	27	0	0x9C6	調教師を作りたい	Quiero crear un domador	PROVISIONAL_SISTEMA
+base/WISH.dat	27	1	0x9E5	調教師を作れるようにします	Permite crear un domador	PROVISIONAL_SISTEMA
+base/WISH.dat	28	0	0xA22	怪しいジジイを作りたい	Quiero crear un viejo sospechoso	PROVISIONAL_SISTEMA
+base/WISH.dat	28	1	0xA41	怪しいジジイを作れるようにします	Permite crear un viejo sospechoso	PROVISIONAL_SISTEMA
+base/WISH.dat	29	0	0xA7E	グラマー美女を作りたい	Quiero crear una belleza voluptuosa	PROVISIONAL_SISTEMA
+base/WISH.dat	29	1	0xA9D	グラマー美女を作れるようにします	Permite crear una belleza voluptuosa	PROVISIONAL_SISTEMA
+base/WISH.dat	30	0	0xADA	忍者を作りたいでござる	Deseo crear un ninja, por ventura	PROVISIONAL_SISTEMA
+base/WISH.dat	30	1	0xAF9	忍者を作れるようにします	Permite crear ninjas	PROVISIONAL_SISTEMA
+base/WISH.dat	31	0	0xB36	くの一を作りたいでござる	Deseo crear una kunoichi, por ventura	PROVISIONAL_SISTEMA
+base/WISH.dat	31	1	0xB55	くの一を作れるようにします	Permite crear kunoichis	PROVISIONAL_SISTEMA
+base/WISH.dat	32	0	0xB92	夕日が似合う男を作りたい	Quiero crear un hombre digno del ocaso	PROVISIONAL_SISTEMA
+base/WISH.dat	32	1	0xBB1	夕日が似合う男を作れるようにします	Permite crear un hombre digno del ocaso	PROVISIONAL_SISTEMA
+base/WISH.dat	33	0	0xBEE	東洋の剣士を作りたい	Quiero crear un espadachín oriental	PROVISIONAL_SISTEMA
+base/WISH.dat	33	1	0xC0D	東洋の剣士を作れるようにします	Permite crear un espadachín oriental	PROVISIONAL_SISTEMA
+base/WISH.dat	34	0	0xC4A	愛の狩人を作りたい	Quiero crear un cazador del amor	PROVISIONAL_SISTEMA
+base/WISH.dat	34	1	0xC69	愛の狩人を作れるようにします	Permite crear un cazador del amor	PROVISIONAL_SISTEMA
+base/WISH.dat	35	0	0xCA6	究極の戦士を作りたい	Quiero crear al guerrero definitivo	PROVISIONAL_SISTEMA
+base/WISH.dat	35	1	0xCC5	究極の戦士を作れるようにします	Permite crear al guerrero definitivo	PROVISIONAL_SISTEMA
+base/WISH.dat	36	0	0xD02	経験値を３倍もらう	Obtener el triple de experiencia	PROVISIONAL_SISTEMA
+base/WISH.dat	36	1	0xD21	最初に倒した敵の経験値を３倍にします（１回だけ）	Triplica la experiencia del primer enemigo derrotado (una sola vez)	PROVISIONAL_SISTEMA
+base/WISH.dat	37	0	0xD5E	ボーナスゲージＵＰ	Aumentar el medidor de bonificación	PROVISIONAL_SISTEMA
+base/WISH.dat	37	1	0xD7D	最初からボーナスゲージが溜まっています（１回だけ）	El medidor de bonificación empieza con carga (una sola vez)	PROVISIONAL_SISTEMA
+base/WISH.dat	38	0	0xDBA	プリニーデー	Día Prinny	PROVISIONAL_SISTEMA
+base/WISH.dat	38	1	0xDD9	次の１ＭＡＰだけプリニーしか出撃できません。でも…	Solo podrán salir Prinnies en el siguiente mapa. Pero…	PROVISIONAL_SISTEMA
+base/WISH.dat	39	0	0xE16	軍資金が欲しい	Quiero fondos para el ejército	PROVISIONAL_SISTEMA
+base/WISH.dat	39	1	0xE35	議員のみなさんからヘルを巻き上げます	Arranca unos cuantos HL a los senadores	PROVISIONAL_SISTEMA
+base/WISH.dat	40	0	0xE72	練武の洞窟へのゲートを開く	Abrir el portal a la Cueva de entrenamiento	PROVISIONAL_SISTEMA
+base/WISH.dat	40	1	0xE91	練武の洞窟へ行けるようになります	Permite acceder a la Cueva de entrenamiento	PROVISIONAL_SISTEMA
+base/WISH.dat	41	0	0xECE	修羅の国の封印を解放したい	Quiero romper el sello de la Tierra de los Shura	PROVISIONAL_SISTEMA
+base/WISH.dat	41	1	0xEED	修羅たちが本当の力を発揮します（周回更新で再封印）	Los Shura mostrarán su verdadero poder (se vuelve a sellar al iniciar otro ciclo)	PROVISIONAL_SISTEMA
+base/WISH.dat	42	0	0xF2A	別ゲームの主人公と戦いたい！	¡Quiero luchar contra el protagonista de otro juego!	PROVISIONAL_SISTEMA
+base/WISH.dat	42	1	0xF49	新作（？）ゲームキャラとの戦闘が発生します	Inicia un combate contra un personaje de un juego nuevo (¿?)	PROVISIONAL_SISTEMA
+base/WISH.dat	43	0	0xF86	ニジレンジャー再び	Regreso de los Nijiranger	PROVISIONAL_SISTEMA
+base/WISH.dat	43	1	0xFA5	ニジレンジャーとの感動の再会！！	¡Emotivo reencuentro con los Nijiranger!	PROVISIONAL_SISTEMA
+base/WISH.dat	44	0	0xFE2	エンディングが見たい！	¡Quiero ver el final!	PROVISIONAL_SISTEMA
+base/WISH.dat	44	1	0x1001	あのエンディングを再び見ることができる？	¿Podrás volver a ver aquel final?	PROVISIONAL_SISTEMA
+base/WISH.dat	45	0	0x103E	堕ちた聖女の封印を解く！	¡Romper el sello de la santa caída!	PROVISIONAL_SISTEMA
+base/WISH.dat	45	1	0x105D	堕ちた聖女との戦いにのぞみます	Te enfrentarás a la santa caída	PROVISIONAL_SISTEMA
+base/WISH.dat	46	0	0x109A	別魔界の魔王と戦いたい！	¡Quiero luchar contra un rey demonio de otro mundo!	PROVISIONAL_SISTEMA
+base/WISH.dat	46	1	0x10B9	別魔界の魔王と戦います	Combate contra un rey demonio de otro mundo demoníaco	PROVISIONAL_SISTEMA
+base/WISH.dat	47	0	0x10F6	別魔界の魔王にケンカを売る！	¡Provocar a un rey demonio de otro mundo!	PROVISIONAL_SISTEMA
+base/WISH.dat	47	1	0x1115	別魔界の魔王にケンカを売ります	Provoca a un rey demonio de otro mundo demoníaco	PROVISIONAL_SISTEMA
+base/WISH.dat	48	0	0x1152	謎の封印を解き放ちたい！	¡Quiero romper el misterioso sello!	PROVISIONAL_SISTEMA
+base/WISH.dat	48	1	0x1171	謎の封印を解き放ちます	Rompe el misterioso sello	PROVISIONAL_SISTEMA
+base/WISH.dat	49	0	0x11AE	宇宙最強の魔王に会いたい！！	¡Quiero conocer al rey demonio más fuerte del universo!	PROVISIONAL_SISTEMA
+base/WISH.dat	49	1	0x11CD	宇宙最強の魔王に謁見します	Te concede una audiencia con el rey demonio más fuerte del universo	PROVISIONAL_SISTEMA
+base/WISH.dat	50	0	0x120A	超魔王バールに会いたい！！	¡Quiero conocer al Superrey Demonio Baal!	PROVISIONAL_SISTEMA
+base/WISH.dat	50	1	0x1229	？？？？？？？？？？？？？	？？？？？？？？？？？？？	MARCADOR_CONSERVADO
+base/WISH.dat	51	0	0x1266	やり込み伝道師　チャンプル先生	Maestro del perfeccionamiento: Champloo	PROVISIONAL_SISTEMA
+base/WISH.dat	51	1	0x1285	チャンプル先生にご指導を賜ります	Recibe las enseñanzas del maestro Champloo	PROVISIONAL_SISTEMA
+base/WISH.dat	52	0	0x12C2	やり込み伝道師　ラズベリル	Maestra del perfeccionamiento: Raspberyl	PROVISIONAL_SISTEMA
+base/WISH.dat	52	1	0x12E1	ラズベリルが愛の熱血指導をしてくれます	Raspberyl te dará una apasionada lección de amor	PROVISIONAL_SISTEMA
+base/WISH.dat	53	0	0x131E	やり込み伝道師　マオ	Maestro del perfeccionamiento: Mao	PROVISIONAL_SISTEMA
+base/WISH.dat	53	1	0x133D	マオにやり込みの極意を教えてもらいます	Mao te enseñará los secretos del perfeccionamiento	PROVISIONAL_SISTEMA
+base/WISH.dat	54	0	0x137A	最終決戦に臨みたい！	¡Quiero librar el combate final!	PROVISIONAL_SISTEMA
+base/WISH.dat	54	1	0x1399	？？？？？？？？？？？？？	？？？？？？？？？？？？？	MARCADOR_CONSERVADO
+base/WISH.dat	55	0	0x13D6	議員になりたい	Quiero ser senador	PROVISIONAL_SISTEMA
+base/WISH.dat	55	1	0x13F5	暗黒議員に立候補します	Presenta tu candidatura a la Asamblea Oscura	PROVISIONAL_SISTEMA
+base/WISH.dat	56	0	0x1432	議員としての発言力を上げたい	Quiero tener más influencia como senador	PROVISIONAL_SISTEMA
+base/WISH.dat	56	1	0x1451	暗黒議員としての発言力を上げます	Aumenta tu influencia en la Asamblea Oscura	PROVISIONAL_SISTEMA
+base/WISH.dat	57	0	0x148E	暗黒議会に出席	Asistir a la Asamblea Oscura	PROVISIONAL_SISTEMA
+base/WISH.dat	57	1	0x14AD	他議員の議会召集に参加します	Participa en la Asamblea convocada por otro senador	PROVISIONAL_SISTEMA
+base/WISH.dat	58	0	0x14EA	アイテムの名前を変えたい	Quiero cambiar el nombre de un objeto	PROVISIONAL_SISTEMA
+base/WISH.dat	58	1	0x1509	アイテムの名前を変更します	Cambia el nombre del objeto	PROVISIONAL_SISTEMA
+base/WISH.dat	59	0	0x1546	ＨＰ成長値を少し上げたい	Quiero aumentar un poco el crecimiento de HP	PROVISIONAL_SISTEMA
+base/WISH.dat	59	1	0x1565	アイテムＬＶＵＰ時のＨＰ成長値が少し上がります	Aumenta un poco el crecimiento de HP al subir de nivel el objeto	PROVISIONAL_SISTEMA
+base/WISH.dat	60	0	0x15A2	ＳＰ成長値を少し上げたい	Quiero aumentar un poco el crecimiento de SP	PROVISIONAL_SISTEMA
+base/WISH.dat	60	1	0x15C1	アイテムＬＶＵＰ時のＳＰ成長値が少し上がります	Aumenta un poco el crecimiento de SP al subir de nivel el objeto	PROVISIONAL_SISTEMA
+base/WISH.dat	61	0	0x15FE	ＡＴＫ成長値を少し上げたい	Quiero aumentar un poco el crecimiento de ATK	PROVISIONAL_SISTEMA
+base/WISH.dat	61	1	0x161D	アイテムＬＶＵＰ時のＡＴＫ成長値が少し上がります	Aumenta un poco el crecimiento de ATK al subir de nivel el objeto	PROVISIONAL_SISTEMA
+base/WISH.dat	62	0	0x165A	ＤＥＦ成長値を少し上げたい	Quiero aumentar un poco el crecimiento de DEF	PROVISIONAL_SISTEMA
+base/WISH.dat	62	1	0x1679	アイテムＬＶＵＰ時のＤＥＦ成長値が少し上がります	Aumenta un poco el crecimiento de DEF al subir de nivel el objeto	PROVISIONAL_SISTEMA
+base/WISH.dat	63	0	0x16B6	ＩＮＴ成長値を少し上げたい	Quiero aumentar un poco el crecimiento de INT	PROVISIONAL_SISTEMA
+base/WISH.dat	63	1	0x16D5	アイテムＬＶＵＰ時のＩＮＴ成長値が少し上がります	Aumenta un poco el crecimiento de INT al subir de nivel el objeto	PROVISIONAL_SISTEMA
+base/WISH.dat	64	0	0x1712	ＲＥＳ成長値を少し上げたい	Quiero aumentar un poco el crecimiento de RES	PROVISIONAL_SISTEMA
+base/WISH.dat	64	1	0x1731	アイテムＬＶＵＰ時のＲＥＳ成長値が少し上がります	Aumenta un poco el crecimiento de RES al subir de nivel el objeto	PROVISIONAL_SISTEMA
+base/WISH.dat	65	0	0x176E	ＨＩＴ成長値を少し上げたい	Quiero aumentar un poco el crecimiento de HIT	PROVISIONAL_SISTEMA
+base/WISH.dat	65	1	0x178D	アイテムＬＶＵＰ時のＨＩＴ成長値が少し上がります	Aumenta un poco el crecimiento de HIT al subir de nivel el objeto	PROVISIONAL_SISTEMA
+base/WISH.dat	66	0	0x17CA	ＳＰＤ成長値を少し上げたい	Quiero aumentar un poco el crecimiento de SPD	PROVISIONAL_SISTEMA
+base/WISH.dat	66	1	0x17E9	アイテムＬＶＵＰ時のＳＰＤ成長値が少し上がります	Aumenta un poco el crecimiento de SPD al subir de nivel el objeto	PROVISIONAL_SISTEMA
+base/WISH.dat	67	0	0x1826	ＨＰ成長値を上げたい	Quiero aumentar el crecimiento de HP	PROVISIONAL_SISTEMA
+base/WISH.dat	67	1	0x1845	アイテムＬＶＵＰ時のＨＰ成長値が上がります	Aumenta el crecimiento de HP al subir de nivel el objeto	PROVISIONAL_SISTEMA
+base/WISH.dat	68	0	0x1882	ＳＰ成長値を上げたい	Quiero aumentar el crecimiento de SP	PROVISIONAL_SISTEMA
+base/WISH.dat	68	1	0x18A1	アイテムＬＶＵＰ時のＳＰ成長値が上がります	Aumenta el crecimiento de SP al subir de nivel el objeto	PROVISIONAL_SISTEMA
+base/WISH.dat	69	0	0x18DE	ＡＴＫ成長値を上げたい	Quiero aumentar el crecimiento de ATK	PROVISIONAL_SISTEMA
+base/WISH.dat	69	1	0x18FD	アイテムＬＶＵＰ時のＡＴＫ成長値が上がります	Aumenta el crecimiento de ATK al subir de nivel el objeto	PROVISIONAL_SISTEMA
+base/WISH.dat	70	0	0x193A	ＤＥＦ成長値を上げたい	Quiero aumentar el crecimiento de DEF	PROVISIONAL_SISTEMA
+base/WISH.dat	70	1	0x1959	アイテムＬＶＵＰ時のＤＥＦ成長値が上がります	Aumenta el crecimiento de DEF al subir de nivel el objeto	PROVISIONAL_SISTEMA
+base/WISH.dat	71	0	0x1996	ＩＮＴ成長値を上げたい	Quiero aumentar el crecimiento de INT	PROVISIONAL_SISTEMA
+base/WISH.dat	71	1	0x19B5	アイテムＬＶＵＰ時のＩＮＴ成長値が上がります	Aumenta el crecimiento de INT al subir de nivel el objeto	PROVISIONAL_SISTEMA
+base/WISH.dat	72	0	0x19F2	ＲＥＳ成長値を上げたい	Quiero aumentar el crecimiento de RES	PROVISIONAL_SISTEMA
+base/WISH.dat	72	1	0x1A11	アイテムＬＶＵＰ時のＲＥＳ成長値が上がります	Aumenta el crecimiento de RES al subir de nivel el objeto	PROVISIONAL_SISTEMA
+base/WISH.dat	73	0	0x1A4E	ＨＩＴ成長値を上げたい	Quiero aumentar el crecimiento de HIT	PROVISIONAL_SISTEMA
+base/WISH.dat	73	1	0x1A6D	アイテムＬＶＵＰ時のＨＩＴ成長値が上がります	Aumenta el crecimiento de HIT al subir de nivel el objeto	PROVISIONAL_SISTEMA
+base/WISH.dat	74	0	0x1AAA	ＳＰＤ成長値を上げたい	Quiero aumentar el crecimiento de SPD	PROVISIONAL_SISTEMA
+base/WISH.dat	74	1	0x1AC9	アイテムＬＶＵＰ時のＳＰＤ成長値が上がります	Aumenta el crecimiento de SPD al subir de nivel el objeto	PROVISIONAL_SISTEMA
+base/WISH.dat	75	0	0x1B06	ジャンプ補正値を上げたい	Quiero aumentar la bonificación de salto	PROVISIONAL_SISTEMA
+base/WISH.dat	75	1	0x1B25	アイテムのジャンプ補正値が増えます	Aumenta la bonificación de salto del objeto	PROVISIONAL_SISTEMA
+base/WISH.dat	76	0	0x1B62	移動力補正を上げたい	Quiero aumentar la bonificación de movimiento	PROVISIONAL_SISTEMA
+base/WISH.dat	76	1	0x1B81	アイテムの移動力補正値が増えます	Aumenta la bonificación de movimiento del objeto	PROVISIONAL_SISTEMA
+base/WISH.dat	77	0	0x1BBE	攻撃射程を上げたい	Quiero aumentar el alcance de ataque	PROVISIONAL_SISTEMA
+base/WISH.dat	77	1	0x1BDD	アイテムの攻撃射程が上がります	Aumenta el alcance de ataque del objeto	PROVISIONAL_SISTEMA
+base/WISH.dat	78	0	0x1C1A	反撃回数を増やしたい	Quiero aumentar los contraataques	PROVISIONAL_SISTEMA
+base/WISH.dat	78	1	0x1C39	アイテムの反撃回数を増やします	Aumenta los contraataques del objeto	PROVISIONAL_SISTEMA
+base/WISH.dat	79	0	0x1C76	クリティカル率を上げたい	Quiero aumentar la probabilidad de crítico	PROVISIONAL_SISTEMA
+base/WISH.dat	79	1	0x1C95	アイテムのクリティカル率が上がります	Aumenta la probabilidad de crítico del objeto	PROVISIONAL_SISTEMA
+base/WISH.dat	80	0	0x1CD2	ＰＯＰを増やしたい	Quiero aumentar POP	PROVISIONAL_SISTEMA
+base/WISH.dat	80	1	0x1CF1	アイテムのＰＯＰを増やします	Aumenta POP del objeto	PROVISIONAL_SISTEMA
+base/music.dat	0	0	0x18	ランダム再生	Reproducción aleatoria	PROVISIONAL_SISTEMA
+base/music.dat	0	1	0x30	１階層ごとに曲をランダム再生します。	Reproduce una pista al azar en cada piso.	PROVISIONAL_SISTEMA
+base/music.dat	1	0	0x80	ＢＧＭ０１	BGM01	PROVISIONAL_SISTEMA
+base/music.dat	1	1	0x98	罪深き薔薇の薫り	Aroma de una rosa pecadora	PROVISIONAL_SISTEMA
+base/music.dat	2	0	0xE8	ＢＧＭ０２	BGM02	PROVISIONAL_SISTEMA
+base/music.dat	2	1	0x100	華麗なる闇族　’０５	El esplendor de la estirpe oscura '05	PROVISIONAL_SISTEMA
+base/music.dat	3	0	0x150	ＢＧＭ０３	BGM03	PROVISIONAL_SISTEMA
+base/music.dat	3	1	0x168	Ｗｏｎｄｅｒ　Ｃａｓｔｌｅ	Wonder Castle	PROVISIONAL_SISTEMA
+base/music.dat	4	0	0x1B8	ＢＧＭ０４	BGM04	PROVISIONAL_SISTEMA
+base/music.dat	4	1	0x1D0	冬原哀歌	Elegía del campo invernal	PROVISIONAL_SISTEMA
+base/music.dat	5	0	0x220	ＢＧＭ０５	BGM05	PROVISIONAL_SISTEMA
+base/music.dat	5	1	0x238	Ｄａｗｎ　Ｗｈｉｓｐｅｒ	Dawn Whisper	PROVISIONAL_SISTEMA
+base/music.dat	6	0	0x288	ＢＧＭ０６	BGM06	PROVISIONAL_SISTEMA
+base/music.dat	6	1	0x2A0	ロザリンド	Rozalin	PROVISIONAL_SISTEMA
+base/music.dat	7	0	0x2F0	ＢＧＭ０７	BGM07	PROVISIONAL_SISTEMA
+base/music.dat	7	1	0x308	Ｌｏｎｅｌｙ　Ｒｏｓａｒｙ	Lonely Rosary	PROVISIONAL_SISTEMA
+base/music.dat	8	0	0x358	ＢＧＭ０８	BGM08	PROVISIONAL_SISTEMA
+base/music.dat	8	1	0x370	Ｏｖｅｒ　Ｄｒｉｖｅｒ	Over Driver	PROVISIONAL_SISTEMA
+base/music.dat	9	0	0x3C0	ＢＧＭ０９	BGM09	PROVISIONAL_SISTEMA
+base/music.dat	9	1	0x3D8	Ｂｒｏｔｈｅｒ　＆　Ｓｉｓｔｅｒ	Brother & Sister	PROVISIONAL_SISTEMA
+base/music.dat	10	0	0x428	ＢＧＭ１０	BGM10	PROVISIONAL_SISTEMA
+base/music.dat	10	1	0x440	ＭＡＫＡＩ　ＢＡＮＤ	MAKAI BAND	PROVISIONAL_SISTEMA
+base/music.dat	11	0	0x490	ＢＧＭ１１	BGM11	PROVISIONAL_SISTEMA
+base/music.dat	11	1	0x4A8	この胸のぬくもり	El calor de mi pecho	PROVISIONAL_SISTEMA
+base/music.dat	12	0	0x4F8	ＢＧＭ１２	BGM12	PROVISIONAL_SISTEMA
+base/music.dat	12	1	0x510	Ｈｅｒｏｉｃ　Ｂｌｕｅｓ	Heroic Blues	PROVISIONAL_SISTEMA
+base/music.dat	13	0	0x560	ＢＧＭ１３	BGM13	PROVISIONAL_SISTEMA
+base/music.dat	13	1	0x578	Ｄａｒｋ　Ｚｏｎｅ	Dark Zone	PROVISIONAL_SISTEMA
+base/music.dat	14	0	0x5C8	ＢＧＭ１４	BGM14	PROVISIONAL_SISTEMA
+base/music.dat	14	1	0x5E0	子羊の群れ	Rebaño de corderos	PROVISIONAL_SISTEMA
+base/music.dat	15	0	0x630	ＢＧＭ１５	BGM15	PROVISIONAL_SISTEMA
+base/music.dat	15	1	0x648	聖なる館	Mansión sagrada	PROVISIONAL_SISTEMA
+base/music.dat	16	0	0x698	ＢＧＭ１６	BGM16	PROVISIONAL_SISTEMA
+base/music.dat	16	1	0x6B0	Ｓｏ　Ｌｏｎｇ．．．	So Long...	PROVISIONAL_SISTEMA
+base/music.dat	17	0	0x700	ＢＧＭ１７	BGM17	PROVISIONAL_SISTEMA
+base/music.dat	17	1	0x718	ＭＡＫＡＩ　Ｓｔａｔｉｏｎ	MAKAI Station	PROVISIONAL_SISTEMA
+base/music.dat	18	0	0x768	ＢＧＭ１８	BGM18	PROVISIONAL_SISTEMA
+base/music.dat	18	1	0x780	ロザリンドの宮殿	Palacio de Rozalin	PROVISIONAL_SISTEMA
+base/music.dat	19	0	0x7D0	ＢＧＭ１９	BGM19	PROVISIONAL_SISTEMA
+base/music.dat	19	1	0x7E8	ハラール様の賛美か？	¿Alabanza al señor Hararl?	PROVISIONAL_SISTEMA
+base/music.dat	20	0	0x838	ＢＧＭ２０	BGM20	PROVISIONAL_SISTEMA
+base/music.dat	20	1	0x850	Ａｋｕｍａ　Ｄｒｏｐｓ　ＨＧ	Akuma Drops HG	PROVISIONAL_SISTEMA
+base/music.dat	21	0	0x8A0	ＢＧＭ２１	BGM21	PROVISIONAL_SISTEMA
+base/music.dat	21	1	0x8B8	Ｓｅｃｒｅｔ　Ｃｉｒｃｌｅ	Secret Circle	PROVISIONAL_SISTEMA
+base/music.dat	22	0	0x908	ＢＧＭ２２	BGM22	PROVISIONAL_SISTEMA
+base/music.dat	22	1	0x920	Ｎｉｇｈｔ　Ｈｅａｄ	Night Head	PROVISIONAL_SISTEMA
+base/music.dat	23	0	0x970	ＢＧＭ２３	BGM23	PROVISIONAL_SISTEMA
+base/music.dat	23	1	0x988	忍びの舞	Danza ninja	PROVISIONAL_SISTEMA
+base/music.dat	24	0	0x9D8	ＢＧＭ２４	BGM24	PROVISIONAL_SISTEMA
+base/music.dat	24	1	0x9F0	１ｓｔ　ＳＡＭＵＲＡＩ	1st SAMURAI	PROVISIONAL_SISTEMA
+base/music.dat	25	0	0xA40	ＢＧＭ２５	BGM25	PROVISIONAL_SISTEMA
+base/music.dat	25	1	0xA58	Ｃｙｂｅｒ　Ｄａｎｃｅ	Cyber Dance	PROVISIONAL_SISTEMA
+base/music.dat	26	0	0xAA8	ＢＧＭ２６	BGM26	PROVISIONAL_SISTEMA
+base/music.dat	26	1	0xAC0	Ｔｒａｎｃｅ　ＮＯ．４！	Trance NO.4!	PROVISIONAL_SISTEMA
+base/music.dat	27	0	0xB10	ＢＧＭ２７	BGM27	PROVISIONAL_SISTEMA
+base/music.dat	27	1	0xB28	Ｒ．Ｐ．Ｇ	R.P.G	PROVISIONAL_SISTEMA
+base/music.dat	28	0	0xB78	ＢＧＭ２８	BGM28	PROVISIONAL_SISTEMA
+base/music.dat	28	1	0xB90	プリニー　Ｍｙ　Ｌｏｖｅ	Prinny My Love	PROVISIONAL_SISTEMA
+base/music.dat	29	0	0xBE0	ＢＧＭ２９	BGM29	PROVISIONAL_SISTEMA
+base/music.dat	29	1	0xBF8	Ｈｅａｖｙ　Ｒｏｔａｔｉｏｎ	Heavy Rotation	PROVISIONAL_SISTEMA
+base/music.dat	30	0	0xC48	ＢＧＭ３０	BGM30	PROVISIONAL_SISTEMA
+base/music.dat	30	1	0xC60	Ｖｉｓｕａｌ　Ｓｅｎｓａｔｉｏｎ	Visual Sensation	PROVISIONAL_SISTEMA
+base/music.dat	31	0	0xCB0	ＢＧＭ３１	BGM31	PROVISIONAL_SISTEMA
+base/music.dat	31	1	0xCC8	Ｄａｙｂｒｅａｋ　Ｃｒｙｉｎｇ	Daybreak Crying	PROVISIONAL_SISTEMA
+base/music.dat	32	0	0xD18	ＢＧＭ３２	BGM32	PROVISIONAL_SISTEMA
+base/music.dat	32	1	0xD30	神々の歌	Canto de los dioses	PROVISIONAL_SISTEMA
+base/music.dat	33	0	0xD80	ＢＧＭ３３	BGM33	PROVISIONAL_SISTEMA
+base/music.dat	33	1	0xD98	ディスガイア　ラプソディ	Rapsodia de Disgaea	PROVISIONAL_SISTEMA
+base/music.dat	34	0	0xDE8	ＢＧＭ３４	BGM34	PROVISIONAL_SISTEMA
+base/music.dat	34	1	0xE00	Ｓｐｒｅａｄ　ｙｏｕｒ　ｗｉｎｇｓ	Spread your wings	PROVISIONAL_SISTEMA
+base/music.dat	35	0	0xE50	ＢＧＭ３５	BGM35	PROVISIONAL_SISTEMA
+base/music.dat	35	1	0xE68	悪魔のトリル	Trino del demonio	PROVISIONAL_SISTEMA
+base/music.dat	36	0	0xEB8	ＢＧＭ３６	BGM36	PROVISIONAL_SISTEMA
+base/music.dat	36	1	0xED0	アクターレ・ブルース	Blues de Axel	PROVISIONAL_SISTEMA
+base/music.dat	37	0	0xF20	ＢＧＭ３７	BGM37	PROVISIONAL_SISTEMA
+base/music.dat	37	1	0xF38	Ａｋｕｍａ　Ｄｒｏｐｓ	Akuma Drops	PROVISIONAL_SISTEMA
+base/music.dat	38	0	0xF88	ＢＧＭ３８	BGM38	PROVISIONAL_SISTEMA
+base/music.dat	38	1	0xFA0	Ｗｉｔｃｈ　Ｈｕｎｔｉｎｇ	Witch Hunting	PROVISIONAL_SISTEMA
+base/music.dat	39	0	0xFF0	ＢＧＭ３９	BGM39	PROVISIONAL_SISTEMA
+base/music.dat	39	1	0x1008	麗しの輪舞	Hermoso rondó	PROVISIONAL_SISTEMA
+base/music.dat	40	0	0x1058	ＢＧＭ４０	BGM40	PROVISIONAL_SISTEMA
+base/music.dat	40	1	0x1070	Ｕｎｄｅｒｗｏｒｌｄ	Underworld	PROVISIONAL_SISTEMA
+base/music.dat	41	0	0x10C0	ＢＧＭ４１	BGM41	PROVISIONAL_SISTEMA
+base/music.dat	41	1	0x10D8	グレートワイルダー	Great Wilder	PROVISIONAL_SISTEMA
+base/music.dat	42	0	0x1128	ＢＧＭ４２	BGM42	PROVISIONAL_SISTEMA
+base/music.dat	42	1	0x1140	Ｈｙｓｔｅｒｉｃ　Ｋｉｎｇｄｏｍ	Hysteric Kingdom	PROVISIONAL_SISTEMA
+base/music.dat	43	0	0x1190	ＢＧＭ４３	BGM43	PROVISIONAL_SISTEMA
+base/music.dat	43	1	0x11A8	ディスガイア	Disgaea	PROVISIONAL_SISTEMA
+base/music.dat	44	0	0x11F8	ＢＧＭ４４	BGM44	PROVISIONAL_SISTEMA
+base/music.dat	44	1	0x1210	ラハール様の賛美歌	Himno al señor Laharl	PROVISIONAL_SISTEMA
+base/music.dat	45	0	0x1260	ＢＧＭ４５	BGM45	PROVISIONAL_SISTEMA
+base/music.dat	45	1	0x1278	Ｔｈｅ　Ａｎｔｈｅｍ　Ｏｆ　Ｂｒａｖｅｓ	The Anthem Of Braves	PROVISIONAL_SISTEMA
+base/music.dat	46	0	0x12C8	ＢＧＭ４６	BGM46	PROVISIONAL_SISTEMA
+base/music.dat	46	1	0x12E0	がんばれ女の子	¡Ánimo, chicas!	PROVISIONAL_SISTEMA
+base/music.dat	47	0	0x1330	ＢＧＭ４７	BGM47	PROVISIONAL_SISTEMA
+base/music.dat	47	1	0x1348	赤い月	Luna roja	PROVISIONAL_SISTEMA
+base/music.dat	48	0	0x1398	ＢＧＭ４８	BGM48	PROVISIONAL_SISTEMA
+base/music.dat	48	1	0x13B0	ローゼンクイーン商会魔界支店	Casa comercial Rosen Queen, sucursal demoníaca	PROVISIONAL_SISTEMA
+base/music.dat	49	0	0x1400	ＢＧＭ４９	BGM49	PROVISIONAL_SISTEMA
+base/music.dat	49	1	0x1418	Ｍａｒｃｈ　Ｏｆ　Ｔｈｅ　Ｐｌａｎｅｔ　Ｅａｒｔｈ	March Of The Planet Earth	PROVISIONAL_SISTEMA
+base/music.dat	50	0	0x1468	ＢＧＭ５０	BGM50	PROVISIONAL_SISTEMA
+base/music.dat	50	1	0x1480	魔界の囁き　オルゴールバージョン	Susurros del mundo demoníaco (versión de caja musical)	PROVISIONAL_SISTEMA
+base/music.dat	51	0	0x14D0	ＢＧＭ５１	BGM51	PROVISIONAL_SISTEMA
+base/music.dat	51	1	0x14E8	酔いどれＳｔｒｅｅｔ	Calle de borrachos	PROVISIONAL_SISTEMA
+base/music.dat	52	0	0x1538	ＢＧＭ５２	BGM52	PROVISIONAL_SISTEMA
+base/music.dat	52	1	0x1550	Ｗｉｎｄｉｎ’Ｒｉｎｄｉｎｇ	Windin’Rinding	PROVISIONAL_SISTEMA
+base/music.dat	53	0	0x15A0	ＢＧＭ５３	BGM53	PROVISIONAL_SISTEMA
+base/music.dat	53	1	0x15B8	小さなダイアリー	Pequeño diario	PROVISIONAL_SISTEMA
+base/music.dat	54	0	0x1608	ＢＧＭ５４	BGM54	PROVISIONAL_SISTEMA
+base/music.dat	54	1	0x1620	Ｂｒｉｌｌｉａｎｔ　Ｂｌｕｅ	Brilliant Blue	PROVISIONAL_SISTEMA
+base/music.dat	55	0	0x1670	ＢＧＭ５５	BGM55	PROVISIONAL_SISTEMA
+base/music.dat	55	1	0x1688	Ｍｒ．チャンプル	Mr. Champloo	PROVISIONAL_SISTEMA
+base/music.dat	56	0	0x16D8	ＢＧＭ５６	BGM56	PROVISIONAL_SISTEMA
+base/music.dat	56	1	0x16F0	チャイニーズソード	Espada china	PROVISIONAL_SISTEMA
+base/music.dat	57	0	0x1740	ＢＧＭ５７	BGM57	PROVISIONAL_SISTEMA
+base/music.dat	57	1	0x1758	グレートワイルダー～ＰＫアレンジバージョン～	Great Wilder (arreglo PK)	PROVISIONAL_SISTEMA
+base/music.dat	58	0	0x17A8	ＳＯＮＧ０１	SONG01	PROVISIONAL_SISTEMA
+base/music.dat	58	1	0x17C0	戦友よ	Camarada de armas	PROVISIONAL_SISTEMA
+base/music.dat	59	0	0x1810	ＳＯＮＧ０２	SONG02	PROVISIONAL_SISTEMA
+base/music.dat	59	1	0x1828	おお　我が素晴らしき人生よ	Oh, mi maravillosa vida	PROVISIONAL_SISTEMA
+base/music.dat	60	0	0x1878	ＳＯＮＧ０３	SONG03	PROVISIONAL_SISTEMA
+base/music.dat	60	1	0x1890	エトナ・ブギ	Boogie de Etna	PROVISIONAL_SISTEMA
+base/music.dat	61	0	0x18E0	ＳＯＮＧ０４	SONG04	PROVISIONAL_SISTEMA
+base/music.dat	61	1	0x18F8	エトナ　Ｒｏｃｋ	Etna Rock	PROVISIONAL_SISTEMA
+base/music.dat	62	0	0x1948	ＳＯＮＧ０５	SONG05	PROVISIONAL_SISTEMA
+base/music.dat	62	1	0x1960	Ｗｈｉｔｅ　Ｔｉｇｅｒ	White Tiger	PROVISIONAL_SISTEMA
+base/music.dat	63	0	0x19B0	ＳＯＮＧ０６	SONG06	PROVISIONAL_SISTEMA
+base/music.dat	63	1	0x19C8	ラストバトルを踊ろうぜ！	¡Bailemos el combate final!	PROVISIONAL_SISTEMA
+base/music.dat	64	0	0x1A18	ＳＯＮＧ０７	SONG07	PROVISIONAL_SISTEMA
+base/music.dat	64	1	0x1A30	君が教えてくれたもの	Lo que me enseñaste	PROVISIONAL_SISTEMA
+base/music.dat	65	0	0x1A80	ＳＯＮＧ０８	SONG08	PROVISIONAL_SISTEMA
+base/music.dat	65	1	0x1A98	罪な薔薇～インストバージョン～	Rosa pecadora (versión instrumental)	PROVISIONAL_SISTEMA
+base/music.dat	66	0	0x1AE8	ＳＯＮＧ０９	SONG09	PROVISIONAL_SISTEMA
+base/music.dat	66	1	0x1B00	罪な薔薇	Rosa pecadora	PROVISIONAL_SISTEMA
+base/music.dat	67	0	0x1B50	ＳＯＮＧ１０	SONG10	PROVISIONAL_SISTEMA
+base/music.dat	67	1	0x1B68	キラリ☆星になる	Brillaré☆como una estrella	PROVISIONAL_SISTEMA
+base/music.dat	68	0	0x1BB8	配信ＢＧＭ０１	DLC BGM01	PROVISIONAL_SISTEMA
+base/music.dat	68	1	0x1BD0	アルもゆく？	¿Al también va?	PROVISIONAL_SISTEMA
+base/music.dat	69	0	0x1C20	配信ＢＧＭ０２	DLC BGM02	PROVISIONAL_SISTEMA
+base/music.dat	69	1	0x1C38	ＤＥＡＤ　ＥＮＤ	DEAD END	PROVISIONAL_SISTEMA
+base/music.dat	70	0	0x1C88	配信ＢＧＭ０３	DLC BGM03	PROVISIONAL_SISTEMA
+base/music.dat	70	1	0x1CA0	Ｍｏｄｅｒｎ　Ｔｉｍｅｓ	Modern Times	PROVISIONAL_SISTEMA
+base/music.dat	71	0	0x1CF0	配信ＢＧＭ０４	DLC BGM04	PROVISIONAL_SISTEMA
+base/music.dat	71	1	0x1D08	Ｃｏｓｍｉｃ　Ｒａｙｓ	Cosmic Rays	PROVISIONAL_SISTEMA
+base/music.dat	72	0	0x1D58	配信ＢＧＭ０５	DLC BGM05	PROVISIONAL_SISTEMA
+base/music.dat	72	1	0x1D70	グランド　パプリカ	Grand Paprika	PROVISIONAL_SISTEMA
+base/music.dat	73	0	0x1DC0	配信ＢＧＭ０６	DLC BGM06	PROVISIONAL_SISTEMA
+base/music.dat	73	1	0x1DD8	Ｃｒａｚｙ　Ｐｉａｎｉｓｔ	Crazy Pianist	PROVISIONAL_SISTEMA
+base/music.dat	74	0	0x1E28	配信ＢＧＭ０７	DLC BGM07	PROVISIONAL_SISTEMA
+base/music.dat	74	1	0x1E40	デスペラード	Desperado	PROVISIONAL_SISTEMA
+base/music.dat	75	0	0x1E90	配信ＢＧＭ０８	DLC BGM08	PROVISIONAL_SISTEMA
+base/music.dat	75	1	0x1EA8	Ｒｏｃｋ’ｎ　Ｒｏｃｋｓ	Rock’n Rocks	PROVISIONAL_SISTEMA
+base/music.dat	76	0	0x1EF8	配信ＢＧＭ０９	DLC BGM09	PROVISIONAL_SISTEMA
+base/music.dat	76	1	0x1F10	Ｍｙ　Ｌｉｔｔｌｅ　Ｇａｒｄｅｎ	My Little Garden	PROVISIONAL_SISTEMA
+base/music.dat	77	0	0x1F60	配信ＢＧＭ１０	DLC BGM10	PROVISIONAL_SISTEMA
+base/music.dat	77	1	0x1F78	Ｇａｍｅ　Ｂｒｅａｋｅｒ～アレンジバージョン～	Game Breaker (versión arreglada)	PROVISIONAL_SISTEMA
+base/music.dat	78	0	0x1FC8	配信ＢＧＭ１１	DLC BGM11	PROVISIONAL_SISTEMA
+base/music.dat	78	1	0x1FE0	Ｄｅｍｏｎｓ　Ｐａｒｔｙ	Demons Party	PROVISIONAL_SISTEMA
+base/music.dat	79	0	0x2030	配信ＢＧＭ１２	DLC BGM12	PROVISIONAL_SISTEMA
+base/music.dat	79	1	0x2048	Ｂｕｒｎｉｎｇ　Ｆｉｇｈｔｉｎｇ　Ｓｐｉｒｉｔ	Burning Fighting Spirit	PROVISIONAL_SISTEMA
+base/music.dat	80	0	0x2098	配信ＢＧＭ１３	DLC BGM13	PROVISIONAL_SISTEMA
+base/music.dat	80	1	0x20B0	魔立邪悪学園入学希望者募集ＣＭソング	Canción del anuncio de admisión de la Academia Maligna	PROVISIONAL_SISTEMA
+base/music.dat	81	0	0x2100	配信ＢＧＭ１４	DLC BGM14	PROVISIONAL_SISTEMA
+base/music.dat	81	1	0x2118	Ｗｏｏｄ　Ｓｔｉｃｋ	Wood Stick	PROVISIONAL_SISTEMA
+base/music.dat	82	0	0x2168	配信ＢＧＭ１５	DLC BGM15	PROVISIONAL_SISTEMA
+base/music.dat	82	1	0x2180	この熱き思いの果て	Hasta el final de este ardiente sentimiento	PROVISIONAL_SISTEMA
+base/music.dat	83	0	0x21D0	配信ＢＧＭ１６	DLC BGM16	PROVISIONAL_SISTEMA
+base/music.dat	83	1	0x21E8	ニュースＮＯ．３（『まいにちいっしょ』より）	Noticias n.º 3 (de «Todos los días juntos»)	PROVISIONAL_SISTEMA
+base/music.dat	84	0	0x2238	配信ＢＧＭ１７	DLC BGM17	PROVISIONAL_SISTEMA
+base/music.dat	84	1	0x2250	ミアベルその１	Miabel 1	PROVISIONAL_SISTEMA
+base/music.dat	85	0	0x22A0	配信ＢＧＭ１８	DLC BGM18	PROVISIONAL_SISTEMA
+base/music.dat	85	1	0x22B8	ミアベルその２	Miabel 2	PROVISIONAL_SISTEMA
