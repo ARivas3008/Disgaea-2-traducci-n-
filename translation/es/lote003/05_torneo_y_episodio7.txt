@@ -1,0 +1,251 @@
+DISGAEA 2 PORTABLE — LOTE 003 — Parte 5
+Fuente: líneas 6701–7645 del guion japonés consolidado. Versión de lectura; revisión técnica pendiente.
+
+[CM622] Segunda ronda
+[Evento 606 | talk06_jp.dat | registro 930 | 0x2CE4D | 1 ocurrencias]
+Axel: ¡Je, je, je...! ¡Ya llegaste! Como parece que no se te dan bien las batallas de ingenio, ¡un adversario extraordinario se encargará de enfrentarse a ti! ¡Diez mil años consagrados al estudio de los Geopaneles! ¡Toda una vida dedicada a esa disciplina! ¡¡¡Aquí está el abuelo Geo!!!
+Interlocutor no identificado (rostro 1110): Jo, jo, jo... Veamos, joven. ¿Serás capaz de resolver este difícil problema de Geopaneles?
+Taro: ¡Uaaah! Parece bastante difícil, ¿no?
+Tink: Parece que han descubierto que al señor Adell no se le dan bien los combates de ingenio.
+Hanako: No se me dan bien los acertijos. ¿Cómo se resuelve esto?
+Interlocutor no identificado (rostro 1110): Jo, jo, jo... Durante diez mil años he estudiado los Geopaneles en la «Torre de la Espiral Divina». ¿Será un poquito demasiado complicado para unos jóvenes como vosotros?
+Adell: Hum... Si esto es facilísimo. Aquel Geosímbolo rojo es la clave. Una vez identificado el símbolo decisivo, no cuesta nada resolverlo.
+Interlocutor no identificado (rostro 1110): ¡¿Oh?! ¡¿Ya has descubierto la solución?! ¡Tienes talento...!
+Rozalin: Vaya, vaya... Para ser un fanático del combate que no conoce más estrategia que la embestida frontal, resultas sorprendentemente hábil, Adell.
+Adell: No te equivoques. Lo único que no soporto son las artimañas y los trucos sucios. Si me lo propongo, resuelvo algo así en un instante. No des por sentado que soy malo en los combates de ingenio.
+[Evento 607 | talk06_jp.dat | registro 932 | 0x2D363 | 1 ocurrencias]
+Adell: ¿Qué tal? He resuelto el problema, abuelo.
+Interlocutor no identificado (rostro 1110): Jo, jo, jo... Magnífico, joven. Quién habría dicho que resolverías con tanta maestría el problema de Geopaneles que he ideado... Desde aquel muchacho llamado Fubuki, que vive de prestado en la Torre de la Espiral Divina, no había visto a nadie con semejante talento.
+Adell: ¿Fubuki...? ¿Quién es ese?
+Interlocutor no identificado (rostro 1110): ¡Bien! Al ver tu manera de combatir se me ha ocurrido otra idea. Toma esto en señal de agradecimiento.
+Interlocutor no identificado [texto de sistema inferido]: ¡Adell ha obtenido un «Remedio universal»!
+Adell: ¿Y esto...?
+Interlocutor no identificado (rostro 1110): Es un medicamento elaborado diluyendo el legendario remedio universal que guardamos celosamente en la Torre de la Espiral Divina. Es muy eficaz.
+Rozalin: Vaya, un remedio universal. Veamos, lo guardaré para una ocasión de verdadera necesidad.
+Adell: ¿P-por qué tienes que guardarlo tú?
+Rozalin: Si se lo confío a un fanático del combate como tú, quién sabe cuándo lo desperdiciarás.
+Adell: Hum... Haz lo que quieras. Pero no lo malgastes tú tampoco, ¿eh?
+Interlocutor no identificado (rostro 1110): Joven, ha sido un rato muy agradable. Algún día volveremos a medir nuestro ingenio... Tendré que vivir muchos años más, hasta que llegue ese día. Jo, jo, jo...
+Yukimaru: Oh, ¿no sois los de hace un rato...?
+Taro: ¡Ah, la ninja! ¡La de «por ventura»!
+Yukimaru: Soy Yukimaru, por ventura. ¿También vosotros habéis participado en el torneo de combate?
+Adell: Bueno, sí. Acabamos de superar la segunda ronda.
+Yukimaru: Enhorabuena, por ventura. ¿También habéis combatido los pequeños?
+Hanako: Así es, por ventura. ¿Verdad que somos increíbles?
+Yukimaru: Extraordinario, por ventura. Servidora ha ganado tanto la primera como la segunda ronda sin combatir: mis adversarios sufrieron heridas graves antes de los encuentros.
+Rozalin: ¿Victorias por incomparecencia? Qué fortuna la tuya.
+Yukimaru: En verdad he tenido mucha suerte, por ventura. A servidora tampoco le agradan las batallas innecesarias.
+Tink: A-ah, aaaaaah...
+Yukimaru: ...¿Hm? ¿Qué atemoriza tanto a esta extraña criatura, por ventura?
+Tink: ¡A-alteza! ¡Es esta, por ventura! ¡Esta es la que asaltó el palacio, por ventura!
+Rozalin: Se te ha contagiado su manera de hablar.
+Tink: ¡Eso da igual! ¡¡Fue esta quien convirtió a este servidorcito en semejante cosa!!
+Adell: ¿Seguro? La otra vez afirmaste rotundamente que había sido la deidad demoníaca Etna y te equivocaste.
+Tink: ¡Si te pasas la vida arrastrando tus errores del pasado, nunca llegarás a ser un gran hombre, imbécil! ...Aunque, bueno, es verdad que la ropa se parece, pero la cara es completamente diferente. Je, je. [￥]
+Adell: ¡O sea que tampoco es ella! Caray, ¡cómo te gusta alarmar a la gente!
+Yukimaru: ¿Algún individuo ha transformado al señor rana que os acompaña, por ventura...?
+Rozalin: Así es. Al parecer, fue alguien que vestía ropas similares a las tuyas...
+Yukimaru: Un practicante del arte de la transformación que vista atavíos semejantes a los de servidora... ¿Acaso...?
+Adell: ¿Qué pasa? ¿Sabes algo?
+Yukimaru: N-no. No es nada, por ventura. ...Servidora tiene el próximo combate. Con vuestro permiso, me retiro, por ventura.
+[CM623] Tercera ronda
+[Evento 608 | talk06_jp.dat | registro 934 | 0x2E17E | 1 ocurrencias]
+Axel: ¡Je, je, je! ¡Así que has vuelto sin haber aprendido la lección! ¡Qué necio eres, Adell, sin saber qué terrible adversario te aguarda!
+Adell: ...Hum. Sea quien sea mi adversario, no voy a huir ni a esconderme.
+Axel: ¡¿Ah, sí?! ¡Ya he investigado tus puntos débiles! ¡Saborea esta tercera ronda infernal!
+Interlocutor no identificado (rostro 2042) [Eleanor por contexto]: Je, je... Por fin te encuentro, Adell.
+Adell: ¡¿Eleanor...?! ¡¿Qué haces aquí?!
+Interlocutor no identificado (rostro 2042): Qué muchacho tan tonto. ¿Creías que podrías escapar de mí?
+Rozalin: Adell, ¿conoces a esta mujer?
+Adell: ...
+Hanako: Nunca había oído el nombre de Eleanor. ¿Quién es, hermano?
+Taro: A lo mejor es una antigua novia.
+Tink: Vaya, vaya. No se puede bajar la guardia con usted, señor Adell.
+Adell: ¡I-idiota! ¡No es nada de eso! ¡Por culpa de esta mujer detesto a las mujeres!
+Interlocutor no identificado (rostro 2042): Vaya, qué manera de hablar, cuando fuiste tú quien se me acercó primero.
+Adell: ¡No digas cosas que puedan malinterpretarse! ¡En aquel momento no me quedaba otra...!
+Rozalin: ¿Qué clase de relación tenéis vosotros? Parece que os une una historia nada corriente.
+Adell: ...¡Es algo que no te incumbe!
+Rozalin: ¡¿Q-qué actitud es esa?! ¡Insolente!
+Interlocutor no identificado (rostro 2042): Esta vez no dejaré que escapes, Adell. Según lo estipulado en el contrato, me quedaré con tu alma.
+Adell: ¡Eso está por verse! ¡No creas que sigo siendo el mismo de entonces! ¡Voy a saldar la deuda de esta cicatriz en mi cara!
+[Evento 609 | talk06_jp.dat | registro 936 | 0x2E774 | 1 ocurrencias]
+Interlocutor no identificado (rostro 2042): Grr... ¡Te has hecho fuerte, Adell!
+Adell: ¡Ya no soy el mismo de entonces! ¡No volveré a perder ni siquiera contra ti!
+Interlocutor no identificado (rostro 2042): Eso parece... Pero ¿qué piensas hacer con el contrato? Hay algo que quieres saber, ¿no? Si me vendieras tu alma, te revelaría cuanto desearas...
+Adell: ...Ya no tengo interés en saber nada de ellos. Además, venderle mi alma a un demonio va en contra de mi manera de actuar.
+Interlocutor no identificado (rostro 2042): ...Ya veo. Qué remedio. Pero si algún día necesitas saberlo a toda costa, ven a buscar a Eleanor. Hasta entonces, el contrato quedará pendiente indefinidamente...
+Rozalin: Adell... ¿Pretendiste concertar un contrato con esa mujer porque deseabas averiguar algo?
+Adell: ...Ya te he dicho que no te incumbe.
+Rozalin: ¡M-mmm, grrr...! ¡Entonces haz lo que te plazca! ¡Ya no quiero saber nada!
+Adell: ...¿De qué me serviría averiguar algo de ellos a estas alturas...?
+[CM624] Cuarta ronda
+[Evento 610 | talk06_jp.dat | registro 938 | 0x2EB3E | 1 ocurrencias]
+Adell: Así que estos son nuestros adversarios en la cuarta ronda...
+Rozalin: No veo a la deidad demoníaca Etna, pero seguramente estará vigilando desde algún lugar.
+Prinny: Hola, colega. Supongo que ya habrán hablado con la señorita Etna. Procuremos que los organizadores no descubran nada, colega. Si averiguan que el combate está amañado, podrían anular nuestra victoria en el torneo.
+Rozalin: ¿Amañado? ¿De qué hablas?
+Adell: ¿Sabéis que no tenemos ni la más mínima intención de dejarnos ganar?
+Prinny: ¡¡¡¿QUÉÉÉ, COLEGA?!!! ¡¡Eso no era lo acordado!!
+Rozalin: ¿Creísteis, necios, que iba a dejaros vencer sin más, siendo enemigos de mi padre?
+Adell: Para empezar, hacer trampas no es propio de un hombre. Mi manera de luchar es competir limpiamente, en buena lid.
+Prinny: E-esto pinta muy mal, colega... Si no ganamos el torneo, la señorita Etna nos dará un castigo inimaginable. ¡Bah! ¡En ese caso, nos enfrentaremos por nuestros propios méritos, colega! ¡Chicos! ¡Ha llegado el momento de usar esa formación que llevamos tanto tiempo practicando en secreto! ¡Vamos! ¡Nos enfrentaremos a ustedes jugando a los bolos, colega!
+Adell: ¿A los bolos...? Pero si, se mire por donde se mire, ustedes son los bolos que van a derribar.
+Prinny: ¡¿Eh?! ¡¿En serio, colega?!
+Rozalin: Parece que ya habéis adquirido la costumbre de recibir palizas. Pobres criaturas... Al menos procuraré que partáis en paz... ¡Preparaos!
+[Evento 611 | talk06_jp.dat | registro 940 | 0x2F09F | 1 ocurrencias]
+Prinny: ¡E-esto no puede ser, colega! ¡La señorita Etna nos va a castigar! ¡Vamos a escondernos en la base secreta! ¡Por su propio bien, más les vale huir antes de que la señorita Etna también los castigue, colega!
+Axel: Maldición... Has vuelto a pasar de ronda. Tú también eres un tipo bastante resistente.
+Adell: Hum... Si perdiera, no haría más que darte una alegría. Aunque solo sea por llevarte la contraria, pienso ganar.
+Axel: Je. Con esto terminan los combates de hoy. Pero mañana todos serán luchadores formidables que han sobrevivido a encuentros encarnizados. Si no quieres ponerte en ridículo, te recomiendo que aproveches para volverte a casita lloriqueando.
+Adell: Ahórrate las molestias. ¡Vamos a ganar el torneo!
+Tink: Bueno, me alegra que hayamos pasado de ronda sanos y salvos. ¡Qué alivio!
+Taro: A este paso, la victoria es nuestra, ¿verdad, alteza?
+Hanako: Ya me imagino la cara de rabia de Axel.
+Yukimaru [identificación del extractor; identidad pendiente]: ...
+Adell: ¿Oh? ¿Qué tal te ha ido? ¿Otra victoria sin combatir?
+Yukimaru [identificación del extractor; identidad pendiente]: Hm... ¿Me conocéis?
+Hanako: ¿Qué le pasa a tu voz? ¿Te has resfriado, por ventura?
+Yukimaru [identificación del extractor; identidad pendiente]: ...Tendréis que abandonar el campo de batalla.
+Adell: ¡¿Q-qué dices?!
+Yukimaru [identificación del extractor; identidad pendiente]: Tenemos una misión. No permitiremos que os interpongáis.
+Tink: ¿Qué está diciendo? Todavía es demasiado temprano para hablar entre sueños.
+Yukimaru [identificación del extractor; identidad pendiente]: Tú eres el de aquella vez... ¿Ni siquiera habiéndote convertido en eso has aprendido la lección?
+Rozalin: ¿Qué significa esto? ¿Qué disparates llevas un rato diciendo?
+Yukimaru [identificación del extractor; identidad pendiente]: ¡¿E-esto es...?! ¡La presencia maligna que percibí hace quince años!
+Rozalin: ¿Hm? ¿Me sucede algo?
+Yukimaru [identificación del extractor; identidad pendiente]: ¡¿Tú...?! ¡¿Del aborrecible rey demonio...?!
+Adell: ¿Qué es eso que dices, que no tiene ni pies ni cabeza? Si buscas pelea, la tendrás.
+Yukimaru [identificación del extractor; identidad pendiente]: ...Un giro inesperado de los acontecimientos. Por ahora me retiraré...
+Adell: ¿Qué le pasa...?
+[CM630] Epílogo del episodio 6
+[Evento 612 | talk06_jp.dat | registro 942 | 0x2FA42 | 1 ocurrencias]
+Señor Conejo: Es la hora de las noticias.
+Tink: ¡¡¡CONCURSO RELÁMPAGO!!! ¡El episodio del coliseo ahonda en los misterios! ¡Un concurso de preguntas sobre el nuevo personaje, Yukimaru! ¡Normalmente, Yukimaru habla con suma cortesía y repite sin cesar «por ventura»! ¡Pero ante Adell y sus amigos ha aparecido una Yukimaru insolente! ¡¿Qué significa todo esto?!
+Hanako: ¡En realidad, Yukimaru tiene una hermana gemela!
+Tink (rojo): ¡Buzzz, incorrecto! ¡Últimamente los gemelos parecen estar de moda, pero no es eso!
+Taro: ¿Yukimaru tiene doble personalidad?
+Tink (rojo): ¡Buzzz, incorrecto! ¡Una doble personalidad de madrastra sexi y hermana menor sin lazos de sangre sería más que bienvenida, pero no es eso! ¡La respuesta correcta la conocerán en el próximo episodio! ¡Tampoco es gran cosa, así que no se hagan ilusiones!
+Rozalin: ¡Dorāku Tinku Maharāku! Válgame. En cuanto le pierdo de vista, vuelve a las andadas. ¡Qué criatura tan problemática!
+Interlocutor no identificado (rostro 6330): ...
+Señor Conejo: ...¿Hm? Ah, ¿estamos en pantalla? Les ruego que nos disculpen. Parece que se ha producido un grave incidente durante la emisión. Pedimos disculpas de todo corazón a nuestros espectadores por las imágenes y declaraciones tan desagradables que acaban de presenciar.
+[CM700] Episodio 7
+[Evento 701 | talk07_jp.dat | registro 920 | 0x2992B | 1 ocurrencias]
+Adell: Todos estarán cansados. Descansemos temprano para estar preparados mañana.
+Rozalin: Bien... Así es.
+Adell: ¿Qué te pasa? ¿Te preocupa esa tal Yukimaru?
+Rozalin: No es eso. Más que ella...
+Adell: No te preocupes. Pase lo que pase, cumpliré mi promesa. Te llevaré sin falta ante tu padre.
+Rozalin: Hum... No albergo muchas esperanzas. Si me traicionas, seré yo quien sufra el desengaño.
+Hanako: Oye, hermano, ¿qué vas a hacer cuando te encuentres con el rey demonio Zenon?
+Adell: ¿Eh? B-bueno, eso...
+Taro: ¡Pues está claro! Lucharás limpiamente contra él, lo derrotarás y nos devolverás nuestra condición humana, ¿verdad?
+Adell: S-sí... Así es.
+Hanako: Hanako es un demonio desde que nació, pero ¿qué pasará si me convierto en humana? ¿Seré de las sexis?
+Adell: (Qué haré cuando me encuentre con él...) (Eso no lo sabré hasta tenerlo delante...)
+[CM710] Conversaciones en la base y preparativos
+[Evento 702 | talk07_jp.dat | registro 922 | 0x29E86 | 1 ocurrencias]
+Etna: ¡Eh, ustedes! ¡Hay que tener valor para romper la promesa que me hicieron! ¡Por su culpa se ha ido al traste mi gran operación para acercarme al rey demonio Zenon haciendo que los Prinnies ganen el torneo! ¡Menudo descaro, hacer enfadar a la señorita Etna! ¡¿Eh?!
+Adell: ¡No te prometimos nada! ¡Fuiste tú quien lo dijo por su cuenta!
+Etna: ¿Eh? ¿Ah, sí? Tú dijiste algo de una promesa de hombre.
+Adell: ...Hay que ver cómo eres capaz de entender las cosas tan a tu conveniencia.
+Etna: Bueno, da igual. En ese caso, ganen ustedes el torneo. Y luego me llevarán hasta el rey demonio Zenon. ¿De acuerdo? ¡Bueno, cuento con eso!
+Adell: Otra vez se pone a decidir las cosas por su cuenta...
+Rozalin: Bueno, no importa. Nuestro objetivo no ha cambiado.
+Adell: Tienes razón... Bien. ¿Y si cenamos algo rico esta noche y reponemos fuerzas?
+Rozalin: Bien. Estoy muerta de hambre. Quiero comer cuanto antes carne que rebose sangre.
+Mañana, si gano todos los combates, por fin podré ver a mi padre...
+¡Cuánto he ansiado que llegara este momento...!
+No sé por qué mi padre se niega a recibirme, pero, una vez nos encontremos, todo habrá de resolverse.
+Mas ¿qué será de Taro y Hanako...? ¿Y de Adell...?
+Mi padre es un rey demonio que merece el nombre de Dios de los Reyes Demonio. Ejecutará sin piedad a quienes se le opongan. La muerte de todos ellos es más evidente que la luz del día.
+¡No...! Si le suplico con todas mis fuerzas, quizá mi padre acceda a levantar la maldición que pesa sobre los humanos. ¡Y entonces Adell ya no tendrá motivos para combatir! ¡Eso es! ¡Esa es la solución!
+Je... Una esperanza demasiado ingenua...
+Deseo ganar el torneo y comparecer ante mi padre cuanto antes, pero ello significa precisamente la muerte de todos ellos.
+¿Qué debo hacer? Decídmelo, padre...
+¡¿Quién anda ahí?!
+Tú eres... ¿Yukimaru?
+Yukimaru [identificación del extractor; identidad pendiente]: El rencor de mi clan de la Nieve... Ha llegado el momento de vengarlo.
+Rozalin: ¡¿Qué dices?!
+Yukimaru [identificación del extractor; identidad pendiente]: Aunque haya perdido la luz, los ojos de mi espíritu todo lo ven. Hija del rey demonio, he descubierto tu verdadera identidad.
+Rozalin: ¡T-tú...!
+Yukimaru [identificación del extractor; identidad pendiente]: ¡Si te mato, podré atraerlo hasta aquí! ¡Lo siento, pero habrás de morir! ¡¿T-tú...?!
+Adell: Je, je... Atacar por sorpresa en la oscuridad es un golpe bajo. ¿Es esa tu manera de luchar?
+Rozalin: ¡Adell!
+Adell: No te veía por ninguna parte. Me preocupé y salí a buscarte. Y me encuentro con esto.
+Rozalin: ¿Has venido expresamente a buscarme...? ¡Adell! ¿Desde cuándo estabas escuchando?
+Adell: ¿Eh...?
+Rozalin: ¡Te pregunto si has oído lo que decía a solas, en secreto!
+Adell: ¡O-oye! ¡No es momento de hablar de eso! ¡No he oído nada!
+Rozalin: ¿A-ah, sí...? Entonces no hay problema.
+Yukimaru [identificación del extractor; identidad pendiente]: ¡Qué de soldados rasos van apareciendo...! ¡Pero no permitiré que impidáis el cumplimiento de mi más ferviente deseo! ¡Si os interponéis, me cobraré vuestras vidas a la vez! ¡En guardia...!
+[Evento 703 | talk07_jp.dat | registro 924 | 0x2AB95 | 1 ocurrencias]
+Yukimaru [identificación del extractor; identidad pendiente]: Haber resistido mis ataques demuestra que sois combatientes de considerable pericia...
+Rozalin: ¿Por qué atentas contra mi vida? Has dicho algo de vengar a tu clan...
+Yukimaru [identificación del extractor; identidad pendiente]: ...La próxima vez me cobraré tu vida... Prepárate para ello...
+Adell: ¿Qué se trae entre manos...?
+Rozalin: ...
+Hanako: ¡Aaah, qué bien he dormido! Hoy por fin es la final.
+Rozalin: No te adelantes, Hanako. Para llegar a la final aún debemos ganar dos combates.
+Hanako: ¿Eh? ¿Rozalín está en modo cobarde o qué?
+Rozalin: N-no digas sandeces. Estoy decidida a ganar a cualquier precio para ver a mi padre.
+Adell: ...Es cierto. Tenemos que ganar cueste lo que cueste.
+Hanako: ¿Quééé? ¿Tú también estás desanimado, hermano?
+Adell: N-no es eso. Solo pensaba en cómo derrotar a Zenon una vez que ganemos el torneo...
+Hanako: Mmm... Qué raros están los dos.
+Rozalin: ...
+Adell: ...Vamos. Ya casi es hora de que empiece la quinta ronda.
+[Evento 2002346 | talk01_jp.dat | registro 752 | 0x1F58B | 13 ocurrencias]
+Interlocutor no identificado (rostro 2970): ¡¿Qué?! ¿Que quieres ver a tu mamá y a tu papá? ¡¿Crees que puedes seguir ganando en el torneo con semejantes niñerías?!
+Taro: ¿Eeeh? ¿No puedo?
+Rozalin: Eres un muchacho, Taro. Sé paciente hasta cumplir tu objetivo.
+Taro: ...Sí, alteza.
+[Evento 2002346 | talk01_jp.dat | registro 753 | 0x1F683 | 13 ocurrencias]
+Interlocutor no identificado (rostro 2970): ¡¿Qué?! ¿Que quieres ver a tu mamá y a tu papá? ¡¿Crees que puedes seguir ganando en el torneo con semejantes niñerías?!
+Taro: ¿Eeeh? ¿No puedo?
+[Evento 2002347 | talk01_jp.dat | registro 754 | 0x1F720 | 13 ocurrencias]
+Interlocutor no identificado (rostro 2970): Ni siquiera nosotros, los subordinados del rey demonio Zenon, hemos tenido ocasión de contemplar su figura. Así de precavido es.
+Adell: Si ese cobarde se ha tomado expresamente la molestia de organizar un torneo, parece que debe de perseguir algún objetivo...
+[Evento 2002347 | talk01_jp.dat | registro 755 | 0x1F809 | 13 ocurrencias]
+Interlocutor no identificado (rostro 2970): Ni siquiera nosotros, los subordinados del rey demonio Zenon, hemos tenido ocasión de contemplar su figura. Así de precavido es.
+[Evento 2002356 | talk01_jp.dat | registro 766 | 0x1FB49 | 13 ocurrencias]
+Interlocutor no identificado (rostro 2947): Parece que se han reunido numerosos guerreros procedentes de otros mundos, además de Veldime.
+Adell: Justo lo que quería. ¡Estoy impaciente por combatir!
+[Evento 2002356 | talk01_jp.dat | registro 767 | 0x1FBD9 | 13 ocurrencias]
+Interlocutor no identificado (rostro 2947): Parece que se han reunido numerosos guerreros procedentes de otros mundos, además de Veldime.
+[Evento 2002357 | talk01_jp.dat | registro 768 | 0x1FC3F | 13 ocurrencias]
+Interlocutor no identificado (rostro 2947): ¡Por escatimar el dinero para preparar mi equipo, perdí en la tercera ronda! ¡Y todo por ahorrarme cincuenta HL de nada...! Aaah, qué deprimente.
+Taro: ¿Esta persona no estará al servicio de las tiendas? Qué publicidad tan elaborada.
+[Evento 2002357 | talk01_jp.dat | registro 769 | 0x1FD1A | 13 ocurrencias]
+Interlocutor no identificado (rostro 2947): ¡Por escatimar el dinero para preparar mi equipo, perdí en la tercera ronda! ¡Y todo por ahorrarme cincuenta HL de nada...! Aaah, qué deprimente.
+[Evento 2002366 | talk01_jp.dat | registro 780 | 0x1FF9D | 13 ocurrencias]
+Interlocutor no identificado (rostro 2950): ¡Este aspecto tan adorable! ¡Quizá sea esa nuestra arma más poderosa, la del escuadrón Prinny, colega!
+Taro: ¡Uaaah, un pingüino raro que habla!
+Hanako: ¡Es verdad! ¡Qué asco!
+Interlocutor no identificado (rostro 2950): ...N-nuestra arma más poderosa...
+[Evento 2002366 | talk01_jp.dat | registro 781 | 0x20083 | 13 ocurrencias]
+Interlocutor no identificado (rostro 2950): ¡Este aspecto tan adorable! ¡Quizá sea esa nuestra arma más poderosa, la del escuadrón Prinny, colega!
+[Evento 2002367 | talk01_jp.dat | registro 782 | 0x200F5 | 13 ocurrencias]
+Interlocutor no identificado (rostro 2950): Los Prinnies a los que derrotaron se dirigieron a su base secreta para esconderse de la señorita Etna, colega. Creo que dijeron algo de la «Tierra de los Shura».
+[Evento 2002376 | talk01_jp.dat | registro 791 | 0x202D0 | 13 ocurrencias]
+Interlocutor no identificado (rostro 2945): ¡He venido para derrotar al rey demonio Zenon! ¡Ganaré el torneo sin falta y me convertiré en rey demonio!
+Adell: Por lo que veo, debe de haber bastantes participantes cuyo objetivo es Zenon...
+[Evento 2002376 | talk01_jp.dat | registro 792 | 0x20386 | 13 ocurrencias]
+Interlocutor no identificado (rostro 2945): ¡He venido para derrotar al rey demonio Zenon! ¡Ganaré el torneo sin falta y me convertiré en rey demonio!
+[Evento 2002377 | talk01_jp.dat | registro 793 | 0x203F0 | 13 ocurrencias]
+Interlocutor no identificado (rostro 2945): ¡Perdí el combate, pero he conseguido algo mucho más importante! ¡El combate contra ella me ha hecho descubrir el amor! ¡Ya no la dejaré escapar!
+[Evento 2002386 | talk01_jp.dat | registro 803 | 0x20654 | 13 ocurrencias]
+Interlocutor no identificado (rostro 2962): Nosotras, las «Domadoras de monstruos», somos una clase que destaca por sus ataques conjuntos con los personajes de tipo monstruo. Somos las únicas entre los personajes humanoides que pueden aprender técnicas para fortalecer a los monstruos y facilitar su entrenamiento. Impresionante, ¿verdad?
+[Evento 2002387 | talk01_jp.dat | registro 804 | 0x20721 | 13 ocurrencias]
+Interlocutor no identificado (rostro 2962): ¡Mi sueño es convertirme en la mejor criadora de monstruos del mundo demoníaco!
+[Evento 2002396 | talk01_jp.dat | registro 815 | 0x2095E | 13 ocurrencias]
+Interlocutor no identificado (rostro 2963): Naturalmente, conforme avancen los combates, se encontrarán con adversarios cada vez más difíciles de tratar. Procuren, al menos, no perder la vida.
+[Evento 2002397 | talk01_jp.dat | registro 816 | 0x20A0F | 13 ocurrencias]
+Interlocutor no identificado (rostro 2963): Ahora que lo pienso, en este torneo no hay premio en metálico ni nada por el estilo. ¿No será el rey demonio Zenon bastante tacaño?
+Rozalin: ¡I-insolente! ¡¿Cómo te atreves a decir semejante cosa...?!
+Interlocutor no identificado (rostro 2963): ¿Hm? ¿Por qué te enfadas?
+Rozalin: Ugh, eso...
+[Evento 2002397 | talk01_jp.dat | registro 817 | 0x20B02 | 13 ocurrencias]
+Interlocutor no identificado (rostro 2963): Ahora que lo pienso, en este torneo no hay premio en metálico ni nada por el estilo. ¿No será el rey demonio Zenon bastante tacaño?
+[CM720] Mapas de combate y conversaciones durante el viaje
+[Nota de extracción: no se ha identificado un bloque independiente para esta sección. Véanse las secciones contiguas o el apéndice.]
