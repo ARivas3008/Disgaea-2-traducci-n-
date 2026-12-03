@@ -174,7 +174,7 @@ CM121	117	talk01_jp.dat	958	0x30379	1045	8	パパ			パパ	パパ	ETIQUETA_PREVI
 CM121	117	talk01_jp.dat	958	0x30379	1051	9	ママ			ママ	ママ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 CM121	117	talk01_jp.dat	958	0x30379	1055	10	ロザリンド			ロザリンド	ロザリンド	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 CM121	2002041	talk01_jp.dat	141	0xE455	1060	1	話者未確定（顔ID 1010）	ROSTRO	1010	アルダス	Aldus	IDENTIDAD_CORROBORADA	Familia de servicio 武器屋 y lápida 2002503; nombre JP asociado por contexto, no lectura de tabla de rostros
-CM121	2002041	talk01_jp.dat	141	0xE455	1078	2	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
+CM121	2002041	talk01_jp.dat	141	0xE455	1078	2	話者未確定	SIN_ID		アルダス	Aldus	IDENTIDAD_CORROBORADA	Continuación tutorial de armas en registro 141; rostro 1010 y lápida 2002503
 CM121	2002042	talk01_jp.dat	142	0xE6AB	1083	1	話者未確定（顔ID 1010）	ROSTRO	1010	アルダス	Aldus	IDENTIDAD_CORROBORADA	Familia de servicio 武器屋 y lápida 2002503; nombre JP asociado por contexto, no lectura de tabla de rostros
 CM122	113	talk01_jp.dat	953	0x2FA47	1093	1	話者未確定	SIN_ID		表示文	Mensaje de sistema	NO_INTERLOCUTOR	Fórmula explícita de notificación
 CM122	122	talk01_jp.dat	954	0x2FABA	1101	1	ロザリンド			ロザリンド	ロザリンド	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
@@ -396,7 +396,7 @@ CM222	206	talk02_jp.dat	930	0x2B87B	2282	5	アデル			アデル	アデル	ETIQU
 CM222	206	talk02_jp.dat	930	0x2B87B	2286	6	ロザリンド			ロザリンド	ロザリンド	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 CM222	206	talk02_jp.dat	930	0x2B87B	2290	7	アデル			アデル	アデル	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 CM222	206	talk02_jp.dat	930	0x2B87B	2293	8	ロザリンド			ロザリンド	ロザリンド	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-CM222	206	talk02_jp.dat	930	0x2B87B	2297	9	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
+CM222	206	talk02_jp.dat	930	0x2B87B	2297	9	話者未確定	SIN_ID		表示文	Mensaje de sistema	NO_INTERLOCUTOR	Fórmula de incorporación, recompensa, transición o aviso; sin atribuir a personaje
 CM222	206	talk02_jp.dat	930	0x2B87B	2301	10	ティンク			ティンク	ティンク	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 CM222	206	talk02_jp.dat	930	0x2B87B	2305	11	アデル			アデル	アデル	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 CM222	206	talk02_jp.dat	930	0x2B87B	2309	12	ロザリンド			ロザリンド	ロザリンド	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
@@ -1343,21 +1343,21 @@ CM622	607	talk06_jp.dat	932	0x2D363	6893	34	雪丸			雪丸	雪丸	ETIQUETA_PREV
 CM623	608	talk06_jp.dat	934	0x2E17E	6903	1	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 CM623	608	talk06_jp.dat	934	0x2E17E	6908	2	アデル			アデル	アデル	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 CM623	608	talk06_jp.dat	934	0x2E17E	6912	3	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-CM623	608	talk06_jp.dat	934	0x2E17E	6916	4	話者未確定（顔ID 2042）	ROSTRO	2042			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
+CM623	608	talk06_jp.dat	934	0x2E17E	6916	4	話者未確定（顔ID 2042）	ROSTRO	2042	エレノア	Eleanor	IDENTIDAD_CORROBORADA	608, JP 6916–6945: Adell la llama エレノア y Hanako repite nombre
 CM623	608	talk06_jp.dat	934	0x2E17E	6920	5	アデル			アデル	アデル	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-CM623	608	talk06_jp.dat	934	0x2E17E	6923	6	話者未確定（顔ID 2042）	ROSTRO	2042			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
+CM623	608	talk06_jp.dat	934	0x2E17E	6923	6	話者未確定（顔ID 2042）	ROSTRO	2042	エレノア	Eleanor	IDENTIDAD_CORROBORADA	608, JP 6916–6945: Adell la llama エレノア y Hanako repite nombre
 CM623	608	talk06_jp.dat	934	0x2E17E	6927	7	ロザリンド			ロザリンド	ロザリンド	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 CM623	608	talk06_jp.dat	934	0x2E17E	6930	8	アデル			アデル	アデル	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 CM623	608	talk06_jp.dat	934	0x2E17E	6933	9	ハナコ			ハナコ	ハナコ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 CM623	608	talk06_jp.dat	934	0x2E17E	6937	10	タロー			タロー	タロー	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 CM623	608	talk06_jp.dat	934	0x2E17E	6940	11	ティンク			ティンク	ティンク	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 CM623	608	talk06_jp.dat	934	0x2E17E	6944	12	アデル			アデル	アデル	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-CM623	608	talk06_jp.dat	934	0x2E17E	6949	13	話者未確定（顔ID 2042）	ROSTRO	2042			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
+CM623	608	talk06_jp.dat	934	0x2E17E	6949	13	話者未確定（顔ID 2042）	ROSTRO	2042	エレノア	Eleanor	IDENTIDAD_CORROBORADA	608, JP 6916–6945: Adell la llama エレノア y Hanako repite nombre
 CM623	608	talk06_jp.dat	934	0x2E17E	6953	14	アデル			アデル	アデル	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 CM623	608	talk06_jp.dat	934	0x2E17E	6957	15	ロザリンド			ロザリンド	ロザリンド	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 CM623	608	talk06_jp.dat	934	0x2E17E	6961	16	アデル			アデル	アデル	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 CM623	608	talk06_jp.dat	934	0x2E17E	6964	17	ロザリンド			ロザリンド	ロザリンド	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-CM623	608	talk06_jp.dat	934	0x2E17E	6967	18	話者未確定（顔ID 2042）	ROSTRO	2042			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
+CM623	608	talk06_jp.dat	934	0x2E17E	6967	18	話者未確定（顔ID 2042）	ROSTRO	2042	エレノア	Eleanor	IDENTIDAD_CORROBORADA	608, JP 6916–6945: Adell la llama エレノア y Hanako repite nombre
 CM623	608	talk06_jp.dat	934	0x2E17E	6971	19	アデル			アデル	アデル	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 CM623	609	talk06_jp.dat	936	0x2E774	6978	1	話者未確定（顔ID 2042）	ROSTRO	2042			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
 CM623	609	talk06_jp.dat	936	0x2E774	6981	2	アデル			アデル	アデル	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
@@ -1504,7 +1504,7 @@ CM721	704	talk07_jp.dat	926	0x2B112	7671	5	ニジレンジャー（赤）			ニ�
 CM721	704	talk07_jp.dat	926	0x2B112	7674	6	ニジレンジャー（青）			ニジレンジャー（青）	ニジレンジャー（青）	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 CM721	704	talk07_jp.dat	926	0x2B112	7677	7	ニジレンジャー（黄）			ニジレンジャー（黄）	ニジレンジャー（黄）	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 CM721	704	talk07_jp.dat	926	0x2B112	7680	8	ニジレンジャー（緑）			ニジレンジャー（緑）	ニジレンジャー（緑）	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-CM721	704	talk07_jp.dat	926	0x2B112	7683	9	話者未確定（顔ID 680）	ROSTRO	680			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
+CM721	704	talk07_jp.dat	926	0x2B112	7683	9	話者未確定（顔ID 680）	ROSTRO	680	ニジレンジャー（紫）	Nijiranger púrpura	IDENTIDAD_CORROBORADA	1401: secuencia de presentación y referencia inglesa CMRPR 10978–11020; voz del mismo retrato en encuentros 4603–4605; nombre personal no consta
 CM721	704	talk07_jp.dat	926	0x2B112	7687	10	話者未確定	SIN_ID		ニジレンジャー	Nijirangers	CANDIDATO	Contexto de escena y expresión; falta contraste binario
 CM721	704	talk07_jp.dat	926	0x2B112	7690	11	タロー			タロー	タロー	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 CM721	704	talk07_jp.dat	926	0x2B112	7693	12	ハナコ			ハナコ	ハナコ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
@@ -1608,7 +1608,7 @@ CM723	709	talk07_jp.dat	936	0x2DDBC	8161	8	アデル			アデル	アデル	ETIQU
 CM723	709	talk07_jp.dat	936	0x2DDBC	8165	9	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 CM723	709	talk07_jp.dat	936	0x2DDBC	8168	10	アデル			アデル	アデル	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 CM723	709	talk07_jp.dat	936	0x2DDBC	8172	11	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-CM723	709	talk07_jp.dat	936	0x2DDBC	8178	12	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
+CM723	709	talk07_jp.dat	936	0x2DDBC	8178	12	話者未確定	SIN_ID		表示文	Mensaje de sistema	NO_INTERLOCUTOR	Fórmula de incorporación, recompensa, transición o aviso; sin atribuir a personaje
 CM723	709	talk07_jp.dat	936	0x2DDBC	8182	13	ロザリンド			ロザリンド	ロザリンド	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 CM723	709	talk07_jp.dat	936	0x2DDBC	8186	14	アデル			アデル	アデル	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 CM723	709	talk07_jp.dat	936	0x2DDBC	8190	15	ティンク			ティンク	ティンク	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
@@ -1688,7 +1688,7 @@ CM810	802	talk08_jp.dat	922	0x2A05D	8534	29	ロザリンド			ロザリンド	�
 CM810	802	talk08_jp.dat	922	0x2A05D	8539	30	雪丸			雪丸	雪丸	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 CM810	802	talk08_jp.dat	922	0x2A05D	8545	31	アデル			アデル	アデル	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 CM810	802	talk08_jp.dat	922	0x2A05D	8549	32	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-CM810	802	talk08_jp.dat	922	0x2A05D	8553	33	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
+CM810	802	talk08_jp.dat	922	0x2A05D	8553	33	話者未確定	SIN_ID		表示文	Mensaje de sistema	NO_INTERLOCUTOR	Fórmula de incorporación, recompensa, transición o aviso; sin atribuir a personaje
 CM810	803	talk08_jp.dat	924	0x2AF4C	8559	1	雪丸			雪丸	雪丸	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 CM810	803	talk08_jp.dat	924	0x2AF4C	8565	2	アデル			アデル	アデル	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 CM810	803	talk08_jp.dat	924	0x2AF4C	8571	3	ハナコ			ハナコ	ハナコ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
@@ -2106,7 +2106,7 @@ CM1024	1009	talk10_jp.dat	936	0x2C3DC	10556	2	プリニー			プリニー	プリ
 CM1024	1009	talk10_jp.dat	936	0x2C3DC	10560	3	アデル			アデル	アデル	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 CM1024	1009	talk10_jp.dat	936	0x2C3DC	10563	4	エトナ			エトナ	エトナ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 CM1024	1009	talk10_jp.dat	936	0x2C3DC	10566	5	雪丸			雪丸	雪丸	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-CM1024	1009	talk10_jp.dat	936	0x2C3DC	10571	6	話者未確定（顔ID 6540）	ROSTRO	6540			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
+CM1024	1009	talk10_jp.dat	936	0x2C3DC	10571	6	話者未確定（顔ID 6540）	ROSTRO	6540	斧雪	Fubuki (transformado)	IDENTIDAD_CORROBORADA	1009, JP 10571–10590: Yukimaru reconoce a su hermano y dice su nombre
 CM1024	1009	talk10_jp.dat	936	0x2C3DC	10575	7	雪丸			雪丸	雪丸	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 CM1024	1009	talk10_jp.dat	936	0x2C3DC	10579	8	アデル			アデル	アデル	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 CM1024	1009	talk10_jp.dat	936	0x2C3DC	10582	9	雪丸			雪丸	雪丸	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
@@ -2637,7 +2637,7 @@ CM1310	1310	talk13_jp.dat	941	0x2D582	13215	6	ハナコ			ハナコ	ハナコ	ET
 CMADH	1429	talk00.dat	1640	0x39A48	13223	1	アデル			アデル	アデル	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 CMADH	1429	talk00.dat	1640	0x39A48	13226	2	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 CMBQE	1433	talk00.dat	1648	0x3AEC1	13242	1	エトナ			エトナ	エトナ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-CMBQE	1433	talk00.dat	1648	0x3AEC1	13247	2	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
+CMBQE	1433	talk00.dat	1648	0x3AEC1	13247	2	話者未確定	SIN_ID		表示文	Mensaje de sistema	NO_INTERLOCUTOR	Fórmula de incorporación, recompensa, transición o aviso; sin atribuir a personaje
 CMBQE	1433	talk00.dat	1648	0x3AEC1	13251	3	アデル			アデル	アデル	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 CMBQE	1433	talk00.dat	1648	0x3AEC1	13255	4	ティンク			ティンク	ティンク	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 CMBQE	1433	talk00.dat	1648	0x3AEC1	13260	5	アデル			アデル	アデル	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
@@ -2785,7 +2785,7 @@ CMFLO	1426	talk00.dat	1632	0x37E3A	13933	20	ラハール			ラハール	ラハ�
 CMFLO	1426	talk00.dat	1632	0x37E3A	13939	21	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
 CMFLO	1426	talk00.dat	1632	0x37E3A	13942	22	エトナ			エトナ	エトナ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 CMFLO	1426	talk00.dat	1632	0x37E3A	13945	23	フロン			フロン	フロン	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-CMFLO	1434	talk00.dat	1634	0x3866D	13950	1	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
+CMFLO	1434	talk00.dat	1634	0x3866D	13950	1	話者未確定	SIN_ID		表示文	Mensaje de sistema	NO_INTERLOCUTOR	Fórmula de incorporación, recompensa, transición o aviso; sin atribuir a personaje
 CMFLO	1434	talk00.dat	1634	0x3866D	13954	2	ロザリンド			ロザリンド	ロザリンド	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 CMFLO	1434	talk00.dat	1634	0x3866D	13957	3	ラハール			ラハール	ラハール	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 CMFLO	1434	talk00.dat	1634	0x3866D	13963	4	ハナコ			ハナコ	ハナコ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
@@ -2920,7 +2920,7 @@ CMTSO	1406	talk00.dat	1588	0x31ED8	14516	7	ロザリンド			ロザリンド	ロ
 CMTSO	1406	talk00.dat	1588	0x31ED8	14520	8	ゼタ			ゼタ	ゼタ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 CMTSO	1406	talk00.dat	1588	0x31ED8	14526	9	ロザリンド			ロザリンド	ロザリンド	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 CMTSO	1406	talk00.dat	1588	0x31ED8	14529	10	アデル			アデル	アデル	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-CMTSO	1406	talk00.dat	1588	0x31ED8	14532	11	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
+CMTSO	1406	talk00.dat	1588	0x31ED8	14532	11	話者未確定	SIN_ID		表示文	Mensaje de sistema	NO_INTERLOCUTOR	Fórmula de incorporación, recompensa, transición o aviso; sin atribuir a personaje
 CMTSO	1406	talk00.dat	1588	0x31ED8	14540	12	アデル			アデル	アデル	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 CMTSO	1406	talk00.dat	1588	0x31ED8	14543	13	ロザリンド			ロザリンド	ロザリンド	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 CMTSO	1406	talk00.dat	1588	0x31ED8	14547	14	アデル			アデル	アデル	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
@@ -2942,14 +2942,14 @@ CMRPR	1401	talk00.dat	1578	0x305DA	14625	1	ニジレンジャー（赤）			ニ�
 CMRPR	1401	talk00.dat	1578	0x305DA	14628	2	ニジレンジャー（青）			ニジレンジャー（青）	ニジレンジャー（青）	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 CMRPR	1401	talk00.dat	1578	0x305DA	14631	3	ニジレンジャー（黄）			ニジレンジャー（黄）	ニジレンジャー（黄）	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 CMRPR	1401	talk00.dat	1578	0x305DA	14634	4	ニジレンジャー（緑）			ニジレンジャー（緑）	ニジレンジャー（緑）	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-CMRPR	1401	talk00.dat	1578	0x305DA	14637	5	話者未確定（顔ID 690）	ROSTRO	690			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
-CMRPR	1401	talk00.dat	1578	0x305DA	14641	6	話者未確定（顔ID 700）	ROSTRO	700			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
-CMRPR	1401	talk00.dat	1578	0x305DA	14644	7	話者未確定（顔ID 680）	ROSTRO	680			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
+CMRPR	1401	talk00.dat	1578	0x305DA	14637	5	話者未確定（顔ID 690）	ROSTRO	690	ニジレンジャー（橙）	Nijiranger naranja	IDENTIDAD_CORROBORADA	1401: secuencia de presentación y referencia inglesa CMRPR 10978–11020; voz del mismo retrato en encuentros 4603–4605; nombre personal no consta
+CMRPR	1401	talk00.dat	1578	0x305DA	14641	6	話者未確定（顔ID 700）	ROSTRO	700	ニジレンジャー（群青）	Nijiranger índigo	IDENTIDAD_CORROBORADA	1401: secuencia de presentación y referencia inglesa CMRPR 10978–11020; voz del mismo retrato en encuentros 4603–4605; nombre personal no consta
+CMRPR	1401	talk00.dat	1578	0x305DA	14644	7	話者未確定（顔ID 680）	ROSTRO	680	ニジレンジャー（紫）	Nijiranger púrpura	IDENTIDAD_CORROBORADA	1401: secuencia de presentación y referencia inglesa CMRPR 10978–11020; voz del mismo retrato en encuentros 4603–4605; nombre personal no consta
 CMRPR	1401	talk00.dat	1578	0x305DA	14648	8	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
 CMRPR	1401	talk00.dat	1578	0x305DA	14651	9	ロザリンド			ロザリンド	ロザリンド	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 CMRPR	1401	talk00.dat	1578	0x305DA	14655	10	アデル			アデル	アデル	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-CMRPR	1401	talk00.dat	1578	0x305DA	14659	11	話者未確定（顔ID 690）	ROSTRO	690			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
-CMRPR	1401	talk00.dat	1578	0x305DA	14663	12	話者未確定（顔ID 700）	ROSTRO	700			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
+CMRPR	1401	talk00.dat	1578	0x305DA	14659	11	話者未確定（顔ID 690）	ROSTRO	690	ニジレンジャー（橙）	Nijiranger naranja	IDENTIDAD_CORROBORADA	1401: secuencia de presentación y referencia inglesa CMRPR 10978–11020; voz del mismo retrato en encuentros 4603–4605; nombre personal no consta
+CMRPR	1401	talk00.dat	1578	0x305DA	14663	12	話者未確定（顔ID 700）	ROSTRO	700	ニジレンジャー（群青）	Nijiranger índigo	IDENTIDAD_CORROBORADA	1401: secuencia de presentación y referencia inglesa CMRPR 10978–11020; voz del mismo retrato en encuentros 4603–4605; nombre personal no consta
 CMRPR	1401	talk00.dat	1578	0x305DA	14668	13	アデル			アデル	アデル	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 CMRPR	1401	talk00.dat	1578	0x305DA	14671	14	ニジレンジャー（赤）			ニジレンジャー（赤）	ニジレンジャー（赤）	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 CMRPR	1401	talk00.dat	1578	0x305DA	14677	15	アデル			アデル	アデル	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
@@ -2962,35 +2962,35 @@ CMRPR	1402	talk00.dat	1580	0x30BA1	14707	4	アデル			アデル	アデル	ETIQU
 CMRPR	1402	talk00.dat	1580	0x30BA1	14711	5	ニジレンジャー（赤）			ニジレンジャー（赤）	ニジレンジャー（赤）	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 CMRPR	1402	talk00.dat	1580	0x30BA1	14719	6	ロザリンド			ロザリンド	ロザリンド	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 CMRPR	1402	talk00.dat	1580	0x30BA1	14723	7	ニジレンジャー（赤）			ニジレンジャー（赤）	ニジレンジャー（赤）	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-CMRPR	1402	talk00.dat	1580	0x30BA1	14729	8	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
+CMRPR	1402	talk00.dat	1580	0x30BA1	14729	8	話者未確定	SIN_ID		表示文	Mensaje de sistema	NO_INTERLOCUTOR	Fórmula de incorporación, recompensa, transición o aviso; sin atribuir a personaje
 CMRPR	1402	talk00.dat	1580	0x30BA1	14733	9	ニジレンジャー（赤）			ニジレンジャー（赤）	ニジレンジャー（赤）	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 CMRPR	1402	talk00.dat	1580	0x30BA1	14737	10	アデル			アデル	アデル	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 CMRPR	1402	talk00.dat	1580	0x30BA1	14740	11	ロザリンド			ロザリンド	ロザリンド	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-CMKD1	1412	talk00.dat	1604	0x33B17	14749	1	話者未確定（顔ID 710）	ROSTRO	710			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
+CMKD1	1412	talk00.dat	1604	0x33B17	14749	1	話者未確定（顔ID 710）	ROSTRO	710	カーチスのコピー	Clon de Kurtis (rostro 710)	FUNCION_EXPLICITA	1412–1413 o 1421–1422: Kurtis identifica a las copias; ref CMKD1/2 11149 y 11303–11403; ordinal de cada clon no certificado
 CMKD1	1412	talk00.dat	1604	0x33B17	14755	2	カーチス			カーチス	カーチス	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-CMKD1	1412	talk00.dat	1604	0x33B17	14760	3	話者未確定（顔ID 710）	ROSTRO	710			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
+CMKD1	1412	talk00.dat	1604	0x33B17	14760	3	話者未確定（顔ID 710）	ROSTRO	710	カーチスのコピー	Clon de Kurtis (rostro 710)	FUNCION_EXPLICITA	1412–1413 o 1421–1422: Kurtis identifica a las copias; ref CMKD1/2 11149 y 11303–11403; ordinal de cada clon no certificado
 CMKD1	1412	talk00.dat	1604	0x33B17	14764	4	カーチス			カーチス	カーチス	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-CMKD1	1412	talk00.dat	1604	0x33B17	14768	5	話者未確定（顔ID 710）	ROSTRO	710			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
+CMKD1	1412	talk00.dat	1604	0x33B17	14768	5	話者未確定（顔ID 710）	ROSTRO	710	カーチスのコピー	Clon de Kurtis (rostro 710)	FUNCION_EXPLICITA	1412–1413 o 1421–1422: Kurtis identifica a las copias; ref CMKD1/2 11149 y 11303–11403; ordinal de cada clon no certificado
 CMKD1	1412	talk00.dat	1604	0x33B17	14772	6	カーチス			カーチス	カーチス	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-CMKD1	1412	talk00.dat	1604	0x33B17	14779	7	話者未確定（顔ID 710）	ROSTRO	710			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
+CMKD1	1412	talk00.dat	1604	0x33B17	14779	7	話者未確定（顔ID 710）	ROSTRO	710	カーチスのコピー	Clon de Kurtis (rostro 710)	FUNCION_EXPLICITA	1412–1413 o 1421–1422: Kurtis identifica a las copias; ref CMKD1/2 11149 y 11303–11403; ordinal de cada clon no certificado
 CMKD1	1412	talk00.dat	1604	0x33B17	14784	8	カーチス			カーチス	カーチス	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 CMKD1	1412	talk00.dat	1604	0x33B17	14788	9	アデル			アデル	アデル	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 CMKD1	1412	talk00.dat	1604	0x33B17	14792	10	カーチス			カーチス	カーチス	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 CMKD1	1412	talk00.dat	1604	0x33B17	14798	11	ロザリンド			ロザリンド	ロザリンド	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 CMKD1	1412	talk00.dat	1604	0x33B17	14802	12	カーチス			カーチス	カーチス	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-CMKD1	1412	talk00.dat	1604	0x33B17	14814	13	話者未確定（顔ID 710）	ROSTRO	710			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
+CMKD1	1412	talk00.dat	1604	0x33B17	14814	13	話者未確定（顔ID 710）	ROSTRO	710	カーチスのコピー	Clon de Kurtis (rostro 710)	FUNCION_EXPLICITA	1412–1413 o 1421–1422: Kurtis identifica a las copias; ref CMKD1/2 11149 y 11303–11403; ordinal de cada clon no certificado
 CMKD1	1412	talk00.dat	1604	0x33B17	14817	14	アデル			アデル	アデル	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 CMKD1	1412	talk00.dat	1604	0x33B17	14820	15	カーチス			カーチス	カーチス	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 CMKD1	1412	talk00.dat	1604	0x33B17	14827	16	アデル			アデル	アデル	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 CMKD1	1412	talk00.dat	1604	0x33B17	14831	17	カーチス			カーチス	カーチス	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-CMKD1	1412	talk00.dat	1604	0x33B17	14835	18	話者未確定（顔ID 710）	ROSTRO	710			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
-CMKD1	1413	talk00.dat	1606	0x3432E	14841	1	話者未確定（顔ID 710）	ROSTRO	710			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
+CMKD1	1412	talk00.dat	1604	0x33B17	14835	18	話者未確定（顔ID 710）	ROSTRO	710	カーチスのコピー	Clon de Kurtis (rostro 710)	FUNCION_EXPLICITA	1412–1413 o 1421–1422: Kurtis identifica a las copias; ref CMKD1/2 11149 y 11303–11403; ordinal de cada clon no certificado
+CMKD1	1413	talk00.dat	1606	0x3432E	14841	1	話者未確定（顔ID 710）	ROSTRO	710	カーチスのコピー	Clon de Kurtis (rostro 710)	FUNCION_EXPLICITA	1412–1413 o 1421–1422: Kurtis identifica a las copias; ref CMKD1/2 11149 y 11303–11403; ordinal de cada clon no certificado
 CMKD1	1413	talk00.dat	1606	0x3432E	14848	2	カーチス			カーチス	カーチス	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-CMKD1	1413	talk00.dat	1606	0x3432E	14851	3	話者未確定（顔ID 710）	ROSTRO	710			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
+CMKD1	1413	talk00.dat	1606	0x3432E	14851	3	話者未確定（顔ID 710）	ROSTRO	710	カーチスのコピー	Clon de Kurtis (rostro 710)	FUNCION_EXPLICITA	1412–1413 o 1421–1422: Kurtis identifica a las copias; ref CMKD1/2 11149 y 11303–11403; ordinal de cada clon no certificado
 CMKD1	1413	talk00.dat	1606	0x3432E	14854	4	カーチス			カーチス	カーチス	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-CMKD1	1413	talk00.dat	1606	0x3432E	14860	5	話者未確定（顔ID 710）	ROSTRO	710			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
+CMKD1	1413	talk00.dat	1606	0x3432E	14860	5	話者未確定（顔ID 710）	ROSTRO	710	カーチスのコピー	Clon de Kurtis (rostro 710)	FUNCION_EXPLICITA	1412–1413 o 1421–1422: Kurtis identifica a las copias; ref CMKD1/2 11149 y 11303–11403; ordinal de cada clon no certificado
 CMKD1	1413	talk00.dat	1606	0x3432E	14864	6	カーチス			カーチス	カーチス	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-CMKD1	1413	talk00.dat	1606	0x3432E	14867	7	話者未確定（顔ID 710）	ROSTRO	710			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
+CMKD1	1413	talk00.dat	1606	0x3432E	14867	7	話者未確定（顔ID 710）	ROSTRO	710	カーチスのコピー	Clon de Kurtis (rostro 710)	FUNCION_EXPLICITA	1412–1413 o 1421–1422: Kurtis identifica a las copias; ref CMKD1/2 11149 y 11303–11403; ordinal de cada clon no certificado
 CMKD1	1413	talk00.dat	1606	0x3432E	14873	8	アデル			アデル	アデル	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 CMKD1	1413	talk00.dat	1606	0x3432E	14876	9	カーチス			カーチス	カーチス	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 CMKD1	1413	talk00.dat	1606	0x3432E	14882	10	アデル			アデル	アデル	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
@@ -3013,16 +3013,16 @@ CMKD2	1421	talk00.dat	1622	0x35B59	14949	4	アデル			アデル	アデル	ETIQU
 CMKD2	1421	talk00.dat	1622	0x35B59	14953	5	カーチス			カーチス	カーチス	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 CMKD2	1421	talk00.dat	1622	0x35B59	14958	6	アデル			アデル	アデル	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 CMKD2	1421	talk00.dat	1622	0x35B59	14961	7	カーチス			カーチス	カーチス	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-CMKD2	1421	talk00.dat	1622	0x35B59	14966	8	話者未確定（顔ID 740）	ROSTRO	740			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
+CMKD2	1421	talk00.dat	1622	0x35B59	14966	8	話者未確定（顔ID 740）	ROSTRO	740	カーチスのコピー	Clon de Kurtis (rostro 740)	FUNCION_EXPLICITA	1412–1413 o 1421–1422: Kurtis identifica a las copias; ref CMKD1/2 11149 y 11303–11403; ordinal de cada clon no certificado
 CMKD2	1421	talk00.dat	1622	0x35B59	14969	9	カーチス			カーチス	カーチス	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-CMKD2	1421	talk00.dat	1622	0x35B59	14974	10	話者未確定（顔ID 740）	ROSTRO	740			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
-CMKD2	1421	talk00.dat	1622	0x35B59	14978	11	話者未確定（顔ID 730）	ROSTRO	730			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
+CMKD2	1421	talk00.dat	1622	0x35B59	14974	10	話者未確定（顔ID 740）	ROSTRO	740	カーチスのコピー	Clon de Kurtis (rostro 740)	FUNCION_EXPLICITA	1412–1413 o 1421–1422: Kurtis identifica a las copias; ref CMKD1/2 11149 y 11303–11403; ordinal de cada clon no certificado
+CMKD2	1421	talk00.dat	1622	0x35B59	14978	11	話者未確定（顔ID 730）	ROSTRO	730	カーチスのコピー	Clon de Kurtis (rostro 730)	FUNCION_EXPLICITA	1412–1413 o 1421–1422: Kurtis identifica a las copias; ref CMKD1/2 11149 y 11303–11403; ordinal de cada clon no certificado
 CMKD2	1421	talk00.dat	1622	0x35B59	14982	12	カーチス			カーチス	カーチス	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-CMKD2	1421	talk00.dat	1622	0x35B59	14987	13	話者未確定（顔ID 720）	ROSTRO	720			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
+CMKD2	1421	talk00.dat	1622	0x35B59	14987	13	話者未確定（顔ID 720）	ROSTRO	720	カーチスのコピー	Clon de Kurtis (rostro 720)	FUNCION_EXPLICITA	1412–1413 o 1421–1422: Kurtis identifica a las copias; ref CMKD1/2 11149 y 11303–11403; ordinal de cada clon no certificado
 CMKD2	1421	talk00.dat	1622	0x35B59	14992	14	カーチス			カーチス	カーチス	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 CMKD2	1421	talk00.dat	1622	0x35B59	14996	15	アデル			アデル	アデル	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 CMKD2	1421	talk00.dat	1622	0x35B59	15000	16	カーチス			カーチス	カーチス	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-CMKD2	1421	talk00.dat	1622	0x35B59	15009	17	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
+CMKD2	1421	talk00.dat	1622	0x35B59	15009	17	話者未確定	SIN_ID		ゴードン	Gordon	IDENTIDAD_CORROBORADA	CMKD2, EN 11303–11403: llamada de Gordon antes de presentarse Jennifer y Thursday
 CMKD2	1421	talk00.dat	1622	0x35B59	15013	18	ジェニファー			ジェニファー	ジェニファー	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 CMKD2	1421	talk00.dat	1622	0x35B59	15016	19	サーズデイ			サーズデイ	サーズデイ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 CMKD2	1421	talk00.dat	1622	0x35B59	15019	20	ゴードン			ゴードン	ゴードン	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
@@ -3033,28 +3033,28 @@ CMKD2	1421	talk00.dat	1622	0x35B59	15036	24	ゴードン			ゴードン	ゴー�
 CMKD2	1421	talk00.dat	1622	0x35B59	15041	25	ジェニファー			ジェニファー	ジェニファー	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 CMKD2	1421	talk00.dat	1622	0x35B59	15045	26	カーチス			カーチス	カーチス	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 CMKD2	1421	talk00.dat	1622	0x35B59	15052	27	ゴードン			ゴードン	ゴードン	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-CMKD2	1421	talk00.dat	1622	0x35B59	15055	28	話者未確定（顔ID 730）	ROSTRO	730			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
+CMKD2	1421	talk00.dat	1622	0x35B59	15055	28	話者未確定（顔ID 730）	ROSTRO	730	カーチスのコピー	Clon de Kurtis (rostro 730)	FUNCION_EXPLICITA	1412–1413 o 1421–1422: Kurtis identifica a las copias; ref CMKD1/2 11149 y 11303–11403; ordinal de cada clon no certificado
 CMKD2	1421	talk00.dat	1622	0x35B59	15058	29	ジェニファー			ジェニファー	ジェニファー	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 CMKD2	1421	talk00.dat	1622	0x35B59	15062	30	ゴードン			ゴードン	ゴードン	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 CMKD2	1421	talk00.dat	1622	0x35B59	15065	31	サーズデイ			サーズデイ	サーズデイ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 CMKD2	1421	talk00.dat	1622	0x35B59	15069	32	ゴードン			ゴードン	ゴードン	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 CMKD2	1421	talk00.dat	1622	0x35B59	15072	33	サーズデイ			サーズデイ	サーズデイ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-CMKD2	1421	talk00.dat	1622	0x35B59	15075	34	話者未確定（顔ID 740）	ROSTRO	740			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
+CMKD2	1421	talk00.dat	1622	0x35B59	15075	34	話者未確定（顔ID 740）	ROSTRO	740	カーチスのコピー	Clon de Kurtis (rostro 740)	FUNCION_EXPLICITA	1412–1413 o 1421–1422: Kurtis identifica a las copias; ref CMKD1/2 11149 y 11303–11403; ordinal de cada clon no certificado
 CMKD2	1421	talk00.dat	1622	0x35B59	15086	35	カーチス			カーチス	カーチス	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 CMKD2	1421	talk00.dat	1622	0x35B59	15091	36	ゴードン			ゴードン	ゴードン	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-CMKD2	1422	talk00.dat	1624	0x367D3	15096	1	話者未確定（顔ID 740）	ROSTRO	740			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
+CMKD2	1422	talk00.dat	1624	0x367D3	15096	1	話者未確定（顔ID 740）	ROSTRO	740	カーチスのコピー	Clon de Kurtis (rostro 740)	FUNCION_EXPLICITA	1412–1413 o 1421–1422: Kurtis identifica a las copias; ref CMKD1/2 11149 y 11303–11403; ordinal de cada clon no certificado
 CMKD2	1422	talk00.dat	1624	0x367D3	15102	2	カーチス			カーチス	カーチス	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-CMKD2	1422	talk00.dat	1624	0x367D3	15106	3	話者未確定（顔ID 740）	ROSTRO	740			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
+CMKD2	1422	talk00.dat	1624	0x367D3	15106	3	話者未確定（顔ID 740）	ROSTRO	740	カーチスのコピー	Clon de Kurtis (rostro 740)	FUNCION_EXPLICITA	1412–1413 o 1421–1422: Kurtis identifica a las copias; ref CMKD1/2 11149 y 11303–11403; ordinal de cada clon no certificado
 CMKD2	1422	talk00.dat	1624	0x367D3	15110	4	カーチス			カーチス	カーチス	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-CMKD2	1422	talk00.dat	1624	0x367D3	15113	5	話者未確定（顔ID 740）	ROSTRO	740			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
+CMKD2	1422	talk00.dat	1624	0x367D3	15113	5	話者未確定（顔ID 740）	ROSTRO	740	カーチスのコピー	Clon de Kurtis (rostro 740)	FUNCION_EXPLICITA	1412–1413 o 1421–1422: Kurtis identifica a las copias; ref CMKD1/2 11149 y 11303–11403; ordinal de cada clon no certificado
 CMKD2	1422	talk00.dat	1624	0x367D3	15126	6	ゴードン			ゴードン	ゴードン	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 CMKD2	1422	talk00.dat	1624	0x367D3	15130	7	カーチス			カーチス	カーチス	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-CMKD2	1422	talk00.dat	1624	0x367D3	15133	8	話者未確定（顔ID 740）	ROSTRO	740			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
+CMKD2	1422	talk00.dat	1624	0x367D3	15133	8	話者未確定（顔ID 740）	ROSTRO	740	カーチスのコピー	Clon de Kurtis (rostro 740)	FUNCION_EXPLICITA	1412–1413 o 1421–1422: Kurtis identifica a las copias; ref CMKD1/2 11149 y 11303–11403; ordinal de cada clon no certificado
 CMKD2	1422	talk00.dat	1624	0x367D3	15136	9	カーチス			カーチス	カーチス	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-CMKD2	1422	talk00.dat	1624	0x367D3	15144	10	話者未確定（顔ID 740）	ROSTRO	740			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
+CMKD2	1422	talk00.dat	1624	0x367D3	15144	10	話者未確定（顔ID 740）	ROSTRO	740	カーチスのコピー	Clon de Kurtis (rostro 740)	FUNCION_EXPLICITA	1412–1413 o 1421–1422: Kurtis identifica a las copias; ref CMKD1/2 11149 y 11303–11403; ordinal de cada clon no certificado
 CMKD2	1422	talk00.dat	1624	0x367D3	15148	11	カーチス			カーチス	カーチス	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 CMKD2	1422	talk00.dat	1624	0x367D3	15155	12	ゴードン			ゴードン	ゴードン	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-CMKD2	1422	talk00.dat	1624	0x367D3	15158	13	話者未確定（顔ID 740）	ROSTRO	740			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
+CMKD2	1422	talk00.dat	1624	0x367D3	15158	13	話者未確定（顔ID 740）	ROSTRO	740	カーチスのコピー	Clon de Kurtis (rostro 740)	FUNCION_EXPLICITA	1412–1413 o 1421–1422: Kurtis identifica a las copias; ref CMKD1/2 11149 y 11303–11403; ordinal de cada clon no certificado
 CMKD2	1422	talk00.dat	1624	0x367D3	15161	14	ゴードン			ゴードン	ゴードン	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 CMKD2	1422	talk00.dat	1624	0x367D3	15164	15	カーチス			カーチス	カーチス	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 CMKD2	1422	talk00.dat	1624	0x367D3	15170	16	ゴードン			ゴードン	ゴードン	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
@@ -3118,19 +3118,19 @@ PSP	1702	talk17_jp.dat	449	0x1AFCA	15524	6	ディレクター			ディレクタ�
 PSP	1702	talk17_jp.dat	449	0x1AFCA	15529	7	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	1702	talk17_jp.dat	449	0x1AFCA	15537	8	ディレクター			ディレクター	ディレクター	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	1703	talk17_jp.dat	451	0x1B53C	15546	1	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-PSP	1703	talk17_jp.dat	451	0x1B53C	15556	2	話者未確定（顔ID 3021）	ROSTRO	3021			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
+PSP	1703	talk17_jp.dat	451	0x1B53C	15556	2	話者未確定（顔ID 3021）	ROSTRO	3021	勇者その１の役者	Actor de Héroe n.º 1	IDENTIDAD_CORROBORADA	1703, JP 15556–15577: se identifica como intérprete de 勇者その１; nombre personal ausente
 PSP	1703	talk17_jp.dat	451	0x1B53C	15561	3	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-PSP	1703	talk17_jp.dat	451	0x1B53C	15566	4	話者未確定（顔ID 3021）	ROSTRO	3021			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
+PSP	1703	talk17_jp.dat	451	0x1B53C	15566	4	話者未確定（顔ID 3021）	ROSTRO	3021	勇者その１の役者	Actor de Héroe n.º 1	IDENTIDAD_CORROBORADA	1703, JP 15556–15577: se identifica como intérprete de 勇者その１; nombre personal ausente
 PSP	1703	talk17_jp.dat	451	0x1B53C	15570	5	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-PSP	1703	talk17_jp.dat	451	0x1B53C	15578	6	話者未確定（顔ID 3021）	ROSTRO	3021			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
+PSP	1703	talk17_jp.dat	451	0x1B53C	15578	6	話者未確定（顔ID 3021）	ROSTRO	3021	勇者その１の役者	Actor de Héroe n.º 1	IDENTIDAD_CORROBORADA	1703, JP 15556–15577: se identifica como intérprete de 勇者その１; nombre personal ausente
 PSP	1703	talk17_jp.dat	451	0x1B53C	15583	7	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-PSP	1703	talk17_jp.dat	451	0x1B53C	15591	8	話者未確定（顔ID 3021）	ROSTRO	3021			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
+PSP	1703	talk17_jp.dat	451	0x1B53C	15591	8	話者未確定（顔ID 3021）	ROSTRO	3021	勇者その１の役者	Actor de Héroe n.º 1	IDENTIDAD_CORROBORADA	1703, JP 15556–15577: se identifica como intérprete de 勇者その１; nombre personal ausente
 PSP	1703	talk17_jp.dat	451	0x1B53C	15596	9	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-PSP	1703	talk17_jp.dat	451	0x1B53C	15601	10	話者未確定（顔ID 3021）	ROSTRO	3021			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
+PSP	1703	talk17_jp.dat	451	0x1B53C	15601	10	話者未確定（顔ID 3021）	ROSTRO	3021	勇者その１の役者	Actor de Héroe n.º 1	IDENTIDAD_CORROBORADA	1703, JP 15556–15577: se identifica como intérprete de 勇者その１; nombre personal ausente
 PSP	1703	talk17_jp.dat	451	0x1B53C	15606	11	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-PSP	1703	talk17_jp.dat	451	0x1B53C	15611	12	話者未確定（顔ID 3021）	ROSTRO	3021			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
+PSP	1703	talk17_jp.dat	451	0x1B53C	15611	12	話者未確定（顔ID 3021）	ROSTRO	3021	勇者その１の役者	Actor de Héroe n.º 1	IDENTIDAD_CORROBORADA	1703, JP 15556–15577: se identifica como intérprete de 勇者その１; nombre personal ausente
 PSP	1703	talk17_jp.dat	451	0x1B53C	15617	13	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-PSP	1703	talk17_jp.dat	451	0x1B53C	15625	14	話者未確定（顔ID 3022）	ROSTRO	3022			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
+PSP	1703	talk17_jp.dat	451	0x1B53C	15625	14	話者未確定（顔ID 3022）	ROSTRO	3022	撮影スタッフ	Miembro del equipo de rodaje	FUNCION_EXPLICITA	1703 y 1705: anuncia ensayo, Axel lo llama personal de rodaje; nombre ausente
 PSP	1703	talk17_jp.dat	451	0x1B53C	15629	15	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	1704	talk17_jp.dat	453	0x1BCEC	15636	1	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	1704	talk17_jp.dat	453	0x1BCEC	15641	2	話者未確定（顔ID 3020）	ROSTRO	3020	ローザ	Rosa	CANDIDATO	1704/200310x; habla felina, posible Akuranger rosa
@@ -3139,10 +3139,10 @@ PSP	1704	talk17_jp.dat	453	0x1BCEC	15654	4	話者未確定（顔ID 3020）	ROSTR
 PSP	1704	talk17_jp.dat	453	0x1BCEC	15658	5	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	1704	talk17_jp.dat	453	0x1BCEC	15663	6	話者未確定（顔ID 3020）	ROSTRO	3020	ローザ	Rosa	CANDIDATO	1704/200310x; habla felina, posible Akuranger rosa
 PSP	1704	talk17_jp.dat	453	0x1BCEC	15668	7	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-PSP	1704	talk17_jp.dat	453	0x1BCEC	15673	8	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
-PSP	1720	talk17_jp.dat	455	0x1C127	15679	1	話者未確定（顔ID 3033）	ROSTRO	3033			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
+PSP	1704	talk17_jp.dat	453	0x1BCEC	15673	8	話者未確定	SIN_ID		表示文	Mensaje de sistema	NO_INTERLOCUTOR	Fórmula de incorporación, recompensa, transición o aviso; sin atribuir a personaje
+PSP	1720	talk17_jp.dat	455	0x1C127	15679	1	話者未確定（顔ID 3033）	ROSTRO	3033	出演者	Intérprete (rostro 3033)	CANDIDATO	1720–1725, familia de rodaje; nombre no demostrado
 PSP	1720	talk17_jp.dat	455	0x1C127	15687	2	話者未確定（顔ID 3020）	ROSTRO	3020	ローザ	Rosa	CANDIDATO	1704/200310x; habla felina, posible Akuranger rosa
-PSP	1720	talk17_jp.dat	455	0x1C127	15692	3	話者未確定（顔ID 3033）	ROSTRO	3033			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
+PSP	1720	talk17_jp.dat	455	0x1C127	15692	3	話者未確定（顔ID 3033）	ROSTRO	3033	出演者	Intérprete (rostro 3033)	CANDIDATO	1720–1725, familia de rodaje; nombre no demostrado
 PSP	1720	talk17_jp.dat	455	0x1C127	15696	4	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	1720	talk17_jp.dat	455	0x1C127	15706	5	話者未確定（顔ID 3020）	ROSTRO	3020	ローザ	Rosa	CANDIDATO	1704/200310x; habla felina, posible Akuranger rosa
 PSP	1720	talk17_jp.dat	455	0x1C127	15710	6	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
@@ -3168,39 +3168,39 @@ PSP	1725	talk17_jp.dat	462	0x1C798	15831	13	話者未確定（顔ID 3020）	ROST
 PSP	1725	talk17_jp.dat	462	0x1C798	15852	14	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	1725	talk17_jp.dat	462	0x1C798	15857	15	話者未確定（顔ID 3020）	ROSTRO	3020	ローザ	Rosa	CANDIDATO	1704/200310x; habla felina, posible Akuranger rosa
 PSP	1725	talk17_jp.dat	462	0x1C798	15874	16	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-PSP	1725	talk17_jp.dat	462	0x1C798	15879	17	話者未確定（顔ID 3033）	ROSTRO	3033			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
+PSP	1725	talk17_jp.dat	462	0x1C798	15879	17	話者未確定（顔ID 3033）	ROSTRO	3033	出演者	Intérprete (rostro 3033)	CANDIDATO	1720–1725, familia de rodaje; nombre no demostrado
 PSP	1725	talk17_jp.dat	462	0x1C798	15883	18	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	1725	talk17_jp.dat	462	0x1C798	15891	19	話者未確定（顔ID 3020）	ROSTRO	3020	ローザ	Rosa	CANDIDATO	1704/200310x; habla felina, posible Akuranger rosa
-PSP	1726	talk17_jp.dat	464	0x1D57D	15897	1	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
-PSP	1705	talk17_jp.dat	465	0x1D5F7	15904	1	話者未確定（顔ID 2040）	ROSTRO	2040			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
-PSP	1705	talk17_jp.dat	465	0x1D5F7	15909	2	話者未確定（顔ID 2051）	ROSTRO	2051			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
+PSP	1726	talk17_jp.dat	464	0x1D57D	15897	1	話者未確定	SIN_ID		表示文	Mensaje de sistema	NO_INTERLOCUTOR	Fórmula de incorporación, recompensa, transición o aviso; sin atribuir a personaje
+PSP	1705	talk17_jp.dat	465	0x1D5F7	15904	1	話者未確定（顔ID 2040）	ROSTRO	2040	出待ちのファン	Fan que espera a los actores	FUNCION_EXPLICITA	1705, JP 15904–15920: fans esperan a Red y Black, no tienen nombre individual
+PSP	1705	talk17_jp.dat	465	0x1D5F7	15909	2	話者未確定（顔ID 2051）	ROSTRO	2051	出待ちのファン	Fan que espera a los actores	FUNCION_EXPLICITA	1705, JP 15904–15920: fans esperan a Red y Black, no tienen nombre individual
 PSP	1705	talk17_jp.dat	465	0x1D5F7	15914	3	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	1705	talk17_jp.dat	465	0x1D5F7	15918	4	話者未確定（顔ID 3020）	ROSTRO	3020	ローザ	Rosa	CANDIDATO	1704/200310x; habla felina, posible Akuranger rosa
 PSP	1705	talk17_jp.dat	465	0x1D5F7	15922	5	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-PSP	1705	talk17_jp.dat	465	0x1D5F7	15927	6	話者未確定（顔ID 3022）	ROSTRO	3022			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
+PSP	1705	talk17_jp.dat	465	0x1D5F7	15927	6	話者未確定（顔ID 3022）	ROSTRO	3022	撮影スタッフ	Miembro del equipo de rodaje	FUNCION_EXPLICITA	1703 y 1705: anuncia ensayo, Axel lo llama personal de rodaje; nombre ausente
 PSP	1705	talk17_jp.dat	465	0x1D5F7	15932	7	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-PSP	1705	talk17_jp.dat	465	0x1D5F7	15936	8	話者未確定（顔ID 3022）	ROSTRO	3022			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
+PSP	1705	talk17_jp.dat	465	0x1D5F7	15936	8	話者未確定（顔ID 3022）	ROSTRO	3022	撮影スタッフ	Miembro del equipo de rodaje	FUNCION_EXPLICITA	1703 y 1705: anuncia ensayo, Axel lo llama personal de rodaje; nombre ausente
 PSP	1705	talk17_jp.dat	465	0x1D5F7	15943	9	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-PSP	1705	talk17_jp.dat	465	0x1D5F7	15948	10	話者未確定（顔ID 3022）	ROSTRO	3022			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
+PSP	1705	talk17_jp.dat	465	0x1D5F7	15948	10	話者未確定（顔ID 3022）	ROSTRO	3022	撮影スタッフ	Miembro del equipo de rodaje	FUNCION_EXPLICITA	1703 y 1705: anuncia ensayo, Axel lo llama personal de rodaje; nombre ausente
 PSP	1706	talk17_jp.dat	467	0x1D9FF	15955	1	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-PSP	1706	talk17_jp.dat	467	0x1D9FF	15960	2	話者未確定（顔ID 3022）	ROSTRO	3022			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
+PSP	1706	talk17_jp.dat	467	0x1D9FF	15960	2	話者未確定（顔ID 3022）	ROSTRO	3022	撮影スタッフ	Miembro del equipo de rodaje	FUNCION_EXPLICITA	1703 y 1705: anuncia ensayo, Axel lo llama personal de rodaje; nombre ausente
 PSP	1706	talk17_jp.dat	467	0x1D9FF	15965	3	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	1706	talk17_jp.dat	467	0x1D9FF	15973	4	話者未確定（顔ID 3020）	ROSTRO	3020	ローザ	Rosa	CANDIDATO	1704/200310x; habla felina, posible Akuranger rosa
 PSP	1707	talk17_jp.dat	469	0x1DC41	15980	1	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	1707	talk17_jp.dat	469	0x1DC41	15986	2	話者未確定（顔ID 3020）	ROSTRO	3020	ローザ	Rosa	CANDIDATO	1704/200310x; habla felina, posible Akuranger rosa
-PSP	1707	talk17_jp.dat	469	0x1DC41	15990	3	話者未確定（顔ID 3021）	ROSTRO	3021			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
+PSP	1707	talk17_jp.dat	469	0x1DC41	15990	3	話者未確定（顔ID 3021）	ROSTRO	3021	勇者その１の役者	Actor de Héroe n.º 1	IDENTIDAD_CORROBORADA	1703, JP 15556–15577: se identifica como intérprete de 勇者その１; nombre personal ausente
 PSP	1707	talk17_jp.dat	469	0x1DC41	15994	4	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	1707	talk17_jp.dat	469	0x1DC41	16002	5	話者未確定（顔ID 3020）	ROSTRO	3020	ローザ	Rosa	CANDIDATO	1704/200310x; habla felina, posible Akuranger rosa
 PSP	1707	talk17_jp.dat	469	0x1DC41	16006	6	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-PSP	1708	talk17_jp.dat	471	0x1DFEA	16017	1	話者未確定（顔ID 3022）	ROSTRO	3022			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
+PSP	1708	talk17_jp.dat	471	0x1DFEA	16017	1	話者未確定（顔ID 3022）	ROSTRO	3022	撮影スタッフ	Miembro del equipo de rodaje	FUNCION_EXPLICITA	1703 y 1705: anuncia ensayo, Axel lo llama personal de rodaje; nombre ausente
 PSP	1708	talk17_jp.dat	471	0x1DFEA	16022	2	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-PSP	1708	talk17_jp.dat	471	0x1DFEA	16030	3	話者未確定（顔ID 3022）	ROSTRO	3022			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
+PSP	1708	talk17_jp.dat	471	0x1DFEA	16030	3	話者未確定（顔ID 3022）	ROSTRO	3022	撮影スタッフ	Miembro del equipo de rodaje	FUNCION_EXPLICITA	1703 y 1705: anuncia ensayo, Axel lo llama personal de rodaje; nombre ausente
 PSP	1708	talk17_jp.dat	471	0x1DFEA	16034	4	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-PSP	1708	talk17_jp.dat	471	0x1DFEA	16039	5	話者未確定（顔ID 3022）	ROSTRO	3022			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
+PSP	1708	talk17_jp.dat	471	0x1DFEA	16039	5	話者未確定（顔ID 3022）	ROSTRO	3022	撮影スタッフ	Miembro del equipo de rodaje	FUNCION_EXPLICITA	1703 y 1705: anuncia ensayo, Axel lo llama personal de rodaje; nombre ausente
 PSP	1708	talk17_jp.dat	471	0x1DFEA	16043	6	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	1708	talk17_jp.dat	471	0x1DFEA	16051	7	話者未確定（顔ID 3020）	ROSTRO	3020	ローザ	Rosa	CANDIDATO	1704/200310x; habla felina, posible Akuranger rosa
 PSP	1709	talk17_jp.dat	473	0x1E340	16057	1	ウサギさん			ウサギさん	ウサギさん	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-PSP	1709	talk17_jp.dat	473	0x1E340	16068	2	話者未確定（顔ID 3021）	ROSTRO	3021			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
+PSP	1709	talk17_jp.dat	473	0x1E340	16068	2	話者未確定（顔ID 3021）	ROSTRO	3021	勇者その１の役者	Actor de Héroe n.º 1	IDENTIDAD_CORROBORADA	1703, JP 15556–15577: se identifica como intérprete de 勇者その１; nombre personal ausente
 PSP	1709	talk17_jp.dat	473	0x1E340	16075	3	ウサギさん			ウサギさん	ウサギさん	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	1709	talk17_jp.dat	473	0x1E340	16079	4	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	1709	talk17_jp.dat	473	0x1E340	16091	5	アクターレの弟			アクターレの弟	アクターレの弟	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
@@ -3229,43 +3229,43 @@ PSP	1802	talk18_jp.dat	449	0x1A7E5	16207	2	話者未確定（顔ID 3020）	ROSTR
 PSP	1802	talk18_jp.dat	449	0x1A7E5	16211	3	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	1802	talk18_jp.dat	449	0x1A7E5	16215	4	プリニー			プリニー	プリニー	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	1802	talk18_jp.dat	449	0x1A7E5	16219	5	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-PSP	1802	talk18_jp.dat	449	0x1A7E5	16223	6	話者未確定（顔ID 2092）	ROSTRO	2092			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
+PSP	1802	talk18_jp.dat	449	0x1A7E5	16223	6	話者未確定（顔ID 2092）	ROSTRO	2092	グロサワ監督	Director Gurosawa	IDENTIDAD_CORROBORADA	1802, líneas JP 16223–16239: el Prinny lo llama グロサワ監督; responde como director
 PSP	1802	talk18_jp.dat	449	0x1A7E5	16228	7	プリニー			プリニー	プリニー	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-PSP	1802	talk18_jp.dat	449	0x1A7E5	16233	8	話者未確定（顔ID 2092）	ROSTRO	2092			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
+PSP	1802	talk18_jp.dat	449	0x1A7E5	16233	8	話者未確定（顔ID 2092）	ROSTRO	2092	グロサワ監督	Director Gurosawa	IDENTIDAD_CORROBORADA	1802, líneas JP 16223–16239: el Prinny lo llama グロサワ監督; responde como director
 PSP	1802	talk18_jp.dat	449	0x1A7E5	16237	9	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-PSP	1802	talk18_jp.dat	449	0x1A7E5	16244	10	話者未確定（顔ID 2092）	ROSTRO	2092			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
+PSP	1802	talk18_jp.dat	449	0x1A7E5	16244	10	話者未確定（顔ID 2092）	ROSTRO	2092	グロサワ監督	Director Gurosawa	IDENTIDAD_CORROBORADA	1802, líneas JP 16223–16239: el Prinny lo llama グロサワ監督; responde como director
 PSP	1802	talk18_jp.dat	449	0x1A7E5	16249	11	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	1802	talk18_jp.dat	449	0x1A7E5	16253	12	プリニー			プリニー	プリニー	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	1802	talk18_jp.dat	449	0x1A7E5	16258	13	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	1802	talk18_jp.dat	449	0x1A7E5	16262	14	プリニー			プリニー	プリニー	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	1803	talk18_jp.dat	451	0x1AD2D	16269	1	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-PSP	1803	talk18_jp.dat	451	0x1AD2D	16274	2	話者未確定（顔ID 2092）	ROSTRO	2092			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
+PSP	1803	talk18_jp.dat	451	0x1AD2D	16274	2	話者未確定（顔ID 2092）	ROSTRO	2092	グロサワ監督	Director Gurosawa	IDENTIDAD_CORROBORADA	1802, líneas JP 16223–16239: el Prinny lo llama グロサワ監督; responde como director
 PSP	1803	talk18_jp.dat	451	0x1AD2D	16278	3	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	1803	talk18_jp.dat	451	0x1AD2D	16283	4	話者未確定（顔ID 3020）	ROSTRO	3020	ローザ	Rosa	CANDIDATO	1704/200310x; habla felina, posible Akuranger rosa
 PSP	1803	talk18_jp.dat	451	0x1AD2D	16287	5	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	1803	talk18_jp.dat	451	0x1AD2D	16294	6	話者未確定（顔ID 3020）	ROSTRO	3020	ローザ	Rosa	CANDIDATO	1704/200310x; habla felina, posible Akuranger rosa
 PSP	1803	talk18_jp.dat	451	0x1AD2D	16299	7	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	1803	talk18_jp.dat	451	0x1AD2D	16305	8	プリニー			プリニー	プリニー	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-PSP	1803	talk18_jp.dat	451	0x1AD2D	16309	9	話者未確定（顔ID 2092）	ROSTRO	2092			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
+PSP	1803	talk18_jp.dat	451	0x1AD2D	16309	9	話者未確定（顔ID 2092）	ROSTRO	2092	グロサワ監督	Director Gurosawa	IDENTIDAD_CORROBORADA	1802, líneas JP 16223–16239: el Prinny lo llama グロサワ監督; responde como director
 PSP	1804	talk18_jp.dat	453	0x1B151	16316	1	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	1804	talk18_jp.dat	453	0x1B151	16321	2	話者未確定（顔ID 3020）	ROSTRO	3020	ローザ	Rosa	CANDIDATO	1704/200310x; habla felina, posible Akuranger rosa
 PSP	1804	talk18_jp.dat	453	0x1B151	16327	3	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	1804	talk18_jp.dat	453	0x1B151	16336	4	話者未確定（顔ID 3020）	ROSTRO	3020	ローザ	Rosa	CANDIDATO	1704/200310x; habla felina, posible Akuranger rosa
-PSP	1805	talk18_jp.dat	455	0x1B419	16342	1	話者未確定（顔ID 2092）	ROSTRO	2092			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
+PSP	1805	talk18_jp.dat	455	0x1B419	16342	1	話者未確定（顔ID 2092）	ROSTRO	2092	グロサワ監督	Director Gurosawa	IDENTIDAD_CORROBORADA	1802, líneas JP 16223–16239: el Prinny lo llama グロサワ監督; responde como director
 PSP	1805	talk18_jp.dat	455	0x1B419	16347	2	話者未確定（顔ID 3020）	ROSTRO	3020	ローザ	Rosa	CANDIDATO	1704/200310x; habla felina, posible Akuranger rosa
 PSP	1805	talk18_jp.dat	455	0x1B419	16351	3	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-PSP	1805	talk18_jp.dat	455	0x1B419	16356	4	話者未確定（顔ID 2092）	ROSTRO	2092			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
+PSP	1805	talk18_jp.dat	455	0x1B419	16356	4	話者未確定（顔ID 2092）	ROSTRO	2092	グロサワ監督	Director Gurosawa	IDENTIDAD_CORROBORADA	1802, líneas JP 16223–16239: el Prinny lo llama グロサワ監督; responde como director
 PSP	1805	talk18_jp.dat	455	0x1B419	16361	5	話者未確定（顔ID 3023）	ROSTRO	3023	大女優	Gran actriz	CANDIDATO	1805; etiqueta de incorporación próxima
-PSP	1805	talk18_jp.dat	455	0x1B419	16366	6	話者未確定（顔ID 2092）	ROSTRO	2092			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
+PSP	1805	talk18_jp.dat	455	0x1B419	16366	6	話者未確定（顔ID 2092）	ROSTRO	2092	グロサワ監督	Director Gurosawa	IDENTIDAD_CORROBORADA	1802, líneas JP 16223–16239: el Prinny lo llama グロサワ監督; responde como director
 PSP	1805	talk18_jp.dat	455	0x1B419	16371	7	話者未確定（顔ID 3023）	ROSTRO	3023	大女優	Gran actriz	CANDIDATO	1805; etiqueta de incorporación próxima
-PSP	1805	talk18_jp.dat	455	0x1B419	16376	8	話者未確定（顔ID 2092）	ROSTRO	2092			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
+PSP	1805	talk18_jp.dat	455	0x1B419	16376	8	話者未確定（顔ID 2092）	ROSTRO	2092	グロサワ監督	Director Gurosawa	IDENTIDAD_CORROBORADA	1802, líneas JP 16223–16239: el Prinny lo llama グロサワ監督; responde como director
 PSP	1805	talk18_jp.dat	455	0x1B419	16381	9	話者未確定（顔ID 3023）	ROSTRO	3023	大女優	Gran actriz	CANDIDATO	1805; etiqueta de incorporación próxima
 PSP	1805	talk18_jp.dat	455	0x1B419	16389	10	話者未確定（顔ID 3020）	ROSTRO	3020	ローザ	Rosa	CANDIDATO	1704/200310x; habla felina, posible Akuranger rosa
 PSP	1805	talk18_jp.dat	455	0x1B419	16394	11	話者未確定（顔ID 3023）	ROSTRO	3023	大女優	Gran actriz	CANDIDATO	1805; etiqueta de incorporación próxima
 PSP	1805	talk18_jp.dat	455	0x1B419	16399	12	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	1805	talk18_jp.dat	455	0x1B419	16404	13	話者未確定（顔ID 3023）	ROSTRO	3023	大女優	Gran actriz	CANDIDATO	1805; etiqueta de incorporación próxima
-PSP	1805	talk18_jp.dat	455	0x1B419	16409	14	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
-PSP	1805	talk18_jp.dat	455	0x1B419	16413	15	話者未確定（顔ID 2092）	ROSTRO	2092			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
+PSP	1805	talk18_jp.dat	455	0x1B419	16409	14	話者未確定	SIN_ID		表示文	Mensaje de sistema	NO_INTERLOCUTOR	Fórmula de incorporación, recompensa, transición o aviso; sin atribuir a personaje
+PSP	1805	talk18_jp.dat	455	0x1B419	16413	15	話者未確定（顔ID 2092）	ROSTRO	2092	グロサワ監督	Director Gurosawa	IDENTIDAD_CORROBORADA	1802, líneas JP 16223–16239: el Prinny lo llama グロサワ監督; responde como director
 PSP	1805	talk18_jp.dat	455	0x1B419	16417	16	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	1805	talk18_jp.dat	455	0x1B419	16423	17	話者未確定（顔ID 3020）	ROSTRO	3020	ローザ	Rosa	CANDIDATO	1704/200310x; habla felina, posible Akuranger rosa
 PSP	1805	talk18_jp.dat	455	0x1B419	16427	18	話者未確定（顔ID 3023）	ROSTRO	3023	大女優	Gran actriz	CANDIDATO	1805; etiqueta de incorporación próxima
@@ -3274,24 +3274,24 @@ PSP	1806	talk18_jp.dat	457	0x1BBC9	16437	2	話者未確定（顔ID 3023）	ROSTR
 PSP	1806	talk18_jp.dat	457	0x1BBC9	16441	3	話者未確定（顔ID 3020）	ROSTRO	3020	ローザ	Rosa	CANDIDATO	1704/200310x; habla felina, posible Akuranger rosa
 PSP	1806	talk18_jp.dat	457	0x1BBC9	16446	4	話者未確定（顔ID 3023）	ROSTRO	3023	大女優	Gran actriz	CANDIDATO	1805; etiqueta de incorporación próxima
 PSP	1806	talk18_jp.dat	457	0x1BBC9	16450	5	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-PSP	1806	talk18_jp.dat	457	0x1BBC9	16454	6	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
+PSP	1806	talk18_jp.dat	457	0x1BBC9	16454	6	話者未確定	SIN_ID		アサギ	Asagi	IDENTIDAD_CORROBORADA	JP 16454–16466: aparición y autodenominación inmediata
 PSP	1806	talk18_jp.dat	457	0x1BBC9	16459	7	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	1806	talk18_jp.dat	457	0x1BBC9	16464	8	話者未確定（顔ID 840）	ROSTRO	840	アサギ	Asagi	IDENTIDAD_CORROBORADA	1806: autodenominación
 PSP	1806	talk18_jp.dat	457	0x1BBC9	16469	9	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	1806	talk18_jp.dat	457	0x1BBC9	16474	10	話者未確定（顔ID 840）	ROSTRO	840	アサギ	Asagi	IDENTIDAD_CORROBORADA	1806: autodenominación
 PSP	1806	talk18_jp.dat	457	0x1BBC9	16479	11	話者未確定（顔ID 3023）	ROSTRO	3023	大女優	Gran actriz	CANDIDATO	1805; etiqueta de incorporación próxima
 PSP	1806	talk18_jp.dat	457	0x1BBC9	16483	12	話者未確定（顔ID 3020）	ROSTRO	3020	ローザ	Rosa	CANDIDATO	1704/200310x; habla felina, posible Akuranger rosa
-PSP	1806	talk18_jp.dat	457	0x1BBC9	16487	13	話者未確定（顔ID 2092）	ROSTRO	2092			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
+PSP	1806	talk18_jp.dat	457	0x1BBC9	16487	13	話者未確定（顔ID 2092）	ROSTRO	2092	グロサワ監督	Director Gurosawa	IDENTIDAD_CORROBORADA	1802, líneas JP 16223–16239: el Prinny lo llama グロサワ監督; responde como director
 PSP	1806	talk18_jp.dat	457	0x1BBC9	16492	14	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	1806	talk18_jp.dat	457	0x1BBC9	16496	15	話者未確定（顔ID 840）	ROSTRO	840	アサギ	Asagi	IDENTIDAD_CORROBORADA	1806: autodenominación
 PSP	1806	talk18_jp.dat	457	0x1BBC9	16501	16	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	1806	talk18_jp.dat	457	0x1BBC9	16506	17	話者未確定（顔ID 3023）	ROSTRO	3023	大女優	Gran actriz	CANDIDATO	1805; etiqueta de incorporación próxima
 PSP	1806	talk18_jp.dat	457	0x1BBC9	16511	18	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-PSP	1807	talk18_jp.dat	459	0x1C248	16518	1	話者未確定（顔ID 2092）	ROSTRO	2092			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
+PSP	1807	talk18_jp.dat	459	0x1C248	16518	1	話者未確定（顔ID 2092）	ROSTRO	2092	グロサワ監督	Director Gurosawa	IDENTIDAD_CORROBORADA	1802, líneas JP 16223–16239: el Prinny lo llama グロサワ監督; responde como director
 PSP	1807	talk18_jp.dat	459	0x1C248	16522	2	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-PSP	1807	talk18_jp.dat	459	0x1C248	16527	3	話者未確定（顔ID 2092）	ROSTRO	2092			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
+PSP	1807	talk18_jp.dat	459	0x1C248	16527	3	話者未確定（顔ID 2092）	ROSTRO	2092	グロサワ監督	Director Gurosawa	IDENTIDAD_CORROBORADA	1802, líneas JP 16223–16239: el Prinny lo llama グロサワ監督; responde como director
 PSP	1807	talk18_jp.dat	459	0x1C248	16531	4	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-PSP	1807	talk18_jp.dat	459	0x1C248	16536	5	話者未確定（顔ID 2092）	ROSTRO	2092			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
+PSP	1807	talk18_jp.dat	459	0x1C248	16536	5	話者未確定（顔ID 2092）	ROSTRO	2092	グロサワ監督	Director Gurosawa	IDENTIDAD_CORROBORADA	1802, líneas JP 16223–16239: el Prinny lo llama グロサワ監督; responde como director
 PSP	1807	talk18_jp.dat	459	0x1C248	16540	6	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	1807	talk18_jp.dat	459	0x1C248	16547	7	話者未確定（顔ID 3023）	ROSTRO	3023	大女優	Gran actriz	CANDIDATO	1805; etiqueta de incorporación próxima
 PSP	1807	talk18_jp.dat	459	0x1C248	16551	8	話者未確定（顔ID 3020）	ROSTRO	3020	ローザ	Rosa	CANDIDATO	1704/200310x; habla felina, posible Akuranger rosa
@@ -3347,7 +3347,7 @@ PSP	1905	talk19_jp.dat	455	0x1B7C6	16842	3	アクターレ			アクターレ	ア
 PSP	1905	talk19_jp.dat	455	0x1B7C6	16847	4	話者未確定（顔ID 3024）	ROSTRO	3024	主役Ｂ	Protagonista B	CANDIDATO	1902; etiqueta incorporación 1905
 PSP	1905	talk19_jp.dat	455	0x1B7C6	16852	5	話者未確定（顔ID 3020）	ROSTRO	3020	ローザ	Rosa	CANDIDATO	1704/200310x; habla felina, posible Akuranger rosa
 PSP	1905	talk19_jp.dat	455	0x1B7C6	16856	6	話者未確定（顔ID 3024）	ROSTRO	3024	主役Ｂ	Protagonista B	CANDIDATO	1902; etiqueta incorporación 1905
-PSP	1905	talk19_jp.dat	455	0x1B7C6	16862	7	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
+PSP	1905	talk19_jp.dat	455	0x1B7C6	16862	7	話者未確定	SIN_ID		表示文	Mensaje de sistema	NO_INTERLOCUTOR	Fórmula de incorporación, recompensa, transición o aviso; sin atribuir a personaje
 PSP	1905	talk19_jp.dat	455	0x1B7C6	16866	8	話者未確定（顔ID 3036）	ROSTRO	3036	ディナーショー司会	Presentador de la cena espectáculo	FUNCION_EXPLICITA	1902: bienvenida; función o categoría, no nombre individual
 PSP	1905	talk19_jp.dat	455	0x1B7C6	16871	9	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	1905	talk19_jp.dat	455	0x1B7C6	16879	10	話者未確定（顔ID 3036）	ROSTRO	3036	ディナーショー司会	Presentador de la cena espectáculo	FUNCION_EXPLICITA	1902: bienvenida; función o categoría, no nombre individual
@@ -3423,12 +3423,12 @@ PSP	2003	talk20_jp.dat	451	0x1B1E9	17270	12	話者未確定（顔ID 3024）	ROST
 PSP	2004	talk20_jp.dat	453	0x1B696	17277	1	話者未確定（顔ID 3026）	ROSTRO	3026	ダダコ	Dadako	CANDIDATO	2003; dos niños mencionados por docente; asignación individual pendiente
 PSP	2004	talk20_jp.dat	453	0x1B696	17282	2	話者未確定（顔ID 3025）	ROSTRO	3025	ワルサスキー	Warusasukī	CANDIDATO	2003; dos niños mencionados por docente; asignación individual pendiente
 PSP	2004	talk20_jp.dat	453	0x1B696	17287	3	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-PSP	2004	talk20_jp.dat	453	0x1B696	17296	4	話者未確定（顔ID 1091）	ROSTRO	1091			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
+PSP	2004	talk20_jp.dat	453	0x1B696	17296	4	話者未確定（顔ID 1091）	ROSTRO	1091	誘拐犯役の俳優	Actor que interpreta al secuestrador	FUNCION_EXPLICITA	2004, JP 17296–17323: escena de rodaje, directora y guion pactado
 PSP	2004	talk20_jp.dat	453	0x1B696	17301	5	アクターレの弟			アクターレの弟	アクターレの弟	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	2004	talk20_jp.dat	453	0x1B696	17306	6	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	2004	talk20_jp.dat	453	0x1B696	17311	7	ディレクター			ディレクター	ディレクター	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	2004	talk20_jp.dat	453	0x1B696	17316	8	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-PSP	2004	talk20_jp.dat	453	0x1B696	17320	9	話者未確定（顔ID 1091）	ROSTRO	1091			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
+PSP	2004	talk20_jp.dat	453	0x1B696	17320	9	話者未確定（顔ID 1091）	ROSTRO	1091	誘拐犯役の俳優	Actor que interpreta al secuestrador	FUNCION_EXPLICITA	2004, JP 17296–17323: escena de rodaje, directora y guion pactado
 PSP	2004	talk20_jp.dat	453	0x1B696	17325	10	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	2004	talk20_jp.dat	453	0x1B696	17330	11	アクターレの弟			アクターレの弟	アクターレの弟	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 PSP	2004	talk20_jp.dat	453	0x1B696	17335	12	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
@@ -3558,12 +3558,12 @@ EXTRA	2606021	talk00.dat	825	0x12AC2	18007	1	話者未確定	SIN_ID		ニジレ�
 EXTRA	2607001	talk00.dat	826	0x12B0C	18012	1	話者未確定	SIN_ID		ニジレンジャー（紫）	Nijiranger púrpura	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
 EXTRA	2607011	talk00.dat	827	0x12BA3	18019	1	話者未確定	SIN_ID		ニジレンジャー（紫）	Nijiranger púrpura	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
 EXTRA	2607021	talk00.dat	828	0x12C2F	18026	1	話者未確定	SIN_ID		ニジレンジャー（紫）	Nijiranger púrpura	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
-EXTRA	2612001	talk00.dat	838	0x13288	18032	1	話者未確定	SIN_ID		地球勇者の救援要請者	Solicitante de rescate de Kurtis	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
-EXTRA	2612011	talk00.dat	839	0x1331F	18040	1	話者未確定	SIN_ID		地球勇者の救援要請者	Solicitante de rescate de Kurtis	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
-EXTRA	2612021	talk00.dat	840	0x13379	18046	1	話者未確定	SIN_ID		地球勇者の救援要請者	Solicitante de rescate de Kurtis	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
-EXTRA	2613001	talk00.dat	841	0x133E7	18052	1	話者未確定	SIN_ID		地球勇者の救援要請者	Solicitante de rescate de Kurtis	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
-EXTRA	2613011	talk00.dat	842	0x134C8	18062	1	話者未確定	SIN_ID		地球勇者の救援要請者	Solicitante de rescate de Kurtis	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
-EXTRA	2613021	talk00.dat	843	0x1353A	18069	1	話者未確定	SIN_ID		地球勇者の救援要請者	Solicitante de rescate de Kurtis	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
+EXTRA	2612001	talk00.dat	838	0x13288	18032	1	話者未確定	SIN_ID		地球防衛軍のニジレンジャー	Representante EDF, Nijiranger gris (EN)	FUNCION_EXPLICITA	CMKD1/2, transcripción inglesa: miembro gris solicita rescate; nombre JP no demostrado
+EXTRA	2612011	talk00.dat	839	0x1331F	18040	1	話者未確定	SIN_ID		地球防衛軍のニジレンジャー	Representante EDF, Nijiranger gris (EN)	FUNCION_EXPLICITA	CMKD1/2, transcripción inglesa: miembro gris solicita rescate; nombre JP no demostrado
+EXTRA	2612021	talk00.dat	840	0x13379	18046	1	話者未確定	SIN_ID		地球防衛軍のニジレンジャー	Representante EDF, Nijiranger gris (EN)	FUNCION_EXPLICITA	CMKD1/2, transcripción inglesa: miembro gris solicita rescate; nombre JP no demostrado
+EXTRA	2613001	talk00.dat	841	0x133E7	18052	1	話者未確定	SIN_ID		地球防衛軍のニジレンジャー	Representante EDF, Nijiranger gris (EN)	FUNCION_EXPLICITA	CMKD1/2, transcripción inglesa: miembro gris solicita rescate; nombre JP no demostrado
+EXTRA	2613011	talk00.dat	842	0x134C8	18062	1	話者未確定	SIN_ID		地球防衛軍のニジレンジャー	Representante EDF, Nijiranger gris (EN)	FUNCION_EXPLICITA	CMKD1/2, transcripción inglesa: miembro gris solicita rescate; nombre JP no demostrado
+EXTRA	2613021	talk00.dat	843	0x1353A	18069	1	話者未確定	SIN_ID		地球防衛軍のニジレンジャー	Representante EDF, Nijiranger gris (EN)	FUNCION_EXPLICITA	CMKD1/2, transcripción inglesa: miembro gris solicita rescate; nombre JP no demostrado
 EXTRA	2614001	talk00.dat	844	0x135A4	18075	1	話者未確定	SIN_ID		ゴースト党	Representante del partido fantasma	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
 EXTRA	2614011	talk00.dat	845	0x13643	18083	1	話者未確定	SIN_ID		ゴースト党	Representante del partido fantasma	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
 EXTRA	2614021	talk00.dat	846	0x136A9	18089	1	話者未確定	SIN_ID		ゴースト党	Representante del partido fantasma	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
@@ -3691,20 +3691,20 @@ EXTRA	2682021	talk00.dat	967	0x1835F	19057	1	話者未確定	SIN_ID		賀茂泉�
 EXTRA	2685001	talk00.dat	968	0x183F6	19066	1	話者未確定	SIN_ID		アサギ	Asagi	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
 EXTRA	2685011	talk00.dat	969	0x1847F	19073	1	話者未確定	SIN_ID		アサギ	Asagi	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
 EXTRA	2685021	talk00.dat	970	0x1853E	19082	1	話者未確定	SIN_ID		アサギ	Asagi	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
-EXTRA	2692001	talk00.dat	971	0x1859E	19088	1	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
-EXTRA	2692011	talk00.dat	972	0x1866B	19098	1	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
-EXTRA	2692021	talk00.dat	973	0x186E5	19105	1	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
-EXTRA	2694001	talk00.dat	974	0x1875D	19112	1	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
-EXTRA	2694011	talk00.dat	975	0x187FC	19120	1	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
-EXTRA	2694021	talk00.dat	976	0x18899	19129	1	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
+EXTRA	2692001	talk00.dat	971	0x1859E	19088	1	話者未確定	SIN_ID		アサギ	Asagi	IDENTIDAD_CORROBORADA	2692011: プリティーキューティーアサギちゃん; familia de reencarnación 2692/2694
+EXTRA	2692011	talk00.dat	972	0x1866B	19098	1	話者未確定	SIN_ID		アサギ	Asagi	IDENTIDAD_CORROBORADA	2692011: プリティーキューティーアサギちゃん; familia de reencarnación 2692/2694
+EXTRA	2692021	talk00.dat	973	0x186E5	19105	1	話者未確定	SIN_ID		アサギ	Asagi	IDENTIDAD_CORROBORADA	2692011: プリティーキューティーアサギちゃん; familia de reencarnación 2692/2694
+EXTRA	2694001	talk00.dat	974	0x1875D	19112	1	話者未確定	SIN_ID		アサギ	Asagi	IDENTIDAD_CORROBORADA	2692011: プリティーキューティーアサギちゃん; familia de reencarnación 2692/2694
+EXTRA	2694011	talk00.dat	975	0x187FC	19120	1	話者未確定	SIN_ID		アサギ	Asagi	IDENTIDAD_CORROBORADA	2692011: プリティーキューティーアサギちゃん; familia de reencarnación 2692/2694
+EXTRA	2694021	talk00.dat	976	0x18899	19129	1	話者未確定	SIN_ID		アサギ	Asagi	IDENTIDAD_CORROBORADA	2692011: プリティーキューティーアサギちゃん; familia de reencarnación 2692/2694
 EXTRA	2686001	talk00.dat	977	0x1891B	19136	1	話者未確定	SIN_ID		ゼタ	Zetta	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
 EXTRA	2686011	talk00.dat	978	0x189DE	19145	1	話者未確定	SIN_ID		表示文	Mensaje de sistema	NO_INTERLOCUTOR	Fórmula explícita de notificación
 EXTRA	2686021	talk00.dat	979	0x18A30	19151	1	話者未確定	SIN_ID		ゼタ	Zetta	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
 EXTRA	2687001	talk00.dat	980	0x18AA0	19158	1	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
-EXTRA	2687011	talk00.dat	981	0x18B69	19167	1	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
+EXTRA	2687011	talk00.dat	981	0x18B69	19167	1	話者未確定	SIN_ID		表示文	Mensaje de sistema	NO_INTERLOCUTOR	Fórmula de incorporación, recompensa, transición o aviso; sin atribuir a personaje
 EXTRA	2687021	talk00.dat	982	0x18C6F	19178	1	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
 EXTRA	2688001	talk00.dat	983	0x18CC5	19184	1	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
-EXTRA	2688011	talk00.dat	984	0x18D27	19190	1	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
+EXTRA	2688011	talk00.dat	984	0x18D27	19190	1	話者未確定	SIN_ID		表示文	Mensaje de sistema	NO_INTERLOCUTOR	Fórmula de incorporación, recompensa, transición o aviso; sin atribuir a personaje
 EXTRA	2688021	talk00.dat	985	0x18DBC	19198	1	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
 EXTRA	2689001	talk00.dat	986	0x18DEA	19203	1	話者未確定	SIN_ID		中ボス	Vyers	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
 EXTRA	2689011	talk00.dat	987	0x18E4C	19209	1	話者未確定	SIN_ID		中ボス	Vyers	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
@@ -3713,7 +3713,7 @@ EXTRA	2693001	talk00.dat	989	0x1900B	19230	1	話者未確定	SIN_ID		ゴード�
 EXTRA	2693011	talk00.dat	990	0x190B6	19238	1	話者未確定	SIN_ID		ゴードン	Gordon	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
 EXTRA	2693021	talk00.dat	991	0x191D0	19249	1	話者未確定	SIN_ID		ゴードン	Gordon	CANDIDATO	Familia de propuesta 26xx; nombre o función en propuesta, misma familia para respuestas; validar voz
 EXTRA	2691001	talk00.dat	992	0x19222	19255	1	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
-EXTRA	2691011	talk00.dat	993	0x192B1	19263	1	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
+EXTRA	2691011	talk00.dat	993	0x192B1	19263	1	話者未確定	SIN_ID		表示文	Mensaje de sistema	NO_INTERLOCUTOR	Fórmula de incorporación, recompensa, transición o aviso; sin atribuir a personaje
 EXTRA	2691021	talk00.dat	994	0x193A1	19273	1	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
 EXTRA	2681001	talk00.dat	995	0x19434	19282	1	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
 EXTRA	2681011	talk00.dat	996	0x194E6	19291	1	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
@@ -3800,25 +3800,25 @@ EXTRA	2944001	talk00.dat	1148	0x24825	20829	1	話者未確定	SIN_ID		裁判長	
 EXTRA	2945001	talk00.dat	1149	0x24AB9	20850	1	話者未確定	SIN_ID		裁判長	Juez del Tribunal Demoníaco	FUNCION_EXPLICITA	Fórmula de juicio; identidad individual pendiente
 EXTRA	2946001	talk00.dat	1150	0x24DA0	20873	1	話者未確定	SIN_ID		裁判長	Juez del Tribunal Demoníaco	FUNCION_EXPLICITA	Fórmula de juicio; identidad individual pendiente
 EXTRA	2947001	talk00.dat	1151	0x250A1	20896	1	話者未確定	SIN_ID		裁判長	Juez del Tribunal Demoníaco	FUNCION_EXPLICITA	Fórmula de juicio; identidad individual pendiente
-EXTRA	2701001	talk00.dat	1171	0x2543F	20919	1	話者未確定	SIN_ID		表示文	Texto de inspección/narración	NO_INTERLOCUTOR	Enunciado descriptivo de objeto/evento
-EXTRA	2702001	talk00.dat	1172	0x255B1	20933	1	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
-EXTRA	2702002	talk00.dat	1173	0x2574D	20948	1	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
-EXTRA	2702003	talk00.dat	1174	0x25916	20965	1	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
-EXTRA	2702004	talk00.dat	1175	0x25A9A	20979	1	話者未確定	SIN_ID		表示文	Texto de inspección/narración	NO_INTERLOCUTOR	Enunciado descriptivo de objeto/evento
-EXTRA	2703001	talk00.dat	1176	0x25BFA	20993	1	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
-EXTRA	2711001	talk00.dat	1177	0x25DD4	21010	1	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
-EXTRA	2721001	talk00.dat	1178	0x25EED	21022	1	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
-EXTRA	2722001	talk00.dat	1179	0x2602E	21034	1	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
-EXTRA	2731001	talk00.dat	1180	0x261A6	21048	1	話者未確定	SIN_ID		表示文	Texto de inspección/narración	NO_INTERLOCUTOR	Enunciado descriptivo de objeto/evento
-EXTRA	2732001	talk00.dat	1181	0x2633A	21063	1	話者未確定	SIN_ID		表示文	Texto de inspección/narración	NO_INTERLOCUTOR	Enunciado descriptivo de objeto/evento
-EXTRA	2733001	talk00.dat	1182	0x264EE	21079	1	話者未確定	SIN_ID		表示文	Texto de inspección/narración	NO_INTERLOCUTOR	Enunciado descriptivo de objeto/evento
-EXTRA	2734001	talk00.dat	1183	0x266BD	21095	1	話者未確定	SIN_ID		表示文	Texto de inspección/narración	NO_INTERLOCUTOR	Enunciado descriptivo de objeto/evento
-EXTRA	2735001	talk00.dat	1184	0x268E6	21114	1	話者未確定	SIN_ID		表示文	Texto de inspección/narración	NO_INTERLOCUTOR	Enunciado descriptivo de objeto/evento
-EXTRA	2736001	talk00.dat	1185	0x26A70	21129	1	話者未確定	SIN_ID		表示文	Texto de inspección/narración	NO_INTERLOCUTOR	Enunciado descriptivo de objeto/evento
-EXTRA	2791001	talk00.dat	1186	0x26C39	21146	1	話者未確定	SIN_ID		表示文	Texto de inspección/narración	NO_INTERLOCUTOR	Enunciado descriptivo de objeto/evento
-EXTRA	2792001	talk00.dat	1187	0x26D0A	21156	1	話者未確定	SIN_ID		表示文	Texto de inspección/narración	NO_INTERLOCUTOR	Enunciado descriptivo de objeto/evento
-EXTRA	2793001	talk00.dat	1188	0x26E18	21168	1	話者未確定	SIN_ID		表示文	Texto de inspección/narración	NO_INTERLOCUTOR	Enunciado descriptivo de objeto/evento
-EXTRA	2799001	talk00.dat	1189	0x26EF3	21178	1	話者未確定	SIN_ID		表示文	Texto de inspección/narración	NO_INTERLOCUTOR	Enunciado descriptivo de objeto/evento
+EXTRA	2701001	talk00.dat	1171	0x2543F	20919	1	話者未確定	SIN_ID		電話イベント（複合）	Narración de llamada y posibles voces telefónicas	MIXTO_PENDIENTE	Familia 27: el bloque puede reunir narración, interlocutor entre comillas y aviso de sistema; requiere desglose
+EXTRA	2702001	talk00.dat	1172	0x255B1	20933	1	話者未確定	SIN_ID		電話イベント（複合）	Narración de llamada y posibles voces telefónicas	MIXTO_PENDIENTE	Familia 27: el bloque puede reunir narración, interlocutor entre comillas y aviso de sistema; requiere desglose
+EXTRA	2702002	talk00.dat	1173	0x2574D	20948	1	話者未確定	SIN_ID		電話イベント（複合）	Narración de llamada y posibles voces telefónicas	MIXTO_PENDIENTE	Familia 27: el bloque puede reunir narración, interlocutor entre comillas y aviso de sistema; requiere desglose
+EXTRA	2702003	talk00.dat	1174	0x25916	20965	1	話者未確定	SIN_ID		電話イベント（複合）	Narración de llamada y posibles voces telefónicas	MIXTO_PENDIENTE	Familia 27: el bloque puede reunir narración, interlocutor entre comillas y aviso de sistema; requiere desglose
+EXTRA	2702004	talk00.dat	1175	0x25A9A	20979	1	話者未確定	SIN_ID		電話イベント（複合）	Narración de llamada y posibles voces telefónicas	MIXTO_PENDIENTE	Familia 27: el bloque puede reunir narración, interlocutor entre comillas y aviso de sistema; requiere desglose
+EXTRA	2703001	talk00.dat	1176	0x25BFA	20993	1	話者未確定	SIN_ID		電話イベント（複合）	Narración de llamada y posibles voces telefónicas	MIXTO_PENDIENTE	Familia 27: el bloque puede reunir narración, interlocutor entre comillas y aviso de sistema; requiere desglose
+EXTRA	2711001	talk00.dat	1177	0x25DD4	21010	1	話者未確定	SIN_ID		電話イベント（複合）	Narración de llamada y posibles voces telefónicas	MIXTO_PENDIENTE	Familia 27: el bloque puede reunir narración, interlocutor entre comillas y aviso de sistema; requiere desglose
+EXTRA	2721001	talk00.dat	1178	0x25EED	21022	1	話者未確定	SIN_ID		電話イベント（複合）	Narración de llamada y posibles voces telefónicas	MIXTO_PENDIENTE	Familia 27: el bloque puede reunir narración, interlocutor entre comillas y aviso de sistema; requiere desglose
+EXTRA	2722001	talk00.dat	1179	0x2602E	21034	1	話者未確定	SIN_ID		電話イベント（複合）	Narración de llamada y posibles voces telefónicas	MIXTO_PENDIENTE	Familia 27: el bloque puede reunir narración, interlocutor entre comillas y aviso de sistema; requiere desglose
+EXTRA	2731001	talk00.dat	1180	0x261A6	21048	1	話者未確定	SIN_ID		電話イベント（複合）	Narración de llamada y posibles voces telefónicas	MIXTO_PENDIENTE	Familia 27: el bloque puede reunir narración, interlocutor entre comillas y aviso de sistema; requiere desglose
+EXTRA	2732001	talk00.dat	1181	0x2633A	21063	1	話者未確定	SIN_ID		電話イベント（複合）	Narración de llamada y posibles voces telefónicas	MIXTO_PENDIENTE	Familia 27: el bloque puede reunir narración, interlocutor entre comillas y aviso de sistema; requiere desglose
+EXTRA	2733001	talk00.dat	1182	0x264EE	21079	1	話者未確定	SIN_ID		電話イベント（複合）	Narración de llamada y posibles voces telefónicas	MIXTO_PENDIENTE	Familia 27: el bloque puede reunir narración, interlocutor entre comillas y aviso de sistema; requiere desglose
+EXTRA	2734001	talk00.dat	1183	0x266BD	21095	1	話者未確定	SIN_ID		電話イベント（複合）	Narración de llamada y posibles voces telefónicas	MIXTO_PENDIENTE	Familia 27: el bloque puede reunir narración, interlocutor entre comillas y aviso de sistema; requiere desglose
+EXTRA	2735001	talk00.dat	1184	0x268E6	21114	1	話者未確定	SIN_ID		電話イベント（複合）	Narración de llamada y posibles voces telefónicas	MIXTO_PENDIENTE	Familia 27: el bloque puede reunir narración, interlocutor entre comillas y aviso de sistema; requiere desglose
+EXTRA	2736001	talk00.dat	1185	0x26A70	21129	1	話者未確定	SIN_ID		電話イベント（複合）	Narración de llamada y posibles voces telefónicas	MIXTO_PENDIENTE	Familia 27: el bloque puede reunir narración, interlocutor entre comillas y aviso de sistema; requiere desglose
+EXTRA	2791001	talk00.dat	1186	0x26C39	21146	1	話者未確定	SIN_ID		電話イベント（複合）	Narración de llamada y posibles voces telefónicas	MIXTO_PENDIENTE	Familia 27: el bloque puede reunir narración, interlocutor entre comillas y aviso de sistema; requiere desglose
+EXTRA	2792001	talk00.dat	1187	0x26D0A	21156	1	話者未確定	SIN_ID		電話イベント（複合）	Narración de llamada y posibles voces telefónicas	MIXTO_PENDIENTE	Familia 27: el bloque puede reunir narración, interlocutor entre comillas y aviso de sistema; requiere desglose
+EXTRA	2793001	talk00.dat	1188	0x26E18	21168	1	話者未確定	SIN_ID		電話イベント（複合）	Narración de llamada y posibles voces telefónicas	MIXTO_PENDIENTE	Familia 27: el bloque puede reunir narración, interlocutor entre comillas y aviso de sistema; requiere desglose
+EXTRA	2799001	talk00.dat	1189	0x26EF3	21178	1	話者未確定	SIN_ID		電話イベント（複合）	Narración de llamada y posibles voces telefónicas	MIXTO_PENDIENTE	Familia 27: el bloque puede reunir narración, interlocutor entre comillas y aviso de sistema; requiere desglose
 EXTRA	3000001	talk00.dat	1250	0x271F8	21187	1	話者未確定（顔ID 2010）	ROSTRO	2010	アイテム界案内	Guía de retorno al Mundo de los Objetos	FUNCION_EXPLICITA	3000001/4100001; función o categoría, no nombre individual
 EXTRA	3000001	talk00.dat	1250	0x271F8	21190	2	話者未確定	SIN_ID		選択肢	Opciones de menú	NO_INTERLOCUTOR	Lista de opciones, no voz
 EXTRA	3001001	talk00.dat	1251	0x27266	21196	1	話者未確定（顔ID 2140）	ROSTRO	2140	アイテム界病院	Encargado hospital Mundo de Objetos	FUNCION_EXPLICITA	3001001: bienvenida explícita
@@ -3833,16 +3833,16 @@ EXTRA	3004001	talk00.dat	1259	0x275EA	21246	1	話者未確定（顔ID 2030）	RO
 EXTRA	3004002	talk00.dat	1260	0x27699	21254	1	話者未確定（顔ID 2030）	ROSTRO	2030	ワイロ専門店	Vendedor de sobornos	FUNCION_EXPLICITA	3004001; función o categoría, no nombre individual
 EXTRA	3010001	talk00.dat	1261	0x276FF	21260	1	話者未確定（顔ID 1032）	ROSTRO	1032	マナポーション屋	Vendedor de pociones de maná	FUNCION_EXPLICITA	3010001; función o categoría, no nombre individual
 EXTRA	3010002	talk00.dat	1262	0x277B2	21268	1	話者未確定（顔ID 1032）	ROSTRO	1032	マナポーション屋	Vendedor de pociones de maná	FUNCION_EXPLICITA	3010001; función o categoría, no nombre individual
-EXTRA	3005001	talk00.dat	1263	0x27818	21274	1	話者未確定（顔ID 2040）	ROSTRO	2040			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
+EXTRA	3005001	talk00.dat	1263	0x27818	21274	1	話者未確定（顔ID 2040）	ROSTRO	2040	夢の国の係員	Personal del servicio país de los sueños, rostro 2040	FUNCION_EXPLICITA	Familia 3005: variantes de servicio, no extender identidad desde otro evento
 EXTRA	3005001	talk00.dat	1263	0x27818	21282	2	話者未確定	SIN_ID		選択肢	Opciones de menú	NO_INTERLOCUTOR	Lista de opciones, no voz
-EXTRA	3005002	talk00.dat	1264	0x27926	21289	1	話者未確定（顔ID 2040）	ROSTRO	2040			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
-EXTRA	3005003	talk00.dat	1265	0x27962	21294	1	話者未確定（顔ID 2040）	ROSTRO	2040			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
-EXTRA	3005011	talk00.dat	1266	0x279D6	21300	1	話者未確定（顔ID 2040）	ROSTRO	2040			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
-EXTRA	3005012	talk00.dat	1267	0x27A23	21305	1	話者未確定（顔ID 2040）	ROSTRO	2040			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
-EXTRA	3005021	talk00.dat	1268	0x27A87	21311	1	話者未確定（顔ID 2040）	ROSTRO	2040			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
-EXTRA	3005031	talk00.dat	1269	0x27AD4	21316	1	話者未確定（顔ID 2040）	ROSTRO	2040			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
-EXTRA	3005041	talk00.dat	1270	0x27B0C	21321	1	話者未確定（顔ID 2042）	ROSTRO	2042			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
-EXTRA	3005051	talk00.dat	1271	0x27B68	21327	1	話者未確定（顔ID 2054）	ROSTRO	2054			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
+EXTRA	3005002	talk00.dat	1264	0x27926	21289	1	話者未確定（顔ID 2040）	ROSTRO	2040	夢の国の係員	Personal del servicio país de los sueños, rostro 2040	FUNCION_EXPLICITA	Familia 3005: variantes de servicio, no extender identidad desde otro evento
+EXTRA	3005003	talk00.dat	1265	0x27962	21294	1	話者未確定（顔ID 2040）	ROSTRO	2040	夢の国の係員	Personal del servicio país de los sueños, rostro 2040	FUNCION_EXPLICITA	Familia 3005: variantes de servicio, no extender identidad desde otro evento
+EXTRA	3005011	talk00.dat	1266	0x279D6	21300	1	話者未確定（顔ID 2040）	ROSTRO	2040	夢の国の係員	Personal del servicio país de los sueños, rostro 2040	FUNCION_EXPLICITA	Familia 3005: variantes de servicio, no extender identidad desde otro evento
+EXTRA	3005012	talk00.dat	1267	0x27A23	21305	1	話者未確定（顔ID 2040）	ROSTRO	2040	夢の国の係員	Personal del servicio país de los sueños, rostro 2040	FUNCION_EXPLICITA	Familia 3005: variantes de servicio, no extender identidad desde otro evento
+EXTRA	3005021	talk00.dat	1268	0x27A87	21311	1	話者未確定（顔ID 2040）	ROSTRO	2040	夢の国の係員	Personal del servicio país de los sueños, rostro 2040	FUNCION_EXPLICITA	Familia 3005: variantes de servicio, no extender identidad desde otro evento
+EXTRA	3005031	talk00.dat	1269	0x27AD4	21316	1	話者未確定（顔ID 2040）	ROSTRO	2040	夢の国の係員	Personal del servicio país de los sueños, rostro 2040	FUNCION_EXPLICITA	Familia 3005: variantes de servicio, no extender identidad desde otro evento
+EXTRA	3005041	talk00.dat	1270	0x27B0C	21321	1	話者未確定（顔ID 2042）	ROSTRO	2042	夢の国の係員	Personal del servicio país de los sueños, rostro 2042	FUNCION_EXPLICITA	Familia 3005: variantes de servicio, no extender identidad desde otro evento
+EXTRA	3005051	talk00.dat	1271	0x27B68	21327	1	話者未確定（顔ID 2054）	ROSTRO	2054	夢の国の係員	Personal del servicio país de los sueños, rostro 2054	FUNCION_EXPLICITA	Familia 3005: variantes de servicio, no extender identidad desde otro evento
 EXTRA	3005061	talk00.dat	1272	0x27BC6	21333	1	話者未確定（顔ID 2140）	ROSTRO	2140	夢の国の係員	Encargado del país de los sueños	FUNCION_EXPLICITA	3005061: bienvenida explícita
 EXTRA	3006001	talk00.dat	1273	0x27C08	21338	1	話者未確定（顔ID 1110）	ROSTRO	1110	占い師	Adivino	FUNCION_EXPLICITA	3006–3009: predicción explícita
 EXTRA	3006001	talk00.dat	1273	0x27C08	21345	2	話者未確定	SIN_ID		選択肢	Opciones de menú	NO_INTERLOCUTOR	Lista de opciones, no voz
@@ -3866,10 +3866,10 @@ EXTRA	3014001	talk00.dat	1287	0x283A2	21457	1	話者未確定（顔ID 2060）	RO
 EXTRA	3014001	talk00.dat	1287	0x283A2	21465	2	話者未確定	SIN_ID		選択肢	Opciones de menú	NO_INTERLOCUTOR	Lista de opciones, no voz
 EXTRA	3014010	talk00.dat	1288	0x284C0	21471	1	話者未確定（顔ID 2060）	ROSTRO	2060	宝箱の守護者	Rey guardián de cofres	FUNCION_EXPLICITA	3014001: autodenominación; función o categoría, no nombre individual
 EXTRA	3014011	talk00.dat	1289	0x2851A	21477	1	話者未確定（顔ID 2060）	ROSTRO	2060	宝箱の守護者	Rey guardián de cofres	FUNCION_EXPLICITA	3014001: autodenominación; función o categoría, no nombre individual
-EXTRA	3014101	talk00.dat	1290	0x28574	21482	1	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
-EXTRA	3014102	talk00.dat	1291	0x285BA	21487	1	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
+EXTRA	3014101	talk00.dat	1290	0x28574	21482	1	話者未確定	SIN_ID		表示文	Mensaje de sistema	NO_INTERLOCUTOR	Fórmula de incorporación, recompensa, transición o aviso; sin atribuir a personaje
+EXTRA	3014102	talk00.dat	1291	0x285BA	21487	1	話者未確定	SIN_ID		表示文	Mensaje de sistema	NO_INTERLOCUTOR	Fórmula de incorporación, recompensa, transición o aviso; sin atribuir a personaje
 EXTRA	3014102	talk00.dat	1291	0x285BA	21490	2	話者未確定（顔ID 2060）	ROSTRO	2060	宝箱の守護者	Rey guardián de cofres	FUNCION_EXPLICITA	3014001: autodenominación; función o categoría, no nombre individual
-EXTRA	3014103	talk00.dat	1292	0x28631	21495	1	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
+EXTRA	3014103	talk00.dat	1292	0x28631	21495	1	話者未確定	SIN_ID		表示文	Mensaje de sistema	NO_INTERLOCUTOR	Fórmula de incorporación, recompensa, transición o aviso; sin atribuir a personaje
 EXTRA	3015000	talk00.dat	1293	0x28673	21500	1	話者未確定（顔ID 3512）	ROSTRO	3512	アイテム界の遭遇NPC	NPC de encuentro del Mundo de los Objetos, rostro 3512	FUNCION_EXPLICITA	Familia 3015–3041; V9; retrato individual sin nombre certificado
 EXTRA	3015100	talk00.dat	1294	0x2874D	21509	1	話者未確定（顔ID 3512）	ROSTRO	3512	アイテム界の遭遇NPC	NPC de encuentro del Mundo de los Objetos, rostro 3512	FUNCION_EXPLICITA	Familia 3015–3041; V9; retrato individual sin nombre certificado
 EXTRA	3016000	talk00.dat	1295	0x28812	21518	1	話者未確定（顔ID 3513）	ROSTRO	3513	アイテム界の遭遇NPC	NPC de encuentro del Mundo de los Objetos, rostro 3513	FUNCION_EXPLICITA	Familia 3015–3041; V9; retrato individual sin nombre certificado
@@ -3881,7 +3881,7 @@ EXTRA	3018100	talk00.dat	1300	0x28ABA	21554	1	話者未確定（顔ID 3515）	RO
 EXTRA	3019000	talk00.dat	1301	0x28B3D	21561	1	話者未確定（顔ID 3516）	ROSTRO	3516	アイテム界の遭遇NPC	NPC de encuentro del Mundo de los Objetos, rostro 3516	FUNCION_EXPLICITA	Familia 3015–3041; V9; retrato individual sin nombre certificado
 EXTRA	3019100	talk00.dat	1302	0x28BC1	21568	1	話者未確定（顔ID 3516）	ROSTRO	3516	アイテム界の遭遇NPC	NPC de encuentro del Mundo de los Objetos, rostro 3516	FUNCION_EXPLICITA	Familia 3015–3041; V9; retrato individual sin nombre certificado
 EXTRA	3020000	talk00.dat	1303	0x28C54	21576	1	話者未確定（顔ID 3517）	ROSTRO	3517	プリニー	Prinny de encuentro	FUNCION_EXPLICITA	Habla ッス y referencia al interior en 3020000
-EXTRA	3020000	talk00.dat	1303	0x28C54	21583	2	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
+EXTRA	3020000	talk00.dat	1303	0x28C54	21583	2	話者未確定	SIN_ID		プリニー	Prinny de encuentro	FUNCION_EXPLICITA	Registro 1303: continuación con ッス después de rostro 3517
 EXTRA	3020100	talk00.dat	1304	0x28D2E	21588	1	話者未確定（顔ID 3517）	ROSTRO	3517	プリニー	Prinny de encuentro	FUNCION_EXPLICITA	Habla ッス y referencia al interior en 3020000
 EXTRA	3021000	talk00.dat	1305	0x28DE3	21597	1	話者未確定（顔ID 3518）	ROSTRO	3518	アイテム界の魔物	Monstruo de encuentro, rostro 3518	FUNCION_EXPLICITA	Voz animal y familia del Mundo de Objetos
 EXTRA	3021100	talk00.dat	1306	0x28E8D	21605	1	話者未確定（顔ID 3518）	ROSTRO	3518	アイテム界の魔物	Monstruo de encuentro, rostro 3518	FUNCION_EXPLICITA	Voz animal y familia del Mundo de Objetos
@@ -3931,10 +3931,10 @@ EXTRA	3033400	talk00.dat	1348	0x2A855	21943	1	話者未確定（顔ID 3531）	RO
 EXTRA	3034000	talk00.dat	1349	0x2A8C5	21950	1	話者未確定（顔ID 3532）	ROSTRO	3532	修羅への案内人	Informante de Shura	FUNCION_EXPLICITA	3034000; función o categoría, no nombre individual
 EXTRA	3035001	talk00.dat	1350	0x2A95E	21958	1	話者未確定（顔ID 3533）	ROSTRO	3533	デパート店員	Dependiente de almacenes	FUNCION_EXPLICITA	3035001; función o categoría, no nombre individual
 EXTRA	3035002	talk00.dat	1351	0x2A9C0	21964	1	話者未確定（顔ID 3533）	ROSTRO	3533	デパート店員	Dependiente de almacenes	FUNCION_EXPLICITA	3035001; función o categoría, no nombre individual
-EXTRA	3036001	talk00.dat	1352	0x2AA12	21970	1	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
-EXTRA	3036002	talk00.dat	1353	0x2AB0A	21981	1	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
-EXTRA	3036010	talk00.dat	1354	0x2AB50	21986	1	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
-EXTRA	3036011	talk00.dat	1355	0x2ABB1	21992	1	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
+EXTRA	3036001	talk00.dat	1352	0x2AA12	21970	1	話者未確定	SIN_ID		はぐれイノセント	Inocente errante, especialista en rareza	IDENTIDAD_CORROBORADA	3036001: autodenominación y oficio レアリティ屋; variantes contiguas
+EXTRA	3036002	talk00.dat	1353	0x2AB0A	21981	1	話者未確定	SIN_ID		はぐれイノセント	Inocente errante, especialista en rareza	IDENTIDAD_CORROBORADA	3036001: autodenominación y oficio レアリティ屋; variantes contiguas
+EXTRA	3036010	talk00.dat	1354	0x2AB50	21986	1	話者未確定	SIN_ID		はぐれイノセント	Inocente errante, especialista en rareza	IDENTIDAD_CORROBORADA	3036001: autodenominación y oficio レアリティ屋; variantes contiguas
+EXTRA	3036011	talk00.dat	1355	0x2ABB1	21992	1	話者未確定	SIN_ID		はぐれイノセント	Inocente errante, especialista en rareza	IDENTIDAD_CORROBORADA	3036001: autodenominación y oficio レアリティ屋; variantes contiguas
 EXTRA	3037005	talk00.dat	1356	0x2AC0F	21998	1	マオ			マオ	マオ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 EXTRA	3037005	talk00.dat	1356	0x2AC0F	22023	2	話者未確定	SIN_ID		選択肢	Opciones de menú	NO_INTERLOCUTOR	Lista de opciones, no voz
 EXTRA	3037001	talk00.dat	1357	0x2AF41	22030	1	マオ			マオ	マオ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
@@ -4002,7 +4002,7 @@ EXTRA	4600040	talk00.dat	1421	0x2CB56	22414	2	ロザリンド			ロザリンド	
 EXTRA	4600051	talk00.dat	1422	0x2CC9A	22420	1	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 EXTRA	4600051	talk00.dat	1422	0x2CC9A	22426	2	アデル			アデル	アデル	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 EXTRA	4600051	talk00.dat	1422	0x2CC9A	22430	3	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-EXTRA	4600051	talk00.dat	1422	0x2CC9A	22435	4	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
+EXTRA	4600051	talk00.dat	1422	0x2CC9A	22435	4	話者未確定	SIN_ID		表示文	Mensaje de sistema	NO_INTERLOCUTOR	Fórmula de incorporación, recompensa, transición o aviso; sin atribuir a personaje
 EXTRA	4600051	talk00.dat	1422	0x2CC9A	22438	5	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 EXTRA	4600052	talk00.dat	1423	0x2CF0D	22446	1	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 EXTRA	4600052	talk00.dat	1423	0x2CF0D	22452	2	アデル			アデル	アデル	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
@@ -4017,7 +4017,7 @@ EXTRA	4601080	talk00.dat	1431	0x2D333	22502	1	プリニー			プリニー	プリ
 EXTRA	4601090	talk00.dat	1432	0x2D395	22508	1	プリニー			プリニー	プリニー	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 EXTRA	4601100	talk00.dat	1433	0x2D3F7	22514	1	プリニー			プリニー	プリニー	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 EXTRA	4601111	talk00.dat	1434	0x2D469	22521	1	プリニー			プリニー	プリニー	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-EXTRA	4601111	talk00.dat	1434	0x2D469	22527	2	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
+EXTRA	4601111	talk00.dat	1434	0x2D469	22527	2	話者未確定	SIN_ID		表示文	Mensaje de sistema	NO_INTERLOCUTOR	Fórmula de incorporación, recompensa, transición o aviso; sin atribuir a personaje
 EXTRA	4601111	talk00.dat	1434	0x2D469	22530	3	プリニー			プリニー	プリニー	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 EXTRA	4601112	talk00.dat	1435	0x2D601	22537	1	プリニー			プリニー	プリニー	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 EXTRA	4602010	talk00.dat	1436	0x2D67D	22544	1	カーチス			カーチス	カーチス	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
@@ -4030,32 +4030,32 @@ EXTRA	4602070	talk00.dat	1442	0x2D875	22578	1	カーチス			カーチス	カー
 EXTRA	4602080	talk00.dat	1443	0x2D8B5	22583	1	カーチス			カーチス	カーチス	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 EXTRA	4602090	talk00.dat	1444	0x2D931	22590	1	カーチス			カーチス	カーチス	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 EXTRA	4602100	talk00.dat	1445	0x2D995	22596	1	カーチス			カーチス	カーチス	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-EXTRA	4603010	talk00.dat	1446	0x2D9FB	22602	1	話者未確定（顔ID 690）	ROSTRO	690			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
-EXTRA	4603020	talk00.dat	1447	0x2DA61	22608	1	話者未確定（顔ID 690）	ROSTRO	690			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
-EXTRA	4603030	talk00.dat	1448	0x2DAB9	22614	1	話者未確定（顔ID 690）	ROSTRO	690			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
-EXTRA	4603040	talk00.dat	1449	0x2DB1B	22620	1	話者未確定（顔ID 690）	ROSTRO	690			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
-EXTRA	4603050	talk00.dat	1450	0x2DB61	22625	1	話者未確定（顔ID 690）	ROSTRO	690			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
-EXTRA	4604010	talk00.dat	1451	0x2DBB9	22631	1	話者未確定（顔ID 700）	ROSTRO	700			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
-EXTRA	4604020	talk00.dat	1452	0x2DC23	22637	1	話者未確定（顔ID 700）	ROSTRO	700			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
-EXTRA	4604030	talk00.dat	1453	0x2DC9D	22643	1	話者未確定（顔ID 700）	ROSTRO	700			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
-EXTRA	4604040	talk00.dat	1454	0x2DD03	22649	1	話者未確定（顔ID 700）	ROSTRO	700			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
-EXTRA	4604050	talk00.dat	1455	0x2DD6D	22655	1	話者未確定（顔ID 700）	ROSTRO	700			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
-EXTRA	4605010	talk00.dat	1456	0x2DDCF	22661	1	話者未確定（顔ID 680）	ROSTRO	680			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
-EXTRA	4605020	talk00.dat	1457	0x2DE2B	22667	1	話者未確定（顔ID 680）	ROSTRO	680			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
-EXTRA	4605030	talk00.dat	1458	0x2DECC	22674	1	話者未確定（顔ID 680）	ROSTRO	680			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
-EXTRA	4605040	talk00.dat	1459	0x2DF3D	22680	1	話者未確定（顔ID 680）	ROSTRO	680			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
-EXTRA	4605050	talk00.dat	1460	0x2DF9D	22686	1	話者未確定（顔ID 680）	ROSTRO	680			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena
+EXTRA	4603010	talk00.dat	1446	0x2D9FB	22602	1	話者未確定（顔ID 690）	ROSTRO	690	ニジレンジャー（橙）	Nijiranger naranja	IDENTIDAD_CORROBORADA	1401: secuencia de presentación y referencia inglesa CMRPR 10978–11020; voz del mismo retrato en encuentros 4603–4605; nombre personal no consta
+EXTRA	4603020	talk00.dat	1447	0x2DA61	22608	1	話者未確定（顔ID 690）	ROSTRO	690	ニジレンジャー（橙）	Nijiranger naranja	IDENTIDAD_CORROBORADA	1401: secuencia de presentación y referencia inglesa CMRPR 10978–11020; voz del mismo retrato en encuentros 4603–4605; nombre personal no consta
+EXTRA	4603030	talk00.dat	1448	0x2DAB9	22614	1	話者未確定（顔ID 690）	ROSTRO	690	ニジレンジャー（橙）	Nijiranger naranja	IDENTIDAD_CORROBORADA	1401: secuencia de presentación y referencia inglesa CMRPR 10978–11020; voz del mismo retrato en encuentros 4603–4605; nombre personal no consta
+EXTRA	4603040	talk00.dat	1449	0x2DB1B	22620	1	話者未確定（顔ID 690）	ROSTRO	690	ニジレンジャー（橙）	Nijiranger naranja	IDENTIDAD_CORROBORADA	1401: secuencia de presentación y referencia inglesa CMRPR 10978–11020; voz del mismo retrato en encuentros 4603–4605; nombre personal no consta
+EXTRA	4603050	talk00.dat	1450	0x2DB61	22625	1	話者未確定（顔ID 690）	ROSTRO	690	ニジレンジャー（橙）	Nijiranger naranja	IDENTIDAD_CORROBORADA	1401: secuencia de presentación y referencia inglesa CMRPR 10978–11020; voz del mismo retrato en encuentros 4603–4605; nombre personal no consta
+EXTRA	4604010	talk00.dat	1451	0x2DBB9	22631	1	話者未確定（顔ID 700）	ROSTRO	700	ニジレンジャー（群青）	Nijiranger índigo	IDENTIDAD_CORROBORADA	1401: secuencia de presentación y referencia inglesa CMRPR 10978–11020; voz del mismo retrato en encuentros 4603–4605; nombre personal no consta
+EXTRA	4604020	talk00.dat	1452	0x2DC23	22637	1	話者未確定（顔ID 700）	ROSTRO	700	ニジレンジャー（群青）	Nijiranger índigo	IDENTIDAD_CORROBORADA	1401: secuencia de presentación y referencia inglesa CMRPR 10978–11020; voz del mismo retrato en encuentros 4603–4605; nombre personal no consta
+EXTRA	4604030	talk00.dat	1453	0x2DC9D	22643	1	話者未確定（顔ID 700）	ROSTRO	700	ニジレンジャー（群青）	Nijiranger índigo	IDENTIDAD_CORROBORADA	1401: secuencia de presentación y referencia inglesa CMRPR 10978–11020; voz del mismo retrato en encuentros 4603–4605; nombre personal no consta
+EXTRA	4604040	talk00.dat	1454	0x2DD03	22649	1	話者未確定（顔ID 700）	ROSTRO	700	ニジレンジャー（群青）	Nijiranger índigo	IDENTIDAD_CORROBORADA	1401: secuencia de presentación y referencia inglesa CMRPR 10978–11020; voz del mismo retrato en encuentros 4603–4605; nombre personal no consta
+EXTRA	4604050	talk00.dat	1455	0x2DD6D	22655	1	話者未確定（顔ID 700）	ROSTRO	700	ニジレンジャー（群青）	Nijiranger índigo	IDENTIDAD_CORROBORADA	1401: secuencia de presentación y referencia inglesa CMRPR 10978–11020; voz del mismo retrato en encuentros 4603–4605; nombre personal no consta
+EXTRA	4605010	talk00.dat	1456	0x2DDCF	22661	1	話者未確定（顔ID 680）	ROSTRO	680	ニジレンジャー（紫）	Nijiranger púrpura	IDENTIDAD_CORROBORADA	1401: secuencia de presentación y referencia inglesa CMRPR 10978–11020; voz del mismo retrato en encuentros 4603–4605; nombre personal no consta
+EXTRA	4605020	talk00.dat	1457	0x2DE2B	22667	1	話者未確定（顔ID 680）	ROSTRO	680	ニジレンジャー（紫）	Nijiranger púrpura	IDENTIDAD_CORROBORADA	1401: secuencia de presentación y referencia inglesa CMRPR 10978–11020; voz del mismo retrato en encuentros 4603–4605; nombre personal no consta
+EXTRA	4605030	talk00.dat	1458	0x2DECC	22674	1	話者未確定（顔ID 680）	ROSTRO	680	ニジレンジャー（紫）	Nijiranger púrpura	IDENTIDAD_CORROBORADA	1401: secuencia de presentación y referencia inglesa CMRPR 10978–11020; voz del mismo retrato en encuentros 4603–4605; nombre personal no consta
+EXTRA	4605040	talk00.dat	1459	0x2DF3D	22680	1	話者未確定（顔ID 680）	ROSTRO	680	ニジレンジャー（紫）	Nijiranger púrpura	IDENTIDAD_CORROBORADA	1401: secuencia de presentación y referencia inglesa CMRPR 10978–11020; voz del mismo retrato en encuentros 4603–4605; nombre personal no consta
+EXTRA	4605050	talk00.dat	1460	0x2DF9D	22686	1	話者未確定（顔ID 680）	ROSTRO	680	ニジレンジャー（紫）	Nijiranger púrpura	IDENTIDAD_CORROBORADA	1401: secuencia de presentación y referencia inglesa CMRPR 10978–11020; voz del mismo retrato en encuentros 4603–4605; nombre personal no consta
 EXTRA	4700001	talk00.dat	1461	0x2DFFB	22692	1	話者未確定	SIN_ID		表示文	Texto de inspección/narración	NO_INTERLOCUTOR	Enunciado descriptivo de objeto/evento
-EXTRA	4800001	talk00.dat	1462	0x2E047	22698	1	話者未確定	SIN_ID		表示文	Texto de inspección/narración	NO_INTERLOCUTOR	Enunciado descriptivo de objeto/evento
-EXTRA	4800002	talk00.dat	1463	0x2E154	22708	1	話者未確定	SIN_ID		表示文	Texto de inspección/narración	NO_INTERLOCUTOR	Enunciado descriptivo de objeto/evento
-EXTRA	4800003	talk00.dat	1464	0x2E269	22718	1	話者未確定	SIN_ID		表示文	Texto de inspección/narración	NO_INTERLOCUTOR	Enunciado descriptivo de objeto/evento
-EXTRA	4800004	talk00.dat	1465	0x2E376	22728	1	話者未確定	SIN_ID		表示文	Texto de inspección/narración	NO_INTERLOCUTOR	Enunciado descriptivo de objeto/evento
-EXTRA	4800005	talk00.dat	1466	0x2E485	22738	1	話者未確定	SIN_ID		表示文	Texto de inspección/narración	NO_INTERLOCUTOR	Enunciado descriptivo de objeto/evento
-EXTRA	4800006	talk00.dat	1467	0x2E594	22748	1	話者未確定	SIN_ID		表示文	Texto de inspección/narración	NO_INTERLOCUTOR	Enunciado descriptivo de objeto/evento
-EXTRA	4800007	talk00.dat	1468	0x2E69F	22758	1	話者未確定	SIN_ID		表示文	Texto de inspección/narración	NO_INTERLOCUTOR	Enunciado descriptivo de objeto/evento
-EXTRA	4800008	talk00.dat	1469	0x2E7AA	22768	1	話者未確定	SIN_ID		表示文	Texto de inspección/narración	NO_INTERLOCUTOR	Enunciado descriptivo de objeto/evento
-EXTRA	4800009	talk00.dat	1470	0x2E89F	22778	1	話者未確定	SIN_ID		表示文	Texto de inspección/narración	NO_INTERLOCUTOR	Enunciado descriptivo de objeto/evento
-EXTRA	4800010	talk00.dat	1471	0x2E996	22788	1	話者未確定	SIN_ID		表示文	Texto de inspección/narración	NO_INTERLOCUTOR	Enunciado descriptivo de objeto/evento
+EXTRA	4800001	talk00.dat	1462	0x2E047	22698	1	話者未確定	SIN_ID		結婚式（複合）	Narración de boda y votos de participantes	MIXTO_PENDIENTE	Familia 4800: narración y citas del novio/novia en la misma etiqueta
+EXTRA	4800002	talk00.dat	1463	0x2E154	22708	1	話者未確定	SIN_ID		結婚式（複合）	Narración de boda y votos de participantes	MIXTO_PENDIENTE	Familia 4800: narración y citas del novio/novia en la misma etiqueta
+EXTRA	4800003	talk00.dat	1464	0x2E269	22718	1	話者未確定	SIN_ID		結婚式（複合）	Narración de boda y votos de participantes	MIXTO_PENDIENTE	Familia 4800: narración y citas del novio/novia en la misma etiqueta
+EXTRA	4800004	talk00.dat	1465	0x2E376	22728	1	話者未確定	SIN_ID		結婚式（複合）	Narración de boda y votos de participantes	MIXTO_PENDIENTE	Familia 4800: narración y citas del novio/novia en la misma etiqueta
+EXTRA	4800005	talk00.dat	1466	0x2E485	22738	1	話者未確定	SIN_ID		結婚式（複合）	Narración de boda y votos de participantes	MIXTO_PENDIENTE	Familia 4800: narración y citas del novio/novia en la misma etiqueta
+EXTRA	4800006	talk00.dat	1467	0x2E594	22748	1	話者未確定	SIN_ID		結婚式（複合）	Narración de boda y votos de participantes	MIXTO_PENDIENTE	Familia 4800: narración y citas del novio/novia en la misma etiqueta
+EXTRA	4800007	talk00.dat	1468	0x2E69F	22758	1	話者未確定	SIN_ID		結婚式（複合）	Narración de boda y votos de participantes	MIXTO_PENDIENTE	Familia 4800: narración y citas del novio/novia en la misma etiqueta
+EXTRA	4800008	talk00.dat	1469	0x2E7AA	22768	1	話者未確定	SIN_ID		結婚式（複合）	Narración de boda y votos de participantes	MIXTO_PENDIENTE	Familia 4800: narración y citas del novio/novia en la misma etiqueta
+EXTRA	4800009	talk00.dat	1470	0x2E89F	22778	1	話者未確定	SIN_ID		結婚式（複合）	Narración de boda y votos de participantes	MIXTO_PENDIENTE	Familia 4800: narración y citas del novio/novia en la misma etiqueta
+EXTRA	4800010	talk00.dat	1471	0x2E996	22788	1	話者未確定	SIN_ID		結婚式（複合）	Narración de boda y votos de participantes	MIXTO_PENDIENTE	Familia 4800: narración y citas del novio/novia en la misma etiqueta
 EXTRA	4802001	talk00.dat	1472	0x2EA33	22794	1	話者未確定	SIN_ID		結婚式の参加者	Participante de boda	FUNCION_EXPLICITA	Familia 48; identidad individual no consta
 EXTRA	4802002	talk00.dat	1473	0x2EA73	22799	1	話者未確定	SIN_ID		結婚式の参加者	Participante de boda	FUNCION_EXPLICITA	Familia 48; identidad individual no consta
 EXTRA	4802003	talk00.dat	1474	0x2EAAD	22804	1	話者未確定	SIN_ID		結婚式の参加者	Participante de boda	FUNCION_EXPLICITA	Familia 48; identidad individual no consta
@@ -4107,7 +4107,7 @@ EXTRA	4606080	talk00.dat	1519	0x2F9B5	23060	1	話者未確定（顔ID 850）	ROS
 EXTRA	4606090	talk00.dat	1520	0x2FA11	23066	1	話者未確定（顔ID 850）	ROSTRO	850	トロ	Toro	IDENTIDAD_CORROBORADA	2002900–2002904 / 4606; autorreferencia トロ
 EXTRA	4606100	talk00.dat	1521	0x2FA6D	23072	1	話者未確定（顔ID 850）	ROSTRO	850	トロ	Toro	IDENTIDAD_CORROBORADA	2002900–2002904 / 4606; autorreferencia トロ
 EXTRA	4606111	talk00.dat	1522	0x2FADD	23079	1	話者未確定（顔ID 850）	ROSTRO	850	トロ	Toro	IDENTIDAD_CORROBORADA	2002900–2002904 / 4606; autorreferencia トロ
-EXTRA	4606111	talk00.dat	1522	0x2FADD	23084	2	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
+EXTRA	4606111	talk00.dat	1522	0x2FADD	23084	2	話者未確定	SIN_ID		表示文	Mensaje de sistema	NO_INTERLOCUTOR	Fórmula de incorporación, recompensa, transición o aviso; sin atribuir a personaje
 EXTRA	4606111	talk00.dat	1522	0x2FADD	23087	3	話者未確定（顔ID 850）	ROSTRO	850	トロ	Toro	IDENTIDAD_CORROBORADA	2002900–2002904 / 4606; autorreferencia トロ
 EXTRA	4606112	talk00.dat	1523	0x2FC4F	23093	1	話者未確定（顔ID 850）	ROSTRO	850	トロ	Toro	IDENTIDAD_CORROBORADA	2002900–2002904 / 4606; autorreferencia トロ
 EXTRA	4607010	talk00.dat	1524	0x2FCC7	23099	1	話者未確定（顔ID 860）	ROSTRO	860	クロ	Kuro	IDENTIDAD_CORROBORADA	2002910–2002914 / 4607; variante felina みャ
@@ -4121,10 +4121,10 @@ EXTRA	4607080	talk00.dat	1531	0x30029	23145	1	話者未確定（顔ID 860）	ROS
 EXTRA	4607090	talk00.dat	1532	0x30087	23151	1	話者未確定（顔ID 860）	ROSTRO	860	クロ	Kuro	IDENTIDAD_CORROBORADA	2002910–2002914 / 4607; variante felina みャ
 EXTRA	4607100	talk00.dat	1533	0x300E5	23157	1	話者未確定（顔ID 860）	ROSTRO	860	クロ	Kuro	IDENTIDAD_CORROBORADA	2002910–2002914 / 4607; variante felina みャ
 EXTRA	4607111	talk00.dat	1534	0x3015B	23164	1	話者未確定（顔ID 860）	ROSTRO	860	クロ	Kuro	IDENTIDAD_CORROBORADA	2002910–2002914 / 4607; variante felina みャ
-EXTRA	4607111	talk00.dat	1534	0x3015B	23170	2	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
+EXTRA	4607111	talk00.dat	1534	0x3015B	23170	2	話者未確定	SIN_ID		表示文	Mensaje de sistema	NO_INTERLOCUTOR	Fórmula de incorporación, recompensa, transición o aviso; sin atribuir a personaje
 EXTRA	4607111	talk00.dat	1534	0x3015B	23173	3	話者未確定（顔ID 860）	ROSTRO	860	クロ	Kuro	IDENTIDAD_CORROBORADA	2002910–2002914 / 4607; variante felina みャ
 EXTRA	4607112	talk00.dat	1535	0x30313	23180	1	話者未確定（顔ID 860）	ROSTRO	860	クロ	Kuro	IDENTIDAD_CORROBORADA	2002910–2002914 / 4607; variante felina みャ
-EXTRA	1409	talk00.dat	1596	0x3329C	23187	1	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
+EXTRA	1409	talk00.dat	1596	0x3329C	23187	1	話者未確定	SIN_ID		中ボス	Vyers	IDENTIDAD_CORROBORADA	CMMID 9986–10036, V6; risa inicial seguida de etiqueta 中ボス
 EXTRA	1409	talk00.dat	1596	0x3329C	23191	2	アデル			アデル	アデル	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 EXTRA	1409	talk00.dat	1596	0x3329C	23194	3	中ボス			中ボス	中ボス	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 EXTRA	1409	talk00.dat	1596	0x3329C	23198	4	ロザリンド			ロザリンド	ロザリンド	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
@@ -4186,7 +4186,7 @@ EXTRA	1444	talk00.dat	1664	0x3C6CE	23504	5	ロザリンド			ロザリンド	ロ
 EXTRA	1444	talk00.dat	1664	0x3C6CE	23508	6	ラズベリル			ラズベリル	ラズベリル	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 EXTRA	1444	talk00.dat	1664	0x3C6CE	23513	7	話者未確定	SIN_ID		表示文	Mensaje de sistema	NO_INTERLOCUTOR	Fórmula explícita de notificación
 EXTRA	1444	talk00.dat	1664	0x3C6CE	23517	8	アデル			アデル	アデル	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-EXTRA	1445	talk00.dat	1667	0x3C9FE	23524	1	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
+EXTRA	1445	talk00.dat	1667	0x3C9FE	23524	1	話者未確定	SIN_ID		マオ	Mao	IDENTIDAD_CORROBORADA	JP 23524–23540: entrada y etiqueta inmediata de Mao
 EXTRA	1445	talk00.dat	1667	0x3C9FE	23529	2	アデル			アデル	アデル	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 EXTRA	1445	talk00.dat	1667	0x3C9FE	23534	3	マオ			マオ	マオ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 EXTRA	1445	talk00.dat	1667	0x3C9FE	23541	4	アデル			アデル	アデル	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
@@ -4195,7 +4195,7 @@ EXTRA	1445	talk00.dat	1667	0x3C9FE	23554	6	アデル			アデル	アデル	ETIQU
 EXTRA	1445	talk00.dat	1667	0x3C9FE	23558	7	マオ			マオ	マオ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 EXTRA	1445	talk00.dat	1667	0x3C9FE	23565	8	ロザリンド			ロザリンド	ロザリンド	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 EXTRA	1445	talk00.dat	1667	0x3C9FE	23570	9	マオ			マオ	マオ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-EXTRA	1445	talk00.dat	1667	0x3C9FE	23575	10	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
+EXTRA	1445	talk00.dat	1667	0x3C9FE	23575	10	話者未確定	SIN_ID		じい	Mayordomo de Mao	FUNCION_EXPLICITA	JP 23572–23578: Mao llama じい, respuesta al tratamiento
 EXTRA	1445	talk00.dat	1667	0x3C9FE	23580	11	アデル			アデル	アデル	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 EXTRA	1445	talk00.dat	1667	0x3C9FE	23584	12	マオ			マオ	マオ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 EXTRA	1445	talk00.dat	1667	0x3C9FE	23595	13	アデル			アデル	アデル	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
@@ -4210,7 +4210,7 @@ EXTRA	1446	talk00.dat	1669	0x3D162	23636	4	アデル			アデル	アデル	ETIQU
 EXTRA	1446	talk00.dat	1669	0x3D162	23641	5	マオ			マオ	マオ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 EXTRA	1446	talk00.dat	1669	0x3D162	23646	6	アデル			アデル	アデル	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 EXTRA	1446	talk00.dat	1669	0x3D162	23651	7	マオ			マオ	マオ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-EXTRA	1446	talk00.dat	1669	0x3D162	23667	8	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
+EXTRA	1446	talk00.dat	1669	0x3D162	23667	8	話者未確定	SIN_ID		表示文	Mensaje de sistema	NO_INTERLOCUTOR	Fórmula de incorporación, recompensa, transición o aviso; sin atribuir a personaje
 EXTRA	1447	talk00.dat	1671	0x3D562	23673	1	プリニー			プリニー	プリニー	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 EXTRA	1447	talk00.dat	1671	0x3D562	23678	2	マオ			マオ	マオ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 EXTRA	1447	talk00.dat	1671	0x3D562	23682	3	ジェニファー			ジェニファー	ジェニファー	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
@@ -4716,7 +4716,7 @@ EXTRA	2002433	talk01_jp.dat	849	0x2183C	27185	6	アデル			アデル	アデル	
 EXTRA	2002433	talk01_jp.dat	849	0x2183C	27188	7	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 EXTRA	2002433	talk01_jp.dat	849	0x2183C	27192	8	アデル			アデル	アデル	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 EXTRA	2002433	talk01_jp.dat	849	0x2183C	27195	9	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
-EXTRA	2002433	talk01_jp.dat	849	0x2183C	27201	10	話者未確定	SIN_ID				PENDIENTE_SIN_ID	Sin ID facial ni nominal en extracción; requiere control original/contexto
+EXTRA	2002433	talk01_jp.dat	849	0x2183C	27201	10	話者未確定	SIN_ID		表示文	Mensaje de sistema	NO_INTERLOCUTOR	Fórmula de incorporación, recompensa, transición o aviso; sin atribuir a personaje
 EXTRA	2002432	talk01_jp.dat	850	0x21AFA	27207	1	アクターレ			アクターレ	アクターレ	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 EXTRA	2002444	talk01_jp.dat	853	0x21B9B	27215	1	カーチス			カーチス	カーチス	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
 EXTRA	2002441	talk01_jp.dat	854	0x21BF1	27221	1	カーチス			カーチス	カーチス	ETIQUETA_PREVIA	Etiqueta editorial del guion JP; no revalidada contra binario
