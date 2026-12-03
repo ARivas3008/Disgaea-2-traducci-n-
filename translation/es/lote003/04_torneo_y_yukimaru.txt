@@ -1,0 +1,265 @@
+DISGAEA 2 PORTABLE — LOTE 003 — Parte 4
+Fuente: líneas 5688–6700 del guion japonés consolidado. Versión de lectura; revisión técnica pendiente.
+
+[CM524] Vestigios de la historia oscura
+[Evento 508 | talk05_jp.dat | registro 934 | 0x2CC3F | 1 ocurrencias]
+Taro: ¡Ah, hermano! ¡Ayúdame!
+Adell: ¡Bien! ¡Ahora mismo te saco de ahí!
+Taro: ¡Deprisa, deprisa! ¡Me van a comer!
+Rozalin: No te alteres, Taro. Ahora que he venido, ya puedes estar tranquilo. Eres todo un muchacho, ¿no es así? ¿Cómo puede quien aspira a convertirse algún día en un ilustre vasallo mío dejarse intimidar por tan poca cosa?
+Taro: ¡S-sí, alteza!
+Hanako: ...Taro ya se ha convertido en un auténtico sirviente de Rozalín.
+Tink (rojo): ¡¡Santo cieloooo!! ¡¿Un enemigo formidable?!
+Adell: Así que este gigante es el monstruo del que hablaba la enmascarada. ...Desde luego, parece un adversario difícil.
+Tink (rojo): ¡Este no es un monstruito adorable! ¡¡Ese señor está a la altura de una deidad demoníaca!! ¡La flauta! ¡Tocad la maldita flauta! ¡No se puede contar ni con Adell ni con la princesa! ¡Hanako, ¿tú sabes tocarla?!
+Hanako: ¡Ni idea! ¿Y tú?
+Tink (rojo): ¡Mis conocimientos musicales se limitan a haberme colado en el aula a escondidas para tocar la flauta de una chica que me gustaba! ¡¡¿Y qué tiene eso de malo?!!
+Hanako: ...Eres lo peor.
+Tink (rojo): ¡Cállate! ¡Si nadie sabe tocarla, una flauta en la que ni siquiera ha puesto los labios una chica no vale absolutamente nada, maldita sea!
+Adell: ¡Desde el principio no pensaba depender de ninguna flauta! ¡Me da igual que sea de la categoría de una deidad demoníaca o lo que sea! ¡Lo derribaré de frente, en buena lid!
+Rozalin: Hum... En cuanto se trata de combatir, te llenas de vida. ¿Tanto placer encuentras en la lucha?
+Adell: ¡P-pero si ya te he dicho que no es eso...!
+Rozalin: ¿El sonido de una flauta...?
+Hanako: ¿Eh? ¿Quién la está tocando?
+Taro: ¡A-allí!
+Adell: ¡¿Axel?!
+Axel: Je, je, je... ¿Sorprendidos? ¡El gran Axel es capaz de hablar mientras toca la flauta!
+Adell: No, no es eso lo que nos sorprende... ¿Por qué estás tú...?
+Axel: Je... Si quieres una foto de recuerdo, déjala para más tarde. Esto es todo lo que puedo hacer. A partir de aquí, tendrán que arreglárselas solos. Los espectadores me están esperando. Me deberán este favor. Algún día me lo devolverán multiplicado por cien.
+Adell: ¿Qué se trae entre manos ese tipo...?
+Rozalin: Mmm. Quizá haya querido saldar sus cuentas a su manera.
+Adell: ...Puede ser. Aunque el muy listo se ha llevado la flauta.
+Taro: Ejem... ¿No se están olvidando de mí? Ya va siendo hora de que me rescaten...
+Adell: ...¡Es verdad! ¡Aguanta, Taro!
+[Evento 509 | talk05_jp.dat | registro 936 | 0x2D582 | 1 ocurrencias]
+Taro: ¡Hermano! Creo que me han hecho esperar bastante, pero... ¡Gracias, hermano!
+Adell: Sí, lo importante es que estés a salvo. Perdona por haber tardado tanto.
+Taro: ...
+Rozalin: ¿Q-qué sucede, Taro?
+Taro: Gracias por rescatarme, alteza. Le serviré durante toda mi vida.
+Rozalin: Taro, tú...
+Taro: Me ha conmovido mucho. Que de verdad haya venido a rescatarme... Yo... Yo... ¡Acépteme como vasallo, por favor, alteza! ¡Me esforzaré muchísimo!
+Rozalin: ...Sea, pues. Taro, te reconozco formalmente como vasallo mío.
+Taro: ¡M-muchas gracias, alteza!
+Interlocutor no identificado [texto de sistema inferido]: ¡El título de Taro ha cambiado a «Vasallo de Rozy»!
+¡Taro, vasallo de Rozy, se ha unido al grupo!
+Hanako: Hermano, ¿te parece bien? Taro se ha convertido en vasallo de un demonio.
+Adell: ...Aunque no lo parezca, él también es un hombre. Cuando un hombre toma una decisión que considera importante, los demás no deben entrometerse a la ligera. Además, por demonio que sea ella, me da la impresión de que, si es su vasallo, no se desviará por un mal camino.
+Hanako: Mmm. Así que reconoces los méritos de Rozalín. ¿No se suponía que odiabas a los demonios y a las mujeres?
+Adell: Bueno, sí. Pero ella parece un poco distinta de los demás demonios. ...Gracias a ti he conseguido rescatar a mi hermano sano y salvo. Por haberme prestado tu ayuda... Te lo agradezco.
+Rozalin: Actué por decisión propia. No necesito agradecimientos. Más preocupante es el asunto de Axel. Si hace alguna revelación inoportuna en las noticias, podrían interpretar erróneamente que me he rebelado contra mi padre. Si tal situación llegara a producirse...
+Adell: Lo siento, es culpa mía. Tanto haberte invocado como que Axel haya llegado a enterarse de ello... Todo. Que tu padre, a quien tanto admiras, llegue a creer que te has rebelado contra él... Debe de ser terrible.
+Rozalin: Adell... ...A-alza la cabeza, Adell. Aún no está decidido que se me considere una rebelde. Tratándose de ese Axel, lo más probable es que ninguna cadena le haga caso y que la noticia jamás llegue a emitirse.
+Adell: Tú... Pero eso no me deja tranquilo.
+Rozalin: Entonces llévame junto a mi padre, tal como prometiste. Así no habrá problema alguno. ¿Qué dices? ¿Puedes prometérmelo?
+Adell: ¡P-por supuesto! ¡Te prometo que te llevaré sin falta de vuelta con tu padre!
+Rozalin: Bien. He oído claramente tu juramento. Si aceptaras de buen grado el mundo tal como es ahora y te unieras dócilmente a los demonios, podría interceder por ti ante mi padre. Tampoco tú desearás morir dejando atrás a tu familia, ¿verdad? Una vez convertido, quizá descubras que ser demonio no es tan malo.
+Adell: ...Mi objetivo es derrotar a Zenon. Pero, si él mismo deshace la maldición y devuelve a todos los humanos y al mundo su condición original, podría perdonarle la vida.
+Rozalin: Hum...
+Adell: Je... Es una promesa.
+Rozalin: Sea, pues. Una promesa. Mas no lo olvides jamás: en última instancia, tú y yo somos enemigos. Nuestros caminos son irreconciliables...
+[CM530] Epílogo del episodio 5
+[Evento 510 | talk05_jp.dat | registro 938 | 0x2E15E | 1 ocurrencias]
+Señor Conejo: Es la hora de las noticias. Hoy, a mediodía, hemos recibido una noticia interesante de nuestro corresponsal en Veldime, el señor Tiburón. ¡Resulta que en el coliseo de Veldime se celebrará un torneo de combate organizado por el propio rey demonio Zenon! Quizá sea una oportunidad inmejorable de comprobar cómo es realmente.
+Texto en pantalla [inferido]: [En blanco]
+Señor Conejo: Pueden ganar el torneo y hacerse un nombre, o bien desafiar al rey demonio Zenon. Si confían en sus habilidades, ¿por qué no se inscriben? En cualquier caso, con la celebración de este torneo, Veldime promete ponerse aún más candente.
+Interlocutor no identificado (rostro 6330): ...
+Señor Conejo: A continuación, la sección del concurso de preguntas «Salto a la cima». ¿Habrá un vuelco de última hora? No se lo pierdan.
+Axel: ¡¡¡Nooooo!!! ¡¡La gran exclusiva que conseguí jugándome la vida no sale por ninguna parte!!
+Directora: Los de la cadena... Parece que han decidido ignorarnos por completo. ¿Tendrán algún problema si se descubre que seguimos vivos...?
+Axel: ¡Pues entonces demostraré que seguimos vivos por los medios que sean! ¡Ya lo verán! ¡¡El glorioso regreso del héroe oscuro!!
+[CM600] Episodio 6
+[Evento 601 | talk06_jp.dat | registro 920 | 0x299EB | 1 ocurrencias]
+Taro: ¡Mamá!
+Hanako: ¡Ya volvimos, papá!
+Papá: Bienvenidos, Taro, Hanako. Qué alegría que estén a salvo... Gracias, Adell. Todo ha sido gracias a ti.
+Adell: No he sido solo yo. Ha sido gracias a todos.
+Mamá: ¿Vaya? ¿Gracias a todos, dices...? Parece que has encontrado unos buenos compañeros.
+Adell: ¡N-no es eso!
+Tink: No tiene por qué avergonzarse. Ahora somos un solo cuerpo y una sola alma, ¿no?
+Mamá: Jo, jo, jo. Sea como fuere, me alegra no tener que desperdiciar los ingredientes de la cena.
+Hanako: Bueno, hermano. Para agradecértelo, Hanako te preparará un banquete.
+Taro: ¡Y-yo también cocinaré para la princesa!
+Rozalin: Bien. Lo esperaré con impaciencia. Estoy muerta de hambre.
+Papá: ...Señorita Rozalin, gracias por salvar a los niños. Se lo agradezco de todo corazón.
+Rozalin: B-bien. No hace falta que os toméis tantas molestias. No he hecho más que lo que correspondía.
+Mamá: Hoy relájate y descansa. Considérate en tu propia casa.
+Rozalin: E-entendido. La familia... Es algo verdaderamente cálido.
+[CM610] Conversaciones en la base y preparativos
+[Nota de extracción: no se ha identificado un bloque independiente para esta sección. Véanse las secciones contiguas o el apéndice.]
+[CM620] Mapas de combate y conversaciones durante el viaje
+[Evento 602 | talk06_jp.dat | registro 922 | 0x2A0A4 | 1 ocurrencias]
+Adell: Bueno... ¿Cómo averiguaremos dónde está Zenon?
+Hanako: ¿Y si sales en la tele y haces un llamamiento? Algo así como: «Papá, ¿dónde estás?».
+Rozalin: Propuesta rechazada. Si cometiera semejante necedad, mi padre acabaría repudiándome. Preocupado por mi seguridad, se ha esforzado hasta ahora por mantener mi existencia oculta al mundo.
+Taro: ¿Eeeh? Alteza, ¿dónde está Tink?
+Hanako: ¿No seguirá durmiendo? Como es una rana, quizá haya entrado en hibernación.
+Interlocutor no identificado: Disculpad un momento...
+Adell: ¿Hm? ¿Q-quién eres?
+Yukimaru: Servidora se llama «Yukimaru». Perdonad mi impertinencia, mas ¿conocéis acaso el paradero del coliseo, por ventura?
+Adell: ¿El coliseo...? Nunca he oído hablar de él.
+Hanako: Oye, Taro, ¿el coliseo no será aquel edificio destartalado?
+Taro: Sí, seguramente es ese.
+Yukimaru: Oh, ¿conocéis su emplazamiento, pequeños? Os agradecería sobremanera que me instruyerais al respecto.
+Hanako: Claro. Creo que el número de la puerta dimensional era «GZ256».
+Yukimaru: Mmm, número de puerta GZ256. ...Enterada quedo, por ventura. Ah, habéis sido de gran ayuda. Jamás olvidaré este favor.
+Adell: ¿Ah, sí? Parece que tienes algo muy importante que hacer allí.
+Yukimaru: Así es. En esta ocasión se celebrará un torneo de combate organizado por el mismísimo rey demonio Zenon, por ventura.
+Adell: ¡¿Un torneo organizado por Zenon?!
+Yukimaru: En efecto. Al vencedor de esta memorable primera edición del torneo, ¡¡¡sorpresa, sorpresa!!!, se le concederá audiencia con el rey demonio Zenon, por ventura.
+Adell: ¡¿Una audiencia con Zenon?!
+Rozalin: ¡¿Es cierto?!
+Yukimaru: Una ocasión irrepetible de contemplar de cerca al legendario rey demonio Zenon, de quien se dice que es el ser más fuerte del universo, por ventura.
+Adell: ...No podríamos pedir una oportunidad mejor. Pero ¿no resulta todo demasiado oportuno para ser una coincidencia?
+Hanako: ¿Y qué más da? Así la historia avanza sin complicaciones.
+Rozalin: ¿Vas a participar tú en ese torneo?
+Yukimaru: Sin duda. Participaré para cumplir con mi misión de ninja, por ventura.
+Hanako: ¿Y eso de «por ventura» también forma parte de tu misión de ninja?
+Yukimaru: Para un ninja, lo más importante es el espíritu, por ventura. Especialmente para una ninja tan inexperta como servidora, lo primero es cultivar la actitud adecuada cada día... De ahí que diga «por ventura», por ventura.
+Taro: ¿Así se aprende a ser ninja? Creo que hasta yo podría llegar a serlo, por ventura.
+Yukimaru: ¿Eh? Vuestra merced es...
+Rozalin: ¿Q-qué sucede? ¿Tengo algo en el rostro?
+Yukimaru: Esa luz semejante a la nieve que mora en vuestros ojos... ¿Acaso perteneceréis a nuestro clan de la Nieve...? No, mas los supervivientes del clan de la Nieve...
+Rozalin: ¿De qué hablas? No conozco clan alguno de los tuyos.
+Yukimaru: Mmm, ¿así es, por ventura? El fulgor de vuestros ojos es ciertamente el de nuestro clan de la Nieve...
+Rozalin: Quizá mi madre tuviese alguna relación con ese clan del que hablas.
+Yukimaru: ¿De veras, por ventura? ¡Cuánto me conmueve haber encontrado a alguien que quizá pertenezca a mi propio clan! Cuando servidora haya cumplido felizmente su misión, quisiera conversar largamente con vos, por ventura. Ahora me despido. ¡Hasta la vista!
+Adell: ...Qué tipo tan peculiar.
+Taro: Oye, hermano, ¿qué vamos a hacer ahora?
+Adell: ...¡Nosotros también participaremos en el torneo!
+Rozalin: Una decisión natural. Sabiendo que es una ocasión para encontrarme con mi padre, no puedo dejarla pasar en silencio.
+Tink: ¡Disculpeeeen! Se me ha hecho tarde porque estaba lavándome el pelo esta mañana.
+Hanako: ¿Lavarte el pelo...? Con esa cabeza tuya, ¿qué tienes que lavarte?
+Tink: Ay, aunque uno tenga este aspecto, hay costumbres de toda la vida que no se pierden. Ja, ja.
+[Evento 603 | talk06_jp.dat | registro 924 | 0x2B316 | 1 ocurrencias]
+Taro: ¿Oh? ¿Qué es esto? Está completamente diferente de la última vez que vinimos.
+Rozalin: Con el poder mágico de mi padre, hasta erigir un castillo en una sola noche resulta sencillo. No hay motivo para sorprenderse.
+Adell: Pero ¿para qué habrá organizado un torneo de combate...? Me da un poco de mala espina.
+Rozalin: Los designios profundos de un rey demonio escapan al entendimiento del vulgo. No vale la pena pensar en ello.
+Hanako: Eso dices, pero a lo mejor solo ha sido un capricho.
+Interlocutor no identificado [probablemente Etna]: Vaya, ¿ustedes también participan?
+Adell: ¡T-tú...! ¡La deidad demoníaca Etna!
+Taro: ¿Esta es la deidad demoníaca Etna? ¿De verdad?
+Hanako: ¡No me lo creo! ¿Perdiste contra ella, hermano?
+Etna: Quién diría que volveríamos a encontrarnos en un sitio como este. ¿No será que estamos unidos por el destino más de lo que pensábamos?
+Rozalin: Hum. No existe vínculo alguno. No he olvidado lo que sucedió aquel día.
+Etna: ¿Eeh? ¿En serio? ¿Eres de las que guardan rencor? Lo de entonces fue entonces. Ahora no tenemos motivos para pelear, así que olvida lo pasado, ¿quieres?
+Adell: Qué conveniente para ti. ...¿Y a qué has venido? No pensarás participar en el torneo, ¿verdad?
+Etna: Ja, ja, ja. ¿Bromeas? Si participara, descubrirían inmediatamente mi identidad y se acabaría el torneo.
+Adell: ¿Entonces a qué has venido?
+Etna: Haré que participen los Prinnies y ganen el torneo. Luego me acercaré al rey demonio Zenon y lo liquidaré. ¿Qué te parece? Un plan perfecto, ¿no?
+Prinny: Mucho gusto, colega. Por lo pronto, pensamos dar lo mejor de nosotros.
+Adell: ¿Qué tiene eso de plan perfecto...? No parecen muy fiables.
+Etna: Ya lo sé. Si os toca luchar contra ellos, ¿podríais dejaros ganar?
+Rozalin: ¡I-idiota! ¿Crees que, sabiendo que tu propósito es hacer daño a mi padre, accederé a perder?
+Etna: Vamos, vamos. Hoy por ti, mañana por mí, ¿vale?
+Adell: ...No me vengas con ese «¿vale?».
+Etna: Bueno, pues eso. ¡Cuento con ustedes!
+Adell: ...Se ha ido.
+Rozalin: Desde el principio se avecinan complicaciones...
+[CM621] Primera ronda
+[Evento 604 | talk06_jp.dat | registro 926 | 0x2BE07 | 1 ocurrencias]
+Axel: ¡Bienvenidos al coliseo!
+Adell: ¡¿Axel?! ¿Qué haces tú aquí?
+Axel: Je, je. ¡Soy el presentador y árbitro del torneo! ¡En otras palabras, soy el dios de este coliseo!
+Rozalin: ¡¿Q-qué dices?!
+Axel: El propio rey demonio Zenon me pidió personalmente que el celebérrimo héroe oscuro, el gran Axel, presentara el torneo. Qué dura es la vida de una celebridad.
+Adell: ¿El propio rey demonio Zenon? ...Me huele a mentira.
+Directora: En realidad, se arrodilló ante los subordinados del rey demonio Zenon y les suplicó: «¡Haré cualquier cosa, pero contratadme!». También corren rumores de que se retransmitirá por televisión. Está desesperado por volver a salir en pantalla.
+Axel: ¡¡Aaargh!! ¡¡N-no lo cuentes, directora!! ¡¿Qué haremos si los niños pierden sus ilusiones por revelar los secretos del mundo de los adultos?!
+Adell: No creo que nadie haya depositado nunca ilusiones ni esperanzas en ti...
+Axel: ¡¿Qué?! ¡¿Crees que puedes hablarme de esa manera en este coliseo?! ¡Entonces te daré una lección! ¡¡¡Que comience ahora mismo la primera ronda!!!
+Adell: ¡¿Q-qué?! ¿La primera ronda sin más explicaciones?
+Axel: ¡Ja, ja, ja! ¡Ya te lo dije! ¡En este coliseo, yo soy el dios!
+Taro: ¿Q-qué hacemos, hermano?
+Adell: Hum... ¡Mejor, así nos ahorramos trámites innecesarios! No hace falta ni decirlo: ¡vamos a darlo todo para ganar!
+Rozalin: Pareces bastante contento, ¿no? En verdad eres un fanático de los combates.
+Adell: ¡N-no digas tonterías! ¡Lo hago para cumplir mi promesa contigo!
+Rozalin: Bueno, de palabra se puede decir cualquier cosa. Demuéstralo cumpliendo debidamente esa promesa.
+Hanako: Hermano, parece que ya han salido nuestros adversarios de la primera ronda.
+Axel: ¡Voy a presentarles a sus oponentes de la primera ronda! ¡Nada menos que los integrantes de la «Compañía de Héroes Invencibles»!
+Hanako: Vaya, invencibles, dicen. Qué poco convincente.
+Tink: Supongo que son héroes de otro mundo que han venido a derrotar al señor Zenon.
+Interlocutor no identificado (rostro 1120): ¡En efecto! ¡Somos la Compañía de Héroes Invencibles, y hemos venido de muy lejos para destruir al rey demonio Zenon! ¡Contemplad este equipo invencible y perfecto! ¡Espada invencible, armadura invencible, calzado invencible! ¡¿Qué os parece tanta invencibilidad?!
+Adell: Bueno, tampoco sé qué quieres que te diga...
+Tink: Parecen adversarios formidables. Señor Adell, ¿cómo piensa combatirlos?
+Adell: No me importa que sean invencibles o héroes. Me limitaré a aplastarlos de frente, en buena lid.
+Taro: Hermano... Pensemos un poco más en la estrategia.
+Adell: Una embestida frontal también es una estrategia perfectamente válida. No te preocupes. Déjamelo a mí.
+Rozalin: Hum... Fanático de los combates. Me gustaría conocer a sus padres.
+[Evento 605 | talk06_jp.dat | registro 928 | 0x2C828 | 1 ocurrencias]
+Adell: Para llamarse Compañía de Héroes Invencibles, han ofrecido sorprendentemente poca resistencia...
+Rozalin: Así es. Su equipo invencible también parecía del todo inútil.
+Interlocutor no identificado (rostro 1120): ¡Je, je, je! Al parecer, habéis entendido mal las cosas.
+Adell: ¡¿Qué dices?!
+Interlocutor no identificado (rostro 1120): ¡En realidad, el combate contra vosotros ha sido el debut de nuestra Compañía de Héroes Invencibles!
+Adell: ¡¿Qué?!
+Rozalin: ...Ya comprendo. Como era su primer combate, hasta entonces eran invencibles.
+Adell: ¿Qué clase de estupidez es esa...? Así que todo era un farol.
+Interlocutor no identificado (rostro 1120): ¡Jamás os olvidaremos! ¡Transmitiremos vuestra historia a la posteridad como los únicos guerreros que derrotaron a nuestra Compañía de Héroes Invencibles!
+Adell: No lo hagáis. Es una molestia. No me digas que todos los que participan en este torneo son como estos...
+Hombre enmascarado: ...Señor Zenon. El torneo de combate del coliseo ha comenzado sin contratiempos...
+Rey demonio Zenon: Bien...
+Hombre enmascarado: ...Según parece, los individuos que sospechamos vinculados con esa deidad demoníaca han superado ya la primera ronda...
+Rey demonio Zenon: ¿Ah, sí...?
+Hombre enmascarado: ...Además, parece que se han infiltrado algunos elementos subversivos que atentan contra vuestra vida...
+Rey demonio Zenon: Dejadlos hacer... De todos modos, están destinados a morir.
+Hombre enmascarado: ...Como ordenéis, majestad...
+Rey demonio Zenon: ¡Je, je, je...! ¡¡¡Ja, ja, ja, ja, ja!!!
+[CM62B] Entre combates
+[Evento 613 | talk06_jp.dat | registro 944 | 0x2FF32 | 1 ocurrencias]
+Axel: Esta es la sala de espera de los participantes del torneo. No les dejaremos regresar a sus casas hasta que termine, así que ¡ténganlo presente! ¡No se preocupen, disponen de todas las instalaciones necesarias: hospital, tiendas, Asamblea Oscura y demás! Cuando estén preparados para luchar, ¡hablen con la Guía dimensional! ¡Eso es todo!
+[Evento 2002341 | talk01_jp.dat | registro 745 | 0x1F382 | 13 ocurrencias]
+Interlocutor no identificado (rostro 2969): ¿Tú también participas en el torneo? Menudo temerario.
+Adell: Hum, ya lo verás. ¡Voy a ganar el torneo!
+[Evento 2002341 | talk01_jp.dat | registro 746 | 0x1F410 | 13 ocurrencias]
+Interlocutor no identificado (rostro 2969): ¿Tú también participas en el torneo? Menudo temerario.
+[Evento 2002342 | talk01_jp.dat | registro 747 | 0x1F462 | 13 ocurrencias]
+Interlocutor no identificado (rostro 2969): Quién diría que unos enclenques como ustedes seguirían en el torneo. ¿De verdad pretenden ganar?
+Adell: ¡Por supuesto!
+[Evento 2002342 | talk01_jp.dat | registro 748 | 0x1F4F7 | 13 ocurrencias]
+Interlocutor no identificado (rostro 2969): Quién diría que unos enclenques como ustedes seguirían en el torneo. ¿De verdad pretenden ganar?
+[Evento 2002351 | talk01_jp.dat | registro 759 | 0x1F8B5 | 13 ocurrencias]
+Interlocutor no identificado (rostro 2944): Parecen bastante débiles. Si fuera posible, me gustaría combatir contra ustedes.
+Tink: ¡Oh, será todo un placer cruzar armas con usted! ¡Maltráteme cuanto desee!
+[Evento 2002351 | talk01_jp.dat | registro 760 | 0x1F96D | 13 ocurrencias]
+Interlocutor no identificado (rostro 2944): Parecen bastante débiles. Si fuera posible, me gustaría combatir contra ustedes.
+[Evento 2002352 | talk01_jp.dat | registro 761 | 0x1F9CF | 13 ocurrencias]
+Interlocutor no identificado (rostro 2944): ¡Aaah! ¡He perdido! ¡Qué rabia! ¡Iiiih! ¡Estoy furiosa! ¡No lo perdonaré! ¡¿Por qué?! ¡¿Cómo es posible?!
+Rozalin: Para expresarlo de manera sencilla: «porque eres débil».
+Interlocutor no identificado (rostro 2944): ¡¡¡NOOOOO!!!
+[Evento 2002352 | talk01_jp.dat | registro 762 | 0x1FAAA | 13 ocurrencias]
+Interlocutor no identificado (rostro 2944): ¡Aaah! ¡He perdido! ¡Qué rabia! ¡Iiiih! ¡Estoy furiosa! ¡No lo perdonaré! ¡¿Por qué?! ¡¿Cómo es posible?!
+[Evento 2002361 | talk01_jp.dat | registro 773 | 0x1FDC8 | 13 ocurrencias]
+Interlocutor no identificado (rostro 2949): Uf, colega. No hay quien siga el ritmo a las exigencias disparatadas de la señorita Etna.
+Rozalin: También vosotros pasáis muchas penalidades.
+[Evento 2002361 | talk01_jp.dat | registro 774 | 0x1FE4E | 13 ocurrencias]
+Interlocutor no identificado (rostro 2949): Uf, colega. No hay quien siga el ritmo a las exigencias disparatadas de la señorita Etna.
+[Evento 2002362 | talk01_jp.dat | registro 775 | 0x1FEAE | 13 ocurrencias]
+Interlocutor no identificado (rostro 2949): Habían prometido dejarse ganar. No tienen corazón ni compasión, colega.
+Adell: ¡No recuerdo haber prometido nada semejante!
+[Evento 2002362 | talk01_jp.dat | registro 776 | 0x1FF2C | 13 ocurrencias]
+Interlocutor no identificado (rostro 2949): Habían prometido dejarse ganar. No tienen corazón ni compasión, colega.
+[Evento 2002371 | talk01_jp.dat | registro 786 | 0x201B3 | 13 ocurrencias]
+Interlocutor no identificado (rostro 2951): ¡Hurra, hurra! De algún modo hemos superado la primera ronda, colega. Nos hemos librado del castigo de la señorita Etna.
+[Evento 2002372 | talk01_jp.dat | registro 787 | 0x20231 | 13 ocurrencias]
+Interlocutor no identificado (rostro 2951): ¡A quienes pierdan el combate les espera un castigo espantoso! ¡Esa es la férrea ley impuesta a los subordinados de la señorita Etna, colega!
+[Evento 2002381 | talk01_jp.dat | registro 797 | 0x204AE | 13 ocurrencias]
+Interlocutor no identificado (rostro 2946): ¡Si gano el torneo, saltaré al estrellato! ¡Convertirme en una ídolo ya no será un sueño!
+Hanako: ¡Bah! ¡No te cederé el puesto de ídolo!
+Rozalin: ¿En qué clase de competición participáis vosotras?
+[Evento 2002381 | talk01_jp.dat | registro 798 | 0x2056F | 13 ocurrencias]
+Interlocutor no identificado (rostro 2946): ¡Si gano el torneo, saltaré al estrellato! ¡Convertirme en una ídolo ya no será un sueño!
+[Evento 2002382 | talk01_jp.dat | registro 799 | 0x205CF | 13 ocurrencias]
+Interlocutor no identificado (rostro 2946): Mmm, quizá le he pegado demasiado fuerte. Parece que le he dado en un mal sitio.
+[Evento 2002391 | talk01_jp.dat | registro 808 | 0x20790 | 13 ocurrencias]
+Interlocutor no identificado (rostro 2965): ¡Guau, guau! ...Aunque no soy un perro.
+Taro: Pues no deberías hacerlo.
+Interlocutor no identificado (rostro 2965): ...Tienes toda la razón.
+[Evento 2002391 | talk01_jp.dat | registro 809 | 0x20823 | 13 ocurrencias]
+Interlocutor no identificado (rostro 2965): ¡Guau, guau! ...Aunque no soy un perro.
+[Evento 2002392 | talk01_jp.dat | registro 810 | 0x20871 | 13 ocurrencias]
+Interlocutor no identificado (rostro 2965): ¡Dejen que nosotros también nos equipemos espadas, pistolas y demás!
+Tink: ¡¿Ih?! P-pero ¿por qué me dice eso a mí...?
+[Evento 2002392 | talk01_jp.dat | registro 811 | 0x208FB | 13 ocurrencias]
+Interlocutor no identificado (rostro 2965): ¡Dejen que nosotros también nos equipemos espadas, pistolas y demás!
