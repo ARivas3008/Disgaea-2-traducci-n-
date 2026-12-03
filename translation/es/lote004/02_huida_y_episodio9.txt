@@ -1,0 +1,187 @@
+DISGAEA 2 PORTABLE — LOTE 004 — Parte 2
+Fuente: líneas 8781–9508 del guion japonés consolidado. Versión de lectura; revisión técnica pendiente.
+
+[CM823] Lugar de ejecución de los vencedores
+[Nota de extracción: no se ha identificado un bloque independiente para esta sección. Véanse las secciones contiguas o el apéndice.]
+[CM824] Sala del juicio corrompido
+[Evento 805 | talk08_jp.dat | registro 932 | 0x2C272 | 1 ocurrencias]
+Yukimaru: Las medidas de vigilancia no eran tan rigurosas como imaginaba, por ventura. Gracias a ello nos hemos salvado, por ventura.
+Adell: N-ni siquiera te falta el aliento... Es admirable, Yukimaru.
+Yukimaru: A fin de cuentas, servidora es una ninja, por ventura. Mi entrenamiento es distinto.
+Adell: ¿Y ustedes? ¿Están bien?
+Rozalin: E-es evidente... ¿Con quién crees que estás hablando?
+Hanako: Yo estoy empapada de sudor. ¡Quiero volver a casa y darme una ducha!
+Taro: A mí ya no me responden las piernas...
+Tink: Ja, ja, ja. Qué duro es andar sobre dos piernas. Como yo iba flotando, ha sido muy cómodo.
+Mujer enmascarada: ...
+Adell: Maldición... Ya decía yo que no iba a ser tan fácil.
+Mujer enmascarada: ...Marchaos...
+Adell: ¿Eh...?
+Rozalin: ¿Q-qué significa esto...? ¿Vas a dejarnos escapar?
+Mujer enmascarada: ...
+Rozalin: ¿Es una orden de mi padre? ¿Verdad que sí? Después de todo, mi padre se preocupa por mí...
+Mujer enmascarada: ...El señor Zenon está combatiendo contra la deidad demoníaca Etna. Aprovechad ahora para escapar...
+Rozalin: Ya veo... Mi padre no está en condiciones de preocuparse por mí...
+Adell: ¿Por qué...? ¿Por qué nos ayuda una y otra vez? En realidad, usted no es una subordinada de Zenon, ¿verdad? Antes era humana, ¿no...? Entonces, venga con nosotros...
+Mujer enmascarada: ...Marchaos deprisa...
+Adell: ¡O-oye...!
+Yukimaru: ¡Señor Adell! No conviene demorarnos, por ventura.
+Adell: S-sí...
+Hanako: ¡Ya lo veo! ¡Estamos llegando a la salida!
+[CM830] Epílogo del episodio 8
+[Evento 806 | talk08_jp.dat | registro 934 | 0x2CB1D | 1 ocurrencias]
+Señor Conejo: Interrumpimos la emisión para ofrecerles una noticia de última hora. No se admiten protestas.
+Texto en pantalla [inferido]: [En blanco]
+Señor Conejo: Esta madrugada ha sido derrotado el rey demonio Zenon. Quien ha vencido al legendario Dios de los Reyes Demonio es, según parece, una deidad demoníaca que responde al nombre de Etna. Y resulta doblemente sorprendente que quien ha obtenido esta extraordinaria exclusiva haya sido nada menos que el señor Axel, a quien se daba por muerto. Por otra parte, ha sido detenido el productor de televisión que había ocultado deliberadamente la supervivencia del señor Axel. Ha confesado haber cometido el delito por temor a que se descubriera que había malversado una considerable cantidad del presupuesto del programa de viajes protagonizado por el señor Axel. También se ha puesto en entredicho la negligencia de la investigación de la policía demoníaca. Cabe esperar que la milagrosa reaparición del señor Axel siga teniendo repercusiones en numerosos ámbitos.
+Texto en pantalla [inferido]: [En blanco]
+Señor Conejo: El propio señor Axel ha declarado: «La verdad es siempre una sola. ¡Yo soy el verdadero héroe oscuro!», y se le ha subido la fama a la cabeza. Al parecer, el señor Axel está recibiendo una avalancha de ofertas de distintas cadenas y productoras. El héroe oscuro que llegó a tocar fondo ha resurgido como el ave fénix. Todo un sueño demoníaco hecho realidad.
+Interlocutor no identificado (rostro 6330): ...
+Señor Conejo: Después de la publicidad, les ofreceremos todos los detalles del estreno de la nueva canción que el señor Axel impuso durante la rueda de prensa...
+Interlocutor no identificado [Laharl por contexto]: ¡Maldita Etna...! Me preguntaba qué estaría haciendo después de largarse del castillo, y resulta que está en un lugar como ese... ¡Es mi vasalla y no hace más que actuar por su cuenta! ¡No se lo perdonaré! ¡No se lo perdonaré! ¡Le enseñaré cuál es su lugar! ¡Yo, el más terrible de los reyes demonio, el gran Laharl! ¡¡JA, JA, JA, JA, JA!!
+[CM900] Episodio 9
+[Evento 901 | talk09_jp.dat | registro 920 | 0x2996B | 1 ocurrencias]
+Interlocutor no identificado [probablemente Etna]: ¡Oigan, ustedes!
+Adell: ¡¿La deidad demoníaca Etna?!
+Etna: He derrotado al rey demonio Zenon.
+Rozalin: ¡¿Q-q-qué dices?! ¡N-no puede ser! ¿Mi padre...?
+Adell: ¿Tú has derrotado a Zenon...? ...Pero no parece que se haya deshecho la maldición.
+Etna: ¡Eso! ¡Es lo que no cuadra! ¡Con lo que me ha costado derrotar a Zenon, mi título no cambia al de «Dios de los Reyes Demonio»! ¡Es más, ni siquiera me convierto en «rey demonio»! Que haya derrotado a Zenon y siga siendo una «deidad demoníaca» no tiene sentido, se mire por donde se mire. ¿Verdad?
+Adell: Bueno, tampoco sé qué quieres que te diga.
+Etna: ¡Caray! ¡Contigo no se puede hablar! Oye, tú. ¿Ese era el verdadero rey demonio Zenon?
+Rozalin: E-eso... Pareció reconocerme como princesa en cuanto me vio, así que di por hecho que era el verdadero...
+Etna: Ah, claro. Nunca habías visto a tu padre, ¿no?
+Rozalin: ...
+Etna: ¡Aaah! ¡Y yo que creía que preguntándote saldría de dudas! ¡Qué rabia!
+Adell: A lo mejor... ¿No sería ese tipo un impostor que se hacía pasar por Zenon?
+Rozalin: Así es... ¡Sin duda ha de ser así! ¡Mi padre jamás me habría dicho semejantes cosas! ¡Aquel era un impostor!
+Etna: Un impostor... Eso explicaría que no cambiara mi título.
+Yukimaru: Mmm. Esta Yukimaru ha cometido el mayor error de su vida, por ventura. ¡Haber confundido al enemigo de mi clan...!
+Etna: Aaah. Con lo contenta que estaba de haber liquidado al rey demonio Zenon. Qué lástima.
+Prinny: Vamos, vamos, señorita Etna. Tarde o temprano encontraremos al verdadero, colega.
+Etna: Sí. Voy a comer algún dulce para despejarme.
+Prinny: Bueno, señores. Disculpen las molestias, colega.
+Hanako: Oye, hermano. Si ese era un impostor, ¿dónde estará el verdadero rey demonio Zenon?
+Adell: Ni idea. ¿Qué vamos a hacer ahora...?
+Mamá: Pues invoquen al rey demonio Zenon y listo.
+Taro: ¡Ah, mamá!
+Adell: ¿Invocarlo? Ya fracasamos una vez. ¿Y vamos a pasarnos otros tantos años preparándolo?
+Tink: Por muy hábil invocadora que sea la señora, ¿no será imposible invocar tan fácilmente al verdadero rey demonio Zenon?
+Mamá: Para invocar específicamente al «rey demonio Zenon», sí que necesitaríamos años de preparación. Pero si formulamos bien las condiciones de invocación, resulta sorprendentemente sencillo. Por ejemplo, no es tan difícil invocar a alguien con la condición de que sea «el ser más fuerte del mundo». Así podríamos invocar al rey demonio Zenon, ¿no?
+Rozalin: ¿E-es cierto? ¡Podrías habérnoslo dicho antes!
+Mamá: Pero para invocar al «ser más fuerte del mundo» hacen falta materiales a la altura.
+Taro: ¡No quiero volver a sacrificar años de mi vida!
+Mamá: Esta invocación no necesita años de vida, sino una parte del cuerpo de un demonio que posea un enorme poder mágico. Por ejemplo, una «Garra de rey demonio» sería ideal.
+Tink: Esto, señora... ¿No es precisamente que tenemos dificultades porque no encontramos a ese rey demonio?
+Mamá: Si no podemos conseguir una garra de rey demonio, también servirá una «Garra de deidad demoníaca» que posea un poder mágico equivalente.
+Adell: Una «Garra de deidad demoníaca» con un poder equivalente al de un rey demonio... Si hay alguna deidad demoníaca así...
+Rozalin: ¡La deidad demoníaca Etna!
+Adell: ¡Bien! ¡Vayamos tras ella!
+[CM910] Conversaciones en la base y preparativos
+[Evento 902 | talk09_jp.dat | registro 922 | 0x2A605 | 1 ocurrencias]
+Taro: ¡Alteza! He averiguado adónde ha ido Etna. Le pregunté a la Guía dimensional y, por lo visto, ha ido a «Alche City», situada en la dirección de puerta «JK548».
+Rozalin: Oh. Bien hecho, Taro.
+Adell: Ahora falta ver si, cuando encontremos a Etna, nos dará de buena gana una «Garra de deidad demoníaca»...
+[Evento 2002109 | talk01_jp.dat | registro 309 | 0x141DA | 13 ocurrencias]
+Papá: Me cuesta creer que el rey demonio Zenon haya sido derrotado. Si hubiera sido así, ya habríamos recuperado nuestros recuerdos y nuestro aspecto original...
+Adell: ...Es verdad. Pero tampoco me parece que Etna esté mintiendo...
+Yukimaru: Después de todo, ¿era un impostor aquel Zenon que vimos en el coliseo, por ventura?
+[Evento 2002109 | talk01_jp.dat | registro 310 | 0x1430C | 13 ocurrencias]
+Papá: Me cuesta creer que el rey demonio Zenon haya sido derrotado. Si hubiera sido así, ya habríamos recuperado nuestros recuerdos y nuestro aspecto original...
+[Evento 2002109 | talk01_jp.dat | registro 311 | 0x143A7 | 13 ocurrencias]
+Interlocutor no identificado (rostro 6300): ¡Salve, tetas!
+Adell: ¡¿Q-qué?! ¿Qué le pasa a eso?
+Papá: Este bulto ha empezado a hablar de repente y no sé qué hacer... No para de decir cosas inapropiadas... Así no puedo ir a visitar la clase de los niños.
+[Evento 2002129 | talk01_jp.dat | registro 350 | 0x153CA | 13 ocurrencias]
+Mamá: Para invocar al «ser más fuerte del mundo» necesitamos materiales del mismo nivel que los necesarios para invocar a un demonio de la categoría de rey demonio. Cuando invocamos por primera vez al rey demonio Zenon, utilicé un «Hueso de dragón demoníaco» como material. Resulta que estaba guardado en el armario de casa, pero ¿cómo habrá llegado una cosa así allí? ¡Qué suerte!, ¿verdad?
+Adell: ¿Eso significa que alguien de este pueblo derrotó a un dragón demoníaco? ...No puede ser.
+[Evento 2002129 | talk01_jp.dat | registro 351 | 0x1553E | 13 ocurrencias]
+Mamá: Para invocar al «ser más fuerte del mundo» necesitamos materiales del mismo nivel que los necesarios para invocar a un demonio de la categoría de rey demonio. Cuando invocamos por primera vez al rey demonio Zenon, utilicé un «Hueso de dragón demoníaco» como material. Resulta que estaba guardado en el armario de casa, pero ¿cómo habrá llegado una cosa así allí? ¡Qué suerte!, ¿verdad?
+[Evento 2002129 | talk01_jp.dat | registro 352 | 0x15668 | 13 ocurrencias]
+Mamá: El bulto de papá es bastante genial, ¿verdad?
+[Evento 2002329 | talk01_jp.dat | registro 708 | 0x1E567 | 13 ocurrencias]
+Interlocutor no identificado (rostro 2921): ¡De repente me han entrado unas ganas irresistibles de armar destrozos! ¡¡Ya no aguanto más!!
+Rozalin: ¡O-oye! ¡Cálmate!
+Adell: ¿Qué está pasando...? ¿Se está haciendo más fuerte la maldición del rey demonio Zenon...?
+[Evento 2002329 | talk01_jp.dat | registro 709 | 0x1E632 | 13 ocurrencias]
+Interlocutor no identificado (rostro 2921): ¡De repente me han entrado unas ganas irresistibles de armar destrozos! ¡¡Ya no aguanto más!!
+[Evento 2002249 | talk01_jp.dat | registro 563 | 0x1AE14 | 13 ocurrencias]
+Interlocutor no identificado (rostro 2900): Desde ayer se me olvidan las cosas de repente. Ay, qué horror. ¿Será la edad...?
+[Evento 2002229 | talk01_jp.dat | registro 524 | 0x19E0A | 13 ocurrencias]
+Interlocutor no identificado (rostro 2903): Me he enterado, Adell. Dicen que has ganado el torneo. ¡Eso es impresionante!
+Tink: ¡Ejem! Eso ha sido posible gracias a la ayuda de este servidorcito, ¡el gran Tink, el dragón exterminador!
+Hanako: ...¿Tanto destacaste tú?
+[Evento 2002229 | talk01_jp.dat | registro 525 | 0x19F11 | 13 ocurrencias]
+Interlocutor no identificado (rostro 2903): Me he enterado, Adell. Dicen que has ganado el torneo. ¡Eso es impresionante!
+[Evento 2002209 | talk01_jp.dat | registro 488 | 0x18EF7 | 13 ocurrencias]
+Interlocutor no identificado (rostro 2902): ¡Oye, oye, escucha! ¡El héroe oscuro Axel ha resurgido como el ave fénix! ¡Eso sí que es un héroe oscuro! ¡Es mi ídolo!
+Hanako: ¿Qué tiene ese tipo para que lo admires?
+Adell: ...En todo caso, parece que él también ha conseguido su objetivo. Ya estamos en paz.
+[Evento 2002209 | talk01_jp.dat | registro 489 | 0x1901B | 13 ocurrencias]
+Interlocutor no identificado (rostro 2902): ¡Oye, oye, escucha! ¡El héroe oscuro Axel ha resurgido como el ave fénix! ¡Eso sí que es un héroe oscuro! ¡Es mi ídolo!
+[Evento 2002269 | talk01_jp.dat | registro 597 | 0x1B9D4 | 13 ocurrencias]
+Interlocutor no identificado (rostro 2904): Si lanzas a un enemigo contra otro, se fusionarán y subirán de nivel. Es peligroso, pero es una técnica útil cuando quieres combatir contra adversarios poderosos.
+[Evento 2002309 | talk01_jp.dat | registro 670 | 0x1D568 | 13 ocurrencias]
+Interlocutor no identificado (rostro 2920): Dicen que el rey demonio Zenon ha sido derrotado y, sin embargo, sigo siendo un demonio. ¿Significa eso que me he convertido en demonio en cuerpo y alma? Curiosamente, por alguna razón no me desagrada.
+Taro: Te has acostumbrado por completo a la vida de demonio.
+[Evento 2002309 | talk01_jp.dat | registro 671 | 0x1D653 | 13 ocurrencias]
+Interlocutor no identificado (rostro 2920): Dicen que el rey demonio Zenon ha sido derrotado y, sin embargo, sigo siendo un demonio. ¿Significa eso que me he convertido en demonio en cuerpo y alma? Curiosamente, por alguna razón no me desagrada.
+[Evento 2002189 | talk01_jp.dat | registro 449 | 0x17CC2 | 13 ocurrencias]
+Interlocutor no identificado (rostro 2901): ¡¿Dicen que han derrotado al rey demonio Zenon?! Entonces, ¿por qué mis recuerdos se están volviendo aún más confusos...? No logro recordar a mi familia...
+Adell: ¿Qué...? ¿Quieres decir que te han arrebatado todavía más recuerdos?
+Rozalin: ...
+[Evento 2002189 | talk01_jp.dat | registro 450 | 0x17DB3 | 13 ocurrencias]
+Interlocutor no identificado (rostro 2901): ¡¿Dicen que han derrotado al rey demonio Zenon?! Entonces, ¿por qué mis recuerdos se están volviendo aún más confusos...? No logro recordar a mi familia...
+[Evento 2002289 | talk01_jp.dat | registro 633 | 0x1C668 | 13 ocurrencias]
+Interlocutor no identificado (rostro 2905): Parece que los rumores acerca de la deidad demoníaca Etna, que derrotó al rey demonio Zenon, se están extendiendo a otros mundos demoníacos. Según cómo vayan las cosas, podría ocurrir que los reyes demonio de otros mundos invadieran Veldime...
+Yukimaru: Mmm, ¡eso sería muy grave, por ventura!
+Tink: Bueno, si ocurre, bastará con salir huyendo o pedirles que nos admitan entre los suyos, ¿no? Ja, ja, ja.
+[Evento 2002289 | talk01_jp.dat | registro 634 | 0x1C7C8 | 13 ocurrencias]
+Interlocutor no identificado (rostro 2905): Parece que los rumores acerca de la deidad demoníaca Etna, que derrotó al rey demonio Zenon, se están extendiendo a otros mundos demoníacos. Según cómo vayan las cosas, podría ocurrir que los reyes demonio de otros mundos invadieran Veldime...
+[Evento 2002169 | talk01_jp.dat | registro 413 | 0x16E7A | 13 ocurrencias]
+Interlocutor no identificado (rostro 2906): ¡Qué suerte que la señorita Etna no me descubriera holgazaneando, colega! ¿Y si sigo holgazaneando así por toda la eternidad, colega?
+Yukimaru: ¡¿C-cómo?! ¿Este singular pingüino habla, por ventura?
+Interlocutor no identificado (rostro 2906): Hablo, por ventura, colega.
+[Evento 2002169 | talk01_jp.dat | registro 414 | 0x16F64 | 13 ocurrencias]
+Interlocutor no identificado (rostro 2906): ¡Qué suerte que la señorita Etna no me descubriera holgazaneando, colega! ¿Y si sigo holgazaneando así por toda la eternidad, colega?
+[CM920] Mapas de combate y conversaciones durante el viaje
+[Nota de extracción: no se ha identificado un bloque independiente para esta sección. Véanse las secciones contiguas o el apéndice.]
+[CM921] La ciudad caída
+[Evento 903 | talk09_jp.dat | registro 924 | 0x2A83A | 1 ocurrencias]
+Adell: Así que esto es Alche City...
+Hanako: Gracias a la alquimia, antes vivía aquí muchísima gente y había un ambientazo. Pero también hacían un montón de experimentos malos y, por culpa de eso, dicen que desaparecieron los habitantes.
+Yukimaru: La ley del auge y la decadencia... Cuánto sabes, pequeña, por ventura.
+Hanako: No soy «pequeña», soy Hanako. Solo lo aprendí leyendo los libros de papá.
+Rozalin: Mas ¿qué habrá venido a hacer Etna a un lugar como este?
+Prinny: La señorita Etna no tiene remedio, colega. Mudarse así, de repente... Por mucho que se haya cansado de vivir en una tienda de campaña, ocupar esta ciudad que no ha hecho nada malo... ¡No tiene corazón, colega!
+Adell: ¡Ah! ¡Oye, espera!
+Rozalin: No era necesario que huyera... Qué pingüinos tan maleducados.
+Adell: Pero si están aquí, eso significa que también está la deidad demoníaca Etna.
+[Evento 904 | talk09_jp.dat | registro 926 | 0x2ACA6 | 1 ocurrencias]
+Hombre enmascarado: ...Mira. El señor Zenon está resucitando...
+Mujer enmascarada: ...Pese a haber sufrido daños tan graves...
+Hombre enmascarado: ...Mientras existan humanos, el señor Zenon jamás perecerá...
+Mujer enmascarada: ...Aumentará de nuevo el número de humanos que caen en las tinieblas... Sin embargo, si les arrebata aún más conciencia, ¿no será difícil mantenerlos bajo su dominio...?
+Hombre enmascarado: ...Eso no es algo que deba preocuparnos. Somos nosotros quienes estamos sometidos...
+Mujer enmascarada: ...Últimamente me pregunto si de verdad está bien seguir así... Si no habremos olvidado algo importante. Empecé a pensar así cuando conocí a aquel joven.
+Hombre enmascarado: ...¿Un joven...?
+Mujer enmascarada: ...Sí. Un joven de mirada extraordinariamente limpia...
+Papá: ¡Ah! ¡Ya lo recuerdo!
+Mamá: ¿Q-qué te pasa de repente? ¿Te has acordado... de lo desapercibido que pasas?
+Papá: Qué cruel eres, mamá. ¡No, no es eso! ¡He recordado a los padres de Adell!
+Mamá: ¡¿De verdad?! ¡A ver, a ver! ¿Cómo eran?
+Papá: ¿Eh...? ¿Qué era?
+Mamá: ¡Cómo que qué era! ¿Cómo eran los padres de Adell?
+Interlocutor no identificado (rostro 6300): ¡¡Me encantan las tetas!!
+Mamá: ...¿P-papá?
+Papá: ¡N-no, no he sido yo! ¡Este bulto de mi pecho ha empezado a hablar de repente...!
+Rozalin: ¿Hm? ¿A qué viene este ambiente tan inquietante?
+Hanako: ¿Eh? Taro, ¿no te han crecido un poco los cuernos?
+Taro: ¿Eeeh? Serán imaginaciones tuyas. ¿No te han crecido a ti las alas, Hanako?
+Hanako: ¿Ah, sí? ¡Qué suerte! Parece que he dado otro paso hacia convertirme en una mujer adulta. [￥]
+Yukimaru: Mmm... ¿Qué era esa presencia maligna de hace un instante...?
+Adell: ¿Tú también lo has notado? Parece que la maldición de Zenon se ha hecho más fuerte...
+Yukimaru: Señor Adell, parece que no os afecta la maldición de Zenon, ¿no es así, por ventura?
+Adell: Sí. La maldición de Zenon no tiene efecto sobre mí.
+Yukimaru: ¿Oh? ¿Es una facultad innata, por ventura? ¿Alguna clase de magia defensiva, por ventura?
+Adell: No, ni yo mismo lo sé. Parece que nací así...
+Yukimaru: Oh, es algo muy interesante, por ventura. Quizá seáis el héroe elegido para derrotar al rey demonio Zenon, señor Adell.
