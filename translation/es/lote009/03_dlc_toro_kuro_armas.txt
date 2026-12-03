@@ -1,0 +1,88 @@
+DISGAEA 2 PORTABLE — LOTE 009 — Parte 3
+Fuente: líneas 33894–34212. DLC auténticos; se conservan las siete escenas de demostración, no se confunden con los diálogos de la Asamblea.
+
+[DLC12] Visita de Toro y Kuro y conversaciones en la aldea
+[Evento 2666001 | talk00.dat | registro 882 | 0x162A2 | DL_JP_00.EDAT]
+Toro: Encantado de conocerlos, miau. Soy Toro, el gato de Toro Station, miau. Hoy he venido a pedirles un favor, miau. Este... He oído que Holt es una aldea apacible, alegre y agradable, miau. ¡Por eso me gustaría presentar Holt en Toro Station, miau! ¡Quisiera visitar la aldea para hacer un reportaje, miau! ¿Me concederán este favor, miau?
+[Evento 2666011 | talk00.dat | registro 883 | 0x1640F | DL_JP_00.EDAT]
+Toro: ¡Bien! ¡Voy para allá ahora mismo, miau! ¡Vamos con el reportaje de Toro sobre el terreno, miau!
+[Evento 2667001 | talk00.dat | registro 885 | 0x164BB | DL_JP_00.EDAT]
+Kuro: ¡Encantado, miau! ¡Soy Kuro, el gato de Toro Station, miau! Según los rumores, en Holt hay unas señoritas sexis y de curvas voluptu... Ejem, ejem... He oído que hay muchísimos lugares de interés turístico, así que me gustaría ir de visita, miau. Un protagonista no sería capaz de rechazar una petición del gran Kuro, ¿verdad, miau?
+[Evento 2667011 | talk00.dat | registro 886 | 0x165FC | DL_JP_00.EDAT]
+Kuro: ¡Miaaau! ¡Me hierve la sangre hasta consumirme, miau! ¡Voy para allá ahora mismo, miau! ¡Quiero ver cuanto antes a esas señor... Ejem, ejem, digo, los lugares turísticos, miau!
+[Evento 2002900 | talk00.dat | registro 954 | 0x1997B | DL_JP_00.EDAT]
+Toro: ¡Es la aldea de Holt, miau! ¡Es un lugar tan alegre y agradable que entran ganas de salir corriendo a jugar, miau!
+[Evento 2002901 | talk00.dat | registro 955 | 0x199E9 | DL_JP_00.EDAT]
+Toro: ¡Quiero disfrutar de la vida en Holt como todos los demonios, miau! Pero me da demasiada vergüenza hacer cosas como levantarles la falda a las chicas, miau.
+[Evento 2002902 | talk00.dat | registro 956 | 0x19A83 | DL_JP_00.EDAT]
+Toro: Papá y Mamá me tratan estupendamente, miau. [￥] ¡A Toro también le gustaría tener unos padres así, miau!
+[Evento 2002903 | talk00.dat | registro 957 | 0x19B0B | DL_JP_00.EDAT]
+Toro: Ayer vi un programa llamado SatelliTV, miau. ¿No podríamos pedirles que emitan también Toro Station, miau?
+[Evento 2002904 | talk00.dat | registro 958 | 0x19B8B | DL_JP_00.EDAT]
+Toro: ¡La comida que prepara Hanako está requetebuena, miau! ¡Me hace muchísima ilusión cada comida del día, miau! [￥]
+[Evento 2002910 | talk00.dat | registro 959 | 0x19C15 | DL_JP_00.EDAT]
+Kuro: Un accesorio rojo es la marca del protagonista. Adell debería seguir mi ejemplo y convertirse en un protagonista ejemplar, miau.
+[Evento 2002911 | talk00.dat | registro 960 | 0x19C95 | DL_JP_00.EDAT]
+Kuro: ¡Estoy intentando batir el récord demoníaco de tocar timbres y salir corriendo, miau! ¡No pienso perder contra Axel, miau!
+[Evento 2002912 | talk00.dat | registro 961 | 0x19D11 | DL_JP_00.EDAT]
+Kuro: Esta sí que es una buena aldea, con tantas señoritas de curvas voluptuosas, miau. Ha merecido la pena traer la cámara, miau.
+[Evento 2002914 | talk00.dat | registro 963 | 0x19E09 | DL_JP_00.EDAT]
+Kuro: A mí también me gustaría hacerme llamar el Rey Demonio Negro y dominar algún mundo, miau. ¡Y entonces me montaría un harén solo para mí, miau!
+
+[DLC13] Armas de Toro y Kuro y Asamblea Oscura
+[Evento 2668001 | talk00.dat | registro 888 | 0x1671C | DL_JP_00.EDAT]
+Toro: Hola, miau. ¿Cómo están todos, miau? Hoy he traído un regalo para quienes luchan a diario contra el estrés de la sociedad, miau. ¡Se llama «Puño de Toro»! ¡Ese nombre con aires de fin de siglo me hace palpitar el corazón, miau! ¡Si aprueban la propuesta, se lo regalaré, miau! ¿Qué les parece, miau?
+[Evento 2668011 | talk00.dat | registro 889 | 0x1682B | DL_JP_00.EDAT]
+Toro: ¡Qué ilusión que el señor Adell y sus compañeros vayan a utilizarlo, miau! ¡Adelante, úsenlo, miau! Es tan bonito que hasta aliviará su estrés cuando lo utilicen, miau. ¡Espero que les guste, miau!
+[Evento 2669001 | talk00.dat | registro 891 | 0x16966 | DL_JP_00.EDAT]
+Kuro: ¡Hola, miau! Hoy vengo a entregarles un divertido regalo de mi parte, miau. ¡Se llama «Espada de Kuro», miau! ¡Una espada ilustre y de noble linaje que lleva mi nombre, miau! Quien no la consiga no puede llamarse coleccionista de objetos, miau. ¡No les queda más remedio que aprobar la propuesta, miaaau!
+[Evento 2669011 | talk00.dat | registro 892 | 0x16A80 | DL_JP_00.EDAT]
+Kuro: Ahora estaremos juntos todos los días, miau. Esta espada lleva todo mi cariño. Si fuera posible, me gustaría que la utilizase alguna señorita sexi, miau. [￥]
+[Evento 2670001 | talk00.dat | registro 894 | 0x16B8F | DL_JP_00.EDAT]
+Toro: ¡Hola, miau! ¿Cómo están todos, miau? ¡He traído un regalo para los prudentes que prefieren atacar desde lejos, pinchacito a pinchacito, miau! ¡Se llama «Lanza de Toro»! ¡Me encantaría que la usaran, miau! Ah, pero conseguirla no les permitirá conquistar el mundo ni nada parecido, miau. Ténganlo en cuenta de antemano, miau.
+[Evento 2670011 | talk00.dat | registro 895 | 0x16CD8 | DL_JP_00.EDAT]
+Toro: ¡Bien, bien! ¡Adelante, úsenla, miau! Naturalmente, si mejoran el arma, se hará más fuerte, miau. ¡Quiero que la entrenen muchísimo, miau! ¡Adelante, úsenla, miau!
+[Evento 2671001 | talk00.dat | registro 897 | 0x16DE9 | DL_JP_00.EDAT]
+Toro: ¡Hola, miau! ¿Están enamorados, miau? He traído un regalo maravilloso para quienes albergan en su corazón un amor puro, miau. ¡Se llama «Arco de Toro»! ¡Con esto conquistarán de un flechazo el corazón de esa persona, miau! [￥] ¡Me encantaría que lo usaran, miau!
+[Evento 2671011 | talk00.dat | registro 898 | 0x16EE7 | DL_JP_00.EDAT]
+Toro: Si hay alguien por quien suspiran de amor, cuéntenselo a Toro, miau. ¡Toro será su Cupido, miau! [￥] ¿Eh? ¿No será esto un arma, miau? Quizá no sirva para conquistar corazones... Je, je, me he equivocado, miau.
+[Evento 2672001 | talk00.dat | registro 900 | 0x17032 | DL_JP_00.EDAT]
+Kuro: Je, je, je... Hoy soy un pistolero. ¡No te pongas detrás de mí!, miau. ¡Por eso he venido a regalarles la «Pistola de Kuro», miau! Es una pistola increíble que le encargué diseñar al señor Wasabinikov, miau. ¡No les queda más remedio que aprobar la propuesta, miau!
+[Evento 2672011 | talk00.dat | registro 901 | 0x17140 | DL_JP_00.EDAT]
+Kuro: ¡Mi pistola no falla ni un tiro, miau! ...Aunque todavía no la he utilizado ni una sola vez, miau. Ah, por cierto, creo que la «Pistola de Kuro» le quedaría bien a alguna señorita hermosa, miau. [￥]
+[Evento 2673001 | talk00.dat | registro 903 | 0x1724D | DL_JP_00.EDAT]
+Toro: ¡Hola, miau! ¿Nunca han deseado obtener el poder de vencer de un solo golpe, miau? Para ustedes, hoy he venido a regalarles el «Hacha de Toro», miau. Es pesada, pero ¡tiene una potencia extraordinaria! ¡Es dorada, reluciente y muy lujosa, miau! [￥] ¿Querrían llevarla consigo a la batalla, miau?
+[Evento 2673011 | talk00.dat | registro 904 | 0x17378 | DL_JP_00.EDAT]
+Toro: ¡Bien, miau! ¡Qué ilusión que vayan a usarla, miau! Uf... Pero cómo pesaba, miau... Me ha costado muchísimo traerla hasta aquí, pero espero que les sea útil en combate, miau. [￥]
+[Evento 2674001 | talk00.dat | registro 906 | 0x1749B | DL_JP_00.EDAT]
+Kuro: ¡Hoy he venido a regalarles el adorable «Bastón de Kuro», con el precioso Kuro pegado en la punta, miau! ¡Castigo divino instantáneo para los malvados, miau! ¡No les queda más remedio que aprobar la propuesta, miau! Ah, se me olvidaba, miau. Tengan cuidado: con este bastón no podrán transformarse en una chica hermosa ni nada parecido, miau.
+[Evento 2674011 | talk00.dat | registro 907 | 0x175BF | DL_JP_00.EDAT]
+Kuro: ¡Eso es propio de un protagonista! ¡Tienes buen ojo, miau! ¡Úsalo a todas horas, miau! ...¡Ah! ¡¿N-no será que Adell tiene la afición de coleccionar artículos del gran Kuro...?!
+[Evento 1491 | talk00.dat | registro 1728 | 0x4BC50 | DL_JP_00.EDAT]
+Toro: Demo 1480 (1/7)
+Puño de Toro
+Es un evento, miau.
+[Evento 1492 | talk00.dat | registro 1730 | 0x4BCFB | DL_JP_00.EDAT]
+Kuro: Demo 1481 (2/7)
+Espada de Kuro
+Es un evento, miau!
+[Evento 1493 | talk00.dat | registro 1732 | 0x4BDA6 | DL_JP_00.EDAT]
+Toro: Demo 1482 (3/7)
+Lanza de Toro
+Es un evento, miau.
+[Evento 1494 | talk00.dat | registro 1734 | 0x4BE51 | DL_JP_00.EDAT]
+Toro: Demo 1483 (4/7)
+Arco de Toro
+Es un evento, miau.
+[Evento 1495 | talk00.dat | registro 1736 | 0x4BEFC | DL_JP_00.EDAT]
+Kuro: Demo 1484 (5/7)
+Pistola de Kuro
+Es un evento, miau!
+[Evento 1496 | talk00.dat | registro 1738 | 0x4BFA7 | DL_JP_00.EDAT]
+Toro: Demo 1485 (6/7)
+Hacha de Toro
+Es un evento, miau.
+[Evento 1497 | talk00.dat | registro 1740 | 0x4C052 | DL_JP_00.EDAT]
+Kuro: Demo 1486 (7/7)
+Bastón de Kuro
+Es un evento, miau!
