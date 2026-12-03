@@ -1,0 +1,151 @@
+DISGAEA 2 PORTABLE — DLC JAPONESES
+Traducción directa del japonés. Lote 001. Versión editorial provisional.
+
+[DLC01] El experimento de invocación de Hanako
+[Evento 1450 | talk00.dat | registro 1631 | 0x3EB10 | DL_JP_00.EDAT]
+
+Hanako:
+¡Te estaba esperando, hermano!
+¡Bienvenido a la sección de experimentos de invocación de Hanako!
+
+Adell:
+¿De Hanako...?
+Vine porque me dijeron que mamá iba a invocar a un montón de tipos impresionantes.
+
+Hanako:
+Ah, ¿eso? Era mentira.
+Si no te decía algo así, no ibas a venir.
+
+Adell:
+Ugh...
+Me entristece mucho tener una hermana que miente con tanta tranquilidad, ¿sabes?
+
+Rozalin:
+Los demonios mienten por naturaleza.
+Hanako promete convertirse en un demonio ejemplar.
+
+Adell:
+...Pues no me hace ninguna gracia que se convierta en un demonio ejemplar.
+En fin, ¿qué necesitas, Hanako?
+
+Hanako:
+¡Me alegra que lo preguntes!
+¡Traigo noticias que le van a interesar a mi hermano, el gran maestro de las peleas y fanático empedernido del combate!
+
+Adell:
+Gran maestro de las peleas...
+Me juego la vida luchando por mi familia y así es como me lo agradecen.
+
+Hanako:
+He estado estudiando a escondidas técnicas de invocación en los libros de mamá.
+¡Y ahora que por fin he alcanzado la maestría absoluta (según yo misma), voy a invocar a montones de luchadores capaces de satisfacerte!
+¡Hanako quiere serle más útil a su hermano!
+¿Qué dices? ¿A que te alegra?
+
+Rozalin:
+Mmm. Qué admirable devoción por su hermano.
+Bien hecho, Hanako.
+
+Adell:
+Para querer serme útil, ¿por qué el nombre de esta sección es «Experimentos de invocación»...?
+
+Hanako:
+Ja, ja, ja, ja... Qué perspicaz eres, hermano.
+
+¡Hermano! ¡Con esas mezquindades nunca llegarás a ser un gran hombre!
+¿No consiste la grandeza de un hombre en dejarse engañar redondamente sin preocuparse por pequeñeces?
+
+Adell:
+...O sea que, al final, sí que me están engañando.
+
+Rozalin:
+Dejarse engañar por las mujeres es el sino de los hombres.
+Resígnate.
+
+Hanako:
+¡Eso mismo! ¡Pues bien, que empiece el experimento de invocación de Hanako...! ♪
+
+[DLC02] Pleinair
+[Evento 1451 | talk00.dat | registro 1643 | 0x3F34C | DL_JP_00.EDAT]
+
+Hanako:
+...Un cinturón de campeón galáctico, músculos cósmicos, ropa interior sexi y un poquito de fideos chinos fríos...
+Dejamos todos estos ingredientes a fuego lento durante veinticuatro horas... ¡Y así debería poder invocar al «personaje más fuerte de la historia»!
+
+Adell:
+¿En serio?
+¿Ropa interior sexi y fideos chinos fríos...?
+
+Rozalin:
+A juzgar por los ingredientes, todo ello es sumamente sospechoso.
+
+Hanako:
+¡No hay problema!
+En el diccionario de Hanako no existe la palabra fracaso...
+
+Adell:
+¡¿D-detrás de esta humareda está el personaje más fuerte de la historia...?!
+
+¿S-señorita Pleinair?
+
+Hanako:
+¡Ah, yo también la he visto!
+¡Es la que siempre sale en las noticias!
+
+Rozalin:
+Vaya, vaya. ¿Tan famosa es esta persona?
+
+Hanako:
+¡Sí, es famosísima!
+¡Dicen que consigue una audiencia tremenda sin pronunciar una sola palabra en las noticias!
+Según dicen, tiene tanto poder entre bastidores que un patrocinador que se atrevió a disgustarla acabó, por alguna razón, convertido en comida de tiburón al día siguiente.
+
+Rozalin:
+Atentar contra un patrocinador... Es ciertamente audaz.
+
+Adell:
+Mmm. ¿Quieren que luche contra la señorita Pleinair...?
+
+Hanako:
+Hermano, ten cuidado.
+Si se te ocurre darle un golpe, podría acabar con tu reputación pública desde su programa, ¿sabes?
+
+Adell:
+En cierto sentido, sí que es el personaje más fuerte de la historia.
+Mmm. ¿Qué debería hacer...?
+¡Bah! ¡Enfrentarme de frente y limpiamente es mi manera de luchar! ¡Lo haré!
+
+Rozalin:
+¡Oh! ¿Ya te has decidido?
+
+Hanako:
+¡Así se habla, hermano!
+¡No por nada eres el gran maestro de las peleas!
+
+Adell:
+Bueno, eso de gran maestro de las peleas es un apodo que tú te has inventado.
+¡S-señorita Pleinair, soy admirador suyo!
+¡Deme su autógrafo, por favor!
+
+Rozalin:
+¿Es esa tu manera de luchar?
+
+Adell:
+¡Es que...!
+¡Es que soy admirador suyo!
+¡Buaaaaaah!
+
+Hanako:
+Me parece que algo se ha roto dentro de mi hermano.
+
+Pleinair:
+...
+
+Sistema [atribución contextual]:
+«¡La señorita Pleinair se ha unido al grupo, no sin antes dirigirnos una mirada de lástima!»
+
+Notas editoriales:
+- 格闘バカ一代 alude al título 格闘バカ一代/estructura de 空手バカ一代; se propone «el gran maestro de las peleas» como apodo irónico repetible. La pérdida del componente insultante バカ merece revisión: alternativa «el gran loco de las peleas».
+- 冷やし中華: plato de fideos chinos servidos fríos; se mantiene el referente culinario sin sustituirlo por comida local.
+- ボク y las fórmulas corteses de Adell ante Pleinair se contraponen a オレ y a su fanfarronería previa.
+- Las pausas de pantalla se conservarán en los registros de inserción; este guion es una versión de lectura, no una tabla de sustitución binaria.
