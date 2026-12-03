@@ -119,7 +119,7 @@ Tink (rojo): ¿Qué hago, qué hago...? ¡Han destrozado el palacio del señor Z
 ¡Ay, no! ¿¡Princesa!? ¡Es la princesa, ¿verdad?! ¡Ay, qué alegría! ¡Cuánto tiempo sin verla, alteza! ¡Vamos, no se corte: abráceme esta noche!
 Rozalin: ...¿Quién eres tú?
 Tink (rojo): ¡Soy Tink, Tink! ¡Su Tink, adorable como un ángel y tan supermono como un diablillo!
-Rozalin: ¿Tink? ¿Tink, mi amigo de la infancia? No mientas. Tink no es un sapo mugriento como tú.
+Rozalin: ¿Tink? ¿Tink, mi amigo de la infancia? No mientas. Tink no es un rana mugrienta como tú.
 Tink (rojo): ¡Es que me cambiaron de aspecto! ¡Fue ese que atacó el palacio! ¡No se imagina el miedo que pasé! ¡Qué barbaridad, lo fuerte que era! ¡Derribó de un solo golpe, y encima con una mano, a todos esos soldados que presumían de su fuerza!
 Adell: Qué manera de hablar. ¿Es este tu amigo de la infancia?
 Tink (rojo): ¡Oye, oye! ¡¿Qué demonios acaba de decir, caballero?! ¡¿Tú, a la princesa?! ¡¿TÚ?! ¡¿Con quién crees que estás hablando, imbécil?! ¡El derecho a tomarse confianzas con la princesa es privilegio exclusivo del gran Tink, su amigo de la infancia! ¡No vengas a quitarme el puesto por las buenas!
@@ -183,7 +183,7 @@ Axel: ¿Eh? ¿Atacar el palacio de tu padre...? ¿De qué estás hablando?
 Rozalin: ¡No te hagas el desentendido! ¡Mi nombre es Rozalin! ¡Soy, ni más ni menos, la hija única del augusto rey demonio Zenon! ¡¿No ves este blasón con un trébol de cuatro hojas?!
 Axel: ¡¿L-la hija única del rey demonio Zenon?!
 Rozalin: Hum. ¿Qué dices? ¿Te has rendido ante mi grandeza? Si vas a suplicar por tu vida, este es el momento.
-Axel: Y-ya, ya... ¡¡¡YAAAA LLEGÓ!!!
+Axel: Y-ya, ya... ¡¡¡¡¡ESTO ES LO QUE BUSCABA!!!
 Interlocutor no identificado [probablemente Axel]: ¡Esto, esto! ¡Esto es lo que necesitamos, directora!
 Directora: ¿Q-qué quieres decir, Axel?
 Axel: ¡Una hermosa jovencita demonio cautiva en un palacio en ruinas! ¡Ella es Rozalin, la hija única del rey demonio Zenon! ¡Y quien la rescatará de las garras de un malhechor y le sacará al rey demonio Zenon una cuantiosa recompensa no será otro que el célebre héroe oscuro Axel! ¿Qué les parece? ¡Un guion de primera, ¿no?! ¡El marco perfecto para mi regreso triunfal! ¡Con esta exclusiva tenemos asegurada la emisión en todo el mundo demoníaco! ¡Y de paso demostraremos que seguimos vivos!
@@ -192,7 +192,7 @@ Axel: Idiota... ¿No ves que soy un héroe oscuro? Cierra la boca y prepárate p
 Directora: Axel, tú... ¡Qué hombre eres!
 Tink: Ay, qué desagradable. Por culpa de demonios tan idiotas como estos, los prejuicios contra los demonios nunca desaparecen.
 Rozalin: Me gustaría que tu otra personalidad oyera esas palabras...
-Adell: ...Caray. Mientras perdemos el tiempo en un lugar como este, puede que la maldición de Zenon se esté haciendo más fuerte... Si por haberme enredado con esta panda de idiotas mi familia acaba convirtiéndose en verdaderos demonios, no podré ni mirarlos...
+Adell: ...Caray. Mientras perdemos el tiempo en un lugar como este, puede que la maldición de Zenon se esté haciendo más fuerte... Si por haberme enredado con esta panda de idiotas mi familia acaba convirtiéndose en verdaderos demonios, sería una desgracia insoportable...
 [Evento 210 | talk02_jp.dat | registro 938 | 0x2CF59 | 1 ocurrencias]
 Axel: ...D-directora. ¿Conseguiste buenas tomas?
 Directora: Sí, perfectas. [￥]
@@ -204,7 +204,7 @@ Adell: ¡¿Cómo que «ah»?!
 Rozalin: Vamos, no te enfades. Gracias a esto, he podido acabar con un enemigo de mi padre.
 Tink: Este... ¿Alteza? Ellos no fueron quienes atacaron este palacio. ¿Eh? ¿No se lo había contado?
 Rozalin: ¡¿Cómo dices?! Entonces, ¿de quién fue obra?
-Tink: Pues fue alguien a quien nunca antes había visto. ¡Era de una fuerza extraordinaria...! Imagínese lo perverso y despiadado que ha de ser alguien capaz de convertir a un inocente como yo en este sapo tan feo.
+Tink: Pues fue alguien a quien nunca antes había visto. ¡Era de una fuerza extraordinaria...! Imagínese lo perverso y despiadado que ha de ser alguien capaz de convertir a un inocente como yo en esta rana tan fea.
 Adell: Vaya. Así que es fuerte. Ya puestos, me gustaría luchar contra alguien así.
 Rozalin: Hum... Bárbaro. Eres más belicoso que los propios demonios.
 Adell: ¡N-no me compares con los demonios! ¡Solo estoy luchando por mi familia!
