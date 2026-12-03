@@ -1,0 +1,25 @@
+{
+  "bloques": 1704,
+  "base": 1584,
+  "dlc": 120,
+  "intervenciones": 5718,
+  "coincidencias_jp_es": 1704,
+  "extra_v9": 1092,
+  "ejemplos_v13_cruzados": 10,
+  "estados": {
+    "FILTRO_LOCAL_EJEMPLO_V13": 10,
+    "CONTEXTO_NARRATIVO": 485,
+    "CONTEXTO_V9": 985,
+    "FASE_CANDIDATA_V9": 102,
+    "BINARIO_ESTATICO_HEREDADO": 2,
+    "DLC_HIPOTESIS_TEXTUAL": 65,
+    "DLC_MARCADOR_DEMO": 7,
+    "DLC_VARIANTE_TRIBUNAL_TEXTUAL": 48
+  },
+  "dlc_estados": {
+    "DLC_HIPOTESIS_TEXTUAL": 65,
+    "DLC_MARCADOR_DEMO": 7,
+    "DLC_VARIANTE_TRIBUNAL_TEXTUAL": 48
+  },
+  "validacion_dinamica_nueva": 0
+}
