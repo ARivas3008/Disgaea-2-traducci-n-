@@ -181,10 +181,10 @@ base/InProgramTxtDB.dat	1078	0	0x47E4	魔チェンジ武器「	Arma Magichange �
 base/InProgramTxtDB.dat	1079	0	0x47F6	」をパワーアップさせます	»: se fortalecerá	PROVISIONAL_SISTEMA
 base/InProgramTxtDB.dat	1080	0	0x4810	ＤＬコンテンツを利用することができない為	Como no puedes utilizar el contenido descargable,	PROVISIONAL_SISTEMA
 base/InProgramTxtDB.dat	1081	0	0x483A	ＤＬコンテンツの動作を停止します	se desactivará su funcionamiento	PROVISIONAL_SISTEMA
-base/InProgramTxtDB.dat	1082	0	0x485C	ＤＬコンテンツを利用するには	Para utilizar contenido descargable,	PROVISIONAL_SISTEMA
-base/InProgramTxtDB.dat	1083	0	0x487A	メモリースティック⑪に	debes iniciar el juego	PROVISIONAL_SISTEMA
-base/InProgramTxtDB.dat	1084	0	0x4892	ＤＬコンテンツがインストールされた状態で	con el contenido descargable instalado	PROVISIONAL_SISTEMA
-base/InProgramTxtDB.dat	1085	0	0x48BC	ゲームを起動する必要があります	en la Memory Stick⑪	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	1082	0	0x485C	ＤＬコンテンツを利用するには	Para utilizar el contenido descargable,	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	1083	0	0x487A	メモリースティック⑪に	la Memory Stick⑪ debe tener	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	1084	0	0x4892	ＤＬコンテンツがインストールされた状態で	el contenido descargable instalado	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	1085	0	0x48BC	ゲームを起動する必要があります	al iniciar el juego.	PROVISIONAL_SISTEMA
 base/InProgramTxtDB.dat	1086	0	0x48DC	このままセーブしてしまうと	Si guardas de este modo,	PROVISIONAL_SISTEMA
 base/InProgramTxtDB.dat	1087	0	0x48F8	ゲーム上でＤＬコンテンツが利用できない状態で	los datos se guardarán	PROVISIONAL_SISTEMA
 base/InProgramTxtDB.dat	1088	0	0x4926	セーブを行ってしまいます	sin acceso al contenido descargable en el juego	PROVISIONAL_SISTEMA
@@ -192,8 +192,8 @@ base/InProgramTxtDB.dat	1089	0	0x4940	使用できないコンテンツは以下
 base/InProgramTxtDB.dat	1090	0	0x4968	ＤＬコンテンツ%02d	Contenido descargable %02d	PROVISIONAL_SISTEMA
 base/InProgramTxtDB.dat	1091	0	0x497C	累計前科	Antecedentes penales acumulados	PROVISIONAL_SISTEMA
 base/InProgramTxtDB.dat	1092	0	0x4986	④	④	MARCADOR_CONSERVADO
-base/InProgramTxtDB.dat	1093	0	0x498A	量産型兵器が	¡Ya puedes crear	PROVISIONAL_SISTEMA
-base/InProgramTxtDB.dat	1094	0	0x4998	作成可能になった！！	armas de producción en masa!!	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	1093	0	0x498A	量産型兵器が	¡Las armas de producción en masa	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	1094	0	0x4998	作成可能になった！！	ya se pueden crear!!	PROVISIONAL_SISTEMA
 base/InProgramTxtDB.dat	1095	0	0x49AE	武器・拳：	Arma · Puño:	PROVISIONAL_SISTEMA
 base/InProgramTxtDB.dat	1096	0	0x49BA	武器・剣：	Arma · Espada:	PROVISIONAL_SISTEMA
 base/InProgramTxtDB.dat	1097	0	0x49C6	武器・槍：	Arma · Lanza:	PROVISIONAL_SISTEMA
