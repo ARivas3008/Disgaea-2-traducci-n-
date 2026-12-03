@@ -1,0 +1,320 @@
+DISGAEA 2 PORTABLE — LOTE 007 — Parte 4
+Fuente: líneas 25003–25803. Versión de lectura; revisión técnica pendiente.
+
+[Evento 2002033 | talk01_jp.dat | registro 102 | 0xC00F | 13 ocurrencias]
+Interlocutor no identificado (rostro 1140): ¡Nunca sabes qué puede pasar! ¡Bienvenido al Mundo de los Objetos, una mazmorra aleatoria!
+[Evento 2002530 | talk01_jp.dat | registro 105 | 0xC08D | 17 ocurrencias]
+Interlocutor no identificado (rostro 1140): ¿Qué explicación quieres escuchar?
+Interlocutor no identificado:
+・Conceptos básicos del Mundo de los Objetos
+・Trasladar habitantes
+・Fusionar habitantes
+・Peculiaridades del Mundo de los Objetos
+・Volver
+[Evento 2002490 | talk01_jp.dat | registro 106 | 0xC15B | 17 ocurrencias]
+Interlocutor no identificado (rostro 1140): ¿Qué conceptos básicos quieres conocer?
+Interlocutor no identificado:
+・¿Qué es el Mundo de los Objetos?
+・Estadísticas de objetos
+・Subir el nivel de un objeto
+・¡Busca a los Inocentes!
+・Volver
+[Evento 2002491 | talk01_jp.dat | registro 107 | 0xC233 | 17 ocurrencias]
+Interlocutor no identificado (rostro 1140): ¿Qué peculiaridad quieres conocer?
+Interlocutor no identificado:
+・Habitaciones misteriosas
+・Ciudad de los Inocentes
+・Piratas dimensionales
+・Volver
+[Evento 2002035 | talk01_jp.dat | registro 108 | 0xC2C9 | 17 ocurrencias]
+Interlocutor no identificado (rostro 1140): 【Tutorial: ¿Qué es el Mundo de los Objetos?】
+El Mundo de los Objetos es una dimensión que existe dentro de cada objeto. Alberga numerosos habitantes, en su mayoría malvados, llamados «Notorios», así que puedes acabar con ellos. Eso sí, son muy fuertes. Si los desafías sin haber subido lo suficiente de nivel, te matarán en un abrir y cerrar de ojos.
+Por cierto, si quieres entrar en el Mundo de un objeto equipado, primero debes desequiparlo. Como vas a entrar dentro de ese mismo objeto, tampoco podrás llevarlo contigo. Prepara siempre un equipo de repuesto.
+[Evento 2002016 | talk01_jp.dat | registro 109 | 0xC525 | 17 ocurrencias]
+Interlocutor no identificado (rostro 1140): 【Tutorial: estadísticas de objetos】
+Todos los objetos tienen estadísticas que indican sus capacidades. Voy a explicarte cómo interpretarlas.
+Al seleccionar un objeto se muestran sus estadísticas. Las explicaré de arriba abajo.
+RARITY (rareza) indica el valor de rareza del objeto. Cuanto menor es la cifra, más raro es y mayores son sus capacidades respecto a otro objeto igual.
+LV indica el nivel del objeto. Cada piso que desciendes en el Mundo de los Objetos eleva su nivel en uno.
+POP. indica la capacidad de población de habitantes buenos (Inocentes) alojados en el objeto.
+HP, SP, MV, ATK, DEF, INT, RES, HIT y SPD indican los atributos que se suman a los del personaje al equiparlo.
+Ahora te explicaré cómo consultar los habitantes del objeto. Por ejemplo, «Especialista en SP 7» significa que existe un habitante que añade siete puntos de SP a las capacidades propias del objeto. No significa que haya siete habitantes que eleven los SP, así que no te confundas.
+Un «Especialista en veneno» añade la capacidad de envenenar al enemigo tras atacarlo; un «Especialista en resistencia al veneno» eleva la resistencia a dicho estado.
+Estas estadísticas varían incluso entre objetos iguales, en función de la rareza y las capacidades de los habitantes.
+Cuando compres, consulta las estadísticas y elige los objetos con las capacidades más adecuadas.
+[Evento 2002036 | talk01_jp.dat | registro 110 | 0xCA07 | 17 ocurrencias]
+Interlocutor no identificado (rostro 1140): 【Tutorial: subir el nivel de un objeto】
+Cada piso que avanzas dentro del Mundo de los Objetos eleva el nivel del objeto en uno. Cuanto más desciendes, mayor será su nivel, pero naturalmente los enemigos también se harán más fuertes.
+No es necesario derrotarlos a todos: cuando pienses «¡Esto pinta mal!», dirígete a la puerta del espacio-tiempo que lleva al siguiente piso.
+Además, no puedes volver a la aldea (base) hasta avanzar diez pisos. (Puedes escapar usando el objeto «Salida».)
+Si no te preparas bien antes de entrar, ¡podrías morir de verdad!
+Al regresar a la aldea y volver a entrar, podrás comenzar en el piso siguiente al último recorrido. No te excedas y procura alcanzar el fondo.
+[Evento 2002037 | talk01_jp.dat | registro 111 | 0xCC74 | 17 ocurrencias]
+Interlocutor no identificado (rostro 1140): 【Tutorial: ¡Busca a los Inocentes!】
+A diferencia de los habitantes malvados, los «Notorios», los buenos reciben el nombre de «Inocentes».
+¿Ves que las estadísticas de los objetos muestran apartados como «Especialista en ATK» y «Especialista en DEF»? Significa que en algún lugar del Mundo de ese objeto hay un Inocente que aumenta el ATK (ataque) o la DEF (defensa).
+Si aparece «Especialista en ATK 4», significa que hay un Inocente que añade cuatro puntos de ATK al objeto.
+Cuando te los encuentres, forman un tercer bando que no es ni aliado ni enemigo. Si los encuentras y derrotas, podrás someterlos.
+Al ser sometidos, se hacen más fuertes y muestran un poder superior al que tenían. ¡Y entonces podrás trasladarlos a otros objetos!
+[Evento 2002038 | talk01_jp.dat | registro 112 | 0xCF7B | 17 ocurrencias]
+Interlocutor no identificado (rostro 1140): 【Tutorial: trasladar habitantes】
+Tras derrotar a un Inocente, puedes trasladarlo a otro objeto desde el menú del Mundo de los Objetos. Transferir sus capacidades a otro objeto... ¡Es decir, una «combinación de objetos»!
+Sin embargo, cada Mundo de los Objetos tiene una capacidad de población determinada. No puedes trasladar habitantes por encima de ese límite.
+Si las estadísticas muestran «POP. 3/6», significa que actualmente hay tres habitantes y el límite es seis.
+La capacidad de población viene determinada de antemano por la RARITY (rareza) del objeto.
+[Evento 2002018 | talk01_jp.dat | registro 113 | 0xD1B9 | 17 ocurrencias]
+Interlocutor no identificado (rostro 1140): 【Tutorial: fusionar habitantes】
+Cuando alcances el límite de población, puedes organizar a tus Inocentes fusionándolos. Selecciona «Fusionar habitantes» en el menú del Mundo de los Objetos y elige el objeto cuyos habitantes quieras fusionar y organizar.
+Solo puedes fusionarlos cuando existan varios Inocentes de la misma profesión en un mismo objeto.
+El propósito de la fusión es organizar y fortalecer. Al fusionar Inocentes de la misma profesión liberas espacio, en el que puedes trasladar y fortalecer a otros Inocentes.
+Pero si fusionas un Inocente sometido con uno que no lo está, el resultado dejará de estar sometido. Para aprovechar sus capacidades tendrás que derrotarlo y someterlo otra vez.
+Si fusionas dos Inocentes sometidos, seguirán estándolo, así que no te preocupes.
+Repitiendo las fusiones y mejoras podrás crear objetos muy poderosos.
+[Evento 2002039 | talk01_jp.dat | registro 114 | 0xD4FD | 17 ocurrencias]
+Interlocutor no identificado (rostro 1140): 【Tutorial: RARITY】
+RARITY (rareza) indica lo raro y valioso que es un objeto. Cuanto menor sea el valor indicado, más valioso y raro será.
+Hay objetos de una rareza extraordinaria llamados «Rare» (raros) y «Legend» (legendarios).
+Los objetos raros y legendarios tienen atributos superiores y mayor capacidad de población. Además, sus mundos tienen más pisos, por lo que pueden alcanzar niveles superiores.
+¡Reúne tantos objetos raros como puedas!
+[Evento 2002807 | talk01_jp.dat | registro 115 | 0xD731 | 17 ocurrencias]
+Interlocutor no identificado (rostro 1140): 【Tutorial: habitaciones misteriosas】
+En el Mundo de los Objetos hay otras puertas aparte de las que permiten bajar al siguiente piso. Son las puertas de las «Habitaciones misteriosas».
+Existen muchos tipos: habitaciones con hospitales, habitaciones donde puedes comprar la bonificación de puntuación de ese piso... Y muchas otras.
+No siempre encontrarás cosas buenas, pero bueno, estamos en el mundo demoníaco. ¡Qué le vamos a hacer!
+[Evento 2002808 | talk01_jp.dat | registro 116 | 0xD8CC | 17 ocurrencias]
+Interlocutor no identificado (rostro 1140): 【Tutorial: Ciudad de los Inocentes】
+En el Mundo de los Objetos hay ciudades donde viven los habitantes (Inocentes). En la ciudad existe una «Asamblea de Objetos» que puede concederte una sola propuesta para elevar el límite de las capacidades del objeto. Claro, siempre que se apruebe.
+Como solo puedes utilizarla una vez, piénsalo bien antes de escoger una propuesta.
+[Evento 2002813 | talk01_jp.dat | registro 117 | 0xDA26 | 17 ocurrencias]
+Interlocutor no identificado (rostro 1140): 【Tutorial: piratas dimensionales】
+Dicen que en el Mundo de los Objetos hay unos forajidos llamados «piratas dimensionales». Yo tampoco conozco los detalles. Porque nadie que se haya encontrado con ellos ha regresado con vida... [￥]
+[Evento 2002460 | talk01_jp.dat | registro 119 | 0xDB19 | 17 ocurrencias]
+Prinny: Atreverte a desafiar el Mundo de los Objetos de la Tierra de los Shura... ¡De verdad que no temes a la muerte, colega!
+[Evento 2002461 | talk01_jp.dat | registro 120 | 0xDB8B | 17 ocurrencias]
+Prinny: Necio, parece que has errado el camino, colega...
+[Evento 2002531 | talk01_jp.dat | registro 121 | 0xDBD9 | 17 ocurrencias]
+Prinny: ¿Estás preparado para ello, colega...?
+Interlocutor no identificado:
+・Conceptos básicos del Mundo de los Objetos
+・Trasladar habitantes
+・Fusionar habitantes
+・Peculiaridades del Mundo de los Objetos
+・Volver
+[Evento 2002532 | talk01_jp.dat | registro 122 | 0xDCB3 | 17 ocurrencias]
+Prinny: ¿Insistes en saberlo, colega...?
+Interlocutor no identificado:
+・¿Qué es el Mundo de los Objetos?
+・Estadísticas de objetos
+・Subir el nivel de un objeto
+・¡Busca a los Inocentes!
+・Volver
+[Evento 2002533 | talk01_jp.dat | registro 123 | 0xDD8B | 17 ocurrencias]
+Prinny: Hum... Qué necedad, colega...
+Interlocutor no identificado:
+・Habitaciones misteriosas
+・Ciudad de los Inocentes
+・Piratas dimensionales
+・Volver
+[Evento 2002534 | talk01_jp.dat | registro 124 | 0xDE23 | 17 ocurrencias]
+Prinny: 【Tutorial: ¿Qué es el Mundo de los Objetos?】
+No lo sé, no te lo enseñaré y no te servirá de nada, colega... Así es la Tierra de los Shura, colega.
+[Evento 2002535 | talk01_jp.dat | registro 125 | 0xDEB1 | 17 ocurrencias]
+Prinny: 【Tutorial: estadísticas de objetos】
+Tales desvaríos no tienen cabida conmigo, colega...
+[Evento 2002536 | talk01_jp.dat | registro 126 | 0xDF2D | 17 ocurrencias]
+Prinny: 【Tutorial: subir el nivel de un objeto】
+¿Subir de nivel? Esas palabras han hecho hervir mi sangre de Shura, sellada desde hace tanto tiempo, colega...
+[Evento 2002537 | talk01_jp.dat | registro 127 | 0xDFD3 | 17 ocurrencias]
+Prinny: 【Tutorial: ¡Busca a los Inocentes!】
+Si aspiras a ser siquiera un Shura de poca monta, camina con tus propios pies, colega...
+[Evento 2002538 | talk01_jp.dat | registro 128 | 0xE06F | 17 ocurrencias]
+Prinny: 【Tutorial: trasladar habitantes】
+¿De qué le servirá saber eso a alguien que está a punto de morir, colega...?
+[Evento 2002539 | talk01_jp.dat | registro 129 | 0xE0FB | 17 ocurrencias]
+Prinny: 【Tutorial: fusionar habitantes】
+No tengo absolutamente nada que enseñar a un cobarde como tú, colega...
+[Evento 2002540 | talk01_jp.dat | registro 130 | 0xE187 | 17 ocurrencias]
+Prinny: 【Tutorial: RARITY】
+Je, je, je. Llevas la muerte escrita en el rostro, colega...
+[Evento 2002541 | talk01_jp.dat | registro 131 | 0xE1FD | 17 ocurrencias]
+Prinny: 【Tutorial: habitaciones misteriosas】
+Reza. Y después muere tú también, colega...
+[Evento 2002542 | talk01_jp.dat | registro 132 | 0xE273 | 17 ocurrencias]
+Prinny: 【Tutorial: Ciudad de los Inocentes】
+Un guerrero no necesita un lugar donde descansar, colega... Recuerda que la complacencia lleva directamente a la muerte, colega.
+[Evento 2002543 | talk01_jp.dat | registro 133 | 0xE311 | 17 ocurrencias]
+Prinny: 【Tutorial: piratas dimensionales】
+Je, je, je... ¿También tú tienes prisa por morir, colega?
+[Evento 2002043 | talk01_jp.dat | registro 139 | 0xE3B3 | 13 ocurrencias]
+Interlocutor no identificado (rostro 1010): 【Armería】
+Disculpa las molestias. Estamos haciendo los preparativos.
+[Evento 2002503 | talk01_jp.dat | registro 140 | 0xE40B | 13 ocurrencias]
+Hay una tumba.
+«Aquí yace Aldas».
+[Evento 2002465 | talk01_jp.dat | registro 143 | 0xE715 | 17 ocurrencias]
+Prinny: 【Armería】
+Compra si quieres. Si crees que así te harás más fuerte, colega...
+[Evento 2002048 | talk01_jp.dat | registro 149 | 0xE7C0 | 13 ocurrencias]
+Interlocutor no identificado (rostro 1020): 【Tienda de armaduras】
+Disculpa las molestias. Estamos haciendo los preparativos.
+[Evento 2002504 | talk01_jp.dat | registro 150 | 0xE818 | 13 ocurrencias]
+Hay una tumba.
+«Aquí yace Solange».
+[Evento 2002046 | talk01_jp.dat | registro 151 | 0xE864 | 13 ocurrencias]
+Interlocutor no identificado (rostro 1020): 【Tienda de armaduras】
+Bienvenido a la Compañía Rosen Queen. En la Compañía Rosen Queen trabajamos día y noche con el propósito de ofrecer un surtido que satisfaga a nuestros clientes.
+El surtido cambia cada vez que entras en la tienda. Si no encuentras algo de tu agrado, sal un momento y vuelve a entrar.
+Examina los productos con calma.
+[Evento 2002047 | talk01_jp.dat | registro 152 | 0xE9D6 | 13 ocurrencias]
+Interlocutor no identificado (rostro 1020): 【Tienda de armaduras】
+Bienvenido a la Compañía Rosen Queen.
+[Evento 2002470 | talk01_jp.dat | registro 153 | 0xEA40 | 17 ocurrencias]
+Prinny: 【Tienda de armaduras】
+¿También eres de los que dependen de los objetos? ¿Podrás llamarte así un verdadero Shura, colega...?
+[Evento 2002053 | talk01_jp.dat | registro 159 | 0xEAE9 | 13 ocurrencias]
+Interlocutor no identificado (rostro 1040): 【Tienda de suministros】
+Disculpa las molestias. Estamos haciendo los preparativos.
+[Evento 2002505 | talk01_jp.dat | registro 160 | 0xEB43 | 13 ocurrencias]
+Hay una tumba.
+«Aquí yace Nina».
+[Evento 2002051 | talk01_jp.dat | registro 161 | 0xEB8B | 13 ocurrencias]
+Interlocutor no identificado (rostro 1040): 【Tienda de suministros】
+Bienvenido a la Compañía Rosen Queen. Cuando pensamos en objetos, tendemos a dar prioridad a las armas y las armaduras, pero los objetos de recuperación también son muy importantes, ¿sabes?
+Esta «tienda de suministros» reúne todo aquello que echarías de menos en un apuro. ¡Vamos, compra cuanto quieras!
+[Evento 2002052 | talk01_jp.dat | registro 162 | 0xECD5 | 13 ocurrencias]
+Interlocutor no identificado (rostro 1040): 【Tienda de suministros】
+Bienvenido a la Compañía Rosen Queen.
+[Evento 2002475 | talk01_jp.dat | registro 163 | 0xED41 | 17 ocurrencias]
+Prinny: 【Tienda de suministros】
+Vete a casa a tomar el pecho de tu mamá, mocoso, colega...
+[Evento 2002520 | talk01_jp.dat | registro 168 | 0xEDD4 | 17 ocurrencias]
+¿Qué deseas saber?
+・Conceptos básicos de las compras
+・Consejos para comprar
+・¿Qué es el rango de cliente habitual?
+・Objetos para robar
+・Volver
+[Evento 2002062 | talk01_jp.dat | registro 169 | 0xEE77 | 17 ocurrencias]
+【Tutorial: conceptos básicos de las compras】
+Lo fundamental al comprar es elegir los objetos de mayor precio. Mayor precio significa objetos de mejores capacidades.
+Si equipas objetos de precio (rango) elevado, tus personajes se fortalecerán.
+La armería vende principalmente objetos que elevan el ataque (ATK); cada personaje puede equipar uno solo. Allí también se venden los «bastones», apropiados para las clases de magos.
+La tienda de armaduras vende principalmente objetos que elevan la defensa (DEF); cada personaje puede equipar hasta tres. Cuando aumente el surtido, también aparecerán objetos de tipo «calzado», que elevan el movimiento (MV), y «gafas», que aumentan la precisión (HIT).
+La tienda de suministros vende objetos para recuperar la salud (HP) y el poder mágico (SP) durante el combate. No se pueden equipar.
+Aquí puedes comprar objetos de tipo «Mano» para robar los objetos de los enemigos.
+[Evento 2002063 | talk01_jp.dat | registro 170 | 0xF1A1 | 17 ocurrencias]
+【Tutorial: consejos para comprar】
+Si vas a comprar un objeto, querrás conseguir el mejor posible, ¿verdad? En ese caso, compara las estadísticas para decidir cuál comprar.
+Por ejemplo, dos «Guantes de poca monta» pueden mostrar «Especialista en ATK 2» o «Especialista en DEF 2». Respecto al guante normal, significa:
+Especialista en ATK 2 = añade dos puntos de ataque.
+Especialista en DEF 2 = añade dos puntos de defensa.
+Cuantos más efectos de este tipo tenga un objeto, más podrá potenciar tus capacidades y más rentable será.
+Si no encuentras un producto de tu agrado, sal de la tienda. La próxima vez que entres habrá un surtido nuevo.
+Ya que vas a gastar dinero, consigue un producto que te satisfaga.
+[Evento 2002064 | talk01_jp.dat | registro 171 | 0xF487 | 17 ocurrencias]
+【Tutorial: ¿Qué es el rango de cliente habitual?】
+Al comprar objetos aumenta tu «rango de cliente habitual». Es necesario para elevar el nivel del surtido de productos.
+Al subir el nivel de los productos, se ofrecerán artículos más caros y de mejores capacidades.
+Cuando eleves tu rango y vayas a la Asamblea Oscura, podrás elegir la propuesta «Quiero objetos más caros en las tiendas». Si se aprueba, mejorará el surtido.
+El rango de cliente habitual es común a todas las tiendas. Tenlo presente.
+[Evento 2002065 | talk01_jp.dat | registro 172 | 0xF681 | 17 ocurrencias]
+【Tutorial: objetos para robar】
+Los objetos de tipo «Mano» que se venden en la tienda de suministros permiten robar los objetos equipados por los enemigos. Voy a enseñarte el secreto para robar con éxito.
+Primero, los «ladrones» tienen ventaja. Otras clases también pueden robar, pero los ladrones son con diferencia los mejores.
+Cuanto mayor sea el nivel del aliado que roba y menor el del enemigo al que roba, más probable será el éxito. También aumenta cuanto mayor sea la precisión (HIT) del objeto de tipo Mano.
+Por otra parte, cuanto mayores sean el rango y la rareza del objeto que quieras robar, más difícil resultará.
+Si fracasas, no se consume el objeto de tipo Mano, así que inténtalo sin miedo.
+Si te preparas teniendo esto en cuenta, debería aumentar tu probabilidad de éxito. ¡Buena suerte! [￥]
+[Evento 2002521 | talk01_jp.dat | registro 173 | 0xF995 | 17 ocurrencias]
+Prinny: ¿Qué deseas saber, colega...?
+Interlocutor no identificado:
+・Conceptos básicos de las compras
+・Consejos para comprar
+・¿Qué es el rango de cliente habitual?
+・Objetos para robar
+・Volver
+[Evento 2002522 | talk01_jp.dat | registro 174 | 0xFA47 | 17 ocurrencias]
+Prinny: 【Tutorial: conceptos básicos de las compras】
+¿Ni siquiera conoces lo básico, colega...? Lávate la cara y vuelve cuando estés preparado, colega.
+[Evento 2002523 | talk01_jp.dat | registro 175 | 0xFAC5 | 17 ocurrencias]
+Prinny: 【Tutorial: consejos para comprar】
+Piensa esas cosas por ti mismo, colega... Esa es la ley de la Tierra de los Shura, colega.
+[Evento 2002524 | talk01_jp.dat | registro 176 | 0xFB3F | 17 ocurrencias]
+Prinny: 【Tutorial: ¿Qué es el rango de cliente habitual?】
+¿Cliente habitual? No sé nada de eso, colega... No te creas gran cosa, mocoso, colega.
+[Evento 2002525 | talk01_jp.dat | registro 177 | 0xFBC3 | 17 ocurrencias]
+Prinny: 【Tutorial: objetos para robar】
+De nada te servirá saberlo, colega... Pues pronto morirás, colega.
+[Evento 2002640 | talk01_jp.dat | registro 178 | 0xFC47 | 17 ocurrencias]
+Prinny: ¿Qué quieres saber, colega?
+Interlocutor no identificado:
+・Conceptos básicos de las compras
+・Consejos para comprar
+・¿Qué es el rango de cliente habitual?
+・Objetos para robar
+・Volver
+[Evento 2002641 | talk01_jp.dat | registro 179 | 0xFCED | 17 ocurrencias]
+Prinny: 【Tutorial: conceptos básicos de las compras】
+Lo fundamental al comprar es elegir los objetos más caros, colega. Mayor precio significa mejores capacidades, colega. Si equipas objetos de precio (rango) elevado, fortalecerás a tus personajes, colega.
+La armería vende principalmente objetos que elevan el ataque (ATK); cada personaje puede equipar uno solo, colega. Allí también se venden los «bastones», apropiados para las clases de magos, colega.
+La tienda de armaduras vende principalmente objetos que elevan la defensa (DEF); cada personaje puede equipar hasta tres, colega. Cuando aumente el surtido, aparecerán objetos de tipo «calzado», que elevan el movimiento (MV), y «gafas», que aumentan la precisión (HIT), colega.
+La tienda de suministros vende objetos para recuperar la salud (HP) y el poder mágico (SP) durante el combate, pero no se pueden equipar, colega. Aquí puedes comprar objetos de tipo «Mano» para robar los objetos de los enemigos, colega.
+[Evento 2002642 | talk01_jp.dat | registro 180 | 0x1002C | 17 ocurrencias]
+Prinny: 【Tutorial: consejos para comprar】
+Si vas a comprar un objeto, querrás conseguir el mejor posible, ¿verdad, colega? En ese caso, compara las estadísticas para decidir cuál comprar, colega.
+Por ejemplo, dos «Guantes de poca monta» pueden mostrar «Especialista en ATK 2» o «Especialista en DEF 2», colega. Respecto al guante normal, significa:
+Especialista en ATK 2 = añade dos puntos de ataque.
+Especialista en DEF 2 = añade dos puntos de defensa.
+Cuantos más efectos de este tipo tenga un objeto, más potenciará tus capacidades y más rentable será, colega.
+Si no encuentras un producto de tu agrado, prueba a salir de la tienda, colega. La próxima vez que entres habrá un surtido nuevo, colega.
+Ya que vas a gastar dinero, consigue un producto que te satisfaga, colega.
+[Evento 2002643 | talk01_jp.dat | registro 181 | 0x10313 | 17 ocurrencias]
+Prinny: 【Tutorial: ¿Qué es el rango de cliente habitual?】
+Al comprar objetos aumenta tu «rango de cliente habitual», colega. Es necesario para elevar el nivel del surtido de productos, colega. Al subir el nivel de los productos, se ofrecerán artículos más caros y de mejores capacidades, colega.
+Cuando eleves tu rango y vayas a la Asamblea Oscura, podrás elegir la propuesta «Quiero objetos más caros en las tiendas», colega. Si se aprueba, mejorará el surtido, colega.
+El rango de cliente habitual es común a todas las tiendas, colega. Tenlo presente, colega.
+[Evento 2002644 | talk01_jp.dat | registro 182 | 0x10516 | 17 ocurrencias]
+Prinny: 【Tutorial: objetos para robar】
+Los objetos de tipo «Mano» que se venden en la tienda de suministros permiten robar los objetos equipados por los enemigos, colega. Voy a enseñarte el secreto para robar con éxito, colega.
+Primero, los «ladrones» tienen ventaja, colega. Otras clases también pueden robar, pero los ladrones son con diferencia los mejores, colega.
+Cuanto mayor sea el nivel del aliado que roba y menor el del enemigo al que roba, más probable será el éxito, colega. También aumenta cuanto mayor sea la precisión (HIT) del objeto de tipo Mano, colega.
+Cuanto mayores sean el rango y la rareza del objeto que quieras robar, más difícil resultará, colega.
+Pero si fracasas, no se consume el objeto de tipo Mano, así que inténtalo sin miedo, colega.
+Si te preparas teniendo esto en cuenta, debería aumentar tu probabilidad de éxito, colega. ¡Buena suerte, colega! [￥]
+[Evento 2002506 | talk01_jp.dat | registro 186 | 0x1083E | 13 ocurrencias]
+Hay una tumba.
+«Aquí yace Tereifa».
+[Evento 2002056 | talk01_jp.dat | registro 187 | 0x1088C | 13 ocurrencias]
+Interlocutor no identificado (rostro 1150): 【Tutorial: Hospital Demoníaco】
+Je, je, je... Bienvenido al Hospital Demoníaco.
+En este hospital curamos de una sola vez todos los daños que hayas sufrido. Te cobraremos según la cantidad de HP y SP que hayas perdido.
+Según el total de HP y SP que hayamos recuperado hasta entonces, podrás conseguir premios estupendos, así que...
+Interlocutor no identificado: ¡Ven después de que te hayan dado una soberana paliza! [￥]
+[Evento 2002057 | talk01_jp.dat | registro 188 | 0x109F8 | 13 ocurrencias]
+Interlocutor no identificado (rostro 1150): Je, je, je... Bienvenido al Hospital Demoníaco.
+[Evento 2002480 | talk01_jp.dat | registro 189 | 0x10A42 | 17 ocurrencias]
+Prinny: ¡Ja, ja, ja! Mocoso, ¿es este momento de perder el tiempo, colega...?
+[Evento 2002507 | talk01_jp.dat | registro 196 | 0x10AEB | 13 ocurrencias]
+Hay una tumba.
+«Aquí yace Sean».
+[Evento 2002071 | talk01_jp.dat | registro 197 | 0x10B35 | 13 ocurrencias]
+Interlocutor no identificado (rostro 1030): Parece que no ha llegado ninguna «Acusación». Un demonio solo llega a serlo de pleno derecho cuando tiene antecedentes penales. Todavía os queda mucho por aprender.
+[Evento 2002651 | talk01_jp.dat | registro 200 | 0x10BD3 | 17 ocurrencias]
+Interlocutor no identificado (rostro 1030): ¿Has venido a recoger una acusación? Pero parece que ya no puedes llevar más objetos. Vende alguno en una tienda o equípalo para hacer sitio a la acusación.
+[Evento 2002072 | talk01_jp.dat | registro 201 | 0x10C8A | 17 ocurrencias]
+Interlocutor no identificado (rostro 1030): Hola. Ha llegado una «Acusación» a nombre del señor Tink.
+Tink: ¡¿Eh?! ¡¿Y-yo?!
+Interlocutor no identificado (rostro 1030): El delito es... «Su sola existencia constituye un delito».
+Tink: ¡Perdón por haber nacido! Pero ¡¿qué demonios es eso?!
+Adell: ¿Con esto ya tiene antecedentes penales?
+Interlocutor no identificado (rostro 1030): Todavía no. Ahora quiero que vayas al encargado del Mundo de los Objetos. Llévale la acusación que recibiste y entra en su «Mundo de los Objetos». Allí hay un «Tribunal», donde recibirás los antecedentes.
+Adell: ¿Soy el único que siente que nos mandan de una oficina a otra...?
+Rozalin: Así es la burocracia...
+[Evento 2002089 | talk01_jp.dat | registro 203 | 0x10F17 | 17 ocurrencias]
+Interlocutor no identificado (rostro 1030): Parece que todavía no ha llegado la siguiente «Acusación».
+[Evento 2002073 | talk01_jp.dat | registro 204 | 0x10F5F | 17 ocurrencias]
+Interlocutor no identificado (rostro 1030): Hola, soy el cartero. El repartidor de sueños que entrega las acusaciones del Tribunal Demoníaco.
+Interlocutor no identificado:
+・Recoger acusaciones
+・Escuchar la explicación
+・Volver
