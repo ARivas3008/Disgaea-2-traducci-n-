@@ -1,0 +1,254 @@
+DISGAEA 2 PORTABLE — LOTE 004 — Parte 4
+Fuente: líneas 10734–11685 del guion japonés consolidado. Versión de lectura; revisión técnica pendiente.
+
+[CM1100] Episodio 11
+[Evento 1101 | talk11_jp.dat | registro 920 | 0x2996B | 1 ocurrencias]
+Yukimaru: ¡¡¡H-HERMANOOOO!!!
+Etna: ¡E-ese tipo...! ¡Se supone que lo había liquidado! ¿¡Cómo es posible!?
+Rey demonio Zenon: ¡Hum...! ¡Así que aún quedaban otros fantasmas de hace quince años!
+Fubuki: ¡E-esta presencia maligna...! ¡Tú...! ¡¿El de aquella vez...?!
+Rey demonio Zenon: ¡Ja, ja, ja, ja! ¡Así es! ¡Fui yo quien condujo a vuestro clan de la Nieve a la perdición!
+Fubuki: ¡Grr...! ¡Tanto mejor que hayas venido tú mismo...! ¡Aunque este cuerpo se consuma... acabaré contigo y con nadie más! ¡En guardia, enemigo de mi clan! ¡Técnica secreta! ¡¡¡DANZA DE LA VENTISCA FURIOSA!!!
+[Evento 1102 | talk11_jp.dat | registro 922 | 0x29C2D | 1 ocurrencias]
+Yukimaru: ¡Resistid, hermano, por ventura!
+Mamá: Su estado es grave. Así no aguantará ni una hora más.
+Adell: No puede ser... ¿No podemos hacer nada?
+Rozalin: ... ...Tink. Ábrele la boca a Fubuki.
+Tink: Sí, alteza.
+Adell: O-oye, ¿qué vas a hacer?
+Rozalin: Emplearé el «Remedio universal» que conseguimos durante el torneo del coliseo. Lo guardé previendo una ocasión como esta, y he aquí que ha dado su fruto. Admirable mi propia previsión.
+Yukimaru: ¡Señorita Rozy...! ¡Y eso que mi hermano atentó contra vuestra vida...!
+Rozalin: No digas nada, Yukimaru. Quizá seamos del mismo clan, ¿no es así?
+Yukimaru: Señorita Rozy...
+Adell: Bueno, no le des más vueltas. Ayudar a la familia de una compañera es lo más natural del mundo.
+Yukimaru: Señor Adell... Os estoy profundamente agradecida, por ventura.
+[CM1110] Conversaciones en la base y preparativos
+[Evento 2002111 | talk01_jp.dat | registro 314 | 0x145B2 | 13 ocurrencias]
+Papá: Aunque ha salvado la vida, Fubuki sigue inconsciente. Si continúa debilitándose de esta manera, tarde o temprano...
+Interlocutor no identificado (rostro 6300): ¡¡Se va a moriiir!!
+Yukimaru: N-no puede ser... Hermano...
+Interlocutor no identificado [probablemente Adell]: Tranquila. Salvaremos a tu hermano, te lo prometo. Así que tú tampoco te rindas jamás.
+Yukimaru: ¡E-entendido, por ventura!
+[Evento 2002111 | talk01_jp.dat | registro 315 | 0x146E6 | 13 ocurrencias]
+Papá: Aunque ha salvado la vida, Fubuki sigue inconsciente. Si continúa debilitándose de esta manera, tarde o temprano...
+Interlocutor no identificado (rostro 6300): ¡¡Se va a moriiir!!
+[Evento 2002111 | talk01_jp.dat | registro 316 | 0x14786 | 13 ocurrencias]
+Interlocutor no identificado (rostro 6300): Bienvenido, Adell.
+Adell: ¡¿Uah?! ¿Q-qué te ha pasado?
+Interlocutor no identificado (rostro 6300): Bueno, qué vergüenza. Parece que he intercambiado mi lugar con el cuerpo principal. La maldición del rey demonio Zenon parece intensificarse rápidamente... Ja, ja.
+[Evento 2002131 | talk01_jp.dat | registro 355 | 0x15796 | 13 ocurrencias]
+Mamá: Que una sola medicina cure heridas graves... Qué mundo tan práctico, ¿verdad?
+Adell: Pero es pronto para estar tranquilos. Todavía no se ha recuperado por completo.
+Yukimaru: Hermano...
+[Evento 2002131 | talk01_jp.dat | registro 356 | 0x15849 | 13 ocurrencias]
+Mamá: Que una sola medicina cure heridas graves... Qué mundo tan práctico, ¿verdad?
+[Evento 2002131 | talk01_jp.dat | registro 357 | 0x1589B | 13 ocurrencias]
+Mamá: Me alegra que papá tenga más personalidad. Y todos felices para siempre, ¿verdad? [￥]
+[Evento 2002331 | talk01_jp.dat | registro 711 | 0x1E7A2 | 13 ocurrencias]
+Interlocutor no identificado (rostro 2921): Qué encantadora es la señorita Pleinair...
+Hanako: ¡¡Adulto melancólico a la vista!!
+Taro: No, Hanako. Hay que dejarlo tranquilo.
+Adell: Parece que está bastante inestable emocionalmente...
+[Evento 2002331 | talk01_jp.dat | registro 712 | 0x1E87A | 13 ocurrencias]
+Interlocutor no identificado (rostro 2921): Qué encantadora es la señorita Pleinair...
+[Evento 2002251 | talk01_jp.dat | registro 566 | 0x1AF6F | 13 ocurrencias]
+Interlocutor no identificado (rostro 2900): He oído que hay objetos que solo se venden en el Mundo de los Objetos... ¡¡Yo también quiero ir de compras!!
+Taro: ¡¡Yo también!!
+Hanako: ¡¡Y yo!!
+[Evento 2002251 | talk01_jp.dat | registro 567 | 0x1B01F | 13 ocurrencias]
+Interlocutor no identificado (rostro 2900): He oído que hay objetos que solo se venden en el Mundo de los Objetos... ¡¡Yo también quiero ir de compras!!
+[Evento 2002231 | talk01_jp.dat | registro 528 | 0x1A0A2 | 13 ocurrencias]
+Interlocutor no identificado (rostro 2903): ¿Sabes qué son los finales múltiples? Ayer hablaron de eso en las noticias, pero no presté mucha atención.
+Hanako: ...¿No estás siendo un poco descarada con esa pista?
+[Evento 2002231 | talk01_jp.dat | registro 529 | 0x1A156 | 13 ocurrencias]
+Interlocutor no identificado (rostro 2903): ¿Sabes qué son los finales múltiples? Ayer hablaron de eso en las noticias, pero no presté mucha atención.
+[Evento 2002211 | talk01_jp.dat | registro 492 | 0x19288 | 13 ocurrencias]
+Interlocutor no identificado (rostro 2902): ¡Oye, oye, escucha! ¡He decidido dejar de aspirar a ser un héroe oscuro y convertirme en Nijiranger! ¡Los héroes oscuros están pasados de moda! ¡Ahora es la era de los Nijiranger!
+Rozalin: En efecto. Tienes toda la razón. Esfuérzate y conviértete en un miembro digno del escuadrón.
+Tink: ¿No será usted en secreto una admiradora de los Nijiranger, alteza?
+[Evento 2002211 | talk01_jp.dat | registro 493 | 0x193C6 | 13 ocurrencias]
+Interlocutor no identificado (rostro 2902): ¡Oye, oye, escucha! ¡He decidido dejar de aspirar a ser un héroe oscuro y convertirme en Nijiranger! ¡Los héroes oscuros están pasados de moda! ¡Ahora es la era de los Nijiranger!
+[Evento 2002271 | talk01_jp.dat | registro 600 | 0x1BBDF | 13 ocurrencias]
+Interlocutor no identificado (rostro 2904): ¿Usas el teléfono móvil? Puedes pedir refuerzos, encargar comida a domicilio... Es un aparato muy útil.
+Taro: El teléfono móvil... Es esa nueva tecnología que permite hablar con alguien que está lejos enviando poder mágico, ¿verdad? Qué increíble.
+[Evento 2002271 | talk01_jp.dat | registro 601 | 0x1BCBD | 13 ocurrencias]
+Interlocutor no identificado (rostro 2904): ¿Usas el teléfono móvil? Puedes pedir refuerzos, encargar comida a domicilio... Es un aparato muy útil.
+[Evento 2002311 | talk01_jp.dat | registro 674 | 0x1D815 | 13 ocurrencias]
+Interlocutor no identificado (rostro 2920): Los personajes de tipo monstruo tenemos armas exclusivas, pero... ¡¿En qué parte de este cuerpo se supone que debo equipármelas?!
+Rozalin: P-por lo pronto, ¿qué tal si intentas sujetarlas con la boca?
+Interlocutor no identificado (rostro 2920): ...Te estás burlando de mí, ¿verdad?
+[Evento 2002311 | talk01_jp.dat | registro 675 | 0x1D8F1 | 13 ocurrencias]
+Interlocutor no identificado (rostro 2920): Los personajes de tipo monstruo tenemos armas exclusivas, pero... ¡¿En qué parte de este cuerpo se supone que debo equipármelas?!
+[Evento 2002191 | talk01_jp.dat | registro 453 | 0x17FE1 | 13 ocurrencias]
+Interlocutor no identificado (rostro 2901): Parece que han llevado a un herido a tu casa. ¿Ha ocurrido algo? Aunque seamos demonios, debemos ayudarnos en los malos momentos. ¡Le organizaremos un funeral por todo lo alto!
+Yukimaru: ¡Q-qué mal agüero! ¡Ahorradnos ese favor, por ventura!
+[Evento 2002191 | talk01_jp.dat | registro 454 | 0x180C0 | 13 ocurrencias]
+Interlocutor no identificado (rostro 2901): Parece que han llevado a un herido a tu casa. ¿Ha ocurrido algo? Aunque seamos demonios, debemos ayudarnos en los malos momentos. ¡Le organizaremos un funeral por todo lo alto!
+[Evento 2002291 | talk01_jp.dat | registro 637 | 0x1C99A | 13 ocurrencias]
+Interlocutor no identificado (rostro 2905): ¿Conoces el lanzamiento en diagonal?
+Etna: ¿Lanzamiento en diagonal? ¿Existía una orden así?
+[Evento 2002291 | talk01_jp.dat | registro 638 | 0x1CA04 | 13 ocurrencias]
+Interlocutor no identificado (rostro 2905): ¿Conoces el lanzamiento en diagonal?
+[Evento 2002171 | talk01_jp.dat | registro 416 | 0x170B7 | 13 ocurrencias]
+Interlocutor no identificado (rostro 2906): Hasta los lugares por los que no se puede avanzar porque no tienen suelo, como ríos y pantanos, se pueden saltar usando «Lanzar», colega. Eso sí, ten cuidado: los Geopaneles de «Paso prohibido» no solo impiden desplazarse por ellos, sino también saltarlos mediante un lanzamiento, colega.
+1. Los lugares intransitables, como ríos y pantanos, se pueden saltar siempre que el alcance del lanzamiento sea suficiente, colega.
+2. Debes rodear el «Paso prohibido» o destruir el Geosímbolo que lo genera, colega.
+Si comprendes estas dos reglas, seguro que encontrarás un camino, colega.
+[CM1120] Mapas de combate y conversaciones durante el viaje
+[Evento 1103 | talk11_jp.dat | registro 924 | 0x2A147 | 1 ocurrencias]
+Yukimaru: Señor Adell, señorita Rozy. Gracias a vosotros, mi hermano ha escapado de la muerte, por ventura. Jamás olvidaré este favor...
+Adell: Pero todavía no podemos bajar la guardia. Tenemos que hacer algo...
+Rozalin: ¿Y si fuéramos a ver al anciano que nos entregó el remedio universal? Recuerdo que dijo que en la torre donde vive guardaban celosamente un legendario remedio universal.
+Adell: Sí, ahora que lo dices, comentó algo así. ¿Era la «Torre de la Espiral Divina»?
+Etna: ¡¿Un remedio universal legendario?! ¿Y si al tomarlo recuperara también mi nivel?
+Taro: Por muy legendario que sea el remedio, no creo que resulte todo tan conveniente.
+Adell: La Torre de la Espiral Divina... Parece que vale la pena ir.
+[CM1121] El desafío del sabio
+[Evento 1104 | talk11_jp.dat | registro 926 | 0x2A575 | 1 ocurrencias]
+Tink: ¡Qué alta! Vaya torre tan alta... ¿En qué estarían pensando al construir semejante cosa?
+Hanako: Mira, lo leí en un libro de papá. Dicen que hace muchísimo tiempo los habitantes de Alche City construyeron la «Torre de la Espiral Divina» para conocer a Dios. Pero, pese a haberla construido, no consiguieron conocerlo, y como era muy difícil subir, nadie volvió a utilizarla. Qué tontos, ¿verdad?
+Rozalin: Eres muy erudita, Hanako. Algún día llegarás a ser un demonio admirable.
+Interlocutor no identificado (rostro 1110): ¡Jii...! ¡Jii...! ¡A-ayudadmeeeee!
+Adell: ¡¿Qué te pasa, abuelo?!
+Interlocutor no identificado (rostro 1110): ¡¿Oh?! ¡Tú eres el del torneo...! ¡Escucha! ¡Me han robado el remedio universal legendario que durante diez mil largos años hemos custodiado celosamente en esta torre!
+Rozalin: ¡¿Qué dices?! ¡¿Es cierto?!
+Adell: ¡No me digas...! ¿Habrá sido obra de ese Zenon impostor?
+Etna: ¡Esto es grave! ¡Tenemos que recuperarlo de prisa! ¡Ese remedio universal legendario será mío!
+Interlocutor no identificado (rostro 1110): Andad con cuidado... Esta torre está llena de trampas de Geopaneles que he dispuesto con gran esmero...
+[Evento 1105 | talk11_jp.dat | registro 928 | 0x2AA78 | 1 ocurrencias]
+Yukimaru: Hermano... Esta Yukimaru conseguirá el legendario remedio universal sin falta, por ventura... Cuando os hayáis recuperado, vengaremos juntos a nuestro clan, por ventura...
+Hanako: Ahora que lo pienso... ¿Por qué exterminaron a tu clan, Yukimaru?
+Taro: Ah, yo también tengo curiosidad. ¿Qué ocurrió?
+Adell: Oigan. No pregunten cosas así a la ligera.
+Yukimaru: ...No. A estas alturas sois como de mi familia. Es una buena ocasión, por ventura. Os lo contaré todo, por ventura.
+Mi hermano y yo vivíamos con los miembros de nuestro clan en una pequeña aldea al norte de Veldime llamada Yukishirabe, por ventura. Era una región de frío riguroso, pero todos eran de buen corazón y nuestros días transcurrían en paz...
+Sin embargo, cuando servidora apenas tenía cinco años... Hace unos quince años, por ventura. Alguien asaltó la aldea y exterminó a nuestro clan. Mi hermano y yo escapamos con vida por poco, guiados por el anciano del clan, por ventura...
+Mi hermano perdió la vista a causa de las heridas que recibió entonces, por ventura...
+Para vengar a nuestro clan, nos consagramos al entrenamiento bajo la tutela del anciano y perfeccionamos nuestras artes de ninja, por ventura...
+Transcurrieron quince años, y el anciano, poco antes de exhalar su último aliento, nos dio una orden, por ventura: destruir al rey demonio Zenon, enemigo de nuestro clan.
+Así, siguiendo sus últimas palabras, mi hermano y yo recorrimos distintas regiones por separado, con el propósito de cumplir nuestra misión de derrotar al rey demonio Zenon, por ventura.
+Adell: Y durante ese viaje te enteraste del torneo y nos encontraste...
+Rozalin: Así fue, pues. Y por ello atentabas contra la vida de mi padre...
+Adell: ...Pero el que destruyó a su clan fue ese Zenon impostor, ¿verdad?
+Yukimaru: Así parece, por ventura...
+Adell: ¿Por qué tendría ese impostor que destruir al clan de Yukimaru y su hermano?
+Yukimaru: Tampoco servidora lo sabe, por ventura... No queda sino preguntárselo a ese impostor...
+Adell: Parece que dentro de poco tendremos que enfrentarnos al falso Zenon. Quizá el verdadero responsable de todo sea...
+[CM1122] Duelo de ingenio
+[Evento 1107 | talk11_jp.dat | registro 930 | 0x2B35C | 1 ocurrencias]
+Rey demonio Zenon: ¡Jaa...! ¡Jaa...! ¡M-maldita sea...! ¡Que alguien de mi talla, el rey demonio Zenon, haya sido sorprendido por un moribundo...! ¡Una vez más he tenido que gastar energía innecesaria para resucitar...! Y pensar que un superviviente del clan de la Nieve poseía semejante poder... Aunque lo hice aprovechando las circunstancias, acerté al exterminar al clan de la Nieve hace quince años...
+Hombre enmascarado: ...Señor Zenon. Perdonad mi atrevimiento, pero creo que sería peligroso intensificar aún más la maldición...
+Rey demonio Zenon: Lo sé... Mas ¿qué otro medio tengo de recuperarme de estos daños sucesivos...?
+Mujer enmascarada: ...Si arrebatáis aún más conciencia a los humanos, se romperá el equilibrio que hemos conseguido mantener, y los humanos convertidos en verdaderos demonios se rebelarán...
+Rey demonio Zenon: También lo sé... Por eso mantengo la maldición en su grado mínimo. Si pretendiera recuperar mi poder original, hace tiempo que habría arrebatado a los humanos todos sus recuerdos y su conciencia... Volvamos a mi castillo... Hasta recuperar plenamente mi poder mágico, tendré que permanecer oculto un poco más...
+[CM1123] Muerte a quien se rinda
+[Evento 1109 | talk11_jp.dat | registro 932 | 0x2B7AD | 1 ocurrencias]
+Mamá: Esta sensación... ¿No se habrá intensificado otra vez la maldición del rey demonio Zenon?
+Papá: Ja, ja. Parece que sí.
+Mamá: ¿P-papá...?
+Papá: Perdóname, mamá. Parece que he intercambiado mi lugar con el cuerpo principal...
+Interlocutor no identificado: ¡¡Me encantan las tetas!!
+Papá: Mira, ya lo ves. Yo soy el verdadero papá.
+Mamá: Ah, ya. Mejor para ti, ahora tienes más personalidad. Pero últimamente la maldición del rey demonio Zenon parece intensificarse una y otra vez. ¿Qué va a ser de nosotros?
+Papá: La maldición del rey demonio Zenon...
+Mamá: ¿Hm? ¿Qué te pasa, papá?
+Papá: Bueno, sobre los padres de Adell... Me parece que tenían alguna relación con la maldición del rey demonio Zenon...
+Mamá: ¡¿A ver, a ver?! Eso parece importante. ¿Ya vamos llegando al episodio final? Dímelo de una vez.
+Papá: ¡E-eso es...!
+Interlocutor no identificado: ¡¡Viva el Imperio de las Tetas!!
+Mamá: ...¿Papá?
+Papá: ¿E-eh...? Perdona. Con eso se me ha olvidado otra vez. Ja, ja, ja...
+Interlocutor no identificado: ¡¡Viva!! ¡¡Viva!!
+[CM1124] La ambición del profanador
+[Nota de extracción: no se ha identificado un bloque independiente para esta sección. Véanse las secciones contiguas o el apéndice.]
+[CM1125] Tentación maligna
+[Nota de extracción: no se ha identificado un bloque independiente para esta sección. Véanse las secciones contiguas o el apéndice.]
+[CM1126] Vórtice de conocimiento deforme
+[Nota de extracción: no se ha identificado un bloque independiente para esta sección. Véanse las secciones contiguas o el apéndice.]
+[CM1127] Torre de comunión divina
+[Evento 1110 | talk11_jp.dat | registro 934 | 0x2BD01 | 1 ocurrencias]
+Yukimaru: ¡¿Q-qué es esto, por ventura?! ¡Percibo un poder aterrador!
+Adell: ¡¿El falso Zenon?!
+Interlocutor no identificado: ¡¡JA, JA, JA, JA, JA!!
+Etna: Esa risa tan idiota... ¡No puede ser!
+Laharl: ¡¡JA, JA, JA, JA, JA!! ¡Por fin te encuentro, Etna!
+Etna: ¡Príncipe Laharl...!
+Laharl: ¡Te has atrevido a hacer cuanto te ha venido en gana sin mi permiso! ¡¿Y así dices ser vasalla mía?!
+Hanako: ¿Este es el que dijiste antes que no te bastaría con matar una y otra vez?
+Etna: ¡Sí! ¡El rey demonio idiota al que servía antes, el príncipe Laharl...!
+Adell: Parece que ha aparecido otro tipo problemático...
+Laharl: ¡Etna! ¡Tú eres mi vasalla! ¡¿Qué significa eso de marcharte por tu cuenta?! ¡¿Quién limpiará, lavará la ropa y preparará la comida?! ¡Por haberte llevado hasta a los Prinnies, mi castillo está en un apuro tremendo! ¡Y, mientras tanto, te diviertes tan alegremente con estos tipos! ¡Es inadmisible! ¡No lo consentiré!
+Etna: Ya no soy vuestra vasalla, alteza. Me independizaré y también me convertiré en rey demonio.
+Laharl: ¡No toleraré semejante capricho! ¡Jamás lo reconoceré!
+Etna: Más importante, alteza: fuisteis vos quien robó el legendario remedio universal, ¿verdad? Devolvedlo de una vez.
+Laharl: ¿Qué? ¿Un legendario remedio universal...? Ah, aquello.
+Etna: ¿Lo tenéis? Pues devolvédmelo. Es mío.
+Laharl: Ya me lo comí. Tenía hambre.
+Etna: ¡¡¡¿QUE OS LO COMISTEIS?!!! ¡Con el legendario remedio universal quizá habría recuperado mi nivel...! ¡¿Cuánto más piensas arruinarme la vida hasta quedarte satisfecho, mocoso de mierda?!
+Laharl: ¿Hm? Tienes mala cara, Etna. ¿Tú también tienes hambre?
+Etna: ¡Ya no te lo perdono! ¡Me da igual la diferencia de nivel! ¡Hoy sí que te voy a dar una buena paliza!
+Laharl: ¡Hum! ¡Te faltan un millón de años para atreverte a desafiar al gran Laharl!
+[Evento 1111 | talk11_jp.dat | registro 936 | 0x2C4F4 | 1 ocurrencias]
+Adell: Este tipo... ¡Es tremendamente fuerte!
+Laharl: ¡¡JA, JA, JA, JA, JA!! ¿Qué te pasa, Etna? ¡Pretender llamarte rey demonio con semejante fuerza es como para morirse de risa! ¡Vuelve a mi castillo y empieza de nuevo limpiando los retretes con los Prinnies!
+Interlocutor no identificado: ¡¡JA, JA, JA, JA, JA!!
+Etna: ¡Maldita sea...! ¡Qué rabia...! ¡Con mi nivel original no habría perdido!
+Laharl: ¡Bien! ¡Vuelve a ser mi vasalla, Etna!
+Rozalin: ¡Espera! Etna es nuestra compañera. No permitiré que hagas lo que te plazca.
+Etna: T-tú...
+Laharl: ¿Q-qué? Qué mujer tan insolente. ¿Pretendes desafiar al gran rey demonio Laharl?
+Rozalin: ¡Soy Rozalin, hija única del rey demonio Zenon! ¡No te temo!
+Laharl: ¿Quééé? ¿La hija del rey demonio Zenon?
+Interlocutor no identificado [probablemente Laharl]: ...¿Hm? ¿Qué es este blasón? ¿Alguna clase de sello? ¿Qué sucederá si lo quito?
+Rozalin: Ugh... ¡Uuuh...!
+Adell: ¡Oye, ¿estás bien?!
+Yukimaru: ¡¿Señorita Rozy?!
+Interlocutor no identificado (rostro 500): ...¿Quién me ha despertado?
+Laharl: ¡¿Q-qué es este poder mágico?!
+Interlocutor no identificado (rostro 500): ¿Has sido tú, mocoso...? Pagarás caro haber perturbado mi sueño...
+Laharl: ¡Q-qué insolencia! ¡Parece que deseas sufrir las consecuencias!
+Adell: ¡E-espera! ¡No lo hagas!
+Laharl: ¡Toma esto! ¡¡¡ESFERA DEL REY DEMONIO!!!
+Interlocutor no identificado (rostro 500): ¿También tú eres mi enemigo...?
+Laharl: ¡¿QUÉ?! ¡¿Mi Esfera del Rey Demonio no surte efecto?!
+Interlocutor no identificado (rostro 500): ¿Por qué me desafiáis a combatir...? Si yo no deseo lucha alguna... Soy el ser solitario... Quien se acerca a mí abre las puertas de los muertos...
+[Evento 1112 | talk11_jp.dat | registro 938 | 0x2CBEB | 1 ocurrencias]
+Laharl: ¡¡¡I-i-imposible!!! ¡¿El gran Laharl derrotado?! ¡M-maldita sea! ¡Y pensar que existía alguien con semejante poder mágico! ¡Pero no lo olvides, Etna! ¡Digas lo que digas, eres mi vasalla! ¡Por hoy te dejaré en paz, pero la próxima vez te llevaré de vuelta a mi castillo sin falta! ¡Diviértete cuanto puedas hasta entonces! ¡¡JA, JA, JA, JA, JA!!
+Etna: ¡Rozalín! ¡Eres increíble! Por muy idiota que sea el rey demonio, ¿dónde tenías escondido tanto poder mágico como para derrotar al príncipe?
+Tink: Alteza, ¿no habrá despertado la sangre que heredó de vuestro padre?
+Interlocutor no identificado (rostro 500): ¿También vosotros sois mis enemigos...?
+Etna: ¡P-por poco...! ¡¿Qué haces?!
+Interlocutor no identificado (rostro 500): Soy el ser solitario... Mi destino es segar las almas de los necios...
+Adell: ...
+Hanako: Oye... ¿Qué le ha pasado a Rozalín?
+Taro: H-hermano... Esta princesa me da miedo.
+Interlocutor no identificado (rostro 500): Soy el ser solitario... El que vaga por el vacío eterno...
+Yukimaru: ¡¿S-señor Adell?!
+Adell: No pierdas el control de ti misma. Reacciona.
+Interlocutor no identificado (rostro 500): ...
+Adell: Despierta... Rozy. Eres Rozalin, la hija única del rey demonio Zenon, ¿verdad?
+Rozalin: ...¿A-Adell...?
+Adell: Sí. ¿Has recobrado el juicio?
+Rozalin: ¿Qué me ha sucedido...?
+Adell: O-oye, ¿estás bien? ¿No te habré golpeado demasiado fuerte...?
+Rozalin: Maldito insolente...
+Taro: ¡¡¡A-ALTEZAAAA!!!
+Rey demonio Zenon: Por poco... Mas parece que el sello se ha restablecido... Sin embargo... Al fin ha ocurrido aquello que tanto temía...
+[CM1130] Epílogo del episodio 11
+[Evento 1113 | talk11_jp.dat | registro 940 | 0x2D2DC | 1 ocurrencias]
+Axel: ¡Hola! Es la hora de las noticias.
+Interlocutor no identificado (rostro 6330): ...
+Axel: Resulta que el rey demonio Zenon parece haber resucitado en Veldime. Qué sorpresa, ¿verdad? La dirección de la puerta dimensional que conduce al camino del castillo de Zenon es «AX666». Si tienen curiosidad, vayan a verlo. Sin duda, Veldime se convertirá en un campo de batalla entre Zenon y los reyes demonio de otros mundos. Bueno, no es asunto mío... Bien, pasemos a la siguiente noticia. Por fin llega el reportaje que todos esperaban. Les ofrecemos imágenes de mi gran concierto galáctico...
+Texto en pantalla [inferido]: [En blanco]
+Axel: ¿Q-qué es esto...? ¿Qué están haciendo?
+Hermano de Axel: ¡Como no volvías a casa, hermano, he pensado que tenía que hacerte volver!
+Axel: ¿Q-qué estás diciendo? ¡Tu hermano ya ha vuelto! Mira, ¿no ves que estoy triunfando en televisión?
+Hermano de Axel: ¡No! ¡El de ahora no es mi hermano! ¿Adónde se ha ido el héroe oscuro al que yo admiraba?
+Axel: ...
+Directora: Tu hermano tiene razón. Has perdido el brillo de antaño. Ya no tienes ese espíritu de héroe oscuro que ardía con negras llamas. Un Axel que se conforma con portarse bien no es más que un héroe cualquiera. El héroe oscuro es un apóstol del mal. Tiene que ser la pesadilla de todos.
+Axel: Directora... Je, je, je... Lo sabía... Sabía por qué no me sentía realizado pese a haber triunfado. Por qué aquel viento frío se colaba por los resquicios de mi corazón... Solo quería soñar durante un breve tiempo con ser un héroe normal...
+Directora: Axel...
+Axel: ¡Nos reuniremos en Veldime, directora! ¡Solo tú eres capaz de dirigir el glorioso regreso del gran Axel, el héroe oscuro!
+Directora: ¡Déjalo en mis manos! ¡Hasta que se consuma mi vida!
+Hermano de Axel: ¡Ánimo, hermano! ¡Mamá y los demás también te apoyan!
+Axel: ¡Sí! ¡Voy a mostrar a todos los espectadores del mundo demoníaco lo que es el verdadero espíritu del héroe oscuro!
