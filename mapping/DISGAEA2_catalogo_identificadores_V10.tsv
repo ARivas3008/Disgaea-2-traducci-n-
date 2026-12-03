@@ -1,9 +1,9 @@
-tipo_id	id	intervenciones_id	intervenciones_variante	identidad_jp	identidad_es_o_referencia	estado	evidencia	primer_evento	primera_linea
+tipo_id	id	intervenciones_id	intervenciones_variante	identidad_jp	identidad_es_o_referencia	estado	evidencia	primer_evento_variante	primera_linea_variante
 ROSTRO	2921	23	23	ピツゴロ	Pitsugoro	IDENTIDAD_CORROBORADA	JP lápida 2002516 en familia NPC; diálogo equivalente CM110, referencia inglesa 580–640 (Piggolo, fantasma)	2002321	639
 ROSTRO	2900	28	28	エウリノメ	Eurinome	IDENTIDAD_CORROBORADA	JP lápida 2002512 en familia NPC; diálogo equivalente CM110, referencia inglesa 580–640 (Bridget, alraune)	2002241	666
 ROSTRO	2903	20	20	ソレイユ	Soleil	IDENTIDAD_CORROBORADA	JP lápida 2002511 en familia NPC; diálogo equivalente CM110, referencia inglesa 580–640 (Solei, felynn)	2002221	684
 ROSTRO	2902	24	23	ムーチョ	Mūcho	IDENTIDAD_CORROBORADA	JP lápida 2002510 en familia NPC; diálogo equivalente CM110, referencia inglesa 580–640 (Moocho, orco pequeño)	2002201	703
-ROSTRO	2902	24	1	プチオーク	Orco pequeño (Gonzales en EN)	FUNCION_EXPLICITA	CM62B líneas 4898–4900; rostro reutilizado, no Moocho	2002201	703
+ROSTRO	2902	24	1	プチオーク	Orco pequeño (Gonzales en EN)	FUNCION_EXPLICITA	CM62B líneas 4898–4900; rostro reutilizado, no Moocho	2002415	27093
 ROSTRO	2904	18	18	カイン	Cain	IDENTIDAD_CORROBORADA	JP lápida 2002513 en familia NPC; diálogo equivalente CM110, referencia inglesa 580–640 (Caine, gólem)	2002261	722
 ROSTRO	2920	24	24	ジェームス	James	IDENTIDAD_CORROBORADA	JP lápida 2002515 en familia NPC; diálogo equivalente CM110, referencia inglesa 580–640 (James, mothman)	2002301	744
 ROSTRO	2901	24	24	マリオ丸	Mariomaru	IDENTIDAD_CORROBORADA	JP lápida 2002509 en familia NPC; diálogo equivalente CM110, referencia inglesa 580–640 (Mario Boy, marioneta)	2002181	760
@@ -13,7 +13,7 @@ ROSTRO	1010	3	3	アルダス	Aldus	IDENTIDAD_CORROBORADA	Familia de servicio 武
 ROSTRO	6330	13	13	プレネール	Pleinair	IDENTIDAD_CORROBORADA	1216, CM1230: dos pausas; referencia inglesa 8986–9001, informe V9/V6	111	1745
 NOMBRE	22	4	4	レポーター	Reportero	CANDIDATO	NombreID 22; autorreferencia en reportaje, identidad nominal no validada	411	4835
 ROSTRO	1120	7	4	勇者団の一員	Miembro del grupo de héroes	FUNCION_EXPLICITA	604: 無敵勇者団; rostro reutilizado	604	6416
-ROSTRO	1120	7	3	スクリーブ	Scribe	IDENTIDAD_CORROBORADA	Familia de periódico y lápida 2002699	604	6416
+ROSTRO	1120	7	3	スクリーブ	Scribe	IDENTIDAD_CORROBORADA	Familia de periódico y lápida 2002699	2002752	26204
 ROSTRO	2969	4	4	闘技場の重騎士	Caballero pesado (Kajibilofski en EN)	FUNCION_EXPLICITA	Evento 2002341; concordancia CM62B 4819–4900 / CM710 5390–5460; nombre JP no demostrado	2002341	6534
 ROSTRO	2944	5	5	闘技場の女性魔物	Combatiente felynn (Kaleido en EN)	FUNCION_EXPLICITA	Evento 2002351; concordancia CM62B 4819–4900 / CM710 5390–5460; nombre JP no demostrado	2002351	6567
 ROSTRO	2949	4	4	エトナのプリニー	Prinny de Etna (Manty en EN)	FUNCION_EXPLICITA	Evento 2002361; concordancia CM62B 4819–4900 / CM710 5390–5460; nombre JP no demostrado	2002361	6603
@@ -21,10 +21,10 @@ ROSTRO	2951	2	2	エトナのプリニー	Prinny de Etna (Drutch en EN)	FUNCION_E
 ROSTRO	2946	3	3	闘技場の女戦士	Guerrera del torneo (Laphine en EN)	FUNCION_EXPLICITA	Evento 2002381; concordancia CM62B 4819–4900 / CM710 5390–5460; nombre JP no demostrado	2002381	6647
 ROSTRO	2965	5	5	クーシー	Cu Sith (Sanchez en EN)	FUNCION_EXPLICITA	Evento 2002391; concordancia CM62B 4819–4900 / CM710 5390–5460; nombre JP no demostrado	2002391	6671
 ROSTRO	1110	24	3	老人	Anciano de prueba Geo	FUNCION_EXPLICITA	606: desafío Geopanel	606	6713
-ROSTRO	1110	24	21	占い師	Adivino	FUNCION_EXPLICITA	3006–3009: predicción explícita	606	6713
+ROSTRO	1110	24	21	占い師	Adivino	FUNCION_EXPLICITA	3006–3009: predicción explícita	607	6762
 ROSTRO	2042	8	4	エレノア	Eleanor	IDENTIDAD_CORROBORADA	608, JP 6916–6945: Adell la llama エレノア y Hanako repite nombre	608	6916
-ROSTRO	2042	8	3			PENDIENTE_ID	Rostro preservado; requiere tabla original o escena	608	6916
-ROSTRO	2042	8	1	夢の国の係員	Personal del servicio país de los sueños, rostro 2042	FUNCION_EXPLICITA	Familia 3005: variantes de servicio, no extender identidad desde otro evento	608	6916
+ROSTRO	2042	8	3	エレノア	Eleanor	IDENTIDAD_CORROBORADA	609, JP 6998–7002: se autodenomina エレノア; continuidad de 608	609	6978
+ROSTRO	2042	8	1	夢の国の係員	Personal del servicio país de los sueños, rostro 2042	FUNCION_EXPLICITA	Familia 3005: variantes de servicio, no extender identidad desde otro evento	3005041	21321
 ROSTRO	2970	4	4	闘技場の重騎士	Caballero pesado (Raininjan en EN)	FUNCION_EXPLICITA	Evento 2002346; concordancia CM62B 4819–4900 / CM710 5390–5460; nombre JP no demostrado	2002346	7462
 ROSTRO	2947	4	4	闘技場の魔法使い	Maga del torneo (Rose en EN)	FUNCION_EXPLICITA	Evento 2002356; concordancia CM62B 4819–4900 / CM710 5390–5460; nombre JP no demostrado	2002356	7507
 ROSTRO	2950	4	4	エトナのプリニー	Prinny de Etna (Golek en EN)	FUNCION_EXPLICITA	Evento 2002366; concordancia CM62B 4819–4900 / CM710 5390–5460; nombre JP no demostrado	2002366	7542
@@ -49,16 +49,16 @@ ROSTRO	720	1	1	カーチスのコピー	Clon de Kurtis (rostro 720)	FUNCION_EXPL
 ROSTRO	3019	1	1	修羅のプリニー	Prinny de Shura	FUNCION_EXPLICITA	2002451; función o categoría, no nombre individual	2002451	15240
 ROSTRO	3021	8	8	勇者その１の役者	Actor de Héroe n.º 1	IDENTIDAD_CORROBORADA	1703, JP 15556–15577: se identifica como intérprete de 勇者その１; nombre personal ausente	1703	15556
 ROSTRO	3022	8	8	撮影スタッフ	Miembro del equipo de rodaje	FUNCION_EXPLICITA	1703 y 1705: anuncia ensayo, Axel lo llama personal de rodaje; nombre ausente	1703	15625
-ROSTRO	3020	60	60	ローザ	Rosa	CANDIDATO	1704/200310x; habla felina, posible Akuranger rosa	1704	15641
+ROSTRO	3020	60	60	アクピンク	Akuranger rosa	IDENTIDAD_CORROBORADA	1704, JP 15654–15676: se atribuye puesto アクピンク; aviso de incorporación; Rosa como nombre de tabla candidato	1704	15641
 ROSTRO	3033	3	3	出演者	Intérprete (rostro 3033)	CANDIDATO	1720–1725, familia de rodaje; nombre no demostrado	1720	15679
 ROSTRO	2040	8	1	出待ちのファン	Fan que espera a los actores	FUNCION_EXPLICITA	1705, JP 15904–15920: fans esperan a Red y Black, no tienen nombre individual	1705	15904
-ROSTRO	2040	8	7	夢の国の係員	Personal del servicio país de los sueños, rostro 2040	FUNCION_EXPLICITA	Familia 3005: variantes de servicio, no extender identidad desde otro evento	1705	15904
+ROSTRO	2040	8	7	夢の国の係員	Personal del servicio país de los sueños, rostro 2040	FUNCION_EXPLICITA	Familia 3005: variantes de servicio, no extender identidad desde otro evento	3005001	21274
 ROSTRO	2051	1	1	出待ちのファン	Fan que espera a los actores	FUNCION_EXPLICITA	1705, JP 15904–15920: fans esperan a Red y Black, no tienen nombre individual	1705	15909
 ROSTRO	2092	14	14	グロサワ監督	Director Gurosawa	IDENTIDAD_CORROBORADA	1802, líneas JP 16223–16239: el Prinny lo llama グロサワ監督; responde como director	1802	16223
-ROSTRO	3023	36	36	大女優	Gran actriz	CANDIDATO	1805; etiqueta de incorporación próxima	1805	16361
+ROSTRO	3023	36	36	大女優	Gran actriz	IDENTIDAD_CORROBORADA	1805, JP 16403–16411: se denomina 大女優 y aviso de incorporación	1805	16361
 ROSTRO	840	4	4	アサギ	Asagi	IDENTIDAD_CORROBORADA	1806: autodenominación	1806	16464
 ROSTRO	3036	10	10	ディナーショー司会	Presentador de la cena espectáculo	FUNCION_EXPLICITA	1902: bienvenida; función o categoría, no nombre individual	1902	16703
-ROSTRO	3024	27	27	主役Ｂ	Protagonista B	CANDIDATO	1902; etiqueta incorporación 1905	1902	16717
+ROSTRO	3024	27	27	主役Ｂ	Protagonista B	IDENTIDAD_CORROBORADA	1905, JP 16854–16865: aviso de incorporación identifica 主役Ｂ	1902	16717
 ROSTRO	3025	6	6	ワルサスキー	Warusasukī	CANDIDATO	2003; dos niños mencionados por docente; asignación individual pendiente	2003	17219
 ROSTRO	3026	6	6	ダダコ	Dadako	CANDIDATO	2003; dos niños mencionados por docente; asignación individual pendiente	2003	17223
 ROSTRO	3035	11	11	ハウスの先生	Responsable de la casa infantil	FUNCION_EXPLICITA	2003–2005; función o categoría, no nombre individual	2003	17227
@@ -68,7 +68,7 @@ ROSTRO	850	18	18	トロ	Toro	IDENTIDAD_CORROBORADA	2002900–2002904 / 4606; aut
 ROSTRO	860	18	18	クロ	Kuro	IDENTIDAD_CORROBORADA	2002910–2002914 / 4607; variante felina みャ	2002910	19342
 ROSTRO	2010	2	2	アイテム界案内	Guía de retorno al Mundo de los Objetos	FUNCION_EXPLICITA	3000001/4100001; función o categoría, no nombre individual	3000001	21187
 ROSTRO	2140	2	1	アイテム界病院	Encargado hospital Mundo de Objetos	FUNCION_EXPLICITA	3001001: bienvenida explícita	3001001	21196
-ROSTRO	2140	2	1	夢の国の係員	Encargado del país de los sueños	FUNCION_EXPLICITA	3005061: bienvenida explícita	3001001	21196
+ROSTRO	2140	2	1	夢の国の係員	Encargado del país de los sueños	FUNCION_EXPLICITA	3005061: bienvenida explícita	3005061	21333
 ROSTRO	2160	2	2	アイテム界支店	Comerciante del Mundo de los Objetos	FUNCION_EXPLICITA	3002001; función o categoría, no nombre individual	3002001	21201
 ROSTRO	2030	2	2	ワイロ専門店	Vendedor de sobornos	FUNCION_EXPLICITA	3004001; función o categoría, no nombre individual	3004001	21246
 ROSTRO	1032	2	2	マナポーション屋	Vendedor de pociones de maná	FUNCION_EXPLICITA	3010001; función o categoría, no nombre individual	3010001	21260
@@ -148,7 +148,7 @@ ROSTRO	3006	1	1	修羅のプリニー	Prinny de Shura, rostro 3006	FUNCION_EXPLI
 ROSTRO	2988	8	8	プリポン	Pripon	IDENTIDAD_CORROBORADA	2003009 lápida; habla de Prinny; familia de eventos talk17	2003001	28457
 ROSTRO	2989	5	5	お隣さん	Vecino de Axel	IDENTIDAD_CORROBORADA	2003019 lápida; vecino explícito; familia de eventos talk17	2003011	28535
 ROSTRO	2983	7	1			PENDIENTE_ID	Rostro 2983 fuera de familia 200308x; no propagar identidad	2003013	28560
-ROSTRO	2983	7	6	アクタレン	Aktaren	IDENTIDAD_CORROBORADA	2003089 lápida; restringir a 200308x; familia de eventos talk17	2003013	28560
+ROSTRO	2983	7	6	アクタレン	Aktaren	IDENTIDAD_CORROBORADA	2003089 lápida; restringir a 200308x; familia de eventos talk17	2003081	29016
 ROSTRO	2990	6	6	ミリィ	Milly	IDENTIDAD_CORROBORADA	2003029 lápida; familia de eventos talk17	2003021	28616
 ROSTRO	2991	6	6	リチャード	Richard	IDENTIDAD_CORROBORADA	2003039 lápida; familia de eventos talk17	2003031	28695
 ROSTRO	2992	7	7	大家さん	Casera de Axel	IDENTIDAD_CORROBORADA	2003049 lápida; 大家 explícito; familia de eventos talk17	2003041	28755
@@ -160,7 +160,7 @@ ROSTRO	6430	6	6	ネコサーベル	Nekosaber	CANDIDATO	200310x; lápida 2003109,
 ROSTRO	3061	2	2	テンペー	Tenpē	IDENTIDAD_CORROBORADA	Familia de servicio 音楽屋 y lápida 2003209; nombre JP asociado por contexto, no lectura de tabla de rostros	2003201	29208
 ROSTRO	3062	3	3	コーレス	Kōresu	IDENTIDAD_CORROBORADA	Familia de servicio 魔界新聞社 y lápida 2003219; nombre JP asociado por contexto, no lectura de tabla de rostros	2003213	29240
 ROSTRO	3050	23	22	ディレクター	Directora	IDENTIDAD_CORROBORADA	Familia de servicio 行きたい場所 y lápida 2003509; nombre JP asociado por contexto, no lectura de tabla de rostros	2003501	29329
-ROSTRO	3050	23	1	ディレクター	Directora	CANDIDATO	Rostro 3050; evento fuera de familia de dirección	2003501	29329
+ROSTRO	3050	23	1	ディレクター	Directora	CANDIDATO	Rostro 3050; evento fuera de familia de dirección	2003886	30892
 ROSTRO	3058	9	9	裏時空ゲートの番人	Guardián del Mundo Oscuro (Axel)	FUNCION_EXPLICITA	2003604: 裏時空ゲート	2003601	29360
 ROSTRO	3056	7	7	ギガイン	Gigain	IDENTIDAD_CORROBORADA	Familia de servicio 議会 y lápida 2003519; nombre JP asociado por contexto, no lectura de tabla de rostros	2003511	29477
 ROSTRO	3051	6	6	アイワード	Aiward	IDENTIDAD_CORROBORADA	Familia de servicio アイテム界 y lápida 2003529; nombre JP asociado por contexto, no lectura de tabla de rostros	2002091	29668
