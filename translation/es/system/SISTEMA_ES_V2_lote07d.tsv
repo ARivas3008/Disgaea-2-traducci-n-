@@ -1,0 +1,241 @@
+recurso	registro	campo	offset	japones	espanol_editorial	estado
+base/mitem.dat	360	0	0xA8C8	覇王の石版	Lápida del conquistador	PROVISIONAL_SISTEMA
+base/mitem.dat	360	1	0xA8DD	武器・魔物専用：持つ者を王へと導くという…	Arma · Exclusiva de monstruos: Dicen que guía a su portador hacia el trono…	PROVISIONAL_SISTEMA
+base/mitem.dat	361	0	0xA940	愚者の石版	Lápida del necio	PROVISIONAL_SISTEMA
+base/mitem.dat	361	1	0xA955	武器・魔物専用：愚者こそ最も賢き者なり	Arma · Exclusiva de monstruos: El necio es el más sabio de todos	PROVISIONAL_SISTEMA
+base/mitem.dat	362	0	0xA9B8	ボロ布	Trapo viejo	PROVISIONAL_SISTEMA
+base/mitem.dat	362	1	0xA9CD	その他・防具：寒さをしのぐ最低限の着衣	Otros · Armadura: La vestimenta mínima para resguardarse del frío	PROVISIONAL_SISTEMA
+base/mitem.dat	363	0	0xAA30	チュニック	Túnica	PROVISIONAL_SISTEMA
+base/mitem.dat	363	1	0xAA45	その他・防具：普通の服。ふんわり仕上げ	Otros · Armadura: Ropa corriente. De acabado suave y esponjoso	PROVISIONAL_SISTEMA
+base/mitem.dat	364	0	0xAAA8	バックラー	Broquel	PROVISIONAL_SISTEMA
+base/mitem.dat	364	1	0xAABD	その他・防具：申し訳程度の小さい盾	Otros · Armadura: Un pequeño escudo, casi de adorno	PROVISIONAL_SISTEMA
+base/mitem.dat	365	0	0xAB20	革ジャン	Chaqueta de cuero	PROVISIONAL_SISTEMA
+base/mitem.dat	365	1	0xAB35	その他・防具：肌寒い季節もこれで安心	Otros · Armadura: Con esto estarás a salvo cuando refresque	PROVISIONAL_SISTEMA
+base/mitem.dat	366	0	0xAB98	ライトアーマー	Armadura ligera	PROVISIONAL_SISTEMA
+base/mitem.dat	366	1	0xABAD	その他・防具：軽い割にはそこそこの防御性能	Otros · Armadura: Buena defensa para lo poco que pesa	PROVISIONAL_SISTEMA
+base/mitem.dat	367	0	0xAC10	巫女のちはや	Chihaya de sacerdotisa	PROVISIONAL_SISTEMA
+base/mitem.dat	367	1	0xAC25	その他・防具：神事の際着用される着物。女の子向け？	Otros · Armadura: Kimono utilizado en ritos sagrados. ¿Para chicas?	PROVISIONAL_SISTEMA
+base/mitem.dat	368	0	0xAC88	冒険者のマント	Capa de aventurero	PROVISIONAL_SISTEMA
+base/mitem.dat	368	1	0xAC9D	その他・防具：野宿の時には布団代わりにもなります	Otros · Armadura: También sirve de manta cuando duermes a la intemperie	PROVISIONAL_SISTEMA
+base/mitem.dat	369	0	0xAD00	ラウンドシールド	Escudo redondo	PROVISIONAL_SISTEMA
+base/mitem.dat	369	1	0xAD15	その他・防具：丸くて使いやすい盾	Otros · Armadura: Escudo redondo fácil de manejar	PROVISIONAL_SISTEMA
+base/mitem.dat	370	0	0xAD78	チャイナ服	Vestido chino	PROVISIONAL_SISTEMA
+base/mitem.dat	370	1	0xAD8D	その他・防具：動きやすさとセクシーさを兼ね備える	Otros · Armadura: Combina libertad de movimiento y sensualidad	PROVISIONAL_SISTEMA
+base/mitem.dat	371	0	0xADF0	プロテクター	Protector	PROVISIONAL_SISTEMA
+base/mitem.dat	371	1	0xAE05	その他・防具：怪我の防止に一役買っています	Otros · Armadura: Contribuye a prevenir lesiones	PROVISIONAL_SISTEMA
+base/mitem.dat	372	0	0xAE68	黒装束	Traje negro	PROVISIONAL_SISTEMA
+base/mitem.dat	372	1	0xAE7D	その他・防具：隠密行動に適した衣装です	Otros · Armadura: Vestimenta adecuada para actuar con sigilo	PROVISIONAL_SISTEMA
+base/mitem.dat	373	0	0xAEE0	マジカルベスト	Chaleco mágico	PROVISIONAL_SISTEMA
+base/mitem.dat	373	1	0xAEF5	その他・防具：魔法の糸で縫われています	Otros · Armadura: Cosido con hilo mágico	PROVISIONAL_SISTEMA
+base/mitem.dat	374	0	0xAF58	毛皮のジャケット	Chaqueta de piel	PROVISIONAL_SISTEMA
+base/mitem.dat	374	1	0xAF6D	その他・防具：もこもこしてあったかです	Otros · Armadura: Esponjosa y calentita	PROVISIONAL_SISTEMA
+base/mitem.dat	375	0	0xAFD0	くさりかたびら	Cota de malla	PROVISIONAL_SISTEMA
+base/mitem.dat	375	1	0xAFE5	その他・防具：刃物を通さない安心設計	Otros · Armadura: Diseño seguro que no deja pasar hojas afiladas	PROVISIONAL_SISTEMA
+base/mitem.dat	376	0	0xB048	魔道士のローブ	Túnica de mago	PROVISIONAL_SISTEMA
+base/mitem.dat	376	1	0xB05D	その他・防具：魔法使いのユニフォーム。バッチコーイ	Otros · Armadura: Uniforme de mago. ¡Ven a por mí!	PROVISIONAL_SISTEMA
+base/mitem.dat	377	0	0xB0C0	バトルチョッキ	Chaleco de combate	PROVISIONAL_SISTEMA
+base/mitem.dat	377	1	0xB0D5	その他・防具：秋葉原戦士愛用の品。迷彩柄	Otros · Armadura: Prenda favorita de los guerreros de Akihabara. Camuflaje	PROVISIONAL_SISTEMA
+base/mitem.dat	378	0	0xB138	スケイルメイル	Cota de escamas	PROVISIONAL_SISTEMA
+base/mitem.dat	378	1	0xB14D	その他・防具：スケイルって鱗って意味らしい。ふーん	Otros · Armadura: Así que scale significa escama. Vaya	PROVISIONAL_SISTEMA
+base/mitem.dat	379	0	0xB1B0	武士道スーツ	Traje bushido	PROVISIONAL_SISTEMA
+base/mitem.dat	379	1	0xB1C5	その他・防具：具体的にどんなデザインなのか謎	Otros · Armadura: Su diseño concreto es un misterio	PROVISIONAL_SISTEMA
+base/mitem.dat	380	0	0xB228	ブレストプレート	Peto	PROVISIONAL_SISTEMA
+base/mitem.dat	380	1	0xB23D	その他・防具：胸の部分だけ重点的に防御します	Otros · Armadura: Se centra exclusivamente en proteger el pecho	PROVISIONAL_SISTEMA
+base/mitem.dat	381	0	0xB2A0	ラージシールド	Escudo grande	PROVISIONAL_SISTEMA
+base/mitem.dat	381	1	0xB2B5	その他・防具：大きくて安心感のある盾。パパの背中みたい	Otros · Armadura: Escudo grande y reconfortante. Como la espalda de papá	PROVISIONAL_SISTEMA
+base/mitem.dat	382	0	0xB318	ブリガンダイン	Brigantina	PROVISIONAL_SISTEMA
+base/mitem.dat	382	1	0xB32D	その他・防具：鎧業界のロングヒット商品	Otros · Armadura: Éxito de ventas duradero en el sector de las armaduras	PROVISIONAL_SISTEMA
+base/mitem.dat	383	0	0xB390	ハーフプレート	Media armadura	PROVISIONAL_SISTEMA
+base/mitem.dat	383	1	0xB3A5	その他・防具：前はがっちり後ろは無防備、な～んだ？	Otros · Armadura: Bien protegido por delante y al descubierto por detrás. ¿Qué será?	PROVISIONAL_SISTEMA
+base/mitem.dat	384	0	0xB408	聖者の法衣	Vestidura del santo	PROVISIONAL_SISTEMA
+base/mitem.dat	384	1	0xB41D	その他・防具：やたら豪勢な法衣。坊主丸儲け	Otros · Armadura: Una vestidura demasiado lujosa. Los monjes se forran	PROVISIONAL_SISTEMA
+base/mitem.dat	385	0	0xB480	ナイトシールド	Escudo de caballero	PROVISIONAL_SISTEMA
+base/mitem.dat	385	1	0xB495	その他・防具：由緒正しい紋章が刻まれている盾	Otros · Armadura: Escudo grabado con un blasón de noble linaje	PROVISIONAL_SISTEMA
+base/mitem.dat	386	0	0xB4F8	ダンディガウン	Bata elegante	PROVISIONAL_SISTEMA
+base/mitem.dat	386	1	0xB50D	その他・防具：ワインを片手にハマキをくわえて下さい	Otros · Armadura: Sostén una copa de vino y fuma un puro	PROVISIONAL_SISTEMA
+base/mitem.dat	387	0	0xB570	フルプレート	Armadura completa	PROVISIONAL_SISTEMA
+base/mitem.dat	387	1	0xB585	その他・防具：すごく硬いけど、ムレる	Otros · Armadura: Muy dura, pero da calor y humedad	PROVISIONAL_SISTEMA
+base/mitem.dat	388	0	0xB5E8	アイアンドレス	Vestido de hierro	PROVISIONAL_SISTEMA
+base/mitem.dat	388	1	0xB5FD	その他・防具：ついでに貞操も守ります	Otros · Armadura: De paso, también protege tu castidad	PROVISIONAL_SISTEMA
+base/mitem.dat	389	0	0xB660	バトルアーマー	Armadura de combate	PROVISIONAL_SISTEMA
+base/mitem.dat	389	1	0xB675	その他・防具：戦う事が愛だから…	Otros · Armadura: Porque luchar es amar…	PROVISIONAL_SISTEMA
+base/mitem.dat	390	0	0xB6D8	タワーシールド	Escudo de torre	PROVISIONAL_SISTEMA
+base/mitem.dat	390	1	0xB6ED	その他・防具：体半分をカバーするくらい、でかい	Otros · Armadura: Tan grande que cubre la mitad del cuerpo	PROVISIONAL_SISTEMA
+base/mitem.dat	391	0	0xB750	精霊のマント	Capa de los espíritus	PROVISIONAL_SISTEMA
+base/mitem.dat	391	1	0xB765	その他・防具：良く見るとキラキラ輝いてます	Otros · Armadura: Si miras bien, brilla con destellos	PROVISIONAL_SISTEMA
+base/mitem.dat	392	0	0xB7C8	ドラゴンメイル	Armadura de dragón	PROVISIONAL_SISTEMA
+base/mitem.dat	392	1	0xB7DD	その他・防具：龍の鱗で作られているから…	Otros · Armadura: Porque está hecha con escamas de dragón…	PROVISIONAL_SISTEMA
+base/mitem.dat	393	0	0xB840	カミカゼスーツ	Traje kamikaze	PROVISIONAL_SISTEMA
+base/mitem.dat	393	1	0xB855	その他・防具：奇跡の風をおこす伝説のスーツ	Otros · Armadura: Traje legendario que levanta un viento milagroso	PROVISIONAL_SISTEMA
+base/mitem.dat	394	0	0xB8B8	リフレックス	Reflejo	PROVISIONAL_SISTEMA
+base/mitem.dat	394	1	0xB8CD	その他・防具：あらゆる攻撃を跳ね返す。…と思う	Otros · Armadura: Repele toda clase de ataques… Creo	PROVISIONAL_SISTEMA
+base/mitem.dat	395	0	0xB930	ヒーローマント	Capa de héroe	PROVISIONAL_SISTEMA
+base/mitem.dat	395	1	0xB945	その他・防具：高いところから登場したくなります	Otros · Armadura: Te entran ganas de aparecer desde algún lugar elevado	PROVISIONAL_SISTEMA
+base/mitem.dat	396	0	0xB9A8	メタルスーツ	Traje metálico	PROVISIONAL_SISTEMA
+base/mitem.dat	396	1	0xB9BD	その他・防具：０，０１秒で装備可能です	Otros · Armadura: Se puede equipar en 0,01 segundos	PROVISIONAL_SISTEMA
+base/mitem.dat	397	0	0xBA20	イージスの盾	Escudo égida	PROVISIONAL_SISTEMA
+base/mitem.dat	397	1	0xBA35	その他・防具：硬い。超硬い。ってゆーか硬い	Otros · Armadura: Duro. Durísimo. O sea, duro	PROVISIONAL_SISTEMA
+base/mitem.dat	398	0	0xBA98	女神のドレス	Vestido de diosa	PROVISIONAL_SISTEMA
+base/mitem.dat	398	1	0xBAAD	その他・防具：この世の物とは思えない美しいドレス	Otros · Armadura: Vestido de una belleza que no parece de este mundo	PROVISIONAL_SISTEMA
+base/mitem.dat	399	0	0xBB10	武神の鎧	Armadura del dios marcial	PROVISIONAL_SISTEMA
+base/mitem.dat	399	1	0xBB25	その他・防具：戦いを極めし者のみ着用を許される	Otros · Armadura: Solo quienes han dominado el combate pueden vestirla	PROVISIONAL_SISTEMA
+base/mitem.dat	400	0	0xBB88	魔王の鎧	Armadura del rey demonio	PROVISIONAL_SISTEMA
+base/mitem.dat	400	1	0xBB9D	その他・防具：魔王様のニオイつき。クラクラしちゃう	Otros · Armadura: Con el aroma del señor rey demonio. Te marea	PROVISIONAL_SISTEMA
+base/mitem.dat	401	0	0xBC00	超合金ロボスーツ	Traje robótico de superaleación	PROVISIONAL_SISTEMA
+base/mitem.dat	401	1	0xBC15	その他・最強ロボ：こんな事もあろうかと作っておきました	Otros · Robot supremo: Lo fabriqué por si acaso ocurría algo así	PROVISIONAL_SISTEMA
+base/mitem.dat	402	0	0xBC78	無敵アーマー	Armadura invencible	PROVISIONAL_SISTEMA
+base/mitem.dat	402	1	0xBC8D	その他・防具：「ムテキ」という刺繍がしてあります	Otros · Armadura: Lleva bordada la palabra «Invencible»	PROVISIONAL_SISTEMA
+base/mitem.dat	403	0	0xBCF0	パワーベルト	Cinturón de fuerza	PROVISIONAL_SISTEMA
+base/mitem.dat	403	1	0xBD05	その他・ベルト：つけると腕力が増します	Otros · Cinturón: Aumenta la fuerza de tus brazos al ponértelo	PROVISIONAL_SISTEMA
+base/mitem.dat	404	0	0xBD68	努力ベルト	Cinturón de esfuerzo	PROVISIONAL_SISTEMA
+base/mitem.dat	404	1	0xBD7D	その他・ベルト：弱さも努力でカバー出来るといいね	Otros · Cinturón: Ojalá puedas compensar tus debilidades con esfuerzo	PROVISIONAL_SISTEMA
+base/mitem.dat	405	0	0xBDE0	根性ベルト	Cinturón de tesón	PROVISIONAL_SISTEMA
+base/mitem.dat	405	1	0xBDF5	その他・ベルト：無限に腕立てが出来ます	Otros · Cinturón: Puedes hacer flexiones infinitamente	PROVISIONAL_SISTEMA
+base/mitem.dat	406	0	0xBE58	怪力ベルト	Cinturón de fuerza monstruosa	PROVISIONAL_SISTEMA
+base/mitem.dat	406	1	0xBE6D	その他・ベルト：ゴリラ１００匹分のパワー	Otros · Cinturón: La potencia de cien gorilas	PROVISIONAL_SISTEMA
+base/mitem.dat	407	0	0xBED0	オーラベルト	Cinturón de aura	PROVISIONAL_SISTEMA
+base/mitem.dat	407	1	0xBEE5	その他・ベルト：胸のエンジンに火がついたっ	Otros · Cinturón: ¡Se ha encendido el motor de tu pecho!	PROVISIONAL_SISTEMA
+base/mitem.dat	408	0	0xBF48	闘魂ベルト	Cinturón de espíritu combativo	PROVISIONAL_SISTEMA
+base/mitem.dat	408	1	0xBF5D	その他・ベルト：オラ、来いや！来いや～～～！	Otros · Cinturón: ¡Vamos, ven! ¡Veeeeen!	PROVISIONAL_SISTEMA
+base/mitem.dat	409	0	0xBFC0	勇者ベルト	Cinturón de héroe	PROVISIONAL_SISTEMA
+base/mitem.dat	409	1	0xBFD5	その他・ベルト：装備するとみんなに尊敬されるのだ	Otros · Cinturón: Todos te respetarán si lo equipas	PROVISIONAL_SISTEMA
+base/mitem.dat	410	0	0xC038	ブラックベルト	Cinturón negro	PROVISIONAL_SISTEMA
+base/mitem.dat	410	1	0xC04D	その他・ベルト：武を極めた者だけがつける事を許される	Otros · Cinturón: Solo pueden ponérselo quienes han dominado las artes marciales	PROVISIONAL_SISTEMA
+base/mitem.dat	411	0	0xC0B0	超人ベルト	Cinturón sobrehumano	PROVISIONAL_SISTEMA
+base/mitem.dat	411	1	0xC0C5	その他・ベルト：人を超えし力、目覚める！	Otros · Cinturón: ¡Despierta un poder que trasciende al humano!	PROVISIONAL_SISTEMA
+base/mitem.dat	412	0	0xC128	銀河王者ベルト	Cinturón del campeón galáctico	PROVISIONAL_SISTEMA
+base/mitem.dat	412	1	0xC13D	その他・ベルト：全ての王者たる証	Otros · Cinturón: Prueba de que eres campeón de todo	PROVISIONAL_SISTEMA
+base/mitem.dat	413	0	0xC1A0	スリッパ	Pantuflas	PROVISIONAL_SISTEMA
+base/mitem.dat	413	1	0xC1B5	その他・くつ：残念ながら武器じゃないです	Otros · Calzado: Por desgracia, no son armas	PROVISIONAL_SISTEMA
+base/mitem.dat	414	0	0xC218	運動靴	Zapatillas deportivas	PROVISIONAL_SISTEMA
+base/mitem.dat	414	1	0xC22D	その他・くつ：運動会で一番になれます	Otros · Calzado: Puedes quedar primero en el festival deportivo	PROVISIONAL_SISTEMA
+base/mitem.dat	415	0	0xC290	忍者のたび	Tabi ninja	PROVISIONAL_SISTEMA
+base/mitem.dat	415	1	0xC2A5	その他・くつ：にんにんにん！	Otros · Calzado: ¡Nin, nin, nin!	PROVISIONAL_SISTEMA
+base/mitem.dat	416	0	0xC308	はやぶさのくつ	Zapatos de halcón	PROVISIONAL_SISTEMA
+base/mitem.dat	416	1	0xC31D	その他・くつ：はやぶさは靴なんてはきません	Otros · Calzado: Los halcones no llevan zapatos	PROVISIONAL_SISTEMA
+base/mitem.dat	417	0	0xC380	天使のくつ	Zapatos de ángel	PROVISIONAL_SISTEMA
+base/mitem.dat	417	1	0xC395	その他・くつ：天使のカホリがする靴です。マニア向け	Otros · Calzado: Zapatos con aroma de ángel. Para aficionados	PROVISIONAL_SISTEMA
+base/mitem.dat	418	0	0xC3F8	加速装置	Acelerador	PROVISIONAL_SISTEMA
+base/mitem.dat	418	1	0xC40D	その他・歯：ええ、加速する装置です	Otros · Diente: Sí, es un aparato que acelera	PROVISIONAL_SISTEMA
+base/mitem.dat	419	0	0xC470	超時空エンジン	Motor superdimensional	PROVISIONAL_SISTEMA
+base/mitem.dat	419	1	0xC485	その他・エンジン：銀河系最高の動力。どこにつけるの？	Otros · Motor: La mejor fuente de energía de la galaxia. ¿Dónde lo montas?	PROVISIONAL_SISTEMA
+base/mitem.dat	420	0	0xC4E8	無敵シューズ	Zapatos invencibles	PROVISIONAL_SISTEMA
+base/mitem.dat	420	1	0xC4FD	その他・くつ：ただのわらじに見えなくもない	Otros · Calzado: Parecen unas simples sandalias de paja	PROVISIONAL_SISTEMA
+base/mitem.dat	421	0	0xC560	コモンオーブ	Orbe común	PROVISIONAL_SISTEMA
+base/mitem.dat	421	1	0xC575	その他・オーブ：魔法使いが好んで身につけるお守り	Otros · Orbe: Amuleto que los magos suelen llevar	PROVISIONAL_SISTEMA
+base/mitem.dat	422	0	0xC5D8	サイコオーブ	Orbe psíquico	PROVISIONAL_SISTEMA
+base/mitem.dat	422	1	0xC5ED	その他・オーブ：魔力に自信のないあなたにオススメです！	Otros · Orbe: ¡Recomendado para ti, que no confías en tu poder mágico!	PROVISIONAL_SISTEMA
+base/mitem.dat	423	0	0xC650	ダークオーブ	Orbe oscuro	PROVISIONAL_SISTEMA
+base/mitem.dat	423	1	0xC665	その他・オーブ：闇の魔力を秘めたお守り	Otros · Orbe: Amuleto que encierra poder mágico de las tinieblas	PROVISIONAL_SISTEMA
+base/mitem.dat	424	0	0xC6C8	ブラッドオーブ	Orbe de sangre	PROVISIONAL_SISTEMA
+base/mitem.dat	424	1	0xC6DD	その他・オーブ：竜の血の結晶でつくられたお守り	Otros · Orbe: Amuleto hecho con sangre cristalizada de dragón	PROVISIONAL_SISTEMA
+base/mitem.dat	425	0	0xC740	スターオーブ	Orbe estelar	PROVISIONAL_SISTEMA
+base/mitem.dat	425	1	0xC755	その他・オーブ：隕石からつくられた不思議なお守り	Otros · Orbe: Amuleto misterioso elaborado a partir de un meteorito	PROVISIONAL_SISTEMA
+base/mitem.dat	426	0	0xC7B8	ムーンオーブ	Orbe lunar	PROVISIONAL_SISTEMA
+base/mitem.dat	426	1	0xC7CD	その他・オーブ：月の魔力を呼び込む神秘のお守り	Otros · Orbe: Amuleto místico que atrae la magia de la luna	PROVISIONAL_SISTEMA
+base/mitem.dat	427	0	0xC830	キングオーブ	Orbe real	PROVISIONAL_SISTEMA
+base/mitem.dat	427	1	0xC845	その他・オーブ：歴代の魔王が身につけたというお守り	Otros · Orbe: Amuleto que habrían llevado sucesivos reyes demonio	PROVISIONAL_SISTEMA
+base/mitem.dat	428	0	0xC8A8	ホーリーオーブ	Orbe sagrado	PROVISIONAL_SISTEMA
+base/mitem.dat	428	1	0xC8BD	その他・オーブ：聖なる力が秘められた、ありがたいお守り	Otros · Orbe: Amuleto venerable que encierra poder sagrado	PROVISIONAL_SISTEMA
+base/mitem.dat	429	0	0xC920	カオスオーブ	Orbe del caos	PROVISIONAL_SISTEMA
+base/mitem.dat	429	1	0xC935	その他・オーブ：この世に混沌をもたらす邪悪なお守り	Otros · Orbe: Amuleto maligno que trae el caos al mundo	PROVISIONAL_SISTEMA
+base/mitem.dat	430	0	0xC998	森羅万象オーブ	Orbe de todas las cosas	PROVISIONAL_SISTEMA
+base/mitem.dat	430	1	0xC9AD	その他・オーブ：森羅万象をつかさどる最強のお守り	Otros · Orbe: Amuleto supremo que gobierna todas las cosas	PROVISIONAL_SISTEMA
+base/mitem.dat	431	0	0xCA10	コモングラス	Gafas comunes	PROVISIONAL_SISTEMA
+base/mitem.dat	431	1	0xCA25	その他・めがね：命中率を上げたいときは、これ！	Otros · Gafas: ¡Esto es lo que necesitas para aumentar la precisión!	PROVISIONAL_SISTEMA
+base/mitem.dat	432	0	0xCA88	虫めがね	Lupa	PROVISIONAL_SISTEMA
+base/mitem.dat	432	1	0xCA9D	その他・めがね：小さな証拠も見落としません	Otros · Gafas: No pasarás por alto ni las pruebas más pequeñas	PROVISIONAL_SISTEMA
+base/mitem.dat	433	0	0xCB00	高級グラス	Gafas de lujo	PROVISIONAL_SISTEMA
+base/mitem.dat	433	1	0xCB15	その他・めがね：エリートっぽく見えますが、気のせいです	Otros · Gafas: Pareces de la élite, pero solo es una impresión	PROVISIONAL_SISTEMA
+base/mitem.dat	434	0	0xCB78	はなめがね	Gafas con nariz	PROVISIONAL_SISTEMA
+base/mitem.dat	434	1	0xCB8D	その他・めがね：宴会でウケます	Otros · Gafas: Triunfan en las fiestas	PROVISIONAL_SISTEMA
+base/mitem.dat	435	0	0xCBF0	オペラグラス	Prismáticos de ópera	PROVISIONAL_SISTEMA
+base/mitem.dat	435	1	0xCC05	その他・めがね：かなり遠くまで見渡せます	Otros · Gafas: Permiten ver bastante lejos	PROVISIONAL_SISTEMA
+base/mitem.dat	436	0	0xCC68	ノクトビジョン	Visión nocturna	PROVISIONAL_SISTEMA
+base/mitem.dat	436	1	0xCC7D	その他・めがね：暗視スコープ。夜道の散歩に便利です	Otros · Gafas: Visor nocturno. Útil para pasear por la noche	PROVISIONAL_SISTEMA
+base/mitem.dat	437	0	0xCCE0	パラダイム	Paradigma	PROVISIONAL_SISTEMA
+base/mitem.dat	437	1	0xCCF5	その他・めがね：弓や銃を扱う職業の方にオススメです	Otros · Gafas: Recomendado para quienes trabajan con arcos o armas de fuego	PROVISIONAL_SISTEMA
+base/mitem.dat	438	0	0xCD58	フォアサイト	Previsión	PROVISIONAL_SISTEMA
+base/mitem.dat	438	1	0xCD6D	その他・めがね：未来が見えるとか見えないとか	Otros · Gafas: Dicen que puedes ver el futuro… o no	PROVISIONAL_SISTEMA
+base/mitem.dat	439	0	0xCDD0	ディスティニー	Destino	PROVISIONAL_SISTEMA
+base/mitem.dat	439	1	0xCDE5	その他・めがね：運命を読み取る魔力を秘めているかも	Otros · Gafas: Quizá encierre magia capaz de leer el destino	PROVISIONAL_SISTEMA
+base/mitem.dat	440	0	0xCE48	プロビデンス	Providencia	PROVISIONAL_SISTEMA
+base/mitem.dat	440	1	0xCE5D	その他・めがね：神が宿るという伝説のアイテム	Otros · Gafas: Objeto legendario en el que, según dicen, habita un dios	PROVISIONAL_SISTEMA
+base/mitem.dat	441	0	0xCEC0	筋肉マッスル	Músculo musculoso	PROVISIONAL_SISTEMA
+base/mitem.dat	441	1	0xCED5	その他・筋肉：装備すると筋肉ムキムキになります	Otros · Músculo: Al equiparlo, te llenas de músculos	PROVISIONAL_SISTEMA
+base/mitem.dat	442	0	0xCF38	筋肉ハッスル	Músculo enérgico	PROVISIONAL_SISTEMA
+base/mitem.dat	442	1	0xCF4D	その他・筋肉：いろんな意味でハッスルします	Otros · Músculo: Te llena de energía en muchos sentidos	PROVISIONAL_SISTEMA
+base/mitem.dat	443	0	0xCFB0	筋肉スピリッツ	Músculo de espíritu	PROVISIONAL_SISTEMA
+base/mitem.dat	443	1	0xCFC5	その他・筋肉：筋肉魂が伝導し、ＨＰが上がります	Otros · Músculo: Transmite el alma muscular y aumenta HP	PROVISIONAL_SISTEMA
+base/mitem.dat	444	0	0xD028	筋肉ファイト	Músculo de lucha	PROVISIONAL_SISTEMA
+base/mitem.dat	444	1	0xD03D	その他・筋肉：肉弾戦が大好きになります	Otros · Músculo: Te vuelve amante del combate cuerpo a cuerpo	PROVISIONAL_SISTEMA
+base/mitem.dat	445	0	0xD0A0	筋肉エース	Músculo as	PROVISIONAL_SISTEMA
+base/mitem.dat	445	1	0xD0B5	その他・筋肉：エース級のマッスルファイターになります	Otros · Músculo: Te convierte en un luchador musculoso de primera	PROVISIONAL_SISTEMA
+base/mitem.dat	446	0	0xD118	筋肉ビクトリー	Músculo victoria	PROVISIONAL_SISTEMA
+base/mitem.dat	446	1	0xD12D	その他・筋肉：美しき筋肉が勝利を呼ぶのだ！	Otros · Músculo: ¡Unos músculos hermosos llaman a la victoria!	PROVISIONAL_SISTEMA
+base/mitem.dat	447	0	0xD190	筋肉ドリーム	Músculo de ensueño	PROVISIONAL_SISTEMA
+base/mitem.dat	447	1	0xD1A5	その他・筋肉：夢の中に筋肉が出てきます	Otros · Músculo: Los músculos aparecerán en tus sueños	PROVISIONAL_SISTEMA
+base/mitem.dat	448	0	0xD208	筋肉ワールド	Mundo muscular	PROVISIONAL_SISTEMA
+base/mitem.dat	448	1	0xD21D	その他・筋肉：筋肉の世界へようこそ！	Otros · Músculo: ¡Bienvenido al mundo de los músculos!	PROVISIONAL_SISTEMA
+base/mitem.dat	449	0	0xD280	筋肉スター	Músculo estrella	PROVISIONAL_SISTEMA
+base/mitem.dat	449	1	0xD295	その他・筋肉：スターのような筋肉になります	Otros · Músculo: Tendrás músculos de estrella	PROVISIONAL_SISTEMA
+base/mitem.dat	450	0	0xD2F8	宇宙筋肉	Músculo cósmico	PROVISIONAL_SISTEMA
+base/mitem.dat	450	1	0xD30D	その他・筋肉：全世界最高の筋肉。美しい…	Otros · Músculo: Los mejores músculos del mundo. Qué belleza…	PROVISIONAL_SISTEMA
+base/mitem.dat	451	0	0xD370	パワーギブス	Yeso de fuerza	PROVISIONAL_SISTEMA
+base/mitem.dat	451	1	0xD385	その他・装備するとＨＰが２５％の状態になります	Otros · Al equiparlo, los HP quedan al 25 %	PROVISIONAL_SISTEMA
+base/mitem.dat	452	0	0xD3E8	スピードギブス	Yeso de velocidad	PROVISIONAL_SISTEMA
+base/mitem.dat	452	1	0xD3FD	その他・装備するとＨＰが２５％の状態になります	Otros · Al equiparlo, los HP quedan al 25 %	PROVISIONAL_SISTEMA
+base/mitem.dat	453	0	0xD460	ヒットギブス	Yeso de precisión	PROVISIONAL_SISTEMA
+base/mitem.dat	453	1	0xD475	その他・装備するとＨＰが２５％の状態になります	Otros · Al equiparlo, los HP quedan al 25 %	PROVISIONAL_SISTEMA
+base/mitem.dat	454	0	0xD4D8	パワーギブス改	Yeso de fuerza mejorado	PROVISIONAL_SISTEMA
+base/mitem.dat	454	1	0xD4ED	その他・装備するとＨＰが２５％の状態になります	Otros · Al equiparlo, los HP quedan al 25 %	PROVISIONAL_SISTEMA
+base/mitem.dat	455	0	0xD550	スピードギブス改	Yeso de velocidad mejorado	PROVISIONAL_SISTEMA
+base/mitem.dat	455	1	0xD565	その他・装備するとＨＰが２５％の状態になります	Otros · Al equiparlo, los HP quedan al 25 %	PROVISIONAL_SISTEMA
+base/mitem.dat	456	0	0xD5C8	ヒットギブス改	Yeso de precisión mejorado	PROVISIONAL_SISTEMA
+base/mitem.dat	456	1	0xD5DD	その他・装備するとＨＰが２５％の状態になります	Otros · Al equiparlo, los HP quedan al 25 %	PROVISIONAL_SISTEMA
+base/mitem.dat	457	0	0xD640	パワーギブスＺ	Yeso de fuerza Z	PROVISIONAL_SISTEMA
+base/mitem.dat	457	1	0xD655	その他・装備するとＨＰが２５％の状態になります	Otros · Al equiparlo, los HP quedan al 25 %	PROVISIONAL_SISTEMA
+base/mitem.dat	458	0	0xD6B8	スピードギブスＺ	Yeso de velocidad Z	PROVISIONAL_SISTEMA
+base/mitem.dat	458	1	0xD6CD	その他・装備するとＨＰが２５％の状態になります	Otros · Al equiparlo, los HP quedan al 25 %	PROVISIONAL_SISTEMA
+base/mitem.dat	459	0	0xD730	ヒットギブスＺ	Yeso de precisión Z	PROVISIONAL_SISTEMA
+base/mitem.dat	459	1	0xD745	その他・装備するとＨＰが２５％の状態になります	Otros · Al equiparlo, los HP quedan al 25 %	PROVISIONAL_SISTEMA
+base/mitem.dat	460	0	0xD7A8	拳の秘伝書	Manual secreto de puño	PROVISIONAL_SISTEMA
+base/mitem.dat	460	1	0xD7BD	その他・拳の奥義を記した秘伝書	Otros · Manual que recoge las técnicas supremas de puño	PROVISIONAL_SISTEMA
+base/mitem.dat	461	0	0xD820	剣の秘伝書	Manual secreto de espada	PROVISIONAL_SISTEMA
+base/mitem.dat	461	1	0xD835	その他・剣の奥義を記した秘伝書	Otros · Manual que recoge las técnicas supremas de espada	PROVISIONAL_SISTEMA
+base/mitem.dat	462	0	0xD898	槍の秘伝書	Manual secreto de lanza	PROVISIONAL_SISTEMA
+base/mitem.dat	462	1	0xD8AD	その他・槍の奥義を記した秘伝書	Otros · Manual que recoge las técnicas supremas de lanza	PROVISIONAL_SISTEMA
+base/mitem.dat	463	0	0xD910	弓の秘伝書	Manual secreto de arco	PROVISIONAL_SISTEMA
+base/mitem.dat	463	1	0xD925	その他・弓の奥義を記した秘伝書	Otros · Manual que recoge las técnicas supremas de arco	PROVISIONAL_SISTEMA
+base/mitem.dat	464	0	0xD988	銃の秘伝書	Manual secreto de arma de fuego	PROVISIONAL_SISTEMA
+base/mitem.dat	464	1	0xD99D	その他・銃の奥義を記した秘伝書	Otros · Manual que recoge las técnicas supremas de arma de fuego	PROVISIONAL_SISTEMA
+base/mitem.dat	465	0	0xDA00	斧の秘伝書	Manual secreto de hacha	PROVISIONAL_SISTEMA
+base/mitem.dat	465	1	0xDA15	その他・斧の奥義を記した秘伝書	Otros · Manual que recoge las técnicas supremas de hacha	PROVISIONAL_SISTEMA
+base/mitem.dat	466	0	0xDA78	杖の秘伝書	Manual secreto de bastón	PROVISIONAL_SISTEMA
+base/mitem.dat	466	1	0xDA8D	その他・杖の奥義を記した秘伝書	Otros · Manual que recoge las técnicas supremas de bastón	PROVISIONAL_SISTEMA
+base/mitem.dat	467	0	0xDAF0	地図の切れ端	Fragmento de mapa	PROVISIONAL_SISTEMA
+base/mitem.dat	467	1	0xDB05	その他・オーク界賊団が持っていた地図の破片	Otros · Fragmento del mapa que tenían los piratas orcos	PROVISIONAL_SISTEMA
+base/mitem.dat	468	0	0xDB68	地図の切れ端	Fragmento de mapa	PROVISIONAL_SISTEMA
+base/mitem.dat	468	1	0xDB7D	その他・プリニー界賊団が持っていた地図の破片	Otros · Fragmento del mapa que tenían los piratas Prinny	PROVISIONAL_SISTEMA
+base/mitem.dat	469	0	0xDBE0	地図の切れ端	Fragmento de mapa	PROVISIONAL_SISTEMA
+base/mitem.dat	469	1	0xDBF5	その他・レンジャー界賊団が持っていた地図の破片	Otros · Fragmento del mapa que tenían los piratas Ranger	PROVISIONAL_SISTEMA
+base/mitem.dat	470	0	0xDC58	地図の切れ端	Fragmento de mapa	PROVISIONAL_SISTEMA
+base/mitem.dat	470	1	0xDC6D	その他・ニワトリ界賊団が持っていた地図の破片	Otros · Fragmento del mapa que tenían los piratas gallina	PROVISIONAL_SISTEMA
+base/mitem.dat	471	0	0xDCD0	地図の切れ端	Fragmento de mapa	PROVISIONAL_SISTEMA
+base/mitem.dat	471	1	0xDCE5	その他・界賊団Ｚが持っていた地図の破片	Otros · Fragmento del mapa que tenían los piratas Z	PROVISIONAL_SISTEMA
+base/mitem.dat	472	0	0xDD48	地図の切れ端	Fragmento de mapa	PROVISIONAL_SISTEMA
+base/mitem.dat	472	1	0xDD5D	その他・ダンス界賊団が持っていた地図の破片	Otros · Fragmento del mapa que tenían los piratas bailarines	PROVISIONAL_SISTEMA
+base/mitem.dat	473	0	0xDDC0	地図の切れ端	Fragmento de mapa	PROVISIONAL_SISTEMA
+base/mitem.dat	473	1	0xDDD5	その他・お坊さん界賊団が持っていた地図の破片	Otros · Fragmento del mapa que tenían los piratas monjes	PROVISIONAL_SISTEMA
+base/mitem.dat	474	0	0xDE38	地図の切れ端	Fragmento de mapa	PROVISIONAL_SISTEMA
+base/mitem.dat	474	1	0xDE4D	その他・ハンター界賊団が持っていた地図の破片	Otros · Fragmento del mapa que tenían los piratas cazadores	PROVISIONAL_SISTEMA
+base/mitem.dat	475	0	0xDEB0	地図の切れ端	Fragmento de mapa	PROVISIONAL_SISTEMA
+base/mitem.dat	475	1	0xDEC5	その他・アニマル界賊団が持っていた地図の破片	Otros · Fragmento del mapa que tenían los piratas animales	PROVISIONAL_SISTEMA
+base/mitem.dat	476	0	0xDF28	地図の切れ端	Fragmento de mapa	PROVISIONAL_SISTEMA
+base/mitem.dat	476	1	0xDF3D	その他・ムチムチ界賊団が持っていた地図の破片	Otros · Fragmento del mapa que tenían los piratas voluptuosos	PROVISIONAL_SISTEMA
+base/mitem.dat	477	0	0xDFA0	地図の切れ端	Fragmento de mapa	PROVISIONAL_SISTEMA
+base/mitem.dat	477	1	0xDFB5	その他・漂流界賊団が持っていた地図の破片	Otros · Fragmento del mapa que tenían los piratas náufragos	PROVISIONAL_SISTEMA
+base/mitem.dat	478	0	0xE018	地図の切れ端	Fragmento de mapa	PROVISIONAL_SISTEMA
+base/mitem.dat	478	1	0xE02D	その他・もじもじ界賊団が持っていた地図の破片	Otros · Fragmento del mapa que tenían los piratas tímidos	PROVISIONAL_SISTEMA
+base/mitem.dat	479	0	0xE090	地図の切れ端	Fragmento de mapa	PROVISIONAL_SISTEMA
+base/mitem.dat	479	1	0xE0A5	その他・忍者界賊団が持っていた地図の破片	Otros · Fragmento del mapa que tenían los piratas ninja	PROVISIONAL_SISTEMA
