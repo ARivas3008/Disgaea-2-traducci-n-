@@ -1,0 +1,352 @@
+DISGAEA 2 PORTABLE — GUION ESPAÑOL
+Traducción directa del japonés. Lote 001. Versión editorial provisional.
+Los identificadores conservan el orden de la extracción; no representan todavía líneas listas para reinserción. Los interlocutores restituidos por contexto se documentan al final.
+
+[CMP02] El ritual de invocación
+[Evento 101 | talk01_jp.dat | registro 920 | 0x29CEB | 1 ocurrencia]
+
+Adell:
+—Oye, ¿de verdad vas a hacerlo?
+No hace falta todo esto. Con que yo encuentre al rey demonio Zenon, basta.
+
+Mamá:
+¡De eso nada!
+Por más que lo hemos buscado, no hemos dado con él. Ya no nos queda otro remedio.
+Además, ¡por fin está todo listo para invocar al rey demonio Zenon!
+Dragón carbonizado, aceite de hada, espada Shura, huesos de dragón demoníaco... Tenemos eso y todo lo demás.
+Ahora solo falta ofrecer unos cuantos años de vida de los sacrificios y podremos invocar al rey demonio Zenon... En teoría.
+Así que tú preocúpate únicamente de derrotarlo cuando aparezca. ¿De acuerdo?
+
+Papá:
+¡Puf!
+¡Mamá! Si nos metes aquí a presión, no vamos a perder unos añitos de vida: ¡nos vamos a morir!
+
+Taro:
+¡Eso!
+¿Por qué tiene que ser nuestra vida?
+
+Mamá:
+Ya, ya. Basta de quejas.
+Para invocar al rey demonio Zenon hace falta sacrificar años de vida, sí o sí.
+Son demonios. ¿Qué más les da un año o dos?
+¿O es que no quieren volver a ser humanos?
+¿Van a echar por tierra los quince años de esfuerzos de su madre?
+
+Hanako:
+Taro y yo somos demonios desde que nacimos. A mí me da igual si no podemos volvernos humanos.
+
+Mamá:
+¡Jo, jo, jo...! ¡Cállate, mocosa!
+¡Yo sí quiero volver a ser humana!
+¡Sé buena y déjate sacrificar!
+
+Adell:
+¿Así se comporta una madre...?
+Si tanto necesitas años de vida, ¿por qué no usas los míos?
+
+Mamá:
+¡De eso nada!
+Puede que seas el único humano de este mundo que no se ha convertido en demonio.
+No podemos disponer de tu vida así como así, ¿no crees?
+
+Adell:
+No estoy de acuerdo con esto.
+Si hacemos sacrificios, ¿en qué nos diferenciamos de los demonios?
+Lucharé de frente, limpiamente y como un ser humano hasta el final.
+Esa es mi manera de luchar.
+
+Mamá:
+Sí, sí. Dejemos a un lado tu opinión.
+
+Mamá [atribución contextual]:
+Vamos a empezar de una vez el ritual de invocación.
+
+Adell:
+Escucha cuando te hablan... ¡Demonio!
+
+Mamá:
+¡Jo, jo, jo! ¡Claro que soy un demonio!
+Gracias a la maldición del rey demonio Zenon, ¡no tengo conciencia!
+En virtud del pacto de los espíritus de la luz, las tinieblas y la tierra...
+¡En nombre de Adell, invoco al «rey demonio Zenon»!
+Ay, no. ¿Habrá salido mal?
+
+Rozalin:
+...¿Hm? ¿Qué ha sucedido?
+¿Dónde me hallo?
+
+Adell:
+¡¿U-una mujer...?!
+
+Mamá:
+Vaya, vaya. Qué rey demonio tan adorable.
+
+Adell:
+...¡No me fastidies!
+¡¿Me estás diciendo que esta es el rey demonio Zenon?!
+
+Rozalin:
+¿El rey demonio Zenon?
+¿Conocéis acaso a mi padre?
+
+Adell:
+¡¿T-tu padre?!
+¡¿Tú eres... de Zenon...?!
+
+Rozalin:
+¡Así es!
+¡Soy Rozalin, hija única del rey demonio Zenon!
+
+Adell:
+...No puede ser.
+
+[CM100] Episodio 1
+[Evento 102 | talk01_jp.dat | registro 922 | 0x2A7CA | 1 ocurrencia]
+
+Papá:
+Así que el rey demonio Zenon tenía una hija.
+Nunca había oído nada semejante...
+
+Hanako:
+¿Es eso lo que llaman una revelación escandalosa?
+
+Taro:
+Pero que esta señorita sea un demonio no significa que de verdad sea hija del rey demonio, ¿no?
+
+Adell:
+Es cierto. Aclaremos esto de una vez.
+¿De verdad eres hija del rey demonio Zenon?
+
+Rozalin:
+No recuerdo haber autorizado a un don nadie como tú a tratarme con semejante familiaridad.
+Es lamentable que ni siquiera sepas cómo dirigirte a mí.
+Y que oses dudar tras contemplar mi noble presencia... ¡Triste sino el de quien ha nacido en la vileza!
+
+Adell:
+Bueno, ¿lo eres o no? Contesta de una vez.
+
+Rozalin:
+...No queda otro remedio.
+Mi corazón es más vasto que el océano de estrellas.
+Dignaos contemplar una prueba viviente que no admite réplica.
+
+Rozalin [atribución contextual]:
+¡¿No veis este blasón con un trébol de cuatro hojas?!
+
+Papá:
+¡¿Oh?! Ese trébol de cuatro hojas es...
+
+Mamá:
+¡¿La marca del rey demonio Zenon?!
+
+Rozalin:
+Así es.
+Hasta vosotros sabréis que este es el blasón del rey demonio Zenon, ¿no?
+Esta marca, que llevo grabada desde que nací, es la prueba inquebrantable del vínculo que me une a mi padre.
+Es un lazo entre nuestras almas.
+
+Papá:
+El trébol de cuatro hojas es el símbolo del rey demonio Zenon.
+Los que hemos sufrido su maldición llevamos grabado en el cuerpo un trébol de tres hojas.
+Pero la auténtica insignia, la de cuatro hojas, no es como la de tres que se ve por todas partes: solo deberían llevarla quienes son allegados al propio rey demonio...
+Mmm. Parece que sí es su hija.
+
+Mamá:
+...¿Ves? Qué bien, Adell.
+Podemos utilizarla de rehén. Jo, jo, jo, jo.
+
+Adell:
+...De bien, nada.
+
+Rozalin:
+¿Qué? ¿Rehén?
+No digáis disparates. ¡Jamás consentiré en ser rehén de nadie!
+
+Mamá:
+¡Ah, no! Tenemos un contrato.
+«En nombre de Adell, invoco al rey demonio Zenon».
+Esas son las condiciones del contrato.
+Hasta que Adell se encuentre con el rey demonio Zenon, seguirás sujeta al contrato y no podrás separarte de él.
+Los demonios no pueden contravenir sus contratos. ¿Verdad?
+
+Rozalin:
+(¡Maldita sea...!
+¡Humanos a medio hacer...!)
+
+Sistema [atribución contextual]:
+¡En virtud del contrato, «Rozy» se ha unido al grupo!
+
+Rozalin:
+Tratándose de un contrato, ni siquiera yo puedo contravenirlo.
+Es desagradable, mas no queda otro remedio.
+
+Adell:
+Oye, oye, esto no tiene ninguna gracia...
+¿Pretenden que busque a Zenon llevando a esta conmigo?
+
+Mamá:
+Ánimo, ánimo. Eres un muchacho, ¿no?
+No te desanimes por tan poca cosa.
+
+[CM110] Conversaciones en la base y llegada de aliados
+[Evento 115 | talk01_jp.dat | registro 956 | 0x2FF64 | 1 ocurrencia]
+
+Papá:
+Antes de salir, conviene hablar con las personas que puedan darte información... Bueno, con los demonios.
+
+Mamá:
+Cuando quieras salir del pueblo, habla con la «Guía dimensional».
+No sé cómo funciona, pero te llevará adonde quieras ir.
+
+Papá:
+Fuera del pueblo pululan demonios feroces.
+Como dos solos no estarían muy seguros, he contratado a unos compañeros.
+El «Guerrero» sobresale en el combate cuerpo a cuerpo.
+Tiene un buen equilibrio entre ataque y defensa y es fácil de manejar.
+Al principio será tu principal fuerza de ataque.
+El «Mago calavera rojo» es un hechicero.
+El rojo indica que utiliza magia de fuego.
+Procura que ataque con magia a distancia.
+La «Sanadora» es muy importante para recuperar a los heridos.
+No se le da bien el combate cuerpo a cuerpo, así que conviene equiparla con un arco y hacer que ataque a distancia.
+
+Sistema [atribución contextual]:
+¡El Guerrero, el Mago calavera rojo y la Sanadora se han unido al grupo!
+
+Papá:
+Por último...
+No olvides guardar la partida antes de salir de aventura.
+Pulsa el botón △ y elige «Guardar» para registrar tu progreso.
+
+Adell:
+Sí, ya lo sé.
+No te preocupes tanto. Estaré bien.
+
+[Evento 103 | talk01_jp.dat | registro 926 | 0x2B345 | 1 ocurrencia]
+
+Rozalin:
+Mmm.
+Así que el mundo exterior resulta tan novedoso...
+
+Adell:
+¿El mundo exterior...?
+¿Dónde vivías?
+
+Rozalin:
+En mi mansión, naturalmente.
+Se halla en algún lugar de este Veldime.
+
+Adell:
+¿Qué? ¿No sabes dónde queda?
+
+Rozalin:
+En efecto. Prepárate para oír algo sorprendente.
+A decir verdad, es la primera vez que salgo de mi mansión.
+
+Adell:
+¡¿Qué?! ¿En serio?
+¿Qué clase de vida llevabas?
+
+Rozalin:
+Mmm. Es comprensible que el vulgo aspire a la vida de los seres celestiales.
+Te concederé el privilegio de escuchar durante dos días el relato de mi espléndida vida cotidiana.
+
+Adell:
+...No, ahórramelo.
+Lo que quiero es que cooperes conmigo.
+
+Rozalin:
+¿Cooperar? Te advierto de antemano:
+jamás consentiré en ser rehén de nadie.
+
+Adell:
+Sí, lo sé.
+Tampoco tengo intención de tomarte como rehén.
+
+Rozalin:
+¿Hm? ¿Qué quieres decir?
+
+Adell:
+Te llevaré de vuelta con el rey demonio Zenon...
+Con tu padre.
+
+Rozalin:
+¿Cómo dices? ¿Hablas en serio?
+¿Acaso no somos enemigos, tú y yo?
+¿Pretendes que dé crédito a semejantes palabras?
+
+Adell:
+Solo tengo un objetivo: derrotar al rey demonio Zenon.
+Una vez cumplida esa misión, ya no te necesitaré.
+A cambio, quiero que me sirvas de guía.
+
+Rozalin:
+¿Qué acabas de decir? ¿Derrotar a mi padre...?
+
+Adell:
+Sí. ¿...Qué tiene de raro?
+
+Rozalin:
+¡Ja, je, ja, ja, ja! ¿Estás en tus cabales?
+¡Es inconcebible que un simple humano ignore hasta tal punto cuál es su lugar!
+Mi padre ha exterminado a mil reyes demonio.
+Es el rey de reyes demonio, temido como «Dios de los Reyes Demonio».
+¿Qué podría hacer contra él un don nadie como tú?
+
+Adell:
+Ríete cuanto quieras.
+¡Pero yo derrotaré al rey demonio Zenon!
+
+Rozalin:
+P-pareces muy seguro de ti mismo.
+...Ya comprendo. Pretendes tomarme como rehén y amenazar a mi padre, ¿no es así?
+
+Adell:
+Ya te he dicho que no pienso tomarte como rehén.
+Y menos aún tratándose de una mujer.
+
+Rozalin:
+Entonces, ¿por qué motivo me invocaste?
+¿No fue porque pretendías tomarme como rehén?
+
+Adell:
+B-bueno, queríamos invocar a Zenon y...
+No. Nada de excusas.
+Te pido disculpas por haberte invocado. Lo siento.
+
+Rozalin:
+...
+
+Adell:
+¿Q-qué pasa? No te acerques tanto.
+No se me dan bien las mujeres.
+
+Rozalin:
+Reconocer tus propias faltas...
+Para ser mi enemigo, eres un hombre sorprendentemente franco.
+
+Adell:
+¡E-en fin! Cumpliré mi promesa.
+Te llevaré de vuelta con tu padre. Te doy mi palabra de hombre.
+
+Rozalin:
+No acabo de fiarme. Si tanto aseguras, libérame ahora mismo. ¿Qué dices?
+
+Adell:
+Si pudiera hacerlo, ya lo habría hecho.
+Romper el contrato antes de tiempo exige la vida de quien lo suscribió...
+Es decir, mi vida.
+
+Rozalin:
+Tu vida...
+
+Rozalin [atribución contextual]:
+Sea, pues. No parece haber falsedad en tus palabras.
+Te guiaré hasta donde se halla mi padre.
+
+Notas editoriales:
+- 魔王 = rey demonio (provisional); 魔王神 = Dios de los Reyes Demonio. Se distinguen rangos.
+- ちょこっと es un diminutivo irónico, no una medida literal fija. La primera mención del sacrificio se expresa como años de vida.
+- ロザリー se conserva como apodo «Rozy», distinto de ロザリンド (Rozalin), sujeto a revisión de nombres.
+- Las intervenciones con atribución contextual proceden de bloques que el extractor marcó como hablante no confirmado. Verificación en juego pendiente.
+- El prólogo CMP01 no cuenta con un bloque independiente confirmado en la extracción: no se ha reconstruido desde el inglés.
