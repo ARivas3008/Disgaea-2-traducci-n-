@@ -1,0 +1,67 @@
+DISGAEA 2 PORTABLE — LOTE 006 — Parte 3
+Fuente: líneas 19149–19373. Versión de lectura; revisión técnica pendiente.
+Los hablantes sin etiqueta están indeterminados en la fuente.
+
+[Evento 2686021 | talk00.dat | registro 979 | 0x18A30 | 1 ocurrencias]
+¿Te ha intimidado mi poder? ¡Si te asustas por tan poca cosa, aún te queda mucho por aprender!
+[Evento 2687001 | talk00.dat | registro 980 | 0x18AA0 | 1 ocurrencias]
+¡Jo, jo, jo, jo, jo! ¿Qué pasa, quieres valerte de mi poder? Podría unirme a ti para matar el aburrimiento, pero con una condición: tráeme un buen montón de galanes de sonrisa encantadora.
+[Evento 2687011 | talk00.dat | registro 981 | 0x18B69 | 1 ocurrencias]
+...Ahora que te miro bien, eres bastante apuesto. Te prestaré mis fuerzas excepcionalmente. Pero tráeme esos galanes sin falta. ¡No importa cuánto tardes!
+¡Marjoly se ha unido al grupo!
+[Evento 2687021 | talk00.dat | registro 982 | 0x18C6F | 1 ocurrencias]
+Qué hombre tan aburrido. Así no vas a tener éxito con las mujeres.
+[Evento 2688001 | talk00.dat | registro 983 | 0x18CC5 | 1 ocurrencias]
+...¡Admitidme en vuestro grupo! ¡Quiero luchar contra adversarios poderosos...!
+[Evento 2688011 | talk00.dat | registro 984 | 0x18D27 | 1 ocurrencias]
+...Je, je, je... ¡Ya me pican las manos por luchar...!
+¡Priere se ha unido al grupo!
+[Evento 2688021 | talk00.dat | registro 985 | 0x18DBC | 1 ocurrencias]
+...Hum.
+[Evento 2689001 | talk00.dat | registro 986 | 0x18DEA | 1 ocurrencias]
+¡Ja, ja, ja, ja, ja! Mi nombre es el barón de la belleza, Vya...
+[Evento 2689011 | talk00.dat | registro 987 | 0x18E4C | 1 ocurrencias]
+No me parece muy correcto que no dejes terminar de hablar a los demás... Y además has aprobado mi propuesta sin que siquiera haya explicado el motivo por el que la presenté... Eres una persona curiosa. En todo caso, te agradezco que me hayas admitido en el grupo. Espero que nos llevemos bien en adelante.
+¡El jefe intermedio se ha unido al grupo!
+[Evento 2689021 | talk00.dat | registro 988 | 0x18F9D | 1 ocurrencias]
+No escuchar lo que dicen los demás... ¿Qué clase de educación habrás recibido? En fin.
+[Evento 2693001 | talk00.dat | registro 989 | 0x1900B | 1 ocurrencias]
+¡JA, JA, JA, JA, JA! ¡Aquí está el capitán Gordon, héroe de la Tierra! ¿Necesitas mis fuerzas, verdad? No tengas reparo alguno: ¡luchemos juntos!
+[Evento 2693011 | talk00.dat | registro 990 | 0x190B6 | 1 ocurrencias]
+¡JA, JA, JA, JA, JA! Bien, cuento contigo a partir de hoy. Excepcionalmente, te nombraré ayudante número dos de este capitán Gordon, héroe de la Tierra. Es un honor tener por ayudante a alguien tan competente como tú.
+¡Gordon se ha unido al grupo!
+[Evento 2693021 | talk00.dat | registro 991 | 0x191D0 | 1 ocurrencias]
+Ja, ja... Tienes unas bromas bastante pesadas...
+[Evento 2691001 | talk00.dat | registro 992 | 0x19222 | 1 ocurrencias]
+¡Camarada! Somos grandes amigos, ¿verdad? Entonces también escucharás mi petición. Iré al grano: ¡admíteme en tu grupo!
+[Evento 2691011 | talk00.dat | registro 993 | 0x192B1 | 1 ocurrencias]
+Vaya, ¿tantas ganas tenías de que me uniera a ti? ¡Sí que eres tímido! Muy bien, me uniré a tu grupo. ¡Nuestra amistad es inmortal!
+¡Niji Rojo se ha unido al grupo!
+[Evento 2691021 | talk00.dat | registro 994 | 0x193A1 | 1 ocurrencias]
+...¡N-no es que me sienta solo ni nada de eso! ¡Soy yo quien no quiere unirse a ti! ¡Idiota, idiota!
+[Evento 2681001 | talk00.dat | registro 995 | 0x19434 | 1 ocurrencias]
+La Academia del Mal es una magnífica institución que produce en masa alumnos ejemplares del mundo demoníaco. ¡Y yo soy su director general! Os haré el favor de presentaros la academia. ¿Qué tal? Queréis verla, ¿verdad?
+[Evento 2681011 | talk00.dat | registro 996 | 0x194E6 | 1 ocurrencias]
+¡Bien, que empiece el vídeo! Saboread a fondo el ambiente de la Academia del Mal. ¿Qué tal? Ahora queréis tenerlo, ¿verdad? ¡Ya está a la venta «Disgaea 3», exclusivo de «PLAYSTATION⑫3»! Por cierto, si queréis matricularos como alumnicidas de la academia, admitimos solicitudes todos los días del año. Os exprimiremos hasta el último céntimo de la matrícula. ¡Ja, ja, ja!
+[Evento 2681021 | talk00.dat | registro 997 | 0x19658 | 1 ocurrencias]
+Qué mezquinos sois. No necesitamos alumnicidas como vosotros.
+[Evento 2002900 | talk00.dat | registro 998 | 0x196AA | 1 ocurrencias]
+Interlocutor no identificado (rostro 850): ¡Esta es la aldea de Holt, miau!
+[Evento 2002901 | talk00.dat | registro 999 | 0x196E2 | 1 ocurrencias]
+Interlocutor no identificado (rostro 850): Como aquí viven demonios que antes eran humanos, el ambiente no da miedo, miau. Toro también puede vivir aquí tranquilamente, miau.
+[Evento 2002902 | talk00.dat | registro 1000 | 0x1976E | 1 ocurrencias]
+Interlocutor no identificado (rostro 850): Papá y mamá me tratan muy bien, miau. [￥] Muchas gracias, miau.
+[Evento 2002903 | talk00.dat | registro 1001 | 0x197EA | 1 ocurrencias]
+Interlocutor no identificado (rostro 850): ¡Ayer vi un programa muy divertido llamado Satelai TV, miau! ¿Si se lo pido, también emitirán Toro Station, miau?
+[Evento 2002904 | talk00.dat | registro 1002 | 0x1986C | 1 ocurrencias]
+Interlocutor no identificado (rostro 850): La comida de Hanako es digna de una profesional, miau. ¡Cada día espero la hora de comer con mucha ilusión, miau! [￥]
+[Evento 2002910 | talk00.dat | registro 1003 | 0x198DC | 1 ocurrencias]
+Interlocutor no identificado (rostro 860): Adell debería seguir mi ejemplo y convertirse en un protagonista admirable, miau.
+[Evento 2002911 | talk00.dat | registro 1004 | 0x1993C | 1 ocurrencias]
+Interlocutor no identificado (rostro 860): ¡Ahora estoy intentando batir el récord demoníaco de tocar timbres y salir corriendo, miau! ¡No pienso perder contra ese Axel imbécil, miau!
+[Evento 2002912 | talk00.dat | registro 1005 | 0x199B8 | 1 ocurrencias]
+Interlocutor no identificado (rostro 860): Esta aldea está llena de chicas bien formadas, miau. ¡Ha valido la pena traer la cámara, miau!
+[Evento 2002913 | talk00.dat | registro 1006 | 0x19A3E | 1 ocurrencias]
+Interlocutor no identificado (rostro 860): He traído la consola más moderna, pero este sitio es tan provinciano que no hay conexión a internet, miau...
+[Evento 2002914 | talk00.dat | registro 1007 | 0x19AB4 | 1 ocurrencias]
+Interlocutor no identificado (rostro 860): También yo quisiera dominar algún mundo como rey demonio negro, miau. ¡Y montar un harén solo para mí, miau!
