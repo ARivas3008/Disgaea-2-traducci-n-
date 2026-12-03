@@ -51,7 +51,7 @@ Rozalin: Bien. Persevera.
 [Evento 2002201 | talk01_jp.dat | registro 476 | 0x18514 | 13 ocurrencias]
 Interlocutor no identificado (rostro 2902): Oye, oye, escucha. El otro día le levanté la falda a una chica. ¡Menudo demonio estoy hecho!, ¿eh? De mayor voy a ser un gran héroe oscuro.
 [Evento 2002261 | talk01_jp.dat | registro 588 | 0x1B36A | 13 ocurrencias]
-Interlocutor no identificado (rostro 2904): Los atributos de los premios del hospital cambian al entrar y salir, igual que los de los artículos de las tiendas. A diferencia de estos últimos, los premios del hospital pueden salir de rareza «Raro». Pruébalo.
+Interlocutor no identificado (rostro 2904): Los atributos de los premios del hospital cambian al entrar y salir, igual que los de los artículos de las tiendas. A diferencia de estos últimos, los premios del hospital pueden ser de categoría «Raro». Pruébalo.
 Rozalin: ¡Qué amable eres para ser un demonio! Si eres un demonio, compórtate como tal.
 [Evento 2002261 | talk01_jp.dat | registro 589 | 0x1B489 | 13 ocurrencias]
 Interlocutor no identificado (rostro 2904): Los atributos de los premios del hospital cambian al entrar y salir, igual que los de los artículos de las tiendas. A diferencia de estos últimos, los premios del hospital pueden salir de rareza «Raro». Pruébalo.
@@ -61,7 +61,7 @@ Adell: ¡C-cállate! ¡Ni que estuviera con ella porque quiero!
 [Evento 2002301 | talk01_jp.dat | registro 660 | 0x1CE49 | 13 ocurrencias]
 Interlocutor no identificado (rostro 2920): Qué raro es ver a Adell en compañía de una muchacha.
 [Evento 2002181 | talk01_jp.dat | registro 437 | 0x175CA | 13 ocurrencias]
-Interlocutor no identificado (rostro 2901): Una vez que te conviertes en demonio, no está tan mal. Ya nadie me regaña si me escaqueo del trabajo.
+Interlocutor no identificado (rostro 2901): Una vez que te conviertes en demonio, no está tan mal. Ya nadie me regaña si eludo el trabajo.
 Adell: Y pensar que antes tenías fama de trabajador... Todo esto es culpa de la maldición de Zenon.
 [Evento 2002181 | talk01_jp.dat | registro 438 | 0x17682 | 13 ocurrencias]
 Interlocutor no identificado (rostro 2901): Una vez que te conviertes en demonio, no está tan mal. Ya nadie me regaña si me escaqueo del trabajo.
@@ -84,7 +84,7 @@ Prinny: Eso a nosotros nos da igual, colega. Es más, el rey demonio Zenon es pr
 Rozalin: ¡¿Cómo decís?! ¿Sois acaso los secuaces de esa insolente deidad demoníaca que pretende arrebatarle la vida a mi padre?
 Prinny: ¡Correcto, colega! Encontrarnos con la hija de Zenon en un sitio como este... ¡Menudo golpe de suerte, colega!
 Rozalin: ...O-oye, ¿qué haremos?
-Adell: ¡Lo de siempre: acabar con ellos!
+Adell: ¡Está claro: acabar con ellos!
 Rozalin: Bien. Pero hay un pequeño inconveniente.
 Adell: ¿Cuál?
 Rozalin: ...No sé combatir.
