@@ -1421,7 +1421,7 @@ Guía dimensional: Sí. Al parecer, hay algún mecanismo que solo permite pasar 
 Adell: Quienes han cometido un delito...
 Guía dimensional: Así es. Uno de ustedes tendrá que convertirse en un «delincuente con antecedentes».
 Adell: ...No me digas. Es broma, ¿verdad?
-Guía dimensional: Primero reciban del cartero el «Acusación».
+Guía dimensional: Primero reciban del cartero la «Acusación».
 
 ========================================================================
 [CM324] La hermosa tierra de la tragedia
@@ -1517,7 +1517,7 @@ Directora: Los de la cadena nos han tendido una trampa en toda regla... Lo he co
 Axel: N-no puede ser... ¿Pretenden que me pudra en este planeta? ¿Que me pudra yo, el gran héroe oscuro Axel...?
 Directora: Eso parece. Si los de la cadena no vienen a recogernos, no tenemos forma de volver...
 Axel: ...¡No! ¡No pienso rendirme! ¡Soy Axel, el héroe oscuro! ¡Volveré, por los medios que sean!
-Directora: Axel...
+Directora: Axel, cariño...
 Axel: ¡Tengo un motivo por el que debo regresar! ¡Tengo un lugar al que debo volver!
 
 ========================================================================
@@ -1737,7 +1737,7 @@ Rozalin: ...
 [Evento 406 | talk04_jp.dat | registro 930 | 0x2BDDB | 1 ocurrencia]
 Rozalin: Oye, Adell. A propósito de tus verdaderos padres... ¿No será que, debido a la maldición de mi padre, se vieron imposibilitados de regresar?
 Adell: ...
-Tink: Ah, claro. Que fue porque perdieron sus recuerdos y su conciencia, y que no lo abandonaron deliberadamente.
+Tink: Ah, claro. Que fue porque perdieron sus recuerdos y su conciencia moral, y que no lo abandonaron deliberadamente.
 Adell: Me abandonaron justo antes de que se propagara la maldición de Zenon. Para ellos, esa supuesta misión era más importante que yo. Por eso me abandonaron. Fuera por la maldición o por lo que fuera, el hecho de que me abandonaran no cambia.
 Rozalin: ...Una misión tan importante como para abandonar a un hijo... ¿Qué misión sería?
 Adell: Ni idea. Parece que mis padres actuales tampoco consiguen recordarlo. ...Basta de hablar de esto. Vamos a concentrarnos en buscar a Taro y Hanako.
@@ -1754,14 +1754,14 @@ Hanako: ¡Pues no me hace ninguna ilusión! ¡Nos has secuestrado para hacer ven
 Taro: A mí me parece que con esto solo vas a conseguir enfadar a mi hermano.
 Axel: Je, je, je. Aunque pierda, tengo guardado un «plan secreto» infalible.
 Hanako: Seguro que es una trampa de lo más tonta. Los planes secretos que se te ocurren tienen pinta de ser de idiotas.
-Axel: ¡De verdad que eres una mocosa insoportable! ¡Te voy a dar un buen escarmiento! ¡Es peligroso hacer enfadar a un héroe oscuro! ¡Te quitaré el sueño con una tormenta de timbrazos con fuga y llamadas de broma!
+Axel: ¡De verdad que eres una mocosa insoportable! ¡Te voy a dar un buen escarmiento! ¡Es peligroso hacer enfadar a un héroe oscuro! ¡Te quitaré el sueño con una avalancha de bromas: tocaré timbres y saldré corriendo, y haré llamadas de broma!
 Hanako: ¡Bah! ¡No me das miedo! Tengo un hermano muy fuerte. Él es nuestro héroe, el que va a derrotar al rey demonio Zenon.
 Axel: ¿Eh? ¿Ese tipo piensa derrotar al rey demonio Zenon? Vaya temerario.
 Taro: Oye, yo también soy importante. La princesa, la hija única del rey demonio Zenon, me va a aceptar como vasallo.
 Hanako: Taro, ¿de verdad quieres ser vasallo de Rozalín? ¡Qué tonto!
 Taro: ¿Por qué soy tonto? ¡La princesa es increíble! ¡Es importantísima!
 Axel: Ya, ya. Si van a pelearse entre hermanos, yo seré el árbitro. ¡Venga, despáchense a gusto!
-Directora: Axel, perdona la espera. Ya he comprado los dulces.
+Directora: Axel, cariño, perdona la espera. Ya he comprado los dulces.
 Hanako: ¡Aaah! ¡Taro, esa barrita de chocolate con carne cruda es mi favorita! ¡Dámela!
 Taro: ¡No, no! ¡A mí también me encanta!
 Axel: ¡Eh, eh! ¡Si quieren algo, quítenselo por la fuerza! Y si la fuerza no es su fuerte, usen la cabeza. ¡Eso es ser un demonio!
@@ -1909,7 +1909,7 @@ Interlocutor no identificado (rostro 2904): Si cargas con delitos (antecedentes 
 Rozalin: ¿Q-qué insinúas con semejantes palabras? ¿Se activa algún mecanismo cuando uno adquiere antecedentes?
 
 [Evento 2002265 | talk01_jp.dat | registro 594 | 0x1B886 | 13 ocurrencias]
-Interlocutor no identificado (rostro 2904): Si acumulas pecados (antecedentes penales), te convertirás en alguien importante... En muchos sentidos.
+Interlocutor no identificado (rostro 2904): Si cargas con delitos (antecedentes penales), te convertirás en alguien importante... En muchos sentidos.
 
 [Evento 2002305 | talk01_jp.dat | registro 666 | 0x1D329 | 13 ocurrencias]
 Interlocutor no identificado (rostro 2920): No hay flores de un tamaño adecuado para mi cuerpo, así que tengo problemas para encontrar suficiente alimento.
@@ -1976,9 +1976,9 @@ Rozalin: Je, je, je. Para Hanako, eres un hermano del que se siente orgullosa.
 ========================================================================
 
 [Evento 504 | talk05_jp.dat | registro 926 | 0x2AA0A | 1 ocurrencia]
-Directora: Vámonos ya, Axel. Este rodaje ha sido un fracaso. Empecemos de nuevo. Seguro que hay otras formas de comunicar a todo el mundo demoníaco que seguimos vivos. No te rindas. Sigamos intentándolo.
+Directora: Vámonos ya, Axel, cariño. Este rodaje ha sido un fracaso. Empecemos de nuevo. Seguro que hay otras formas de comunicar a todo el mundo demoníaco que seguimos vivos. No te rindas. Sigamos intentándolo.
 Axel: ...¿Qué debo hacer? ¿Qué debo hacer como héroe oscuro?
-Directora: Axel...
+Directora: Axel, cariño...
 Axel: Los golpes bajos y los montajes televisivos forman parte de mi repertorio. Haría cualquier cosa para demostrar a los espectadores que sigo vivo. ¡Pero no tenía intención de hacer daño a unos mocosos tan pequeños...!
 Directora: Eso dices, pero los tomaste como rehenes.
 Axel: ¡Eso es otra cosa! ¡De todos modos, me voy!
@@ -2195,11 +2195,11 @@ Taro: ¿Eeeh? Alteza, ¿dónde está Tink?
 Hanako: ¿No seguirá durmiendo? Como es una rana, quizá haya entrado en hibernación.
 Interlocutor no identificado: Disculpad un momento...
 Adell: ¿Hm? ¿Q-quién eres?
-Yukimaru: Servidora se llama «Yukimaru». Perdonad mi impertinencia, mas ¿conocéis acaso el paradero del coliseo, gozaru?
+Yukimaru: Servidora se llama «Yukimaru». Perdonad mi impertinencia, gozaru, mas ¿conocéis acaso el paradero del coliseo, gozaru?
 Adell: ¿El coliseo...? Nunca he oído hablar de él.
 Hanako: Oye, Taro, ¿el coliseo no será aquel edificio destartalado?
 Taro: Sí, seguramente es ese.
-Yukimaru: Oh, ¿conocéis su emplazamiento, pequeños? Os agradecería sobremanera que me instruyerais al respecto.
+Yukimaru: Oh, ¿conocéis su emplazamiento, pequeños, gozaru? Os agradecería sobremanera que me instruyerais al respecto.
 Hanako: Claro. Creo que el número de la puerta dimensional era «GZ256».
 Yukimaru: Mmm, número de puerta GZ256. ...Enterada quedo, gozaru. Ah, habéis sido de gran ayuda. Jamás olvidaré este favor.
 Adell: ¿Ah, sí? Parece que tienes algo muy importante que hacer allí.
@@ -2425,13 +2425,13 @@ Adell: Hum... Haz lo que quieras. Pero no lo malgastes tú tampoco, ¿eh?
 Interlocutor no identificado (rostro 1110): Joven, ha sido un rato muy agradable. Algún día volveremos a medir nuestro ingenio... Tendré que vivir muchos años más, hasta que llegue ese día. Jo, jo, jo...
 Yukimaru: Oh, ¿no sois los de hace un rato...?
 Taro: ¡Ah, la ninja! ¡La de «gozaru»!
-Yukimaru: Soy Yukimaru, gozaru. ¿También vosotros habéis participado en el torneo de combate?
+Yukimaru: Soy Yukimaru, gozaru. ¿También vosotros habéis participado en el torneo de combate, gozaru?
 Adell: Bueno, sí. Acabamos de superar la segunda ronda.
-Yukimaru: Enhorabuena, gozaru. ¿También habéis combatido los pequeños?
+Yukimaru: Enhorabuena, gozaru. ¿También habéis combatido los pequeños, gozaru?
 Hanako: Así es, gozaru. ¿Verdad que somos increíbles?
-Yukimaru: Extraordinario, gozaru. Servidora ha ganado tanto la primera como la segunda ronda sin combatir: mis adversarios sufrieron heridas graves antes de los encuentros.
+Yukimaru: Extraordinario, gozaru. Servidora ha ganado tanto la primera como la segunda ronda sin combatir: mis adversarios sufrieron heridas graves antes de los encuentros, gozaru.
 Rozalin: ¿Victorias por incomparecencia? Qué fortuna la tuya.
-Yukimaru: En verdad he tenido mucha suerte, gozaru. A servidora tampoco le agradan las batallas innecesarias.
+Yukimaru: En verdad he tenido mucha suerte, gozaru. A servidora tampoco le agradan las batallas innecesarias, gozaru.
 Tink: A-ah, aaaaaah...
 Yukimaru: ...¿Hm? ¿Qué atemoriza tanto a esta extraña criatura, gozaru?
 Tink: ¡A-alteza! ¡Es esta, gozaru! ¡Esta es la que asaltó el palacio, gozaru!
