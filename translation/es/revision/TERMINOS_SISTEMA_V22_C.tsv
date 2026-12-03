@@ -3,11 +3,11 @@ SISTEMA_ES_V2_lote08a.tsv	base/InProgramTxtDB.dat	13	0	0x1AA	連携発動率	Pro
 SISTEMA_ES_V2_lote08c.tsv	base/InProgramTxtDB.dat	387	0	0x1A15	アルケシティ	Ciudad Alke	Ciudad de Alche	ALCHE
 SISTEMA_ES_V2_lote08c.tsv	base/InProgramTxtDB.dat	441	0	0x1EBB	裁判屋は	Los agentes judiciales	Los especialistas en juicios	ESPECIALISTA_JUICIOS
 SISTEMA_ES_V2_lote08e.tsv	base/InProgramTxtDB.dat	743	0	0x320D	罪状	Cargo	Acusación	ACUSACION
-SISTEMA_ES_V2_lote08e.tsv	base/InProgramTxtDB.dat	808	0	0x35AB	裁判屋のいない罪状	Cargo sin agente judicial	Acusación sin agente judicial	ACUSACION
-SISTEMA_ES_V2_lote08f.tsv	base/InProgramTxtDB.dat	908	0	0x3DFF	誰の罪状を確認しますか？	¿De quién quieres consultar los cargos?	¿De quién quieres consultar los acusaciones?	ACUSACION
+SISTEMA_ES_V2_lote08e.tsv	base/InProgramTxtDB.dat	808	0	0x35AB	裁判屋のいない罪状	Cargo sin agente judicial	Acusación sin especialista en juicios	ACUSACION,ESPECIALISTA_JUICIOS
+SISTEMA_ES_V2_lote08f.tsv	base/InProgramTxtDB.dat	908	0	0x3DFF	誰の罪状を確認しますか？	¿De quién quieres consultar los cargos?	¿De quién quieres consultar las acusaciones?	ACUSACION
 SISTEMA_ES_V2_lote08f.tsv	base/InProgramTxtDB.dat	910	0	0x3E25	罪状はありません	No hay cargos	No hay acusaciones	ACUSACION
 SISTEMA_ES_V2_lote08f.tsv	base/InProgramTxtDB.dat	911	0	0x3E37	どの罪状を受け取りますか？	¿Qué cargo quieres recibir?	¿Qué acusación quieres recibir?	ACUSACION
-SISTEMA_ES_V2_lote08f.tsv	base/InProgramTxtDB.dat	913	0	0x3E59	罪状を受け取った！！	¡¡ha recibido un cargo!!	¡¡ha recibido un acusación!!	ACUSACION
-SISTEMA_ES_V2_lote08f.tsv	base/InProgramTxtDB.dat	915	0	0x3E77	について罪状を受け取ります	: recibirás un cargo por ello	: recibirás un acusación por ello	ACUSACION
+SISTEMA_ES_V2_lote08f.tsv	base/InProgramTxtDB.dat	913	0	0x3E59	罪状を受け取った！！	¡¡ha recibido un cargo!!	¡¡ha recibido una acusación!!	ACUSACION
+SISTEMA_ES_V2_lote08f.tsv	base/InProgramTxtDB.dat	915	0	0x3E77	について罪状を受け取ります	: recibirás un cargo por ello	: recibirás una acusación por ello	ACUSACION
 SISTEMA_ES_V2_lote08f.tsv	base/InProgramTxtDB.dat	955	0	0x411F	プリエ撃破	Priére derrotada	Priere derrotada	PRIERE
 SISTEMA_ES_V2_lote08f.tsv	base/InProgramTxtDB.dat	1031	0	0x44DB	檻炎樽ホテル	Hotel Orien Barrel	Hotel Oriental	HOTEL
