@@ -1,0 +1,92 @@
+DISGAEA 2 PORTABLE — LOTE 009 — Parte 1
+Fuente: líneas 32760–33205. DLC auténticos; ramas por registro y desplazamiento. Nombres de técnicas provisionales.
+
+[DLC07] Ash
+[Evento 1461 | talk00.dat | registro 1702 | 0x469DE | DL_JP_00.EDAT]
+Hanako: ¡Tengo la sensación de que hoy sí que voy a invocar al más formidable de los adversarios, al supremo e incomparable! ¡Y es que el horóscopo dice que hoy Hanako tendrá una suerte estupenda! ¡No hay duda, no!
+Adell: ...Preferiría que no hicieras invocaciones que dependen tanto de la suerte.
+Hanako: ¡Tranquilo, tranquilo! Para asegurarme, además de los ingredientes necesarios para la invocación, ¡esta vez he añadido el «objeto de la suerte de hoy»!
+Adell: ¡¡Pero si eso también lo dice el horóscopo!!
+Rozalin: Añadir ingredientes innecesarios parece reducir aún más tus ya escasas probabilidades de éxito.
+Adell: Desde luego. ...Y bien, ¿cuál era el «objeto de la suerte de hoy»?
+Hanako: ...Un desatascador de váter.
+Adell: ¡¿Qué?! ¡¿P-pero has echado semejante cosa?! A lo mejor son imaginaciones mías, pero... ¿no huele mal?
+Rozalin: Snif, snif. En efecto... No, mas quizá sea sugestión.
+Ash: ¿Dónde... estoy? ¿Está aquí Marona?
+Adell: Esa presencia... Tú no eres un humano corriente, ¿verdad?
+Ash: Me llamo Ash. Soy un espíritu (Phantom) que, por ciertas circunstancias, permanece en el mundo de los vivos.
+Hanako: ¿Eso quiere decir que eres un fantasma?
+Rozalin: Y, sin embargo, pareces tener un cuerpo de verdad.
+Ash: Los espíritus (Phantoms) como yo podemos adquirir un cuerpo temporal poseyendo (Confine) un objeto del mundo de los vivos.
+Adell: ¿Un objeto del mundo de los vivos? ¿No será...?
+Ash: Sí... Como te imaginas, un desatascador de váter. ¡P-pero qué remedio me quedaba! Pensé que, si poseía (Confine) ese objeto, encontraría a alguien muy importante para mí...
+Adell: Si has llegado al extremo de poseer un desatascador para buscarla, debe de importarte muchísimo.
+Ash: Sí, más que mi propia vida. ...Aunque ya estoy muerto. ¡En fin! ¡He llegado hasta el extremo de poseer un desatascador de váter! ¡Ya no tengo nada que temer ni nada que perder! ¡Voy a conseguir como sea información sobre la persona que busco! ¡Aunque tenga que recurrir a la fuerza! ¡Que me sea concedido el poder de vencer a los malvados! ¡Poder del dragón de agua! ¡Écarlate!
+[Evento 1462 | talk00.dat | registro 1704 | 0x471E1 | DL_JP_00.EDAT]
+Ash: ...Lo siento. Parece que ha sido un malentendido por mi parte. Creía que teníais escondida a Marona, pero no haríais algo así. Gracias al combate he comprendido que no sois malas personas.
+Hanako: ¡Pues comprueba esas cosas antes de luchar! ¡Hum!
+Adell: Bueno, aquí hay cierta persona que sí es mala.
+Hanako: Hermano, ¿te refieres a mí?
+Ash: Je, je. Permitidme acompañaros hasta que encuentre a Marona. ¡Marona...! ¡Te encontraré sin falta! ¡Lo juro por mi desatascador de váter!
+Adell: No jures por cosas tan desagradables...
+Texto de sistema [inferido]: ¡Adell ha incorporado al grupo un desatascador de váter... digo, a Ash! Y todo ello tapándose la nariz...
+Rozalin: No me opongo a que te unas a nosotros, mas no te acerques a mí hasta que te hayas aseado debidamente.
+[Evento 1462 | talk00.dat | registro 1706 | 0x47562 | DL_JP_00.EDAT]
+Ash: ...Lo siento. Parece que ha sido un malentendido por mi parte. Creía que teníais escondida a Marona, pero no haríais algo así. Gracias al combate he comprendido que no sois malas personas... ¿Eh?
+Marona: ..................
+Ash: ¿M-Marona...? ¡Pero si es Marona! ¡Por fin te he encontrado! ¿Por qué no me has hablado enseguida? No será porque... ¿huelo mal?
+Marona: Sí.
+Ash: Después de haber conseguido encontrar a Marona... ¡Qué desgracia!
+Hanako: Un chico no debería desanimarse por una pequeñez así.
+Adell: Tú, que eres la causante de todos nuestros males, mejor cállate.
+Rozalin: Y, encima, hablas tapándote la nariz.
+Adell: Pero bueno, sea como sea, ¡al menos has encontrado a la persona que buscabas! ¿Verdad?
+Texto de sistema [inferido]: ¡Adell ha forzado un final feliz y ha incorporado al grupo un desatascador de váter... digo, a Ash!
+Ash: No necesito que me aceptéis en vuestro grupo. Quiero que me devolváis a mi mundo cuanto antes...
+
+[DLC08] Marona
+[Evento 1463 | talk00.dat | registro 1709 | 0x479BA | DL_JP_00.EDAT]
+Hanako: Hoy Hanako está inspiradísima. Hasta me da miedo lo lista que soy.
+Adell: ...Precisamente en ocasiones así nunca sale nada bueno, de modo que me pondré en guardia.
+Hanako: ¡Buuu! ¿Por qué no confías en mí?
+Adell: ...Te pregunto yo: dejando a un lado lo que haces y dices a diario, ¿por qué crees que mereces mi confianza?
+Hanako: Ah, ¿conque esas tenemos? A ver si sigues diciendo lo mismo cuando veas esta genial técnica de invocación.
+Rozalin: Vaya. ¿Has ideado alguna técnica de invocación revolucionaria?
+Hanako: ¡Sí! ¡Es el triunfo de pensar al revés! ¡Mira esta vasija! Dentro está el videojuego con el que Taro se ha pasado noches enteras jugando, y sus datos de guardado. ¡Y resulta que ha entrenado a su personaje hasta el nivel 9999! ¡El fruto de la sangre, las lágrimas y el esfuerzo de Taro está ahora mismo cociéndose a borbotones dentro de esta vasija!
+Rozalin: ...Taro se desmayará si se entera.
+Adell: Y los desarrolladores del juego también se desmayarían si supieran que su juego está cociéndose a borbotones...
+Hanako: ¡Vamos, comparece ante nosotros! ¡Guerrero supremo de nivel 9999!
+Adell: ...Que no son fideos instantáneos. ¿Cómo vas a conseguir invocar a alguien así...? ¿E-esta niña es la guerrera de nivel 9999?
+Rozalin: Es asombroso, Hanako. Has logrado invocar hasta a un personaje de videojuego.
+Hanako: Ja, ja, claro. Para una invocadora genial como yo, esto es pan comido. (¡Menudo susto! ¡Quién iba a decir que funcionaría!) (Si puedo invocar gente así, la próxima vez invocaré a escondidas a algún cantante famoso. [￥])
+Marona: ¿D-dónde estoy? ¿Y Ash? ¿Y Castile?
+Hanako: ¿Mmm? Seguramente se habrán borrado los datos de los demás personajes. Al fin y al cabo, los he puesto a hervir.
+Marona: ¡¿B-borrado?! ¿Por qué...? ¿Has sido tú?
+Hanako: N-no, no es exactamente que haya sido yo... ¿He sido yo?
+Marona: No puede ser... ¡Estábamos a punto de derrotar a Sulphur! ¡Estábamos a punto de salvar a todos los habitantes de Ivoire! ¡No te lo perdonaré! ¡Almas errantes, compareced siguiendo mi llamada! ¡Poder milagroso! ¡Chartreuse!
+Hanako: ¡Aaah! ¡Hermano, emergencia! ¡Derrota a esta niña!
+Adell: ...Pero si tú misma te has buscado todo esto. Arrepiéntete un poquito, anda.
+[Evento 1464 | talk00.dat | registro 1711 | 0x482E9 | DL_JP_00.EDAT]
+Adell: Uf. Por los pelos, pero... ¡¡HANAKOOO!!
+Hanako: Ja, ja, perdón, perdón.
+Adell: ¡No basta con pedir perdón! ¡Hazte responsable y cuida de esta niña!
+Hanako: Siiiií...
+Texto de sistema [inferido]: ¡Hanako ha decidido cuidar de Marona, aunque no le quede más remedio!
+Hanako: Ay, qué fastidio. ¡Ah, ya sé! A lo mejor Taro estaría encantado de cuidarla. Si se la dejo a Taro...
+Adell: ¡Oye, Hanako! ¡Te estoy oyendo perfectamente! No, tranquila. Nadie va a intentar imitarte...
+[Evento 1464 | talk00.dat | registro 1713 | 0x48578 | DL_JP_00.EDAT]
+Adell: Uf. Por los pelos, pero... ¡¡HANAKOOO!!
+Hanako: Ja, ja, perdón, perdón.
+Adell: ¡No basta con pedir perdón! ¡Hazte responsable y cuida de esta niña!
+Hanako: ¿Eeeeh? Pero, si hay que cuidar de esta niña, ¿no sería mejor que lo hiciera Ash?
+Marona: ¡¿Eh?! ¿Ash?
+Ash: ..................
+Marona: ¿A-Ash...? ¡Pero si es Ash! ¡Por fin te he encontrado! ¿Por qué no me has dicho nada enseguida? ¿P-por qué huyes?
+Ash: P-pero tú eres la Marona que ha salido de un videojuego, ¿verdad? ¡¿Cómo voy a fiarme de que seas la verdadera Marona?!
+Marona: ¿Q-qué dices? ¡Tú también eres un personaje de videojuego!
+Ash: ¡N-no! ¡Soy un espíritu (Phantom), pero un ser humano de verdad!
+Marona: ¡Pero si eso forma parte del argumento del juego!
+Ash: ¡La verdadera protagonista de un videojuego jamás diría algo tan falto de fantasía!
+Adell: Esto... No entiendo muy bien qué pasa, pero ¿puedo incorporarte al grupo por ahora?
+Texto de sistema [inferido]: ¡Adell ha incorporado a Marona al grupo sin aclarar el misterio!
+Adell: Bueno, seguid discutiendo por vuestra cuenta. Nosotros nos vamos a casa a dormir. No, tranquilos. Nadie va a intentar imitaros...
