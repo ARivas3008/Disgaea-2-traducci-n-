@@ -1,0 +1,16 @@
+lote	recurso	registro	campo	offset	japones	es_v2	es_preferido	regla
+HABIT_ES_V1.tsv	base/HABIT.dat	19	0	0x4C8	堕落屋	Especialista en degradación	Especialista en depravación	DEPRAVACION
+HABIT_ES_V1.tsv	base/HABIT.dat	29	0	0x748	耐堕落屋	Resistencia a la degradación	Resistencia a la depravación	DEPRAVACION
+HABIT_ES_V1.tsv	base/HABIT.dat	63	0	0xFC8	プリエ大好き屋	Fan de Priére	Fan de Priere	PRIERE
+SISTEMA_ES_V2_lote01.tsv	base/darksun2.dat	19	0	0x300	堕落攻撃	Ataque de degradación	Ataque de depravación	DEPRAVACION
+SISTEMA_ES_V2_lote01.tsv	base/judgment.dat	30	0	0x788	連携しすぎの罪	Cargo por demasiados ataques conjuntos	Cargo por demasiados ataques en equipo	ATAQUE_EN_EQUIPO
+SISTEMA_ES_V2_lote02.tsv	base/music.dat	48	1	0x13B0	ローゼンクイーン商会魔界支店	Casa comercial Rosen Queen, sucursal demoníaca	Compañía Rosen Queen, sucursal demoníaca	COMPANIA_RQ
+SISTEMA_ES_V2_lote03.tsv	base/char.dat	17	0	0x105E	プリエ	Priére	Priere	PRIERE
+SISTEMA_ES_V2_lote03.tsv	base/char.dat	444	0	0x1AAB0	アクタレオ	Aktareo	Aktareon	AKTAREON
+SISTEMA_ES_V2_lote04.tsv	base/charhelp.dat	52	2	0x1F4C	連携に参加するとダメージがＵＰする。	Al participar en ataques conjuntos, aumenta el daño.	Al participar en ataques en equipo, aumenta el daño.	ATAQUE_EN_EQUIPO
+SISTEMA_ES_V2_lote04.tsv	base/charhelp.dat	158	2	0x5E3C	連携に参加するとダメージがＵＰする。	Al participar en ataques conjuntos, aumenta el daño.	Al participar en ataques en equipo, aumenta el daño.	ATAQUE_EN_EQUIPO
+SISTEMA_ES_V2_lote06a.tsv	base/magic.dat	72	0	0x1F92	エスポワール	Esperanza	Espoir	ESPOIR
+SISTEMA_ES_V2_lote06a.tsv	base/magic.dat	89	1	0x2719	対象を『堕落』状態にします	Causa «Degradación» al objetivo	Causa «Depravación» al objetivo	DEPRAVACION
+SISTEMA_ES_V2_lote06a.tsv	base/magic.dat	102	1	0x2CC9	対象を『堕落ж』状態にします	Causa «Degradaciónж» al objetivo	Causa «Depravaciónж» al objetivo	DEPRAVACION
+SISTEMA_ES_V2_lote06b.tsv	base/magic.dat	175	1	0x4CB9	π生ける伝説となった魔王プリエの必殺技。やきぶた	πTécnica definitiva de Priére, rey demonio y leyenda viviente. Cerdo asado	πTécnica definitiva de Priere, rey demonio y leyenda viviente. Cerdo asado	PRIERE
+SISTEMA_ES_V2_lote06b.tsv	base/magic.dat	178	0	0x4DF2	プリエになーれ！	¡Conviértete en Priére!	¡Conviértete en Priere!	PRIERE
