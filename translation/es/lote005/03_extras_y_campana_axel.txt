@@ -1,0 +1,173 @@
+DISGAEA 2 PORTABLE — LOTE 005 — Parte 3
+Fuente: líneas 14934–15676 del guion japonés consolidado. Versión de lectura; revisión técnica pendiente.
+
+[CMKD2] Nuevo rescate del héroe de la Tierra
+[Evento 1421 | talk00.dat | registro 1622 | 0x35B59 | 1 ocurrencias]
+Kurtis: ...Creía haberos advertido que no os convenía tener trato conmigo.
+Adell: Solo pasábamos por aquí de casualidad. No le des importancia.
+Kurtis: Hum... Qué entrometidos sois.
+Adell: ¿No se nos habrá contagiado la manía de entrometerse de cierto héroe de la Tierra?
+Kurtis: Je... (Así que aquí también hay quienes continúan la obra del héroe de la Tierra. El espíritu de un héroe no conoce fronteras...)
+Adell: ¿Hm? ¿Qué estás murmurando?
+Kurtis: Nada. Pensaba que en todos los mundos hay entrometidos como vosotros... Y también tipos tan molestos como estos.
+Interlocutor no identificado (rostro 740): ...
+Kurtis: Habéis aparecido, después de todo... Malditos imbéciles... ¡Han producido en masa tantas copias de mí!
+Interlocutor no identificado (rostro 740): ¡No somos copias! ¡Somos muy superiores a ti!
+Interlocutor no identificado (rostro 730): ¡Nosotros somos los verdaderos héroes de la Tierra! ¡Nosotros preservaremos la paz de la Tierra!
+Kurtis: Quien carece de corazón no puede ser un héroe de la Tierra. ¿No comprendéis que una fórmula matemática no puede salvar a las personas?
+Interlocutor no identificado (rostro 720): ...¡No lo comprendemos! ¡Precisamente por eso hemos venido a arrancarte eso que llamas corazón!
+Kurtis: Maldición... La diferencia de potencia de fuego es enorme. ¿Estáis bien?
+Adell: Sí, de momento. Pero a este paso nos irán acorralando.
+Kurtis: Es cierto... Pero no puedo permitirme perder. Esas copias son parte de mí. Son el que yo era cuando cometía errores. Por eso no puedo abandonarlas. Tengo que enseñarles el verdadero espíritu del héroe de la Tierra.
+Interlocutor no identificado: ¡Bien dicho, Kurtis, camarada mío! ¡Eso sí que es ser un héroe de la Tierra!
+Jennifer: ¡Para preservar la paz de la Tierra!
+Thursday: ENVIADOS DE LA JUSTICIA QUE SIGUEN COMBATIENDO.
+Gordon: ¡El capitán Gordon, héroe de la Tierra, hace su aparición!
+Kurtis: ¡Gordon! ¡Jennifer! ¡Thursday! ¿Cómo es que estáis aquí?
+Gordon: Tch, tch, tch. Acudir en auxilio de un camarada en peligro es lo más natural. Ahórrate esas preguntas tan inoportunas.
+Kurtis: Je... No has cambiado, Gordon.
+Gordon: Tú tampoco, Kurtis. Esa mala costumbre tuya de afrontar los peligros tú solo viene de antiguo.
+Jennifer: ¡Vamos, Kurtis! ¡Unamos nuestras fuerzas! ¡El espíritu de héroe de la Tierra que hay en todos nosotros!
+Kurtis: En fin... Qué gente tan empeñada en salirse con la suya. ¡Vamos! ¡Enseñaremos a las copias lo que es el corazón del héroe de la Tierra! ¡Verdadera formación suprema de héroes de la Tierra! ¡¡¡CUARTETO DE PLASMA!!!
+Gordon: ¡Yeah! ¿Lo hemos conseguido?
+Interlocutor no identificado (rostro 730): ¡Maldito héroe obsoleto! ¡Muere!
+Jennifer: ¡Cuidado, Gordon! ¡¡AAAAAH!!
+Gordon: ¡Jennifer! ¡Thursday! ¿Estáis bien?
+Thursday: BIP, BIP, BIP... ESTAMOS A SALVO POR AHORA. SIN EMBARGO, PARECE IMPOSIBLE CONTINUAR EL COMBATE.
+Gordon: ¡Entendido! Ocúpate de atender a Jennifer.
+Thursday: BIP, BIP, BIP... MISIÓN COMPRENDIDA.
+Interlocutor no identificado (rostro 740): Je, je, je. Para lo espectacular de vuestra aparición, sois unos héroes bastante lamentables. Después de todo, eso que llaman corazón no sirve para nada. Para un héroe basta con la victoria. A unos héroes tan débiles como vosotros os impondremos la jubilación aquí mismo. A partir de ahora comienza la era de los nuevos héroes de la Tierra... ¡Exterminaremos a los héroes de la vieja era que confían en algo tan inestable como el corazón!
+Kurtis: ¡Eso está por ver! ¡Os enseñaré lo que es el verdadero espíritu del héroe de la Tierra! ¡Vamos, Gordon!
+Gordon: ¡Sí, Kurtis!
+[Evento 1422 | talk00.dat | registro 1624 | 0x367D3 | 1 ocurrencias]
+Interlocutor no identificado (rostro 740): ¡¿Por qué?! ¡Si nuestro rendimiento es abrumadoramente superior, ¿por qué no podemos ganar?! ¡Esto es imposible! ¡No debería poder suceder jamás!
+Kurtis: El espíritu del héroe de la Tierra consiste precisamente en desafiar esa certeza. Eso es lo que os falta.
+Interlocutor no identificado (rostro 740): ¡Cállate! ¡No somos productos defectuosos! ¡Muere! ¡BRAZO FINAL!
+Kurtis: ¡Imbécil! ¡BRAZO FINAL!
+Interlocutor no identificado (rostro 740): Ellos también... ¡Los científicos que nos fabricaron también nos trataron como productos defectuosos! ¡Decían que nos faltaba corazón, que no teníamos el espíritu del héroe de la Tierra! ¡Nos fabricaron por su cuenta y después nos marcaron como defectuosos! No somos humanos artificiales. Somos robots con cuerpos cien por cien mecánicos. ¿Cómo se supone que íbamos a tener corazón desde el principio? ¿Eh?
+Gordon: Así que eso era... Vosotros también erais víctimas.
+Kurtis: Hum, qué excusas tan infantiles...
+Interlocutor no identificado (rostro 740): ¡¿Q-qué has dicho?!
+Kurtis: ¿Que por tener cuerpos mecánicos carecéis de corazón? ¡No digáis tonterías! ¡Thursday también tiene un cuerpo mecánico! ¡Y es un magnífico héroe de la Tierra! ¡Hasta yo, después de perder mi cuerpo humano, sigo siendo un héroe de la Tierra!
+Interlocutor no identificado (rostro 740): ¡C-cállate! ¡Cállate, cállate! ¡¡TE MATARÉ!!
+Kurtis: Hum... ¿Me odias? El odio también es un sentimiento. ¡No es que carezcáis de corazón! ¡Simplemente no habéis descubierto ese corazón tan importante que poseéis! ¡El espíritu del héroe de la Tierra es el valor para enfrentarse al mal!
+Gordon: ¡En efecto! ¡Y el amor para preservar la paz de la Tierra!
+Interlocutor no identificado (rostro 740): ¡Y-yo...! ¡Nosotros...!
+Gordon: Se acabó...
+Kurtis: No, todavía no. Sus datos deben de haberse transmitido a la Tierra. Para que no vuelvan a utilizarlos con fines perversos, tenemos que cortar de raíz el problema...
+Gordon: Entonces, ¿nos vamos? Hace mucho que no volvemos a la Tierra. Podremos comer una pizza de Barney's.
+Kurtis: No, este es mi trabajo...
+Gordon: Kurtis. ...Es nuestro trabajo, el de los héroes de la Tierra, ¿no?
+Jennifer: Eso es. No seas tan distante, Kurtis.
+Thursday: BIP, BIP, BIP... THURSDAY TAMBIÉN LOS ACOMPAÑARÁ.
+Kurtis: Je... De verdad que los héroes de la Tierra son todos unos entrometidos. ...¿Nos vamos?
+Gordon: Sí, vamos. Por la paz de la Tierra. Adiós, jóvenes héroes. Os agradezco vuestra ayuda a mi camarada.
+Adell: No, solo hicimos lo que correspondía.
+Kurtis: Hasta otra. No os entrometáis demasiado.
+Adell: Sí, lo mismo te digo... Cuídate. ¿Hm? Otra vez ha dejado caer algo. ...Eso sí que es un hombre de verdad.
+Rozalin: En efecto. Una entereza admirable. Lástima que no podamos incorporarlo a nuestro grupo.
+[CMTDW] Mapas alternativos
+[Evento 1436 | talk00.dat | registro 1650 | 0x3B169 | 1 ocurrencias]
+Interlocutor no identificado [texto de sistema inferido]: ¡Adell y sus compañeros han conquistado todos los mapas alternativos!
+Interlocutor no identificado (rostro 6330): ...
+Texto en pantalla [inferido]: [En blanco]
+Interlocutor no identificado (rostro 6330): ... ... ... ...Enhorabuena.
+[CMLOC] Piratas y Tierra de los Shura
+[Evento 2002451 | talk01_jp.dat | registro 46 | 0x86A0 | 17 ocurrencias]
+Interlocutor no identificado (rostro 3019): ¿También tú buscas un lugar donde morir... colega?
+[Evento 2002452 | talk01_jp.dat | registro 18 | 0x7A68 | 17 ocurrencias]
+Prinny: No tienes otra alternativa... colega.
+[Evento 2002453 | talk01_jp.dat | registro 19 | 0x7AAC | 17 ocurrencias]
+Prinny: Vamos, elige tu viaje hacia la muerte... colega.
+[Evento 2002456 | talk01_jp.dat | registro 70 | 0xA9BC | 17 ocurrencias]
+Prinny: Mocoso, ¿tienes algún asunto en la Asamblea Oscura... colega?
+Interlocutor no identificado:
+・Entrar en la asamblea
+・Escuchar la explicación
+・Volver
+[Evento 2002457 | talk01_jp.dat | registro 81 | 0xAFEC | 17 ocurrencias]
+Prinny: La Asamblea Oscura está cerrada... colega. Je, je. No puedo parar de reír... colega.
+[CMDON] Hacer que Adell entregue dinero
+[Evento 2601001 | talk00.dat | registro 808 | 0x122E2 | 1 ocurrencias]
+Interlocutor no identificado [Rozalin por contexto]: Desde que fui invocada a este lugar tan provinciano, he padecido toda clase de incomodidades. Proporcionadme los fondos necesarios para llevar una vida elegante, digna de mí. Vamos, Adell. Puedes entregarme tantos HL como desees.
+[Evento 2601011 | talk00.dat | registro 809 | 0x1239B | 1 ocurrencias]
+Interlocutor no identificado [Rozalin por contexto]: Bien, te agradezco el esfuerzo. En adelante, no tengas reparo alguno en seguir entregándome dinero.
+[Evento 2601021 | talk00.dat | registro 810 | 0x123F1 | 1 ocurrencias]
+Interlocutor no identificado [Rozalin por contexto]: ¡¿Q-qué dices?! ¡¿Osas desafiarme?! ...Veo que tienes valor. Recordaré bien esa actitud tuya.
+[CMEPA] Hacer protagonista a Etna
+[Evento 2608001 | talk00.dat | registro 829 | 0x12C9D | 1 ocurrencias]
+Interlocutor no identificado [Etna por contexto]: La verdadera protagonista de Disgaea 2 no puede ser otra que yo, Etna, ¿verdad? Adell no tiene ninguna gracia. ¡Así que exijo un cambio de protagonista! ¡Vamos, apruébenlo de una vez! ¡O los liquido!
+[Evento 2608011 | talk00.dat | registro 830 | 0x12D84 | 1 ocurrencias]
+Interlocutor no identificado [Etna por contexto]: ¡Ya tengo el puesto de protagonista! ¡Comienza el nuevo programa «Etna, la bella chica mágica»! ¡No se lo pierdan la semana que viene! ¡Registro mágico en tu corazón! [￥]
+[Evento 2608021 | talk00.dat | registro 831 | 0x12E27 | 1 ocurrencias]
+Interlocutor no identificado [Etna por contexto]: Vaya valor que tienen ustedes. ¡¡LOS VOY A LIQUIDAR!!
+[CMFPA] Hacer protagonista a Flonne
+[Evento 2609001 | talk00.dat | registro 832 | 0x12E87 | 1 ocurrencias]
+Interlocutor no identificado [Flonne por contexto]: ¡La verdadera protagonista de Disgaea 2 solo puedo ser yo, Flonne, el ángel del amor! ¡Por la presente propongo que se me conceda el puesto de protagonista y se cambie el título por «Flonne Justicia, el ángel del amor»!
+[Evento 2609011 | talk00.dat | registro 833 | 0x12F64 | 1 ocurrencias]
+Interlocutor no identificado [Flonne por contexto]: ¡Lo hemos conseguido! ¡Es la victoria del amor! ¡Nuevo programa: «Flonne Justicia, el ángel del amor»! ¡No se lo pierdan la semana que viene! Lleven siempre el amor y la justicia en su corazón... [￥]
+[Evento 2609021 | talk00.dat | registro 834 | 0x13001 | 1 ocurrencias]
+Interlocutor no identificado [Flonne por contexto]: ¡Eeeh, no puede ser! ¡Es imposible que el amor haya perdido!
+[CMLPA] Hacer protagonista a Laharl
+[Evento 2610001 | talk00.dat | registro 835 | 0x13065 | 1 ocurrencias]
+Interlocutor no identificado [Laharl por contexto]: ¿Hasta cuándo pensáis dejar que un humano llamado Adell sea el protagonista? Necios... ¡En nombre del rey demonio Laharl, exijo que me convirtáis en el protagonista! ¡Exterminaré a todos los que voten en contra!
+[Evento 2610011 | talk00.dat | registro 836 | 0x1314C | 1 ocurrencias]
+Interlocutor no identificado [Laharl por contexto]: ¡¡JA, JA, JA, JA, JA!! ¡Parece que, después de todo, el protagonista solo puedo ser yo! ¡No me queda más remedio que volver a ocupar el puesto! ¡Comienza el nuevo programa «Disgaea 3»! ¡Esperad con impaciencia mis grandes hazañas!
+[Evento 2610021 | talk00.dat | registro 837 | 0x13232 | 1 ocurrencias]
+Interlocutor no identificado [Laharl por contexto]: ¿Qué decís? Parece que deseáis morir...
+[PSP] Campaña de Axel
+Campaña de Axel — Episodio 1
+[Evento 1701 | talk17_jp.dat | registro 447 | 0x1A5D5 | 1 ocurrencias]
+Interlocutor no identificado (nombre 22): ¡Y aquí empieza otro episodio de «¿Qué fue de aquel demonio?»! Esta vez hemos seguido la pista de un antiguo héroe oscuro, inmensamente popular, que causó sensación hace cuatro años. Su figura ha desaparecido por completo de las pantallas y todo el mundo se ha olvidado de él. Probablemente ni ustedes, que están viendo la tele, se acuerden. ¿Por qué? Pues porque, de un día para otro, ¡perdió toooodos sus trabajos en televisión! ♪ Se rumorea que ha empeñado hasta el último de sus enseres domésticos. ¡Qué divertida es semejante caída en desgracia! ¡Ahora vamos a hacer un reportaje sorpresa para mostrarles una parte de su vida de pobreza extrema!
+Hermano de Axel: ...Oye, esta casa...
+Interlocutor no identificado (nombre 22): ¡Contemplen esta casa hecha una auténtica ruina! Aquí es donde actualmente reside el señor Axel...
+Axel: ¡¡Uaaaaah!!
+Hermano de Axel: ¡¿Qué haces, hermano?! ¡¿Por qué apagas la tele?!
+Madre de Axel: ¿Qué te pasa, Axel? Todos tenían muchas ganas de ver la televisión. Deja que tus hermanos la vean.
+Axel: N-no, mamá. Ese programa solo cuenta la verdad y por eso tiene muy mala reputación. Creo que no es bueno para la educación de mis hermanos si no se inventan unas cuantas cosas.
+Madre de Axel: Vaya, no esperaba menos de un héroe oscuro tan popular. Entiendes mucho de televisión. Y bien, ¿te va bien el trabajo en la tele?
+Axel: B-bueno, sí. Me va mejor que nunca.
+Madre de Axel: Entonces, qué alegría. No te preocupes por las cosas de casa. Desde el mes pasado he aumentado el trabajo que hago en casa y por fin pude recuperar la televisión de la casa de empeños.
+Hermano de Axel: ¡Así podremos ver lo genial que eres siempre que queramos! ¡Tenía muchas ganas! Mis amigos dicen que los Akuranger son increíbles, ¡pero yo les contesté que Axel es mucho más increíble!
+Axel: S-sí, tienes toda la razón, Aktareon. A lo mejor tus amigos se caen de espaldas al ver las grandes hazañas de tu hermano. ¡Ja, ja, ja...!
+Madre de Axel: Por cierto, Axel, acerca del dinero que aportas a la casa...
+Directora: ¡Axeeel!
+Axel: ¡Vaya, parece que ha llegado la competente directora de la Televisión Inmortal, con quien tengo tan buena relación!
+Madre de Axel: Vaya, qué ocupado estás.
+Axel: En fin, las celebridades no podemos ni descansar tranquilamente en casa. Voy un momento. Hablaremos de eso después.
+Madre de Axel: Cuídate, no vayas a hacerte daño.
+Hermano de Axel: ¡Que te vaya muy bien en el trabajo, hermano!
+[Evento 1702 | talk17_jp.dat | registro 449 | 0x1AFCA | 1 ocurrencias]
+Axel: Uf...
+Directora: Axel... Por lo que veo, todavía no se lo has contado a tu familia. Que la industria televisiva te ha vetado...
+Axel: ¡Chist...! Por favor, directora. Si tengo que preocupar a mi familia, al menos que sea por algo más impresionante, como haberme visto envuelto en una conspiración. Y bien, ¿vas a conseguirme algún trabajo?
+Directora: No cambias, Axel. Te he traído dos trabajos. Uno es el espectáculo de héroes del Escuadrón Maligno Akuranger, que es muy popular entre los niños. El otro es un programa de viajes que presenta un lugar remoto llamado Veldime. Este último es un rodaje para televisión. [￥]
+Axel: ¿El Escuadrón Maligno Akuranger? Quizá pueda presumir ante mi hermano... Entendido, ¡deja el espectáculo de héroes en mis manos!
+Directora: Un momento, Axel. ¿Piensas desaprovechar una oportunidad de salir en televisión? ¿Te parece bien que el público siga olvidándose de ti?
+Axel: ¿Qué estás diciendo? Antes me lo repetías mucho: que no olvidara el espíritu del héroe oscuro. Un programa de viajes por un pueblo perdido es demasiado anodino... Un héroe tiene que ser impresionante. ¡Soy el héroe oscuro!
+Directora: ...Entendido, Axel. Dejaré la respuesta en suspenso. Pero como profesional de la televisión, quisiera verte de nuevo en la pantalla. Piénsatelo.
+[Evento 1703 | talk17_jp.dat | registro 451 | 0x1B53C | 1 ocurrencias]
+Axel: Je, je, je... ¡A quién le importa la televisión! ¡Soy el héroe oscuro! ¡El papel de héroe de un escuadrón maligno me va como anillo al dedo! ¡Seguro que Aktareon se sorprende cuando se entere de que su hermano forma parte de los Akuranger! Ya sé, me llevaré alguna pieza del decorado como recuerdo para él. ¡Sí, qué gran idea!
+Interlocutor no identificado (rostro 3021): Toma, aquí tienes tu guion...
+Axel: Vaya, qué problema, hasta aquí han venido mis admiradores. Si quieres un autógrafo, déjalo para más tarde.
+Interlocutor no identificado (rostro 3021): Pero si soy uno de los actores... Soy el «Héroe número 1».
+Axel: Ah, un enemigo de poca monta que se opone a los Akuranger. Entonces eres un aspirante a actor que me admira, ¿no? Lo comprendo. Quieres que el gran Axel te enseñe interpretación. No tengas vergüenza. Eeeh, la mensualidad...
+Interlocutor no identificado (rostro 3021): ...Tú eres Axel, ¿verdad?
+Axel: ¿Hm? Ahora que te miro bien, ¡¿no eras miembro de la antigua banda popular de ídolos «Los Pillos»?! Hacía diez años que no te veía. ¡Cómo has caído en desgracia! Lo sé: los héroes de poca monta de los Akuranger solo tienen que decir «¡Kupooo!», ¿verdad?
+Interlocutor no identificado (rostro 3021): Pero tu papel también es el de «Héroe número 2».
+Axel: ¡¡¡¿E-el gran Axel es el «Héroe número 2»?!!!
+Interlocutor no identificado (rostro 3021): Je, je, je. Cómo has caído. Bueno, era de esperar que te vetaran después de lo que hiciste en aquella emisión en directo.
+Axel: Grr...
+Interlocutor no identificado (rostro 3021): Los patrocinadores, que vendían una imagen de maldad, se pusieron furiosos, los anuncios se redujeron drásticamente y la cadena recibió un golpe durísimo. Después de ese fracaso histórico, te viene como anillo al dedo el papel de «Héroe número 2».
+Axel: ...¡No es verdad, no...! ¡Tiene que haber algún error! ¡Seguramente es una conspiración de algún país que pretende tenderme una trampa!
+Interlocutor no identificado (rostro 3022): ¿Todo listo? Vamos a ensayar.
+Axel: ¡Hm, ahí están, malditos espías! ¡Os faltan cien millones de años luz para tenderle una trampa al gran Axel!
+[Evento 1704 | talk17_jp.dat | registro 453 | 0x1BCEC | 1 ocurrencias]
+Axel: ¿Qué tal? ¡Ahora habréis comprendido perfectamente que el único digno de ser un héroe oscuro es el gran Axel!
+Interlocutor no identificado (rostro 3020): Sí, lo he comprendido perfectamente, miau, «Héroe número 2». ...Digo, señor Axel. [￥] Esa capacidad de convencerse de que los Akuranger somos espías y derrotarnos sin pensárselo dos veces es digna de un héroe oscuro, miau. [￥]
+Axel: ¿Hm? Así que me equivoqué con lo de los espías. Bueno, no os preocupéis. ¡El gran Axel aceptará encantado sustituir a los actores!
+Interlocutor no identificado (rostro 3020): Quizá hasta le cedería mi puesto de Aku Rosa al señor Axel, miau. [￥]
+Axel: B-bueno, el rosa prefiero dejarlo pasar.
+Interlocutor no identificado (rostro 3020): ¡Entonces seré figurante del señor Axel, miau! ¡Deje en mis manos el encanto femenino, miau! ¡Incluiré una escena de ducha en cada episodio, miau! [￥]
+Axel: Je... Qué remedio. Hasta con los monstruos funcionan a la perfección mis feromonas... Muy bien, ¡te haré figurante!
+Interlocutor no identificado [texto de sistema inferido]: ¡La integrante rosa de los Akuranger se ha incorporado por su cuenta como figurante de Axel!
