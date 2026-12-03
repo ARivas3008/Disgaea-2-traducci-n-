@@ -1,0 +1,195 @@
+DISGAEA 2 PORTABLE — LOTE 007 — Parte 3
+Fuente: líneas 24327–25002. Versión de lectura; revisión técnica pendiente. Nombres de lugares y objetos provisionales.
+
+[Evento 2002011 | talk01_jp.dat | registro 14 | 0x79C6 | 13 ocurrencias]
+Barquera del espacio-tiempo: Elige el lugar al que deseas ir.
+[Evento 2002500 | talk01_jp.dat | registro 15 | 0x7A0C | 13 ocurrencias]
+Hay una tumba.
+«Aquí yace Mabel».
+[Evento 2002814 | talk01_jp.dat | registro 23 | 0x7B29 | 13 ocurrencias]
+Barquera del espacio-tiempo: Lo siento. Para ir al siguiente mapa, «Hermosa tierra de tragedias», necesitas un salvoconducto. Unos demonios parecidos a pingüinos adorables pasaron sin problemas. ¿Serán también «personas que han cometido delitos»?
+[Evento 2002635 | talk01_jp.dat | registro 38 | 0x7CB8 | 13 ocurrencias]
+Interlocutor no identificado (rostro 2922): ...
+[Evento 2002636 | talk01_jp.dat | registro 39 | 0x7CE5 | 13 ocurrencias]
+Interlocutor no identificado (rostro 2922): ......
+[Evento 2002637 | talk01_jp.dat | registro 40 | 0x7D16 | 13 ocurrencias]
+Interlocutor no identificado (rostro 2922): .........
+[Evento 2002083 | talk01_jp.dat | registro 41 | 0x7D4B | 13 ocurrencias]
+Interlocutor no identificado (rostro 2922): Esta es la estrecha puerta que solo los fuertes tienen permitido atravesar: la «Puerta alternativa del espacio-tiempo»... Joven temerario, ¿deseas superar mi prueba y conocer un mundo que aún no has visto?
+Interlocutor no identificado:
+Por supuesto
+Mejor no
+[Evento 2002638 | talk01_jp.dat | registro 42 | 0x7E2A | 13 ocurrencias]
+Interlocutor no identificado (rostro 2922): Mi prueba no será tan fácil... ¿Aun así deseas afrontarla?
+Interlocutor no identificado:
+Es lo que deseo
+Mejor no
+[Evento 2002084 | talk01_jp.dat | registro 43 | 0x7EBC | 13 ocurrencias]
+Interlocutor no identificado (rostro 2922): Una decisión sensata... Conocerse a uno mismo no es cosa mala.
+[Evento 2002805 | talk01_jp.dat | registro 44 | 0x7F12 | 13 ocurrencias]
+Interlocutor no identificado (rostro 2922): Joven temerario. Acabas de obtener el derecho de atravesar la «Puerta alternativa del espacio-tiempo». El mundo del otro lado te dará la bienvenida. Reconoce tu propia inexperiencia y esfuérzate por superarte...
+Adell: La Puerta alternativa del espacio-tiempo, ¿eh? ¿Qué habrá más allá...?
+Rozalin: Sí. Me intriga.
+Interlocutor no identificado (rostro 2922): Je, je, je. No hay remedio, os lo explicaré. Comprended que el mundo que creéis conocer no es sino una pequeña parte...
+【Tutorial: mapas alternativos】
+Los mapas alternativos son mapas de dificultad extraordinariamente elevada. Los fuertes que busquen combates de alto nivel y recompensas harán bien en combatir en ellos. Sin embargo, joven temerario, por tu propio bien conviene evitarlos salvo que tengas muchísima confianza en tu destreza.
+Las condiciones de acceso son diversas. Al cumplir determinadas condiciones en los mapas normales, se abrirá el camino a los alternativos. Hay tantos mapas alternativos como normales. Si tenéis valor, quizá los encontréis...
+Una vez abierto un mapa alternativo, podréis visitarlo cuantas veces queráis hablando conmigo.
+Y existe otro elemento importante al combatir en ellos. Se trata de...
+【Tutorial: Sol Oscuro】
+En algunos mapas alternativos aparece un magnífico incordio llamado «Sol Oscuro». Se encuentra en el cielo del mapa y, al transcurrir cierto número de turnos, produce diversos efectos... Destruir el panel base, impedir el uso de la orden de movimiento e incluso un efecto tan divertido como el fin de la partida...
+Para evitar sus efectos, exterminad a los enemigos y completad el mapa antes del turno en que se activen. También podéis utilizar la orden «Ascender al cielo» para lanzar a un aliado contra el Sol Oscuro y destruirlo.
+Mas debéis estar preparados: el aliado lanzado quedará incapacitado, tanto si logra destruirlo como si no...
+Aunque no podáis destruirlo con un solo lanzamiento, quizá podáis reducir sus HP y destruirlo sacrificando a varios aliados. Sopesad los efectos del Sol Oscuro y el sacrificio de vuestros compañeros, y tomad una decisión de la que no os arrepintáis.
+...Eso es todo, joven temerario. Si seguís vivos, volveremos a vernos... Je, je, je.
+[Evento 2002081 | talk01_jp.dat | registro 45 | 0x865A | 13 ocurrencias]
+Interlocutor no identificado (rostro 2922): Elige el lugar al que deseas ir...
+[Evento 2002096 | talk01_jp.dat | registro 54 | 0x872F | 13 ocurrencias]
+Interlocutor no identificado (rostro 1180): Todos los diputados se han resfriado, así que la asamblea ha cerrado por hoy.
+[Evento 2002021 | talk01_jp.dat | registro 55 | 0x8791 | 13 ocurrencias]
+Interlocutor no identificado (rostro 1180): La asamblea está cerrada en estos momentos.
+[Evento 2002501 | talk01_jp.dat | registro 56 | 0x87CD | 13 ocurrencias]
+Hay una tumba.
+«Aquí yace Emeral dia».
+[Evento 2002022 | talk01_jp.dat | registro 57 | 0x881D | 17 ocurrencias]
+Interlocutor no identificado (rostro 1180): Bienvenido a la Asamblea Oscura. Los miembros de la asamblea van a votar, pero antes conviene hacer algunos preparativos. Estos consisten principalmente en «Ofrecer sobornos». Entrega a los miembros de la asamblea los sobornos que deseen para conseguir su apoyo. Los diputados azules se inclinan a favor y los rojos, en contra. Procura ganarte a los diputados de los partidos (razas) más influyentes para conseguir la aprobación de la propuesta. Si ofreces un soborno a un diputado, también puedes causar la misma impresión en los demás diputados de su partido (raza). No todos los que se inclinen a favor antes de la votación votarán necesariamente a favor. Tenlo presente... Una vez concluidos los preparativos, pulsa el botón △ y elige «Iniciar votación» o «Volver a la base». No recuperarás el maná consumido, pero si no tienes confianza, también es importante saber cuándo volver a la base. De nada sirve si acabas muerto. ¡Bien, que comience la Asamblea Oscura!
+[Evento 2002655 | talk01_jp.dat | registro 58 | 0x8B61 | 17 ocurrencias]
+Interlocutor no identificado (rostro 2210): Bienvenido a la Asamblea de Objetos. Los miembros de la asamblea van a votar, pero antes conviene hacer algunos preparativos. Estos consisten principalmente en «Ofrecer sobornos». Entrega a los miembros de la asamblea los sobornos que deseen para conseguir su apoyo. Los diputados azules se inclinan a favor y los rojos, en contra. Procura ganarte a los diputados de los partidos (razas) más influyentes para conseguir la aprobación de la propuesta. Si ofreces un soborno a un diputado, también puedes causar la misma impresión en los demás diputados de su partido (raza). No todos los que se inclinen a favor antes de la votación votarán necesariamente a favor. Tenlo presente... Una vez concluidos los preparativos, pulsa el botón △ y elige «Iniciar votación» o «Volver a la base». No recuperarás el maná consumido, pero si no tienes confianza, también es importante saber cuándo volver a la base. De nada sirve si acabas muerto. ¡Bien, que comience la Asamblea de Objetos!
+[Evento 2002656 | talk01_jp.dat | registro 59 | 0x8EAD | 13 ocurrencias]
+Prinny: Je, je, je... Haz cuanto te plazca, colega...
+[Evento 2002023 | talk01_jp.dat | registro 60 | 0x8F03 | 17 ocurrencias]
+Interlocutor no identificado (rostro 1180): ¿Tienes algún asunto en la Asamblea Oscura?
+Interlocutor no identificado:
+・Entrar en la asamblea
+・Escuchar la explicación
+・Volver
+[Evento 2002024 | talk01_jp.dat | registro 61 | 0x8F77 | 17 ocurrencias]
+Interlocutor no identificado (rostro 1180): ¿Qué explicación deseas escuchar?
+Interlocutor no identificado:
+・¿Qué es la Asamblea Oscura?
+・El maná y cómo obtenerlo
+・Crear personajes
+・Reencarnación
+・Presentar propuestas a la asamblea
+・Técnicas de aprobación
+・Características de los diputados
+・Volver
+[Evento 2002025 | talk01_jp.dat | registro 62 | 0x908D | 13 ocurrencias]
+Interlocutor no identificado (rostro 1180): 【Tutorial: ¿Qué es la Asamblea Oscura?】
+En la asamblea puedes presentar distintas propuestas, como crear personajes que se unirán a tu grupo. Las propuestas sencillas no requieren aprobación, pero las importantes sí. Si aprovechas bien este sistema de la Asamblea Oscura, podrás hacer que los acontecimientos se desarrollen a tu favor.
+[Evento 2002026 | talk01_jp.dat | registro 63 | 0x91DD | 17 ocurrencias]
+Interlocutor no identificado (rostro 1180): 【Tutorial: el maná y cómo obtenerlo】
+El «maná» es la energía necesaria para utilizar la asamblea. Se consigue derrotando enemigos. Cuanto más fuerte sea el enemigo derrotado, más maná obtendrás. El personaje que derrota al enemigo recibe el maná, así que un personaje que no haya derrotado ni a uno solo no puede utilizar la asamblea. «¿Con qué personaje debo derrotar al enemigo?». Debes actuar teniendo en cuenta también este y otros factores.
+[Evento 2002027 | talk01_jp.dat | registro 64 | 0x9398 | 17 ocurrencias]
+Interlocutor no identificado (rostro 1180): 【Tutorial: crear personajes】
+En la asamblea puedes crear personajes (discípulos) que se unirán a tu grupo. El personaje que convoca la asamblea será el maestro y el personaje creado, su discípulo. Al principio el futuro maestro dispone de poco maná, así que solo podrá crear personajes de baja aptitud.
+Hay varias maneras de obtener discípulos de nuevas clases. Por ejemplo, al entrenar a un «Luchador» hasta determinado nivel podrás crear guerreros superiores. Al entrenar a dos personajes de distintas clases hasta determinado nivel, también puede surgir una nueva clase que combine las capacidades de ambas. Existen además clases ocultas. Descubrirlas forma parte de la diversión. ¡Buena suerte!
+Los monstruos derrotados en combate también se irán añadiendo a los discípulos que puedes crear.
+[Evento 2002028 | talk01_jp.dat | registro 65 | 0x9689 | 13 ocurrencias]
+Interlocutor no identificado (rostro 1180): 【Tutorial: características de los diputados】
+Los diputados de la Asamblea Oscura pueden clasificarse por razas, es decir, por facciones. Cada facción tiene características propias que influyen en las votaciones. Por ejemplo, el Partido de los Fantasmas tiene poca influencia y el Partido de los Gólems de Madera tiene mucha.
+Según la facción, algunos se quedan dormidos de repente durante la votación, mientras que otros aborrecen los sobornos y aman la justicia. Las razas del mismo rango de influencia mantienen además relaciones de rivalidad.
+Aunque sean diputados, al fin y al cabo son demonios. Algunos duermen y otros están borrachos. Los diputados dormidos no aceptan sobornos y pueden abstenerse. Los borrachos pueden actuar al contrario de la actitud indicada (también al recibir sobornos).
+Conviene usar con ellos objetos especiales para diputados: objetos para dormirlos, despertarlos, emborracharlos o quitarles la borrachera.
+Por último, existen unos «diputados legendarios» que ejercen una enorme influencia en la votación. Son difíciles de tratar, pero si te los ganas, serán aliados muy valiosos.
+Rozalin: Diputados legendarios... ¿Será posible que yo me convierta en uno?
+[Evento 2002017 | talk01_jp.dat | registro 66 | 0x9B19 | 13 ocurrencias]
+Interlocutor no identificado (rostro 1180): 【Tutorial: reencarnación】
+Entre las propuestas figura la «Reencarnación». Consiste en adoptar una nueva clase y volver a empezar desde el nivel 1. Si reencarnas a un personaje entrenado, aun en el nivel 1 será más fuerte que antes y sus atributos aumentarán más al subir de nivel.
+Los hechizos y las técnicas exclusivas de armas que haya aprendido se heredan según el «grado de herencia de habilidades» de la aptitud elegida al reencarnar. Este grado indica la probabilidad de conservar el dominio de técnicas especiales como la magia. Cuanto mayor sea la aptitud, mayor será el grado de herencia, pero ni siquiera la máxima aptitud, «Genio», alcanza el 100 %.
+Las técnicas especiales propias de cada personaje no se heredan, por muy alto que sea el grado de herencia (salvo si se reencarna en la misma clase).
+Teniendo en cuenta estos factores, podrás criar personajes más fuertes mediante reencarnaciones planificadas. ¡No es imposible crear al personaje definitivo que domine todos los hechizos y técnicas exclusivas de armas!
+Adell: El personaje definitivo, ¿eh? Eso me entusiasma.
+[Evento 2002029 | talk01_jp.dat | registro 67 | 0x9EB6 | 13 ocurrencias]
+Interlocutor no identificado (rostro 1180): 【Tutorial: presentar propuestas a la asamblea】
+A medida que cumplas condiciones, aumentarán las propuestas disponibles. Las que requieren aprobación se deciden por votación de los diputados. Los puntos de cada voto dependen de la influencia del diputado, así que no basta necesariamente con obtener una mayoría de votos a favor.
+Para votar, abre el menú pulsando △. La propuesta se aprueba cuando los puntos a favor superan los puntos en contra. Es decir: «Puntos a favor > puntos en contra».
+Hay una gran variedad de propuestas, desde las útiles para avanzar hasta convertirse en diputado o añadir kanji al campo de introducción de nombres. Si quieres disfrutar de tu vida de demonio, no puedes desaprovechar la asamblea. Je, je.
+Adell: Pero si yo no soy un demonio...
+[Evento 2002019 | talk01_jp.dat | registro 68 | 0xA1AC | 13 ocurrencias]
+Interlocutor no identificado (rostro 1180): 【Tutorial: técnicas de aprobación】
+Si eres un demonio, consigue que aprueben tus propuestas por cualquier medio, por deshonesto que sea. Primero consulta la información de los diputados antes de votar (sitúa el cursor sobre cada diputado durante la sesión para ver su estado).
+Si un diputado influyente es hostil, ofrécele un soborno. Quizá se vuelva más favorable. Sitúa el cursor sobre el diputado al que deseas sobornar y pulsa ○ para elegir un soborno de los objetos de tu inventario. Algunos objetos tienen efectos especiales como soborno, así que aprovéchalos.
+Si consigues el apoyo de un diputado poderoso, obtendrás muchos puntos a favor. Sin embargo, ofrecerle algo que no desea puede tener el efecto contrario. Dale lo que quiere.
+Las impresiones favorables o desfavorables de cada diputado persisten en las sesiones siguientes, por lo que no será un esfuerzo inútil. Recuerda también que afectan a toda su raza (facción).
+Terminados los preparativos, elige «Iniciar votación» o «Volver a la base» en el menú △. Si no confías en la aprobación, retirar la propuesta es una opción, pero el maná consumido no se devuelve.
+Continuemos suponiendo que has elegido «Iniciar votación». Aunque antes de votar un diputado se muestre favorable, los demonios son volubles: no hay un 100 % de garantía de que vote a favor.
+Pero si rechazan la propuesta incluso después de haberles dado sobornos, es imperdonable, ¿verdad? ¡Qué rabia! En ese caso, elige «Persuadir por la fuerza».
+Al hacerlo, comenzará un combate en el que deberás persuadir por la fuerza a los diputados contrarios. Si atacas por error a un diputado favorable, pasará al bando contrario, así que ten cuidado.
+Por supuesto, si todos los personajes desplegados (un máximo de diez) quedan incapacitados, se acaba la partida. Si derrotas a todos los diputados contrarios, la propuesta se aprueba. En este mundo, la victoria es la justicia.
+Sin embargo, cuando vuelvas a encontrarte con los diputados derrotados en la próxima sesión, serán más hostiles que antes. Tenlo presente.
+Adell: Lo de usar la fuerza pase, pero sobornar no va con mi manera de actuar...
+Rozalin: No estás en posición de presumir de principios. Para alcanzar un propósito, no hay que reparar en medios.
+[Evento 2002560 | talk01_jp.dat | registro 71 | 0xAA3C | 17 ocurrencias]
+Prinny: ¿Una explicación? Qué enclenque, colega...
+Interlocutor no identificado:
+・¿Qué es la Asamblea Oscura?
+・El maná y cómo obtenerlo
+・Crear personajes
+・Reencarnación
+・Presentar propuestas a la asamblea
+・Técnicas de aprobación
+・Características de los diputados
+・Volver
+[Evento 2002561 | talk01_jp.dat | registro 72 | 0xAB61 | 17 ocurrencias]
+Prinny: 【Tutorial: ¿Qué es la Asamblea Oscura?】
+Quien depende de otros no merece vivir, colega... Acaba con tu vida de inmediato, colega...
+[Evento 2002562 | talk01_jp.dat | registro 73 | 0xABF9 | 17 ocurrencias]
+Prinny: 【Tutorial: el maná y cómo obtenerlo】
+¿Qué desvaríos estás diciendo, colega...? ¿Acaso tienes la cabeza de adorno, colega?
+[Evento 2002563 | talk01_jp.dat | registro 74 | 0xAC93 | 17 ocurrencias]
+Prinny: 【Tutorial: crear personajes】
+Necio, colega... ¿De qué te servirá preguntarlo ahora, colega?
+[Evento 2002564 | talk01_jp.dat | registro 75 | 0xAD21 | 17 ocurrencias]
+Prinny: 【Tutorial: reencarnación】
+Je, je, je. ¿Pretendes provocarme, colega?
+[Evento 2002565 | talk01_jp.dat | registro 76 | 0xAD98 | 17 ocurrencias]
+Prinny: 【Tutorial: presentar propuestas a la asamblea】
+En la asamblea de los Shura no hacen falta artimañas, colega... ¡Haz gala de cómo te haces añicos, colega!
+[Evento 2002566 | talk01_jp.dat | registro 77 | 0xAE34 | 17 ocurrencias]
+Prinny: 【Tutorial: técnicas de aprobación】
+Cobarde, colega... No eres digno de llamarte Shura, colega.
+[Evento 2002567 | talk01_jp.dat | registro 78 | 0xAEBE | 17 ocurrencias]
+Prinny: 【Tutorial: características de los diputados】
+¿Insistes en saberlo, colega...? ¡Entonces te responderé con mi técnica secreta, colega!
+[Evento 2002568 | talk01_jp.dat | registro 79 | 0xAF50 | 17 ocurrencias]
+Prinny: Tal como estás ahora, no eres digno de entrar en la Asamblea Oscura, colega...
+[Evento 2002015 | talk01_jp.dat | registro 80 | 0xAFA0 | 17 ocurrencias]
+Interlocutor no identificado (rostro 1180): Hoy es el Día de los Prinnies. La asamblea descansa.
+[Evento 2002090 | talk01_jp.dat | registro 85 | 0xB069 | 34 ocurrencias]
+Interlocutor no identificado (rostro 1140): Bienvenido. Esta es la oficina de información del «Mundo de los Objetos», el mundo que existe dentro de los objetos. Esta vez tu objetivo es entrar en el Mundo de los Objetos de una «Acusación» y acudir al «Tribunal», ¿verdad?
+Adell: Sí, eso es.
+Interlocutor no identificado (rostro 1140): Entonces elige la acusación en «Ir al Mundo de los Objetos». Así podrás entrar en su Mundo de los Objetos.
+[Evento 2002097 | talk01_jp.dat | registro 87 | 0xB2D1 | 17 ocurrencias]
+Interlocutor no identificado (rostro 1140): Parece que has conseguido obtener antecedentes penales sin problemas. Ve pronto a ver a la barquera del espacio-tiempo.
+[Evento 2002098 | talk01_jp.dat | registro 88 | 0xB33D | 17 ocurrencias]
+Interlocutor no identificado (rostro 1140): ¿Quieres ir a recibir antecedentes penales? Entonces tienes que traer una acusación. Primero ve a correos y recógela. Después podrás entrar en su Mundo de los Objetos e ir a recibir antecedentes penales.
+[Evento 2002091 | talk01_jp.dat | registro 89 | 0xB404 | 13 ocurrencias]
+Interlocutor no identificado (rostro 1140): Este es el Mundo de los Objetos de la «Acusación». Tanto una espada como un chicle tienen su propio Mundo de los Objetos. Consta de muchos pisos y cada piso que avanzas eleva el nivel del objeto en uno. Así que, básicamente, vienes aquí para fortalecer los objetos.
+Adell: Comprendo. Si quieres fortalecer un objeto, basta con avanzar cada vez a pisos más profundos.
+Interlocutor no identificado (rostro 1140): Pero esta vez tu objetivo es ir al «Tribunal» y recibir «antecedentes penales», ¿verdad? El tribunal está en el cuarto piso subterráneo de este Mundo de los Objetos. ¿Ves que las estadísticas del objeto indican «Especialista en juicios 4»? Eso significa que se encuentra en el cuarto piso. Entra por la puerta del tribunal que hay allí y te juzgarán y recibirás antecedentes penales. Esta acusación iba dirigida al señor Tink, pero será juzgado y recibirá los antecedentes quien atraviese la puerta del tribunal.
+Tink: ¿Eh? ¿Entonces también puedo cargarle mis delitos al señor Adell?
+Interlocutor no identificado (rostro 1140): Eso es. Por cierto, aunque termine el juicio, no podrás volver a la aldea hasta avanzar diez pisos. Tenlo presente.
+Rozalin: ¡¿Q-qué dices?! ¡Esas cosas se dicen antes!
+Interlocutor no identificado (rostro 1140): Si quieres regresar a la aldea a toda costa, usa este objeto, «Salida». Aunque escapes con él, podrás retomar la exploración en el piso donde la dejaste, así que no te preocupes. ¡Buena suerte!
+[Evento 2002092 | talk01_jp.dat | registro 90 | 0xB8F5 | 17 ocurrencias]
+Adell: Por fin, el cuarto piso subterráneo... Aquí está la puerta del tribunal, ¿verdad?
+Rozalin: Parece que, sea quien sea el destinatario de la acusación, quien atraviese la puerta recibirá los antecedentes. Hemos de tener cuidado.
+[Evento 2002093 | talk01_jp.dat | registro 91 | 0xB9D1 | 17 ocurrencias]
+Tink: ¿Eh? Aquí también es el cuarto piso subterráneo. Parece que no podemos avanzar hasta que nos juzguen.
+Adell: Eso significa que tu sola existencia es así de pecaminosa...
+[Evento 2002094 | talk01_jp.dat | registro 92 | 0xBA71 | 17 ocurrencias]
+Rozalin: ¿Así que ya hemos conseguido nuestros flamantes «antecedentes penales»?
+Adell: No creo que sea motivo de alegría...
+Tink: Ahora que hemos cumplido nuestro objetivo sin problemas... ¿Descendemos hasta el décimo piso para salir? ¿O escapamos con una «Salida»?
+[Evento 2002095 | talk01_jp.dat | registro 93 | 0xBB65 | 17 ocurrencias]
+Adell: Aquí tienes, ya hemos recibido antecedentes penales. Ahora podemos ir al siguiente mapa, ¿verdad?
+Barquera del espacio-tiempo: Buen trabajo. En efecto, parece que tienes antecedentes penales en tu historial. Ahora puedes ir a «Hermosa tierra de tragedias». Pero ten cuidado. Quien ha preparado un mecanismo tan elaborado no debe de ser un demonio corriente. Quizá sea un demonio de la categoría de una deidad demoníaca... Procura no perder la vida. [￥]
+Tink: ¡¿D-d-deidad demoníaca?! N-n-no será la deidad demoníaca Etna...
+[Evento 2002031 | talk01_jp.dat | registro 99 | 0xBD66 | 13 ocurrencias]
+Interlocutor no identificado (rostro 1140): Esta es la oficina de información del Mundo de los Objetos. Estamos haciendo los preparativos. Espera un poquito más.
+[Evento 2002502 | talk01_jp.dat | registro 100 | 0xBDCE | 13 ocurrencias]
+Hay una tumba.
+«¡Aquí yace Vene!».
+[Evento 2002032 | talk01_jp.dat | registro 101 | 0xBE1A | 13 ocurrencias]
+Interlocutor no identificado (rostro 1140): ¡Nunca sabes qué puede pasar! ¡Bienvenido al Mundo de los Objetos, una mazmorra aleatoria! Es uno de los lugares más peligrosos del mundo demoníaco. Si un novato entra sin cuidado, ¡podría perder la vida! El terreno, los geopaneles y los geosímbolos [㍉] cambian cada vez, así que incluso podría quedar bloqueado el camino. Si entras sin un objeto de escape, no puedo garantizar que salgas con vida. ...Pero, como será duro para un principiante, te regalaré un solo objeto de escape, «Salida».
