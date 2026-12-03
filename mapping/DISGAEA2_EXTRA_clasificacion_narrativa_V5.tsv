@@ -1,0 +1,1093 @@
+seccion_original	linea_jp	linea_es	evento	archivo	registro	offset_hex	ocurrencias_o_paquete	grupo_narrativo	subgrupo	seccion_referencia_candidata	certeza_categoria	evidencia	activacion
+EXTRA	17915	5647	2602001	talk00.dat	811	0x12471	1	ASAMBLEA_OSCURA	DIA_PRINNIES:PROPUESTA		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	17923	5650	2602011	talk00.dat	812	0x1251E	1	ASAMBLEA_OSCURA	DIA_PRINNIES:ACEPTACION		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	17928	5653	2602021	talk00.dat	813	0x12564	1	ASAMBLEA_OSCURA	DIA_PRINNIES:RECHAZO		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	17934	5656	2603001	talk00.dat	814	0x125BA	1	ASAMBLEA_OSCURA	AMISTAD:PROPUESTA		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	17942	5659	2603011	talk00.dat	815	0x1266B	1	ASAMBLEA_OSCURA	AMISTAD:ACEPTACION		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	17949	5662	2603021	talk00.dat	816	0x126FB	1	ASAMBLEA_OSCURA	AMISTAD:RECHAZO		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	17955	5665	2604001	talk00.dat	817	0x12757	1	ASAMBLEA_OSCURA	AMISTAD:PROPUESTA		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	17962	5668	2604011	talk00.dat	818	0x127E8	1	ASAMBLEA_OSCURA	AMISTAD:ACEPTACION		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	17968	5671	2604021	talk00.dat	819	0x12852	1	ASAMBLEA_OSCURA	AMISTAD:RECHAZO		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	17973	5674	2605001	talk00.dat	820	0x1289A	1	ASAMBLEA_OSCURA	AMISTAD:PROPUESTA		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	17979	5677	2605011	talk00.dat	821	0x12903	1	ASAMBLEA_OSCURA	AMISTAD:ACEPTACION		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	17984	5680	2605021	talk00.dat	822	0x1294F	1	ASAMBLEA_OSCURA	AMISTAD:RECHAZO		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	17990	5683	2606001	talk00.dat	823	0x129AF	1	ASAMBLEA_OSCURA	AMISTAD:PROPUESTA		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	17998	5686	2606011	talk00.dat	824	0x12A56	1	ASAMBLEA_OSCURA	AMISTAD:ACEPTACION		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18005	5689	2606021	talk00.dat	825	0x12AC2	1	ASAMBLEA_OSCURA	AMISTAD:RECHAZO		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18010	5692	2607001	talk00.dat	826	0x12B0C	1	ASAMBLEA_OSCURA	AMISTAD:PROPUESTA		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18017	5695	2607011	talk00.dat	827	0x12BA3	1	ASAMBLEA_OSCURA	AMISTAD:ACEPTACION		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18024	5698	2607021	talk00.dat	828	0x12C2F	1	ASAMBLEA_OSCURA	AMISTAD:RECHAZO		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18030	5701	2612001	talk00.dat	838	0x13288	1	ASAMBLEA_OSCURA	RESCATE_KURTIS_1:PROPUESTA	CMKD1	ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18038	5704	2612011	talk00.dat	839	0x1331F	1	ASAMBLEA_OSCURA	RESCATE_KURTIS_1:ACEPTACION	CMKD1	ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18044	5707	2612021	talk00.dat	840	0x13379	1	ASAMBLEA_OSCURA	RESCATE_KURTIS_1:RECHAZO	CMKD1	ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18050	5710	2613001	talk00.dat	841	0x133E7	1	ASAMBLEA_OSCURA	RESCATE_KURTIS_2:PROPUESTA	CMKD2	ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18060	5713	2613011	talk00.dat	842	0x134C8	1	ASAMBLEA_OSCURA	RESCATE_KURTIS_2:ACEPTACION	CMKD2	ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18067	5716	2613021	talk00.dat	843	0x1353A	1	ASAMBLEA_OSCURA	RESCATE_KURTIS_2:RECHAZO	CMKD2	ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18073	5719	2614001	talk00.dat	844	0x135A4	1	ASAMBLEA_OSCURA	FACCIONES_VOTACION:PROPUESTA		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18081	5722	2614011	talk00.dat	845	0x13643	1	ASAMBLEA_OSCURA	FACCIONES_VOTACION:ACEPTACION		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18087	5725	2614021	talk00.dat	846	0x136A9	1	ASAMBLEA_OSCURA	FACCIONES_VOTACION:RECHAZO		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18092	5728	2615001	talk00.dat	847	0x136ED	1	ASAMBLEA_OSCURA	FACCIONES_VOTACION:PROPUESTA		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18102	5731	2615011	talk00.dat	848	0x137B6	1	ASAMBLEA_OSCURA	FACCIONES_VOTACION:ACEPTACION		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18109	5734	2615021	talk00.dat	849	0x13822	1	ASAMBLEA_OSCURA	FACCIONES_VOTACION:RECHAZO		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18116	5737	2616001	talk00.dat	850	0x13892	1	ASAMBLEA_OSCURA	FACCIONES_VOTACION:PROPUESTA		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18124	5740	2616011	talk00.dat	851	0x13937	1	ASAMBLEA_OSCURA	FACCIONES_VOTACION:ACEPTACION		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18130	5743	2616021	talk00.dat	852	0x1399D	1	ASAMBLEA_OSCURA	FACCIONES_VOTACION:RECHAZO		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18135	5746	2617001	talk00.dat	853	0x139E9	1	ASAMBLEA_OSCURA	FACCIONES_VOTACION:PROPUESTA		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18143	5749	2617011	talk00.dat	854	0x13A92	1	ASAMBLEA_OSCURA	FACCIONES_VOTACION:ACEPTACION		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18150	5752	2617021	talk00.dat	855	0x13B1A	1	ASAMBLEA_OSCURA	FACCIONES_VOTACION:RECHAZO		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18156	5755	2618001	talk00.dat	856	0x13B7A	1	ASAMBLEA_OSCURA	FACCIONES_VOTACION:PROPUESTA		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18164	5758	2618011	talk00.dat	857	0x13C39	1	ASAMBLEA_OSCURA	FACCIONES_VOTACION:ACEPTACION		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18170	5761	2618021	talk00.dat	858	0x13C99	1	ASAMBLEA_OSCURA	FACCIONES_VOTACION:RECHAZO		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18176	5764	2619001	talk00.dat	859	0x13CFB	1	ASAMBLEA_OSCURA	FACCIONES_VOTACION:PROPUESTA		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18183	5767	2619011	talk00.dat	860	0x13D7A	1	ASAMBLEA_OSCURA	FACCIONES_VOTACION:ACEPTACION		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18189	5770	2619021	talk00.dat	861	0x13DCC	1	ASAMBLEA_OSCURA	FACCIONES_VOTACION:RECHAZO		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18195	5773	2620001	talk00.dat	862	0x13E24	1	ASAMBLEA_OSCURA	REVANCHA:PROPUESTA		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18203	5776	2620011	talk00.dat	863	0x13EC5	1	ASAMBLEA_OSCURA	REVANCHA:ACEPTACION		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18210	5779	2620021	talk00.dat	864	0x13F4D	1	ASAMBLEA_OSCURA	REVANCHA:RECHAZO		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18216	5782	2621001	talk00.dat	865	0x13FAD	1	ASAMBLEA_OSCURA	RECONCILIACION_LAHARL_ETNA:PROPUESTA		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18224	5785	2621011	talk00.dat	866	0x1404A	1	ASAMBLEA_OSCURA	RECONCILIACION_LAHARL_ETNA:ACEPTACION		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18231	5788	2621021	talk00.dat	867	0x140CE	1	ASAMBLEA_OSCURA	RECONCILIACION_LAHARL_ETNA:RECHAZO		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18238	5791	2640001	talk00.dat	868	0x1413E	1	ASAMBLEA_OSCURA	HERRERO_SHURA:PROPUESTA		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18248	5794	2640011	talk00.dat	869	0x14224	1	ASAMBLEA_OSCURA	HERRERO_SHURA:ACEPTACION		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18254	5797	2640021	talk00.dat	870	0x1427A	1	ASAMBLEA_OSCURA	HERRERO_SHURA:RECHAZO		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18260	5800	2640101	talk00.dat	871	0x142CE	1	ASAMBLEA_OSCURA	HERRERO_SHURA:PROPUESTA		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18269	5803	2640111	talk00.dat	872	0x1438D	1	ASAMBLEA_OSCURA	HERRERO_SHURA:ACEPTACION		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18275	5806	2640121	talk00.dat	873	0x143EB	1	ASAMBLEA_OSCURA	HERRERO_SHURA:RECHAZO		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18281	5809	2640201	talk00.dat	874	0x1443D	1	ASAMBLEA_OSCURA	HERRERO_SHURA:PROPUESTA		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18293	5812	2640211	talk00.dat	875	0x14585	1	ASAMBLEA_OSCURA	HERRERO_SHURA:ACEPTACION		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18299	5815	2640221	talk00.dat	876	0x145E9	1	ASAMBLEA_OSCURA	HERRERO_SHURA:RECHAZO		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18305	5818	2650001	talk00.dat	877	0x14651	1	ASAMBLEA_OSCURA	PETICIONES_KOTARO:PROPUESTA		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18316	5821	2650011	talk00.dat	878	0x1475F	1	ASAMBLEA_OSCURA	PETICIONES_KOTARO:ACEPTACION		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18322	5824	2650021	talk00.dat	879	0x147B9	1	ASAMBLEA_OSCURA	PETICIONES_KOTARO:RECHAZO		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18328	5827	2650101	talk00.dat	880	0x1481B	1	ASAMBLEA_OSCURA	PETICIONES_KOTARO:PROPUESTA		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18341	5830	2650111	talk00.dat	881	0x14976	1	ASAMBLEA_OSCURA	PETICIONES_KOTARO:ACEPTACION		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18348	5833	2650121	talk00.dat	882	0x149E8	1	ASAMBLEA_OSCURA	PETICIONES_KOTARO:RECHAZO		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18354	5836	2650201	talk00.dat	883	0x14A4A	1	ASAMBLEA_OSCURA	PETICIONES_KOTARO:PROPUESTA		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18365	5839	2650211	talk00.dat	884	0x14B6D	1	ASAMBLEA_OSCURA	PETICIONES_KOTARO:ACEPTACION		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18371	5842	2650221	talk00.dat	885	0x14BD9	1	ASAMBLEA_OSCURA	PETICIONES_KOTARO:RECHAZO		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18377	5845	2650301	talk00.dat	886	0x14C3B	1	ASAMBLEA_OSCURA	PETICIONES_KOTARO:PROPUESTA		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18390	5848	2650311	talk00.dat	887	0x14D94	1	ASAMBLEA_OSCURA	PETICIONES_KOTARO:ACEPTACION		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18397	5851	2650321	talk00.dat	888	0x14E24	1	ASAMBLEA_OSCURA	PETICIONES_KOTARO:RECHAZO		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18403	5854	2650401	talk00.dat	889	0x14E86	1	ASAMBLEA_OSCURA	PETICIONES_KOTARO:PROPUESTA		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18415	5857	2650411	talk00.dat	890	0x14FC9	1	ASAMBLEA_OSCURA	PETICIONES_KOTARO:ACEPTACION		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18422	5860	2650421	talk00.dat	891	0x15057	1	ASAMBLEA_OSCURA	PETICIONES_KOTARO:RECHAZO		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18428	5863	2650501	talk00.dat	892	0x150B9	1	ASAMBLEA_OSCURA	PETICIONES_KOTARO:PROPUESTA		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18441	5866	2650511	talk00.dat	893	0x15244	1	ASAMBLEA_OSCURA	PETICIONES_KOTARO:ACEPTACION		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18448	5869	2650521	talk00.dat	894	0x152DA	1	ASAMBLEA_OSCURA	PETICIONES_KOTARO:RECHAZO		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18454	5872	2650601	talk00.dat	895	0x1533C	1	ASAMBLEA_OSCURA	PETICIONES_KOTARO:PROPUESTA		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18466	5875	2650611	talk00.dat	896	0x15489	1	ASAMBLEA_OSCURA	PETICIONES_KOTARO:ACEPTACION		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18473	5878	2650621	talk00.dat	897	0x15515	1	ASAMBLEA_OSCURA	PETICIONES_KOTARO:RECHAZO		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18479	5881	2650701	talk00.dat	898	0x15577	1	ASAMBLEA_OSCURA	PETICIONES_KOTARO:PROPUESTA		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18493	5884	2650711	talk00.dat	899	0x15707	1	ASAMBLEA_OSCURA	PETICIONES_KOTARO:ACEPTACION		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18500	5887	2650721	talk00.dat	900	0x157A1	1	ASAMBLEA_OSCURA	PETICIONES_KOTARO:RECHAZO		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18506	5890	2650801	talk00.dat	901	0x15803	1	ASAMBLEA_OSCURA	PETICIONES_KOTARO:PROPUESTA		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18516	5893	2650811	talk00.dat	902	0x15919	1	ASAMBLEA_OSCURA	PETICIONES_KOTARO:ACEPTACION		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18523	5896	2650821	talk00.dat	903	0x159AB	1	ASAMBLEA_OSCURA	PETICIONES_KOTARO:RECHAZO		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18529	5899	2650901	talk00.dat	904	0x15A0D	1	ASAMBLEA_OSCURA	PETICIONES_KOTARO:PROPUESTA		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18541	5902	2650911	talk00.dat	905	0x15B38	1	ASAMBLEA_OSCURA	PETICIONES_KOTARO:ACEPTACION		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18548	5905	2650921	talk00.dat	906	0x15BD2	1	ASAMBLEA_OSCURA	PETICIONES_KOTARO:RECHAZO		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18555	5908	2690001	talk00.dat	907	0x15C44	1	ASAMBLEA_OSCURA	SOBORNO:PROPUESTA		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18563	5911	2660001	talk00.dat	908	0x15CD9	1	ASAMBLEA_OSCURA	CAMBIO_PROTAGONISTA:PROPUESTA		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18571	5914	2660011	talk00.dat	909	0x15D6A	1	ASAMBLEA_OSCURA	CAMBIO_PROTAGONISTA:ACEPTACION		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18578	5917	2660021	talk00.dat	910	0x15E06	1	ASAMBLEA_OSCURA	CAMBIO_PROTAGONISTA:RECHAZO		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18584	5920	2661001	talk00.dat	911	0x15E5A	1	ASAMBLEA_OSCURA	CAMBIO_PROTAGONISTA:PROPUESTA		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18592	5923	2661011	talk00.dat	912	0x15F1F	1	ASAMBLEA_OSCURA	CAMBIO_PROTAGONISTA:ACEPTACION		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18599	5926	2661021	talk00.dat	913	0x15F93	1	ASAMBLEA_OSCURA	CAMBIO_PROTAGONISTA:RECHAZO		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18606	5929	2662001	talk00.dat	914	0x16021	1	ASAMBLEA_OSCURA	CAMBIO_PROTAGONISTA:PROPUESTA		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18616	5932	2662011	talk00.dat	915	0x160F2	1	ASAMBLEA_OSCURA	CAMBIO_PROTAGONISTA:ACEPTACION		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18622	5935	2662021	talk00.dat	916	0x16158	1	ASAMBLEA_OSCURA	CAMBIO_PROTAGONISTA:RECHAZO		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18629	5938	2663001	talk00.dat	917	0x161E4	1	ASAMBLEA_OSCURA	RECLUTAMIENTO_AXEL:PROPUESTA		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18637	5941	2663011	talk00.dat	918	0x16275	1	ASAMBLEA_OSCURA	RECLUTAMIENTO_AXEL:ACEPTACION		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18646	5945	2663021	talk00.dat	919	0x1632C	1	ASAMBLEA_OSCURA	RECLUTAMIENTO_AXEL:RECHAZO		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18653	5948	2664001	talk00.dat	920	0x163A0	1	ASAMBLEA_OSCURA	RECLUTAMIENTO_AXEL:PROPUESTA		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18663	5951	2664011	talk00.dat	921	0x16485	1	ASAMBLEA_OSCURA	RECLUTAMIENTO_AXEL:ACEPTACION		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18672	5955	2664021	talk00.dat	922	0x1653C	1	ASAMBLEA_OSCURA	RECLUTAMIENTO_AXEL:RECHAZO		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18681	5958	2665001	talk00.dat	923	0x165E5	1	ASAMBLEA_OSCURA	RECLUTAMIENTO_AXEL:PROPUESTA		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18691	5961	2665011	talk00.dat	924	0x166CF	1	ASAMBLEA_OSCURA	RECLUTAMIENTO_AXEL:ACEPTACION		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18700	5965	2665021	talk00.dat	925	0x1679C	1	ASAMBLEA_OSCURA	RECLUTAMIENTO_AXEL:RECHAZO		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18706	5968	2666001	talk00.dat	926	0x16802	1	ASAMBLEA_OSCURA	VISITA_TORO_KURO:PROPUESTA		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18715	5971	2666011	talk00.dat	927	0x168C1	1	ASAMBLEA_OSCURA	VISITA_TORO_KURO:ACEPTACION		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18721	5974	2666021	talk00.dat	928	0x1690C	1	ASAMBLEA_OSCURA	VISITA_TORO_KURO:RECHAZO		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18726	5977	2667001	talk00.dat	929	0x16942	1	ASAMBLEA_OSCURA	VISITA_TORO_KURO:PROPUESTA		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18735	5980	2667011	talk00.dat	930	0x16A13	1	ASAMBLEA_OSCURA	VISITA_TORO_KURO:ACEPTACION		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18742	5983	2667021	talk00.dat	931	0x16A8C	1	ASAMBLEA_OSCURA	VISITA_TORO_KURO:RECHAZO		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18748	5986	2668001	talk00.dat	932	0x16AF2	1	ASAMBLEA_OSCURA	ARMAS_TORO_KURO:PROPUESTA		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18756	5989	2668011	talk00.dat	933	0x16B99	1	ASAMBLEA_OSCURA	ARMAS_TORO_KURO:ACEPTACION		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18763	5992	2668021	talk00.dat	934	0x16C11	1	ASAMBLEA_OSCURA	ARMAS_TORO_KURO:RECHAZO		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18768	5995	2669001	talk00.dat	935	0x16C49	1	ASAMBLEA_OSCURA	ARMAS_TORO_KURO:PROPUESTA		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18775	5998	2669011	talk00.dat	936	0x16CDB	1	ASAMBLEA_OSCURA	ARMAS_TORO_KURO:ACEPTACION		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18781	6001	2669021	talk00.dat	937	0x16D49	1	ASAMBLEA_OSCURA	ARMAS_TORO_KURO:RECHAZO		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18787	6004	2670001	talk00.dat	938	0x16D8D	1	ASAMBLEA_OSCURA	ARMAS_TORO_KURO:PROPUESTA		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18794	6007	2670011	talk00.dat	939	0x16E0F	1	ASAMBLEA_OSCURA	ARMAS_TORO_KURO:ACEPTACION		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18801	6010	2670021	talk00.dat	940	0x16E87	1	ASAMBLEA_OSCURA	ARMAS_TORO_KURO:RECHAZO		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18806	6013	2671001	talk00.dat	941	0x16EC3	1	ASAMBLEA_OSCURA	ARMAS_TORO_KURO:PROPUESTA		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18814	6016	2671011	talk00.dat	942	0x16F66	1	ASAMBLEA_OSCURA	ARMAS_TORO_KURO:ACEPTACION		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18820	6019	2671021	talk00.dat	943	0x16FC0	1	ASAMBLEA_OSCURA	ARMAS_TORO_KURO:RECHAZO		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18825	6022	2672001	talk00.dat	944	0x16FEA	1	ASAMBLEA_OSCURA	ARMAS_TORO_KURO:PROPUESTA		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18834	6025	2672011	talk00.dat	945	0x170A9	1	ASAMBLEA_OSCURA	ARMAS_TORO_KURO:ACEPTACION		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18840	6028	2672021	talk00.dat	946	0x17115	1	ASAMBLEA_OSCURA	ARMAS_TORO_KURO:RECHAZO		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18845	6031	2673001	talk00.dat	947	0x17155	1	ASAMBLEA_OSCURA	ARMAS_TORO_KURO:PROPUESTA		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18853	6034	2673011	talk00.dat	948	0x17202	1	ASAMBLEA_OSCURA	ARMAS_TORO_KURO:ACEPTACION		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18860	6037	2673021	talk00.dat	949	0x1727A	1	ASAMBLEA_OSCURA	ARMAS_TORO_KURO:RECHAZO		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18865	6040	2674001	talk00.dat	950	0x172B6	1	ASAMBLEA_OSCURA	ARMAS_TORO_KURO:PROPUESTA		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18873	6043	2674011	talk00.dat	951	0x17359	1	ASAMBLEA_OSCURA	ARMAS_TORO_KURO:ACEPTACION		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18879	6046	2674021	talk00.dat	952	0x173B9	1	ASAMBLEA_OSCURA	ARMAS_TORO_KURO:RECHAZO		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18884	6049	2677001	talk00.dat	953	0x173F1	1	ASAMBLEA_OSCURA	PROMOCIONES:PROPUESTA		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18903	6052	2677011	talk00.dat	954	0x175ED	1	ASAMBLEA_OSCURA	PROMOCIONES:ACEPTACION		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18913	6055	2677021	talk00.dat	955	0x176C7	1	ASAMBLEA_OSCURA	PROMOCIONES:RECHAZO		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18920	6058	2678001	talk00.dat	956	0x17713	1	ASAMBLEA_OSCURA	PROMOCIONES:PROPUESTA		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18929	6061	2678011	talk00.dat	957	0x177B7	1	ASAMBLEA_OSCURA	PROMOCIONES:ACEPTACION		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18938	6064	2678021	talk00.dat	958	0x178AC	1	ASAMBLEA_OSCURA	PROMOCIONES:RECHAZO		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18945	6067	2679001	talk00.dat	959	0x17928	1	ASAMBLEA_OSCURA	PROMOCIONES:PROPUESTA		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18959	6070	2679011	talk00.dat	960	0x17AA6	1	ASAMBLEA_OSCURA	PROMOCIONES:ACEPTACION		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18968	6073	2679021	talk00.dat	961	0x17B87	1	ASAMBLEA_OSCURA	PROMOCIONES:RECHAZO		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18973	6076	2680001	talk00.dat	962	0x17BB9	1	ASAMBLEA_OSCURA	PROMOCIONES:PROPUESTA		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	18989	6079	2680011	talk00.dat	963	0x17D73	1	ASAMBLEA_OSCURA	PROMOCIONES:ACEPTACION		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	19007	6082	2680021	talk00.dat	964	0x17F02	1	ASAMBLEA_OSCURA	PROMOCIONES:RECHAZO		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	19017	6085	2682001	talk00.dat	965	0x17F99	1	ASAMBLEA_OSCURA	PROMOCIONES:PROPUESTA		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	19041	6088	2682011	talk00.dat	966	0x1823D	1	ASAMBLEA_OSCURA	PROMOCIONES:ACEPTACION		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	19055	6091	2682021	talk00.dat	967	0x1835F	1	ASAMBLEA_OSCURA	PROMOCIONES:RECHAZO		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	19064	6094	2685001	talk00.dat	968	0x183F6	1	ASAMBLEA_OSCURA	RECLUTAMIENTO_INVITADOS:PROPUESTA		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	19071	6097	2685011	talk00.dat	969	0x1847F	1	ASAMBLEA_OSCURA	RECLUTAMIENTO_INVITADOS:ACEPTACION		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	19080	6101	2685021	talk00.dat	970	0x1853E	1	ASAMBLEA_OSCURA	RECLUTAMIENTO_INVITADOS:RECHAZO		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	19086	6104	2692001	talk00.dat	971	0x1859E	1	ASAMBLEA_OSCURA	REENCARNACION:PROPUESTA		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	19096	6107	2692011	talk00.dat	972	0x1866B	1	ASAMBLEA_OSCURA	REENCARNACION:ACEPTACION		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	19103	6110	2692021	talk00.dat	973	0x186E5	1	ASAMBLEA_OSCURA	REENCARNACION:RECHAZO		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	19110	6113	2694001	talk00.dat	974	0x1875D	1	ASAMBLEA_OSCURA	REENCARNACION:PROPUESTA		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	19118	6116	2694011	talk00.dat	975	0x187FC	1	ASAMBLEA_OSCURA	REENCARNACION:ACEPTACION		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	19127	6119	2694021	talk00.dat	976	0x18899	1	ASAMBLEA_OSCURA	REENCARNACION:RECHAZO		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	19134	6122	2686001	talk00.dat	977	0x1891B	1	ASAMBLEA_OSCURA	RECLUTAMIENTO_INVITADOS:PROPUESTA		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	19143	6125	2686011	talk00.dat	978	0x189DE	1	ASAMBLEA_OSCURA	RECLUTAMIENTO_INVITADOS:ACEPTACION		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	19149	6128	2686021	talk00.dat	979	0x18A30	1	ASAMBLEA_OSCURA	RECLUTAMIENTO_INVITADOS:RECHAZO		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	19156	6131	2687001	talk00.dat	980	0x18AA0	1	ASAMBLEA_OSCURA	RECLUTAMIENTO_INVITADOS:PROPUESTA		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	19165	6134	2687011	talk00.dat	981	0x18B69	1	ASAMBLEA_OSCURA	RECLUTAMIENTO_INVITADOS:ACEPTACION		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	19176	6138	2687021	talk00.dat	982	0x18C6F	1	ASAMBLEA_OSCURA	RECLUTAMIENTO_INVITADOS:RECHAZO		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	19182	6141	2688001	talk00.dat	983	0x18CC5	1	ASAMBLEA_OSCURA	RECLUTAMIENTO_INVITADOS:PROPUESTA		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	19188	6144	2688011	talk00.dat	984	0x18D27	1	ASAMBLEA_OSCURA	RECLUTAMIENTO_INVITADOS:ACEPTACION		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	19196	6148	2688021	talk00.dat	985	0x18DBC	1	ASAMBLEA_OSCURA	RECLUTAMIENTO_INVITADOS:RECHAZO		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	19201	6151	2689001	talk00.dat	986	0x18DEA	1	ASAMBLEA_OSCURA	RECLUTAMIENTO_INVITADOS:PROPUESTA		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	19207	6154	2689011	talk00.dat	987	0x18E4C	1	ASAMBLEA_OSCURA	RECLUTAMIENTO_INVITADOS:ACEPTACION		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	19221	6158	2689021	talk00.dat	988	0x18F9D	1	ASAMBLEA_OSCURA	RECLUTAMIENTO_INVITADOS:RECHAZO		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	19228	6161	2693001	talk00.dat	989	0x1900B	1	ASAMBLEA_OSCURA	RECLUTAMIENTO_INVITADOS:PROPUESTA		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	19236	6164	2693011	talk00.dat	990	0x190B6	1	ASAMBLEA_OSCURA	RECLUTAMIENTO_INVITADOS:ACEPTACION		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	19247	6168	2693021	talk00.dat	991	0x191D0	1	ASAMBLEA_OSCURA	RECLUTAMIENTO_INVITADOS:RECHAZO		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	19253	6171	2691001	talk00.dat	992	0x19222	1	ASAMBLEA_OSCURA	RECLUTAMIENTO_INVITADOS:PROPUESTA		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	19261	6174	2691011	talk00.dat	993	0x192B1	1	ASAMBLEA_OSCURA	RECLUTAMIENTO_INVITADOS:ACEPTACION		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	19271	6178	2691021	talk00.dat	994	0x193A1	1	ASAMBLEA_OSCURA	RECLUTAMIENTO_INVITADOS:RECHAZO		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	19280	6181	2681001	talk00.dat	995	0x19434	1	ASAMBLEA_OSCURA	PROMOCIONES:PROPUESTA		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	19289	6184	2681011	talk00.dat	996	0x194E6	1	ASAMBLEA_OSCURA	PROMOCIONES:ACEPTACION		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	19302	6187	2681021	talk00.dat	997	0x19658	1	ASAMBLEA_OSCURA	PROMOCIONES:RECHAZO		ALTA_TEMATICA	Familia de evento y contenido de propuesta/respuesta; fase inferida del sufijo	NO_VERIFICADA_EN_JUEGO
+EXTRA	19308	6190	2002900	talk00.dat	998	0x196AA	1	TORO_KURO_BASE	VISITA_ALDEA		ALTA_TEMATICA	Familia 20029 y voces felinas; variante base, no DLC	NO_VERIFICADA_EN_JUEGO
+EXTRA	19313	6193	2002901	talk00.dat	999	0x196E2	1	TORO_KURO_BASE	VISITA_ALDEA		ALTA_TEMATICA	Familia 20029 y voces felinas; variante base, no DLC	NO_VERIFICADA_EN_JUEGO
+EXTRA	19320	6196	2002902	talk00.dat	1000	0x1976E	1	TORO_KURO_BASE	VISITA_ALDEA		ALTA_TEMATICA	Familia 20029 y voces felinas; variante base, no DLC	NO_VERIFICADA_EN_JUEGO
+EXTRA	19327	6199	2002903	talk00.dat	1001	0x197EA	1	TORO_KURO_BASE	VISITA_ALDEA		ALTA_TEMATICA	Familia 20029 y voces felinas; variante base, no DLC	NO_VERIFICADA_EN_JUEGO
+EXTRA	19334	6202	2002904	talk00.dat	1002	0x1986C	1	TORO_KURO_BASE	VISITA_ALDEA		ALTA_TEMATICA	Familia 20029 y voces felinas; variante base, no DLC	NO_VERIFICADA_EN_JUEGO
+EXTRA	19340	6205	2002910	talk00.dat	1003	0x198DC	1	TORO_KURO_BASE	VISITA_ALDEA		ALTA_TEMATICA	Familia 20029 y voces felinas; variante base, no DLC	NO_VERIFICADA_EN_JUEGO
+EXTRA	19346	6208	2002911	talk00.dat	1004	0x1993C	1	TORO_KURO_BASE	VISITA_ALDEA		ALTA_TEMATICA	Familia 20029 y voces felinas; variante base, no DLC	NO_VERIFICADA_EN_JUEGO
+EXTRA	19353	6211	2002912	talk00.dat	1005	0x199B8	1	TORO_KURO_BASE	VISITA_ALDEA		ALTA_TEMATICA	Familia 20029 y voces felinas; variante base, no DLC	NO_VERIFICADA_EN_JUEGO
+EXTRA	19360	6214	2002913	talk00.dat	1006	0x19A3E	1	TORO_KURO_BASE	VISITA_ALDEA		ALTA_TEMATICA	Familia 20029 y voces felinas; variante base, no DLC	NO_VERIFICADA_EN_JUEGO
+EXTRA	19367	6217	2002914	talk00.dat	1007	0x19AB4	1	TORO_KURO_BASE	VISITA_ALDEA		ALTA_TEMATICA	Familia 20029 y voces felinas; variante base, no DLC	NO_VERIFICADA_EN_JUEGO
+EXTRA	19374	6220	2800001	talk00.dat	1032	0x19C76	1	TRIBUNAL_DEMONIACO	JUEZ_PRINNY		ALTA_TEMATICA	Familia 28 y fórmulas de juicio	NO_VERIFICADA_EN_JUEGO
+EXTRA	19389	6223	2800002	talk00.dat	1033	0x19E14	1	TRIBUNAL_DEMONIACO	JUEZ_PRINNY		ALTA_TEMATICA	Familia 28 y fórmulas de juicio	NO_VERIFICADA_EN_JUEGO
+EXTRA	19404	6226	2801001	talk00.dat	1034	0x19FB9	1	TRIBUNAL_DEMONIACO	JUEZ_PRINNY		ALTA_TEMATICA	Familia 28 y fórmulas de juicio	NO_VERIFICADA_EN_JUEGO
+EXTRA	19422	6229	2801002	talk00.dat	1035	0x1A1C3	1	TRIBUNAL_DEMONIACO	JUEZ_PRINNY		ALTA_TEMATICA	Familia 28 y fórmulas de juicio	NO_VERIFICADA_EN_JUEGO
+EXTRA	19440	6232	2802001	talk00.dat	1036	0x1A3D4	1	TRIBUNAL_DEMONIACO	JUEZ_PRINNY		ALTA_TEMATICA	Familia 28 y fórmulas de juicio	NO_VERIFICADA_EN_JUEGO
+EXTRA	19458	6235	2802002	talk00.dat	1037	0x1A5E6	1	TRIBUNAL_DEMONIACO	JUEZ_PRINNY		ALTA_TEMATICA	Familia 28 y fórmulas de juicio	NO_VERIFICADA_EN_JUEGO
+EXTRA	19476	6238	2803001	talk00.dat	1038	0x1A7FF	1	TRIBUNAL_DEMONIACO	JUEZ_PRINNY		ALTA_TEMATICA	Familia 28 y fórmulas de juicio	NO_VERIFICADA_EN_JUEGO
+EXTRA	19496	6241	2803002	talk00.dat	1039	0x1AA52	1	TRIBUNAL_DEMONIACO	JUEZ_PRINNY		ALTA_TEMATICA	Familia 28 y fórmulas de juicio	NO_VERIFICADA_EN_JUEGO
+EXTRA	19516	6244	2810001	talk00.dat	1040	0x1ACAC	1	TRIBUNAL_DEMONIACO	JUEZ_PRINNY		ALTA_TEMATICA	Familia 28 y fórmulas de juicio	NO_VERIFICADA_EN_JUEGO
+EXTRA	19534	6247	2811001	talk00.dat	1041	0x1AEDA	1	TRIBUNAL_DEMONIACO	JUEZ_PRINNY		ALTA_TEMATICA	Familia 28 y fórmulas de juicio	NO_VERIFICADA_EN_JUEGO
+EXTRA	19555	6250	2812001	talk00.dat	1042	0x1B174	1	TRIBUNAL_DEMONIACO	JUEZ_PRINNY		ALTA_TEMATICA	Familia 28 y fórmulas de juicio	NO_VERIFICADA_EN_JUEGO
+EXTRA	19576	6253	2813001	talk00.dat	1043	0x1B41C	1	TRIBUNAL_DEMONIACO	JUEZ_PRINNY		ALTA_TEMATICA	Familia 28 y fórmulas de juicio	NO_VERIFICADA_EN_JUEGO
+EXTRA	19599	6256	2820001	talk00.dat	1044	0x1B705	1	TRIBUNAL_DEMONIACO	JUEZ_PRINNY		ALTA_TEMATICA	Familia 28 y fórmulas de juicio	NO_VERIFICADA_EN_JUEGO
+EXTRA	19618	6259	2821001	talk00.dat	1045	0x1B946	1	TRIBUNAL_DEMONIACO	JUEZ_PRINNY		ALTA_TEMATICA	Familia 28 y fórmulas de juicio	NO_VERIFICADA_EN_JUEGO
+EXTRA	19640	6262	2822001	talk00.dat	1046	0x1BBF3	1	TRIBUNAL_DEMONIACO	JUEZ_PRINNY		ALTA_TEMATICA	Familia 28 y fórmulas de juicio	NO_VERIFICADA_EN_JUEGO
+EXTRA	19662	6265	2823001	talk00.dat	1047	0x1BEAC	1	TRIBUNAL_DEMONIACO	JUEZ_PRINNY		ALTA_TEMATICA	Familia 28 y fórmulas de juicio	NO_VERIFICADA_EN_JUEGO
+EXTRA	19686	6268	2830001	talk00.dat	1048	0x1C1A6	1	TRIBUNAL_DEMONIACO	JUEZ_PRINNY		ALTA_TEMATICA	Familia 28 y fórmulas de juicio	NO_VERIFICADA_EN_JUEGO
+EXTRA	19707	6271	2831001	talk00.dat	1049	0x1C43F	1	TRIBUNAL_DEMONIACO	JUEZ_PRINNY		ALTA_TEMATICA	Familia 28 y fórmulas de juicio	NO_VERIFICADA_EN_JUEGO
+EXTRA	19731	6274	2832001	talk00.dat	1050	0x1C744	1	TRIBUNAL_DEMONIACO	JUEZ_PRINNY		ALTA_TEMATICA	Familia 28 y fórmulas de juicio	NO_VERIFICADA_EN_JUEGO
+EXTRA	19755	6277	2833001	talk00.dat	1051	0x1CA55	1	TRIBUNAL_DEMONIACO	JUEZ_PRINNY		ALTA_TEMATICA	Familia 28 y fórmulas de juicio	NO_VERIFICADA_EN_JUEGO
+EXTRA	19781	6280	2840001	talk00.dat	1052	0x1CDA7	1	TRIBUNAL_DEMONIACO	JUEZ_PRINNY		ALTA_TEMATICA	Familia 28 y fórmulas de juicio	NO_VERIFICADA_EN_JUEGO
+EXTRA	19799	6283	2841001	talk00.dat	1053	0x1CFF1	1	TRIBUNAL_DEMONIACO	JUEZ_PRINNY		ALTA_TEMATICA	Familia 28 y fórmulas de juicio	NO_VERIFICADA_EN_JUEGO
+EXTRA	19819	6286	2842001	talk00.dat	1054	0x1D294	1	TRIBUNAL_DEMONIACO	JUEZ_PRINNY		ALTA_TEMATICA	Familia 28 y fórmulas de juicio	NO_VERIFICADA_EN_JUEGO
+EXTRA	19839	6289	2843001	talk00.dat	1055	0x1D551	1	TRIBUNAL_DEMONIACO	JUEZ_PRINNY		ALTA_TEMATICA	Familia 28 y fórmulas de juicio	NO_VERIFICADA_EN_JUEGO
+EXTRA	19859	6292	2900001	talk00.dat	1080	0x1D938	1	TRIBUNAL_DEMONIACO	VARIANTES_TORO_KURO		ALTA_TEMATICA	Familia 29 y fórmulas felinas; variante base	NO_VERIFICADA_EN_JUEGO
+EXTRA	19875	6295	2900002	talk00.dat	1081	0x1DADF	1	TRIBUNAL_DEMONIACO	VARIANTES_TORO_KURO		ALTA_TEMATICA	Familia 29 y fórmulas felinas; variante base	NO_VERIFICADA_EN_JUEGO
+EXTRA	19891	6298	2901001	talk00.dat	1082	0x1DC8D	1	TRIBUNAL_DEMONIACO	VARIANTES_TORO_KURO		ALTA_TEMATICA	Familia 29 y fórmulas felinas; variante base	NO_VERIFICADA_EN_JUEGO
+EXTRA	19910	6301	2901002	talk00.dat	1083	0x1DE94	1	TRIBUNAL_DEMONIACO	VARIANTES_TORO_KURO		ALTA_TEMATICA	Familia 29 y fórmulas felinas; variante base	NO_VERIFICADA_EN_JUEGO
+EXTRA	19929	6304	2902001	talk00.dat	1084	0x1E0A2	1	TRIBUNAL_DEMONIACO	VARIANTES_TORO_KURO		ALTA_TEMATICA	Familia 29 y fórmulas felinas; variante base	NO_VERIFICADA_EN_JUEGO
+EXTRA	19948	6307	2902002	talk00.dat	1085	0x1E2B1	1	TRIBUNAL_DEMONIACO	VARIANTES_TORO_KURO		ALTA_TEMATICA	Familia 29 y fórmulas felinas; variante base	NO_VERIFICADA_EN_JUEGO
+EXTRA	19967	6310	2903001	talk00.dat	1086	0x1E4C7	1	TRIBUNAL_DEMONIACO	VARIANTES_TORO_KURO		ALTA_TEMATICA	Familia 29 y fórmulas felinas; variante base	NO_VERIFICADA_EN_JUEGO
+EXTRA	19988	6313	2903002	talk00.dat	1087	0x1E711	1	TRIBUNAL_DEMONIACO	VARIANTES_TORO_KURO		ALTA_TEMATICA	Familia 29 y fórmulas felinas; variante base	NO_VERIFICADA_EN_JUEGO
+EXTRA	20009	6316	2910001	talk00.dat	1088	0x1E962	1	TRIBUNAL_DEMONIACO	VARIANTES_TORO_KURO		ALTA_TEMATICA	Familia 29 y fórmulas felinas; variante base	NO_VERIFICADA_EN_JUEGO
+EXTRA	20029	6319	2911001	talk00.dat	1089	0x1EBA2	1	TRIBUNAL_DEMONIACO	VARIANTES_TORO_KURO		ALTA_TEMATICA	Familia 29 y fórmulas felinas; variante base	NO_VERIFICADA_EN_JUEGO
+EXTRA	20052	6322	2912001	talk00.dat	1090	0x1EE42	1	TRIBUNAL_DEMONIACO	VARIANTES_TORO_KURO		ALTA_TEMATICA	Familia 29 y fórmulas felinas; variante base	NO_VERIFICADA_EN_JUEGO
+EXTRA	20075	6325	2913001	talk00.dat	1091	0x1F0F0	1	TRIBUNAL_DEMONIACO	VARIANTES_TORO_KURO		ALTA_TEMATICA	Familia 29 y fórmulas felinas; variante base	NO_VERIFICADA_EN_JUEGO
+EXTRA	20100	6328	2920001	talk00.dat	1092	0x1F3D9	1	TRIBUNAL_DEMONIACO	VARIANTES_TORO_KURO		ALTA_TEMATICA	Familia 29 y fórmulas felinas; variante base	NO_VERIFICADA_EN_JUEGO
+EXTRA	20121	6331	2921001	talk00.dat	1093	0x1F620	1	TRIBUNAL_DEMONIACO	VARIANTES_TORO_KURO		ALTA_TEMATICA	Familia 29 y fórmulas felinas; variante base	NO_VERIFICADA_EN_JUEGO
+EXTRA	20145	6334	2922001	talk00.dat	1094	0x1F8C7	1	TRIBUNAL_DEMONIACO	VARIANTES_TORO_KURO		ALTA_TEMATICA	Familia 29 y fórmulas felinas; variante base	NO_VERIFICADA_EN_JUEGO
+EXTRA	20169	6337	2923001	talk00.dat	1095	0x1FB7A	1	TRIBUNAL_DEMONIACO	VARIANTES_TORO_KURO		ALTA_TEMATICA	Familia 29 y fórmulas felinas; variante base	NO_VERIFICADA_EN_JUEGO
+EXTRA	20195	6340	2930001	talk00.dat	1096	0x1FE68	1	TRIBUNAL_DEMONIACO	VARIANTES_TORO_KURO		ALTA_TEMATICA	Familia 29 y fórmulas felinas; variante base	NO_VERIFICADA_EN_JUEGO
+EXTRA	20218	6343	2931001	talk00.dat	1097	0x20107	1	TRIBUNAL_DEMONIACO	VARIANTES_TORO_KURO		ALTA_TEMATICA	Familia 29 y fórmulas felinas; variante base	NO_VERIFICADA_EN_JUEGO
+EXTRA	20244	6346	2932001	talk00.dat	1098	0x20406	1	TRIBUNAL_DEMONIACO	VARIANTES_TORO_KURO		ALTA_TEMATICA	Familia 29 y fórmulas felinas; variante base	NO_VERIFICADA_EN_JUEGO
+EXTRA	20270	6349	2933001	talk00.dat	1099	0x20711	1	TRIBUNAL_DEMONIACO	VARIANTES_TORO_KURO		ALTA_TEMATICA	Familia 29 y fórmulas felinas; variante base	NO_VERIFICADA_EN_JUEGO
+EXTRA	20298	6352	2940001	talk00.dat	1100	0x20A57	1	TRIBUNAL_DEMONIACO	VARIANTES_TORO_KURO		ALTA_TEMATICA	Familia 29 y fórmulas felinas; variante base	NO_VERIFICADA_EN_JUEGO
+EXTRA	20319	6355	2941001	talk00.dat	1101	0x20CED	1	TRIBUNAL_DEMONIACO	VARIANTES_TORO_KURO		ALTA_TEMATICA	Familia 29 y fórmulas felinas; variante base	NO_VERIFICADA_EN_JUEGO
+EXTRA	20342	6358	2942001	talk00.dat	1102	0x20FD6	1	TRIBUNAL_DEMONIACO	VARIANTES_TORO_KURO		ALTA_TEMATICA	Familia 29 y fórmulas felinas; variante base	NO_VERIFICADA_EN_JUEGO
+EXTRA	20365	6361	2943001	talk00.dat	1103	0x212D9	1	TRIBUNAL_DEMONIACO	VARIANTES_TORO_KURO		ALTA_TEMATICA	Familia 29 y fórmulas felinas; variante base	NO_VERIFICADA_EN_JUEGO
+EXTRA	20388	6364	2904001	talk00.dat	1128	0x21706	1	TRIBUNAL_DEMONIACO	VARIANTES_TORO_KURO		ALTA_TEMATICA	Familia 29 y fórmulas felinas; variante base	NO_VERIFICADA_EN_JUEGO
+EXTRA	20404	6367	2904002	talk00.dat	1129	0x218AD	1	TRIBUNAL_DEMONIACO	VARIANTES_TORO_KURO		ALTA_TEMATICA	Familia 29 y fórmulas felinas; variante base	NO_VERIFICADA_EN_JUEGO
+EXTRA	20420	6370	2905001	talk00.dat	1130	0x21A5B	1	TRIBUNAL_DEMONIACO	VARIANTES_TORO_KURO		ALTA_TEMATICA	Familia 29 y fórmulas felinas; variante base	NO_VERIFICADA_EN_JUEGO
+EXTRA	20439	6373	2905002	talk00.dat	1131	0x21C62	1	TRIBUNAL_DEMONIACO	VARIANTES_TORO_KURO		ALTA_TEMATICA	Familia 29 y fórmulas felinas; variante base	NO_VERIFICADA_EN_JUEGO
+EXTRA	20458	6376	2906001	talk00.dat	1132	0x21E70	1	TRIBUNAL_DEMONIACO	VARIANTES_TORO_KURO		ALTA_TEMATICA	Familia 29 y fórmulas felinas; variante base	NO_VERIFICADA_EN_JUEGO
+EXTRA	20477	6379	2906002	talk00.dat	1133	0x2207F	1	TRIBUNAL_DEMONIACO	VARIANTES_TORO_KURO		ALTA_TEMATICA	Familia 29 y fórmulas felinas; variante base	NO_VERIFICADA_EN_JUEGO
+EXTRA	20496	6382	2907001	talk00.dat	1134	0x22295	1	TRIBUNAL_DEMONIACO	VARIANTES_TORO_KURO		ALTA_TEMATICA	Familia 29 y fórmulas felinas; variante base	NO_VERIFICADA_EN_JUEGO
+EXTRA	20517	6385	2907002	talk00.dat	1135	0x224DF	1	TRIBUNAL_DEMONIACO	VARIANTES_TORO_KURO		ALTA_TEMATICA	Familia 29 y fórmulas felinas; variante base	NO_VERIFICADA_EN_JUEGO
+EXTRA	20538	6388	2914001	talk00.dat	1136	0x22730	1	TRIBUNAL_DEMONIACO	VARIANTES_TORO_KURO		ALTA_TEMATICA	Familia 29 y fórmulas felinas; variante base	NO_VERIFICADA_EN_JUEGO
+EXTRA	20558	6391	2915001	talk00.dat	1137	0x22970	1	TRIBUNAL_DEMONIACO	VARIANTES_TORO_KURO		ALTA_TEMATICA	Familia 29 y fórmulas felinas; variante base	NO_VERIFICADA_EN_JUEGO
+EXTRA	20581	6394	2916001	talk00.dat	1138	0x22C10	1	TRIBUNAL_DEMONIACO	VARIANTES_TORO_KURO		ALTA_TEMATICA	Familia 29 y fórmulas felinas; variante base	NO_VERIFICADA_EN_JUEGO
+EXTRA	20604	6397	2917001	talk00.dat	1139	0x22EBE	1	TRIBUNAL_DEMONIACO	VARIANTES_TORO_KURO		ALTA_TEMATICA	Familia 29 y fórmulas felinas; variante base	NO_VERIFICADA_EN_JUEGO
+EXTRA	20629	6400	2924001	talk00.dat	1140	0x231A7	1	TRIBUNAL_DEMONIACO	VARIANTES_TORO_KURO		ALTA_TEMATICA	Familia 29 y fórmulas felinas; variante base	NO_VERIFICADA_EN_JUEGO
+EXTRA	20650	6403	2925001	talk00.dat	1141	0x233EE	1	TRIBUNAL_DEMONIACO	VARIANTES_TORO_KURO		ALTA_TEMATICA	Familia 29 y fórmulas felinas; variante base	NO_VERIFICADA_EN_JUEGO
+EXTRA	20674	6406	2926001	talk00.dat	1142	0x23695	1	TRIBUNAL_DEMONIACO	VARIANTES_TORO_KURO		ALTA_TEMATICA	Familia 29 y fórmulas felinas; variante base	NO_VERIFICADA_EN_JUEGO
+EXTRA	20698	6409	2927001	talk00.dat	1143	0x23948	1	TRIBUNAL_DEMONIACO	VARIANTES_TORO_KURO		ALTA_TEMATICA	Familia 29 y fórmulas felinas; variante base	NO_VERIFICADA_EN_JUEGO
+EXTRA	20724	6412	2934001	talk00.dat	1144	0x23C36	1	TRIBUNAL_DEMONIACO	VARIANTES_TORO_KURO		ALTA_TEMATICA	Familia 29 y fórmulas felinas; variante base	NO_VERIFICADA_EN_JUEGO
+EXTRA	20747	6415	2935001	talk00.dat	1145	0x23ED5	1	TRIBUNAL_DEMONIACO	VARIANTES_TORO_KURO		ALTA_TEMATICA	Familia 29 y fórmulas felinas; variante base	NO_VERIFICADA_EN_JUEGO
+EXTRA	20773	6418	2936001	talk00.dat	1146	0x241D4	1	TRIBUNAL_DEMONIACO	VARIANTES_TORO_KURO		ALTA_TEMATICA	Familia 29 y fórmulas felinas; variante base	NO_VERIFICADA_EN_JUEGO
+EXTRA	20799	6421	2937001	talk00.dat	1147	0x244DF	1	TRIBUNAL_DEMONIACO	VARIANTES_TORO_KURO		ALTA_TEMATICA	Familia 29 y fórmulas felinas; variante base	NO_VERIFICADA_EN_JUEGO
+EXTRA	20827	6424	2944001	talk00.dat	1148	0x24825	1	TRIBUNAL_DEMONIACO	VARIANTES_TORO_KURO		ALTA_TEMATICA	Familia 29 y fórmulas felinas; variante base	NO_VERIFICADA_EN_JUEGO
+EXTRA	20848	6427	2945001	talk00.dat	1149	0x24AB9	1	TRIBUNAL_DEMONIACO	VARIANTES_TORO_KURO		ALTA_TEMATICA	Familia 29 y fórmulas felinas; variante base	NO_VERIFICADA_EN_JUEGO
+EXTRA	20871	6430	2946001	talk00.dat	1150	0x24DA0	1	TRIBUNAL_DEMONIACO	VARIANTES_TORO_KURO		ALTA_TEMATICA	Familia 29 y fórmulas felinas; variante base	NO_VERIFICADA_EN_JUEGO
+EXTRA	20894	6433	2947001	talk00.dat	1151	0x250A1	1	TRIBUNAL_DEMONIACO	VARIANTES_TORO_KURO		ALTA_TEMATICA	Familia 29 y fórmulas felinas; variante base	NO_VERIFICADA_EN_JUEGO
+EXTRA	20917	6436	2701001	talk00.dat	1171	0x2543F	1	TELEFONO	LLAMADAS		ALTA_TEMATICA	携帯電話; familia 27	NO_VERIFICADA_EN_JUEGO
+EXTRA	20931	6444	2702001	talk00.dat	1172	0x255B1	1	TELEFONO	LLAMADAS		ALTA_TEMATICA	携帯電話; familia 27	NO_VERIFICADA_EN_JUEGO
+EXTRA	20946	6453	2702002	talk00.dat	1173	0x2574D	1	TELEFONO	LLAMADAS		ALTA_TEMATICA	携帯電話; familia 27	NO_VERIFICADA_EN_JUEGO
+EXTRA	20963	6463	2702003	talk00.dat	1174	0x25916	1	TELEFONO	LLAMADAS		ALTA_TEMATICA	携帯電話; familia 27	NO_VERIFICADA_EN_JUEGO
+EXTRA	20977	6472	2702004	talk00.dat	1175	0x25A9A	1	TELEFONO	LLAMADAS		ALTA_TEMATICA	携帯電話; familia 27	NO_VERIFICADA_EN_JUEGO
+EXTRA	20991	6480	2703001	talk00.dat	1176	0x25BFA	1	TELEFONO	LLAMADAS		ALTA_TEMATICA	携帯電話; familia 27	NO_VERIFICADA_EN_JUEGO
+EXTRA	21008	6490	2711001	talk00.dat	1177	0x25DD4	1	TELEFONO	LLAMADAS		ALTA_TEMATICA	携帯電話; familia 27	NO_VERIFICADA_EN_JUEGO
+EXTRA	21020	6497	2721001	talk00.dat	1178	0x25EED	1	TELEFONO	LLAMADAS		ALTA_TEMATICA	携帯電話; familia 27	NO_VERIFICADA_EN_JUEGO
+EXTRA	21032	6504	2722001	talk00.dat	1179	0x2602E	1	TELEFONO	LLAMADAS		ALTA_TEMATICA	携帯電話; familia 27	NO_VERIFICADA_EN_JUEGO
+EXTRA	21046	6512	2731001	talk00.dat	1180	0x261A6	1	TELEFONO	LLAMADAS		ALTA_TEMATICA	携帯電話; familia 27	NO_VERIFICADA_EN_JUEGO
+EXTRA	21061	6520	2732001	talk00.dat	1181	0x2633A	1	TELEFONO	LLAMADAS		ALTA_TEMATICA	携帯電話; familia 27	NO_VERIFICADA_EN_JUEGO
+EXTRA	21077	6528	2733001	talk00.dat	1182	0x264EE	1	TELEFONO	LLAMADAS		ALTA_TEMATICA	携帯電話; familia 27	NO_VERIFICADA_EN_JUEGO
+EXTRA	21093	6537	2734001	talk00.dat	1183	0x266BD	1	TELEFONO	LLAMADAS		ALTA_TEMATICA	携帯電話; familia 27	NO_VERIFICADA_EN_JUEGO
+EXTRA	21112	6546	2735001	talk00.dat	1184	0x268E6	1	TELEFONO	LLAMADAS		ALTA_TEMATICA	携帯電話; familia 27	NO_VERIFICADA_EN_JUEGO
+EXTRA	21127	6554	2736001	talk00.dat	1185	0x26A70	1	TELEFONO	LLAMADAS		ALTA_TEMATICA	携帯電話; familia 27	NO_VERIFICADA_EN_JUEGO
+EXTRA	21144	6563	2791001	talk00.dat	1186	0x26C39	1	TELEFONO	LLAMADAS		ALTA_TEMATICA	携帯電話; familia 27	NO_VERIFICADA_EN_JUEGO
+EXTRA	21154	6570	2792001	talk00.dat	1187	0x26D0A	1	TELEFONO	LLAMADAS		ALTA_TEMATICA	携帯電話; familia 27	NO_VERIFICADA_EN_JUEGO
+EXTRA	21166	6578	2793001	talk00.dat	1188	0x26E18	1	TELEFONO	LLAMADAS		ALTA_TEMATICA	携帯電話; familia 27	NO_VERIFICADA_EN_JUEGO
+EXTRA	21176	6585	2799001	talk00.dat	1189	0x26EF3	1	TELEFONO	LLAMADAS		ALTA_TEMATICA	携帯電話; familia 27	NO_VERIFICADA_EN_JUEGO
+EXTRA	21185	6591	3000001	talk00.dat	1250	0x271F8	1	MUNDO_OBJETOS	SERVICIOS		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21194	6597	3001001	talk00.dat	1251	0x27266	1	MUNDO_OBJETOS	SERVICIOS		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21199	6600	3002001	talk00.dat	1252	0x272AA	1	MUNDO_OBJETOS	SERVICIOS		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21208	6603	3002002	talk00.dat	1253	0x27371	1	MUNDO_OBJETOS	SERVICIOS		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21214	6606	3003001	talk00.dat	1254	0x273D1	1	MUNDO_OBJETOS	SERVICIOS		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21222	6609	3003002	talk00.dat	1255	0x2748E	1	MUNDO_OBJETOS	SERVICIOS		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21228	6612	3003003	talk00.dat	1256	0x274FE	1	MUNDO_OBJETOS	SERVICIOS		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21233	6615	3003004	talk00.dat	1257	0x27548	1	MUNDO_OBJETOS	SERVICIOS		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21238	6618	3003005	talk00.dat	1258	0x2757E	1	MUNDO_OBJETOS	SERVICIOS		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21244	6621	3004001	talk00.dat	1259	0x275EA	1	MUNDO_OBJETOS	SERVICIOS		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21252	6624	3004002	talk00.dat	1260	0x27699	1	MUNDO_OBJETOS	SERVICIOS		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21258	6627	3010001	talk00.dat	1261	0x276FF	1	MUNDO_OBJETOS	SERVICIOS		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21266	6630	3010002	talk00.dat	1262	0x277B2	1	MUNDO_OBJETOS	SERVICIOS		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21272	6633	3005001	talk00.dat	1263	0x27818	1	MUNDO_OBJETOS	SERVICIOS		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21287	6640	3005002	talk00.dat	1264	0x27926	1	MUNDO_OBJETOS	SERVICIOS		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21292	6643	3005003	talk00.dat	1265	0x27962	1	MUNDO_OBJETOS	SERVICIOS		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21298	6646	3005011	talk00.dat	1266	0x279D6	1	MUNDO_OBJETOS	SERVICIOS		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21303	6649	3005012	talk00.dat	1267	0x27A23	1	MUNDO_OBJETOS	SERVICIOS		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21309	6652	3005021	talk00.dat	1268	0x27A87	1	MUNDO_OBJETOS	SERVICIOS		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21314	6655	3005031	talk00.dat	1269	0x27AD4	1	MUNDO_OBJETOS	SERVICIOS		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21319	6658	3005041	talk00.dat	1270	0x27B0C	1	MUNDO_OBJETOS	SERVICIOS		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21325	6661	3005051	talk00.dat	1271	0x27B68	1	MUNDO_OBJETOS	SERVICIOS		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21331	6664	3005061	talk00.dat	1272	0x27BC6	1	MUNDO_OBJETOS	SERVICIOS		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21336	6667	3006001	talk00.dat	1273	0x27C08	1	MUNDO_OBJETOS	SERVICIOS		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21349	6673	3006010	talk00.dat	1274	0x27CF2	1	MUNDO_OBJETOS	SERVICIOS		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21357	6676	3006011	talk00.dat	1275	0x27D67	1	MUNDO_OBJETOS	SERVICIOS		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21363	6679	3006012	talk00.dat	1276	0x27DBD	1	MUNDO_OBJETOS	SERVICIOS		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21368	6682	3006013	talk00.dat	1277	0x27E0B	1	MUNDO_OBJETOS	SERVICIOS		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21374	6685	3007001	talk00.dat	1278	0x27E85	1	MUNDO_OBJETOS	SERVICIOS		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21387	6691	3007010	talk00.dat	1279	0x27F6F	1	MUNDO_OBJETOS	SERVICIOS		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21395	6694	3007011	talk00.dat	1280	0x27FE4	1	MUNDO_OBJETOS	SERVICIOS		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21401	6697	3008001	talk00.dat	1281	0x2803A	1	MUNDO_OBJETOS	SERVICIOS		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21414	6703	3008010	talk00.dat	1282	0x28124	1	MUNDO_OBJETOS	SERVICIOS		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21422	6706	3008011	talk00.dat	1283	0x28197	1	MUNDO_OBJETOS	SERVICIOS		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21428	6709	3009001	talk00.dat	1284	0x281ED	1	MUNDO_OBJETOS	SERVICIOS		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21441	6715	3009010	talk00.dat	1285	0x282D7	1	MUNDO_OBJETOS	SERVICIOS		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21449	6718	3009011	talk00.dat	1286	0x2834C	1	MUNDO_OBJETOS	SERVICIOS		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21455	6721	3014001	talk00.dat	1287	0x283A2	1	MUNDO_OBJETOS	GUARDIAN_Y_COFRE		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21469	6727	3014010	talk00.dat	1288	0x284C0	1	MUNDO_OBJETOS	GUARDIAN_Y_COFRE		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21475	6730	3014011	talk00.dat	1289	0x2851A	1	MUNDO_OBJETOS	GUARDIAN_Y_COFRE		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21480	6733	3014101	talk00.dat	1290	0x28574	1	MUNDO_OBJETOS	GUARDIAN_Y_COFRE		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21485	6736	3014102	talk00.dat	1291	0x285BA	1	MUNDO_OBJETOS	GUARDIAN_Y_COFRE		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21493	6740	3014103	talk00.dat	1292	0x28631	1	MUNDO_OBJETOS	GUARDIAN_Y_COFRE		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21498	6743	3015000	talk00.dat	1293	0x28673	1	MUNDO_OBJETOS	ENCUENTROS_COMBATE		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21507	6746	3015100	talk00.dat	1294	0x2874D	1	MUNDO_OBJETOS	ENCUENTROS_COMBATE		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21516	6749	3016000	talk00.dat	1295	0x28812	1	MUNDO_OBJETOS	ENCUENTROS_COMBATE		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21522	6752	3016100	talk00.dat	1296	0x2887C	1	MUNDO_OBJETOS	ENCUENTROS_COMBATE		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21528	6755	3017000	talk00.dat	1297	0x288EB	1	MUNDO_OBJETOS	ENCUENTROS_COMBATE		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21536	6758	3017100	talk00.dat	1298	0x28979	1	MUNDO_OBJETOS	ENCUENTROS_COMBATE		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21543	6761	3018000	talk00.dat	1299	0x28A06	1	MUNDO_OBJETOS	ENCUENTROS_COMBATE		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21552	6764	3018100	talk00.dat	1300	0x28ABA	1	MUNDO_OBJETOS	ENCUENTROS_COMBATE		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21559	6767	3019000	talk00.dat	1301	0x28B3D	1	MUNDO_OBJETOS	ENCUENTROS_COMBATE		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21566	6770	3019100	talk00.dat	1302	0x28BC1	1	MUNDO_OBJETOS	ENCUENTROS_COMBATE		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21574	6773	3020000	talk00.dat	1303	0x28C54	1	MUNDO_OBJETOS	ENCUENTROS_COMBATE		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21586	6777	3020100	talk00.dat	1304	0x28D2E	1	MUNDO_OBJETOS	ENCUENTROS_COMBATE		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21595	6780	3021000	talk00.dat	1305	0x28DE3	1	MUNDO_OBJETOS	ENCUENTROS_COMBATE		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21603	6783	3021100	talk00.dat	1306	0x28E8D	1	MUNDO_OBJETOS	ENCUENTROS_COMBATE		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21612	6786	3022000	talk00.dat	1307	0x28F58	1	MUNDO_OBJETOS	ENCUENTROS_COMBATE		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21619	6789	3022100	talk00.dat	1308	0x28FDE	1	MUNDO_OBJETOS	ENCUENTROS_COMBATE		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21625	6792	3023000	talk00.dat	1309	0x29043	1	MUNDO_OBJETOS	ENCUENTROS_COMBATE		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21633	6795	3023100	talk00.dat	1310	0x29101	1	MUNDO_OBJETOS	ENCUENTROS_COMBATE		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21642	6798	3024000	talk00.dat	1311	0x291BA	1	MUNDO_OBJETOS	ENCUENTROS_COMBATE		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21649	6801	3024100	talk00.dat	1312	0x29246	1	MUNDO_OBJETOS	ENCUENTROS_COMBATE		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21656	6804	3025000	talk00.dat	1313	0x292D9	1	MUNDO_OBJETOS	ENCUENTROS_COMBATE		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21663	6807	3025100	talk00.dat	1314	0x2936D	1	MUNDO_OBJETOS	ENCUENTROS_COMBATE		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21670	6810	3026000	talk00.dat	1315	0x293F4	1	MUNDO_OBJETOS	ENCUENTROS_COMBATE		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21677	6813	3026100	talk00.dat	1316	0x2947E	1	MUNDO_OBJETOS	ENCUENTROS_COMBATE		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21684	6816	3027000	talk00.dat	1317	0x29501	1	MUNDO_OBJETOS	ENCUENTROS_COMBATE		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21691	6819	3027100	talk00.dat	1318	0x2958D	1	MUNDO_OBJETOS	ENCUENTROS_COMBATE		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21698	6822	3028000	talk00.dat	1319	0x2961C	1	MUNDO_OBJETOS	ENCUENTROS_COMBATE		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21707	6825	3028100	talk00.dat	1320	0x296E4	1	MUNDO_OBJETOS	ENCUENTROS_COMBATE		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21714	6828	3029000	talk00.dat	1321	0x2976F	1	MUNDO_OBJETOS	ENCUENTROS_COMBATE		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21726	6832	3029100	talk00.dat	1322	0x2986F	1	MUNDO_OBJETOS	ENCUENTROS_COMBATE		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21733	6835	3030000	talk00.dat	1323	0x298F2	1	MUNDO_OBJETOS	ENCUENTROS_COMBATE		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21739	6838	3030100	talk00.dat	1324	0x2994A	1	MUNDO_OBJETOS	ENCUENTROS_COMBATE		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21746	6841	3031000	talk00.dat	1325	0x299BF	1	MUNDO_OBJETOS	ENCUENTROS_COMBATE		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21753	6844	3031100	talk00.dat	1326	0x29A35	1	MUNDO_OBJETOS	ENCUENTROS_COMBATE		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21760	6847	3032001	talk00.dat	1327	0x29ABA	1	MUNDO_OBJETOS	DOJO		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21768	6850	3032002	talk00.dat	1328	0x29B5B	1	MUNDO_OBJETOS	DOJO		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21774	6853	3033000	talk00.dat	1329	0x29BBD	1	MUNDO_OBJETOS	EVENTO_ORCOS		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21782	6856	3033100	talk00.dat	1330	0x29C4E	1	MUNDO_OBJETOS	EVENTO_ORCOS		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21792	6859	3033101	talk00.dat	1331	0x29D0D	1	MUNDO_OBJETOS	EVENTO_ORCOS		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21801	6862	3033102	talk00.dat	1332	0x29DCA	1	MUNDO_OBJETOS	EVENTO_ORCOS		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21810	6865	3033103	talk00.dat	1333	0x29E87	1	MUNDO_OBJETOS	EVENTO_ORCOS		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21819	6868	3033104	talk00.dat	1334	0x29F34	1	MUNDO_OBJETOS	EVENTO_ORCOS		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21828	6871	3033105	talk00.dat	1335	0x29FE9	1	MUNDO_OBJETOS	EVENTO_ORCOS		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21837	6874	3033106	talk00.dat	1336	0x2A08E	1	MUNDO_OBJETOS	EVENTO_ORCOS		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21846	6877	3033107	talk00.dat	1337	0x2A133	1	MUNDO_OBJETOS	EVENTO_ORCOS		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21855	6880	3033108	talk00.dat	1338	0x2A1EC	1	MUNDO_OBJETOS	EVENTO_ORCOS		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21864	6883	3033109	talk00.dat	1339	0x2A29B	1	MUNDO_OBJETOS	EVENTO_ORCOS		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21873	6886	3033110	talk00.dat	1340	0x2A34A	1	MUNDO_OBJETOS	EVENTO_ORCOS		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21882	6889	3033111	talk00.dat	1341	0x2A3FD	1	MUNDO_OBJETOS	EVENTO_ORCOS		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21890	6892	3033112	talk00.dat	1342	0x2A498	1	MUNDO_OBJETOS	EVENTO_ORCOS		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21899	6895	3033113	talk00.dat	1343	0x2A53F	1	MUNDO_OBJETOS	EVENTO_ORCOS		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21908	6898	3033114	talk00.dat	1344	0x2A5F0	1	MUNDO_OBJETOS	EVENTO_ORCOS		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21917	6901	3033115	talk00.dat	1345	0x2A691	1	MUNDO_OBJETOS	EVENTO_ORCOS		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21926	6904	3033200	talk00.dat	1346	0x2A73A	1	MUNDO_OBJETOS	EVENTO_ORCOS		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21933	6907	3033300	talk00.dat	1347	0x2A7B4	1	MUNDO_OBJETOS	EVENTO_ORCOS		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21941	6910	3033400	talk00.dat	1348	0x2A855	1	MUNDO_OBJETOS	EVENTO_ORCOS		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21948	6913	3034000	talk00.dat	1349	0x2A8C5	1	MUNDO_OBJETOS	SHURA		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21956	6916	3035001	talk00.dat	1350	0x2A95E	1	MUNDO_OBJETOS	ALMACEN		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21962	6919	3035002	talk00.dat	1351	0x2A9C0	1	MUNDO_OBJETOS	ALMACEN		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21968	6922	3036001	talk00.dat	1352	0x2AA12	1	MUNDO_OBJETOS	INOCENTE_ERRANTE		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21979	6928	3036002	talk00.dat	1353	0x2AB0A	1	MUNDO_OBJETOS	INOCENTE_ERRANTE		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21984	6931	3036010	talk00.dat	1354	0x2AB50	1	MUNDO_OBJETOS	INOCENTE_ERRANTE		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21990	6934	3036011	talk00.dat	1355	0x2ABB1	1	MUNDO_OBJETOS	INOCENTE_ERRANTE		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	21996	6937	3037005	talk00.dat	1356	0x2AC0F	1	MUNDO_OBJETOS	LABORATORIO_MAO		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	22028	6944	3037001	talk00.dat	1357	0x2AF41	1	MUNDO_OBJETOS	LABORATORIO_MAO		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	22041	6951	3037002	talk00.dat	1358	0x2B009	1	MUNDO_OBJETOS	LABORATORIO_MAO		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	22048	6954	3037003	talk00.dat	1359	0x2B07B	1	MUNDO_OBJETOS	LABORATORIO_MAO		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	22074	6959	3037004	talk00.dat	1360	0x2B34F	1	MUNDO_OBJETOS	LABORATORIO_MAO		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	22084	6966	3038001	talk00.dat	1361	0x2B3CD	1	MUNDO_OBJETOS	CAMBIO_COLOR		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	22094	6973	3038002	talk00.dat	1362	0x2B454	1	MUNDO_OBJETOS	CAMBIO_COLOR		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	22099	6976	3038003	talk00.dat	1363	0x2B494	1	MUNDO_OBJETOS	CAMBIO_COLOR		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	22113	6982	3040000	talk00.dat	1364	0x2B5ED	1	MUNDO_OBJETOS	ENCUENTROS_COMBATE		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	22121	6985	3040100	talk00.dat	1365	0x2B672	1	MUNDO_OBJETOS	ENCUENTROS_COMBATE		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	22129	6988	3041000	talk00.dat	1366	0x2B701	1	MUNDO_OBJETOS	ENCUENTROS_COMBATE		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	22136	6991	3041100	talk00.dat	1367	0x2B77D	1	MUNDO_OBJETOS	ENCUENTROS_COMBATE		ALTA_TEMATICA	Familia 30 y contenido de servicios o encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	22144	6994	4000001	talk00.dat	1384	0x2B89C	1	MUNDO_OBJETOS	ASAMBLEA_OBJETOS		ALTA_TEMATICA	アイテム議会	NO_VERIFICADA_EN_JUEGO
+EXTRA	22156	7000	4000002	talk00.dat	1385	0x2B95C	1	MUNDO_OBJETOS	ASAMBLEA_OBJETOS		ALTA_TEMATICA	アイテム議会	NO_VERIFICADA_EN_JUEGO
+EXTRA	22162	7003	4100001	talk00.dat	1386	0x2B9C0	1	MUNDO_OBJETOS	RETORNO		ALTA_TEMATICA	アイテム界へ戻りますか	NO_VERIFICADA_EN_JUEGO
+EXTRA	22172	7010	4500001	talk00.dat	1387	0x2BA52	1	MUNDO_OBJETOS	NPC_GENERICO		MEDIA_TEMATICA	Familia 45: comentarios de residentes; ubicación inferida	NO_VERIFICADA_EN_JUEGO
+EXTRA	22179	7013	4500002	talk00.dat	1388	0x2BAFB	1	MUNDO_OBJETOS	NPC_GENERICO		MEDIA_TEMATICA	Familia 45: comentarios de residentes; ubicación inferida	NO_VERIFICADA_EN_JUEGO
+EXTRA	22184	7016	4500003	talk00.dat	1389	0x2BB3F	1	MUNDO_OBJETOS	NPC_GENERICO		MEDIA_TEMATICA	Familia 45: comentarios de residentes; ubicación inferida	NO_VERIFICADA_EN_JUEGO
+EXTRA	22190	7019	4500004	talk00.dat	1390	0x2BBBA	1	MUNDO_OBJETOS	NPC_GENERICO		MEDIA_TEMATICA	Familia 45: comentarios de residentes; ubicación inferida	NO_VERIFICADA_EN_JUEGO
+EXTRA	22198	7022	4500005	talk00.dat	1391	0x2BC79	1	MUNDO_OBJETOS	NPC_GENERICO		MEDIA_TEMATICA	Familia 45: comentarios de residentes; ubicación inferida	NO_VERIFICADA_EN_JUEGO
+EXTRA	22204	7025	4500006	talk00.dat	1392	0x2BCF8	1	MUNDO_OBJETOS	NPC_GENERICO		MEDIA_TEMATICA	Familia 45: comentarios de residentes; ubicación inferida	NO_VERIFICADA_EN_JUEGO
+EXTRA	22213	7028	4500007	talk00.dat	1393	0x2BE04	1	MUNDO_OBJETOS	NPC_GENERICO		MEDIA_TEMATICA	Familia 45: comentarios de residentes; ubicación inferida	NO_VERIFICADA_EN_JUEGO
+EXTRA	22218	7031	4500008	talk00.dat	1394	0x2BE46	1	MUNDO_OBJETOS	NPC_GENERICO		MEDIA_TEMATICA	Familia 45: comentarios de residentes; ubicación inferida	NO_VERIFICADA_EN_JUEGO
+EXTRA	22223	7034	4500009	talk00.dat	1395	0x2BE90	1	MUNDO_OBJETOS	NPC_GENERICO		MEDIA_TEMATICA	Familia 45: comentarios de residentes; ubicación inferida	NO_VERIFICADA_EN_JUEGO
+EXTRA	22229	7037	4500010	talk00.dat	1396	0x2BF02	1	MUNDO_OBJETOS	NPC_GENERICO		MEDIA_TEMATICA	Familia 45: comentarios de residentes; ubicación inferida	NO_VERIFICADA_EN_JUEGO
+EXTRA	22235	7040	4500011	talk00.dat	1397	0x2BF60	1	MUNDO_OBJETOS	NPC_GENERICO		MEDIA_TEMATICA	Familia 45: comentarios de residentes; ubicación inferida	NO_VERIFICADA_EN_JUEGO
+EXTRA	22242	7043	4500012	talk00.dat	1398	0x2C009	1	MUNDO_OBJETOS	NPC_GENERICO		MEDIA_TEMATICA	Familia 45: comentarios de residentes; ubicación inferida	NO_VERIFICADA_EN_JUEGO
+EXTRA	22248	7046	4500013	talk00.dat	1399	0x2C075	1	MUNDO_OBJETOS	NPC_GENERICO		MEDIA_TEMATICA	Familia 45: comentarios de residentes; ubicación inferida	NO_VERIFICADA_EN_JUEGO
+EXTRA	22253	7049	4500014	talk00.dat	1400	0x2C0B3	1	MUNDO_OBJETOS	NPC_GENERICO		MEDIA_TEMATICA	Familia 45: comentarios de residentes; ubicación inferida	NO_VERIFICADA_EN_JUEGO
+EXTRA	22259	7052	4500015	talk00.dat	1401	0x2C121	1	MUNDO_OBJETOS	NPC_GENERICO		MEDIA_TEMATICA	Familia 45: comentarios de residentes; ubicación inferida	NO_VERIFICADA_EN_JUEGO
+EXTRA	22265	7055	4500016	talk00.dat	1402	0x2C181	1	MUNDO_OBJETOS	NPC_GENERICO		MEDIA_TEMATICA	Familia 45: comentarios de residentes; ubicación inferida	NO_VERIFICADA_EN_JUEGO
+EXTRA	22271	7058	4500017	talk00.dat	1403	0x2C1F1	1	MUNDO_OBJETOS	NPC_GENERICO		MEDIA_TEMATICA	Familia 45: comentarios de residentes; ubicación inferida	NO_VERIFICADA_EN_JUEGO
+EXTRA	22277	7061	4500018	talk00.dat	1404	0x2C26D	1	MUNDO_OBJETOS	NPC_GENERICO		MEDIA_TEMATICA	Familia 45: comentarios de residentes; ubicación inferida	NO_VERIFICADA_EN_JUEGO
+EXTRA	22283	7064	4500019	talk00.dat	1405	0x2C2CB	1	MUNDO_OBJETOS	NPC_GENERICO		MEDIA_TEMATICA	Familia 45: comentarios de residentes; ubicación inferida	NO_VERIFICADA_EN_JUEGO
+EXTRA	22289	7067	4500020	talk00.dat	1406	0x2C32D	1	MUNDO_OBJETOS	NPC_GENERICO		MEDIA_TEMATICA	Familia 45: comentarios de residentes; ubicación inferida	NO_VERIFICADA_EN_JUEGO
+EXTRA	22294	7070	4500021	talk00.dat	1407	0x2C36D	1	MUNDO_OBJETOS	NPC_GENERICO		MEDIA_TEMATICA	Familia 45: comentarios de residentes; ubicación inferida	NO_VERIFICADA_EN_JUEGO
+EXTRA	22300	7073	4500022	talk00.dat	1408	0x2C3CD	1	MUNDO_OBJETOS	NPC_GENERICO		MEDIA_TEMATICA	Familia 45: comentarios de residentes; ubicación inferida	NO_VERIFICADA_EN_JUEGO
+EXTRA	22306	7076	4500023	talk00.dat	1409	0x2C439	1	MUNDO_OBJETOS	NPC_GENERICO		MEDIA_TEMATICA	Familia 45: comentarios de residentes; ubicación inferida	NO_VERIFICADA_EN_JUEGO
+EXTRA	22311	7079	4500024	talk00.dat	1410	0x2C485	1	MUNDO_OBJETOS	NPC_GENERICO		MEDIA_TEMATICA	Familia 45: comentarios de residentes; ubicación inferida	NO_VERIFICADA_EN_JUEGO
+EXTRA	22317	7082	4500025	talk00.dat	1411	0x2C4D5	1	MUNDO_OBJETOS	NPC_GENERICO		MEDIA_TEMATICA	Familia 45: comentarios de residentes; ubicación inferida	NO_VERIFICADA_EN_JUEGO
+EXTRA	22322	7085	4500026	talk00.dat	1412	0x2C50B	1	MUNDO_OBJETOS	NPC_GENERICO		MEDIA_TEMATICA	Familia 45: comentarios de residentes; ubicación inferida	NO_VERIFICADA_EN_JUEGO
+EXTRA	22329	7088	4500027	talk00.dat	1413	0x2C575	1	MUNDO_OBJETOS	NPC_GENERICO		MEDIA_TEMATICA	Familia 45: comentarios de residentes; ubicación inferida	NO_VERIFICADA_EN_JUEGO
+EXTRA	22335	7091	4500028	talk00.dat	1414	0x2C5D1	1	MUNDO_OBJETOS	NPC_GENERICO		MEDIA_TEMATICA	Familia 45: comentarios de residentes; ubicación inferida	NO_VERIFICADA_EN_JUEGO
+EXTRA	22340	7094	4500029	talk00.dat	1415	0x2C621	1	MUNDO_OBJETOS	NPC_GENERICO		MEDIA_TEMATICA	Familia 45: comentarios de residentes; ubicación inferida	NO_VERIFICADA_EN_JUEGO
+EXTRA	22347	7097	4500030	talk00.dat	1416	0x2C6C4	1	MUNDO_OBJETOS	NPC_GENERICO		MEDIA_TEMATICA	Familia 45: comentarios de residentes; ubicación inferida	NO_VERIFICADA_EN_JUEGO
+EXTRA	22353	7100	4600011	talk00.dat	1417	0x2C73A	1	MUNDO_OBJETOS	ENCUENTRO_AXEL		ALTA_TEMATICA	Familia 4600–4607, diálogos de encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	22374	7107	4600012	talk00.dat	1418	0x2C8DE	1	MUNDO_OBJETOS	ENCUENTRO_AXEL		ALTA_TEMATICA	Familia 4600–4607, diálogos de encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	22384	7111	4600020	talk00.dat	1419	0x2C987	1	MUNDO_OBJETOS	ENCUENTRO_AXEL		ALTA_TEMATICA	Familia 4600–4607, diálogos de encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	22393	7115	4600030	talk00.dat	1420	0x2CA32	1	MUNDO_OBJETOS	ENCUENTRO_AXEL		ALTA_TEMATICA	Familia 4600–4607, diálogos de encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	22405	7119	4600040	talk00.dat	1421	0x2CB56	1	MUNDO_OBJETOS	ENCUENTRO_AXEL		ALTA_TEMATICA	Familia 4600–4607, diálogos de encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	22418	7123	4600051	talk00.dat	1422	0x2CC9A	1	MUNDO_OBJETOS	ENCUENTRO_AXEL		ALTA_TEMATICA	Familia 4600–4607, diálogos de encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	22444	7130	4600052	talk00.dat	1423	0x2CF0D	1	MUNDO_OBJETOS	ENCUENTRO_AXEL		ALTA_TEMATICA	Familia 4600–4607, diálogos de encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	22455	7134	4601010	talk00.dat	1424	0x2CFF7	1	MUNDO_OBJETOS	ENCUENTRO_PRINNY_ESCONDITE		ALTA_TEMATICA	Familia 4600–4607, diálogos de encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	22464	7137	4601020	talk00.dat	1425	0x2D0E7	1	MUNDO_OBJETOS	ENCUENTRO_PRINNY_ESCONDITE		ALTA_TEMATICA	Familia 4600–4607, diálogos de encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	22470	7140	4601030	talk00.dat	1426	0x2D149	1	MUNDO_OBJETOS	ENCUENTRO_PRINNY_ESCONDITE		ALTA_TEMATICA	Familia 4600–4607, diálogos de encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	22476	7143	4601040	talk00.dat	1427	0x2D1AB	1	MUNDO_OBJETOS	ENCUENTRO_PRINNY_ESCONDITE		ALTA_TEMATICA	Familia 4600–4607, diálogos de encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	22482	7146	4601050	talk00.dat	1428	0x2D20D	1	MUNDO_OBJETOS	ENCUENTRO_PRINNY_ESCONDITE		ALTA_TEMATICA	Familia 4600–4607, diálogos de encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	22488	7149	4601060	talk00.dat	1429	0x2D26F	1	MUNDO_OBJETOS	ENCUENTRO_PRINNY_ESCONDITE		ALTA_TEMATICA	Familia 4600–4607, diálogos de encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	22494	7152	4601070	talk00.dat	1430	0x2D2D1	1	MUNDO_OBJETOS	ENCUENTRO_PRINNY_ESCONDITE		ALTA_TEMATICA	Familia 4600–4607, diálogos de encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	22500	7155	4601080	talk00.dat	1431	0x2D333	1	MUNDO_OBJETOS	ENCUENTRO_PRINNY_ESCONDITE		ALTA_TEMATICA	Familia 4600–4607, diálogos de encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	22506	7158	4601090	talk00.dat	1432	0x2D395	1	MUNDO_OBJETOS	ENCUENTRO_PRINNY_ESCONDITE		ALTA_TEMATICA	Familia 4600–4607, diálogos de encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	22512	7161	4601100	talk00.dat	1433	0x2D3F7	1	MUNDO_OBJETOS	ENCUENTRO_PRINNY_ESCONDITE		ALTA_TEMATICA	Familia 4600–4607, diálogos de encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	22519	7164	4601111	talk00.dat	1434	0x2D469	1	MUNDO_OBJETOS	ENCUENTRO_PRINNY_ESCONDITE		ALTA_TEMATICA	Familia 4600–4607, diálogos de encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	22535	7169	4601112	talk00.dat	1435	0x2D601	1	MUNDO_OBJETOS	ENCUENTRO_PRINNY_ESCONDITE		ALTA_TEMATICA	Familia 4600–4607, diálogos de encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	22542	7172	4602010	talk00.dat	1436	0x2D67D	1	MUNDO_OBJETOS	ENCUENTRO_KURTIS		ALTA_TEMATICA	Familia 4600–4607, diálogos de encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	22548	7175	4602020	talk00.dat	1437	0x2D6D9	1	MUNDO_OBJETOS	ENCUENTRO_KURTIS		ALTA_TEMATICA	Familia 4600–4607, diálogos de encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	22554	7178	4602030	talk00.dat	1438	0x2D72F	1	MUNDO_OBJETOS	ENCUENTRO_KURTIS		ALTA_TEMATICA	Familia 4600–4607, diálogos de encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	22560	7181	4602040	talk00.dat	1439	0x2D789	1	MUNDO_OBJETOS	ENCUENTRO_KURTIS		ALTA_TEMATICA	Familia 4600–4607, diálogos de encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	22565	7184	4602050	talk00.dat	1440	0x2D7CD	1	MUNDO_OBJETOS	ENCUENTRO_KURTIS		ALTA_TEMATICA	Familia 4600–4607, diálogos de encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	22570	7187	4602060	talk00.dat	1441	0x2D811	1	MUNDO_OBJETOS	ENCUENTRO_KURTIS		ALTA_TEMATICA	Familia 4600–4607, diálogos de encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	22576	7190	4602070	talk00.dat	1442	0x2D875	1	MUNDO_OBJETOS	ENCUENTRO_KURTIS		ALTA_TEMATICA	Familia 4600–4607, diálogos de encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	22581	7193	4602080	talk00.dat	1443	0x2D8B5	1	MUNDO_OBJETOS	ENCUENTRO_KURTIS		ALTA_TEMATICA	Familia 4600–4607, diálogos de encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	22588	7196	4602090	talk00.dat	1444	0x2D931	1	MUNDO_OBJETOS	ENCUENTRO_KURTIS		ALTA_TEMATICA	Familia 4600–4607, diálogos de encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	22594	7199	4602100	talk00.dat	1445	0x2D995	1	MUNDO_OBJETOS	ENCUENTRO_KURTIS		ALTA_TEMATICA	Familia 4600–4607, diálogos de encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	22600	7202	4603010	talk00.dat	1446	0x2D9FB	1	MUNDO_OBJETOS	ENCUENTRO_INVITADO_690		ALTA_TEMATICA	Familia 4600–4607, diálogos de encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	22606	7205	4603020	talk00.dat	1447	0x2DA61	1	MUNDO_OBJETOS	ENCUENTRO_INVITADO_690		ALTA_TEMATICA	Familia 4600–4607, diálogos de encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	22612	7208	4603030	talk00.dat	1448	0x2DAB9	1	MUNDO_OBJETOS	ENCUENTRO_INVITADO_690		ALTA_TEMATICA	Familia 4600–4607, diálogos de encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	22618	7211	4603040	talk00.dat	1449	0x2DB1B	1	MUNDO_OBJETOS	ENCUENTRO_INVITADO_690		ALTA_TEMATICA	Familia 4600–4607, diálogos de encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	22623	7214	4603050	talk00.dat	1450	0x2DB61	1	MUNDO_OBJETOS	ENCUENTRO_INVITADO_690		ALTA_TEMATICA	Familia 4600–4607, diálogos de encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	22629	7217	4604010	talk00.dat	1451	0x2DBB9	1	MUNDO_OBJETOS	ENCUENTRO_INVITADO_700		ALTA_TEMATICA	Familia 4600–4607, diálogos de encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	22635	7220	4604020	talk00.dat	1452	0x2DC23	1	MUNDO_OBJETOS	ENCUENTRO_INVITADO_700		ALTA_TEMATICA	Familia 4600–4607, diálogos de encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	22641	7223	4604030	talk00.dat	1453	0x2DC9D	1	MUNDO_OBJETOS	ENCUENTRO_INVITADO_700		ALTA_TEMATICA	Familia 4600–4607, diálogos de encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	22647	7226	4604040	talk00.dat	1454	0x2DD03	1	MUNDO_OBJETOS	ENCUENTRO_INVITADO_700		ALTA_TEMATICA	Familia 4600–4607, diálogos de encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	22653	7229	4604050	talk00.dat	1455	0x2DD6D	1	MUNDO_OBJETOS	ENCUENTRO_INVITADO_700		ALTA_TEMATICA	Familia 4600–4607, diálogos de encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	22659	7232	4605010	talk00.dat	1456	0x2DDCF	1	MUNDO_OBJETOS	ENCUENTRO_INVITADO_680		ALTA_TEMATICA	Familia 4600–4607, diálogos de encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	22665	7235	4605020	talk00.dat	1457	0x2DE2B	1	MUNDO_OBJETOS	ENCUENTRO_INVITADO_680		ALTA_TEMATICA	Familia 4600–4607, diálogos de encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	22672	7238	4605030	talk00.dat	1458	0x2DECC	1	MUNDO_OBJETOS	ENCUENTRO_INVITADO_680		ALTA_TEMATICA	Familia 4600–4607, diálogos de encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	22678	7241	4605040	talk00.dat	1459	0x2DF3D	1	MUNDO_OBJETOS	ENCUENTRO_INVITADO_680		ALTA_TEMATICA	Familia 4600–4607, diálogos de encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	22684	7244	4605050	talk00.dat	1460	0x2DF9D	1	MUNDO_OBJETOS	ENCUENTRO_INVITADO_680		ALTA_TEMATICA	Familia 4600–4607, diálogos de encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	22690	7247	4700001	talk00.dat	1461	0x2DFFB	1	MUNDO_OBJETOS	GEOSIMBOLO		MEDIA_TEMATICA	ジオシンボル; ubicación por familia	NO_VERIFICADA_EN_JUEGO
+EXTRA	22696	7251	4800001	talk00.dat	1462	0x2E047	1	MUNDO_OBJETOS	BODA_4800		ALTA_TEMATICA	Familia 48, ceremonia y respuestas de parejas	NO_VERIFICADA_EN_JUEGO
+EXTRA	22706	7255	4800002	talk00.dat	1463	0x2E154	1	MUNDO_OBJETOS	BODA_4800		ALTA_TEMATICA	Familia 48, ceremonia y respuestas de parejas	NO_VERIFICADA_EN_JUEGO
+EXTRA	22716	7259	4800003	talk00.dat	1464	0x2E269	1	MUNDO_OBJETOS	BODA_4800		ALTA_TEMATICA	Familia 48, ceremonia y respuestas de parejas	NO_VERIFICADA_EN_JUEGO
+EXTRA	22726	7263	4800004	talk00.dat	1465	0x2E376	1	MUNDO_OBJETOS	BODA_4800		ALTA_TEMATICA	Familia 48, ceremonia y respuestas de parejas	NO_VERIFICADA_EN_JUEGO
+EXTRA	22736	7267	4800005	talk00.dat	1466	0x2E485	1	MUNDO_OBJETOS	BODA_4800		ALTA_TEMATICA	Familia 48, ceremonia y respuestas de parejas	NO_VERIFICADA_EN_JUEGO
+EXTRA	22746	7271	4800006	talk00.dat	1467	0x2E594	1	MUNDO_OBJETOS	BODA_4800		ALTA_TEMATICA	Familia 48, ceremonia y respuestas de parejas	NO_VERIFICADA_EN_JUEGO
+EXTRA	22756	7275	4800007	talk00.dat	1468	0x2E69F	1	MUNDO_OBJETOS	BODA_4800		ALTA_TEMATICA	Familia 48, ceremonia y respuestas de parejas	NO_VERIFICADA_EN_JUEGO
+EXTRA	22766	7279	4800008	talk00.dat	1469	0x2E7AA	1	MUNDO_OBJETOS	BODA_4800		ALTA_TEMATICA	Familia 48, ceremonia y respuestas de parejas	NO_VERIFICADA_EN_JUEGO
+EXTRA	22776	7283	4800009	talk00.dat	1470	0x2E89F	1	MUNDO_OBJETOS	BODA_4800		ALTA_TEMATICA	Familia 48, ceremonia y respuestas de parejas	NO_VERIFICADA_EN_JUEGO
+EXTRA	22786	7287	4800010	talk00.dat	1471	0x2E996	1	MUNDO_OBJETOS	BODA_4800		ALTA_TEMATICA	Familia 48, ceremonia y respuestas de parejas	NO_VERIFICADA_EN_JUEGO
+EXTRA	22792	7290	4802001	talk00.dat	1472	0x2EA33	1	MUNDO_OBJETOS	BODA_4802		ALTA_TEMATICA	Familia 48, ceremonia y respuestas de parejas	NO_VERIFICADA_EN_JUEGO
+EXTRA	22797	7293	4802002	talk00.dat	1473	0x2EA73	1	MUNDO_OBJETOS	BODA_4802		ALTA_TEMATICA	Familia 48, ceremonia y respuestas de parejas	NO_VERIFICADA_EN_JUEGO
+EXTRA	22802	7296	4802003	talk00.dat	1474	0x2EAAD	1	MUNDO_OBJETOS	BODA_4802		ALTA_TEMATICA	Familia 48, ceremonia y respuestas de parejas	NO_VERIFICADA_EN_JUEGO
+EXTRA	22807	7299	4802004	talk00.dat	1475	0x2EAEB	1	MUNDO_OBJETOS	BODA_4802		ALTA_TEMATICA	Familia 48, ceremonia y respuestas de parejas	NO_VERIFICADA_EN_JUEGO
+EXTRA	22812	7302	4802005	talk00.dat	1476	0x2EB2D	1	MUNDO_OBJETOS	BODA_4802		ALTA_TEMATICA	Familia 48, ceremonia y respuestas de parejas	NO_VERIFICADA_EN_JUEGO
+EXTRA	22817	7305	4802006	talk00.dat	1477	0x2EB5F	1	MUNDO_OBJETOS	BODA_4802		ALTA_TEMATICA	Familia 48, ceremonia y respuestas de parejas	NO_VERIFICADA_EN_JUEGO
+EXTRA	22822	7308	4802007	talk00.dat	1478	0x2EB97	1	MUNDO_OBJETOS	BODA_4802		ALTA_TEMATICA	Familia 48, ceremonia y respuestas de parejas	NO_VERIFICADA_EN_JUEGO
+EXTRA	22828	7311	4802008	talk00.dat	1479	0x2EC01	1	MUNDO_OBJETOS	BODA_4802		ALTA_TEMATICA	Familia 48, ceremonia y respuestas de parejas	NO_VERIFICADA_EN_JUEGO
+EXTRA	22833	7314	4802009	talk00.dat	1480	0x2EC45	1	MUNDO_OBJETOS	BODA_4802		ALTA_TEMATICA	Familia 48, ceremonia y respuestas de parejas	NO_VERIFICADA_EN_JUEGO
+EXTRA	22838	7317	4802010	talk00.dat	1481	0x2EC8F	1	MUNDO_OBJETOS	BODA_4802		ALTA_TEMATICA	Familia 48, ceremonia y respuestas de parejas	NO_VERIFICADA_EN_JUEGO
+EXTRA	22843	7320	4804001	talk00.dat	1482	0x2ECCF	1	MUNDO_OBJETOS	BODA_4804		ALTA_TEMATICA	Familia 48, ceremonia y respuestas de parejas	NO_VERIFICADA_EN_JUEGO
+EXTRA	22848	7323	4804002	talk00.dat	1483	0x2ED13	1	MUNDO_OBJETOS	BODA_4804		ALTA_TEMATICA	Familia 48, ceremonia y respuestas de parejas	NO_VERIFICADA_EN_JUEGO
+EXTRA	22853	7326	4804003	talk00.dat	1484	0x2ED57	1	MUNDO_OBJETOS	BODA_4804		ALTA_TEMATICA	Familia 48, ceremonia y respuestas de parejas	NO_VERIFICADA_EN_JUEGO
+EXTRA	22858	7329	4804004	talk00.dat	1485	0x2ED89	1	MUNDO_OBJETOS	BODA_4804		ALTA_TEMATICA	Familia 48, ceremonia y respuestas de parejas	NO_VERIFICADA_EN_JUEGO
+EXTRA	22863	7332	4804005	talk00.dat	1486	0x2EDC5	1	MUNDO_OBJETOS	BODA_4804		ALTA_TEMATICA	Familia 48, ceremonia y respuestas de parejas	NO_VERIFICADA_EN_JUEGO
+EXTRA	22868	7335	4804006	talk00.dat	1487	0x2EDF5	1	MUNDO_OBJETOS	BODA_4804		ALTA_TEMATICA	Familia 48, ceremonia y respuestas de parejas	NO_VERIFICADA_EN_JUEGO
+EXTRA	22873	7338	4804007	talk00.dat	1488	0x2EE3F	1	MUNDO_OBJETOS	BODA_4804		ALTA_TEMATICA	Familia 48, ceremonia y respuestas de parejas	NO_VERIFICADA_EN_JUEGO
+EXTRA	22878	7341	4804008	talk00.dat	1489	0x2EE77	1	MUNDO_OBJETOS	BODA_4804		ALTA_TEMATICA	Familia 48, ceremonia y respuestas de parejas	NO_VERIFICADA_EN_JUEGO
+EXTRA	22883	7344	4804009	talk00.dat	1490	0x2EEB5	1	MUNDO_OBJETOS	BODA_4804		ALTA_TEMATICA	Familia 48, ceremonia y respuestas de parejas	NO_VERIFICADA_EN_JUEGO
+EXTRA	22888	7347	4804010	talk00.dat	1491	0x2EEF1	1	MUNDO_OBJETOS	BODA_4804		ALTA_TEMATICA	Familia 48, ceremonia y respuestas de parejas	NO_VERIFICADA_EN_JUEGO
+EXTRA	22893	7350	4900001	talk00.dat	1492	0x2EF35	1	MUNDO_OBJETOS	FORMACION_INOCENTES_4900		ALTA_TEMATICA	Familia 49, enseñanza y maestro/alumno	NO_VERIFICADA_EN_JUEGO
+EXTRA	22900	7353	4900002	talk00.dat	1493	0x2EFCC	1	MUNDO_OBJETOS	FORMACION_INOCENTES_4900		ALTA_TEMATICA	Familia 49, enseñanza y maestro/alumno	NO_VERIFICADA_EN_JUEGO
+EXTRA	22906	7356	4900003	talk00.dat	1494	0x2F02C	1	MUNDO_OBJETOS	FORMACION_INOCENTES_4900		ALTA_TEMATICA	Familia 49, enseñanza y maestro/alumno	NO_VERIFICADA_EN_JUEGO
+EXTRA	22914	7359	4900004	talk00.dat	1495	0x2F0C5	1	MUNDO_OBJETOS	FORMACION_INOCENTES_4900		ALTA_TEMATICA	Familia 49, enseñanza y maestro/alumno	NO_VERIFICADA_EN_JUEGO
+EXTRA	22919	7362	4900005	talk00.dat	1496	0x2F115	1	MUNDO_OBJETOS	FORMACION_INOCENTES_4900		ALTA_TEMATICA	Familia 49, enseñanza y maestro/alumno	NO_VERIFICADA_EN_JUEGO
+EXTRA	22926	7365	4900006	talk00.dat	1497	0x2F197	1	MUNDO_OBJETOS	FORMACION_INOCENTES_4900		ALTA_TEMATICA	Familia 49, enseñanza y maestro/alumno	NO_VERIFICADA_EN_JUEGO
+EXTRA	22932	7368	4900007	talk00.dat	1498	0x2F1ED	1	MUNDO_OBJETOS	FORMACION_INOCENTES_4900		ALTA_TEMATICA	Familia 49, enseñanza y maestro/alumno	NO_VERIFICADA_EN_JUEGO
+EXTRA	22938	7371	4900008	talk00.dat	1499	0x2F247	1	MUNDO_OBJETOS	FORMACION_INOCENTES_4900		ALTA_TEMATICA	Familia 49, enseñanza y maestro/alumno	NO_VERIFICADA_EN_JUEGO
+EXTRA	22944	7374	4900009	talk00.dat	1500	0x2F2B7	1	MUNDO_OBJETOS	FORMACION_INOCENTES_4900		ALTA_TEMATICA	Familia 49, enseñanza y maestro/alumno	NO_VERIFICADA_EN_JUEGO
+EXTRA	22950	7377	4900010	talk00.dat	1501	0x2F311	1	MUNDO_OBJETOS	FORMACION_INOCENTES_4900		ALTA_TEMATICA	Familia 49, enseñanza y maestro/alumno	NO_VERIFICADA_EN_JUEGO
+EXTRA	22956	7380	4902001	talk00.dat	1502	0x2F363	1	MUNDO_OBJETOS	FORMACION_INOCENTES_4902		ALTA_TEMATICA	Familia 49, enseñanza y maestro/alumno	NO_VERIFICADA_EN_JUEGO
+EXTRA	22961	7383	4902002	talk00.dat	1503	0x2F3A9	1	MUNDO_OBJETOS	FORMACION_INOCENTES_4902		ALTA_TEMATICA	Familia 49, enseñanza y maestro/alumno	NO_VERIFICADA_EN_JUEGO
+EXTRA	22967	7386	4902003	talk00.dat	1504	0x2F3FB	1	MUNDO_OBJETOS	FORMACION_INOCENTES_4902		ALTA_TEMATICA	Familia 49, enseñanza y maestro/alumno	NO_VERIFICADA_EN_JUEGO
+EXTRA	22973	7389	4902004	talk00.dat	1505	0x2F459	1	MUNDO_OBJETOS	FORMACION_INOCENTES_4902		ALTA_TEMATICA	Familia 49, enseñanza y maestro/alumno	NO_VERIFICADA_EN_JUEGO
+EXTRA	22979	7392	4902005	talk00.dat	1506	0x2F4B1	1	MUNDO_OBJETOS	FORMACION_INOCENTES_4902		ALTA_TEMATICA	Familia 49, enseñanza y maestro/alumno	NO_VERIFICADA_EN_JUEGO
+EXTRA	22984	7395	4902006	talk00.dat	1507	0x2F4F7	1	MUNDO_OBJETOS	FORMACION_INOCENTES_4902		ALTA_TEMATICA	Familia 49, enseñanza y maestro/alumno	NO_VERIFICADA_EN_JUEGO
+EXTRA	22989	7398	4902007	talk00.dat	1508	0x2F52F	1	MUNDO_OBJETOS	FORMACION_INOCENTES_4902		ALTA_TEMATICA	Familia 49, enseñanza y maestro/alumno	NO_VERIFICADA_EN_JUEGO
+EXTRA	22995	7401	4902008	talk00.dat	1509	0x2F58F	1	MUNDO_OBJETOS	FORMACION_INOCENTES_4902		ALTA_TEMATICA	Familia 49, enseñanza y maestro/alumno	NO_VERIFICADA_EN_JUEGO
+EXTRA	23001	7404	4902009	talk00.dat	1510	0x2F5E1	1	MUNDO_OBJETOS	FORMACION_INOCENTES_4902		ALTA_TEMATICA	Familia 49, enseñanza y maestro/alumno	NO_VERIFICADA_EN_JUEGO
+EXTRA	23007	7407	4902010	talk00.dat	1511	0x2F627	1	MUNDO_OBJETOS	FORMACION_INOCENTES_4902		ALTA_TEMATICA	Familia 49, enseñanza y maestro/alumno	NO_VERIFICADA_EN_JUEGO
+EXTRA	23013	7410	4606010	talk00.dat	1512	0x2F69D	1	MUNDO_OBJETOS	ENCUENTRO_TORO		ALTA_TEMATICA	Familia 4600–4607, diálogos de encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	23022	7413	4606020	talk00.dat	1513	0x2F78D	1	MUNDO_OBJETOS	ENCUENTRO_TORO		ALTA_TEMATICA	Familia 4600–4607, diálogos de encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	23028	7416	4606030	talk00.dat	1514	0x2F7E9	1	MUNDO_OBJETOS	ENCUENTRO_TORO		ALTA_TEMATICA	Familia 4600–4607, diálogos de encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	23034	7419	4606040	talk00.dat	1515	0x2F845	1	MUNDO_OBJETOS	ENCUENTRO_TORO		ALTA_TEMATICA	Familia 4600–4607, diálogos de encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	23040	7422	4606050	talk00.dat	1516	0x2F8A1	1	MUNDO_OBJETOS	ENCUENTRO_TORO		ALTA_TEMATICA	Familia 4600–4607, diálogos de encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	23046	7425	4606060	talk00.dat	1517	0x2F8FD	1	MUNDO_OBJETOS	ENCUENTRO_TORO		ALTA_TEMATICA	Familia 4600–4607, diálogos de encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	23052	7428	4606070	talk00.dat	1518	0x2F959	1	MUNDO_OBJETOS	ENCUENTRO_TORO		ALTA_TEMATICA	Familia 4600–4607, diálogos de encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	23058	7431	4606080	talk00.dat	1519	0x2F9B5	1	MUNDO_OBJETOS	ENCUENTRO_TORO		ALTA_TEMATICA	Familia 4600–4607, diálogos de encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	23064	7434	4606090	talk00.dat	1520	0x2FA11	1	MUNDO_OBJETOS	ENCUENTRO_TORO		ALTA_TEMATICA	Familia 4600–4607, diálogos de encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	23070	7437	4606100	talk00.dat	1521	0x2FA6D	1	MUNDO_OBJETOS	ENCUENTRO_TORO		ALTA_TEMATICA	Familia 4600–4607, diálogos de encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	23077	7440	4606111	talk00.dat	1522	0x2FADD	1	MUNDO_OBJETOS	ENCUENTRO_TORO		ALTA_TEMATICA	Familia 4600–4607, diálogos de encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	23091	7445	4606112	talk00.dat	1523	0x2FC4F	1	MUNDO_OBJETOS	ENCUENTRO_TORO		ALTA_TEMATICA	Familia 4600–4607, diálogos de encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	23097	7448	4607010	talk00.dat	1524	0x2FCC7	1	MUNDO_OBJETOS	ENCUENTRO_KURO		ALTA_TEMATICA	Familia 4600–4607, diálogos de encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	23107	7451	4607020	talk00.dat	1525	0x2FDF5	1	MUNDO_OBJETOS	ENCUENTRO_KURO		ALTA_TEMATICA	Familia 4600–4607, diálogos de encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	23113	7454	4607030	talk00.dat	1526	0x2FE53	1	MUNDO_OBJETOS	ENCUENTRO_KURO		ALTA_TEMATICA	Familia 4600–4607, diálogos de encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	23119	7457	4607040	talk00.dat	1527	0x2FEB1	1	MUNDO_OBJETOS	ENCUENTRO_KURO		ALTA_TEMATICA	Familia 4600–4607, diálogos de encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	23125	7460	4607050	talk00.dat	1528	0x2FF0F	1	MUNDO_OBJETOS	ENCUENTRO_KURO		ALTA_TEMATICA	Familia 4600–4607, diálogos de encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	23131	7463	4607060	talk00.dat	1529	0x2FF6D	1	MUNDO_OBJETOS	ENCUENTRO_KURO		ALTA_TEMATICA	Familia 4600–4607, diálogos de encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	23137	7466	4607070	talk00.dat	1530	0x2FFCB	1	MUNDO_OBJETOS	ENCUENTRO_KURO		ALTA_TEMATICA	Familia 4600–4607, diálogos de encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	23143	7469	4607080	talk00.dat	1531	0x30029	1	MUNDO_OBJETOS	ENCUENTRO_KURO		ALTA_TEMATICA	Familia 4600–4607, diálogos de encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	23149	7472	4607090	talk00.dat	1532	0x30087	1	MUNDO_OBJETOS	ENCUENTRO_KURO		ALTA_TEMATICA	Familia 4600–4607, diálogos de encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	23155	7475	4607100	talk00.dat	1533	0x300E5	1	MUNDO_OBJETOS	ENCUENTRO_KURO		ALTA_TEMATICA	Familia 4600–4607, diálogos de encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	23162	7478	4607111	talk00.dat	1534	0x3015B	1	MUNDO_OBJETOS	ENCUENTRO_KURO		ALTA_TEMATICA	Familia 4600–4607, diálogos de encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	23178	7483	4607112	talk00.dat	1535	0x30313	1	MUNDO_OBJETOS	ENCUENTRO_KURO		ALTA_TEMATICA	Familia 4600–4607, diálogos de encuentros	NO_VERIFICADA_EN_JUEGO
+EXTRA	23185	7486	1409	talk00.dat	1596	0x3329C	1	EVENTO_EXTRA	JEFE_INTERMEDIO		MEDIA_TEMATICA	Escena con barón de la belleza; episodio exacto pendiente	NO_VERIFICADA_EN_JUEGO
+EXTRA	23212	7494	1410	talk00.dat	1598	0x3352B	1	EVENTO_EXTRA	JEFE_INTERMEDIO		MEDIA_TEMATICA	Escena con barón de la belleza; episodio exacto pendiente	NO_VERIFICADA_EN_JUEGO
+EXTRA	23245	7503	1440	talk00.dat	1652	0x3B309	1	EVENTO_EXTRA	INVITADOS_Y_JEFES_PSP		ALTA_TEMATICA	Escenas de Mao, Champloo, Raspberyl y desafío final	NO_VERIFICADA_EN_JUEGO
+EXTRA	23272	7509	1441	talk00.dat	1657	0x3B600	1	EVENTO_EXTRA	INVITADOS_Y_JEFES_PSP		ALTA_TEMATICA	Escenas de Mao, Champloo, Raspberyl y desafío final	NO_VERIFICADA_EN_JUEGO
+EXTRA	23347	7525	1442	talk00.dat	1659	0x3BBBE	1	EVENTO_EXTRA	INVITADOS_Y_JEFES_PSP		ALTA_TEMATICA	Escenas de Mao, Champloo, Raspberyl y desafío final	NO_VERIFICADA_EN_JUEGO
+EXTRA	23382	7533	1443	talk00.dat	1662	0x3BEBB	1	EVENTO_EXTRA	INVITADOS_Y_JEFES_PSP		ALTA_TEMATICA	Escenas de Mao, Champloo, Raspberyl y desafío final	NO_VERIFICADA_EN_JUEGO
+EXTRA	23482	7552	1444	talk00.dat	1664	0x3C6CE	1	EVENTO_EXTRA	INVITADOS_Y_JEFES_PSP		ALTA_TEMATICA	Escenas de Mao, Champloo, Raspberyl y desafío final	NO_VERIFICADA_EN_JUEGO
+EXTRA	23522	7562	1445	talk00.dat	1667	0x3C9FE	1	EVENTO_EXTRA	INVITADOS_Y_JEFES_PSP		ALTA_TEMATICA	Escenas de Mao, Champloo, Raspberyl y desafío final	NO_VERIFICADA_EN_JUEGO
+EXTRA	23620	7581	1446	talk00.dat	1669	0x3D162	1	EVENTO_EXTRA	INVITADOS_Y_JEFES_PSP		ALTA_TEMATICA	Escenas de Mao, Champloo, Raspberyl y desafío final	NO_VERIFICADA_EN_JUEGO
+EXTRA	23671	7591	1447	talk00.dat	1671	0x3D562	1	EVENTO_EXTRA	INVITADOS_Y_JEFES_PSP		ALTA_TEMATICA	Escenas de Mao, Champloo, Raspberyl y desafío final	NO_VERIFICADA_EN_JUEGO
+EXTRA	23735	7607	1451	talk00.dat	1675	0x3DAB9	1	PRUEBAS_INTERNAS	DEMO_1451		ALTA_TEMATICA	Etiqueta japonesa デモ e ID; accesibilidad en juego no confirmada	NO_VERIFICADA_EN_JUEGO
+EXTRA	23755	7626	1452	talk00.dat	1677	0x3DBCF	1	PRUEBAS_INTERNAS	DEMO_1452		ALTA_TEMATICA	Etiqueta japonesa デモ e ID; accesibilidad en juego no confirmada	NO_VERIFICADA_EN_JUEGO
+EXTRA	23767	7637	1453	talk00.dat	1679	0x3DCA5	1	PRUEBAS_INTERNAS	DEMO_1453		ALTA_TEMATICA	Etiqueta japonesa デモ e ID; accesibilidad en juego no confirmada	NO_VERIFICADA_EN_JUEGO
+EXTRA	23787	7656	1454	talk00.dat	1681	0x3DDBB	1	PRUEBAS_INTERNAS	DEMO_1454		ALTA_TEMATICA	Etiqueta japonesa デモ e ID; accesibilidad en juego no confirmada	NO_VERIFICADA_EN_JUEGO
+EXTRA	23799	7667	1455	talk00.dat	1683	0x3DE91	1	PRUEBAS_INTERNAS	DEMO_1455		ALTA_TEMATICA	Etiqueta japonesa デモ e ID; accesibilidad en juego no confirmada	NO_VERIFICADA_EN_JUEGO
+EXTRA	23819	7686	1456	talk00.dat	1685	0x3DFA7	1	PRUEBAS_INTERNAS	DEMO_1456		ALTA_TEMATICA	Etiqueta japonesa デモ e ID; accesibilidad en juego no confirmada	NO_VERIFICADA_EN_JUEGO
+EXTRA	23831	7697	1457	talk00.dat	1687	0x3E07D	1	PRUEBAS_INTERNAS	DEMO_1457		ALTA_TEMATICA	Etiqueta japonesa デモ e ID; accesibilidad en juego no confirmada	NO_VERIFICADA_EN_JUEGO
+EXTRA	23851	7716	1458	talk00.dat	1689	0x3E199	1	PRUEBAS_INTERNAS	DEMO_1458		ALTA_TEMATICA	Etiqueta japonesa デモ e ID; accesibilidad en juego no confirmada	NO_VERIFICADA_EN_JUEGO
+EXTRA	23863	7727	1459	talk00.dat	1691	0x3E275	1	PRUEBAS_INTERNAS	DEMO_1459		ALTA_TEMATICA	Etiqueta japonesa デモ e ID; accesibilidad en juego no confirmada	NO_VERIFICADA_EN_JUEGO
+EXTRA	23883	7746	1460	talk00.dat	1693	0x3E385	1	PRUEBAS_INTERNAS	DEMO_1460		ALTA_TEMATICA	Etiqueta japonesa デモ e ID; accesibilidad en juego no confirmada	NO_VERIFICADA_EN_JUEGO
+EXTRA	23895	7757	1461	talk00.dat	1695	0x3E455	1	PRUEBAS_INTERNAS	DEMO_1461		ALTA_TEMATICA	Etiqueta japonesa デモ e ID; accesibilidad en juego no confirmada	NO_VERIFICADA_EN_JUEGO
+EXTRA	23915	7776	1462	talk00.dat	1697	0x3E569	1	PRUEBAS_INTERNAS	DEMO_1462		ALTA_TEMATICA	Etiqueta japonesa デモ e ID; accesibilidad en juego no confirmada	NO_VERIFICADA_EN_JUEGO
+EXTRA	23927	7787	1463	talk00.dat	1699	0x3E63D	1	PRUEBAS_INTERNAS	DEMO_1463		ALTA_TEMATICA	Etiqueta japonesa デモ e ID; accesibilidad en juego no confirmada	NO_VERIFICADA_EN_JUEGO
+EXTRA	23947	7806	1464	talk00.dat	1701	0x3E751	1	PRUEBAS_INTERNAS	DEMO_1464		ALTA_TEMATICA	Etiqueta japonesa デモ e ID; accesibilidad en juego no confirmada	NO_VERIFICADA_EN_JUEGO
+EXTRA	23959	7817	1465	talk00.dat	1703	0x3E825	1	PRUEBAS_INTERNAS	DEMO_1465		ALTA_TEMATICA	Etiqueta japonesa デモ e ID; accesibilidad en juego no confirmada	NO_VERIFICADA_EN_JUEGO
+EXTRA	23979	7836	1466	talk00.dat	1705	0x3E939	1	PRUEBAS_INTERNAS	DEMO_1466		ALTA_TEMATICA	Etiqueta japonesa デモ e ID; accesibilidad en juego no confirmada	NO_VERIFICADA_EN_JUEGO
+EXTRA	23991	7847	1467	talk00.dat	1707	0x3EA0D	1	PRUEBAS_INTERNAS	DEMO_1467		ALTA_TEMATICA	Etiqueta japonesa デモ e ID; accesibilidad en juego no confirmada	NO_VERIFICADA_EN_JUEGO
+EXTRA	24011	7866	1468	talk00.dat	1709	0x3EB1F	1	PRUEBAS_INTERNAS	DEMO_1468		ALTA_TEMATICA	Etiqueta japonesa デモ e ID; accesibilidad en juego no confirmada	NO_VERIFICADA_EN_JUEGO
+EXTRA	24023	7877	1469	talk00.dat	1711	0x3EBF1	1	PRUEBAS_INTERNAS	DEMO_1469		ALTA_TEMATICA	Etiqueta japonesa デモ e ID; accesibilidad en juego no confirmada	NO_VERIFICADA_EN_JUEGO
+EXTRA	24043	7896	1470	talk00.dat	1713	0x3ED09	1	PRUEBAS_INTERNAS	DEMO_1470		ALTA_TEMATICA	Etiqueta japonesa デモ e ID; accesibilidad en juego no confirmada	NO_VERIFICADA_EN_JUEGO
+EXTRA	24055	7907	1471	talk00.dat	1715	0x3EDE1	1	PRUEBAS_INTERNAS	DEMO_1471		ALTA_TEMATICA	Etiqueta japonesa デモ e ID; accesibilidad en juego no confirmada	NO_VERIFICADA_EN_JUEGO
+EXTRA	24076	7927	1472	talk00.dat	1717	0x3EEE5	1	PRUEBAS_INTERNAS	DEMO_1472		ALTA_TEMATICA	Etiqueta japonesa デモ e ID; accesibilidad en juego no confirmada	NO_VERIFICADA_EN_JUEGO
+EXTRA	24089	7939	1473	talk00.dat	1719	0x3EFA9	1	PRUEBAS_INTERNAS	DEMO_1473		ALTA_TEMATICA	Etiqueta japonesa デモ e ID; accesibilidad en juego no confirmada	NO_VERIFICADA_EN_JUEGO
+EXTRA	24110	7959	1474	talk00.dat	1721	0x3F0AD	1	PRUEBAS_INTERNAS	DEMO_1474		ALTA_TEMATICA	Etiqueta japonesa デモ e ID; accesibilidad en juego no confirmada	NO_VERIFICADA_EN_JUEGO
+EXTRA	24123	7971	1475	talk00.dat	1723	0x3F171	1	PRUEBAS_INTERNAS	DEMO_1475		ALTA_TEMATICA	Etiqueta japonesa デモ e ID; accesibilidad en juego no confirmada	NO_VERIFICADA_EN_JUEGO
+EXTRA	24144	7991	1476	talk00.dat	1725	0x3F275	1	PRUEBAS_INTERNAS	DEMO_1476		ALTA_TEMATICA	Etiqueta japonesa デモ e ID; accesibilidad en juego no confirmada	NO_VERIFICADA_EN_JUEGO
+EXTRA	24157	8003	1477	talk00.dat	1727	0x3F339	1	PRUEBAS_INTERNAS	DEMO_1477		ALTA_TEMATICA	Etiqueta japonesa デモ e ID; accesibilidad en juego no confirmada	NO_VERIFICADA_EN_JUEGO
+EXTRA	24178	8023	1478	talk00.dat	1729	0x3F43D	1	PRUEBAS_INTERNAS	DEMO_1478		ALTA_TEMATICA	Etiqueta japonesa デモ e ID; accesibilidad en juego no confirmada	NO_VERIFICADA_EN_JUEGO
+EXTRA	24191	8035	1479	talk00.dat	1731	0x3F501	1	PRUEBAS_INTERNAS	DEMO_1479		ALTA_TEMATICA	Etiqueta japonesa デモ e ID; accesibilidad en juego no confirmada	NO_VERIFICADA_EN_JUEGO
+EXTRA	24212	8055	1480	talk00.dat	1733	0x3F605	1	PRUEBAS_INTERNAS	DEMO_1480		ALTA_TEMATICA	Etiqueta japonesa デモ e ID; accesibilidad en juego no confirmada	NO_VERIFICADA_EN_JUEGO
+EXTRA	24225	8067	1481	talk00.dat	1735	0x3F6C9	1	PRUEBAS_INTERNAS	DEMO_1481		ALTA_TEMATICA	Etiqueta japonesa デモ e ID; accesibilidad en juego no confirmada	NO_VERIFICADA_EN_JUEGO
+EXTRA	24246	8087	1482	talk00.dat	1737	0x3F7CD	1	PRUEBAS_INTERNAS	DEMO_1482		ALTA_TEMATICA	Etiqueta japonesa デモ e ID; accesibilidad en juego no confirmada	NO_VERIFICADA_EN_JUEGO
+EXTRA	24259	8099	1483	talk00.dat	1739	0x3F891	1	PRUEBAS_INTERNAS	DEMO_1483		ALTA_TEMATICA	Etiqueta japonesa デモ e ID; accesibilidad en juego no confirmada	NO_VERIFICADA_EN_JUEGO
+EXTRA	24280	8119	1484	talk00.dat	1741	0x3F995	1	PRUEBAS_INTERNAS	DEMO_1484		ALTA_TEMATICA	Etiqueta japonesa デモ e ID; accesibilidad en juego no confirmada	NO_VERIFICADA_EN_JUEGO
+EXTRA	24293	8131	1485	talk00.dat	1743	0x3FA59	1	PRUEBAS_INTERNAS	DEMO_1485		ALTA_TEMATICA	Etiqueta japonesa デモ e ID; accesibilidad en juego no confirmada	NO_VERIFICADA_EN_JUEGO
+EXTRA	24314	8151	1486	talk00.dat	1745	0x3FB5D	1	PRUEBAS_INTERNAS	DEMO_1486		ALTA_TEMATICA	Etiqueta japonesa デモ e ID; accesibilidad en juego no confirmada	NO_VERIFICADA_EN_JUEGO
+EXTRA	24327	8163	2002011	talk01_jp.dat	14	0x79C6	13	SERVICIOS_ADELL	GUIA_DIMENSIONAL		ALTA_TEMATICA	Etiqueta de hablante 時空の渡し人	NO_VERIFICADA_EN_JUEGO
+EXTRA	24332	8166	2002500	talk01_jp.dat	15	0x7A0C	13	LAPIDAS_ADELL	NPC_2002500		ALTA_TEMATICA	お墓がある; texto de lápida	NO_VERIFICADA_EN_JUEGO
+EXTRA	24338	8170	2002814	talk01_jp.dat	23	0x7B29	13	SERVICIOS_ADELL	ACCESO_TRAGEDYLAND	CM323	ALTA_TEMATICA	麗しの惨劇郷	NO_VERIFICADA_EN_JUEGO
+EXTRA	24348	8173	2002635	talk01_jp.dat	38	0x7CB8	13	BASE_ADELL	NPC_Y_OBJETOS_INTERACTIVOS		MEDIA_TEMATICA	Familia 20026; objetos, NPC y servicios	NO_VERIFICADA_EN_JUEGO
+EXTRA	24353	8176	2002636	talk01_jp.dat	39	0x7CE5	13	BASE_ADELL	NPC_Y_OBJETOS_INTERACTIVOS		MEDIA_TEMATICA	Familia 20026; objetos, NPC y servicios	NO_VERIFICADA_EN_JUEGO
+EXTRA	24358	8179	2002637	talk01_jp.dat	40	0x7D16	13	BASE_ADELL	NPC_Y_OBJETOS_INTERACTIVOS		MEDIA_TEMATICA	Familia 20026; objetos, NPC y servicios	NO_VERIFICADA_EN_JUEGO
+EXTRA	24363	8182	2002083	talk01_jp.dat	41	0x7D4B	13	SERVICIOS_ADELL	SERVICIOS_Y_DESBLOQUEOS		MEDIA_TEMATICA	Familia 20020; texto de servicio o desbloqueo	NO_VERIFICADA_EN_JUEGO
+EXTRA	24375	8188	2002638	talk01_jp.dat	42	0x7E2A	13	BASE_ADELL	NPC_Y_OBJETOS_INTERACTIVOS		MEDIA_TEMATICA	Familia 20026; objetos, NPC y servicios	NO_VERIFICADA_EN_JUEGO
+EXTRA	24385	8194	2002084	talk01_jp.dat	43	0x7EBC	13	SERVICIOS_ADELL	SERVICIOS_Y_DESBLOQUEOS		MEDIA_TEMATICA	Familia 20020; texto de servicio o desbloqueo	NO_VERIFICADA_EN_JUEGO
+EXTRA	24391	8197	2002805	talk01_jp.dat	44	0x7F12	13	TUTORIALES_ADELL	チュートリアル　裏面		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	24453	8214	2002081	talk01_jp.dat	45	0x865A	13	SERVICIOS_ADELL	SERVICIOS_Y_DESBLOQUEOS		MEDIA_TEMATICA	Familia 20020; texto de servicio o desbloqueo	NO_VERIFICADA_EN_JUEGO
+EXTRA	24458	8217	2002096	talk01_jp.dat	54	0x872F	13	SERVICIOS_ADELL	ASAMBLEA_OSCURA		MEDIA_TEMATICA	Rostro 1180 y contexto; servicio inferido	NO_VERIFICADA_EN_JUEGO
+EXTRA	24464	8220	2002021	talk01_jp.dat	55	0x8791	13	SERVICIOS_ADELL	ASAMBLEA_OSCURA		MEDIA_TEMATICA	Rostro 1180 y contexto; servicio inferido	NO_VERIFICADA_EN_JUEGO
+EXTRA	24469	8223	2002501	talk01_jp.dat	56	0x87CD	13	LAPIDAS_ADELL	NPC_2002501		ALTA_TEMATICA	お墓がある; texto de lápida	NO_VERIFICADA_EN_JUEGO
+EXTRA	24475	8227	2002022	talk01_jp.dat	57	0x881D	17	SERVICIOS_ADELL	ASAMBLEA_OSCURA		MEDIA_TEMATICA	Rostro 1180 y contexto; servicio inferido	NO_VERIFICADA_EN_JUEGO
+EXTRA	24500	8230	2002655	talk01_jp.dat	58	0x8B61	17	BASE_ADELL	NPC_Y_OBJETOS_INTERACTIVOS		MEDIA_TEMATICA	Familia 20026; objetos, NPC y servicios	NO_VERIFICADA_EN_JUEGO
+EXTRA	24525	8233	2002656	talk01_jp.dat	59	0x8EAD	13	BASE_ADELL	NPC_Y_OBJETOS_INTERACTIVOS		MEDIA_TEMATICA	Familia 20026; objetos, NPC y servicios	NO_VERIFICADA_EN_JUEGO
+EXTRA	24531	8236	2002023	talk01_jp.dat	60	0x8F03	17	SERVICIOS_ADELL	ASAMBLEA_OSCURA		MEDIA_TEMATICA	Rostro 1180 y contexto; servicio inferido	NO_VERIFICADA_EN_JUEGO
+EXTRA	24541	8243	2002024	talk01_jp.dat	61	0x8F77	17	SERVICIOS_ADELL	ASAMBLEA_OSCURA		MEDIA_TEMATICA	Rostro 1180 y contexto; servicio inferido	NO_VERIFICADA_EN_JUEGO
+EXTRA	24556	8255	2002025	talk01_jp.dat	62	0x908D	13	TUTORIALES_ADELL	チュートリアル　暗黒議会とは？		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	24568	8259	2002026	talk01_jp.dat	63	0x91DD	17	TUTORIALES_ADELL	チュートリアル　マナとマナのため方		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	24584	8263	2002027	talk01_jp.dat	64	0x9398	17	TUTORIALES_ADELL	チュートリアル　キャラクターを作ろう		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	24608	8269	2002028	talk01_jp.dat	65	0x9689	13	TUTORIALES_ADELL	チュートリアル　議員の特徴		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	24646	8278	2002017	talk01_jp.dat	66	0x9B19	13	TUTORIALES_ADELL	チュートリアル　転生について		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	24676	8286	2002029	talk01_jp.dat	67	0x9EB6	13	TUTORIALES_ADELL	チュートリアル　議会に議題を提案する		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	24702	8293	2002019	talk01_jp.dat	68	0xA1AC	13	TUTORIALES_ADELL	チュートリアル　可決テクニック		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	24766	8308	2002560	talk01_jp.dat	71	0xAA3C	17	BASE_ADELL	NPC_VARIANTES		MEDIA_TEMATICA	Familia 20025; variantes de base	NO_VERIFICADA_EN_JUEGO
+EXTRA	24781	8320	2002561	talk01_jp.dat	72	0xAB61	17	TUTORIALES_ADELL	チュートリアル　暗黒議会とは？		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	24788	8324	2002562	talk01_jp.dat	73	0xABF9	17	TUTORIALES_ADELL	チュートリアル　マナとマナのため方		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	24795	8328	2002563	talk01_jp.dat	74	0xAC93	17	TUTORIALES_ADELL	チュートリアル　キャラクターを作ろう		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	24802	8332	2002564	talk01_jp.dat	75	0xAD21	17	TUTORIALES_ADELL	チュートリアル　転生について		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	24808	8336	2002565	talk01_jp.dat	76	0xAD98	17	TUTORIALES_ADELL	チュートリアル　議会に議題を提案する		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	24815	8340	2002566	talk01_jp.dat	77	0xAE34	17	TUTORIALES_ADELL	チュートリアル　可決テクニック		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	24822	8344	2002567	talk01_jp.dat	78	0xAEBE	17	TUTORIALES_ADELL	チュートリアル　議員の特徴		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	24829	8348	2002568	talk01_jp.dat	79	0xAF50	17	BASE_ADELL	NPC_VARIANTES		MEDIA_TEMATICA	Familia 20025; variantes de base	NO_VERIFICADA_EN_JUEGO
+EXTRA	24834	8351	2002015	talk01_jp.dat	80	0xAFA0	17	SERVICIOS_ADELL	ASAMBLEA_OSCURA		MEDIA_TEMATICA	Rostro 1180 y contexto; servicio inferido	NO_VERIFICADA_EN_JUEGO
+EXTRA	24840	8354	2002090	talk01_jp.dat	85	0xB069	34	SERVICIOS_ADELL	MUNDO_OBJETOS		MEDIA_TEMATICA	Rostro 1140 y contexto; servicio inferido	NO_VERIFICADA_EN_JUEGO
+EXTRA	24856	8359	2002097	talk01_jp.dat	87	0xB2D1	17	SERVICIOS_ADELL	GUIA_DIMENSIONAL		ALTA_TEMATICA	Etiqueta de hablante 時空の渡し人	NO_VERIFICADA_EN_JUEGO
+EXTRA	24862	8362	2002098	talk01_jp.dat	88	0xB33D	17	SERVICIOS_ADELL	MUNDO_OBJETOS		MEDIA_TEMATICA	Rostro 1140 y contexto; servicio inferido	NO_VERIFICADA_EN_JUEGO
+EXTRA	24871	8365	2002091	talk01_jp.dat	89	0xB404	13	SERVICIOS_ADELL	MUNDO_OBJETOS		MEDIA_TEMATICA	Rostro 1140 y contexto; servicio inferido	NO_VERIFICADA_EN_JUEGO
+EXTRA	24921	8374	2002092	talk01_jp.dat	90	0xB8F5	17	SERVICIOS_ADELL	SERVICIOS_Y_DESBLOQUEOS		MEDIA_TEMATICA	Familia 20020; texto de servicio o desbloqueo	NO_VERIFICADA_EN_JUEGO
+EXTRA	24932	8378	2002093	talk01_jp.dat	91	0xB9D1	17	SERVICIOS_ADELL	SERVICIOS_Y_DESBLOQUEOS		MEDIA_TEMATICA	Familia 20020; texto de servicio o desbloqueo	NO_VERIFICADA_EN_JUEGO
+EXTRA	24941	8382	2002094	talk01_jp.dat	92	0xBA71	17	SERVICIOS_ADELL	SERVICIOS_Y_DESBLOQUEOS		MEDIA_TEMATICA	Familia 20020; texto de servicio o desbloqueo	NO_VERIFICADA_EN_JUEGO
+EXTRA	24954	8387	2002095	talk01_jp.dat	93	0xBB65	17	SERVICIOS_ADELL	GUIA_DIMENSIONAL		ALTA_TEMATICA	Etiqueta de hablante 時空の渡し人	NO_VERIFICADA_EN_JUEGO
+EXTRA	24974	8392	2002031	talk01_jp.dat	99	0xBD66	13	SERVICIOS_ADELL	MUNDO_OBJETOS		MEDIA_TEMATICA	Rostro 1140 y contexto; servicio inferido	NO_VERIFICADA_EN_JUEGO
+EXTRA	24980	8395	2002502	talk01_jp.dat	100	0xBDCE	13	LAPIDAS_ADELL	NPC_2002502		ALTA_TEMATICA	お墓がある; texto de lápida	NO_VERIFICADA_EN_JUEGO
+EXTRA	24986	8399	2002032	talk01_jp.dat	101	0xBE1A	13	SERVICIOS_ADELL	MUNDO_OBJETOS		MEDIA_TEMATICA	Rostro 1140 y contexto; servicio inferido	NO_VERIFICADA_EN_JUEGO
+EXTRA	25003	8402	2002033	talk01_jp.dat	102	0xC00F	13	SERVICIOS_ADELL	MUNDO_OBJETOS		MEDIA_TEMATICA	Rostro 1140 y contexto; servicio inferido	NO_VERIFICADA_EN_JUEGO
+EXTRA	25009	8405	2002530	talk01_jp.dat	105	0xC08D	17	BASE_ADELL	NPC_VARIANTES		MEDIA_TEMATICA	Familia 20025; variantes de base	NO_VERIFICADA_EN_JUEGO
+EXTRA	25021	8414	2002490	talk01_jp.dat	106	0xC15B	17	SERVICIOS_ADELL	SERVICIOS_VARIANTES		MEDIA_TEMATICA	Familia 20024; servicios y menús	NO_VERIFICADA_EN_JUEGO
+EXTRA	25033	8423	2002491	talk01_jp.dat	107	0xC233	17	SERVICIOS_ADELL	SERVICIOS_VARIANTES		MEDIA_TEMATICA	Familia 20024; servicios y menús	NO_VERIFICADA_EN_JUEGO
+EXTRA	25044	8431	2002035	talk01_jp.dat	108	0xC2C9	17	TUTORIALES_ADELL	チュートリアル　アイテム界とは？		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	25063	8436	2002016	talk01_jp.dat	109	0xC525	17	TUTORIALES_ADELL	チュートリアル　アイテムステータス		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	25101	8449	2002036	talk01_jp.dat	110	0xCA07	17	TUTORIALES_ADELL	チュートリアル　アイテムレベルを上げる		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	25121	8457	2002037	talk01_jp.dat	111	0xCC74	17	TUTORIALES_ADELL	チュートリアル　『イノセント』を探せ！		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	25144	8465	2002038	talk01_jp.dat	112	0xCF7B	17	TUTORIALES_ADELL	チュートリアル　住人の移住		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	25163	8472	2002018	talk01_jp.dat	113	0xD1B9	17	TUTORIALES_ADELL	チュートリアル　住人の合体		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	25188	8481	2002039	talk01_jp.dat	114	0xD4FD	17	TUTORIALES_ADELL	チュートリアル　ＲＡＲＩＴＹ		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	25206	8488	2002807	talk01_jp.dat	115	0xD731	17	TUTORIALES_ADELL	チュートリアル　不思議な小部屋		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	25220	8494	2002808	talk01_jp.dat	116	0xD8CC	17	TUTORIALES_ADELL	チュートリアル　イノセントタウン		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	25233	8499	2002813	talk01_jp.dat	117	0xDA26	17	TUTORIALES_ADELL	チュートリアル　界賊		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	25243	8503	2002460	talk01_jp.dat	119	0xDB19	17	SERVICIOS_ADELL	SERVICIOS_VARIANTES		MEDIA_TEMATICA	Familia 20024; servicios y menús	NO_VERIFICADA_EN_JUEGO
+EXTRA	25249	8506	2002461	talk01_jp.dat	120	0xDB8B	17	SERVICIOS_ADELL	SERVICIOS_VARIANTES		MEDIA_TEMATICA	Familia 20024; servicios y menús	NO_VERIFICADA_EN_JUEGO
+EXTRA	25254	8509	2002531	talk01_jp.dat	121	0xDBD9	17	BASE_ADELL	NPC_VARIANTES		MEDIA_TEMATICA	Familia 20025; variantes de base	NO_VERIFICADA_EN_JUEGO
+EXTRA	25266	8518	2002532	talk01_jp.dat	122	0xDCB3	17	BASE_ADELL	NPC_VARIANTES		MEDIA_TEMATICA	Familia 20025; variantes de base	NO_VERIFICADA_EN_JUEGO
+EXTRA	25278	8527	2002533	talk01_jp.dat	123	0xDD8B	17	BASE_ADELL	NPC_VARIANTES		MEDIA_TEMATICA	Familia 20025; variantes de base	NO_VERIFICADA_EN_JUEGO
+EXTRA	25289	8535	2002534	talk01_jp.dat	124	0xDE23	17	TUTORIALES_ADELL	チュートリアル　アイテム界とは？		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	25296	8539	2002535	talk01_jp.dat	125	0xDEB1	17	TUTORIALES_ADELL	チュートリアル　アイテムステータス		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	25302	8543	2002536	talk01_jp.dat	126	0xDF2D	17	TUTORIALES_ADELL	チュートリアル　アイテムレベルを上げる		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	25309	8547	2002537	talk01_jp.dat	127	0xDFD3	17	TUTORIALES_ADELL	チュートリアル　『イノセント』を探せ！		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	25316	8551	2002538	talk01_jp.dat	128	0xE06F	17	TUTORIALES_ADELL	チュートリアル　住人の移住		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	25323	8555	2002539	talk01_jp.dat	129	0xE0FB	17	TUTORIALES_ADELL	チュートリアル　住人の合体		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	25330	8559	2002540	talk01_jp.dat	130	0xE187	17	TUTORIALES_ADELL	チュートリアル　ＲＡＲＩＴＹ		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	25336	8563	2002541	talk01_jp.dat	131	0xE1FD	17	TUTORIALES_ADELL	チュートリアル　不思議な小部屋		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	25342	8567	2002542	talk01_jp.dat	132	0xE273	17	TUTORIALES_ADELL	チュートリアル　イノセントタウン		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	25349	8571	2002543	talk01_jp.dat	133	0xE311	17	TUTORIALES_ADELL	チュートリアル　界賊		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	25355	8575	2002043	talk01_jp.dat	139	0xE3B3	13	SERVICIOS_ADELL	COMERCIO		MEDIA_TEMATICA	Rostro 1010 y contexto; servicio inferido	NO_VERIFICADA_EN_JUEGO
+EXTRA	25361	8579	2002503	talk01_jp.dat	140	0xE40B	13	LAPIDAS_ADELL	NPC_2002503		ALTA_TEMATICA	お墓がある; texto de lápida	NO_VERIFICADA_EN_JUEGO
+EXTRA	25367	8583	2002465	talk01_jp.dat	143	0xE715	17	SERVICIOS_ADELL	SERVICIOS_VARIANTES		MEDIA_TEMATICA	Familia 20024; servicios y menús	NO_VERIFICADA_EN_JUEGO
+EXTRA	25374	8587	2002048	talk01_jp.dat	149	0xE7C0	13	SERVICIOS_ADELL	COMERCIO		MEDIA_TEMATICA	Rostro 1020 y contexto; servicio inferido	NO_VERIFICADA_EN_JUEGO
+EXTRA	25380	8591	2002504	talk01_jp.dat	150	0xE818	13	LAPIDAS_ADELL	NPC_2002504		ALTA_TEMATICA	お墓がある; texto de lápida	NO_VERIFICADA_EN_JUEGO
+EXTRA	25386	8595	2002046	talk01_jp.dat	151	0xE864	13	SERVICIOS_ADELL	COMERCIO		MEDIA_TEMATICA	Rostro 1020 y contexto; servicio inferido	NO_VERIFICADA_EN_JUEGO
+EXTRA	25400	8601	2002047	talk01_jp.dat	152	0xE9D6	13	SERVICIOS_ADELL	COMERCIO		MEDIA_TEMATICA	Rostro 1020 y contexto; servicio inferido	NO_VERIFICADA_EN_JUEGO
+EXTRA	25407	8605	2002470	talk01_jp.dat	153	0xEA40	17	SERVICIOS_ADELL	SERVICIOS_VARIANTES		MEDIA_TEMATICA	Familia 20024; servicios y menús	NO_VERIFICADA_EN_JUEGO
+EXTRA	25414	8609	2002053	talk01_jp.dat	159	0xEAE9	13	SERVICIOS_ADELL	SERVICIOS_Y_DESBLOQUEOS		MEDIA_TEMATICA	Familia 20020; texto de servicio o desbloqueo	NO_VERIFICADA_EN_JUEGO
+EXTRA	25420	8613	2002505	talk01_jp.dat	160	0xEB43	13	LAPIDAS_ADELL	NPC_2002505		ALTA_TEMATICA	お墓がある; texto de lápida	NO_VERIFICADA_EN_JUEGO
+EXTRA	25426	8617	2002051	talk01_jp.dat	161	0xEB8B	13	SERVICIOS_ADELL	SERVICIOS_Y_DESBLOQUEOS		MEDIA_TEMATICA	Familia 20020; texto de servicio o desbloqueo	NO_VERIFICADA_EN_JUEGO
+EXTRA	25439	8622	2002052	talk01_jp.dat	162	0xECD5	13	SERVICIOS_ADELL	SERVICIOS_Y_DESBLOQUEOS		MEDIA_TEMATICA	Familia 20020; texto de servicio o desbloqueo	NO_VERIFICADA_EN_JUEGO
+EXTRA	25446	8626	2002475	talk01_jp.dat	163	0xED41	17	SERVICIOS_ADELL	SERVICIOS_VARIANTES		MEDIA_TEMATICA	Familia 20024; servicios y menús	NO_VERIFICADA_EN_JUEGO
+EXTRA	25453	8630	2002520	talk01_jp.dat	168	0xEDD4	17	BASE_ADELL	NPC_VARIANTES		MEDIA_TEMATICA	Familia 20025; variantes de base	NO_VERIFICADA_EN_JUEGO
+EXTRA	25463	8638	2002062	talk01_jp.dat	169	0xEE77	17	TUTORIALES_ADELL	チュートリアル　買い物の基本知識		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	25488	8647	2002063	talk01_jp.dat	170	0xF1A1	17	TUTORIALES_ADELL	チュートリアル　買い物のコツ		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	25512	8657	2002064	talk01_jp.dat	171	0xF487	17	TUTORIALES_ADELL	チュートリアル　お得意様ランクとは？		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	25530	8664	2002065	talk01_jp.dat	172	0xF681	17	TUTORIALES_ADELL	チュートリアル　盗みアイテム		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	25555	8673	2002521	talk01_jp.dat	173	0xF995	17	BASE_ADELL	NPC_VARIANTES		MEDIA_TEMATICA	Familia 20025; variantes de base	NO_VERIFICADA_EN_JUEGO
+EXTRA	25567	8682	2002522	talk01_jp.dat	174	0xFA47	17	TUTORIALES_ADELL	チュートリアル　買い物の基本知識		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	25574	8686	2002523	talk01_jp.dat	175	0xFAC5	17	TUTORIALES_ADELL	チュートリアル　買い物のコツ		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	25581	8690	2002524	talk01_jp.dat	176	0xFB3F	17	TUTORIALES_ADELL	チュートリアル　お得意様ランクとは？		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	25588	8694	2002525	talk01_jp.dat	177	0xFBC3	17	TUTORIALES_ADELL	チュートリアル　盗みアイテム		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	25595	8698	2002640	talk01_jp.dat	178	0xFC47	17	BASE_ADELL	NPC_Y_OBJETOS_INTERACTIVOS		MEDIA_TEMATICA	Familia 20026; objetos, NPC y servicios	NO_VERIFICADA_EN_JUEGO
+EXTRA	25607	8707	2002641	talk01_jp.dat	179	0xFCED	17	TUTORIALES_ADELL	チュートリアル　買い物の基本知識		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	25632	8714	2002642	talk01_jp.dat	180	0x1002C	17	TUTORIALES_ADELL	チュートリアル　買い物のコツ		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	25656	8724	2002643	talk01_jp.dat	181	0x10313	17	TUTORIALES_ADELL	チュートリアル　お得意様ランクとは？		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	25674	8730	2002644	talk01_jp.dat	182	0x10516	17	TUTORIALES_ADELL	チュートリアル　盗みアイテム		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	25699	8739	2002506	talk01_jp.dat	186	0x1083E	13	LAPIDAS_ADELL	NPC_2002506		ALTA_TEMATICA	お墓がある; texto de lápida	NO_VERIFICADA_EN_JUEGO
+EXTRA	25705	8743	2002056	talk01_jp.dat	187	0x1088C	13	TUTORIALES_ADELL	チュートリアル　魔界病院		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	25721	8750	2002057	talk01_jp.dat	188	0x109F8	13	SERVICIOS_ADELL	HOSPITAL		MEDIA_TEMATICA	Rostro 1150 y contexto; servicio inferido	NO_VERIFICADA_EN_JUEGO
+EXTRA	25726	8753	2002480	talk01_jp.dat	189	0x10A42	17	SERVICIOS_ADELL	SERVICIOS_VARIANTES		MEDIA_TEMATICA	Familia 20024; servicios y menús	NO_VERIFICADA_EN_JUEGO
+EXTRA	25732	8756	2002507	talk01_jp.dat	196	0x10AEB	13	LAPIDAS_ADELL	NPC_2002507		ALTA_TEMATICA	お墓がある; texto de lápida	NO_VERIFICADA_EN_JUEGO
+EXTRA	25738	8760	2002071	talk01_jp.dat	197	0x10B35	13	SERVICIOS_ADELL	CORREO		MEDIA_TEMATICA	Rostro 1030 y contexto; servicio inferido	NO_VERIFICADA_EN_JUEGO
+EXTRA	25745	8763	2002651	talk01_jp.dat	200	0x10BD3	17	BASE_ADELL	NPC_Y_OBJETOS_INTERACTIVOS		MEDIA_TEMATICA	Familia 20026; objetos, NPC y servicios	NO_VERIFICADA_EN_JUEGO
+EXTRA	25753	8766	2002072	talk01_jp.dat	201	0x10C8A	17	SERVICIOS_ADELL	CORREO		MEDIA_TEMATICA	Rostro 1030 y contexto; servicio inferido	NO_VERIFICADA_EN_JUEGO
+EXTRA	25788	8776	2002089	talk01_jp.dat	203	0x10F17	17	SERVICIOS_ADELL	CORREO		MEDIA_TEMATICA	Rostro 1030 y contexto; servicio inferido	NO_VERIFICADA_EN_JUEGO
+EXTRA	25793	8779	2002073	talk01_jp.dat	204	0x10F5F	17	SERVICIOS_ADELL	CORREO		MEDIA_TEMATICA	Rostro 1030 y contexto; servicio inferido	NO_VERIFICADA_EN_JUEGO
+EXTRA	25804	8786	2002074	talk01_jp.dat	205	0x10FE9	17	SERVICIOS_ADELL	CORREO		MEDIA_TEMATICA	Rostro 1030 y contexto; servicio inferido	NO_VERIFICADA_EN_JUEGO
+EXTRA	25816	8795	2002085	talk01_jp.dat	206	0x11087	17	TUTORIALES_ADELL	チュートリアル　罪状とは？		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	25827	8799	2002086	talk01_jp.dat	207	0x1118D	13	TUTORIALES_ADELL	チュートリアル　裁判の受け方		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	25853	8806	2002087	talk01_jp.dat	208	0x11401	17	TUTORIALES_ADELL	チュートリアル　前科のメリット		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	25865	8813	2002088	talk01_jp.dat	209	0x11534	17	TUTORIALES_ADELL	チュートリアル　前科の初期化		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	25879	8820	2002485	talk01_jp.dat	210	0x116BF	17	SERVICIOS_ADELL	SERVICIOS_VARIANTES		MEDIA_TEMATICA	Familia 20024; servicios y menús	NO_VERIFICADA_EN_JUEGO
+EXTRA	25890	8827	2002550	talk01_jp.dat	211	0x11757	17	BASE_ADELL	NPC_VARIANTES		MEDIA_TEMATICA	Familia 20025; variantes de base	NO_VERIFICADA_EN_JUEGO
+EXTRA	25902	8836	2002551	talk01_jp.dat	212	0x11801	17	TUTORIALES_ADELL	チュートリアル　罪状とは？		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	25909	8840	2002552	talk01_jp.dat	213	0x1187D	17	TUTORIALES_ADELL	チュートリアル　裁判の受け方		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	25916	8844	2002553	talk01_jp.dat	214	0x11909	17	TUTORIALES_ADELL	チュートリアル　前科のメリット		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	25923	8848	2002554	talk01_jp.dat	215	0x1197D	17	TUTORIALES_ADELL	チュートリアル　前科の初期化		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	25930	8852	2002076	talk01_jp.dat	221	0x11A28	17	SERVICIOS_ADELL	SERVICIOS_Y_DESBLOQUEOS		MEDIA_TEMATICA	Familia 20020; texto de servicio o desbloqueo	NO_VERIFICADA_EN_JUEGO
+EXTRA	25937	8857	2002077	talk01_jp.dat	222	0x11A9B	17	SERVICIOS_ADELL	SERVICIOS_Y_DESBLOQUEOS		MEDIA_TEMATICA	Familia 20020; texto de servicio o desbloqueo	NO_VERIFICADA_EN_JUEGO
+EXTRA	25944	8862	2002078	talk01_jp.dat	223	0x11B0B	17	SERVICIOS_ADELL	SERVICIOS_Y_DESBLOQUEOS		MEDIA_TEMATICA	Familia 20020; texto de servicio o desbloqueo	NO_VERIFICADA_EN_JUEGO
+EXTRA	25949	8865	2002079	talk01_jp.dat	224	0x11B5D	17	SERVICIOS_ADELL	SERVICIOS_Y_DESBLOQUEOS		MEDIA_TEMATICA	Familia 20020; texto de servicio o desbloqueo	NO_VERIFICADA_EN_JUEGO
+EXTRA	25957	8869	2002665	talk01_jp.dat	225	0x11BF3	17	BASE_ADELL	NPC_Y_OBJETOS_INTERACTIVOS		MEDIA_TEMATICA	Familia 20026; objetos, NPC y servicios	NO_VERIFICADA_EN_JUEGO
+EXTRA	25962	8872	2002601	talk01_jp.dat	228	0x11C47	13	BASE_ADELL	NPC_Y_OBJETOS_INTERACTIVOS		MEDIA_TEMATICA	Familia 20026; objetos, NPC y servicios	NO_VERIFICADA_EN_JUEGO
+EXTRA	25968	8875	2002602	talk01_jp.dat	229	0x11CA5	13	BASE_ADELL	NPC_Y_OBJETOS_INTERACTIVOS		MEDIA_TEMATICA	Familia 20026; objetos, NPC y servicios	NO_VERIFICADA_EN_JUEGO
+EXTRA	25973	8878	2002661	talk01_jp.dat	234	0x11D03	13	BASE_ADELL	NPC_Y_OBJETOS_INTERACTIVOS		MEDIA_TEMATICA	Familia 20026; objetos, NPC y servicios	NO_VERIFICADA_EN_JUEGO
+EXTRA	26000	8887	2002664	talk01_jp.dat	235	0x11E9D	13	BASE_ADELL	NPC_Y_OBJETOS_INTERACTIVOS		MEDIA_TEMATICA	Familia 20026; objetos, NPC y servicios	NO_VERIFICADA_EN_JUEGO
+EXTRA	26012	8891	2002662	talk01_jp.dat	236	0x11F84	13	BASE_ADELL	NPC_Y_OBJETOS_INTERACTIVOS		MEDIA_TEMATICA	Familia 20026; objetos, NPC y servicios	NO_VERIFICADA_EN_JUEGO
+EXTRA	26019	8895	2002663	talk01_jp.dat	237	0x11FF8	13	BASE_ADELL	NPC_Y_OBJETOS_INTERACTIVOS		MEDIA_TEMATICA	Familia 20026; objetos, NPC y servicios	NO_VERIFICADA_EN_JUEGO
+EXTRA	26024	8898	2002671	talk01_jp.dat	246	0x12072	17	BASE_ADELL	NPC_Y_OBJETOS_INTERACTIVOS		MEDIA_TEMATICA	Familia 20026; objetos, NPC y servicios	NO_VERIFICADA_EN_JUEGO
+EXTRA	26039	8901	2002672	talk01_jp.dat	247	0x121FB	17	BASE_ADELL	NPC_Y_OBJETOS_INTERACTIVOS		MEDIA_TEMATICA	Familia 20026; objetos, NPC y servicios	NO_VERIFICADA_EN_JUEGO
+EXTRA	26046	8904	2002673	talk01_jp.dat	248	0x12267	17	BASE_ADELL	NPC_Y_OBJETOS_INTERACTIVOS		MEDIA_TEMATICA	Familia 20026; objetos, NPC y servicios	NO_VERIFICADA_EN_JUEGO
+EXTRA	26055	8907	2002674	talk01_jp.dat	249	0x1231F	17	BASE_ADELL	NPC_Y_OBJETOS_INTERACTIVOS		MEDIA_TEMATICA	Familia 20026; objetos, NPC y servicios	NO_VERIFICADA_EN_JUEGO
+EXTRA	26062	8910	2002680	talk01_jp.dat	250	0x123AC	17	BASE_ADELL	NPC_Y_OBJETOS_INTERACTIVOS		MEDIA_TEMATICA	Familia 20026; objetos, NPC y servicios	NO_VERIFICADA_EN_JUEGO
+EXTRA	26074	8913	2002681	talk01_jp.dat	251	0x124B9	17	BASE_ADELL	NPC_Y_OBJETOS_INTERACTIVOS		MEDIA_TEMATICA	Familia 20026; objetos, NPC y servicios	NO_VERIFICADA_EN_JUEGO
+EXTRA	26080	8916	2002682	talk01_jp.dat	252	0x12505	17	BASE_ADELL	NPC_Y_OBJETOS_INTERACTIVOS		MEDIA_TEMATICA	Familia 20026; objetos, NPC y servicios	NO_VERIFICADA_EN_JUEGO
+EXTRA	26087	8919	2002683	talk01_jp.dat	253	0x12576	17	BASE_ADELL	NPC_Y_OBJETOS_INTERACTIVOS		MEDIA_TEMATICA	Familia 20026; objetos, NPC y servicios	NO_VERIFICADA_EN_JUEGO
+EXTRA	26092	8922	2002684	talk01_jp.dat	254	0x125AA	17	BASE_ADELL	NPC_Y_OBJETOS_INTERACTIVOS		MEDIA_TEMATICA	Familia 20026; objetos, NPC y servicios	NO_VERIFICADA_EN_JUEGO
+EXTRA	26097	8925	2002685	talk01_jp.dat	255	0x125DE	17	BASE_ADELL	NPC_Y_OBJETOS_INTERACTIVOS		MEDIA_TEMATICA	Familia 20026; objetos, NPC y servicios	NO_VERIFICADA_EN_JUEGO
+EXTRA	26102	8928	2002690	talk01_jp.dat	256	0x12612	17	BASE_ADELL	NPC_Y_OBJETOS_INTERACTIVOS		MEDIA_TEMATICA	Familia 20026; objetos, NPC y servicios	NO_VERIFICADA_EN_JUEGO
+EXTRA	26110	8934	2002691	talk01_jp.dat	257	0x1265F	17	BASE_ADELL	NPC_Y_OBJETOS_INTERACTIVOS		MEDIA_TEMATICA	Familia 20026; objetos, NPC y servicios	NO_VERIFICADA_EN_JUEGO
+EXTRA	26118	8940	2002692	talk01_jp.dat	258	0x126AC	17	BASE_ADELL	NPC_Y_OBJETOS_INTERACTIVOS		MEDIA_TEMATICA	Familia 20026; objetos, NPC y servicios	NO_VERIFICADA_EN_JUEGO
+EXTRA	26126	8946	2002693	talk01_jp.dat	259	0x126F9	17	BASE_ADELL	NPC_Y_OBJETOS_INTERACTIVOS		MEDIA_TEMATICA	Familia 20026; objetos, NPC y servicios	NO_VERIFICADA_EN_JUEGO
+EXTRA	26134	8952	2002694	talk01_jp.dat	260	0x12746	17	BASE_ADELL	NPC_Y_OBJETOS_INTERACTIVOS		MEDIA_TEMATICA	Familia 20026; objetos, NPC y servicios	NO_VERIFICADA_EN_JUEGO
+EXTRA	26142	8958	2002698	talk01_jp.dat	261	0x12793	13	LAPIDAS_ADELL	NPC_2002698		ALTA_TEMATICA	お墓がある; texto de lápida	NO_VERIFICADA_EN_JUEGO
+EXTRA	26148	8962	2002698	talk01_jp.dat	262	0x127DD	13	BASE_ADELL	NPC_Y_OBJETOS_INTERACTIVOS		MEDIA_TEMATICA	Familia 20026; objetos, NPC y servicios	NO_VERIFICADA_EN_JUEGO
+EXTRA	26155	8965	2002686	talk01_jp.dat	263	0x12841	13	TUTORIALES_ADELL	チュートリアル　音楽屋		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	26174	8972	2002688	talk01_jp.dat	265	0x12A28	17	BASE_ADELL	NPC_Y_OBJETOS_INTERACTIVOS		MEDIA_TEMATICA	Familia 20026; objetos, NPC y servicios	NO_VERIFICADA_EN_JUEGO
+EXTRA	26181	8975	2002689	talk01_jp.dat	266	0x12A92	17	TUTORIALES_ADELL	チュートリアル　音楽屋		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	26196	8981	2002699	talk01_jp.dat	267	0x12C38	13	LAPIDAS_ADELL	NPC_2002699		ALTA_TEMATICA	お墓がある; texto de lápida	NO_VERIFICADA_EN_JUEGO
+EXTRA	26202	8985	2002752	talk01_jp.dat	272	0x12CA8	13	SERVICIOS_ADELL	REGISTROS		MEDIA_TEMATICA	Rostro 1120 y contexto; servicio inferido	NO_VERIFICADA_EN_JUEGO
+EXTRA	26241	9000	2002750	talk01_jp.dat	273	0x130B1	13	SERVICIOS_ADELL	REGISTROS		MEDIA_TEMATICA	Rostro 1120 y contexto; servicio inferido	NO_VERIFICADA_EN_JUEGO
+EXTRA	26254	9009	2002751	talk01_jp.dat	274	0x1316D	13	TUTORIALES_ADELL	チュートリアル　記録屋		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	26286	9019	2002556	talk01_jp.dat	275	0x13531	17	BASE_ADELL	NPC_VARIANTES		MEDIA_TEMATICA	Familia 20025; variantes de base	NO_VERIFICADA_EN_JUEGO
+EXTRA	26298	9028	2002557	talk01_jp.dat	276	0x135C5	17	TUTORIALES_ADELL	チュートリアル　記録屋		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	26305	9032	2002800	talk01_jp.dat	277	0x1363D	17	LAPIDAS_ADELL	NPC_2002800		ALTA_TEMATICA	お墓がある; texto de lápida	NO_VERIFICADA_EN_JUEGO
+EXTRA	26311	9036	2002800	talk01_jp.dat	278	0x13685	17	SERVICIOS_ADELL	CAMBIO_COLOR		MEDIA_TEMATICA	Rostro 2170 y contexto; servicio inferido	NO_VERIFICADA_EN_JUEGO
+EXTRA	26322	9043	2002815	talk01_jp.dat	279	0x13714	17	TUTORIALES_ADELL	チュートリアル　色替屋		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	26335	9049	2002558	talk01_jp.dat	280	0x1384B	17	BASE_ADELL	NPC_VARIANTES		MEDIA_TEMATICA	Familia 20025; variantes de base	NO_VERIFICADA_EN_JUEGO
+EXTRA	26346	9056	2002559	talk01_jp.dat	281	0x138EE	17	TUTORIALES_ADELL	チュートリアル　色替屋		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	26353	9060	2002106	talk01_jp.dat	307	0x140B6	13	BASE_ADELL	NPC_VARIANTE_2002106	CM610	MEDIA_TEMATICA	Serie de NPC 20021–20023; fase por sufijo inferida	NO_VERIFICADA_EN_JUEGO
+EXTRA	26363	9064	2002106	talk01_jp.dat	308	0x14166	13	BASE_ADELL	NPC_VARIANTE_2002106	CM610	MEDIA_TEMATICA	Serie de NPC 20021–20023; fase por sufijo inferida	NO_VERIFICADA_EN_JUEGO
+EXTRA	26369	9067	2002113	talk01_jp.dat	319	0x1495D	13	BASE_ADELL	NPC_VARIANTE_2002113	CM1300	MEDIA_TEMATICA	Serie de NPC 20021–20023; fase por sufijo inferida	NO_VERIFICADA_EN_JUEGO
+EXTRA	26385	9073	2002113	talk01_jp.dat	320	0x14A43	13	BASE_ADELL	NPC_VARIANTE_2002113	CM1300	MEDIA_TEMATICA	Serie de NPC 20021–20023; fase por sufijo inferida	NO_VERIFICADA_EN_JUEGO
+EXTRA	26391	9076	2002113	talk01_jp.dat	321	0x14AA9	13	BASE_ADELL	NPC_VARIANTE_2002113	CM1300	MEDIA_TEMATICA	Serie de NPC 20021–20023; fase por sufijo inferida	NO_VERIFICADA_EN_JUEGO
+EXTRA	26407	9082	2002113	talk01_jp.dat	322	0x14B95	13	BASE_ADELL	NPC_VARIANTE_2002113	CM1300	MEDIA_TEMATICA	Serie de NPC 20021–20023; fase por sufijo inferida	NO_VERIFICADA_EN_JUEGO
+EXTRA	26412	9085	2002126	talk01_jp.dat	348	0x152C1	13	BASE_ADELL	NPC_VARIANTE_2002126	CM610	MEDIA_TEMATICA	Serie de NPC 20021–20023; fase por sufijo inferida	NO_VERIFICADA_EN_JUEGO
+EXTRA	26425	9090	2002126	talk01_jp.dat	349	0x15372	13	BASE_ADELL	NPC_VARIANTE_2002126	CM610	MEDIA_TEMATICA	Serie de NPC 20021–20023; fase por sufijo inferida	NO_VERIFICADA_EN_JUEGO
+EXTRA	26431	9093	2002133	talk01_jp.dat	360	0x15A11	13	BASE_ADELL	NPC_VARIANTE_2002133	CM1300	MEDIA_TEMATICA	Serie de NPC 20021–20023; fase por sufijo inferida	NO_VERIFICADA_EN_JUEGO
+EXTRA	26452	9099	2002133	talk01_jp.dat	361	0x15B96	13	BASE_ADELL	NPC_VARIANTE_2002133	CM1300	MEDIA_TEMATICA	Serie de NPC 20021–20023; fase por sufijo inferida	NO_VERIFICADA_EN_JUEGO
+EXTRA	26461	9102	2002133	talk01_jp.dat	362	0x15C47	13	BASE_ADELL	NPC_VARIANTE_2002133	CM1300	MEDIA_TEMATICA	Serie de NPC 20021–20023; fase por sufijo inferida	NO_VERIFICADA_EN_JUEGO
+EXTRA	26473	9106	2002133	talk01_jp.dat	363	0x15D4D	13	BASE_ADELL	NPC_VARIANTE_2002133	CM1300	MEDIA_TEMATICA	Serie de NPC 20021–20023; fase por sufijo inferida	NO_VERIFICADA_EN_JUEGO
+EXTRA	26479	9109	2002508	talk01_jp.dat	404	0x1681A	13	LAPIDAS_ADELL	NPC_2002508		ALTA_TEMATICA	お墓がある; texto de lápida	NO_VERIFICADA_EN_JUEGO
+EXTRA	26485	9113	2002166	talk01_jp.dat	412	0x16DFA	13	BASE_ADELL	NPC_VARIANTE_2002166	CM610	MEDIA_TEMATICA	Serie de NPC 20021–20023; fase por sufijo inferida	NO_VERIFICADA_EN_JUEGO
+EXTRA	26492	9116	2002173	talk01_jp.dat	419	0x1740D	13	BASE_ADELL	NPC_VARIANTE_2002173	CM1300	MEDIA_TEMATICA	Serie de NPC 20021–20023; fase por sufijo inferida	NO_VERIFICADA_EN_JUEGO
+EXTRA	26502	9120	2002173	talk01_jp.dat	420	0x174A9	13	BASE_ADELL	NPC_VARIANTE_2002173	CM1300	MEDIA_TEMATICA	Serie de NPC 20021–20023; fase por sufijo inferida	NO_VERIFICADA_EN_JUEGO
+EXTRA	26508	9123	2002509	talk01_jp.dat	436	0x17580	13	LAPIDAS_ADELL	NPC_2002509		ALTA_TEMATICA	お墓がある; texto de lápida	NO_VERIFICADA_EN_JUEGO
+EXTRA	26514	9127	2002186	talk01_jp.dat	445	0x17ADA	13	BASE_ADELL	NPC_VARIANTE_2002186	CM610	MEDIA_TEMATICA	Serie de NPC 20021–20023; fase por sufijo inferida	NO_VERIFICADA_EN_JUEGO
+EXTRA	26524	9131	2002186	talk01_jp.dat	446	0x17B7E	13	BASE_ADELL	NPC_VARIANTE_2002186	CM610	MEDIA_TEMATICA	Serie de NPC 20021–20023; fase por sufijo inferida	NO_VERIFICADA_EN_JUEGO
+EXTRA	26530	9134	2002187	talk01_jp.dat	447	0x17BD4	13	BASE_ADELL	NPC_VARIANTE_2002187	CM710	MEDIA_TEMATICA	Serie de NPC 20021–20023; fase por sufijo inferida	NO_VERIFICADA_EN_JUEGO
+EXTRA	26539	9138	2002187	talk01_jp.dat	448	0x17C5C	13	BASE_ADELL	NPC_VARIANTE_2002187	CM710	MEDIA_TEMATICA	Serie de NPC 20021–20023; fase por sufijo inferida	NO_VERIFICADA_EN_JUEGO
+EXTRA	26545	9141	2002193	talk01_jp.dat	457	0x182C1	13	BASE_ADELL	NPC_VARIANTE_2002193	CM1300	MEDIA_TEMATICA	Serie de NPC 20021–20023; fase por sufijo inferida	NO_VERIFICADA_EN_JUEGO
+EXTRA	26556	9146	2002193	talk01_jp.dat	458	0x18342	13	BASE_ADELL	NPC_VARIANTE_2002193	CM1300	MEDIA_TEMATICA	Serie de NPC 20021–20023; fase por sufijo inferida	NO_VERIFICADA_EN_JUEGO
+EXTRA	26561	9149	2002510	talk01_jp.dat	474	0x183FF	13	LAPIDAS_ADELL	NPC_2002510		ALTA_TEMATICA	お墓がある; texto de lápida	NO_VERIFICADA_EN_JUEGO
+EXTRA	26567	9153	2002206	talk01_jp.dat	485	0x18CBA	13	BASE_ADELL	NPC_VARIANTE_2002206	CM610	MEDIA_TEMATICA	Serie de NPC 20021–20023; fase por sufijo inferida	NO_VERIFICADA_EN_JUEGO
+EXTRA	26575	9156	2002207	talk01_jp.dat	486	0x18D57	13	BASE_ADELL	NPC_VARIANTE_2002207	CM710	MEDIA_TEMATICA	Serie de NPC 20021–20023; fase por sufijo inferida	NO_VERIFICADA_EN_JUEGO
+EXTRA	26587	9160	2002207	talk01_jp.dat	487	0x18E4E	13	BASE_ADELL	NPC_VARIANTE_2002207	CM710	MEDIA_TEMATICA	Serie de NPC 20021–20023; fase por sufijo inferida	NO_VERIFICADA_EN_JUEGO
+EXTRA	26595	9163	2002213	talk01_jp.dat	496	0x19603	13	BASE_ADELL	NPC_VARIANTE_2002213	CM1300	MEDIA_TEMATICA	Serie de NPC 20021–20023; fase por sufijo inferida	NO_VERIFICADA_EN_JUEGO
+EXTRA	26606	9168	2002511	talk01_jp.dat	512	0x19710	13	LAPIDAS_ADELL	NPC_2002511		ALTA_TEMATICA	お墓がある; texto de lápida	NO_VERIFICADA_EN_JUEGO
+EXTRA	26612	9172	2002226	talk01_jp.dat	522	0x19D28	13	BASE_ADELL	NPC_VARIANTE_2002226	CM610	MEDIA_TEMATICA	Serie de NPC 20021–20023; fase por sufijo inferida	NO_VERIFICADA_EN_JUEGO
+EXTRA	26619	9175	2002226	talk01_jp.dat	523	0x19D9E	13	BASE_ADELL	NPC_VARIANTE_2002226	CM610	MEDIA_TEMATICA	Serie de NPC 20021–20023; fase por sufijo inferida	NO_VERIFICADA_EN_JUEGO
+EXTRA	26625	9178	2002233	talk01_jp.dat	531	0x1A254	13	BASE_ADELL	NPC_VARIANTE_2002233	CM1300	MEDIA_TEMATICA	Serie de NPC 20021–20023; fase por sufijo inferida	NO_VERIFICADA_EN_JUEGO
+EXTRA	26636	9182	2002233	talk01_jp.dat	532	0x1A32F	13	BASE_ADELL	NPC_VARIANTE_2002233	CM1300	MEDIA_TEMATICA	Serie de NPC 20021–20023; fase por sufijo inferida	NO_VERIFICADA_EN_JUEGO
+EXTRA	26644	9185	2002512	talk01_jp.dat	548	0x1A45F	13	LAPIDAS_ADELL	NPC_2002512		ALTA_TEMATICA	お墓がある; texto de lápida	NO_VERIFICADA_EN_JUEGO
+EXTRA	26650	9189	2002246	talk01_jp.dat	560	0x1AC88	13	BASE_ADELL	NPC_VARIANTE_2002246	CM610	MEDIA_TEMATICA	Serie de NPC 20021–20023; fase por sufijo inferida	NO_VERIFICADA_EN_JUEGO
+EXTRA	26657	9192	2002247	talk01_jp.dat	561	0x1AD18	13	BASE_ADELL	NPC_VARIANTE_2002247	CM710	MEDIA_TEMATICA	Serie de NPC 20021–20023; fase por sufijo inferida	NO_VERIFICADA_EN_JUEGO
+EXTRA	26666	9196	2002247	talk01_jp.dat	562	0x1ADAA	13	BASE_ADELL	NPC_VARIANTE_2002247	CM710	MEDIA_TEMATICA	Serie de NPC 20021–20023; fase por sufijo inferida	NO_VERIFICADA_EN_JUEGO
+EXTRA	26672	9199	2002253	talk01_jp.dat	570	0x1B170	13	BASE_ADELL	NPC_VARIANTE_2002253	CM1300	MEDIA_TEMATICA	Serie de NPC 20021–20023; fase por sufijo inferida	NO_VERIFICADA_EN_JUEGO
+EXTRA	26685	9204	2002253	talk01_jp.dat	571	0x1B241	13	BASE_ADELL	NPC_VARIANTE_2002253	CM1300	MEDIA_TEMATICA	Serie de NPC 20021–20023; fase por sufijo inferida	NO_VERIFICADA_EN_JUEGO
+EXTRA	26691	9207	2002513	talk01_jp.dat	587	0x1B322	13	LAPIDAS_ADELL	NPC_2002513		ALTA_TEMATICA	お墓がある; texto de lápida	NO_VERIFICADA_EN_JUEGO
+EXTRA	26697	9211	2002266	talk01_jp.dat	595	0x1B8EC	13	BASE_ADELL	NPC_VARIANTE_2002266	CM610	MEDIA_TEMATICA	Serie de NPC 20021–20023; fase por sufijo inferida	NO_VERIFICADA_EN_JUEGO
+EXTRA	26703	9214	2002266	talk01_jp.dat	596	0x1B950	13	BASE_ADELL	NPC_VARIANTE_2002266	CM610	MEDIA_TEMATICA	Serie de NPC 20021–20023; fase por sufijo inferida	NO_VERIFICADA_EN_JUEGO
+EXTRA	26710	9217	2002273	talk01_jp.dat	604	0x1BDC7	13	BASE_ADELL	NPC_VARIANTE_2002273	CM1300	MEDIA_TEMATICA	Serie de NPC 20021–20023; fase por sufijo inferida	NO_VERIFICADA_EN_JUEGO
+EXTRA	26718	9221	2002273	talk01_jp.dat	605	0x1BE3B	13	BASE_ADELL	NPC_VARIANTE_2002273	CM1300	MEDIA_TEMATICA	Serie de NPC 20021–20023; fase por sufijo inferida	NO_VERIFICADA_EN_JUEGO
+EXTRA	26723	9224	2002514	talk01_jp.dat	621	0x1BF0A	13	LAPIDAS_ADELL	NPC_2002514		ALTA_TEMATICA	お墓がある; texto de lápida	NO_VERIFICADA_EN_JUEGO
+EXTRA	26729	9228	2002286	talk01_jp.dat	631	0x1C48C	13	BASE_ADELL	NPC_VARIANTE_2002286	CM610	MEDIA_TEMATICA	Serie de NPC 20021–20023; fase por sufijo inferida	NO_VERIFICADA_EN_JUEGO
+EXTRA	26742	9232	2002286	talk01_jp.dat	632	0x1C59B	13	BASE_ADELL	NPC_VARIANTE_2002286	CM610	MEDIA_TEMATICA	Serie de NPC 20021–20023; fase por sufijo inferida	NO_VERIFICADA_EN_JUEGO
+EXTRA	26751	9235	2002293	talk01_jp.dat	641	0x1CB89	13	BASE_ADELL	NPC_VARIANTE_2002293	CM1300	MEDIA_TEMATICA	Serie de NPC 20021–20023; fase por sufijo inferida	NO_VERIFICADA_EN_JUEGO
+EXTRA	26765	9240	2002293	talk01_jp.dat	642	0x1CC5A	13	BASE_ADELL	NPC_VARIANTE_2002293	CM1300	MEDIA_TEMATICA	Serie de NPC 20021–20023; fase por sufijo inferida	NO_VERIFICADA_EN_JUEGO
+EXTRA	26772	9243	2002515	talk01_jp.dat	658	0x1CD59	13	LAPIDAS_ADELL	NPC_2002515		ALTA_TEMATICA	お墓がある; texto de lápida	NO_VERIFICADA_EN_JUEGO
+EXTRA	26778	9247	2002306	talk01_jp.dat	668	0x1D43C	13	BASE_ADELL	NPC_VARIANTE_2002306	CM610	MEDIA_TEMATICA	Serie de NPC 20021–20023; fase por sufijo inferida	NO_VERIFICADA_EN_JUEGO
+EXTRA	26788	9251	2002306	talk01_jp.dat	669	0x1D4E5	13	BASE_ADELL	NPC_VARIANTE_2002306	CM610	MEDIA_TEMATICA	Serie de NPC 20021–20023; fase por sufijo inferida	NO_VERIFICADA_EN_JUEGO
+EXTRA	26795	9254	2002313	talk01_jp.dat	678	0x1DAAF	13	BASE_ADELL	NPC_VARIANTE_2002313	CM1300	MEDIA_TEMATICA	Serie de NPC 20021–20023; fase por sufijo inferida	NO_VERIFICADA_EN_JUEGO
+EXTRA	26808	9259	2002313	talk01_jp.dat	679	0x1DB56	13	BASE_ADELL	NPC_VARIANTE_2002313	CM1300	MEDIA_TEMATICA	Serie de NPC 20021–20023; fase por sufijo inferida	NO_VERIFICADA_EN_JUEGO
+EXTRA	26814	9262	2002516	talk01_jp.dat	695	0x1DC2B	13	LAPIDAS_ADELL	NPC_2002516		ALTA_TEMATICA	お墓がある; texto de lápida	NO_VERIFICADA_EN_JUEGO
+EXTRA	26820	9266	2002326	talk01_jp.dat	706	0x1E411	13	BASE_ADELL	NPC_VARIANTE_2002326	CM610	MEDIA_TEMATICA	Serie de NPC 20021–20023; fase por sufijo inferida	NO_VERIFICADA_EN_JUEGO
+EXTRA	26831	9270	2002326	talk01_jp.dat	707	0x1E4E3	13	BASE_ADELL	NPC_VARIANTE_2002326	CM610	MEDIA_TEMATICA	Serie de NPC 20021–20023; fase por sufijo inferida	NO_VERIFICADA_EN_JUEGO
+EXTRA	26838	9273	2002333	talk01_jp.dat	715	0x1EA55	13	BASE_ADELL	NPC_VARIANTE_2002333	CM1300	MEDIA_TEMATICA	Serie de NPC 20021–20023; fase por sufijo inferida	NO_VERIFICADA_EN_JUEGO
+EXTRA	26853	9278	2002333	talk01_jp.dat	716	0x1EB5D	13	BASE_ADELL	NPC_VARIANTE_2002333	CM1300	MEDIA_TEMATICA	Serie de NPC 20021–20023; fase por sufijo inferida	NO_VERIFICADA_EN_JUEGO
+EXTRA	26861	9281	2002620	talk01_jp.dat	719	0x1EBFA	13	BASE_ADELL	NPC_Y_OBJETOS_INTERACTIVOS		MEDIA_TEMATICA	Familia 20026; objetos, NPC y servicios	NO_VERIFICADA_EN_JUEGO
+EXTRA	26872	9285	2002620	talk01_jp.dat	720	0x1ECCB	13	BASE_ADELL	NPC_Y_OBJETOS_INTERACTIVOS		MEDIA_TEMATICA	Familia 20026; objetos, NPC y servicios	NO_VERIFICADA_EN_JUEGO
+EXTRA	26880	9288	2002621	talk01_jp.dat	721	0x1ED70	13	LAPIDAS_ADELL	NPC_2002621		ALTA_TEMATICA	お墓がある; texto de lápida	NO_VERIFICADA_EN_JUEGO
+EXTRA	26886	9292	2002622	talk01_jp.dat	724	0x1EDD0	13	BASE_ADELL	NPC_Y_OBJETOS_INTERACTIVOS		MEDIA_TEMATICA	Familia 20026; objetos, NPC y servicios	NO_VERIFICADA_EN_JUEGO
+EXTRA	26896	9296	2002622	talk01_jp.dat	725	0x1EE6C	13	BASE_ADELL	NPC_Y_OBJETOS_INTERACTIVOS		MEDIA_TEMATICA	Familia 20026; objetos, NPC y servicios	NO_VERIFICADA_EN_JUEGO
+EXTRA	26903	9299	2002623	talk01_jp.dat	726	0x1EEDC	13	LAPIDAS_ADELL	NPC_2002623		ALTA_TEMATICA	お墓がある; texto de lápida	NO_VERIFICADA_EN_JUEGO
+EXTRA	26909	9303	2002624	talk01_jp.dat	729	0x1EF3C	13	BASE_ADELL	NPC_Y_OBJETOS_INTERACTIVOS		MEDIA_TEMATICA	Familia 20026; objetos, NPC y servicios	NO_VERIFICADA_EN_JUEGO
+EXTRA	26918	9307	2002624	talk01_jp.dat	730	0x1EFB0	13	BASE_ADELL	NPC_Y_OBJETOS_INTERACTIVOS		MEDIA_TEMATICA	Familia 20026; objetos, NPC y servicios	NO_VERIFICADA_EN_JUEGO
+EXTRA	26924	9310	2002625	talk01_jp.dat	731	0x1EFFC	13	LAPIDAS_ADELL	NPC_2002625		ALTA_TEMATICA	お墓がある; texto de lápida	NO_VERIFICADA_EN_JUEGO
+EXTRA	26930	9314	2002626	talk01_jp.dat	734	0x1F060	13	BASE_ADELL	NPC_Y_OBJETOS_INTERACTIVOS		MEDIA_TEMATICA	Familia 20026; objetos, NPC y servicios	NO_VERIFICADA_EN_JUEGO
+EXTRA	26945	9319	2002626	talk01_jp.dat	735	0x1F161	13	BASE_ADELL	NPC_Y_OBJETOS_INTERACTIVOS		MEDIA_TEMATICA	Familia 20026; objetos, NPC y servicios	NO_VERIFICADA_EN_JUEGO
+EXTRA	26952	9322	2002627	talk01_jp.dat	736	0x1F1DF	13	LAPIDAS_ADELL	NPC_2002627		ALTA_TEMATICA	お墓がある; texto de lápida	NO_VERIFICADA_EN_JUEGO
+EXTRA	26958	9326	2002628	talk01_jp.dat	739	0x1F23B	13	BASE_ADELL	NPC_Y_OBJETOS_INTERACTIVOS		MEDIA_TEMATICA	Familia 20026; objetos, NPC y servicios	NO_VERIFICADA_EN_JUEGO
+EXTRA	26968	9330	2002628	talk01_jp.dat	740	0x1F2DD	13	BASE_ADELL	NPC_Y_OBJETOS_INTERACTIVOS		MEDIA_TEMATICA	Familia 20026; objetos, NPC y servicios	NO_VERIFICADA_EN_JUEGO
+EXTRA	26973	9333	2002629	talk01_jp.dat	741	0x1F319	13	LAPIDAS_ADELL	NPC_2002629		ALTA_TEMATICA	お墓がある; texto de lápida	NO_VERIFICADA_EN_JUEGO
+EXTRA	26979	9337	2002401	talk01_jp.dat	821	0x20BA0	13	BASE_ADELL	NPC_CLASES_SHURA_INVITADOS		MEDIA_TEMATICA	Familia 20024; interlocutores de clase y Shura	NO_VERIFICADA_EN_JUEGO
+EXTRA	26986	9340	2002402	talk01_jp.dat	822	0x20C23	13	BASE_ADELL	NPC_CLASES_SHURA_INVITADOS		MEDIA_TEMATICA	Familia 20024; interlocutores de clase y Shura	NO_VERIFICADA_EN_JUEGO
+EXTRA	27001	9345	2002402	talk01_jp.dat	823	0x20D30	13	BASE_ADELL	NPC_CLASES_SHURA_INVITADOS		MEDIA_TEMATICA	Familia 20024; interlocutores de clase y Shura	NO_VERIFICADA_EN_JUEGO
+EXTRA	27008	9348	2002406	talk01_jp.dat	827	0x20DCF	13	BASE_ADELL	NPC_CLASES_SHURA_INVITADOS		MEDIA_TEMATICA	Familia 20024; interlocutores de clase y Shura	NO_VERIFICADA_EN_JUEGO
+EXTRA	27024	9353	2002406	talk01_jp.dat	828	0x20EEF	13	BASE_ADELL	NPC_CLASES_SHURA_INVITADOS		MEDIA_TEMATICA	Familia 20024; interlocutores de clase y Shura	NO_VERIFICADA_EN_JUEGO
+EXTRA	27032	9356	2002407	talk01_jp.dat	829	0x20F92	13	BASE_ADELL	NPC_CLASES_SHURA_INVITADOS		MEDIA_TEMATICA	Familia 20024; interlocutores de clase y Shura	NO_VERIFICADA_EN_JUEGO
+EXTRA	27049	9361	2002407	talk01_jp.dat	830	0x210CE	13	BASE_ADELL	NPC_CLASES_SHURA_INVITADOS		MEDIA_TEMATICA	Familia 20024; interlocutores de clase y Shura	NO_VERIFICADA_EN_JUEGO
+EXTRA	27058	9364	2002411	talk01_jp.dat	834	0x211A6	13	BASE_ADELL	NPC_CLASES_SHURA_INVITADOS		MEDIA_TEMATICA	Familia 20024; interlocutores de clase y Shura	NO_VERIFICADA_EN_JUEGO
+EXTRA	27077	9370	2002411	talk01_jp.dat	835	0x2130B	13	BASE_ADELL	NPC_CLASES_SHURA_INVITADOS		MEDIA_TEMATICA	Familia 20024; interlocutores de clase y Shura	NO_VERIFICADA_EN_JUEGO
+EXTRA	27085	9373	2002412	talk01_jp.dat	836	0x213C2	13	BASE_ADELL	NPC_CLASES_SHURA_INVITADOS		MEDIA_TEMATICA	Familia 20024; interlocutores de clase y Shura	NO_VERIFICADA_EN_JUEGO
+EXTRA	27091	9376	2002415	talk01_jp.dat	837	0x21420	13	BASE_ADELL	NPC_CLASES_SHURA_INVITADOS		MEDIA_TEMATICA	Familia 20024; interlocutores de clase y Shura	NO_VERIFICADA_EN_JUEGO
+EXTRA	27097	9379	2002416	talk01_jp.dat	838	0x2145A	13	BASE_ADELL	NPC_CLASES_SHURA_INVITADOS		MEDIA_TEMATICA	Familia 20024; interlocutores de clase y Shura	NO_VERIFICADA_EN_JUEGO
+EXTRA	27102	9382	2002416	talk01_jp.dat	839	0x2147C	13	BASE_ADELL	NPC_CLASES_SHURA_INVITADOS		MEDIA_TEMATICA	Familia 20024; interlocutores de clase y Shura	NO_VERIFICADA_EN_JUEGO
+EXTRA	27107	9385	2002420	talk01_jp.dat	840	0x2149C	17	BASE_ADELL	NPC_CLASES_SHURA_INVITADOS		MEDIA_TEMATICA	Familia 20024; interlocutores de clase y Shura	NO_VERIFICADA_EN_JUEGO
+EXTRA	27114	9388	2002421	talk01_jp.dat	841	0x21508	17	BASE_ADELL	NPC_CLASES_SHURA_INVITADOS		MEDIA_TEMATICA	Familia 20024; interlocutores de clase y Shura	NO_VERIFICADA_EN_JUEGO
+EXTRA	27121	9391	2002422	talk01_jp.dat	842	0x2158D	17	BASE_ADELL	NPC_CLASES_SHURA_INVITADOS		MEDIA_TEMATICA	Familia 20024; interlocutores de clase y Shura	NO_VERIFICADA_EN_JUEGO
+EXTRA	27132	9395	2002423	talk01_jp.dat	843	0x21655	17	BASE_ADELL	NPC_CLASES_SHURA_INVITADOS		MEDIA_TEMATICA	Familia 20024; interlocutores de clase y Shura	NO_VERIFICADA_EN_JUEGO
+EXTRA	27138	9398	2002424	talk01_jp.dat	844	0x2169F	17	BASE_ADELL	NPC_CLASES_SHURA_INVITADOS		MEDIA_TEMATICA	Familia 20024; interlocutores de clase y Shura	NO_VERIFICADA_EN_JUEGO
+EXTRA	27149	9402	2002425	talk01_jp.dat	845	0x2174F	17	BASE_ADELL	NPC_CLASES_SHURA_INVITADOS		MEDIA_TEMATICA	Familia 20024; interlocutores de clase y Shura	NO_VERIFICADA_EN_JUEGO
+EXTRA	27159	9406	2002426	talk01_jp.dat	846	0x217E8	17	BASE_ADELL	NPC_CLASES_SHURA_INVITADOS		MEDIA_TEMATICA	Familia 20024; interlocutores de clase y Shura	NO_VERIFICADA_EN_JUEGO
+EXTRA	27165	9409	2002433	talk01_jp.dat	849	0x2183C	13	BASE_ADELL	NPC_CLASES_SHURA_INVITADOS		MEDIA_TEMATICA	Familia 20024; interlocutores de clase y Shura	NO_VERIFICADA_EN_JUEGO
+EXTRA	27205	9421	2002432	talk01_jp.dat	850	0x21AFA	13	BASE_ADELL	NPC_CLASES_SHURA_INVITADOS		MEDIA_TEMATICA	Familia 20024; interlocutores de clase y Shura	NO_VERIFICADA_EN_JUEGO
+EXTRA	27213	9424	2002444	talk01_jp.dat	853	0x21B9B	17	BASE_ADELL	NPC_CLASES_SHURA_INVITADOS		MEDIA_TEMATICA	Familia 20024; interlocutores de clase y Shura	NO_VERIFICADA_EN_JUEGO
+EXTRA	27219	9427	2002441	talk01_jp.dat	854	0x21BF1	17	BASE_ADELL	NPC_CLASES_SHURA_INVITADOS		MEDIA_TEMATICA	Familia 20024; interlocutores de clase y Shura	NO_VERIFICADA_EN_JUEGO
+EXTRA	27232	9431	2002447	talk01_jp.dat	857	0x21D10	13	SIN_RESOLVER	ADELL_NPC		BAJA	No se asigna ubicación ni escena sin evidencia	NO_VERIFICADA_EN_JUEGO
+EXTRA	27239	9434	2002446	talk01_jp.dat	858	0x21D97	13	BASE_ADELL	NPC_CLASES_SHURA_INVITADOS		MEDIA_TEMATICA	Familia 20024; interlocutores de clase y Shura	NO_VERIFICADA_EN_JUEGO
+EXTRA	27272	9443	2002850	talk01_jp.dat	859	0x21FB3	26	TUTORIALES_ADELL	ARMAS_MENU		ALTA_TEMATICA	Familia 20028; preguntas sobre armas	NO_VERIFICADA_EN_JUEGO
+EXTRA	27282	9450	2002880	talk01_jp.dat	861	0x220AB	26	TUTORIALES_ADELL	ARMAS_MENU		ALTA_TEMATICA	Familia 20028; preguntas sobre armas	NO_VERIFICADA_EN_JUEGO
+EXTRA	27295	9458	2002890	talk01_jp.dat	863	0x2228D	26	TUTORIALES_ADELL	ARMAS_MENU		ALTA_TEMATICA	Familia 20028; preguntas sobre armas	NO_VERIFICADA_EN_JUEGO
+EXTRA	27310	9470	2002881	talk01_jp.dat	865	0x22481	13	TUTORIALES_ADELL	チュートリアル　武器『拳』		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	27338	9479	2002882	talk01_jp.dat	866	0x227C5	13	TUTORIALES_ADELL	チュートリアル　武器『剣』		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	27349	9484	2002883	talk01_jp.dat	867	0x228F0	13	TUTORIALES_ADELL	チュートリアル　武器『槍』		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	27370	9493	2002884	talk01_jp.dat	868	0x22B6D	13	TUTORIALES_ADELL	チュートリアル　武器『斧』		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	27393	9503	2002885	talk01_jp.dat	869	0x22E61	13	TUTORIALES_ADELL	チュートリアル　武器『弓』		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	27419	9512	2002886	talk01_jp.dat	870	0x231A6	13	TUTORIALES_ADELL	チュートリアル　武器『銃』		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	27451	9523	2002887	talk01_jp.dat	871	0x2358D	13	TUTORIALES_ADELL	チュートリアル　武器『杖』		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	27473	9531	2002888	talk01_jp.dat	872	0x2381A	13	TUTORIALES_ADELL	ARMAS_MENU		ALTA_TEMATICA	Familia 20028; preguntas sobre armas	NO_VERIFICADA_EN_JUEGO
+EXTRA	27490	9536	2002889	talk01_jp.dat	873	0x23A1E	13	TUTORIALES_ADELL	ARMAS_MENU		ALTA_TEMATICA	Familia 20028; preguntas sobre armas	NO_VERIFICADA_EN_JUEGO
+EXTRA	27512	9543	2002701	talk01_jp.dat	883	0x23D4E	13	TUTORIALES_ADELL	COMBATE_MENU		ALTA_TEMATICA	Familia 20027; preguntas de Adell	NO_VERIFICADA_EN_JUEGO
+EXTRA	27526	9553	2002702	talk01_jp.dat	884	0x23E24	13	TUTORIALES_ADELL	COMBATE_MENU		ALTA_TEMATICA	Familia 20027; preguntas de Adell	NO_VERIFICADA_EN_JUEGO
+EXTRA	27540	9563	2002703	talk01_jp.dat	885	0x23EFA	13	TUTORIALES_ADELL	COMBATE_MENU		ALTA_TEMATICA	Familia 20027; preguntas de Adell	NO_VERIFICADA_EN_JUEGO
+EXTRA	27555	9574	2002704	talk01_jp.dat	886	0x23FF0	13	TUTORIALES_ADELL	COMBATE_MENU		ALTA_TEMATICA	Familia 20027; preguntas de Adell	NO_VERIFICADA_EN_JUEGO
+EXTRA	27571	9586	2002706	talk01_jp.dat	887	0x24102	13	TUTORIALES_ADELL	COMBATE_MENU		ALTA_TEMATICA	Familia 20027; preguntas de Adell	NO_VERIFICADA_EN_JUEGO
+EXTRA	27587	9598	2002705	talk01_jp.dat	888	0x24214	13	TUTORIALES_ADELL	COMBATE_MENU		ALTA_TEMATICA	Familia 20027; preguntas de Adell	NO_VERIFICADA_EN_JUEGO
+EXTRA	27604	9611	2002708	talk01_jp.dat	889	0x24340	13	TUTORIALES_ADELL	COMBATE_MENU		ALTA_TEMATICA	Familia 20027; preguntas de Adell	NO_VERIFICADA_EN_JUEGO
+EXTRA	27621	9624	2002707	talk01_jp.dat	890	0x2446C	13	TUTORIALES_ADELL	COMBATE_MENU		ALTA_TEMATICA	Familia 20027; preguntas de Adell	NO_VERIFICADA_EN_JUEGO
+EXTRA	27639	9638	2002709	talk01_jp.dat	892	0x245BB	13	TUTORIALES_ADELL	COMBATE_MENU		ALTA_TEMATICA	Familia 20027; preguntas de Adell	NO_VERIFICADA_EN_JUEGO
+EXTRA	27651	9646	2002709	talk01_jp.dat	893	0x24665	13	TUTORIALES_ADELL	COMBATE_MENU		ALTA_TEMATICA	Familia 20027; preguntas de Adell	NO_VERIFICADA_EN_JUEGO
+EXTRA	27664	9655	2002710	talk01_jp.dat	894	0x24729	13	TUTORIALES_ADELL	COMBATE_MENU		ALTA_TEMATICA	Familia 20027; preguntas de Adell	NO_VERIFICADA_EN_JUEGO
+EXTRA	27676	9663	2002710	talk01_jp.dat	895	0x247D3	13	TUTORIALES_ADELL	COMBATE_MENU		ALTA_TEMATICA	Familia 20027; preguntas de Adell	NO_VERIFICADA_EN_JUEGO
+EXTRA	27689	9672	2002711	talk01_jp.dat	896	0x24897	13	TUTORIALES_ADELL	チュートリアル　基本知識		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	27705	9685	2002721	talk01_jp.dat	897	0x249BB	13	TUTORIALES_ADELL	チュートリアル　移動と行動		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	27737	9697	2002722	talk01_jp.dat	898	0x24D90	13	TUTORIALES_ADELL	チュートリアル　攻撃方向		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	27758	9704	2002723	talk01_jp.dat	899	0x24FF9	13	TUTORIALES_ADELL	チュートリアル　反撃について		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	27782	9712	2002724	talk01_jp.dat	900	0x25253	13	TUTORIALES_ADELL	チュートリアル　パラメータの見方		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	27847	9735	2002725	talk01_jp.dat	901	0x259A7	13	TUTORIALES_ADELL	チュートリアル　状態異常		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	27874	9746	2002726	talk01_jp.dat	902	0x25CFC	13	TUTORIALES_ADELL	チュートリアル　装備適性		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	27905	9754	2002727	talk01_jp.dat	903	0x2605D	13	TUTORIALES_ADELL	チュートリアル　アイテムを盗む		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	27946	9765	2002712	talk01_jp.dat	904	0x264BB	13	TUTORIALES_ADELL	チュートリアル　連携攻撃		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	27981	9778	2002713	talk01_jp.dat	905	0x2688D	13	TUTORIALES_ADELL	チュートリアル　コンボ		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	28014	9789	2002714	talk01_jp.dat	906	0x26C63	13	TUTORIALES_ADELL	チュートリアル　特殊の習得		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	28025	9795	2002730	talk01_jp.dat	907	0x26D76	13	TUTORIALES_ADELL	COMBATE_MENU		ALTA_TEMATICA	Familia 20027; preguntas de Adell	NO_VERIFICADA_EN_JUEGO
+EXTRA	28036	9803	2002731	talk01_jp.dat	908	0x26E0A	13	TUTORIALES_ADELL	チュートリアル　武器専用技		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	28078	9818	2002732	talk01_jp.dat	909	0x2727E	13	TUTORIALES_ADELL	チュートリアル　キャラ専用技		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	28095	9824	2002733	talk01_jp.dat	910	0x2740B	13	TUTORIALES_ADELL	チュートリアル　魔法		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	28145	9839	2002717	talk01_jp.dat	911	0x27A8B	13	TUTORIALES_ADELL	チュートリアル　持ち上げる＆投げる		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	28187	9853	2002715	talk01_jp.dat	912	0x2805A	13	TUTORIALES_ADELL	チュートリアル　ジオエフェクト		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	28207	9862	2002740	talk01_jp.dat	913	0x282F6	13	TUTORIALES_ADELL	全消滅講座		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	28216	9868	2002741	talk01_jp.dat	914	0x2835E	13	TUTORIALES_ADELL	全消滅講座		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	28271	9888	2002716	talk01_jp.dat	915	0x28906	13	TUTORIALES_ADELL	チュートリアル　エクストラゲイン		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	28305	9899	2002718	talk01_jp.dat	916	0x28C3D	13	TUTORIALES_ADELL	チュートリアル　裏面		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	28349	9915	2002719	talk01_jp.dat	917	0x291D4	13	TUTORIALES_ADELL	チュートリアル　魔チェンジ		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	28398	9932	2002729	talk01_jp.dat	918	0x29792	13	TUTORIALES_ADELL	チュートリアル　魔チェンジ２		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	28421	9940	2002720	talk01_jp.dat	919	0x29A6C	13	TUTORIALES_ADELL	チュートリアル　投げレシーブ		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	28442	9949	1216	talk12_jp.dat	950	0x2DB80	1	SIN_RESOLVER	ESCENA_1216		BAJA	Rostro 6330 y pausas; archivo del episodio 12 no prueba escena concreta	NO_VERIFICADA_EN_JUEGO
+EXTRA	28448	9954	2003009	talk17_jp.dat	5	0x3B95	4	LAPIDAS_AXEL	NPC_2003009		ALTA_TEMATICA	お墓がある; texto de lápida	NO_VERIFICADA_EN_JUEGO
+EXTRA	28455	9958	2003001	talk17_jp.dat	6	0x3BE6	4	BASE_AXEL	VECINOS		ALTA_TEMATICA	Familias 20030 y diálogos de Axel; fase exacta pendiente	NO_VERIFICADA_EN_JUEGO
+EXTRA	28462	9961	2003002	talk17_jp.dat	7	0x3C73	4	BASE_AXEL	VECINOS		ALTA_TEMATICA	Familias 20030 y diálogos de Axel; fase exacta pendiente	NO_VERIFICADA_EN_JUEGO
+EXTRA	28472	9965	2003003	talk17_jp.dat	8	0x3D26	4	BASE_AXEL	VECINOS		ALTA_TEMATICA	Familias 20030 y diálogos de Axel; fase exacta pendiente	NO_VERIFICADA_EN_JUEGO
+EXTRA	28478	9968	2003004	talk17_jp.dat	9	0x3D99	4	BASE_AXEL	VECINOS		ALTA_TEMATICA	Familias 20030 y diálogos de Axel; fase exacta pendiente	NO_VERIFICADA_EN_JUEGO
+EXTRA	28488	9972	2003005	talk17_jp.dat	10	0x3E30	4	BASE_AXEL	VECINOS		ALTA_TEMATICA	Familias 20030 y diálogos de Axel; fase exacta pendiente	NO_VERIFICADA_EN_JUEGO
+EXTRA	28494	9975	2003006	talk17_jp.dat	11	0x3EAD	4	BASE_AXEL	VECINOS		ALTA_TEMATICA	Familias 20030 y diálogos de Axel; fase exacta pendiente	NO_VERIFICADA_EN_JUEGO
+EXTRA	28501	9978	2003007	talk17_jp.dat	12	0x3F31	4	BASE_AXEL	VECINOS		ALTA_TEMATICA	Familias 20030 y diálogos de Axel; fase exacta pendiente	NO_VERIFICADA_EN_JUEGO
+EXTRA	28507	9981	2003008	talk17_jp.dat	13	0x3FAE	4	BASE_AXEL	VECINOS		ALTA_TEMATICA	Familias 20030 y diálogos de Axel; fase exacta pendiente	NO_VERIFICADA_EN_JUEGO
+EXTRA	28526	9987	2003019	talk17_jp.dat	19	0x4122	4	LAPIDAS_AXEL	NPC_2003019		ALTA_TEMATICA	お墓がある; texto de lápida	NO_VERIFICADA_EN_JUEGO
+EXTRA	28533	9991	2003011	talk17_jp.dat	20	0x4173	4	BASE_AXEL	VECINOS		ALTA_TEMATICA	Familias 20030 y diálogos de Axel; fase exacta pendiente	NO_VERIFICADA_EN_JUEGO
+EXTRA	28540	9994	2003012	talk17_jp.dat	21	0x41EE	4	BASE_AXEL	VECINOS		ALTA_TEMATICA	Familias 20030 y diálogos de Axel; fase exacta pendiente	NO_VERIFICADA_EN_JUEGO
+EXTRA	28553	9998	2003013	talk17_jp.dat	22	0x42D8	4	BASE_AXEL	VECINOS		ALTA_TEMATICA	Familias 20030 y diálogos de Axel; fase exacta pendiente	NO_VERIFICADA_EN_JUEGO
+EXTRA	28563	10002	2003014	talk17_jp.dat	23	0x4390	4	BASE_AXEL	VECINOS		ALTA_TEMATICA	Familias 20030 y diálogos de Axel; fase exacta pendiente	NO_VERIFICADA_EN_JUEGO
+EXTRA	28573	10006	2003015	talk17_jp.dat	24	0x4425	4	BASE_AXEL	VECINOS		ALTA_TEMATICA	Familias 20030 y diálogos de Axel; fase exacta pendiente	NO_VERIFICADA_EN_JUEGO
+EXTRA	28581	10009	2003016	talk17_jp.dat	25	0x44C3	4	BASE_AXEL	VECINOS		ALTA_TEMATICA	Familias 20030 y diálogos de Axel; fase exacta pendiente	NO_VERIFICADA_EN_JUEGO
+EXTRA	28593	10013	2003017	talk17_jp.dat	26	0x45B9	4	BASE_AXEL	VECINOS		ALTA_TEMATICA	Familias 20030 y diálogos de Axel; fase exacta pendiente	NO_VERIFICADA_EN_JUEGO
+EXTRA	28600	10016	2003018	talk17_jp.dat	27	0x4634	4	BASE_AXEL	VECINOS		ALTA_TEMATICA	Familias 20030 y diálogos de Axel; fase exacta pendiente	NO_VERIFICADA_EN_JUEGO
+EXTRA	28607	10019	2003029	talk17_jp.dat	33	0x46ED	4	LAPIDAS_AXEL	NPC_2003029		ALTA_TEMATICA	お墓がある; texto de lápida	NO_VERIFICADA_EN_JUEGO
+EXTRA	28614	10023	2003021	talk17_jp.dat	34	0x473C	4	BASE_AXEL	VECINOS		ALTA_TEMATICA	Familias 20030 y diálogos de Axel; fase exacta pendiente	NO_VERIFICADA_EN_JUEGO
+EXTRA	28623	10026	2003022	talk17_jp.dat	35	0x4800	4	BASE_AXEL	VECINOS		ALTA_TEMATICA	Familias 20030 y diálogos de Axel; fase exacta pendiente	NO_VERIFICADA_EN_JUEGO
+EXTRA	28630	10029	2003023	talk17_jp.dat	36	0x4896	4	BASE_AXEL	VECINOS		ALTA_TEMATICA	Familias 20030 y diálogos de Axel; fase exacta pendiente	NO_VERIFICADA_EN_JUEGO
+EXTRA	28637	10032	2003024	talk17_jp.dat	37	0x4909	4	BASE_AXEL	VECINOS		ALTA_TEMATICA	Familias 20030 y diálogos de Axel; fase exacta pendiente	NO_VERIFICADA_EN_JUEGO
+EXTRA	28653	10037	2003025	talk17_jp.dat	38	0x4A3C	4	BASE_AXEL	VECINOS		ALTA_TEMATICA	Familias 20030 y diálogos de Axel; fase exacta pendiente	NO_VERIFICADA_EN_JUEGO
+EXTRA	28660	10040	2003026	talk17_jp.dat	39	0x4A9B	4	BASE_AXEL	VECINOS		ALTA_TEMATICA	Familias 20030 y diálogos de Axel; fase exacta pendiente	NO_VERIFICADA_EN_JUEGO
+EXTRA	28669	10044	2003027	talk17_jp.dat	40	0x4B34	4	BASE_AXEL	VECINOS		ALTA_TEMATICA	Familias 20030 y diálogos de Axel; fase exacta pendiente	NO_VERIFICADA_EN_JUEGO
+EXTRA	28676	10047	2003028	talk17_jp.dat	41	0x4BB1	4	BASE_AXEL	VECINOS		ALTA_TEMATICA	Familias 20030 y diálogos de Axel; fase exacta pendiente	NO_VERIFICADA_EN_JUEGO
+EXTRA	28686	10051	2003039	talk17_jp.dat	47	0x4C83	4	LAPIDAS_AXEL	NPC_2003039		ALTA_TEMATICA	お墓がある; texto de lápida	NO_VERIFICADA_EN_JUEGO
+EXTRA	28693	10055	2003031	talk17_jp.dat	48	0x4CD6	4	BASE_AXEL	VECINOS		ALTA_TEMATICA	Familias 20030 y diálogos de Axel; fase exacta pendiente	NO_VERIFICADA_EN_JUEGO
+EXTRA	28700	10058	2003032	talk17_jp.dat	49	0x4D51	4	BASE_AXEL	VECINOS		ALTA_TEMATICA	Familias 20030 y diálogos de Axel; fase exacta pendiente	NO_VERIFICADA_EN_JUEGO
+EXTRA	28714	10063	2003033	talk17_jp.dat	50	0x4E4F	4	BASE_AXEL	VECINOS		ALTA_TEMATICA	Familias 20030 y diálogos de Axel; fase exacta pendiente	NO_VERIFICADA_EN_JUEGO
+EXTRA	28721	10066	2003035	talk17_jp.dat	51	0x4EE2	4	BASE_AXEL	VECINOS		ALTA_TEMATICA	Familias 20030 y diálogos de Axel; fase exacta pendiente	NO_VERIFICADA_EN_JUEGO
+EXTRA	28728	10069	2003036	talk17_jp.dat	52	0x4F85	4	BASE_AXEL	VECINOS		ALTA_TEMATICA	Familias 20030 y diálogos de Axel; fase exacta pendiente	NO_VERIFICADA_EN_JUEGO
+EXTRA	28738	10073	2003037	talk17_jp.dat	53	0x5038	4	BASE_AXEL	VECINOS		ALTA_TEMATICA	Familias 20030 y diálogos de Axel; fase exacta pendiente	NO_VERIFICADA_EN_JUEGO
+EXTRA	28746	10076	2003049	talk17_jp.dat	59	0x5119	4	LAPIDAS_AXEL	NPC_2003049		ALTA_TEMATICA	お墓がある; texto de lápida	NO_VERIFICADA_EN_JUEGO
+EXTRA	28753	10080	2003041	talk17_jp.dat	60	0x516A	4	BASE_AXEL	VECINOS		ALTA_TEMATICA	Familias 20030 y diálogos de Axel; fase exacta pendiente	NO_VERIFICADA_EN_JUEGO
+EXTRA	28760	10083	2003042	talk17_jp.dat	61	0x51F5	4	BASE_AXEL	VECINOS		ALTA_TEMATICA	Familias 20030 y diálogos de Axel; fase exacta pendiente	NO_VERIFICADA_EN_JUEGO
+EXTRA	28771	10087	2003043	talk17_jp.dat	62	0x52E4	4	BASE_AXEL	VECINOS		ALTA_TEMATICA	Familias 20030 y diálogos de Axel; fase exacta pendiente	NO_VERIFICADA_EN_JUEGO
+EXTRA	28777	10090	2003044	talk17_jp.dat	63	0x5359	4	BASE_AXEL	VECINOS		ALTA_TEMATICA	Familias 20030 y diálogos de Axel; fase exacta pendiente	NO_VERIFICADA_EN_JUEGO
+EXTRA	28788	10094	2003045	talk17_jp.dat	64	0x5424	4	BASE_AXEL	VECINOS		ALTA_TEMATICA	Familias 20030 y diálogos de Axel; fase exacta pendiente	NO_VERIFICADA_EN_JUEGO
+EXTRA	28794	10097	2003046	talk17_jp.dat	65	0x5491	4	BASE_AXEL	VECINOS		ALTA_TEMATICA	Familias 20030 y diálogos de Axel; fase exacta pendiente	NO_VERIFICADA_EN_JUEGO
+EXTRA	28806	10101	2003047	talk17_jp.dat	66	0x5583	4	BASE_AXEL	VECINOS		ALTA_TEMATICA	Familias 20030 y diálogos de Axel; fase exacta pendiente	NO_VERIFICADA_EN_JUEGO
+EXTRA	28813	10104	2003048	talk17_jp.dat	67	0x55FA	4	BASE_AXEL	VECINOS		ALTA_TEMATICA	Familias 20030 y diálogos de Axel; fase exacta pendiente	NO_VERIFICADA_EN_JUEGO
+EXTRA	28827	10109	2003059	talk17_jp.dat	72	0x570C	4	LAPIDAS_AXEL	NPC_2003059		ALTA_TEMATICA	お墓がある; texto de lápida	NO_VERIFICADA_EN_JUEGO
+EXTRA	28832	10112	2003051	talk17_jp.dat	73	0x5743	4	BASE_AXEL	FAMILIA		ALTA_TEMATICA	Familias 20030 y diálogos de Axel; fase exacta pendiente	NO_VERIFICADA_EN_JUEGO
+EXTRA	28838	10115	2003052	talk17_jp.dat	74	0x57A4	4	BASE_AXEL	FAMILIA		ALTA_TEMATICA	Familias 20030 y diálogos de Axel; fase exacta pendiente	NO_VERIFICADA_EN_JUEGO
+EXTRA	28852	10120	2003053	talk17_jp.dat	75	0x589C	4	BASE_AXEL	FAMILIA		ALTA_TEMATICA	Familias 20030 y diálogos de Axel; fase exacta pendiente	NO_VERIFICADA_EN_JUEGO
+EXTRA	28858	10123	2003054	talk17_jp.dat	76	0x590B	4	BASE_AXEL	FAMILIA		ALTA_TEMATICA	Familias 20030 y diálogos de Axel; fase exacta pendiente	NO_VERIFICADA_EN_JUEGO
+EXTRA	28870	10127	2003055	talk17_jp.dat	77	0x59F6	4	BASE_AXEL	FAMILIA		ALTA_TEMATICA	Familias 20030 y diálogos de Axel; fase exacta pendiente	NO_VERIFICADA_EN_JUEGO
+EXTRA	28878	10130	2003056	talk17_jp.dat	78	0x5A9A	4	BASE_AXEL	FAMILIA		ALTA_TEMATICA	Familias 20030 y diálogos de Axel; fase exacta pendiente	NO_VERIFICADA_EN_JUEGO
+EXTRA	28892	10135	2003069	talk17_jp.dat	82	0x5B79	4	LAPIDAS_AXEL	NPC_2003069		ALTA_TEMATICA	お墓がある; texto de lápida	NO_VERIFICADA_EN_JUEGO
+EXTRA	28898	10139	2003061	talk17_jp.dat	83	0x5BC8	4	BASE_AXEL	FAMILIA		ALTA_TEMATICA	Familias 20030 y diálogos de Axel; fase exacta pendiente	NO_VERIFICADA_EN_JUEGO
+EXTRA	28905	10142	2003062	talk17_jp.dat	84	0x5C3F	4	BASE_AXEL	FAMILIA		ALTA_TEMATICA	Familias 20030 y diálogos de Axel; fase exacta pendiente	NO_VERIFICADA_EN_JUEGO
+EXTRA	28916	10146	2003063	talk17_jp.dat	85	0x5D00	4	BASE_AXEL	FAMILIA		ALTA_TEMATICA	Familias 20030 y diálogos de Axel; fase exacta pendiente	NO_VERIFICADA_EN_JUEGO
+EXTRA	28924	10150	2003064	talk17_jp.dat	86	0x5D54	4	BASE_AXEL	FAMILIA		ALTA_TEMATICA	Familias 20030 y diálogos de Axel; fase exacta pendiente	NO_VERIFICADA_EN_JUEGO
+EXTRA	28931	10153	2003079	talk17_jp.dat	92	0x5E09	4	LAPIDAS_AXEL	NPC_2003079		ALTA_TEMATICA	お墓がある; texto de lápida	NO_VERIFICADA_EN_JUEGO
+EXTRA	28937	10157	2003071	talk17_jp.dat	93	0x5E58	4	BASE_AXEL	FAMILIA		ALTA_TEMATICA	Familias 20030 y diálogos de Axel; fase exacta pendiente	NO_VERIFICADA_EN_JUEGO
+EXTRA	28944	10160	2003072	talk17_jp.dat	94	0x5EE9	4	BASE_AXEL	FAMILIA		ALTA_TEMATICA	Familias 20030 y diálogos de Axel; fase exacta pendiente	NO_VERIFICADA_EN_JUEGO
+EXTRA	28953	10164	2003073	talk17_jp.dat	95	0x5F72	4	BASE_AXEL	FAMILIA		ALTA_TEMATICA	Familias 20030 y diálogos de Axel; fase exacta pendiente	NO_VERIFICADA_EN_JUEGO
+EXTRA	28962	10167	2003074	talk17_jp.dat	96	0x6030	4	BASE_AXEL	FAMILIA		ALTA_TEMATICA	Familias 20030 y diálogos de Axel; fase exacta pendiente	NO_VERIFICADA_EN_JUEGO
+EXTRA	28970	10171	2003075	talk17_jp.dat	97	0x60A9	4	BASE_AXEL	FAMILIA		ALTA_TEMATICA	Familias 20030 y diálogos de Axel; fase exacta pendiente	NO_VERIFICADA_EN_JUEGO
+EXTRA	28976	10174	2003076	talk17_jp.dat	98	0x6112	4	BASE_AXEL	FAMILIA		ALTA_TEMATICA	Familias 20030 y diálogos de Axel; fase exacta pendiente	NO_VERIFICADA_EN_JUEGO
+EXTRA	28989	10179	2003077	talk17_jp.dat	99	0x61DA	4	BASE_AXEL	FAMILIA		ALTA_TEMATICA	Familias 20030 y diálogos de Axel; fase exacta pendiente	NO_VERIFICADA_EN_JUEGO
+EXTRA	28996	10182	2003078	talk17_jp.dat	100	0x6267	4	BASE_AXEL	FAMILIA		ALTA_TEMATICA	Familias 20030 y diálogos de Axel; fase exacta pendiente	NO_VERIFICADA_EN_JUEGO
+EXTRA	29008	10186	2003089	talk17_jp.dat	106	0x6379	4	LAPIDAS_AXEL	NPC_2003089		ALTA_TEMATICA	お墓がある; texto de lápida	NO_VERIFICADA_EN_JUEGO
+EXTRA	29014	10190	2003081	talk17_jp.dat	107	0x63C8	4	BASE_AXEL	FAMILIA		ALTA_TEMATICA	Familias 20030 y diálogos de Axel; fase exacta pendiente	NO_VERIFICADA_EN_JUEGO
+EXTRA	29021	10193	2003082	talk17_jp.dat	108	0x645F	4	BASE_AXEL	FAMILIA		ALTA_TEMATICA	Familias 20030 y diálogos de Axel; fase exacta pendiente	NO_VERIFICADA_EN_JUEGO
+EXTRA	29031	10197	2003083	talk17_jp.dat	109	0x64FE	4	BASE_AXEL	FAMILIA		ALTA_TEMATICA	Familias 20030 y diálogos de Axel; fase exacta pendiente	NO_VERIFICADA_EN_JUEGO
+EXTRA	29037	10200	2003084	talk17_jp.dat	110	0x655F	4	BASE_AXEL	FAMILIA		ALTA_TEMATICA	Familias 20030 y diálogos de Axel; fase exacta pendiente	NO_VERIFICADA_EN_JUEGO
+EXTRA	29047	10204	2003085	talk17_jp.dat	111	0x6614	4	BASE_AXEL	FAMILIA		ALTA_TEMATICA	Familias 20030 y diálogos de Axel; fase exacta pendiente	NO_VERIFICADA_EN_JUEGO
+EXTRA	29052	10207	2003086	talk17_jp.dat	112	0x665B	4	BASE_AXEL	FAMILIA		ALTA_TEMATICA	Familias 20030 y diálogos de Axel; fase exacta pendiente	NO_VERIFICADA_EN_JUEGO
+EXTRA	29059	10210	2003087	talk17_jp.dat	113	0x66E5	4	BASE_AXEL	FAMILIA		ALTA_TEMATICA	Familias 20030 y diálogos de Axel; fase exacta pendiente	NO_VERIFICADA_EN_JUEGO
+EXTRA	29066	10213	2003088	talk17_jp.dat	114	0x676C	4	BASE_AXEL	FAMILIA		ALTA_TEMATICA	Familias 20030 y diálogos de Axel; fase exacta pendiente	NO_VERIFICADA_EN_JUEGO
+EXTRA	29077	10217	2003099	talk17_jp.dat	120	0x687E	4	LAPIDAS_AXEL	NPC_2003099		ALTA_TEMATICA	お墓がある; texto de lápida	NO_VERIFICADA_EN_JUEGO
+EXTRA	29083	10221	2003091	talk17_jp.dat	121	0x68CD	4	BASE_AXEL	FAMILIA		ALTA_TEMATICA	Familias 20030 y diálogos de Axel; fase exacta pendiente	NO_VERIFICADA_EN_JUEGO
+EXTRA	29088	10224	2003092	talk17_jp.dat	122	0x6900	4	BASE_AXEL	FAMILIA		ALTA_TEMATICA	Familias 20030 y diálogos de Axel; fase exacta pendiente	NO_VERIFICADA_EN_JUEGO
+EXTRA	29095	10227	2003093	talk17_jp.dat	123	0x6976	4	BASE_AXEL	FAMILIA		ALTA_TEMATICA	Familias 20030 y diálogos de Axel; fase exacta pendiente	NO_VERIFICADA_EN_JUEGO
+EXTRA	29100	10230	2003094	talk17_jp.dat	124	0x69A9	4	BASE_AXEL	FAMILIA		ALTA_TEMATICA	Familias 20030 y diálogos de Axel; fase exacta pendiente	NO_VERIFICADA_EN_JUEGO
+EXTRA	29106	10233	2003095	talk17_jp.dat	125	0x6A09	4	BASE_AXEL	FAMILIA		ALTA_TEMATICA	Familias 20030 y diálogos de Axel; fase exacta pendiente	NO_VERIFICADA_EN_JUEGO
+EXTRA	29112	10236	2003096	talk17_jp.dat	126	0x6A56	4	BASE_AXEL	FAMILIA		ALTA_TEMATICA	Familias 20030 y diálogos de Axel; fase exacta pendiente	NO_VERIFICADA_EN_JUEGO
+EXTRA	29119	10239	2003097	talk17_jp.dat	127	0x6AD6	4	BASE_AXEL	FAMILIA		ALTA_TEMATICA	Familias 20030 y diálogos de Axel; fase exacta pendiente	NO_VERIFICADA_EN_JUEGO
+EXTRA	29126	10242	2003098	talk17_jp.dat	128	0x6B46	4	BASE_AXEL	FAMILIA		ALTA_TEMATICA	Familias 20030 y diálogos de Axel; fase exacta pendiente	NO_VERIFICADA_EN_JUEGO
+EXTRA	29132	10245	2003109	talk17_jp.dat	134	0x6BDD	4	LAPIDAS_AXEL	NPC_2003109		ALTA_TEMATICA	お墓がある; texto de lápida	NO_VERIFICADA_EN_JUEGO
+EXTRA	29139	10249	2003101	talk17_jp.dat	135	0x6C32	4	BASE_AXEL	INVITADOS		ALTA_TEMATICA	Familia 20031 y voces de invitados	NO_VERIFICADA_EN_JUEGO
+EXTRA	29144	10252	2003102	talk17_jp.dat	136	0x6C71	4	BASE_AXEL	INVITADOS		ALTA_TEMATICA	Familia 20031 y voces de invitados	NO_VERIFICADA_EN_JUEGO
+EXTRA	29150	10255	2003103	talk17_jp.dat	137	0x6CD5	4	BASE_AXEL	INVITADOS		ALTA_TEMATICA	Familia 20031 y voces de invitados	NO_VERIFICADA_EN_JUEGO
+EXTRA	29155	10258	2003104	talk17_jp.dat	138	0x6D14	4	BASE_AXEL	INVITADOS		ALTA_TEMATICA	Familia 20031 y voces de invitados	NO_VERIFICADA_EN_JUEGO
+EXTRA	29167	10262	2003105	talk17_jp.dat	139	0x6DF0	4	BASE_AXEL	INVITADOS		ALTA_TEMATICA	Familia 20031 y voces de invitados	NO_VERIFICADA_EN_JUEGO
+EXTRA	29174	10265	2003106	talk17_jp.dat	140	0x6E79	4	BASE_AXEL	INVITADOS		ALTA_TEMATICA	Familia 20031 y voces de invitados	NO_VERIFICADA_EN_JUEGO
+EXTRA	29184	10269	2003107	talk17_jp.dat	141	0x6F24	4	BASE_AXEL	INVITADOS		ALTA_TEMATICA	Familia 20031 y voces de invitados	NO_VERIFICADA_EN_JUEGO
+EXTRA	29189	10272	2003108	talk17_jp.dat	142	0x6F77	4	BASE_AXEL	INVITADOS		ALTA_TEMATICA	Familia 20031 y voces de invitados	NO_VERIFICADA_EN_JUEGO
+EXTRA	29200	10276	2003209	talk17_jp.dat	145	0x7060	4	LAPIDAS_AXEL	NPC_2003209		ALTA_TEMATICA	お墓がある; texto de lápida	NO_VERIFICADA_EN_JUEGO
+EXTRA	29206	10280	2003201	talk17_jp.dat	146	0x70AD	4	BASE_AXEL	SERVICIOS_Y_VECINOS		MEDIA_TEMATICA	Familia 20032; ubicación inferida	NO_VERIFICADA_EN_JUEGO
+EXTRA	29213	10283	2003202	talk17_jp.dat	147	0x712A	4	TUTORIALES_AXEL	チュートリアル　音楽屋		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	29232	10290	2003219	talk17_jp.dat	156	0x754E	4	LAPIDAS_AXEL	NPC_2003219		ALTA_TEMATICA	お墓がある; texto de lápida	NO_VERIFICADA_EN_JUEGO
+EXTRA	29238	10294	2003213	talk17_jp.dat	157	0x759B	4	BASE_AXEL	SERVICIOS_Y_VECINOS		MEDIA_TEMATICA	Familia 20032; ubicación inferida	NO_VERIFICADA_EN_JUEGO
+EXTRA	29276	10309	2003211	talk17_jp.dat	158	0x79B9	4	BASE_AXEL	SERVICIOS_Y_VECINOS		MEDIA_TEMATICA	Familia 20032; ubicación inferida	NO_VERIFICADA_EN_JUEGO
+EXTRA	29289	10318	2003212	talk17_jp.dat	159	0x7A8E	4	TUTORIALES_AXEL	チュートリアル　記録屋		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	29321	10328	2003509	talk17_jp.dat	173	0x82B2	4	LAPIDAS_AXEL	NPC_2003509		ALTA_TEMATICA	お墓がある; texto de lápida	NO_VERIFICADA_EN_JUEGO
+EXTRA	29327	10332	2003501	talk17_jp.dat	174	0x8300	4	SERVICIOS_AXEL	DIRECTOR		MEDIA_TEMATICA	Rostro 3050 y familia de NPC	NO_VERIFICADA_EN_JUEGO
+EXTRA	29333	10335	2003502	talk17_jp.dat	175	0x836C	4	SERVICIOS_AXEL	DIRECTOR		MEDIA_TEMATICA	Rostro 3050 y familia de NPC	NO_VERIFICADA_EN_JUEGO
+EXTRA	29339	10338	2003503	talk17_jp.dat	176	0x83D4	4	SERVICIOS_AXEL	DIRECTOR		MEDIA_TEMATICA	Rostro 3050 y familia de NPC	NO_VERIFICADA_EN_JUEGO
+EXTRA	29345	10341	2003504	talk17_jp.dat	177	0x8440	4	SERVICIOS_AXEL	DIRECTOR		MEDIA_TEMATICA	Rostro 3050 y familia de NPC	NO_VERIFICADA_EN_JUEGO
+EXTRA	29351	10344	2003505	talk17_jp.dat	178	0x84B2	4	SERVICIOS_AXEL	DIRECTOR		MEDIA_TEMATICA	Rostro 3050 y familia de NPC	NO_VERIFICADA_EN_JUEGO
+EXTRA	29358	10347	2003601	talk17_jp.dat	190	0x861D	4	SERVICIOS_AXEL	MUNDO_OSCURO	CMTDW	ALTA_TEMATICA	裏時空ゲート y rostro 3058	NO_VERIFICADA_EN_JUEGO
+EXTRA	29363	10350	2003602	talk17_jp.dat	191	0x864E	4	SERVICIOS_AXEL	MUNDO_OSCURO	CMTDW	ALTA_TEMATICA	裏時空ゲート y rostro 3058	NO_VERIFICADA_EN_JUEGO
+EXTRA	29368	10353	2003603	talk17_jp.dat	192	0x8683	4	SERVICIOS_AXEL	MUNDO_OSCURO	CMTDW	ALTA_TEMATICA	裏時空ゲート y rostro 3058	NO_VERIFICADA_EN_JUEGO
+EXTRA	29373	10356	2003604	talk17_jp.dat	193	0x86BC	4	SERVICIOS_AXEL	MUNDO_OSCURO	CMTDW	ALTA_TEMATICA	裏時空ゲート y rostro 3058	NO_VERIFICADA_EN_JUEGO
+EXTRA	29385	10362	2003605	talk17_jp.dat	194	0x879B	4	SERVICIOS_AXEL	MUNDO_OSCURO	CMTDW	ALTA_TEMATICA	裏時空ゲート y rostro 3058	NO_VERIFICADA_EN_JUEGO
+EXTRA	29395	10368	2003606	talk17_jp.dat	195	0x882D	4	SERVICIOS_AXEL	MUNDO_OSCURO	CMTDW	ALTA_TEMATICA	裏時空ゲート y rostro 3058	NO_VERIFICADA_EN_JUEGO
+EXTRA	29401	10371	2002805	talk17_jp.dat	196	0x8887	4	TUTORIALES_AXEL	チュートリアル　裏面		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	29464	10388	2003607	talk17_jp.dat	197	0x8FEF	4	SERVICIOS_AXEL	MUNDO_OSCURO	CMTDW	ALTA_TEMATICA	裏時空ゲート y rostro 3058	NO_VERIFICADA_EN_JUEGO
+EXTRA	29469	10391	2003519	talk17_jp.dat	203	0x90A9	4	LAPIDAS_AXEL	NPC_2003519		ALTA_TEMATICA	お墓がある; texto de lápida	NO_VERIFICADA_EN_JUEGO
+EXTRA	29475	10395	2003511	talk17_jp.dat	204	0x90F3	4	SERVICIOS_AXEL	ASAMBLEA_OSCURA		MEDIA_TEMATICA	Rostro 3056 y familia de NPC	NO_VERIFICADA_EN_JUEGO
+EXTRA	29481	10398	2003512	talk17_jp.dat	205	0x9155	4	SERVICIOS_AXEL	ASAMBLEA_OSCURA		MEDIA_TEMATICA	Rostro 3056 y familia de NPC	NO_VERIFICADA_EN_JUEGO
+EXTRA	29487	10401	2002025	talk17_jp.dat	210	0x99BB	4	TUTORIALES_AXEL	チュートリアル　暗黒議会とは？		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	29499	10405	2002028	talk17_jp.dat	213	0x9FB3	4	TUTORIALES_AXEL	チュートリアル　議員の特徴		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	29538	10414	2002017	talk17_jp.dat	214	0xA471	4	TUTORIALES_AXEL	チュートリアル　転生について		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	29573	10423	2002029	talk17_jp.dat	215	0xA863	4	TUTORIALES_AXEL	チュートリアル　議会に議題を提案する		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	29601	10430	2002019	talk17_jp.dat	216	0xAB7B	4	TUTORIALES_AXEL	チュートリアル　可決テクニック		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	29666	10445	2002091	talk17_jp.dat	242	0xBE2B	4	SERVICIOS_AXEL	MUNDO_OBJETOS		MEDIA_TEMATICA	Rostro 3051 y familia de NPC	NO_VERIFICADA_EN_JUEGO
+EXTRA	29716	10454	2003529	talk17_jp.dat	247	0xC764	4	LAPIDAS_AXEL	NPC_2003529		ALTA_TEMATICA	お墓がある; texto de lápida	NO_VERIFICADA_EN_JUEGO
+EXTRA	29722	10458	2003521	talk17_jp.dat	248	0xC7B2	4	SERVICIOS_AXEL	MUNDO_OBJETOS		MEDIA_TEMATICA	Rostro 3051 y familia de NPC	NO_VERIFICADA_EN_JUEGO
+EXTRA	29728	10461	2003522	talk17_jp.dat	250	0xC827	4	SERVICIOS_AXEL	MUNDO_OBJETOS		MEDIA_TEMATICA	Rostro 3051 y familia de NPC	NO_VERIFICADA_EN_JUEGO
+EXTRA	29743	10464	2003539	talk17_jp.dat	287	0xED11	4	LAPIDAS_AXEL	NPC_2003539		ALTA_TEMATICA	お墓がある; texto de lápida	NO_VERIFICADA_EN_JUEGO
+EXTRA	29749	10468	2003531	talk17_jp.dat	288	0xED5B	4	SERVICIOS_AXEL	COMERCIO_ARMAS		MEDIA_TEMATICA	Rostro 3052 y familia de NPC	NO_VERIFICADA_EN_JUEGO
+EXTRA	29756	10472	2003532	talk17_jp.dat	290	0xEDCE	4	SERVICIOS_AXEL	COMERCIO_ARMAS		MEDIA_TEMATICA	Rostro 3052 y familia de NPC	NO_VERIFICADA_EN_JUEGO
+EXTRA	29774	10475	2003549	talk17_jp.dat	295	0xF078	4	LAPIDAS_AXEL	NPC_2003549		ALTA_TEMATICA	お墓がある; texto de lápida	NO_VERIFICADA_EN_JUEGO
+EXTRA	29780	10479	2003541	talk17_jp.dat	296	0xF0C2	4	SERVICIOS_AXEL	COMERCIO_ARMADURAS		MEDIA_TEMATICA	Rostro 3053 y familia de NPC	NO_VERIFICADA_EN_JUEGO
+EXTRA	29787	10483	2003542	talk17_jp.dat	298	0xF135	4	SERVICIOS_AXEL	COMERCIO_ARMADURAS		MEDIA_TEMATICA	Rostro 3053 y familia de NPC	NO_VERIFICADA_EN_JUEGO
+EXTRA	29798	10486	2003559	talk17_jp.dat	303	0xF2F9	4	LAPIDAS_AXEL	NPC_2003559		ALTA_TEMATICA	お墓がある; texto de lápida	NO_VERIFICADA_EN_JUEGO
+EXTRA	29804	10490	2003551	talk17_jp.dat	304	0xF343	4	SERVICIOS_AXEL	COMERCIO_GENERAL		MEDIA_TEMATICA	Rostro 3054 y familia de NPC	NO_VERIFICADA_EN_JUEGO
+EXTRA	29811	10494	2003552	talk17_jp.dat	306	0xF3B8	4	SERVICIOS_AXEL	COMERCIO_GENERAL		MEDIA_TEMATICA	Rostro 3054 y familia de NPC	NO_VERIFICADA_EN_JUEGO
+EXTRA	29821	10497	2003569	talk17_jp.dat	331	0x10FC4	4	LAPIDAS_AXEL	NPC_2003569		ALTA_TEMATICA	お墓がある; texto de lápida	NO_VERIFICADA_EN_JUEGO
+EXTRA	29827	10501	2003561	talk17_jp.dat	332	0x11010	4	TUTORIALES_AXEL	チュートリアル　魔界病院		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	29841	10505	2003562	talk17_jp.dat	333	0x1118E	4	SERVICIOS_AXEL	HOSPITAL		MEDIA_TEMATICA	Rostro 3055 y familia de NPC	NO_VERIFICADA_EN_JUEGO
+EXTRA	29846	10508	2003579	talk17_jp.dat	339	0x11268	4	LAPIDAS_AXEL	NPC_2003579		ALTA_TEMATICA	お墓がある; texto de lápida	NO_VERIFICADA_EN_JUEGO
+EXTRA	29852	10512	2002086	talk17_jp.dat	348	0x11868	4	TUTORIALES_AXEL	チュートリアル　裁判の受け方		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	29878	10518	2003710	talk17_jp.dat	402	0x12F75	4	TUTORIALES_AXEL	COMBATE_MENU		ALTA_TEMATICA	Familia 20037, preguntas de combate	NO_VERIFICADA_EN_JUEGO
+EXTRA	29894	10530	2003710	talk17_jp.dat	403	0x13089	4	TUTORIALES_AXEL	COMBATE_MENU		ALTA_TEMATICA	Familia 20037, preguntas de combate	NO_VERIFICADA_EN_JUEGO
+EXTRA	29911	10543	2003710	talk17_jp.dat	404	0x131B7	4	TUTORIALES_AXEL	COMBATE_MENU		ALTA_TEMATICA	Familia 20037, preguntas de combate	NO_VERIFICADA_EN_JUEGO
+EXTRA	29928	10556	2003710	talk17_jp.dat	405	0x132E3	4	TUTORIALES_AXEL	COMBATE_MENU		ALTA_TEMATICA	Familia 20037, preguntas de combate	NO_VERIFICADA_EN_JUEGO
+EXTRA	29946	10570	2003711	talk17_jp.dat	406	0x13429	4	TUTORIALES_AXEL	チュートリアル　基本知識		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	29962	10583	2003728	talk17_jp.dat	407	0x1354D	4	TUTORIALES_AXEL	COMBATE_MENU		ALTA_TEMATICA	Familia 20037, preguntas de combate	NO_VERIFICADA_EN_JUEGO
+EXTRA	29974	10591	2003728	talk17_jp.dat	408	0x135F9	4	TUTORIALES_AXEL	COMBATE_MENU		ALTA_TEMATICA	Familia 20037, preguntas de combate	NO_VERIFICADA_EN_JUEGO
+EXTRA	29987	10600	2003721	talk17_jp.dat	409	0x136BF	4	TUTORIALES_AXEL	チュートリアル　移動と行動		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	30023	10613	2003722	talk17_jp.dat	410	0x13AD3	4	TUTORIALES_AXEL	チュートリアル　攻撃方向		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	30044	10620	2003723	talk17_jp.dat	411	0x13D3C	4	TUTORIALES_AXEL	チュートリアル　反撃について		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	30070	10628	2003724	talk17_jp.dat	412	0x13FC8	4	TUTORIALES_AXEL	チュートリアル　パラメータの見方		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	30138	10651	2003725	talk17_jp.dat	413	0x1478C	4	TUTORIALES_AXEL	チュートリアル　状態異常		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	30165	10662	2003726	talk17_jp.dat	414	0x14AE7	4	TUTORIALES_AXEL	チュートリアル　装備適性		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	30195	10669	2003727	talk17_jp.dat	415	0x14E27	4	TUTORIALES_AXEL	チュートリアル　アイテムを盗む		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	30233	10680	2003712	talk17_jp.dat	416	0x1520E	4	TUTORIALES_AXEL	チュートリアル　連携攻撃		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	30263	10691	2003713	talk17_jp.dat	417	0x15578	4	TUTORIALES_AXEL	チュートリアル　コンボ		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	30296	10702	2003714	talk17_jp.dat	418	0x1594C	4	TUTORIALES_AXEL	チュートリアル　特殊の習得		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	30307	10708	2003730	talk17_jp.dat	419	0x15A5E	4	TUTORIALES_AXEL	COMBATE_MENU		ALTA_TEMATICA	Familia 20037, preguntas de combate	NO_VERIFICADA_EN_JUEGO
+EXTRA	30318	10716	2003731	talk17_jp.dat	420	0x15AF2	4	TUTORIALES_AXEL	チュートリアル　武器専用技		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	30348	10727	2003732	talk17_jp.dat	421	0x15EE4	4	TUTORIALES_AXEL	チュートリアル　キャラ専用技		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	30362	10732	2003733	talk17_jp.dat	422	0x16025	4	TUTORIALES_AXEL	チュートリアル　魔法		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	30412	10747	2003715	talk17_jp.dat	423	0x166A7	4	TUTORIALES_AXEL	チュートリアル　持ち上げる＆投げる		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	30454	10761	2003716	talk17_jp.dat	424	0x16C76	4	TUTORIALES_AXEL	チュートリアル　ジオエフェクト		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	30474	10770	2003740	talk17_jp.dat	425	0x16F12	4	TUTORIALES_AXEL	全消滅講座		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	30483	10776	2003741	talk17_jp.dat	426	0x16F8E	4	TUTORIALES_AXEL	全消滅講座		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	30541	10796	2003717	talk17_jp.dat	427	0x1759E	4	TUTORIALES_AXEL	チュートリアル　エクストラゲイン		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	30574	10807	2003718	talk17_jp.dat	428	0x178DF	4	TUTORIALES_AXEL	チュートリアル　裏面		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	30618	10823	2003719	talk17_jp.dat	429	0x17E8C	4	TUTORIALES_AXEL	チュートリアル　魔チェンジ		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	30667	10840	2003729	talk17_jp.dat	430	0x184B0	4	TUTORIALES_AXEL	チュートリアル　魔チェンジ２		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	30691	10849	2003720	talk17_jp.dat	431	0x187D0	4	TUTORIALES_AXEL	チュートリアル　投げレシーブ		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	30712	10858	2003879	talk17_jp.dat	434	0x18A7B	4	LAPIDAS_AXEL	NPC_2003879		ALTA_TEMATICA	お墓がある; texto de lápida	NO_VERIFICADA_EN_JUEGO
+EXTRA	30718	10862	2003871	talk17_jp.dat	435	0x18AC7	4	TUTORIALES_AXEL	ARMAS_MENU		ALTA_TEMATICA	Familia 20038 y rostro 3063	NO_VERIFICADA_EN_JUEGO
+EXTRA	30727	10868	2003875	talk17_jp.dat	436	0x18B3D	4	TUTORIALES_AXEL	ARMAS_MENU		ALTA_TEMATICA	Familia 20038 y rostro 3063	NO_VERIFICADA_EN_JUEGO
+EXTRA	30740	10876	2003880	talk17_jp.dat	437	0x18C2E	4	TUTORIALES_AXEL	ARMAS_MENU		ALTA_TEMATICA	Familia 20038 y rostro 3063	NO_VERIFICADA_EN_JUEGO
+EXTRA	30755	10888	2003881	talk17_jp.dat	438	0x18D28	4	TUTORIALES_AXEL	チュートリアル　武器『拳』		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	30783	10897	2003882	talk17_jp.dat	439	0x1906B	4	TUTORIALES_AXEL	チュートリアル　武器『剣』		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	30794	10902	2003883	talk17_jp.dat	440	0x19199	4	TUTORIALES_AXEL	チュートリアル　武器『槍』		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	30815	10911	2003884	talk17_jp.dat	441	0x19419	4	TUTORIALES_AXEL	チュートリアル　武器『斧』		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	30838	10921	2003885	talk17_jp.dat	442	0x19710	4	TUTORIALES_AXEL	チュートリアル　武器『弓』		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	30864	10930	2003886	talk17_jp.dat	443	0x19A58	4	TUTORIALES_AXEL	チュートリアル　武器『銃』		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	30897	10941	2003887	talk17_jp.dat	444	0x19E5C	4	TUTORIALES_AXEL	チュートリアル　武器『杖』		ALTA_TEMATICA	Encabezado japonés explícito	NO_VERIFICADA_EN_JUEGO
+EXTRA	30919	10949	2003888	talk17_jp.dat	445	0x1A0EC	4	TUTORIALES_AXEL	ARMAS_MENU		ALTA_TEMATICA	Familia 20038 y rostro 3063	NO_VERIFICADA_EN_JUEGO
+EXTRA	30936	10954	2003889	talk17_jp.dat	446	0x1A2F3	4	TUTORIALES_AXEL	ARMAS_MENU		ALTA_TEMATICA	Familia 20038 y rostro 3063	NO_VERIFICADA_EN_JUEGO
