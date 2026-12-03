@@ -1,0 +1,130 @@
+recurso	registro	campo	offset	japones	es_v2	es_preferido	seccion_guion	decision
+base/dungeon.dat	7	0	0x238	チュートリアル１	Tutorial 1	Tutorial 1	CM121	COINCIDE
+base/dungeon.dat	8	0	0x288	チュートリアル２	Tutorial 2	Tutorial 2	CM122	COINCIDE
+base/dungeon.dat	9	0	0x2D8	チュートリアル３	Tutorial 3	Tutorial 3	CM123	COINCIDE
+base/dungeon.dat	12	0	0x3C8	水鏡の泉	Manantial del espejo de agua	La fuente del espejo de agua	CM131	UNIFICAR_CON_GUION
+base/dungeon.dat	13	0	0x418	偏屈者の隠れ家	Guarida del excéntrico	El refugio del huraño	CM132	UNIFICAR_CON_GUION
+base/dungeon.dat	14	0	0x468	枯れ木ヶ原	Campo de árboles secos	La llanura de los árboles secos	CM133	UNIFICAR_CON_GUION
+base/dungeon.dat	16	0	0x508	水鏡の泉	Manantial del espejo de agua	La fuente del espejo de agua	CM131	UNIFICAR_CON_GUION
+base/dungeon.dat	17	0	0x558	偏屈者の隠れ家	Guarida del excéntrico	El refugio del huraño	CM132	UNIFICAR_CON_GUION
+base/dungeon.dat	18	0	0x5A8	枯れ木ヶ原	Campo de árboles secos	La llanura de los árboles secos	CM133	UNIFICAR_CON_GUION
+base/dungeon.dat	19	0	0x5F8	酒池肉林の間	Sala de los excesos	El salón de los festines	CM221	UNIFICAR_CON_GUION
+base/dungeon.dat	20	0	0x648	鉄拳制裁の間	Sala del castigo a puñetazos	El salón del castigo a puñetazos	CM222	UNIFICAR_CON_GUION
+base/dungeon.dat	21	0	0x698	絶体絶命の間	Sala de la desesperación	El salón de la situación desesperada	CM223	UNIFICAR_CON_GUION
+base/dungeon.dat	22	0	0x6E8	完全無欠の間	Sala de la perfección	El salón de la perfección	CM224	UNIFICAR_CON_GUION
+base/dungeon.dat	23	0	0x738	酒池肉林の間	Sala de los excesos	El salón de los festines	CM221	UNIFICAR_CON_GUION
+base/dungeon.dat	24	0	0x788	鉄拳制裁の間	Sala del castigo a puñetazos	El salón del castigo a puñetazos	CM222	UNIFICAR_CON_GUION
+base/dungeon.dat	25	0	0x7D8	絶体絶命の間	Sala de la desesperación	El salón de la situación desesperada	CM223	UNIFICAR_CON_GUION
+base/dungeon.dat	26	0	0x828	完全無欠の間	Sala de la perfección	El salón de la perfección	CM224	UNIFICAR_CON_GUION
+base/dungeon.dat	27	0	0x878	蟲毒の沼地	Pantano de insectos venenosos	El pantano de los insectos venenosos	CM321	UNIFICAR_CON_GUION
+base/dungeon.dat	28	0	0x8C8	狂気の安全地帯	Refugio de la locura	La zona segura de la locura	CM322	UNIFICAR_CON_GUION
+base/dungeon.dat	29	0	0x918	亡き骸の園	Jardín de cadáveres	El jardín de los cadáveres	CM323	UNIFICAR_CON_GUION
+base/dungeon.dat	30	0	0x968	麗しの惨劇郷	Hermosa tierra de tragedia	La hermosa tierra de la tragedia	CM324	UNIFICAR_CON_GUION
+base/dungeon.dat	31	0	0x9B8	蟲毒の沼地	Pantano de insectos venenosos	El pantano de los insectos venenosos	CM321	UNIFICAR_CON_GUION
+base/dungeon.dat	32	0	0xA08	狂気の安全地帯	Refugio de la locura	La zona segura de la locura	CM322	UNIFICAR_CON_GUION
+base/dungeon.dat	33	0	0xA58	亡き骸の園	Jardín de cadáveres	El jardín de los cadáveres	CM323	UNIFICAR_CON_GUION
+base/dungeon.dat	34	0	0xAA8	麗しの惨劇郷	Hermosa tierra de tragedia	La hermosa tierra de la tragedia	CM324	UNIFICAR_CON_GUION
+base/dungeon.dat	35	0	0xAF8	血染めの渓谷	Valle teñido de sangre	El desfiladero teñido de sangre	CM421	UNIFICAR_CON_GUION
+base/dungeon.dat	36	0	0xB48	生命の交換場	Lugar de intercambio de vidas	El lugar del intercambio de vidas	CM422	UNIFICAR_CON_GUION
+base/dungeon.dat	37	0	0xB98	深紅の滝つぼ	Poza de la cascada carmesí	La poza de la cascada carmesí	CM423	UNIFICAR_CON_GUION
+base/dungeon.dat	38	0	0xBE8	魔竜の大口	Fauces del dragón demoníaco	Las fauces del dragón demoníaco	CM424	UNIFICAR_CON_GUION
+base/dungeon.dat	39	0	0xC38	血染めの渓谷	Valle teñido de sangre	El desfiladero teñido de sangre	CM421	UNIFICAR_CON_GUION
+base/dungeon.dat	40	0	0xC88	生命の交換場	Lugar de intercambio de vidas	El lugar del intercambio de vidas	CM422	UNIFICAR_CON_GUION
+base/dungeon.dat	41	0	0xCD8	深紅の滝つぼ	Poza de la cascada carmesí	La poza de la cascada carmesí	CM423	UNIFICAR_CON_GUION
+base/dungeon.dat	42	0	0xD28	魔竜の大口	Fauces del dragón demoníaco	Las fauces del dragón demoníaco	CM424	UNIFICAR_CON_GUION
+base/dungeon.dat	43	0	0xD78	飽食者のアギト	Fauces del glotón	Las fauces del glotón	CM521	UNIFICAR_CON_GUION
+base/dungeon.dat	44	0	0xDC8	永久なる暗黒	Oscuridad eterna	Tinieblas eternas	CM522	UNIFICAR_CON_GUION
+base/dungeon.dat	45	0	0xE18	亡者の断末魔	Estertor de los muertos	La agonía de los difuntos	CM523	UNIFICAR_CON_GUION
+base/dungeon.dat	46	0	0xE68	闇の歴史跡	Vestigios de la historia oscura	Vestigios de la historia oscura	CM524	COINCIDE
+base/dungeon.dat	47	0	0xEB8	飽食者のアギト	Fauces del glotón	Las fauces del glotón	CM521	UNIFICAR_CON_GUION
+base/dungeon.dat	48	0	0xF08	永久なる暗黒	Oscuridad eterna	Tinieblas eternas	CM522	UNIFICAR_CON_GUION
+base/dungeon.dat	49	0	0xF58	亡者の断末魔	Estertor de los muertos	La agonía de los difuntos	CM523	UNIFICAR_CON_GUION
+base/dungeon.dat	50	0	0xFA8	闇の歴史跡	Vestigios de la historia oscura	Vestigios de la historia oscura	CM524	COINCIDE
+base/dungeon.dat	51	0	0xFF8	第１回戦	Primera ronda	Primera ronda	CM621	COINCIDE
+base/dungeon.dat	52	0	0x1048	第２回戦	Segunda ronda	Segunda ronda	CM622	COINCIDE
+base/dungeon.dat	53	0	0x1098	第３回戦	Tercera ronda	Tercera ronda	CM623	COINCIDE
+base/dungeon.dat	54	0	0x10E8	第４回戦	Cuarta ronda	Cuarta ronda	CM624	COINCIDE
+base/dungeon.dat	55	0	0x1138	第５回戦	Quinta ronda	Quinta ronda	CM721	COINCIDE
+base/dungeon.dat	56	0	0x1188	準決勝戦	Semifinal	Semifinal	CM722	COINCIDE
+base/dungeon.dat	57	0	0x11D8	決勝戦	Final	Final	CM723	COINCIDE
+base/dungeon.dat	59	0	0x1278	第１回戦	Primera ronda	Primera ronda	CM621	COINCIDE
+base/dungeon.dat	60	0	0x12C8	第２回戦	Segunda ronda	Segunda ronda	CM622	COINCIDE
+base/dungeon.dat	61	0	0x1318	第３回戦	Tercera ronda	Tercera ronda	CM623	COINCIDE
+base/dungeon.dat	62	0	0x1368	第４回戦	Cuarta ronda	Cuarta ronda	CM624	COINCIDE
+base/dungeon.dat	63	0	0x13B8	第５回戦	Quinta ronda	Quinta ronda	CM721	COINCIDE
+base/dungeon.dat	64	0	0x1408	準決勝戦	Semifinal	Semifinal	CM722	COINCIDE
+base/dungeon.dat	65	0	0x1458	決勝戦	Final	Final	CM723	COINCIDE
+base/dungeon.dat	68	0	0x1548	敗者断罪場	Patíbulo de los vencidos	Lugar de condena de los vencidos	CM821	UNIFICAR_CON_GUION
+base/dungeon.dat	69	0	0x1598	後悔の語り部	Cronista del arrepentimiento	El narrador del arrepentimiento	CM822	UNIFICAR_CON_GUION
+base/dungeon.dat	70	0	0x15E8	勝者暗殺場	Lugar de asesinato de los vencedores	Lugar de asesinato de los vencedores	CM823	COINCIDE
+base/dungeon.dat	71	0	0x1638	腐敗する審判室	Sala del juicio corrupto	Sala del juicio corrompido	CM824	UNIFICAR_CON_GUION
+base/dungeon.dat	72	0	0x1688	闘技場地下祭壇	Altar subterráneo de la arena	Altar subterráneo del coliseo	CM810	UNIFICAR_CON_GUION
+base/dungeon.dat	74	0	0x1728	敗者断罪場	Patíbulo de los vencidos	Lugar de condena de los vencidos	CM821	UNIFICAR_CON_GUION
+base/dungeon.dat	75	0	0x1778	後悔の語り部	Cronista del arrepentimiento	El narrador del arrepentimiento	CM822	UNIFICAR_CON_GUION
+base/dungeon.dat	76	0	0x17C8	勝者暗殺場	Lugar de asesinato de los vencedores	Lugar de asesinato de los vencedores	CM823	COINCIDE
+base/dungeon.dat	77	0	0x1818	腐敗する審判室	Sala del juicio corrupto	Sala del juicio corrompido	CM824	UNIFICAR_CON_GUION
+base/dungeon.dat	78	0	0x1868	闘技場地下祭壇	Altar subterráneo de la arena	Altar subterráneo del coliseo	CM810	UNIFICAR_CON_GUION
+base/dungeon.dat	79	0	0x18B8	堕ちた栄都	Capital caída	La ciudad caída	CM921	UNIFICAR_CON_GUION
+base/dungeon.dat	80	0	0x1908	錬金術の墓場	Cementerio de la alquimia	El cementerio de la alquimia	CM922	UNIFICAR_CON_GUION
+base/dungeon.dat	81	0	0x1958	改ざんされし街	Ciudad adulterada	La ciudad adulterada	CM923	UNIFICAR_CON_GUION
+base/dungeon.dat	82	0	0x19A8	牙をむく魔都	Capital demoníaca que muestra los colmillos	La capital demoníaca muestra los colmillos	CM924	UNIFICAR_CON_GUION
+base/dungeon.dat	83	0	0x19F8	堕ちた栄都	Capital caída	La ciudad caída	CM921	UNIFICAR_CON_GUION
+base/dungeon.dat	84	0	0x1A48	錬金術の墓場	Cementerio de la alquimia	El cementerio de la alquimia	CM922	UNIFICAR_CON_GUION
+base/dungeon.dat	85	0	0x1A98	改ざんされし街	Ciudad adulterada	La ciudad adulterada	CM923	UNIFICAR_CON_GUION
+base/dungeon.dat	86	0	0x1AE8	牙をむく魔都	Capital demoníaca que muestra los colmillos	La capital demoníaca muestra los colmillos	CM924	UNIFICAR_CON_GUION
+base/dungeon.dat	87	0	0x1B38	朽ち果てた大地	Tierra en descomposición	La tierra devastada	CM1021	UNIFICAR_CON_GUION
+base/dungeon.dat	88	0	0x1B88	悪夢への誘い	Invitación a la pesadilla	Invitación a la pesadilla	CM1022	COINCIDE
+base/dungeon.dat	89	0	0x1BD8	反逆する精霊	Espíritus rebeldes	Espíritus rebeldes	CM1023	COINCIDE
+base/dungeon.dat	90	0	0x1C28	死者どもの息吹	Aliento de los muertos	El aliento de los muertos	CM1024	UNIFICAR_CON_GUION
+base/dungeon.dat	91	0	0x1C78	朽ち果てた大地	Tierra en descomposición	La tierra devastada	CM1021	UNIFICAR_CON_GUION
+base/dungeon.dat	92	0	0x1CC8	悪夢への誘い	Invitación a la pesadilla	Invitación a la pesadilla	CM1022	COINCIDE
+base/dungeon.dat	93	0	0x1D18	反逆する精霊	Espíritus rebeldes	Espíritus rebeldes	CM1023	COINCIDE
+base/dungeon.dat	94	0	0x1D68	死者どもの息吹	Aliento de los muertos	El aliento de los muertos	CM1024	UNIFICAR_CON_GUION
+base/dungeon.dat	95	0	0x1DB8	賢者の挑戦状	Desafío del sabio	El desafío del sabio	CM1121	UNIFICAR_CON_GUION
+base/dungeon.dat	96	0	0x1E08	知恵くらべ	Duelo de ingenio	Duelo de ingenio	CM1122	COINCIDE
+base/dungeon.dat	97	0	0x1E58	諦めには死を	Muerte a quien se rinda	Muerte a quien se rinda	CM1123	COINCIDE
+base/dungeon.dat	98	0	0x1EA8	冒涜者の野心	Ambición del profanador	La ambición del profanador	CM1124	UNIFICAR_CON_GUION
+base/dungeon.dat	99	0	0x1EF8	邪なる誘惑	Tentación maligna	Tentación maligna	CM1125	COINCIDE
+base/dungeon.dat	100	0	0x1F48	ゆがんだ知識渦	Vórtice de saber deformado	Vórtice de conocimiento deforme	CM1126	UNIFICAR_CON_GUION
+base/dungeon.dat	101	0	0x1F98	神の交信塔	Torre de comunicación divina	Torre de comunión divina	CM1127	UNIFICAR_CON_GUION
+base/dungeon.dat	102	0	0x1FE8	神の交信塔	Torre de comunicación divina	Torre de comunión divina	CM1127	UNIFICAR_CON_GUION
+base/dungeon.dat	103	0	0x2038	賢者の挑戦状	Desafío del sabio	El desafío del sabio	CM1121	UNIFICAR_CON_GUION
+base/dungeon.dat	104	0	0x2088	知恵くらべ	Duelo de ingenio	Duelo de ingenio	CM1122	COINCIDE
+base/dungeon.dat	105	0	0x20D8	諦めには死を	Muerte a quien se rinda	Muerte a quien se rinda	CM1123	COINCIDE
+base/dungeon.dat	106	0	0x2128	冒涜者の野心	Ambición del profanador	La ambición del profanador	CM1124	UNIFICAR_CON_GUION
+base/dungeon.dat	107	0	0x2178	邪なる誘惑	Tentación maligna	Tentación maligna	CM1125	COINCIDE
+base/dungeon.dat	108	0	0x21C8	ゆがんだ知識渦	Vórtice de saber deformado	Vórtice de conocimiento deforme	CM1126	UNIFICAR_CON_GUION
+base/dungeon.dat	109	0	0x2218	神の交信塔	Torre de comunicación divina	Torre de comunión divina	CM1127	UNIFICAR_CON_GUION
+base/dungeon.dat	110	0	0x2268	魔王の気配	Presencia del rey demonio	La presencia del rey demonio	CM1221	UNIFICAR_CON_GUION
+base/dungeon.dat	111	0	0x22B8	魔水晶の迷宮	Laberinto de cristal demoníaco	Laberinto de cristales demoníacos	CM1222	UNIFICAR_CON_GUION
+base/dungeon.dat	112	0	0x2308	神秘の罠	Trampa misteriosa	Trampa misteriosa	CM1223	COINCIDE
+base/dungeon.dat	113	0	0x2358	踊る愚者たち	Danza de los necios	La danza de los necios	CM1224	UNIFICAR_CON_GUION
+base/dungeon.dat	114	0	0x23A8	死神のあぎと	Fauces de la muerte	Las fauces de la muerte	CM1225	UNIFICAR_CON_GUION
+base/dungeon.dat	115	0	0x23F8	ゼノン城城門	Puerta del castillo de Zenon	Puerta del castillo de Zenon	CM1226	COINCIDE
+base/dungeon.dat	116	0	0x2448	魔王の気配	Presencia del rey demonio	La presencia del rey demonio	CM1221	UNIFICAR_CON_GUION
+base/dungeon.dat	117	0	0x2498	魔水晶の迷宮	Laberinto de cristal demoníaco	Laberinto de cristales demoníacos	CM1222	UNIFICAR_CON_GUION
+base/dungeon.dat	118	0	0x24E8	神秘の罠	Trampa misteriosa	Trampa misteriosa	CM1223	COINCIDE
+base/dungeon.dat	119	0	0x2538	踊る愚者たち	Danza de los necios	La danza de los necios	CM1224	UNIFICAR_CON_GUION
+base/dungeon.dat	120	0	0x2588	死神のあぎと	Fauces de la muerte	Las fauces de la muerte	CM1225	UNIFICAR_CON_GUION
+base/dungeon.dat	121	0	0x25D8	ゼノン城城門	Puerta del castillo de Zenon	Puerta del castillo de Zenon	CM1226	COINCIDE
+base/dungeon.dat	122	0	0x2628	魔王神の狂宴	Festín delirante del Dios de los Reyes Demonio	El festín demente del Dios de los Reyes Demonio	CM1301	UNIFICAR_CON_GUION
+base/dungeon.dat	123	0	0x2678	試練の刻	Hora de la prueba	La hora de la prueba	CM1302	UNIFICAR_CON_GUION
+base/dungeon.dat	124	0	0x26C8	魔王殺しの回廊	Corredor del matarreyes demoníacos	El corredor del matarreyes demonio	CM1303	UNIFICAR_CON_GUION
+base/dungeon.dat	125	0	0x2718	最期の決意	Resolución final	La resolución final	CM1304	UNIFICAR_CON_GUION
+base/dungeon.dat	126	0	0x2768	最期の決意	Resolución final	La resolución final	CM1304	UNIFICAR_CON_GUION
+base/dungeon.dat	127	0	0x27B8	ゼノン城謁見の間	Sala de audiencias del castillo de Zenon	Sala de audiencias del castillo de Zenon	CM1305	COINCIDE
+base/dungeon.dat	129	0	0x2858	魔王神の狂宴	Festín delirante del Dios de los Reyes Demonio	El festín demente del Dios de los Reyes Demonio	CM1301	UNIFICAR_CON_GUION
+base/dungeon.dat	130	0	0x28A8	試練の刻	Hora de la prueba	La hora de la prueba	CM1302	UNIFICAR_CON_GUION
+base/dungeon.dat	131	0	0x28F8	魔王殺しの回廊	Corredor del matarreyes demoníacos	El corredor del matarreyes demonio	CM1303	UNIFICAR_CON_GUION
+base/dungeon.dat	132	0	0x2948	最期の決意	Resolución final	La resolución final	CM1304	UNIFICAR_CON_GUION
+base/dungeon.dat	133	0	0x2998	最期の決意	Resolución final	La resolución final	CM1304	UNIFICAR_CON_GUION
+base/dungeon.dat	134	0	0x29E8	ゼノン城謁見の間	Sala de audiencias del castillo de Zenon	Sala de audiencias del castillo de Zenon	CM1305	COINCIDE
+base/dungeon.dat	188	0	0x3AC8	プレネール	Pleinair	Pleinair	DLC02	COINCIDE
+base/dungeon.dat	189	0	0x3B18	アルマース	Almaz	Almaz	DLC03	COINCIDE
+base/dungeon.dat	190	0	0x3B68	サファイア	Sapphire	Sapphire	DLC04	COINCIDE
+base/dungeon.dat	191	0	0x3BB8	ダークエクレール	Dark Eclair	Dark Eclair	DLC05	COINCIDE
+base/dungeon.dat	192	0	0x3C08	ギグ	Gig	Gig	DLC06	COINCIDE
+base/dungeon.dat	193	0	0x3C58	アッシュ	Ash	Ash	DLC07	COINCIDE
+base/dungeon.dat	194	0	0x3CA8	マローネ	Marona	Marona	DLC08	COINCIDE
+base/dungeon.dat	195	0	0x3CF8	ミアベル	Miabel	Miabel	DLC09	COINCIDE
+base/dungeon.dat	196	0	0x3D48	プラム	Pram	Pram	DLC10	COINCIDE
