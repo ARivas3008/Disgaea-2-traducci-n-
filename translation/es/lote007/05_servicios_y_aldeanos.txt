@@ -1,0 +1,319 @@
+DISGAEA 2 PORTABLE — LOTE 007 — Parte 5
+Fuente: líneas 25804–26649. Versión de lectura; revisión técnica pendiente. Se conservan variantes de un mismo evento mediante su registro y desplazamiento.
+
+[Evento 2002074 | talk01_jp.dat | registro 205 | 0x10FE9 | 17 ocurrencias]
+Interlocutor no identificado (rostro 1030): ¿Qué quieres saber?
+Interlocutor no identificado:
+・¿Qué es una acusación?
+・Cómo ser juzgado
+・Ventajas de los antecedentes penales
+・Borrar antecedentes penales
+・Volver
+[Evento 2002085 | talk01_jp.dat | registro 206 | 0x11087 | 17 ocurrencias]
+Interlocutor no identificado (rostro 1030): 【Tutorial: ¿Qué es una acusación?】
+Una «Acusación» es un registro delictivo que te notifica el Tribunal Demoníaco. Cuando cometes una maldad y cumples ciertas condiciones, te envían una acusación. No tienes por qué sorprenderte ni entristecerte cuando llegue. Para un demonio, recibirla es un honor.
+[Evento 2002086 | talk01_jp.dat | registro 207 | 0x1118D | 13 ocurrencias]
+Interlocutor no identificado (rostro 1030): 【Tutorial: cómo ser juzgado】
+Cuando recibas una acusación, ve al encargado del Mundo de los Objetos. En la acusación vive un habitante llamado «Especialista en juicios». Por ejemplo, si sus estadísticas indican «Especialista en juicios 7», significa que el tribunal está en el séptimo piso subterráneo. Allí encontrarás la puerta del tribunal: entra, recibe el juicio y obtén tus «antecedentes penales».
+Por cierto, aunque la acusación vaya dirigida al señor Adell, si quien atraviesa la puerta del tribunal es la señorita Rozalin, el delito se le atribuirá a ella.
+Rozalin: ¿A-así es? Cargarle los delitos a otra persona es inadmisible.
+Interlocutor no identificado (rostro 1030): No tanto. Tener antecedentes penales tiene sus ventajas.
+[Evento 2002087 | talk01_jp.dat | registro 208 | 0x11401 | 17 ocurrencias]
+Interlocutor no identificado (rostro 1030): 【Tutorial: ventajas de los antecedentes penales】
+Las ventajas de los antecedentes penales son las dos siguientes:
+1. Comprar más barato en las tiendas.
+2. Conseguir que se aprueben las propuestas con mayor facilidad.
+Creo que también habrá otras ventajas nada desdeñables a medida que os hagáis más fuertes. Bueno, si también quieres ser un demonio respetable, aspira al menos a tener unos veinte antecedentes penales.
+[Evento 2002088 | talk01_jp.dat | registro 209 | 0x11534 | 17 ocurrencias]
+Interlocutor no identificado (rostro 1030): 【Tutorial: borrar antecedentes penales】
+Para un demonio los antecedentes son un orgullo, pero, si no los quieres de ninguna manera, también puedes borrarlos.
+Solo tienes que conseguir que en la asamblea se apruebe la propuesta «Reencarnarme en Prinny para expiar mis delitos».
+Al reencarnarte en Prinny desaparecerán tus antecedentes, pero conservarás las ventajas de los que habías acumulado, así que no te preocupes.
+Si te lo propones, quizá puedas obtener ventajas superiores a las normales repitiendo la reencarnación en Prinny...
+[Evento 2002485 | talk01_jp.dat | registro 210 | 0x116BF | 17 ocurrencias]
+Prinny: Soy el cartero, colega... ¿Serás digno de recibir mi correspondencia, colega...?
+Interlocutor no identificado:
+・Recoger acusaciones
+・Escuchar la explicación
+・Volver
+[Evento 2002550 | talk01_jp.dat | registro 211 | 0x11757 | 17 ocurrencias]
+Prinny: En este país no eres más que un bebé, colega...
+Interlocutor no identificado:
+・¿Qué es una acusación?
+・Cómo ser juzgado
+・Ventajas de los antecedentes penales
+・Borrar antecedentes penales
+・Volver
+[Evento 2002551 | talk01_jp.dat | registro 212 | 0x11801 | 17 ocurrencias]
+Prinny: 【Tutorial: ¿Qué es una acusación?】
+Solo tu propia fuerza puede abrirte camino, colega... Depender de otros es inadmisible, colega.
+[Evento 2002552 | talk01_jp.dat | registro 213 | 0x1187D | 17 ocurrencias]
+Prinny: 【Tutorial: cómo ser juzgado】
+Hum... ¿Ni siquiera sabes eso, colega...? Hay que ver que te hayas atrevido a visitar nuestro país, colega.
+[Evento 2002553 | talk01_jp.dat | registro 214 | 0x11909 | 17 ocurrencias]
+Prinny: 【Tutorial: ventajas de los antecedentes penales】
+¿Eres idiota, colega? Si tienes tiempo para preguntar, actúa, colega.
+[Evento 2002554 | talk01_jp.dat | registro 215 | 0x1197D | 17 ocurrencias]
+Prinny: 【Tutorial: borrar antecedentes penales】
+¡No soporto esa actitud tuya de creer que basta con preguntárselo todo a los demás, colega!
+[Evento 2002076 | talk01_jp.dat | registro 221 | 0x11A28 | 17 ocurrencias]
+¿Zarpar hacia el mundo demoníaco de otra dimensión?
+・Emprender la travesía
+・No zarpar, no vaya a arrepentirme
+[Evento 2002077 | talk01_jp.dat | registro 222 | 0x11A9B | 17 ocurrencias]
+¿Regresar a la dimensión original?
+・Regresar a la dimensión original
+・Quedarme un poco más
+[Evento 2002078 | talk01_jp.dat | registro 223 | 0x11B0B | 17 ocurrencias]
+Parece que el navío dimensional todavía no está listo para zarpar...
+[Evento 2002079 | talk01_jp.dat | registro 224 | 0x11B5D | 17 ocurrencias]
+¡Has reunido todos los fragmentos del mapa y descubierto la ubicación de la Tierra de los Shura!
+Has obtenido el «Navío dimensional» que conduce a la Tierra de los Shura.
+[Evento 2002665 | talk01_jp.dat | registro 225 | 0x11BF3 | 17 ocurrencias]
+Hay un navío magnífico. ¡Impresionante!
+[Evento 2002601 | talk01_jp.dat | registro 228 | 0x11C47 | 13 ocurrencias]
+Interlocutor no identificado (rostro 3701): Te estaba esperando. ¡Vamos, recibe mi obra maestra!
+[Evento 2002602 | talk01_jp.dat | registro 229 | 0x11CA5 | 13 ocurrencias]
+Interlocutor no identificado (rostro 3701): ¿Qué te parece mi obra maestra?
+[Evento 2002661 | talk01_jp.dat | registro 234 | 0x11D03 | 13 ocurrencias]
+Rozalin: ¿Hm? ¿Qué es esto?
+Adell: Es una «Puerta del espacio-tiempo».
+Rozalin: ¿Puerta del espacio-tiempo?
+Adell: Un dispositivo de teletransporte que te permite desplazarte al instante a diversos lugares del mundo.
+Rozalin: Vaya. Qué artefacto tan práctico.
+Adell: Puedes trasladarte a cualquier lugar que conozcas. Aunque sea la fortaleza del rey demonio... Vamos, llévame cuanto antes ante el rey demonio Zenon.
+Rozalin: ...L-lo sé.
+[Evento 2002664 | talk01_jp.dat | registro 235 | 0x11E9D | 13 ocurrencias]
+Rozalin: ¿Hm? ¿Qué es esto?
+Adell: Es una «Puerta del espacio-tiempo»... Un dispositivo de teletransporte que te permite desplazarte al instante a diversos lugares del mundo. Si quieres ir a otro lugar, habla con la «Barquera del espacio-tiempo».
+[Evento 2002662 | talk01_jp.dat | registro 236 | 0x11F84 | 13 ocurrencias]
+Hay una puerta del espacio-tiempo.
+Para trasladarte a otro lugar, habla con la «Barquera del espacio-tiempo».
+[Evento 2002663 | talk01_jp.dat | registro 237 | 0x11FF8 | 13 ocurrencias]
+Hay una puerta del espacio-tiempo.
+[Evento 2002671 | talk01_jp.dat | registro 246 | 0x12072 | 17 ocurrencias]
+Interlocutor no identificado (rostro 2930): Soy un viajero que recorre el mundo para conocer el propósito de la existencia de los demonios. ¿Oh? ¿Tendríais la bondad de mostrarme ese fragmento de mapa que lleváis? Vaya, esto es... Mmm. Parece ser un mapa que señala el camino a una tierra legendaria, de la que los guerreros hablan desde tiempos remotos. Cuando hayáis reunido todos los fragmentos, emprenderéis un viaje hacia un mundo nuevo. Je, je, je...
+[Evento 2002672 | talk01_jp.dat | registro 247 | 0x121FB | 17 ocurrencias]
+Interlocutor no identificado (rostro 2930): Cuando hayáis reunido todos los fragmentos, emprenderéis un viaje hacia un mundo nuevo. Je, je, je...
+[Evento 2002673 | talk01_jp.dat | registro 248 | 0x12267 | 17 ocurrencias]
+Interlocutor no identificado (rostro 2930): Eso es, se me ha ocurrido una buena idea. ¿Por qué no entráis en el Mundo de los Objetos llevando los fragmentos del mapa? Quizá acuda una tripulación pirata en busca del mapa... Je, je, je.
+[Evento 2002674 | talk01_jp.dat | registro 249 | 0x1231F | 17 ocurrencias]
+Interlocutor no identificado (rostro 2930): Según mi red de informadores, al parecer existen más de diez fragmentos del mapa. Será arduo, pero os deseo mucha suerte.
+[Evento 2002680 | talk01_jp.dat | registro 250 | 0x123AC | 17 ocurrencias]
+Interlocutor no identificado (rostro 2930): Je, je, je, os estaba esperando. Parece que habéis reunido todos los fragmentos del mapa. Aunque quizá sea una intromisión por mi parte, he preparado personalmente un navío para que podáis viajar a la tierra legendaria. No tengáis reparo alguno. Me he tomado esa libertad porque creo que sois la persona que ha de continuar mi propósito... Je, je, je.
+[Evento 2002681 | talk01_jp.dat | registro 251 | 0x124B9 | 17 ocurrencias]
+Interlocutor no identificado (rostro 2930): Vamos, vamos, con la cabeza bien alta. Zarpad rumbo a la tierra legendaria.
+[Evento 2002682 | talk01_jp.dat | registro 252 | 0x12505 | 17 ocurrencias]
+Interlocutor no identificado (rostro 2930): ¿Qué os ha parecido la tierra legendaria? ¿No habéis vislumbrado una parte del propósito de la existencia de los demonios...? Je, je, je.
+[Evento 2002683 | talk01_jp.dat | registro 253 | 0x12576 | 17 ocurrencias]
+Interlocutor no identificado (rostro 2930): El navío dimensional está en mantenimiento. Os ruego que me disculpéis...
+[Evento 2002684 | talk01_jp.dat | registro 254 | 0x125AA | 17 ocurrencias]
+Interlocutor no identificado (rostro 2930): El navío dimensional está en mantenimiento. Os ruego que me disculpéis...
+[Evento 2002685 | talk01_jp.dat | registro 255 | 0x125DE | 17 ocurrencias]
+Interlocutor no identificado (rostro 2930): El navío dimensional está en mantenimiento. Os ruego que me disculpéis...
+[Evento 2002690 | talk01_jp.dat | registro 256 | 0x12612 | 17 ocurrencias]
+Hay un botón sospechoso.
+¿Pulsarlo?
+Sí
+No
+[Evento 2002691 | talk01_jp.dat | registro 257 | 0x1265F | 17 ocurrencias]
+Hay un botón sospechoso.
+¿Pulsarlo?
+Sí
+No
+[Evento 2002692 | talk01_jp.dat | registro 258 | 0x126AC | 17 ocurrencias]
+Hay un botón sospechoso.
+¿Pulsarlo?
+Sí
+No
+[Evento 2002693 | talk01_jp.dat | registro 259 | 0x126F9 | 17 ocurrencias]
+Hay un botón sospechoso.
+¿Pulsarlo?
+Sí
+No
+[Evento 2002694 | talk01_jp.dat | registro 260 | 0x12746 | 17 ocurrencias]
+Hay un botón sospechoso.
+¿Pulsarlo?
+Sí
+No
+[Evento 2002698 | talk01_jp.dat | registro 261 | 0x12793 | 13 ocurrencias]
+Hay una tumba.
+«Aquí yace Tenpei».
+[Evento 2002698 | talk01_jp.dat | registro 262 | 0x127DD | 13 ocurrencias]
+Interlocutor no identificado (rostro 2932): ¡Esta es la tienda de música! ♪ ¡Escucha mis mejores canciones hasta quedar satisfecho, camarada!
+[Evento 2002686 | talk01_jp.dat | registro 263 | 0x12841 | 13 ocurrencias]
+Interlocutor no identificado (rostro 2932): 【Tutorial: tienda de música】
+¿Te gusta alguna canción? Si ya la has comprado, la interpretaré cuantas veces quieras. Cuando quieras comprar una canción, búscame en una habitación del Mundo de los Objetos.
+También puedes establecer las canciones compradas como música de fondo (BGM) del Mundo de los Objetos. Espero que disfrutes explorando el juego a fondo.
+Por cierto, solo puedes comprarme canciones que ya hayas escuchado. Recorre el mundo demoníaco y escucha muchas canciones distintas.
+Interlocutor no identificado: Para celebrar el comienzo de tu aventura y desearte un buen viaje, te regalo esta canción.
+[Evento 2002688 | talk01_jp.dat | registro 265 | 0x12A28 | 17 ocurrencias]
+Prinny: ¡Esta es la tienda de música, colega! ♪ ¡Escucha mis mejores canciones hasta quedar satisfecho, camarada, colega!
+[Evento 2002689 | talk01_jp.dat | registro 266 | 0x12A92 | 17 ocurrencias]
+Prinny: 【Tutorial: tienda de música】
+¿Te gusta alguna canción, colega? Si ya la has comprado, la interpretaré cuantas veces quieras, colega. Cuando quieras comprar una canción, búscame en una habitación del Mundo de los Objetos, colega.
+También puedes establecer las canciones compradas como música de fondo (BGM) del Mundo de los Objetos, colega. ¡Disfruta explorando el juego a fondo, colega!
+Por cierto, solo puedes comprarme canciones que ya hayas escuchado, colega. ¡Recorre el mundo demoníaco y escucha muchas canciones distintas, colega!
+[Evento 2002699 | talk01_jp.dat | registro 267 | 0x12C38 | 13 ocurrencias]
+Hay una tumba.
+«Aquí yace Scribe».
+[Evento 2002752 | talk01_jp.dat | registro 272 | 0x12CA8 | 13 ocurrencias]
+Interlocutor no identificado (rostro 1120): ¡Encantado de conoceros! Soy del periódico de Veldime. ¡Confíadme la recopilación de información! Nuestra empresa recoge toda clase de información sobre Veldime y la conserva en sus registros. Por supuesto, también sobre vosotros. Si queréis consultar los archivos, preguntadme. Os los mostraré cuando queráis.
+Puedo mostraros tres tipos de archivos: «Registro de colección», «Registro demoníaco» y «Enciclopedia».
+En primer lugar, el «Registro de colección» contiene información sobre los objetos que habéis conseguido. Una vez obtenido un objeto, no se borrará del archivo aunque os deshagáis de él.
+A continuación, el «Registro demoníaco» recoge vuestras acciones en el mundo demoníaco. Creo que os servirá de referencia para dominar la senda del juego exhaustivo.
+Por último, la «Enciclopedia» contiene información sobre los personajes que ya podéis crear. Incluye también curiosidades exclusivas, así que echadle un vistazo si os apetece.
+No son más que registros, pero, si aspiráis a ser los más temibles del mundo demoníaco, aprovechad estos archivos.
+¿Qué archivo queréis consultar?
+Interlocutor no identificado:
+・Registro de colección
+・Registro demoníaco
+・Enciclopedia
+・Escuchar la explicación
+・Volver
+[Evento 2002750 | talk01_jp.dat | registro 273 | 0x130B1 | 13 ocurrencias]
+Interlocutor no identificado (rostro 1120): Hola, soy del periódico de Veldime. ¿Qué archivo queréis consultar?
+Interlocutor no identificado:
+・Registro de colección
+・Registro demoníaco
+・Enciclopedia
+・Escuchar la explicación
+・Volver
+[Evento 2002751 | talk01_jp.dat | registro 274 | 0x1316D | 13 ocurrencias]
+Interlocutor no identificado (rostro 1120): 【Tutorial: oficina de registros】
+Me presento de nuevo. Soy del periódico de Veldime. ¡Confíadme la recopilación de información! Nuestra empresa recoge toda clase de información sobre Veldime y la conserva en sus registros. Por supuesto, también sobre vosotros. Si queréis consultar los archivos, preguntadme. Os los mostraré cuando queráis.
+Os explicaré ahora el contenido de los archivos que puedo mostraros.
+En primer lugar, el «Registro de colección» contiene información sobre los objetos que habéis conseguido. Una vez obtenido un objeto, no se borrará del archivo aunque os deshagáis de él.
+A continuación, el «Registro demoníaco» recoge vuestras acciones en el mundo demoníaco. Creo que os servirá de referencia para dominar la senda del juego exhaustivo.
+Por último, la «Enciclopedia» contiene información sobre los personajes que ya podéis crear. Incluye también curiosidades exclusivas, así que echadle un vistazo si os apetece.
+No son más que registros, pero, si aspiráis a ser los más temibles del mundo demoníaco, aprovechad estos archivos.
+Si puedo ayudaros, habrá merecido la pena mi trabajo.
+[Evento 2002556 | talk01_jp.dat | registro 275 | 0x13531 | 17 ocurrencias]
+Prinny: ¿También tú recorres la senda de los Shura, colega...?
+Interlocutor no identificado:
+・Registro de colección
+・Registro demoníaco
+・Enciclopedia
+・Escuchar la explicación
+・Volver
+[Evento 2002557 | talk01_jp.dat | registro 276 | 0x135C5 | 17 ocurrencias]
+Prinny: 【Tutorial: oficina de registros】
+Je, je, je... Comparados con los de nosotros, los Shura, tus registros no son más que motivo de risa, colega.
+[Evento 2002800 | talk01_jp.dat | registro 277 | 0x1363D | 17 ocurrencias]
+Hay una tumba.
+«Aquí yace Colorful». [Comilla inicial ausente en la fuente.]
+[Evento 2002800 | talk01_jp.dat | registro 278 | 0x13685 | 17 ocurrencias]
+Interlocutor no identificado (rostro 2170): ¡Hola! ¿Qué tal si cambias de color para variar un poco?
+Interlocutor no identificado:
+・Cambiar de color
+・Escuchar la explicación
+・Volver
+[Evento 2002815 | talk01_jp.dat | registro 279 | 0x13714 | 17 ocurrencias]
+Interlocutor no identificado (rostro 2170): 【Tutorial: cambio de color】
+Aquí puedes cambiar el color del personaje seleccionado. Sin embargo, solo puedes elegir los colores de los rangos que hayas desbloqueado.
+Puedes cambiarlo cuantas veces quieras, pero te cobraremos una cantidad cada vez.
+¡Tiñe a tu personaje favorito con el color que más te guste! [￥]
+[Evento 2002558 | talk01_jp.dat | registro 280 | 0x1384B | 17 ocurrencias]
+Prinny: Mientras perfeccionas tu senda, tampoco está mal variar un poco de vez en cuando, colega...
+Interlocutor no identificado:
+・Permíteme cambiar de color
+・Permíteme escuchar la explicación
+・Volver
+[Evento 2002559 | talk01_jp.dat | registro 281 | 0x138EE | 17 ocurrencias]
+Prinny: 【Tutorial: cambio de color】
+Hum... ¿Qué pretendes preguntándome eso?
+[Evento 2002106 | talk01_jp.dat | registro 307 | 0x140B6 | 13 ocurrencias]
+Papá: ¡Qué alegría que Taro y Hanako estén a salvo! Muchas gracias, señorita Rozalin.
+Rozalin: Y-yo no hice sino lo que correspondía. No hay necesidad de agradecerme nada.
+[Evento 2002106 | talk01_jp.dat | registro 308 | 0x14166 | 13 ocurrencias]
+Papá: ¡Qué alegría que Taro y Hanako estén a salvo! Muchas gracias, señorita Rozalin.
+[Evento 2002113 | talk01_jp.dat | registro 319 | 0x1495D | 13 ocurrencias]
+Interlocutor no identificado (rostro 6300): ...Adell. Cuando termine la lucha, hay algo que debo contarte.
+Adell: ¿Q-qué pasa, tan solemne de repente...?
+Interlocutor no identificado (rostro 6300): Escucha, Adell. Vuelve con vida sin falta.
+Adell: ...Sí, por supuesto.
+[Evento 2002113 | talk01_jp.dat | registro 320 | 0x14A43 | 13 ocurrencias]
+Interlocutor no identificado (rostro 6300): ...Adell. Cuando termine la lucha, hay algo que debo contarte.
+[Evento 2002113 | talk01_jp.dat | registro 321 | 0x14AA9 | 13 ocurrencias]
+Interlocutor no identificado (rostro 6300): Me desespera no poder hacer nada, pero quisiera serte de alguna ayuda... Quiero que utilices esto.
+Adell: Esto es...
+Interlocutor no identificado (rostro 6300): Volved todos con vida sin falta.
+Adell: Sí... Te lo prometo.
+[Evento 2002113 | talk01_jp.dat | registro 322 | 0x14B95 | 13 ocurrencias]
+Interlocutor no identificado (rostro 6300): Volved todos con vida sin falta.
+[Evento 2002126 | talk01_jp.dat | registro 348 | 0x152C1 | 13 ocurrencias]
+Mamá: Je, je, je. Parece que las cosas van muy bien con Rozy, cariño. [￥]
+Adell: ¡¿Q-qué quieres decir con eso?!
+Rozalin: ¡A-así es! ¡Adell y yo somos enemigos!
+[Evento 2002126 | talk01_jp.dat | registro 349 | 0x15372 | 13 ocurrencias]
+Mamá: Je, je, je. Parece que las cosas van muy bien con Rozy, cariño. [￥]
+[Evento 2002133 | talk01_jp.dat | registro 360 | 0x15A11 | 13 ocurrencias]
+Mamá: Adell, cariño. Habíamos olvidado algo importante. Pero todavía no te lo contaré. Antes tienes algo que llevar a término...
+Hanako: ¡Ya está otra vez poniéndose seria! Eso no es propio de mamá.
+Taro: ¿No será que está presumiendo porque es el último episodio?
+Mamá: ¡Cállense! ¡No se burlen! Hasta mamá tiene momentos en los que se pone seria.
+[Evento 2002133 | talk01_jp.dat | registro 361 | 0x15B96 | 13 ocurrencias]
+Mamá: Adell, cariño. Habíamos olvidado algo importante. Pero todavía no te lo contaré. Antes tienes algo que llevar a término...
+[Evento 2002133 | talk01_jp.dat | registro 362 | 0x15C47 | 13 ocurrencias]
+Mamá: Es la última vez que salís a luchar, ¡así que hacedlo bien! ...Toma esto y úsalo como amuleto. Buen viaje. Os esperaré con una comida deliciosa.
+Adell: ...Gracias. Volveré sin falta.
+[Evento 2002133 | talk01_jp.dat | registro 363 | 0x15D4D | 13 ocurrencias]
+Mamá: Buen viaje. Os esperaré con una comida deliciosa.
+[Evento 2002508 | talk01_jp.dat | registro 404 | 0x1681A | 13 ocurrencias]
+Hay una tumba.
+«Aquí cayó Amos».
+[Evento 2002166 | talk01_jp.dat | registro 412 | 0x16DFA | 13 ocurrencias]
+Interlocutor no identificado (rostro 2906): Qué raro, colega. Ya no consigo ponerme en contacto con los demás Prinnies, colega. ¿Dónde están todos, colega?
+[Evento 2002173 | talk01_jp.dat | registro 419 | 0x1740D | 13 ocurrencias]
+Interlocutor no identificado (rostro 2906): Las luchas no sirven más que para dejarte vacío, colega. La paz es lo mejor, colega.
+Etna: Pero si tú solo estás muerto de miedo. ¿A qué viene hacerte el iluminado?
+[Evento 2002173 | talk01_jp.dat | registro 420 | 0x174A9 | 13 ocurrencias]
+Interlocutor no identificado (rostro 2906): Las luchas no sirven más que para dejarte vacío, colega. La paz es lo mejor, colega.
+[Evento 2002509 | talk01_jp.dat | registro 436 | 0x17580 | 13 ocurrencias]
+Hay una tumba.
+«Aquí yace Mariomaru».
+[Evento 2002186 | talk01_jp.dat | registro 445 | 0x17ADA | 13 ocurrencias]
+Interlocutor no identificado (rostro 2901): Hola, Adell. Si te toca enfrentarte a nosotros, contén un poco tus golpes.
+Adell: Eso no puedo prometértelo. Contenerme en un combate serio va en contra de mi manera de actuar.
+[Evento 2002186 | talk01_jp.dat | registro 446 | 0x17B7E | 13 ocurrencias]
+Interlocutor no identificado (rostro 2901): Hola, Adell. Si te toca enfrentarte a nosotros, contén un poco tus golpes.
+[Evento 2002187 | talk01_jp.dat | registro 447 | 0x17BD4 | 13 ocurrencias]
+Interlocutor no identificado (rostro 2901): Adell, has conseguido llegar muy lejos. No cabe duda de que eres un demonio extraordinario.
+Adell: ¡¡Que no soy un demonio!!
+[Evento 2002187 | talk01_jp.dat | registro 448 | 0x17C5C | 13 ocurrencias]
+Interlocutor no identificado (rostro 2901): Adell, has conseguido llegar muy lejos. No cabe duda de que eres un demonio extraordinario.
+[Evento 2002193 | talk01_jp.dat | registro 457 | 0x182C1 | 13 ocurrencias]
+Interlocutor no identificado (rostro 2901): ¡Por fin, el último episodio!
+Hanako: ¿No se te ocurrió una frase mejor?
+Interlocutor no identificado (rostro 2901): ...Perdona. Me he quedado sin ideas.
+[Evento 2002193 | talk01_jp.dat | registro 458 | 0x18342 | 13 ocurrencias]
+Interlocutor no identificado (rostro 2901): ¡Por fin, el último episodio!
+[Evento 2002510 | talk01_jp.dat | registro 474 | 0x183FF | 13 ocurrencias]
+Hay una tumba.
+«Aquí yace Mucho».
+[Evento 2002206 | talk01_jp.dat | registro 485 | 0x18CBA | 13 ocurrencias]
+Interlocutor no identificado (rostro 2902): Oye, oye, escucha. Hoy es el glorioso combate de debut de nuestro «Cuerpo de Guerreros de Holt». ¡Ya que participamos, iremos a por el campeonato! ¡No hay otra!
+[Evento 2002207 | talk01_jp.dat | registro 486 | 0x18D57 | 13 ocurrencias]
+Interlocutor no identificado (rostro 2902): ¡Oye, oye, escucha! ¡Axel me ha dado un autógrafo! ¡Ese Axel que tiene el récord demoníaco de tocar timbres y salir corriendo! ¡Será el tesoro de toda mi vida!
+Rozalin: Quién habría imaginado que de verdad existieran admiradores de ese individuo. El mundo es imprevisible.
+[Evento 2002207 | talk01_jp.dat | registro 487 | 0x18E4E | 13 ocurrencias]
+Interlocutor no identificado (rostro 2902): ¡Oye, oye, escucha! ¡Axel me ha dado un autógrafo! ¡Ese Axel que tiene el récord demoníaco de tocar timbres y salir corriendo! ¡Será el tesoro de toda mi vida!
+[Evento 2002213 | talk01_jp.dat | registro 496 | 0x19603 | 13 ocurrencias]
+Interlocutor no identificado (rostro 2902): ¡Oye, oye, escucha!
+Adell: ¡Perdona! ¡Ahora no estoy para eso!
+Interlocutor no identificado (rostro 2902): ...Bah. Qué aburrido.
+[Evento 2002511 | talk01_jp.dat | registro 512 | 0x19710 | 13 ocurrencias]
+Hay una tumba.
+«Aquí yace Soleil».
+[Evento 2002226 | talk01_jp.dat | registro 522 | 0x19D28 | 13 ocurrencias]
+Interlocutor no identificado (rostro 2903): ¿No habrá algo divertido por ahí? Ojalá ocurriera algún acontecimiento que dejara asombrado al mundo entero...
+[Evento 2002226 | talk01_jp.dat | registro 523 | 0x19D9E | 13 ocurrencias]
+Interlocutor no identificado (rostro 2903): Dicen que el rey demonio Zenon va a celebrar un torneo de artes marciales. Parece que también participarán algunos de esta aldea.
+[Evento 2002233 | talk01_jp.dat | registro 531 | 0x1A254 | 13 ocurrencias]
+Interlocutor no identificado (rostro 2903): Si derrotan al rey demonio Zenon, ¿recuperaremos nuestro cuerpo original en ese mismo instante? Si es así, tienen que avisarme antes. No quiero acabar desnuda de repente.
+Tink: ¡¿C-cómo?! ¡Una información que no puedo dejar pasar!
+[Evento 2002233 | talk01_jp.dat | registro 532 | 0x1A32F | 13 ocurrencias]
+Interlocutor no identificado (rostro 2903): Si derrotan al rey demonio Zenon, ¿recuperaremos nuestro cuerpo original en ese mismo instante? Si es así, tienen que avisarme antes. No quiero acabar desnuda de repente.
+[Evento 2002512 | talk01_jp.dat | registro 548 | 0x1A45F | 13 ocurrencias]
+Hay una tumba.
+«Aquí yace Eurínome».
