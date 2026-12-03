@@ -1,0 +1,261 @@
+recurso	registro	campo	offset	japones	espanol_editorial	estado
+base/magic.dat	0	0	0x12	テスト	Prueba	PROVISIONAL_SISTEMA
+base/magic.dat	0	1	0x29	テスト	Prueba	PROVISIONAL_SISTEMA
+base/magic.dat	1	0	0x82	テスト	Prueba	PROVISIONAL_SISTEMA
+base/magic.dat	1	1	0x99	テスト	Prueba	PROVISIONAL_SISTEMA
+base/magic.dat	2	0	0xF2	三連激	Triple golpe	PROVISIONAL_SISTEMA
+base/magic.dat	2	1	0x109	ヾ拳：三つの急所を正確にとらえる拳技	ヾPuño: técnica que acierta con precisión en tres puntos vitales	PROVISIONAL_SISTEMA
+base/magic.dat	3	0	0x162	残像拳	Puño de la imagen residual	PROVISIONAL_SISTEMA
+base/magic.dat	3	1	0x179	ヾ拳：猛スピードで残像を残しながら一撃必殺！	ヾPuño: ¡golpe mortal a gran velocidad que deja imágenes residuales!	PROVISIONAL_SISTEMA
+base/magic.dat	4	0	0x1D2	獅子王波	Onda del rey león	PROVISIONAL_SISTEMA
+base/magic.dat	4	1	0x1E9	ヾ拳：闘気を相手にぶつける、よくありそうな拳技	ヾPuño: típica técnica que arroja energía de combate al adversario	PROVISIONAL_SISTEMA
+base/magic.dat	5	0	0x242	餓狼粉砕蹴	Patada trituradora del lobo hambriento	PROVISIONAL_SISTEMA
+base/magic.dat	5	1	0x259	ヾ拳：餓えた狼をも粉々にしてしまいそうなキック	ヾPuño: patada capaz de hacer pedazos hasta a un lobo hambriento	PROVISIONAL_SISTEMA
+base/magic.dat	6	0	0x2B2	スペース昇竜撃	Ataque del dragón espacial ascendente	PROVISIONAL_SISTEMA
+base/magic.dat	6	1	0x2C9	ヾ拳：そんな大袈裟な…	ヾPuño: qué exageración…	PROVISIONAL_SISTEMA
+base/magic.dat	7	0	0x322	魔拳ビッグバン	Puño demoníaco Big Bang	PROVISIONAL_SISTEMA
+base/magic.dat	7	1	0x339	ヾ拳：宇宙を破壊するが如き最強の拳技（炎属性）	ヾPuño: técnica suprema que parece destruir el universo (elemento fuego)	PROVISIONAL_SISTEMA
+base/magic.dat	8	0	0x392	ノーウェイアウト	Sin salida	PROVISIONAL_SISTEMA
+base/magic.dat	8	1	0x3A9	ヾ拳：この攻撃から逃げ場無し	ヾPuño: no hay escapatoria de este ataque	PROVISIONAL_SISTEMA
+base/magic.dat	9	0	0x402	一文字スラッシュ	Corte en línea recta	PROVISIONAL_SISTEMA
+base/magic.dat	9	1	0x419	π剣：読んで字の如く、一文字に斬りますよー	πEspada: tal como indica su nombre, corta en línea recta	PROVISIONAL_SISTEMA
+base/magic.dat	10	0	0x472	竜巻破裏剣	Tajo huracán	PROVISIONAL_SISTEMA
+base/magic.dat	10	1	0x489	π剣：ハリケーンを巻き起こし、敵を斬り裂け！（風属性）	πEspada: ¡levanta un huracán y despedaza al enemigo! (elemento viento)	PROVISIONAL_SISTEMA
+base/magic.dat	11	0	0x4E2	月光一閃斬	Tajo lunar	PROVISIONAL_SISTEMA
+base/magic.dat	11	1	0x4F9	π剣：月を背に敵を切るビジュアル重視斬り	πEspada: tajo de gran efecto visual con la luna a la espalda	PROVISIONAL_SISTEMA
+base/magic.dat	12	0	0x552	飛天無双斬	Tajo aéreo sin igual	PROVISIONAL_SISTEMA
+base/magic.dat	12	1	0x569	π剣：空中から斬り貫く天下無双の魔界必殺剣	πEspada: técnica demoníaca incomparable que atraviesa al enemigo desde el aire	PROVISIONAL_SISTEMA
+base/magic.dat	13	0	0x5C2	暗黒剣Ｘの字斬り	Espada oscura: corte en X	PROVISIONAL_SISTEMA
+base/magic.dat	13	1	0x5D9	π剣：昔のえらい人が編み出した超絶暗黒魔界剣	πEspada: técnica demoníaca oscura suprema ideada por alguien importante de antaño	PROVISIONAL_SISTEMA
+base/magic.dat	14	0	0x632	大次元断	Corte dimensional	PROVISIONAL_SISTEMA
+base/magic.dat	14	1	0x649	π剣：空間ごと一刀両断する最強剣技でゴザルよ（星属性）	πEspada: técnica suprema que parte el espacio de un tajo, ¡gozaru! (elemento estelar)	PROVISIONAL_SISTEMA
+base/magic.dat	15	0	0x6A2	超魔王十字斬	Cruz del Superrey Demonio	PROVISIONAL_SISTEMA
+base/magic.dat	15	1	0x6B9	π剣：超魔王の剣を召喚してぶった斬ります	πEspada: invoca la espada del Superrey Demonio y corta con ella	PROVISIONAL_SISTEMA
+base/magic.dat	16	0	0x712	飛雷針	Aguja del rayo volador	PROVISIONAL_SISTEMA
+base/magic.dat	16	1	0x729	π槍：軽やかなジャンプから脳天を貫く痛い技	πLanza: dolorosa técnica que atraviesa la coronilla tras un ágil salto	PROVISIONAL_SISTEMA
+base/magic.dat	17	0	0x782	疾風迅雷	Vendaval relámpago	PROVISIONAL_SISTEMA
+base/magic.dat	17	1	0x799	π槍：スカッと爽快！　チクチク連続突き！	πLanza: ¡qué alivio! ¡Estocadas rápidas y punzantes!	PROVISIONAL_SISTEMA
+base/magic.dat	18	0	0x7F2	落下星	Estrella fugaz	PROVISIONAL_SISTEMA
+base/magic.dat	18	1	0x809	π槍：そのとき、あなたも流れ星になる……	πLanza: entonces tú también te convertirás en estrella fugaz…	PROVISIONAL_SISTEMA
+base/magic.dat	19	0	0x862	タービュレンス	Turbulencia	PROVISIONAL_SISTEMA
+base/magic.dat	19	1	0x879	π槍：竜巻を起こし、天を貫く必殺の槍技（風属性）	πLanza: técnica mortal que levanta un tornado y atraviesa el cielo (elemento viento)	PROVISIONAL_SISTEMA
+base/magic.dat	20	0	0x8D2	真槍神理	Verdad de la lanza divina	PROVISIONAL_SISTEMA
+base/magic.dat	20	1	0x8E9	π槍：達人のみが体得できる秘奥義との噂です	πLanza: según se rumorea, es una técnica secreta reservada a maestros	PROVISIONAL_SISTEMA
+base/magic.dat	21	0	0x942	魔砲流星群	Lluvia de meteoros demoníacos	PROVISIONAL_SISTEMA
+base/magic.dat	21	1	0x959	π槍：宇宙の力ですべてを貫く最強の槍技（炎属性）	πLanza: técnica suprema que lo atraviesa todo con poder cósmico (elemento fuego)	PROVISIONAL_SISTEMA
+base/magic.dat	22	0	0x9B2	ブリュンヒルデ	Brunilda	PROVISIONAL_SISTEMA
+base/magic.dat	22	1	0x9C9	π槍：魂をブチまけろ！	πLanza: ¡desata tu alma!	PROVISIONAL_SISTEMA
+base/magic.dat	23	0	0xA22	スプラインアロー	Flecha spline	PROVISIONAL_SISTEMA
+base/magic.dat	23	1	0xA39	ε弓：後味毒風味のエネルギー波を放出ω（水属性）	εArco: libera una onda de energía con regusto a venenoω (elemento agua)	PROVISIONAL_SISTEMA
+base/magic.dat	24	0	0xA92	ライデンミサイル	Misil Raiden	PROVISIONAL_SISTEMA
+base/magic.dat	24	1	0xAA9	ε弓：電光石火、必中必殺の一撃を放つж	εArco: lanza un golpe certero y letal a velocidad de relámpagoж	PROVISIONAL_SISTEMA
+base/magic.dat	25	0	0xB02	サードスプリット	Triple división	PROVISIONAL_SISTEMA
+base/magic.dat	25	1	0xB19	ε弓：分身して相手を貫く弓技ξ	εArco: técnica que crea dobles y atraviesa al adversarioξ	PROVISIONAL_SISTEMA
+base/magic.dat	26	0	0xB72	ジールレーゲン	Lluvia de proyectiles	PROVISIONAL_SISTEMA
+base/magic.dat	26	1	0xB89	ε弓：雨の如く弓矢を降らす凶悪技〃（炎属性）	εArco: técnica brutal que hace llover flechas〃 (elemento fuego)	PROVISIONAL_SISTEMA
+base/magic.dat	27	0	0xBE2	ドッペルゲンガー	Doppelgänger	PROVISIONAL_SISTEMA
+base/magic.dat	27	1	0xBF9	ε弓：無数に分身して総攻撃する弓技奥義Д	εArco: técnica suprema que crea innumerables dobles para atacar a la vezД	PROVISIONAL_SISTEMA
+base/magic.dat	28	0	0xC52	オメガコメット	Cometa omega	PROVISIONAL_SISTEMA
+base/magic.dat	28	1	0xC69	ε弓：弓を極めた者だけが使える最強秘奥義（水属性）	εArco: técnica secreta suprema reservada a maestros del arco (elemento agua)	PROVISIONAL_SISTEMA
+base/magic.dat	29	0	0xCC2	弩炎竜	Dragón de fuego de ballesta	PROVISIONAL_SISTEMA
+base/magic.dat	29	1	0xCD9	ε弓：高めた闘気が矢を竜に見せるという（炎属性）	εArco: dicen que al elevar la energía de combate la flecha parece un dragón (elemento fuego)	PROVISIONAL_SISTEMA
+base/magic.dat	30	0	0xD32	三連星射	Triple disparo estelar	PROVISIONAL_SISTEMA
+base/magic.dat	30	1	0xD49	η銃：ターゲットロックオン！　三連斉射せよ！	ηArma de fuego: ¡blanco fijado! ¡Dispara tres veces!	PROVISIONAL_SISTEMA
+base/magic.dat	31	0	0xDA2	土竜弾	Bala topo	PROVISIONAL_SISTEMA
+base/magic.dat	31	1	0xDB9	η銃：『土竜』と書いてモグラと読む	ηArma de fuego: se escribe «dragón de tierra» y se lee «topo»	PROVISIONAL_SISTEMA
+base/magic.dat	32	0	0xE12	零距離バスター	Cañón a quemarropa	PROVISIONAL_SISTEMA
+base/magic.dat	32	1	0xE29	η銃：至近距離からフルスロットルで放出！（星属性）	ηArma de fuego: ¡descarga a toda potencia desde muy cerca! (elemento estelar)	PROVISIONAL_SISTEMA
+base/magic.dat	33	0	0xE82	リフレクトレイ	Rayo reflejado	PROVISIONAL_SISTEMA
+base/magic.dat	33	1	0xE99	η銃：嵐のように銃弾を降り注ぐエグい必殺技	ηArma de fuego: técnica brutal que hace llover balas como una tormenta	PROVISIONAL_SISTEMA
+base/magic.dat	34	0	0xEF2	トーテンクロイツ	Totenkreuz	PROVISIONAL_SISTEMA
+base/magic.dat	34	1	0xF09	η銃：もはや銃の技じゃないよね、コレ（炎属性）	ηArma de fuego: esto ya ni siquiera parece una técnica de armas de fuego (elemento fuego)	PROVISIONAL_SISTEMA
+base/magic.dat	35	0	0xF62	インフェルノ	Infierno	PROVISIONAL_SISTEMA
+base/magic.dat	35	1	0xF79	η銃：地獄の業火ですべて消し去る究極最強奥義（炎属性）	ηArma de fuego: técnica suprema que lo borra todo con las llamas infernales (elemento fuego)	PROVISIONAL_SISTEMA
+base/magic.dat	36	0	0xFD2	コキュートス	Cocito	PROVISIONAL_SISTEMA
+base/magic.dat	36	1	0xFE9	η銃：涙も凍る冷気を味わえ！（水属性）	ηArma de fuego: ¡prueba un frío capaz de congelar hasta las lágrimas! (elemento agua)	PROVISIONAL_SISTEMA
+base/magic.dat	37	0	0x1042	岩石くだき	Romperrocas	PROVISIONAL_SISTEMA
+base/magic.dat	37	1	0x1059	π斧：岩をも砕くかもしれないパワフリャな技	πHacha: técnica poderosísima que quizá pueda romper rocas	PROVISIONAL_SISTEMA
+base/magic.dat	38	0	0x10B2	大地裂き	Hendedora de la tierra	PROVISIONAL_SISTEMA
+base/magic.dat	38	1	0x10C9	π斧：文字通り大地を裂き割る強烈な斧技	πHacha: formidable técnica que literalmente parte la tierra	PROVISIONAL_SISTEMA
+base/magic.dat	39	0	0x1122	ブーメランアクス	Hacha bumerán	PROVISIONAL_SISTEMA
+base/magic.dat	39	1	0x1139	π斧：ブーメランのように斧を操る必殺技	πHacha: técnica mortal que maneja el hacha como un bumerán	PROVISIONAL_SISTEMA
+base/magic.dat	40	0	0x1192	乱れ散り花	Flor de pétalos dispersos	PROVISIONAL_SISTEMA
+base/magic.dat	40	1	0x11A9	π斧：激しい連続攻撃で敵を粉砕する破壊技	πHacha: técnica destructiva que pulveriza al enemigo con ataques sucesivos	PROVISIONAL_SISTEMA
+base/magic.dat	41	0	0x1202	グラビトンフレア	Fulgor gravitónico	PROVISIONAL_SISTEMA
+base/magic.dat	41	1	0x1219	π斧：重力を利用して超破壊を生み出す奥義	πHacha: técnica secreta que emplea la gravedad para causar una destrucción extrema	PROVISIONAL_SISTEMA
+base/magic.dat	42	0	0x1272	プラズマ昇天激	Ascensión de plasma	PROVISIONAL_SISTEMA
+base/magic.dat	42	1	0x1289	π斧：異空間ごと破壊し尽くす必殺秘奥義（星属性）	πHacha: técnica secreta mortal que destruye incluso otra dimensión (elemento estelar)	PROVISIONAL_SISTEMA
+base/magic.dat	43	0	0x12E2	デストロイア	Destructora	PROVISIONAL_SISTEMA
+base/magic.dat	43	1	0x12F9	π斧：地面きっちり四分割。結構几帳面なんですね。	πHacha: divide el suelo en cuatro partes exactas. Qué meticuloso.	PROVISIONAL_SISTEMA
+base/magic.dat	44	0	0x1352	ファイア	Fuego	PROVISIONAL_SISTEMA
+base/magic.dat	44	1	0x1369	Э炎の魔力でダメージを与えます（第１段階・炎属性）	ЭInflige daño con la magia del fuego (nivel 1; elemento fuego)	PROVISIONAL_SISTEMA
+base/magic.dat	45	0	0x13C2	メガファイア	Mega Fuego	PROVISIONAL_SISTEMA
+base/magic.dat	45	1	0x13D9	Э炎の魔力でダメージを与えます（第２段階・炎属性）	ЭInflige daño con la magia del fuego (nivel 2; elemento fuego)	PROVISIONAL_SISTEMA
+base/magic.dat	46	0	0x1432	ギガファイア	Giga Fuego	PROVISIONAL_SISTEMA
+base/magic.dat	46	1	0x1449	Э炎の魔力でダメージを与えます（第３段階・炎属性）	ЭInflige daño con la magia del fuego (nivel 3; elemento fuego)	PROVISIONAL_SISTEMA
+base/magic.dat	47	0	0x14A2	オメガファイア	Omega Fuego	PROVISIONAL_SISTEMA
+base/magic.dat	47	1	0x14B9	Э炎の魔力でダメージを与えます（第４段階・炎属性）	ЭInflige daño con la magia del fuego (nivel 4; elemento fuego)	PROVISIONAL_SISTEMA
+base/magic.dat	48	0	0x1512	テラファイア	Tera Fuego	PROVISIONAL_SISTEMA
+base/magic.dat	48	1	0x1529	Э炎の魔力でダメージを与えます（第５段階・炎属性）	ЭInflige daño con la magia del fuego (nivel 5; elemento fuego)	PROVISIONAL_SISTEMA
+base/magic.dat	49	0	0x1582	ペタファイア	Peta Fuego	PROVISIONAL_SISTEMA
+base/magic.dat	49	1	0x1599	Э炎の魔力でダメージを与えます（究極段階・炎属性）	ЭInflige daño con la magia del fuego (nivel definitivo; elemento fuego)	PROVISIONAL_SISTEMA
+base/magic.dat	50	0	0x15F2	ウインド	Viento	PROVISIONAL_SISTEMA
+base/magic.dat	50	1	0x1609	Э風の魔力でダメージを与えます（第１段階・風属性）	ЭInflige daño con la magia del viento (nivel 1; elemento viento)	PROVISIONAL_SISTEMA
+base/magic.dat	51	0	0x1662	メガウインド	Mega Viento	PROVISIONAL_SISTEMA
+base/magic.dat	51	1	0x1679	Э風の魔力でダメージを与えます（第２段階・風属性）	ЭInflige daño con la magia del viento (nivel 2; elemento viento)	PROVISIONAL_SISTEMA
+base/magic.dat	52	0	0x16D2	ギガウインド	Giga Viento	PROVISIONAL_SISTEMA
+base/magic.dat	52	1	0x16E9	Э風の魔力でダメージを与えます（第３段階・風属性）	ЭInflige daño con la magia del viento (nivel 3; elemento viento)	PROVISIONAL_SISTEMA
+base/magic.dat	53	0	0x1742	オメガウインド	Omega Viento	PROVISIONAL_SISTEMA
+base/magic.dat	53	1	0x1759	Э風の魔力でダメージを与えます（第４段階・風属性）	ЭInflige daño con la magia del viento (nivel 4; elemento viento)	PROVISIONAL_SISTEMA
+base/magic.dat	54	0	0x17B2	テラウインド	Tera Viento	PROVISIONAL_SISTEMA
+base/magic.dat	54	1	0x17C9	Э風の魔力でダメージを与えます（第５段階・風属性）	ЭInflige daño con la magia del viento (nivel 5; elemento viento)	PROVISIONAL_SISTEMA
+base/magic.dat	55	0	0x1822	ペタウインド	Peta Viento	PROVISIONAL_SISTEMA
+base/magic.dat	55	1	0x1839	Э風の魔力でダメージを与えます（究極段階・風属性）	ЭInflige daño con la magia del viento (nivel definitivo; elemento viento)	PROVISIONAL_SISTEMA
+base/magic.dat	56	0	0x1892	クール	Hielo	PROVISIONAL_SISTEMA
+base/magic.dat	56	1	0x18A9	Э水の魔力でダメージを与えます（第１段階・水属性）	ЭInflige daño con la magia del agua (nivel 1; elemento agua)	PROVISIONAL_SISTEMA
+base/magic.dat	57	0	0x1902	メガクール	Mega Hielo	PROVISIONAL_SISTEMA
+base/magic.dat	57	1	0x1919	Э水の魔力でダメージを与えます（第２段階・水属性）	ЭInflige daño con la magia del agua (nivel 2; elemento agua)	PROVISIONAL_SISTEMA
+base/magic.dat	58	0	0x1972	ギガクール	Giga Hielo	PROVISIONAL_SISTEMA
+base/magic.dat	58	1	0x1989	Э水の魔力でダメージを与えます（第３段階・水属性）	ЭInflige daño con la magia del agua (nivel 3; elemento agua)	PROVISIONAL_SISTEMA
+base/magic.dat	59	0	0x19E2	オメガクール	Omega Hielo	PROVISIONAL_SISTEMA
+base/magic.dat	59	1	0x19F9	Э水の魔力でダメージを与えます（第４段階・水属性）	ЭInflige daño con la magia del agua (nivel 4; elemento agua)	PROVISIONAL_SISTEMA
+base/magic.dat	60	0	0x1A52	テラクール	Tera Hielo	PROVISIONAL_SISTEMA
+base/magic.dat	60	1	0x1A69	Э水の魔力でダメージを与えます（第５段階・水属性）	ЭInflige daño con la magia del agua (nivel 5; elemento agua)	PROVISIONAL_SISTEMA
+base/magic.dat	61	0	0x1AC2	ペタクール	Peta Hielo	PROVISIONAL_SISTEMA
+base/magic.dat	61	1	0x1AD9	Э水の魔力でダメージを与えます（究極段階・水属性）	ЭInflige daño con la magia del agua (nivel definitivo; elemento agua)	PROVISIONAL_SISTEMA
+base/magic.dat	62	0	0x1B32	スター	Estrella	PROVISIONAL_SISTEMA
+base/magic.dat	62	1	0x1B49	Э宇宙のパワーでダメージを与えます（第１段階・星属性）	ЭInflige daño con el poder del universo (nivel 1; elemento estelar)	PROVISIONAL_SISTEMA
+base/magic.dat	63	0	0x1BA2	メガスター	Mega Estrella	PROVISIONAL_SISTEMA
+base/magic.dat	63	1	0x1BB9	Э宇宙のパワーでダメージを与えます（第２段階・星属性）	ЭInflige daño con el poder del universo (nivel 2; elemento estelar)	PROVISIONAL_SISTEMA
+base/magic.dat	64	0	0x1C12	ギガスター	Giga Estrella	PROVISIONAL_SISTEMA
+base/magic.dat	64	1	0x1C29	Э宇宙のパワーでダメージを与えます（第３段階・星属性）	ЭInflige daño con el poder del universo (nivel 3; elemento estelar)	PROVISIONAL_SISTEMA
+base/magic.dat	65	0	0x1C82	オメガスター	Omega Estrella	PROVISIONAL_SISTEMA
+base/magic.dat	65	1	0x1C99	Э宇宙のパワーでダメージを与えます（第４段階・星属性）	ЭInflige daño con el poder del universo (nivel 4; elemento estelar)	PROVISIONAL_SISTEMA
+base/magic.dat	66	0	0x1CF2	テラスター	Tera Estrella	PROVISIONAL_SISTEMA
+base/magic.dat	66	1	0x1D09	Э宇宙のパワーでダメージを与えます（第５段階・星属性）	ЭInflige daño con el poder del universo (nivel 5; elemento estelar)	PROVISIONAL_SISTEMA
+base/magic.dat	67	0	0x1D62	ペタスター	Peta Estrella	PROVISIONAL_SISTEMA
+base/magic.dat	67	1	0x1D79	Э宇宙のパワーでダメージを与えます（究極段階・星属性）	ЭInflige daño con el poder del universo (nivel definitivo; elemento estelar)	PROVISIONAL_SISTEMA
+base/magic.dat	68	0	0x1DD2	ヒール	Curación	PROVISIONAL_SISTEMA
+base/magic.dat	68	1	0x1DE9	ΞＨＰを回復します（第１段階）	ΞRecupera HP (nivel 1)	PROVISIONAL_SISTEMA
+base/magic.dat	69	0	0x1E42	メガヒール	Mega Curación	PROVISIONAL_SISTEMA
+base/magic.dat	69	1	0x1E59	ΞＨＰを回復します（第２段階）	ΞRecupera HP (nivel 2)	PROVISIONAL_SISTEMA
+base/magic.dat	70	0	0x1EB2	ギガヒール	Giga Curación	PROVISIONAL_SISTEMA
+base/magic.dat	70	1	0x1EC9	ΞＨＰを回復します（第３段階）	ΞRecupera HP (nivel 3)	PROVISIONAL_SISTEMA
+base/magic.dat	71	0	0x1F22	オメガヒール	Omega Curación	PROVISIONAL_SISTEMA
+base/magic.dat	71	1	0x1F39	ΞＨＰを回復します（究極段階）	ΞRecupera HP (nivel definitivo)	PROVISIONAL_SISTEMA
+base/magic.dat	72	0	0x1F92	エスポワール	Esperanza	PROVISIONAL_SISTEMA
+base/magic.dat	72	1	0x1FA9	状態異常を回復します	Cura estados alterados	PROVISIONAL_SISTEMA
+base/magic.dat	73	0	0x2002	ブレイブハート	Corazón valiente	PROVISIONAL_SISTEMA
+base/magic.dat	73	1	0x2019	対象のＡＴＫを上げます（最高２倍まで可能）	Aumenta el ATK del objetivo (hasta duplicarlo)	PROVISIONAL_SISTEMA
+base/magic.dat	74	0	0x2072	シールド	Escudo	PROVISIONAL_SISTEMA
+base/magic.dat	74	1	0x2089	対象のＤＥＦを上げます（最高２倍まで可能）	Aumenta la DEF del objetivo (hasta duplicarla)	PROVISIONAL_SISTEMA
+base/magic.dat	75	0	0x20E2	マジックアップ	Potencia mágica	PROVISIONAL_SISTEMA
+base/magic.dat	75	1	0x20F9	対象のＩＮＴを上げます（最高２倍まで可能）	Aumenta la INT del objetivo (hasta duplicarla)	PROVISIONAL_SISTEMA
+base/magic.dat	76	0	0x2152	マジックバリア	Barrera mágica	PROVISIONAL_SISTEMA
+base/magic.dat	76	1	0x2169	対象のＲＥＳを上げます（最高２倍まで可能）	Aumenta la RES del objetivo (hasta duplicarla)	PROVISIONAL_SISTEMA
+base/magic.dat	77	0	0x21C2	スピードアップ	Aumento de velocidad	PROVISIONAL_SISTEMA
+base/magic.dat	77	1	0x21D9	対象のＳＰＤを上げます（最高２倍まで可能）	Aumenta la SPD del objetivo (hasta duplicarla)	PROVISIONAL_SISTEMA
+base/magic.dat	78	0	0x2232	ヒットアップ	Aumento de precisión	PROVISIONAL_SISTEMA
+base/magic.dat	78	1	0x2249	対象のＨＩＴを上げます（最高２倍まで可能）	Aumenta el HIT del objetivo (hasta duplicarlo)	PROVISIONAL_SISTEMA
+base/magic.dat	79	0	0x22A2	クールダウン	Enfriamiento	PROVISIONAL_SISTEMA
+base/magic.dat	79	1	0x22B9	対象のＡＴＫを下げます（最高１／２まで可能）	Reduce el ATK del objetivo (hasta la mitad)	PROVISIONAL_SISTEMA
+base/magic.dat	80	0	0x2312	アーマーブレイク	Rompearmaduras	PROVISIONAL_SISTEMA
+base/magic.dat	80	1	0x2329	対象のＤＥＦを下げます（最高１／２まで可能）	Reduce la DEF del objetivo (hasta la mitad)	PROVISIONAL_SISTEMA
+base/magic.dat	81	0	0x2382	マジックダウン	Merma mágica	PROVISIONAL_SISTEMA
+base/magic.dat	81	1	0x2399	対象のＩＮＴを下げます（最高１／２まで可能）	Reduce la INT del objetivo (hasta la mitad)	PROVISIONAL_SISTEMA
+base/magic.dat	82	0	0x23F2	レジストブレイク	Quiebre de resistencia	PROVISIONAL_SISTEMA
+base/magic.dat	82	1	0x2409	対象のＲＥＳを下げます（最高１／２まで可能）	Reduce la RES del objetivo (hasta la mitad)	PROVISIONAL_SISTEMA
+base/magic.dat	83	0	0x2462	スピードダウン	Merma de velocidad	PROVISIONAL_SISTEMA
+base/magic.dat	83	1	0x2479	対象のＳＰＤを下げます（最高１／２まで可能）	Reduce la SPD del objetivo (hasta la mitad)	PROVISIONAL_SISTEMA
+base/magic.dat	84	0	0x24D2	ヒットダウン	Merma de precisión	PROVISIONAL_SISTEMA
+base/magic.dat	84	1	0x24E9	対象のＨＩＴを下げます（最高１／２まで可能）	Reduce el HIT del objetivo (hasta la mitad)	PROVISIONAL_SISTEMA
+base/magic.dat	85	0	0x2542	ポイズン	Veneno	PROVISIONAL_SISTEMA
+base/magic.dat	85	1	0x2559	対象を『毒』状態にします	Causa «Veneno» al objetivo	PROVISIONAL_SISTEMA
+base/magic.dat	86	0	0x25B2	スリープ	Sueño	PROVISIONAL_SISTEMA
+base/magic.dat	86	1	0x25C9	対象を『眠り』状態にします	Causa «Sueño» al objetivo	PROVISIONAL_SISTEMA
+base/magic.dat	87	0	0x2622	マヒー	Parálisis	PROVISIONAL_SISTEMA
+base/magic.dat	87	1	0x2639	対象を『マヒ』状態にします	Causa «Parálisis» al objetivo	PROVISIONAL_SISTEMA
+base/magic.dat	88	0	0x2692	マフージ	Olvido	PROVISIONAL_SISTEMA
+base/magic.dat	88	1	0x26A9	対象を『ド忘れ』状態にします	Causa «Olvido» al objetivo	PROVISIONAL_SISTEMA
+base/magic.dat	89	0	0x2702	チャーム	Encanto	PROVISIONAL_SISTEMA
+base/magic.dat	89	1	0x2719	対象を『堕落』状態にします	Causa «Degradación» al objetivo	PROVISIONAL_SISTEMA
+base/magic.dat	90	0	0x2772	ジオチェンジ	Geocambio	PROVISIONAL_SISTEMA
+base/magic.dat	90	1	0x2789	ジオパネル・シンボルを再配置します（アイテム界のみ）	Redistribuye los Geopaneles y Geosímbolos (solo Mundo de los Objetos)	PROVISIONAL_SISTEMA
+base/magic.dat	91	0	0x27E2	ダークキャノン	Cañón oscuro	PROVISIONAL_SISTEMA
+base/magic.dat	91	1	0x27F9	砲台の召喚・砲撃（※砲台は次のターンからＮＰＣ扱い）	Invoca una torreta y dispara (a partir del siguiente turno se considera NPC)	PROVISIONAL_SISTEMA
+base/magic.dat	92	0	0x2852	ボーナスチェンジ	Cambio de bonificación	PROVISIONAL_SISTEMA
+base/magic.dat	92	1	0x2869	スコアボーナスを入れ変えます（アイテム界のみ）	Cambia las bonificaciones de puntuación (solo Mundo de los Objetos)	PROVISIONAL_SISTEMA
+base/magic.dat	93	0	0x28C2	ボーナスデリート	Borrado de bonificación	PROVISIONAL_SISTEMA
+base/magic.dat	93	1	0x28D9	スコアボーナスを破壊します（アイテム界のみ）	Destruye las bonificaciones de puntuación (solo Mundo de los Objetos)	PROVISIONAL_SISTEMA
+base/magic.dat	94	0	0x2932	ジオブラスト	Geoestallido	PROVISIONAL_SISTEMA
+base/magic.dat	94	1	0x2949	指定したジオシンボルを破壊します（アイテム界のみ）	Destruye el Geosímbolo seleccionado (solo Mundo de los Objetos)	PROVISIONAL_SISTEMA
+base/magic.dat	95	0	0x29A2	ジオワープ	Geotransporte	PROVISIONAL_SISTEMA
+base/magic.dat	95	1	0x29B9	指定地点にワープします（アイテム界のみ）	Teletransporta al punto seleccionado (solo Mundo de los Objetos)	PROVISIONAL_SISTEMA
+base/magic.dat	96	0	0x2A12	忍法・空蝉	Ninjutsu: muda de cigarra	PROVISIONAL_SISTEMA
+base/magic.dat	96	1	0x2A29	π忍者なら使えて当然。驚くほどのことはない	πCualquier ninja debería saber usarlo. No es nada sorprendente	PROVISIONAL_SISTEMA
+base/magic.dat	97	0	0x2A82	忍法・木の葉隠れ	Ninjutsu: ocultación entre hojas	PROVISIONAL_SISTEMA
+base/magic.dat	97	1	0x2A99	πあの有名忍者に教えてもらった忍術です	πNinjutsu que me enseñó aquel ninja famoso	PROVISIONAL_SISTEMA
+base/magic.dat	98	0	0x2AF2	忍法・影縫い	Ninjutsu: costura de sombras	PROVISIONAL_SISTEMA
+base/magic.dat	98	1	0x2B09	対象を『マヒ〃』状態にします	Causa «Parálisis〃» al objetivo	PROVISIONAL_SISTEMA
+base/magic.dat	99	0	0x2B62	忍法・眠眠眠	Ninjutsu: sueño profundo	PROVISIONAL_SISTEMA
+base/magic.dat	99	1	0x2B79	対象を『眠りξ』状態にします	Causa «Sueñoξ» al objetivo	PROVISIONAL_SISTEMA
+base/magic.dat	100	0	0x2BD2	忍法・死に風	Ninjutsu: viento de muerte	PROVISIONAL_SISTEMA
+base/magic.dat	100	1	0x2BE9	対象を『毒ω』状態にします	Causa «Venenoω» al objetivo	PROVISIONAL_SISTEMA
+base/magic.dat	101	0	0x2C42	忍法・魔封陣	Ninjutsu: sello mágico	PROVISIONAL_SISTEMA
+base/magic.dat	101	1	0x2C59	対象を『ド忘れД』状態にします	Causa «OlvidoД» al objetivo	PROVISIONAL_SISTEMA
+base/magic.dat	102	0	0x2CB2	忍法・桃源凶	Ninjutsu: paraíso funesto	PROVISIONAL_SISTEMA
+base/magic.dat	102	1	0x2CC9	対象を『堕落ж』状態にします	Causa «Degradaciónж» al objetivo	PROVISIONAL_SISTEMA
+base/magic.dat	103	0	0x2D22	ファイアウェポン	Arma de fuego elemental	PROVISIONAL_SISTEMA
+base/magic.dat	103	1	0x2D39	通常攻撃後、魔法『ファイア』で追加攻撃します	Tras un ataque normal, añade un ataque mágico de «Fuego»	PROVISIONAL_SISTEMA
+base/magic.dat	104	0	0x2D92	ウインドウェポン	Arma de viento	PROVISIONAL_SISTEMA
+base/magic.dat	104	1	0x2DA9	通常攻撃後、魔法『ウインド』で追加攻撃します	Tras un ataque normal, añade un ataque mágico de «Viento»	PROVISIONAL_SISTEMA
+base/magic.dat	105	0	0x2E02	クールウェポン	Arma de hielo	PROVISIONAL_SISTEMA
+base/magic.dat	105	1	0x2E19	通常攻撃後、魔法『クール』で追加攻撃します	Tras un ataque normal, añade un ataque mágico de «Hielo»	PROVISIONAL_SISTEMA
+base/magic.dat	106	0	0x2E72	チャージファイア	Carga de fuego	PROVISIONAL_SISTEMA
+base/magic.dat	106	1	0x2E89	炎属性を強化する補助魔法（最高＋１００％）	Magia de apoyo que fortalece el elemento fuego (hasta +100 %)	PROVISIONAL_SISTEMA
+base/magic.dat	107	0	0x2EE2	チャージウインド	Carga de viento	PROVISIONAL_SISTEMA
+base/magic.dat	107	1	0x2EF9	風属性を強化する補助魔法（最高＋１００％）	Magia de apoyo que fortalece el elemento viento (hasta +100 %)	PROVISIONAL_SISTEMA
+base/magic.dat	108	0	0x2F52	チャージクール	Carga de hielo	PROVISIONAL_SISTEMA
+base/magic.dat	108	1	0x2F69	水属性を強化する補助魔法（最高＋１００％）	Magia de apoyo que fortalece el elemento agua (hasta +100 %)	PROVISIONAL_SISTEMA
+base/magic.dat	109	0	0x2FC2	アンチファイア	Antifuego	PROVISIONAL_SISTEMA
+base/magic.dat	109	1	0x2FD9	炎属性を弱体化する補助魔法（最高－１００％）	Magia de apoyo que debilita el elemento fuego (hasta -100 %)	PROVISIONAL_SISTEMA
+base/magic.dat	110	0	0x3032	アンチウインド	Antiviento	PROVISIONAL_SISTEMA
+base/magic.dat	110	1	0x3049	風属性を弱体化する補助魔法（最高－１００％）	Magia de apoyo que debilita el elemento viento (hasta -100 %)	PROVISIONAL_SISTEMA
+base/magic.dat	111	0	0x30A2	アンチクール	Antihielo	PROVISIONAL_SISTEMA
+base/magic.dat	111	1	0x30B9	水属性を弱体化する補助魔法（最高－１００％）	Magia de apoyo que debilita el elemento agua (hasta -100 %)	PROVISIONAL_SISTEMA
+base/magic.dat	112	0	0x3112	健康を盗む	Robar salud	PROVISIONAL_SISTEMA
+base/magic.dat	112	1	0x3129	健康を奪って対象を『毒ω』状態にします。エグい	Roba la salud y causa «Venenoω» al objetivo. Qué cruel	PROVISIONAL_SISTEMA
+base/magic.dat	113	0	0x3182	意識を盗む	Robar conciencia	PROVISIONAL_SISTEMA
+base/magic.dat	113	1	0x3199	意識を奪って対象を『眠りξ』状態にします。ヒドい	Roba la conciencia y causa «Sueñoξ» al objetivo. Qué barbaridad	PROVISIONAL_SISTEMA
+base/magic.dat	114	0	0x31F2	自由を盗む	Robar libertad	PROVISIONAL_SISTEMA
+base/magic.dat	114	1	0x3209	自由を奪って対象を『マヒ〃』状態にします。エロい	Roba la libertad y causa «Parálisis〃» al objetivo. Qué perverso	PROVISIONAL_SISTEMA
+base/magic.dat	115	0	0x3262	記憶を盗む	Robar memoria	PROVISIONAL_SISTEMA
+base/magic.dat	115	1	0x3279	記憶を奪って対象を『ド忘れД』状態にします。ムゴい	Roba la memoria y causa «OlvidoД» al objetivo. Qué despiadado	PROVISIONAL_SISTEMA
+base/magic.dat	116	0	0x32D2	ワイルドグルーム	Cuidado de bestias	PROVISIONAL_SISTEMA
+base/magic.dat	116	1	0x32E9	対象となる魔物の経験値・マナ取得を５０％ＵＰ	Aumenta un 50 % la EXP y el maná obtenidos por el monstruo objetivo	PROVISIONAL_SISTEMA
+base/magic.dat	117	0	0x3342	ドミネーション	Dominación	PROVISIONAL_SISTEMA
+base/magic.dat	117	1	0x3359	対象となる魔物をパワーアップさせます	Potencia al monstruo objetivo	PROVISIONAL_SISTEMA
+base/magic.dat	118	0	0x33B2	紅蓮疾風拳	Puño del vendaval carmesí	PROVISIONAL_SISTEMA
+base/magic.dat	118	1	0x33C9	π紅蓮の炎ゆらめく、その動き、疾風怒濤の如し（炎属性）	πOscilan llamas carmesíes; su movimiento es como un vendaval (elemento fuego)	PROVISIONAL_SISTEMA
+base/magic.dat	119	0	0x3422	飛翔爆炎脚	Patada de llamas explosivas	PROVISIONAL_SISTEMA
+base/magic.dat	119	1	0x3439	π燃ゆる炎、爆ぜる火の粉、火竜の如し（炎属性）	πArden las llamas, estallan chispas, como un dragón de fuego (elemento fuego)	PROVISIONAL_SISTEMA
+base/magic.dat	120	0	0x3492	烈火武神撃	Golpe del dios marcial de fuego	PROVISIONAL_SISTEMA
+base/magic.dat	120	1	0x34A9	π怒れる烈火、大地を揺るがす、武神の如し（炎属性）	πEl fuego furioso sacude la tierra como un dios marcial (elemento fuego)	PROVISIONAL_SISTEMA
+base/magic.dat	121	0	0x3502	狂い咲き乱射花	Flor de disparos frenéticos	PROVISIONAL_SISTEMA
+base/magic.dat	121	1	0x3519	η時には美しく、時には激しく乱れ咲く一輪の花	ηUna flor que florece desbocada, a veces hermosa, a veces violenta	PROVISIONAL_SISTEMA
+base/magic.dat	122	0	0x3572	よきにはからえ	Haz como te plazca	PROVISIONAL_SISTEMA
+base/magic.dat	122	1	0x3589	何をどう「よきにはからう」のかは不明です	No se sabe qué ni cómo se hará «como plazca»	PROVISIONAL_SISTEMA
+base/magic.dat	123	0	0x35E2	ローズリバレート	Liberación de la rosa	PROVISIONAL_SISTEMA
+base/magic.dat	123	1	0x35F9	η眠れる力が目覚めし刻、大地に血の花を散らす	ηCuando despierta el poder dormido, esparce flores de sangre sobre la tierra	PROVISIONAL_SISTEMA
+base/magic.dat	124	0	0x3652	エレキソウルフル	Alma eléctrica	PROVISIONAL_SISTEMA
+base/magic.dat	124	1	0x3669	π揺れ動くダークヒーロー魂。ソウルフルマイハート	πEl alma del héroe oscuro se agita. Mi corazón lleno de alma	PROVISIONAL_SISTEMA
+base/magic.dat	125	0	0x36C2	しびれマイハート	Mi corazón electrizado	PROVISIONAL_SISTEMA
+base/magic.dat	125	1	0x36D9	πしびれるマイハート。問答無用の自己陶酔世界	πMi corazón electrizado. Un mundo de narcisismo incuestionable	PROVISIONAL_SISTEMA
+base/magic.dat	126	0	0x3732	ラヴダイナマイツ	Dinamita de amor	PROVISIONAL_SISTEMA
+base/magic.dat	126	1	0x3749	π宇宙遺産級ライブコンサート。ギャラクシーマイハート	πConcierto en directo digno del patrimonio universal. Mi corazón galáctico	PROVISIONAL_SISTEMA
+base/magic.dat	127	0	0x37A2	プリニー落とし	Lluvia de Prinnies	PROVISIONAL_SISTEMA
+base/magic.dat	127	1	0x37B9	π罪もないプリニーどもを強制落下させて攻撃	πAtaca obligando a caer a Prinnies inocentes	PROVISIONAL_SISTEMA
+base/magic.dat	128	0	0x3812	セクスィービーム	Rayo sensuáal	PROVISIONAL_SISTEMA
+base/magic.dat	128	1	0x3829	πセクスィーかどうかは見た人が決めることж	πQuien lo vea decidirá si es sensuáalж	PROVISIONAL_SISTEMA
+base/magic.dat	129	0	0x3882	カオスインパクト	Impacto del caos	PROVISIONAL_SISTEMA
+base/magic.dat	129	1	0x3899	π超火力ですべてを焼き尽くすエトナの最終奥義	πTécnica definitiva de Etna que lo incinera todo con enorme potencia	PROVISIONAL_SISTEMA
