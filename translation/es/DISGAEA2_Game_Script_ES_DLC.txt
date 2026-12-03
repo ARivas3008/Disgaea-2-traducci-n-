@@ -1,5 +1,5 @@
 DISGAEA 2 PORTABLE
-GUION ESPAÑOL CONSOLIDADO — REVISION EDITORIAL 1
+GUION ESPAÑOL CONSOLIDADO — REVISION EDITORIAL 2 — V22
 
 Traducción directa del japonés. ISO ULJS00183 y DLC japoneses.
 Fuente: script/DISGAEA2_Game_Script_JP_DLC.txt (blob 432745937bc609b6cb23f56b2adc2e2eda58ac2f).
@@ -539,21 +539,21 @@ Hanako: ¡Buuu! ¡Siempre dices lo mismo! ¡Hanako ya es mayor y fuerte!
 Hanako: ¡Hanako también quiere ir contigo, hermano! ¡Llévame!
 
 [Evento 2002141 | talk01_jp.dat | registro 369 | 0x15DD4 | 13 ocurrencias]
-Taro: ¿Por qué solo tú sigues siendo humano, Adell? ¿Porque eres el protagonista?
+Taro: ¿Por qué solo tú sigues siendo humano, hermano? ¿Porque eres el protagonista?
 Rozalin: ...¿Es por eso?
 Adell: ...Claro que no.
 
 [Evento 2002141 | talk01_jp.dat | registro 370 | 0x15E67 | 13 ocurrencias]
-Taro: ¿Por qué solo tú sigues siendo humano, Adell? ¿Porque eres el protagonista?
+Taro: ¿Por qué solo tú sigues siendo humano, hermano? ¿Porque eres el protagonista?
 
 [Evento 2002321 | talk01_jp.dat | registro 696 | 0x1DC75 | 13 ocurrencias]
-Interlocutor no identificado (rostro 2921): Desde que la maldición de Zenon me quitó la conciencia, puedo vivir sin que nada me ate. No estoy del todo conforme con este aspecto, pero eso de vivir en libertad no está nada mal.
+Interlocutor no identificado (rostro 2921): Desde que la maldición de Zenon me hizo perder la conciencia moral, puedo vivir sin que nada me ate. No estoy del todo conforme con este aspecto, pero eso de vivir en libertad no está nada mal.
 Adell: ...
 Rozalin: ¡Hum! Ya ves que hay quienes celebran los actos de mi padre. ¿No es así?
 Adell: ¡No eligió ser libre por voluntad propia! ¡Eso no es libertad en el verdadero sentido de la palabra!
 
 [Evento 2002321 | talk01_jp.dat | registro 697 | 0x1DDEC | 13 ocurrencias]
-Interlocutor no identificado (rostro 2921): Desde que la maldición de Zenon me quitó la conciencia, puedo vivir sin que nada me ate. No estoy del todo conforme con este aspecto, pero eso de vivir en libertad no está nada mal.
+Interlocutor no identificado (rostro 2921): Desde que la maldición de Zenon me hizo perder la conciencia moral, puedo vivir sin que nada me ate. No estoy del todo conforme con este aspecto, pero eso de vivir en libertad no está nada mal.
 
 [Evento 2002241 | talk01_jp.dat | registro 549 | 0x1A4AB | 13 ocurrencias]
 Interlocutor no identificado (rostro 2900): ¡Adell, cariño! ¿Por qué apartas la mirada de mí?
@@ -572,32 +572,32 @@ Rozalin: Vamos, no digas eso. De todo se aprende. Probarlo podría resultar dive
 Interlocutor no identificado (rostro 2903): ¿Por qué no te conviertes en demonio, Adell? ¡Vamos, seamos demonios juntos!
 
 [Evento 2002201 | talk01_jp.dat | registro 475 | 0x18449 | 13 ocurrencias]
-Interlocutor no identificado (rostro 2902): Oye, oye, escucha. El otro día le levanté la falda a una chica. ¡Menudo demonio estoy hecho!, ¿eh? De mayor voy a ser un gran héroe oscuro.
+Interlocutor no identificado (rostro 2902): Oye, oye, escucha. El otro día le levanté la falda a una chica. ¡Menudo demonio estoy hecho! ¿Eh? De mayor voy a ser un gran héroe oscuro.
 Rozalin: Bien. Persevera.
 
 [Evento 2002201 | talk01_jp.dat | registro 476 | 0x18514 | 13 ocurrencias]
-Interlocutor no identificado (rostro 2902): Oye, oye, escucha. El otro día le levanté la falda a una chica. ¡Menudo demonio estoy hecho!, ¿eh? De mayor voy a ser un gran héroe oscuro.
+Interlocutor no identificado (rostro 2902): Oye, oye, escucha. El otro día le levanté la falda a una chica. ¡Menudo demonio estoy hecho! ¿Eh? De mayor voy a ser un gran héroe oscuro.
 
 [Evento 2002261 | talk01_jp.dat | registro 588 | 0x1B36A | 13 ocurrencias]
 Interlocutor no identificado (rostro 2904): Los atributos de los premios del hospital cambian al entrar y salir, igual que los de los artículos de las tiendas. A diferencia de estos últimos, los premios del hospital pueden ser de categoría «Raro». Pruébalo.
 Rozalin: ¡Qué amable eres para ser un demonio! Si eres un demonio, compórtate como tal.
 
 [Evento 2002261 | talk01_jp.dat | registro 589 | 0x1B489 | 13 ocurrencias]
-Interlocutor no identificado (rostro 2904): Los atributos de los premios del hospital cambian al entrar y salir, igual que los de los artículos de las tiendas. A diferencia de estos últimos, los premios del hospital pueden salir de rareza «Raro». Pruébalo.
+Interlocutor no identificado (rostro 2904): Los atributos de los premios del hospital cambian al entrar y salir, igual que los de los artículos de las tiendas. A diferencia de estos últimos, los premios del hospital pueden ser de categoría «Raro». Pruébalo.
 
 [Evento 2002301 | talk01_jp.dat | registro 659 | 0x1CDA5 | 13 ocurrencias]
 Interlocutor no identificado (rostro 2920): Qué raro es ver a Adell en compañía de una muchacha.
-Adell: ¡C-cállate! ¡Ni que estuviera con ella porque quiero!
+Adell: ¡C-cállate! ¡Ni que estuviera con ella por gusto!
 
 [Evento 2002301 | talk01_jp.dat | registro 660 | 0x1CE49 | 13 ocurrencias]
 Interlocutor no identificado (rostro 2920): Qué raro es ver a Adell en compañía de una muchacha.
 
 [Evento 2002181 | talk01_jp.dat | registro 437 | 0x175CA | 13 ocurrencias]
-Interlocutor no identificado (rostro 2901): Una vez que te conviertes en demonio, no está tan mal. Ya nadie me regaña si eludo el trabajo.
+Interlocutor no identificado (rostro 2901): Una vez que te conviertes en demonio, no está tan mal. Ya nadie me regaña si me salto el trabajo.
 Adell: Y pensar que antes tenías fama de trabajador... Todo esto es culpa de la maldición de Zenon.
 
 [Evento 2002181 | talk01_jp.dat | registro 438 | 0x17682 | 13 ocurrencias]
-Interlocutor no identificado (rostro 2901): Una vez que te conviertes en demonio, no está tan mal. Ya nadie me regaña si me escaqueo del trabajo.
+Interlocutor no identificado (rostro 2901): Una vez que te conviertes en demonio, no está tan mal. Ya nadie me regaña si me salto el trabajo.
 
 [Evento 2002281 | talk01_jp.dat | registro 622 | 0x1BF5A | 13 ocurrencias]
 Interlocutor no identificado (rostro 2905): La sociedad demoníaca se rige por contratos. Tanto el uso de la magia como la invocación de compañeros se fundamentan en contratos.
@@ -607,7 +607,7 @@ Rozalin: Y gracias a ello he perdido mi libertad. En verdad, los contratos son u
 Interlocutor no identificado (rostro 2905): La sociedad demoníaca se rige por contratos. Tanto el uso de la magia como la invocación de compañeros se fundamentan en contratos.
 
 [Evento 2002161 | talk01_jp.dat | registro 405 | 0x16860 | 13 ocurrencias]
-Interlocutor no identificado (rostro 2906): ¡¿Dónde anda el rey demonio Zenon, colega?! ¡Si está por aquí, que salga, colega!
+Interlocutor no identificado (rostro 2906): ¿Dónde está el rey demonio Zenon, colega? Si está por aquí, que salga, por favor, colega.
 
 ========================================================================
 [CM120] Tutorial de combate
@@ -620,7 +620,7 @@ Interlocutor no identificado (rostro 2906): ¡¿Dónde anda el rey demonio Zenon
 ========================================================================
 
 [Evento 104 | talk01_jp.dat | registro 928 | 0x2BF6E | 1 ocurrencia]
-Adell: Hasta en un sitio como este han venido a instalarse los demonios... ¿Estará ganando fuerza la maldición de Zenon? Si no me doy prisa, les arrebatará a todos los recuerdos, la conciencia, todo... Y acabarán convirtiéndose en verdaderos demonios.
+Adell: Hasta en un sitio como este han venido a instalarse los demonios... ¿Estará ganando fuerza la maldición de Zenon? Si no me doy prisa, les arrebatará a todos los recuerdos, la conciencia moral, todo... Y acabarán convirtiéndose en verdaderos demonios.
 Rozalin: (¡Hum, pobre necio! ¿Pretende que lo guíe hasta mi padre? ¿Acaso creyó que obedecería dócilmente?) (A mis enemigos solo les aguarda la muerte. ¡Que sirvas de alimento a esos demonios inferiores!) (¡Y al fin quedaré libre de tan injusto contrato! ¡Ja, ja, ja!)
 Adell: Oh. Golpe crítico.
 Rozalin: ¡¿Q-q-qué hacéis, villanos?! ¡Soy la hija del rey demonio Zenon! ¿Creéis que semejante ultraje quedará impune?
@@ -650,8 +650,8 @@ Empezaré por enseñarte los fundamentos del combate.
 Sistema [atribución contextual]: Durante el tutorial se modificará el equipo de tus aliados con fines explicativos. Al terminar la demostración, se restaurará automáticamente el equipo original.
 Adell: Coloca el cursor sobre el «Panel base» del mapa y pulsa ○.
 Rozalin: ¿Así?
-Adell: Exacto. Después elige con ○ al personaje que quieras hacer participar en el combate y sácalo al campo. Si has sacado a alguien por error, coloca el cursor sobre ese personaje y pulsa ×. Así podrás cancelar su salida.
-Ahora dale una orden al personaje que has sacado. A mí se me da bien el combate cuerpo a cuerpo, así que muéveme junto al enemigo...
+Adell: Exacto. Después elige con ○ al personaje que quieras desplegar en el combate. Si despliegas a alguien por error, coloca el cursor sobre ese personaje y pulsa × para cancelar su despliegue.
+Ahora dale una orden al personaje que has desplegado. A mí se me da bien el combate cuerpo a cuerpo, así que muéveme junto al enemigo...
 Una vez que hayas terminado de moverme, selecciona la orden «Atacar». Con eso queda registrada la acción. Pero el ataque no se ejecuta de inmediato.
 Rozalin: ¿Qué quieres decir?
 Adell: Para ejecutar las acciones registradas, pulsa △ para abrir el menú y selecciona «Iniciar ataque» o «Terminar turno». Aquí vamos a elegir «Iniciar ataque». Con eso termina toda la secuencia de acciones.
@@ -685,7 +685,7 @@ Mamá: Tenemos una armería, una tienda de armaduras y una tienda de artículos 
 Rozalin: Mmm, así que hace falta dinero. Jamás he realizado eso que llaman ir de compras. ¡Qué emocionante!
 Adell: Oye, no se te ocurra derrochar demasiado.
 Papá: Tu forma de combatir puede cambiar bastante según des prioridad a las armas o a las armaduras. Por cierto, cada personaje solo puede equipar un arma, pero hasta tres piezas de protección.
-Mamá: Y no olvides recuperar a tus compañeros heridos en el hospital.
+Mamá: Y no olvides llevar al hospital a tus compañeros heridos para que se recuperen.
 Rozalin: Entendido. Pues bien, en marcha.
 
 [Evento 2002041 | talk01_jp.dat | registro 141 | 0xE455 | 13 ocurrencias]
@@ -716,7 +716,7 @@ Rozalin: Qué pertinaces son estos pingüinos. ¿Los arrojamos al otro mundo?
 Adell: Bien. Pues arrójalos.
 Rozalin: ¡Necio! Era una manera de hablar. ¿Cómo iba a hacer algo semejante...?
 Adell: [Tutorial: levantar y lanzar]
-Puede que no puedas mandarlos al otro mundo, pero sí puedes «Levantar» y «Lanzar». Por ejemplo, cuando el enemigo está tan lejos que no puedes alcanzarlo con tus ataques. Utiliza la orden «Levantar» para levantarte y...
+Puede que no puedas mandarlos al otro mundo, pero sí puedes «Levantar» y «Lanzar». Por ejemplo, cuando el enemigo está tan lejos que no puedes alcanzarlo con tus ataques. Uso la orden «Levantar» para alzarte y...
 Rozalin: ¡I-insolente! ¡Suéltame!
 Adell: Elige la orden «Lanzar» y determina con los botones de dirección la distancia y el rumbo del lanzamiento. ¡Y te lanzo junto al enemigo!
 Rozalin: ¡¿Cómo?!
@@ -738,7 +738,7 @@ No
 Rozalin: ¡Oh, esto sí lo conozco! Son los «Geopaneles», terrenos que contienen la esencia espiritual que constituye el mundo, ¿no es cierto? Y también los «Geosímbolos㍉», cristales de dicha esencia. Lo he leído en mis libros de texto.
 Adell: Con solo conocimientos no vas a sobrevivir. El combate real no es tan sencillo.
 [Tutorial: ¿qué son los Geopaneles?]
-Los Geopaneles son el elemento de combate que más exige pensar estratégicamente. Fíjate en las casillas de colores que hay en el mapa. En la pantalla aparece «Panel azul: enemigos +50 %», ¿verdad? Eso quiere decir que, mientras un enemigo esté sobre un panel azul, sus atributos de ataque, defensa y demás aumentarán un 50 %.
+Los Geopaneles son el elemento de combate que más exige pensar estratégicamente. Fíjate en las casillas de colores que hay en el mapa. En la pantalla aparece «Panel azul: Refuerzo enemigo +50 %», ¿verdad? Eso quiere decir que, mientras un enemigo esté sobre un panel azul, sus atributos de ataque, defensa y demás aumentarán un 50 %.
 Rozalin: Mmm. Es una considerable desventaja para nuestros aliados.
 Adell: Eso es. Primero, procura no luchar contra los enemigos mientras estén sobre los paneles azules: atráelos hacia otro lugar y enfréntate a ellos allí. Basta con colocar a tus aliados a una casilla de distancia o más de los paneles azules. Además, si observas bien el mapa, verás que hay paneles que benefician a tus aliados, no solo otros que fortalecen a los enemigos. Aprovéchalos en combate.
 
@@ -756,14 +756,14 @@ No
 Rozalin: Otra vez los Geopaneles... No pretenderás eludirlos también esta vez, ¿verdad?
 Adell: No, eso de andar huyendo no va conmigo. Esta vez vamos a eliminar los efectos de los Geopaneles ocupándonos de los «Geosímbolos㍉».
 [Tutorial: cómo actuar ante los Geosímbolos㍉]
-Primero hay que averiguar de dónde viene el efecto «Enemigos +50 %», el mismo de antes.
+Primero hay que averiguar de dónde viene el efecto «Refuerzo enemigo +50 %», el mismo de antes.
 Rozalin: ¿Su origen, dices? Mmm... ¡Sí! ¡Es aquel, ¿no?!
 Adell: Correcto. A este objeto se le llama «Geosímbolo㍉». Mientras esté sobre una casilla de color, aplicará diversos efectos a todas las casillas de ese color.
 Rozalin: Comprendo. Si hay un Geosímbolo㍉ sobre un panel azul, su efecto se aplica a todos los paneles azules.
-Adell: Exacto. Ahora prueba a lanzar ese objeto. Bien. El efecto «Enemigos +50 %» que tenían todos los paneles azules ha desaparecido. Pero...
+Adell: Exacto. Ahora prueba a lanzar ese objeto. Bien. El efecto «Refuerzo enemigo +50 %» que tenían todos los paneles azules ha desaparecido. Pero...
 Rozalin: ¡¿Q-qué?! ¡¿Se ha trasladado el efecto a los paneles rojos?!
-Adell: Eso es. Así estamos en las mismas. En casos como este, lo mejor es destruir el propio Geosímbolo㍉. Vamos a destruir este Geosímbolo㍉ que produce el efecto «Enemigos +50 %». Antes, fíjate en que este Geosímbolo㍉ es un Geosímbolo㍉ de «Cambio a amarillo» y que está sobre un panel rojo.
-Ahora ha desaparecido el efecto «Enemigos +50 %». Y los paneles rojos se han vuelto amarillos. Al destruir un Geosímbolo㍉ situado sobre un panel, cambia el color de ese panel. Antes destruimos un Geosímbolo㍉ de cambio a amarillo, así que los paneles rojos se volvieron amarillos. Cuando los paneles cambian de color, se produce una explosión que inflige daño a los personajes situados encima, sean amigos o enemigos.
+Adell: Eso es. Así estamos en las mismas. En casos como este, lo mejor es destruir el propio Geosímbolo㍉. Vamos a destruir este Geosímbolo㍉ que produce el efecto «Refuerzo enemigo +50 %». Antes, fíjate en que este Geosímbolo㍉ es un Geosímbolo㍉ de «Cambio a amarillo» y que está sobre un panel rojo.
+Ahora ha desaparecido el efecto «Refuerzo enemigo +50 %». Y los paneles rojos se han vuelto amarillos. Al destruir un Geosímbolo㍉ situado sobre un panel, cambia el color de todos los paneles de ese mismo color. Antes destruimos un Geosímbolo㍉ de cambio a amarillo, así que los paneles rojos se volvieron amarillos. Cuando los paneles cambian de color, se produce una explosión que inflige daño a los personajes situados encima, sean amigos o enemigos.
 Rozalin: Comprendo. Así que, al destruir un Geosímbolo㍉, debemos disponer nuestras tropas de modo que no pisen los paneles del mismo color que aquel sobre el cual se encuentra, ¿no es así?
 Adell: Parece que vas entendiéndolo. Los efectos de los Geopaneles y los Geosímbolos㍉ reciben en conjunto el nombre de «Geoefectos». Hay otros aspectos de los Geoefectos. Si quieres conocerlos a fondo, lee «Conocimientos de combate» en el menú del botón △.
 Rozalin: Entendido. Te agradezco tan minuciosas explicaciones. Eres sorprendentemente meticuloso.
@@ -771,7 +771,7 @@ Adell: ¡C-cállate! ¡Si me he visto obligado a enseñarte es porque has dicho 
 
 [Evento 105 | talk01_jp.dat | registro 932 | 0x2C4A9 | 1 ocurrencia]
 Adell: De todos modos, tú... ¿Cómo es que eres tan débil siendo hija del rey demonio Zenon?
-Rozalin: ¡C-cállate! ¡Soy la hija de Zenon, el legendario rey demonio! ¡Jamás he tenido necesidad de combatir! ¡Ni una sola vez! ¡He vivido sin privación alguna en una hermosa mansión, con centenares de sirvientes a mi disposición! ¿Qué tiene de extraño que no sepa combatir? ¡Las guerras son asunto de quienes han nacido en la bajeza! ¡A los seres celestiales nos corresponde recoger sus frutos!
+Rozalin: ¡C-cállate! ¡Soy la hija de Zenon, el legendario rey demonio! ¡Jamás he tenido necesidad de combatir! ¡Ni una sola vez! ¡He vivido sin privación alguna en una hermosa mansión, con centenares de sirvientes a mi disposición! ¿Qué tiene de extraño que no sepa combatir? ¡Combatir es cosa de gente de baja condición! ¡A quienes estamos por encima de ellos nos corresponde recoger los frutos de sus esfuerzos!
 Adell: ...La hija sobreprotegida de un rey demonio. Vaya broma de mal gusto. Zenon debe de apreciarte muchísimo.
 Rozalin: Naturalmente. Mi padre me adora. Pero ¿no sucede lo mismo entre los humanos? He leído sobre ello en mis libros de texto: el amor entre padres e hijos, el amor familiar...
 Adell: ...
@@ -782,7 +782,7 @@ Adell: ...No, tienes razón. Yo también lucho por mi familia.
 Mamá: Bienvenido, Adell. Parece que la Asamblea Oscura ya está lista.
 Rozalin: ¿La Asamblea Oscura...? Qué nombre tan sugestivo.
 Mamá: En la Asamblea Oscura puedes presentar toda clase de peticiones, aunque están sujetas a ciertas condiciones. Para empezar, te recomiendo que solicites «Crear un personaje nuevo».
-Papá: ¿No va siendo hora de contar con más fuerzas? Si creas personajes y amplías el grupo, podrás combatir en mejores condiciones. Como ya tienes al Guerrero, al Mago calavera rojo y a la Sanadora... Creo que incorporar a una Guerrera y a un mago azul o verde sería una buena forma de equilibrar el grupo. También podría ser interesante probar a entrenar a un ladrón o a un Prinny.
+Papá: ¿No va siendo hora de contar con más fuerzas? Si creas personajes y amplías el grupo, podrás combatir en mejores condiciones. Como ya tienes al Guerrero, al Mago calavera rojo y a la Sanadora... Creo que incorporar a una Guerrera y a una Maga azul o verde sería una buena forma de equilibrar el grupo. También podría ser interesante probar a entrenar a un ladrón o a un Prinny.
 
 ========================================================================
 [CM130] Mapas de combate
@@ -3097,7 +3097,7 @@ Adell: ¡Bien! ¡Vayamos tras ella!
 ========================================================================
 
 [Evento 902 | talk09_jp.dat | registro 922 | 0x2A605 | 1 ocurrencia]
-Taro: ¡Alteza! He averiguado adónde ha ido Etna. Le pregunté a la Guía dimensional y, por lo visto, ha ido a «Alche City», situada en la dirección de puerta «JK548».
+Taro: ¡Alteza! He averiguado adónde ha ido Etna. Le pregunté a la Guía dimensional y, por lo visto, ha ido a «Ciudad de Alche», situada en la dirección de puerta «JK548».
 Rozalin: Oh. Bien hecho, Taro.
 Adell: Ahora falta ver si, cuando encontremos a Etna, nos dará de buena gana una «Garra de deidad demoníaca»...
 
@@ -3196,7 +3196,7 @@ Interlocutor no identificado (rostro 2906): ¡Qué suerte que la señorita Etna 
 ========================================================================
 
 [Evento 903 | talk09_jp.dat | registro 924 | 0x2A83A | 1 ocurrencia]
-Adell: Así que esto es Alche City...
+Adell: Así que esto es Ciudad de Alche...
 Hanako: Gracias a la alquimia, antes vivía aquí muchísima gente y había un ambientazo. Pero también hacían un montón de experimentos malos y, por culpa de eso, dicen que desaparecieron los habitantes.
 Yukimaru: La ley del auge y la decadencia... Cuánto sabes, pequeña, gozaru.
 Hanako: No soy «pequeña», soy Hanako. Solo lo aprendí leyendo los libros de papá.
@@ -3763,7 +3763,7 @@ Adell: La Torre de la Espiral Divina... Parece que vale la pena ir.
 
 [Evento 1104 | talk11_jp.dat | registro 926 | 0x2A575 | 1 ocurrencia]
 Tink: ¡Qué alta! Vaya torre tan alta... ¿En qué estarían pensando al construir semejante cosa?
-Hanako: Mira, lo leí en un libro de papá. Dicen que hace muchísimo tiempo los habitantes de Alche City construyeron la «Torre de la Espiral Divina» para conocer a Dios. Pero, pese a haberla construido, no consiguieron conocerlo, y como era muy difícil subir, nadie volvió a utilizarla. Qué tontos, ¿verdad?
+Hanako: Mira, lo leí en un libro de papá. Dicen que hace muchísimo tiempo los habitantes de Ciudad de Alche construyeron la «Torre de la Espiral Divina» para conocer a Dios. Pero, pese a haberla construido, no consiguieron conocerlo, y como era muy difícil subir, nadie volvió a utilizarla. Qué tontos, ¿verdad?
 Rozalin: Eres muy erudita, Hanako. Algún día llegarás a ser un demonio admirable.
 Interlocutor no identificado (rostro 1110): ¡Jii...! ¡Jii...! ¡A-ayudadmeeeee!
 Adell: ¡¿Qué te pasa, abuelo?!
