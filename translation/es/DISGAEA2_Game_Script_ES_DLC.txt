@@ -382,7 +382,7 @@ La «Sanadora» es muy importante para recuperar a los heridos.
 No se le da bien el combate cuerpo a cuerpo, así que conviene equiparla con un arco y hacer que ataque a distancia.
 
 Sistema [atribución contextual]:
-¡El Guerrero, el Mago calavera rojo y la Sanadora se han unido al grupo!
+¡El Guerrero, el Mago calavera rojo y la Sanadora, los tres, se han unido al grupo!
 
 Papá:
 Por último...
@@ -5075,6 +5075,9 @@ Interlocutor no identificado [Laharl por contexto]: ¿Qué decís? Parece que de
 [PSP] Campaña de Axel
 ========================================================================
 
+Campaña de Axel — Episodio 1
+------------------------------------------------------------------------
+
 [Evento 1701 | talk17_jp.dat | registro 447 | 0x1A5D5 | 1 ocurrencia]
 Interlocutor no identificado (nombre 22): ¡Y aquí empieza otro episodio de «¿Qué fue de aquel demonio?»! Esta vez hemos seguido la pista de un antiguo héroe oscuro, inmensamente popular, que causó sensación hace cuatro años. Su figura ha desaparecido por completo de las pantallas y todo el mundo se ha olvidado de él. Probablemente ni ustedes, que están viendo la tele, se acuerden. ¿Por qué? Pues porque, de un día para otro, ¡perdió toooodos sus trabajos en televisión! ♪ Se rumorea que ha empeñado hasta el último de sus enseres domésticos. ¡Qué divertida es semejante caída en desgracia! ¡Ahora vamos a hacer un reportaje sorpresa para mostrarles una parte de su vida de pobreza extrema!
 Hermano de Axel: ...Oye, esta casa...
@@ -5258,6 +5261,9 @@ Axel: ¡Sí, sí! ¡Con esto, Aktareon podrá presumir de mí ante sus amigos co
 Directora: ...Ay. ¿Debería comprar ya los billetes para Veldime? ¿Qué hago...?
 Campaña de Axel — Episodio 2
 
+Campaña de Axel — Episodio 2
+------------------------------------------------------------------------
+
 [Evento 1801 | talk18_jp.dat | registro 447 | 0x1A455 | 1 ocurrencia]
 Hermano de Axel: Oye, hermano. Nunca sales en la tele. ¿Se habrá estropeado nuestra televisión?
 Axel: No, la tele no tiene nada de malo. Verás, tu hermano va a salir en una película. ¡La televisión no tiene ni punto de comparación!
@@ -5362,6 +5368,9 @@ Directora: Perdóname. Esta vez sí que vas a ser el protagonista, sin duda algu
 Axel: Ya veo. Una estrategia para acortar la distancia con los admiradores. Muy diferente del cine. Y además estaré más cerca de ellos que en televisión... ¡Bien, vamos a interpretar a un héroe oscuro cercano a su público! ¡Acepto ese trabajo!
 Directora: ...Todavía tenemos tiempo para responder a la oferta del programa de viajes. Considera también esa posibilidad.
 
+Campaña de Axel — Episodio 3
+------------------------------------------------------------------------
+
 [Evento 1901 | talk19_jp.dat | registro 447 | 0x1A455 | 1 ocurrencia]
 Hermano de Axel: Hermano...
 Axel: ¿Qué te pasa, Aktareon? ¡Estás hecho polvo! ¿Dibujaste otro ojo en el párpado de algún pez gordo y te han regañado, eh? Qué tonto eres. Si te desanimas por cada cosa así, no llegarás a ser un buen demonio.
@@ -5452,6 +5461,9 @@ Axel: A ver, a ver... ¿Una visita a un hogar infantil? Je. No está mal, direct
 Directora: ¿Seguro? No serás ni un héroe ni un protagonista. Solo trabajarás para un grupito de niños.
 Axel: He aprendido algo de lo que acaba de ocurrir. Con los adultos no funciona. Soy un héroe oscuro, ¡así que tengo que cuidar a mis pequeños admiradores! Y si aumenta el número de niños que me admiran, Aktareon no tendrá por qué sentirse avergonzado... No será tan espectacular como la televisión, pero algún día dará fruto el trabajo constante. ¡Voy al hogar infantil!
 Campaña de Axel — Episodio 4
+
+Campaña de Axel — Episodio 4
+------------------------------------------------------------------------
 
 [Evento 2001 | talk20_jp.dat | registro 447 | 0x1A475 | 1 ocurrencia]
 Axel: ...¿Eh? ¿Y Aktareon? ¿No está?
@@ -8255,7 +8267,7 @@ El «maná» es la energía necesaria para utilizar la asamblea. Se consigue der
 [Evento 2002027 | talk01_jp.dat | registro 64 | 0x9398 | 17 ocurrencias]
 Interlocutor no identificado (rostro 1180): 【Tutorial: crear personajes】
 En la asamblea puedes crear personajes (discípulos) que se unirán a tu grupo. El personaje que convoca la asamblea será el maestro y el personaje creado, su discípulo. Al principio el futuro maestro dispone de poco maná, así que solo podrá crear personajes de baja aptitud.
-Hay varias maneras de obtener discípulos de nuevas clases. Por ejemplo, al entrenar a un «Luchador» hasta determinado nivel podrás crear guerreros superiores. Al entrenar a dos personajes de distintas clases hasta determinado nivel, también puede surgir una nueva clase que combine las capacidades de ambas. Existen además clases ocultas. Descubrirlas forma parte de la diversión. ¡Buena suerte!
+Hay varias maneras de obtener discípulos de nuevas clases. Por ejemplo, al entrenar a un «Guerrero» hasta determinado nivel podrás crear guerreros superiores. Al entrenar a dos personajes de distintas clases hasta determinado nivel, también puede surgir una nueva clase que combine las capacidades de ambas. Existen además clases ocultas. Descubrirlas forma parte de la diversión. ¡Buena suerte!
 Los monstruos derrotados en combate también se irán añadiendo a los discípulos que puedes crear.
 
 [Evento 2002028 | talk01_jp.dat | registro 65 | 0x9689 | 13 ocurrencias]
