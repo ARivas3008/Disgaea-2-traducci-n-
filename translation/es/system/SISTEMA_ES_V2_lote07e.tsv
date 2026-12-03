@@ -1,0 +1,257 @@
+recurso	registro	campo	offset	japones	espanol_editorial	estado
+base/mitem.dat	480	0	0xE108	地図の切れ端	Fragmento de mapa	PROVISIONAL_SISTEMA
+base/mitem.dat	480	1	0xE11D	その他・ゲート界賊団が持っていた地図の破片	Otros · Fragmento del mapa que tenían los piratas del portal	PROVISIONAL_SISTEMA
+base/mitem.dat	481	0	0xE180	地図の切れ端	Fragmento de mapa	PROVISIONAL_SISTEMA
+base/mitem.dat	481	1	0xE195	その他・成金界賊団が持っていた地図の破片	Otros · Fragmento del mapa que tenían los piratas nuevos ricos	PROVISIONAL_SISTEMA
+base/mitem.dat	482	0	0xE1F8	地図の切れ端	Fragmento de mapa	PROVISIONAL_SISTEMA
+base/mitem.dat	482	1	0xE20D	その他・赤い界賊団が持っていた地図の破片	Otros · Fragmento del mapa que tenían los piratas rojos	PROVISIONAL_SISTEMA
+base/mitem.dat	483	0	0xE270	せくしーぱんつ	Braguitas sensuales	PROVISIONAL_SISTEMA
+base/mitem.dat	483	1	0xE285	その他・ぱんつ：イヤ、どうしろと？	Otros · Ropa interior: Pero ¿qué se supone que haga con esto?	PROVISIONAL_SISTEMA
+base/mitem.dat	484	0	0xE2E8	地球勇者認定証	Certificado de héroe de la Tierra	PROVISIONAL_SISTEMA
+base/mitem.dat	484	1	0xE2FD	その他・認定証：これでキミも地球勇者だ！	Otros · Certificado: ¡Ahora tú también eres un héroe de la Tierra!	PROVISIONAL_SISTEMA
+base/mitem.dat	485	0	0xE360	暑中見舞い	Saludo de verano	PROVISIONAL_SISTEMA
+base/mitem.dat	485	1	0xE375	その他・はがき：暑中見舞い申し上げます	Otros · Postal: Mis mejores deseos para este verano	PROVISIONAL_SISTEMA
+base/mitem.dat	486	0	0xE3D8	ガオの根性	Tesón de Gao	PROVISIONAL_SISTEMA
+base/mitem.dat	486	1	0xE3ED	その他・根性：家来が残した想い出の品…	Otros · Tesón: Recuerdo que dejó un sirviente…	PROVISIONAL_SISTEMA
+base/mitem.dat	487	0	0xE450	クロウディアの美	Belleza de Claudia	PROVISIONAL_SISTEMA
+base/mitem.dat	487	1	0xE465	その他・美しさ：家来が残した想い出の品…	Otros · Belleza: Recuerdo que dejó una sirvienta…	PROVISIONAL_SISTEMA
+base/mitem.dat	488	0	0xE4C8	ミャオのネコ耳	Orejas de gato de Myao	PROVISIONAL_SISTEMA
+base/mitem.dat	488	1	0xE4DD	その他・ネコ耳：家来が残した想い出の品…	Otros · Orejas de gato: Recuerdo que dejó una sirvienta…	PROVISIONAL_SISTEMA
+base/mitem.dat	489	0	0xE540	プリニースーツ	Traje Prinny	PROVISIONAL_SISTEMA
+base/mitem.dat	489	1	0xE555	その他・着ぐるみ：プリニーの皮…	Otros · Disfraz: Piel de Prinny…	PROVISIONAL_SISTEMA
+base/mitem.dat	490	0	0xE5B8	魔界ウォーズ	Guerras del mundo demoníaco	PROVISIONAL_SISTEMA
+base/mitem.dat	490	1	0xE5CD	その他・神器：その強大な力は魔界を滅ぼすという…	Otros · Artefacto divino: Dicen que su enorme poder destruiría el mundo demoníaco…	PROVISIONAL_SISTEMA
+base/mitem.dat	491	0	0xE630	フェリシタシオン	Félicitation	PROVISIONAL_SISTEMA
+base/mitem.dat	491	1	0xE645	武器・バトン：魔王プリエ愛用の武器。聖女会時代のもの	Arma · Bastón de mando: Arma predilecta de Priére, de sus tiempos en la orden de santas	PROVISIONAL_SISTEMA
+base/mitem.dat	492	0	0xE6A8	うさぎさん絵日記	Diario ilustrado de Usagi	PROVISIONAL_SISTEMA
+base/mitem.dat	492	1	0xE6BD	その他・うさぎさんの闘争日記	Otros · Diario de las luchas de Usagi	PROVISIONAL_SISTEMA
+base/mitem.dat	493	0	0xE720	インペリアル	Imperial	PROVISIONAL_SISTEMA
+base/mitem.dat	493	1	0xE735	その他・秘宝：高貴な悪魔が身につける貴族のシンボル	Otros · Tesoro: Símbolo nobiliario que llevan los demonios de alta alcurnia	PROVISIONAL_SISTEMA
+base/mitem.dat	494	0	0xE798	ダークロザリオ	Rosario oscuro	PROVISIONAL_SISTEMA
+base/mitem.dat	494	1	0xE7AD	その他・秘宝：高貴な悪魔が身につける貴族のシンボル	Otros · Tesoro: Símbolo nobiliario que llevan los demonios de alta alcurnia	PROVISIONAL_SISTEMA
+base/mitem.dat	495	0	0xE810	デビルリング	Anillo demoníaco	PROVISIONAL_SISTEMA
+base/mitem.dat	495	1	0xE825	その他・秘宝：高貴な悪魔が身につける貴族のシンボル	Otros · Tesoro: Símbolo nobiliario que llevan los demonios de alta alcurnia	PROVISIONAL_SISTEMA
+base/mitem.dat	496	0	0xE888	プリオールの羽	Pluma de priora	PROVISIONAL_SISTEMA
+base/mitem.dat	496	1	0xE89D	その他・秘宝：高貴な悪魔が身につける貴族のシンボル	Otros · Tesoro: Símbolo nobiliario que llevan los demonios de alta alcurnia	PROVISIONAL_SISTEMA
+base/mitem.dat	497	0	0xE900	ソフィアの鏡	Espejo de Sophia	PROVISIONAL_SISTEMA
+base/mitem.dat	497	1	0xE915	その他・秘宝：高貴な悪魔が身につける貴族のシンボル	Otros · Tesoro: Símbolo nobiliario que llevan los demonios de alta alcurnia	PROVISIONAL_SISTEMA
+base/mitem.dat	498	0	0xE978	プラウダの首飾り	Collar de Pravda	PROVISIONAL_SISTEMA
+base/mitem.dat	498	1	0xE98D	その他・秘宝：高貴な悪魔が身につける貴族のシンボル	Otros · Tesoro: Símbolo nobiliario que llevan los demonios de alta alcurnia	PROVISIONAL_SISTEMA
+base/mitem.dat	499	0	0xE9F0	ロイヤルリング	Anillo real	PROVISIONAL_SISTEMA
+base/mitem.dat	499	1	0xEA05	その他・秘宝：高貴な悪魔が身につける貴族のシンボル	Otros · Tesoro: Símbolo nobiliario que llevan los demonios de alta alcurnia	PROVISIONAL_SISTEMA
+base/mitem.dat	500	0	0xEA68	テスタメント	Testamento	PROVISIONAL_SISTEMA
+base/mitem.dat	500	1	0xEA7D	その他・秘宝：高貴な悪魔が身につける貴族のシンボル	Otros · Tesoro: Símbolo nobiliario que llevan los demonios de alta alcurnia	PROVISIONAL_SISTEMA
+base/mitem.dat	501	0	0xEAE0	エクソダス	Éxodo	PROVISIONAL_SISTEMA
+base/mitem.dat	501	1	0xEAF5	その他・秘宝：高貴な悪魔が身につける貴族のシンボル	Otros · Tesoro: Símbolo nobiliario que llevan los demonios de alta alcurnia	PROVISIONAL_SISTEMA
+base/mitem.dat	502	0	0xEB58	アルカディア	Arcadia	PROVISIONAL_SISTEMA
+base/mitem.dat	502	1	0xEB6D	その他・秘宝：高貴な悪魔が身につける貴族のシンボル	Otros · Tesoro: Símbolo nobiliario que llevan los demonios de alta alcurnia	PROVISIONAL_SISTEMA
+base/mitem.dat	503	0	0xEBD0	かんだガム	Chicle masticado	PROVISIONAL_SISTEMA
+base/mitem.dat	503	1	0xEBE5	アイテム：ＨＰを回復します	Objeto: Recupera HP	PROVISIONAL_SISTEMA
+base/mitem.dat	504	0	0xEC48	ふつうのガム	Chicle normal	PROVISIONAL_SISTEMA
+base/mitem.dat	504	1	0xEC5D	アイテム：ＨＰを回復します	Objeto: Recupera HP	PROVISIONAL_SISTEMA
+base/mitem.dat	505	0	0xECC0	キャンディー	Caramelo	PROVISIONAL_SISTEMA
+base/mitem.dat	505	1	0xECD5	アイテム：ＨＰを回復します	Objeto: Recupera HP	PROVISIONAL_SISTEMA
+base/mitem.dat	506	0	0xED38	わたがし	Algodón de azúcar	PROVISIONAL_SISTEMA
+base/mitem.dat	506	1	0xED4D	アイテム：ＨＰを回復します	Objeto: Recupera HP	PROVISIONAL_SISTEMA
+base/mitem.dat	507	0	0xEDB0	たいやき	Taiyaki	PROVISIONAL_SISTEMA
+base/mitem.dat	507	1	0xEDC5	アイテム：ＨＰを回復します	Objeto: Recupera HP	PROVISIONAL_SISTEMA
+base/mitem.dat	508	0	0xEE28	チョコレート	Chocolate	PROVISIONAL_SISTEMA
+base/mitem.dat	508	1	0xEE3D	アイテム：ＨＰを回復します	Objeto: Recupera HP	PROVISIONAL_SISTEMA
+base/mitem.dat	509	0	0xEEA0	プリン	Flan	PROVISIONAL_SISTEMA
+base/mitem.dat	509	1	0xEEB5	アイテム：ＨＰを回復します	Objeto: Recupera HP	PROVISIONAL_SISTEMA
+base/mitem.dat	510	0	0xEF18	エクレア	Éclair	PROVISIONAL_SISTEMA
+base/mitem.dat	510	1	0xEF2D	アイテム：ＨＰを回復します	Objeto: Recupera HP	PROVISIONAL_SISTEMA
+base/mitem.dat	511	0	0xEF90	ショートケーキ	Tarta de fresas	PROVISIONAL_SISTEMA
+base/mitem.dat	511	1	0xEFA5	アイテム：ＨＰを回復します	Objeto: Recupera HP	PROVISIONAL_SISTEMA
+base/mitem.dat	512	0	0xF008	食神パフェ	Parfait del dios de la gula	PROVISIONAL_SISTEMA
+base/mitem.dat	512	1	0xF01D	アイテム：ＨＰを超回復します	Objeto: Recupera una gran cantidad de HP	PROVISIONAL_SISTEMA
+base/mitem.dat	513	0	0xF080	飲みかけドリンク	Bebida a medias	PROVISIONAL_SISTEMA
+base/mitem.dat	513	1	0xF095	アイテム：ＳＰを回復します	Objeto: Recupera SP	PROVISIONAL_SISTEMA
+base/mitem.dat	514	0	0xF0F8	ふつうのドリンク	Bebida normal	PROVISIONAL_SISTEMA
+base/mitem.dat	514	1	0xF10D	アイテム：ＳＰを回復します	Objeto: Recupera SP	PROVISIONAL_SISTEMA
+base/mitem.dat	515	0	0xF170	にんにくエキス	Extracto de ajo	PROVISIONAL_SISTEMA
+base/mitem.dat	515	1	0xF185	アイテム：ＳＰを回復します	Objeto: Recupera SP	PROVISIONAL_SISTEMA
+base/mitem.dat	516	0	0xF1E8	やまいもエキス	Extracto de ñame	PROVISIONAL_SISTEMA
+base/mitem.dat	516	1	0xF1FD	アイテム：ＳＰを回復します	Objeto: Recupera SP	PROVISIONAL_SISTEMA
+base/mitem.dat	517	0	0xF260	やきにくエキス	Extracto de carne asada	PROVISIONAL_SISTEMA
+base/mitem.dat	517	1	0xF275	アイテム：ＳＰを回復します	Objeto: Recupera SP	PROVISIONAL_SISTEMA
+base/mitem.dat	518	0	0xF2D8	うなぎエキス	Extracto de anguila	PROVISIONAL_SISTEMA
+base/mitem.dat	518	1	0xF2ED	アイテム：ＳＰを回復します	Objeto: Recupera SP	PROVISIONAL_SISTEMA
+base/mitem.dat	519	0	0xF350	すっぽんエキス	Extracto de tortuga de caparazón blando	PROVISIONAL_SISTEMA
+base/mitem.dat	519	1	0xF365	アイテム：ＳＰを回復します	Objeto: Recupera SP	PROVISIONAL_SISTEMA
+base/mitem.dat	520	0	0xF3C8	まむしエキス	Extracto de víbora	PROVISIONAL_SISTEMA
+base/mitem.dat	520	1	0xF3DD	アイテム：ＳＰを回復します	Objeto: Recupera SP	PROVISIONAL_SISTEMA
+base/mitem.dat	521	0	0xF440	大吟醸エキス	Extracto de daiginjo	PROVISIONAL_SISTEMA
+base/mitem.dat	521	1	0xF455	アイテム：ＳＰを回復します	Objeto: Recupera SP	PROVISIONAL_SISTEMA
+base/mitem.dat	522	0	0xF4B8	キノコじる	Caldo de setas	PROVISIONAL_SISTEMA
+base/mitem.dat	522	1	0xF4CD	アイテム：ＳＰを超回復します	Objeto: Recupera una gran cantidad de SP	PROVISIONAL_SISTEMA
+base/mitem.dat	523	0	0xF530	乾燥ミミズ	Lombriz seca	PROVISIONAL_SISTEMA
+base/mitem.dat	523	1	0xF545	アイテム：ＨＰとＳＰを回復します	Objeto: Recupera HP y SP	PROVISIONAL_SISTEMA
+base/mitem.dat	524	0	0xF5A8	ケムシ団子	Bolitas de oruga	PROVISIONAL_SISTEMA
+base/mitem.dat	524	1	0xF5BD	アイテム：ＨＰとＳＰを回復します	Objeto: Recupera HP y SP	PROVISIONAL_SISTEMA
+base/mitem.dat	525	0	0xF620	イモリの黒焼き	Tritón carbonizado	PROVISIONAL_SISTEMA
+base/mitem.dat	525	1	0xF635	アイテム：ＨＰとＳＰを回復します	Objeto: Recupera HP y SP	PROVISIONAL_SISTEMA
+base/mitem.dat	526	0	0xF698	ニワトリの血	Sangre de gallina	PROVISIONAL_SISTEMA
+base/mitem.dat	526	1	0xF6AD	アイテム：ＨＰとＳＰを回復します	Objeto: Recupera HP y SP	PROVISIONAL_SISTEMA
+base/mitem.dat	527	0	0xF710	ヘビの生き胆	Vesícula biliar fresca de serpiente	PROVISIONAL_SISTEMA
+base/mitem.dat	527	1	0xF725	アイテム：ＨＰとＳＰを回復します	Objeto: Recupera HP y SP	PROVISIONAL_SISTEMA
+base/mitem.dat	528	0	0xF788	こうもりスープ	Sopa de murciélago	PROVISIONAL_SISTEMA
+base/mitem.dat	528	1	0xF79D	アイテム：ＨＰとＳＰを回復します	Objeto: Recupera HP y SP	PROVISIONAL_SISTEMA
+base/mitem.dat	529	0	0xF800	ガマの油	Aceite de sapo	PROVISIONAL_SISTEMA
+base/mitem.dat	529	1	0xF815	アイテム：ＨＰとＳＰを回復します	Objeto: Recupera HP y SP	PROVISIONAL_SISTEMA
+base/mitem.dat	530	0	0xF878	仙丹	Píldora de inmortalidad	PROVISIONAL_SISTEMA
+base/mitem.dat	530	1	0xF88D	アイテム：ＨＰとＳＰを回復します	Objeto: Recupera HP y SP	PROVISIONAL_SISTEMA
+base/mitem.dat	531	0	0xF8F0	ソーマ	Soma	PROVISIONAL_SISTEMA
+base/mitem.dat	531	1	0xF905	アイテム：ＨＰとＳＰを回復します	Objeto: Recupera HP y SP	PROVISIONAL_SISTEMA
+base/mitem.dat	532	0	0xF968	エリクシル	Elixir	PROVISIONAL_SISTEMA
+base/mitem.dat	532	1	0xF97D	アイテム：ＨＰとＳＰを超回復します	Objeto: Recupera una gran cantidad de HP y SP	PROVISIONAL_SISTEMA
+base/mitem.dat	533	0	0xF9E0	冷やし中華	Fideos chinos fríos	PROVISIONAL_SISTEMA
+base/mitem.dat	533	1	0xF9F5	アイテム：「冷やし中華など食い物ではない！」	Objeto: «¡Los fideos chinos fríos no son comida!»	PROVISIONAL_SISTEMA
+base/mitem.dat	534	0	0xFA58	妖精の粉	Polvo de hada	PROVISIONAL_SISTEMA
+base/mitem.dat	534	1	0xFA6D	アイテム：状態異常を回復します	Objeto: Cura estados alterados	PROVISIONAL_SISTEMA
+base/mitem.dat	535	0	0xFAD0	ピザ	Pizza	PROVISIONAL_SISTEMA
+base/mitem.dat	535	1	0xFAE5	アイテム：ＨＰを回復します	Objeto: Recupera HP	PROVISIONAL_SISTEMA
+base/mitem.dat	536	0	0xFB48	ラーメン	Ramen	PROVISIONAL_SISTEMA
+base/mitem.dat	536	1	0xFB5D	アイテム：ＨＰを回復します	Objeto: Recupera HP	PROVISIONAL_SISTEMA
+base/mitem.dat	537	0	0xFBC0	山吹色のお菓子	Dulces dorados	PROVISIONAL_SISTEMA
+base/mitem.dat	537	1	0xFBD5	アイテム：議会用アイテム。そちもワルよのー	Objeto: Para la Asamblea. Tú también eres un malvado, ¿eh?	PROVISIONAL_SISTEMA
+base/mitem.dat	538	0	0xFC38	金の延べ棒	Lingote de oro	PROVISIONAL_SISTEMA
+base/mitem.dat	538	1	0xFC4D	アイテム：議会用アイテム。使い方はもちろん…	Objeto: Para la Asamblea. Su uso es, por supuesto…	PROVISIONAL_SISTEMA
+base/mitem.dat	539	0	0xFCB0	爆弾	Bomba	PROVISIONAL_SISTEMA
+base/mitem.dat	539	1	0xFCC5	アイテム：議会用アイテムです。居眠り議員にお仕置きよ	Objeto: Para la Asamblea. Castiga a los senadores dormidos	PROVISIONAL_SISTEMA
+base/mitem.dat	540	0	0xFD28	胃薬	Remedio estomacal	PROVISIONAL_SISTEMA
+base/mitem.dat	540	1	0xFD3D	アイテム：議会用アイテムです。酔いをさまします	Objeto: Para la Asamblea. Quita la borrachera	PROVISIONAL_SISTEMA
+base/mitem.dat	541	0	0xFDA0	お酒	Licor	PROVISIONAL_SISTEMA
+base/mitem.dat	541	1	0xFDB5	アイテム：議会用アイテムです。議員を酔っ払わせます	Objeto: Para la Asamblea. Emborracha a los senadores	PROVISIONAL_SISTEMA
+base/mitem.dat	542	0	0xFE18	クロロフォルム	Cloroformo	PROVISIONAL_SISTEMA
+base/mitem.dat	542	1	0xFE2D	アイテム：議会用アイテムです。議員を眠らせます	Objeto: Para la Asamblea. Duerme a los senadores	PROVISIONAL_SISTEMA
+base/mitem.dat	543	0	0xFE90	マナポーションⅠ	Poción de maná I	PROVISIONAL_SISTEMA
+base/mitem.dat	543	1	0xFEA5	アイテム：戦闘時に使用するとマナを取得します	Objeto: Otorga maná si se usa en combate	PROVISIONAL_SISTEMA
+base/mitem.dat	544	0	0xFF08	マナポーションⅡ	Poción de maná II	PROVISIONAL_SISTEMA
+base/mitem.dat	544	1	0xFF1D	アイテム：戦闘時に使用するとマナを取得します	Objeto: Otorga maná si se usa en combate	PROVISIONAL_SISTEMA
+base/mitem.dat	545	0	0xFF80	マナポーションⅢ	Poción de maná III	PROVISIONAL_SISTEMA
+base/mitem.dat	545	1	0xFF95	アイテム：戦闘時に使用するとマナを取得します	Objeto: Otorga maná si se usa en combate	PROVISIONAL_SISTEMA
+base/mitem.dat	546	0	0xFFF8	いただきハンド	Mano de apropiación	PROVISIONAL_SISTEMA
+base/mitem.dat	546	1	0x1000D	アイテム：敵からアイテムを奪います。盗賊は成功率が高い	Objeto: Roba objetos al enemigo. Los ladrones tienen mayor probabilidad de éxito	PROVISIONAL_SISTEMA
+base/mitem.dat	547	0	0x10070	ぶんどりハンド	Mano de saqueo	PROVISIONAL_SISTEMA
+base/mitem.dat	547	1	0x10085	アイテム：敵からアイテムを奪います。盗賊は成功率が高い	Objeto: Roba objetos al enemigo. Los ladrones tienen mayor probabilidad de éxito	PROVISIONAL_SISTEMA
+base/mitem.dat	548	0	0x100E8	よくばりハンド	Mano codiciosa	PROVISIONAL_SISTEMA
+base/mitem.dat	548	1	0x100FD	アイテム：敵からアイテムを奪います。盗賊は成功率が高い	Objeto: Roba objetos al enemigo. Los ladrones tienen mayor probabilidad de éxito	PROVISIONAL_SISTEMA
+base/mitem.dat	549	0	0x10160	うはうはハンド	Mano jubilosa	PROVISIONAL_SISTEMA
+base/mitem.dat	549	1	0x10175	アイテム：敵からアイテムを奪います。盗賊は成功率が高い	Objeto: Roba objetos al enemigo. Los ladrones tienen mayor probabilidad de éxito	PROVISIONAL_SISTEMA
+base/mitem.dat	550	0	0x101D8	神技ハンド	Mano prodigiosa	PROVISIONAL_SISTEMA
+base/mitem.dat	550	1	0x101ED	アイテム：敵からアイテムを奪います。盗賊は成功率が高い	Objeto: Roba objetos al enemigo. Los ladrones tienen mayor probabilidad de éxito	PROVISIONAL_SISTEMA
+base/mitem.dat	551	0	0x10250	デール	Salida de emergencia	PROVISIONAL_SISTEMA
+base/mitem.dat	551	1	0x10265	アイテム：アイテム界脱出用（同じ階層から再挑戦可）	Objeto: Para salir del Mundo de los Objetos (permite volver al mismo piso)	PROVISIONAL_SISTEMA
+base/mitem.dat	552	0	0x102C8	携帯電話	Teléfono móvil	PROVISIONAL_SISTEMA
+base/mitem.dat	552	1	0x102DD	アイテム：虹レンジャーが助っ人に来ます	Objeto: Los Nijiranger vienen a ayudarte	PROVISIONAL_SISTEMA
+base/mitem.dat	553	0	0x10340	携帯電話	Teléfono móvil	PROVISIONAL_SISTEMA
+base/mitem.dat	553	1	0x10355	アイテム：地球勇者が助っ人に来ます	Objeto: El héroe de la Tierra viene a ayudarte	PROVISIONAL_SISTEMA
+base/mitem.dat	554	0	0x103B8	携帯電話	Teléfono móvil	PROVISIONAL_SISTEMA
+base/mitem.dat	554	1	0x103CD	アイテム：ダークヒーローが助っ人に来ます	Objeto: El héroe oscuro viene a ayudarte	PROVISIONAL_SISTEMA
+base/mitem.dat	555	0	0x10430	携帯電話	Teléfono móvil	PROVISIONAL_SISTEMA
+base/mitem.dat	555	1	0x10445	アイテム：戦闘マップに出前を頼みます	Objeto: Pide comida a domicilio al mapa de combate	PROVISIONAL_SISTEMA
+base/mitem.dat	556	0	0x104A8	携帯電話	Teléfono móvil	PROVISIONAL_SISTEMA
+base/mitem.dat	556	1	0x104BD	アイテム：ゼニスキー金融に電話してみます	Objeto: Llama a la financiera Zenisky	PROVISIONAL_SISTEMA
+base/mitem.dat	557	0	0x10520	携帯電話	Teléfono móvil	PROVISIONAL_SISTEMA
+base/mitem.dat	557	1	0x10535	アイテム：暗黒議会のゴースト党へ根回しをします	Objeto: Negocia de antemano con el partido de los fantasmas de la Asamblea Oscura	PROVISIONAL_SISTEMA
+base/mitem.dat	558	0	0x10598	携帯電話	Teléfono móvil	PROVISIONAL_SISTEMA
+base/mitem.dat	558	1	0x105AD	アイテム：暗黒議会のプチオーク党へ根回しをします	Objeto: Negocia de antemano con el partido de los pequeños orcos de la Asamblea Oscura	PROVISIONAL_SISTEMA
+base/mitem.dat	559	0	0x10610	携帯電話	Teléfono móvil	PROVISIONAL_SISTEMA
+base/mitem.dat	559	1	0x10625	アイテム：暗黒議会の白竜党へ根回しをします	Objeto: Negocia de antemano con el partido de los dragones blancos de la Asamblea Oscura	PROVISIONAL_SISTEMA
+base/mitem.dat	560	0	0x10688	携帯電話	Teléfono móvil	PROVISIONAL_SISTEMA
+base/mitem.dat	560	1	0x1069D	アイテム：暗黒議会のモスマン党へ根回しをします	Objeto: Negocia de antemano con el partido de los hombres polilla de la Asamblea Oscura	PROVISIONAL_SISTEMA
+base/mitem.dat	561	0	0x10700	携帯電話	Teléfono móvil	PROVISIONAL_SISTEMA
+base/mitem.dat	561	1	0x10715	アイテム：暗黒議会のウッドゴーレム党へ根回しをします	Objeto: Negocia de antemano con el partido de los gólems de madera de la Asamblea Oscura	PROVISIONAL_SISTEMA
+base/mitem.dat	562	0	0x10778	携帯電話	Teléfono móvil	PROVISIONAL_SISTEMA
+base/mitem.dat	562	1	0x1078D	アイテム：暗黒議会のバキエル党へ根回しをします	Objeto: Negocia de antemano con el partido de los Bakiel de la Asamblea Oscura	PROVISIONAL_SISTEMA
+base/mitem.dat	563	0	0x107F0	携帯電話	Teléfono móvil	PROVISIONAL_SISTEMA
+base/mitem.dat	563	1	0x10805	アイテム：何かが起こる不思議な電話	Objeto: Teléfono misterioso con el que ocurre algo	PROVISIONAL_SISTEMA
+base/mitem.dat	564	0	0x10868	罪状	Cargo	PROVISIONAL_SISTEMA
+base/mitem.dat	564	1	0x1087D	アイテム：罪を犯した者への呼び出し状	Objeto: Citación para quien ha cometido un delito	PROVISIONAL_SISTEMA
+base/mitem.dat	565	0	0x108E0	邪猫パンチ	Puño de gato maligno	PROVISIONAL_SISTEMA
+base/mitem.dat	565	1	0x108F5	武器・拳：邪猫族が頑張っています	Arma · Puño: Los gatos malignos se esfuerzan	PROVISIONAL_SISTEMA
+base/mitem.dat	566	0	0x10958	樹巨人パンチ	Puño de gigante arbóreo	PROVISIONAL_SISTEMA
+base/mitem.dat	566	1	0x1096D	武器・拳：樹巨人族が頑張っています	Arma · Puño: Los gigantes arbóreos se esfuerzan	PROVISIONAL_SISTEMA
+base/mitem.dat	567	0	0x109D0	量産型兵器パンチ	Puño de arma de serie	PROVISIONAL_SISTEMA
+base/mitem.dat	567	1	0x109E5	武器・拳：量産型兵器が頑張っています	Arma · Puño: Las armas de producción en serie se esfuerzan	PROVISIONAL_SISTEMA
+base/mitem.dat	568	0	0x10A48	幻獣族ソード	Espada de bestia mítica	PROVISIONAL_SISTEMA
+base/mitem.dat	568	1	0x10A5D	武器・剣：幻獣族が頑張っています	Arma · Espada: Las bestias míticas se esfuerzan	PROVISIONAL_SISTEMA
+base/mitem.dat	569	0	0x10AC0	猫娘族ソード	Espada de chica gato	PROVISIONAL_SISTEMA
+base/mitem.dat	569	1	0x10AD5	武器・剣：猫娘族が頑張っています	Arma · Espada: Las chicas gato se esfuerzan	PROVISIONAL_SISTEMA
+base/mitem.dat	570	0	0x10B38	中ボスソード	Espada de jefe intermedio	PROVISIONAL_SISTEMA
+base/mitem.dat	570	1	0x10B4D	武器・剣：中ボスが頑張っています	Arma · Espada: El jefe intermedio se esfuerza	PROVISIONAL_SISTEMA
+base/mitem.dat	571	0	0x10BB0	ゴードンソード	Espada de Gordon	PROVISIONAL_SISTEMA
+base/mitem.dat	571	1	0x10BC5	武器・剣：ゴードンが頑張っています	Arma · Espada: Gordon se esfuerza	PROVISIONAL_SISTEMA
+base/mitem.dat	572	0	0x10C28	ベリルソード	Espada de Beryl	PROVISIONAL_SISTEMA
+base/mitem.dat	572	1	0x10C3D	武器・剣：ラズベリルが頑張っています	Arma · Espada: Raspberyl se esfuerza	PROVISIONAL_SISTEMA
+base/mitem.dat	573	0	0x10CA0	ニジソード	Espada Nijiranger	PROVISIONAL_SISTEMA
+base/mitem.dat	573	1	0x10CB5	武器・剣：ニジレンジャーが頑張っています	Arma · Espada: Los Nijiranger se esfuerzan	PROVISIONAL_SISTEMA
+base/mitem.dat	574	0	0x10D18	ギグソード	Espada de Gig	PROVISIONAL_SISTEMA
+base/mitem.dat	574	1	0x10D2D	武器・剣：ギグが頑張っています	Arma · Espada: Gig se esfuerza	PROVISIONAL_SISTEMA
+base/mitem.dat	575	0	0x10D90	妖花スピア	Lanza de flor demoníaca	PROVISIONAL_SISTEMA
+base/mitem.dat	575	1	0x10DA5	武器・槍：妖花族が頑張っています	Arma · Lanza: Las flores demoníacas se esfuerzan	PROVISIONAL_SISTEMA
+base/mitem.dat	576	0	0x10E08	夜魔スピア	Lanza de demonio nocturno	PROVISIONAL_SISTEMA
+base/mitem.dat	576	1	0x10E1D	武器・槍：夜魔族が頑張っています	Arma · Lanza: Los demonios nocturnos se esfuerzan	PROVISIONAL_SISTEMA
+base/mitem.dat	577	0	0x10E80	邪竜スピア	Lanza de dragón maligno	PROVISIONAL_SISTEMA
+base/mitem.dat	577	1	0x10E95	武器・槍：邪竜族が頑張っています	Arma · Lanza: Los dragones malignos se esfuerzan	PROVISIONAL_SISTEMA
+base/mitem.dat	578	0	0x10EF8	ティンクスピア	Lanza de Tink	PROVISIONAL_SISTEMA
+base/mitem.dat	578	1	0x10F0D	武器・槍：ティンクが頑張っています	Arma · Lanza: Tink se esfuerza	PROVISIONAL_SISTEMA
+base/mitem.dat	579	0	0x10F70	魔翔ボウ	Arco de demonio alado	PROVISIONAL_SISTEMA
+base/mitem.dat	579	1	0x10F85	武器・弓：魔翔族が頑張っています	Arma · Arco: Los demonios alados se esfuerzan	PROVISIONAL_SISTEMA
+base/mitem.dat	580	0	0x10FE8	傀儡ボウ	Arco de marioneta	PROVISIONAL_SISTEMA
+base/mitem.dat	580	1	0x10FFD	武器・弓：傀儡族が頑張っています	Arma · Arco: Las marionetas se esfuerzan	PROVISIONAL_SISTEMA
+base/mitem.dat	581	0	0x11060	聖竜ボウ	Arco de dragón sagrado	PROVISIONAL_SISTEMA
+base/mitem.dat	581	1	0x11075	武器・弓：聖竜族が頑張っています	Arma · Arco: Los dragones sagrados se esfuerzan	PROVISIONAL_SISTEMA
+base/mitem.dat	582	0	0x110D8	ゼタボウ	Arco de Zetta	PROVISIONAL_SISTEMA
+base/mitem.dat	582	1	0x110ED	武器・弓：ゼタが頑張っています	Arma · Arco: Zetta se esfuerza	PROVISIONAL_SISTEMA
+base/mitem.dat	583	0	0x11150	プリニーガン	Pistola Prinny	PROVISIONAL_SISTEMA
+base/mitem.dat	583	1	0x11165	武器・銃：プリニー族が頑張っています	Arma · Arma de fuego: Los Prinnies se esfuerzan	PROVISIONAL_SISTEMA
+base/mitem.dat	584	0	0x111C8	屍ガン	Pistola de cadáver	PROVISIONAL_SISTEMA
+base/mitem.dat	584	1	0x111DD	武器・銃：屍族が頑張っています	Arma · Arma de fuego: Los cadáveres se esfuerzan	PROVISIONAL_SISTEMA
+base/mitem.dat	585	0	0x11240	銃魔神ガン	Pistola de demonio artillero	PROVISIONAL_SISTEMA
+base/mitem.dat	585	1	0x11255	武器・銃：銃魔神族が頑張っています	Arma · Arma de fuego: Los demonios artilleros se esfuerzan	PROVISIONAL_SISTEMA
+base/mitem.dat	586	0	0x112B8	ハナコガン	Pistola de Hanako	PROVISIONAL_SISTEMA
+base/mitem.dat	586	1	0x112CD	武器・銃：ハナコが頑張っています	Arma · Arma de fuego: Hanako se esfuerza	PROVISIONAL_SISTEMA
+base/mitem.dat	587	0	0x11330	カーチスガン	Pistola de Kurtis	PROVISIONAL_SISTEMA
+base/mitem.dat	587	1	0x11345	武器・銃：プリニーカーチスが頑張っています	Arma · Arma de fuego: Prinny Kurtis se esfuerza	PROVISIONAL_SISTEMA
+base/mitem.dat	588	0	0x113A8	アサギガン	Pistola de Asagi	PROVISIONAL_SISTEMA
+base/mitem.dat	588	1	0x113BD	武器・銃：アサギが頑張っています	Arma · Arma de fuego: Asagi se esfuerza	PROVISIONAL_SISTEMA
+base/mitem.dat	589	0	0x11420	猪人アクス	Hacha de hombre jabalí	PROVISIONAL_SISTEMA
+base/mitem.dat	589	1	0x11435	武器・斧：猪人族が頑張っています	Arma · Hacha: Los hombres jabalí se esfuerzan	PROVISIONAL_SISTEMA
+base/mitem.dat	590	0	0x11498	怪鳥アクス	Hacha de ave monstruosa	PROVISIONAL_SISTEMA
+base/mitem.dat	590	1	0x114AD	武器・斧：怪鳥族が頑張っています	Arma · Hacha: Las aves monstruosas se esfuerzan	PROVISIONAL_SISTEMA
+base/mitem.dat	591	0	0x11510	死竜アクス	Hacha de dragón muerto	PROVISIONAL_SISTEMA
+base/mitem.dat	591	1	0x11525	武器・斧：死竜族が頑張っています	Arma · Hacha: Los dragones muertos se esfuerzan	PROVISIONAL_SISTEMA
+base/mitem.dat	592	0	0x11588	タローアクス	Hacha de Taro	PROVISIONAL_SISTEMA
+base/mitem.dat	592	1	0x1159D	武器・斧：タローが頑張っています	Arma · Hacha: Taro se esfuerza	PROVISIONAL_SISTEMA
+base/mitem.dat	593	0	0x11600	プリエメイス	Maza de Priére	PROVISIONAL_SISTEMA
+base/mitem.dat	593	1	0x11615	武器・斧：プリエが頑張っています	Arma · Hacha: Priére se esfuerza	PROVISIONAL_SISTEMA
+base/mitem.dat	594	0	0x11678	バ－ルの様なもの	Algo parecido a una palanca	PROVISIONAL_SISTEMA
+base/mitem.dat	594	1	0x1168D	武器・バール（斧）：バールが頑張っています	Arma · Palanca (hacha): Baal se esfuerza	PROVISIONAL_SISTEMA
+base/mitem.dat	595	0	0x116F0	炎帝アクス	Hacha de emperador de las llamas	PROVISIONAL_SISTEMA
+base/mitem.dat	595	1	0x11705	武器・斧：炎帝族が頑張っています	Arma · Hacha: Los emperadores de las llamas se esfuerzan	PROVISIONAL_SISTEMA
+base/mitem.dat	596	0	0x11768	妖霊ワンド	Varita de espíritu	PROVISIONAL_SISTEMA
+base/mitem.dat	596	1	0x1177D	武器・杖：妖霊族が頑張っています	Arma · Bastón: Los espíritus se esfuerzan	PROVISIONAL_SISTEMA
+base/mitem.dat	597	0	0x117E0	水魔ワンド	Varita de demonio acuático	PROVISIONAL_SISTEMA
+base/mitem.dat	597	1	0x117F5	武器・杖：水魔族が頑張っています	Arma · Bastón: Los demonios acuáticos se esfuerzan	PROVISIONAL_SISTEMA
+base/mitem.dat	598	0	0x11858	マージョリワンド	Varita de Marjoly	PROVISIONAL_SISTEMA
+base/mitem.dat	598	1	0x1186D	武器・杖：マージョリーが頑張っています	Arma · Bastón: Marjoly se esfuerza	PROVISIONAL_SISTEMA
+base/mitem.dat	599	0	0x118D0	魔チェンジギブス	Yeso Magichange	PROVISIONAL_SISTEMA
+base/mitem.dat	599	1	0x118E5	その他・ギブス：最高能力値を魔チェンジに反映	Otros · Yeso: Aplica el atributo más alto a Magichange	PROVISIONAL_SISTEMA
+base/mitem.dat	600	0	0x11948	魔チェンジ秘伝書	Manual secreto Magichange	PROVISIONAL_SISTEMA
+base/mitem.dat	600	1	0x1195D	その他・魔チェンジの奥義を記した秘伝書	Otros · Manual que recoge las técnicas supremas de Magichange	PROVISIONAL_SISTEMA
+base/mitem.dat	601	0	0x119C0	トロの拳	Puño de Toro	PROVISIONAL_SISTEMA
+base/mitem.dat	601	1	0x119D5	武器・拳：トロとどこでもいっしょ	Arma · Puño: Juntos con Toro en cualquier lugar	PROVISIONAL_SISTEMA
+base/mitem.dat	602	0	0x11A38	クロの剣	Espada de Kuro	PROVISIONAL_SISTEMA
+base/mitem.dat	602	1	0x11A4D	武器・剣：クロとまいにちいっしょ	Arma · Espada: Juntos con Kuro todos los días	PROVISIONAL_SISTEMA
+base/mitem.dat	603	0	0x11AB0	トロの槍	Lanza de Toro	PROVISIONAL_SISTEMA
+base/mitem.dat	603	1	0x11AC5	武器・槍：トロとどこでもいっしょ	Arma · Lanza: Juntos con Toro en cualquier lugar	PROVISIONAL_SISTEMA
+base/mitem.dat	604	0	0x11B28	トロの弓	Arco de Toro	PROVISIONAL_SISTEMA
+base/mitem.dat	604	1	0x11B3D	武器・弓：トロとどこでもいっしょ	Arma · Arco: Juntos con Toro en cualquier lugar	PROVISIONAL_SISTEMA
+base/mitem.dat	605	0	0x11BA0	クロの銃	Pistola de Kuro	PROVISIONAL_SISTEMA
+base/mitem.dat	605	1	0x11BB5	武器・銃：クロとまいにちいっしょ	Arma · Arma de fuego: Juntos con Kuro todos los días	PROVISIONAL_SISTEMA
+base/mitem.dat	606	0	0x11C18	トロの斧	Hacha de Toro	PROVISIONAL_SISTEMA
+base/mitem.dat	606	1	0x11C2D	武器・斧：トロとどこでもいっしょ	Arma · Hacha: Juntos con Toro en cualquier lugar	PROVISIONAL_SISTEMA
+base/mitem.dat	607	0	0x11C90	クロの杖	Bastón de Kuro	PROVISIONAL_SISTEMA
+base/mitem.dat	607	1	0x11CA5	武器・杖：クロとまいにちいっしょ	Arma · Bastón: Juntos con Kuro todos los días	PROVISIONAL_SISTEMA
