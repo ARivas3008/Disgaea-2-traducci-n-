@@ -1,0 +1,13 @@
+archivo	registro	evento	offset	lista_A	lista_B	observacion
+talk01_jp.dat	920	101	0x29CEB		101,199	09:101 inicial
+talk01_jp.dat	921	101	0x2A7C1	101	199	variante posterior
+talk01_jp.dat	922	102	0x2A7CA	101	102,199	09:102 inicial
+talk01_jp.dat	314	2002111	0x145B2		1611,1109	09:1611 final
+talk01_jp.dat	315	2002111	0x146E6	1611	1109	variante
+talk01_jp.dat	316	2002111	0x14786	1109		variante
+talk17_jp.dat	447	1701	0x1A5D5		5001	Axel
+talk17_jp.dat	448	1701	0x1AFA5	5001	5002	Axel
+talk17_jp.dat	449	1702	0x1AFCA	5001	5002	Axel
+talk00.dat	811	2602001	0x12471			Asamblea
+talk00.dat	1080	2900001	0x1D938			tribunal
+talk00.dat	1171	2701001	0x2543F			llamada
