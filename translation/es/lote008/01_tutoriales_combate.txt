@@ -1,0 +1,237 @@
+DISGAEA 2 PORTABLE — LOTE 008 — Parte 1
+Fuente: líneas 27737–28447. Versión de lectura; revisión técnica pendiente.
+
+[Evento 2002722 | talk01_jp.dat | registro 898 | 0x24D90 | 13 ocurrencias]
+Adell: 【Tutorial: dirección de ataque】
+En combate, la orientación al atacar es muy importante. Los ataques laterales infligen más daño que los frontales, y los ataques por la espalda son aún más eficaces. Lo mismo ocurre cuando el enemigo te ataca: recibirás más daño por los lados o por detrás.
+También es más fácil acertar desde un lateral que de frente, y desde atrás que desde un lateral.
+Por eso, antes de terminar el turno, comprueba la posición de tus aliados y oriéntalos de la manera más favorable. (Botón □ + botones de dirección para cambiar la orientación.)
+Si tienes en cuenta la dirección de tus ataques, podrás infligir daño con mayor eficacia.
+[Evento 2002723 | talk01_jp.dat | registro 899 | 0x24FF9 | 13 ocurrencias]
+Adell: 【Tutorial: contraataques】
+Al recibir un ataque normal, puedes contraatacar. Un personaje con un valor de COUNTER de 1 puede contraatacar una vez como máximo; uno con un valor de 2, hasta dos veces.
+La orden «Defender» aumenta la defensa a cambio de reducir en dos el número de contraataques. Las órdenes distintas de «Atacar», «Especial» y «Defender» no reducen ese número.
+Naturalmente, los enemigos también pueden contraatacar, así que comprueba de antemano cuántos contraataques pueden realizar antes de actuar.
+Rozalin: No lo entiendo muy bien, mas ¿se trata de devolver cada golpe recibido? ¿«Ojo por ojo, diente por diente»?
+Adell: No, creo que no es eso...
+[Evento 2002724 | talk01_jp.dat | registro 900 | 0x25253 | 13 ocurrencias]
+Adell: 【Tutorial: interpretar los parámetros】
+Voy a explicarte los parámetros (atributos) del personaje que aparecen en sus estadísticas.
+«LV» indica el nivel. Aumenta al acumular experiencia derrotando enemigos, y con él aumentan los atributos.
+«COUNTER» indica cuántas veces puede contraatacar al recibir ataques normales. Si es 0, no puede contraatacar.
+«MV» indica el movimiento, es decir, cuántas casillas puede recorrer. Equipar calzado lo aumenta.
+«JM» indica la capacidad de salto. Influye en el desplazamiento a lugares elevados y aumenta al equipar calzado.
+«TW» indica la distancia máxima de lanzamiento.
+«HP» indica la salud. Si llega a 0, el personaje queda incapacitado. Puede recuperarse mediante magia, objetos o en el hospital.
+«SP» indica el poder mágico. Se consume al usar magia o técnicas especiales. También puede recuperarse mediante objetos o en el hospital.
+«ATK» indica el ataque. Influye en los ataques físicos: cuanto mayor sea, más daño infligirás.
+«INT» indica la inteligencia. Influye en la magia: cuanto mayor sea, más daño infligirás.
+«DEF» indica la defensa. Influye al recibir ataques físicos: cuanto mayor sea, menor será el daño.
+«SPD» indica la velocidad. Influye en la evasión de ataques físicos y en el daño de las armas de puño. Además, al atacar a un personaje con SPD elevado, a veces aparecerá «Golpe de refilón», lo que significa que el ataque no ha acertado de lleno.
+«HIT» indica la precisión. Influye tanto en la precisión de los ataques físicos como, en gran medida, en los ataques con arcos y armas de fuego.
+«RES» indica la defensa mágica. Influye al recibir ataques mágicos: cuanto mayor sea, menor será el daño. También influye en la cantidad que recuperan hechizos curativos como «Curación».
+«EXP» indica la experiencia actual. Se acumula derrotando enemigos, ¡así que consigue toda la que puedas!
+«NEXT» indica la experiencia necesaria para subir al siguiente nivel.
+El «maná» es la energía necesaria para utilizar la asamblea y se obtiene derrotando enemigos.
+Eso es, a grandes rasgos, todo.
+Rozalin: ...¿Hm? Ah, ¿has terminado? Me he quedado dormida de puro aburrimiento.
+Adell: ...Lo tuyo no tiene remedio.
+[Evento 2002725 | talk01_jp.dat | registro 901 | 0x259A7 | 13 ocurrencias]
+Adell: 【Tutorial: estados alterados】
+Los efectos de las técnicas especiales pueden provocar estados alterados en los personajes. Pueden curarse con el objeto «Polvo de hada», el hechizo «Espoir» o en el hospital.
+Hay cinco tipos: «Venenoω», «Sueñoξ», «Parálisis〃», «OlvidoД» y «Depravaciónж».
+El venenoω reduce los HP cada turno hasta que se cura.
+El sueñoξ impide actuar durante un tiempo. (Se cura después de cierto número de turnos.)
+La parálisis〃 impide moverse hasta que se cura; el olvidoД impide utilizar técnicas especiales hasta que se cura.
+La depravaciónж impide obtener experiencia y, además, reduce todos los atributos en un 20 %.
+Cuanto mayor sea el atributo RES, menos probable será sufrir estos estados alterados. Aparte de eso, puedes aumentar la resistencia a ellos mediante las capacidades de los objetos. (Especialista en resistencia al sueño, al veneno, etc.)
+Si subestimas los estados alterados, puedes llevarte un buen disgusto. Ten cuidado.
+[Evento 2002726 | talk01_jp.dat | registro 902 | 0x25CFC | 13 ocurrencias]
+Adell: 【Tutorial: aptitud de equipo】
+No todas las armas y armaduras manifiestan el cien por ciento de sus capacidades. Puedes consultar la «Aptitud de equipo» en el apartado de dominio de armas de las estadísticas.
+La aptitud expresa en porcentajes la capacidad de aprovechar un objeto. Por ejemplo, si un objeto aumenta los HP en 10, con una aptitud de HP del 100 % sumarás 10 HP al equiparlo. Pero si la aptitud es del 70 %, solo sumarás 7 HP. Si, por el contrario, es del 120 %, sumarás 12 HP.
+Rozalin: Mmm. ¿Hasta de eso he de preocuparme? Qué fastidio.
+Adell: Parece un detalle insignificante, pero ya que vas a equiparte, conviene utilizar aquello para lo que tienes aptitud. En combate, cualquier detalle puede costarte la vida.
+Por cierto, la aptitud de equipo está fijada para cada clase y no cambia.
+[Evento 2002727 | talk01_jp.dat | registro 903 | 0x2605D | 13 ocurrencias]
+Adell: 【Tutorial: robar objetos】
+Esto va en contra de mis principios, pero es una técnica útil en combate.
+Para robar los objetos equipados por un enemigo necesitas los objetos de tipo «Mano» que venden en las tiendas. Son exclusivos para robar y hay varios tipos. Cuanto más cara sea la Mano, mayor será la probabilidad de éxito y su alcance.
+Al utilizar una Mano mediante la orden «Objeto», podrás elegir a quién robar y qué objeto llevarte.
+En el robo influyen el nivel del personaje y la precisión (HIT) de la Mano. Cuanto mayor sea tu nivel respecto al del adversario, mayor será la probabilidad de éxito. Lo mismo ocurre si la Mano tiene un HIT elevado.
+Si por casualidad fracasas, la Mano que utilizaste no se consume, así que inténtalo sin miedo.
+Lo mejor será que robes con un personaje de una clase de ladrón. Se rumorea que esos expertos en el robo son capaces de robar hasta cosas que no son objetos...
+Rozalin: ...Afirmas que va en contra de tus principios, pero estás sorprendentemente bien informado. ¿No será que en realidad te dedicas a robar a escondidas? ¿Eh?
+Adell: ¡I-idiota! ¡Como si yo fuera a robar! ¡Mi manera de actuar es de frente y limpiamente!
+[Evento 2002712 | talk01_jp.dat | registro 904 | 0x264BB | 13 ocurrencias]
+Adell: 【Tutorial: ataques en equipo】
+Los ataques en equipo son una de las tácticas más utilizadas en combate. Al atacar a un enemigo, si hay aliados delante, detrás o a los lados del atacante, puede activarse un «Ataque en equipo».
+Las condiciones son las siguientes:
+・El atacante debe estar junto al enemigo.
+・Los aliados deben estar junto al atacante.
+Mientras estén en casillas adyacentes, incluso los personajes que ya hayan actuado pueden participar.
+Sin embargo, si el atacante utiliza una técnica especial o ataca desde una posición separada por una o más casillas con una lanza, arco o arma de fuego, no se activará.
+La probabilidad de activar un ataque en equipo también depende de la afinidad entre aliados. Por ejemplo, es mayor entre maestro y discípulo. La afinidad entre personajes tiene mucho que ver con ello.
+Rozalin: Entonces nuestra afinidad será pésima.
+Adell: Bueno, así es. No me gustan ni los demonios ni las mujeres.
+Los ataques en equipo son un elemento táctico importante: según cómo coloques a tus personajes, puedes ganar ventaja. Pero los enemigos también los utilizan constantemente. Coloca a tus aliados anticipando los movimientos enemigos.
+[Evento 2002713 | talk01_jp.dat | registro 905 | 0x2688D | 13 ocurrencias]
+Adell: 【Tutorial: combos】
+Atacar consecutivamente al mismo enemigo se llama «combo». Cuando lo haces, aparece en la parte inferior izquierda de la pantalla el número de golpes: «COMBO...».
+Cuanto mayor sea ese número, más rápidamente aumentará el daño infligido.
+Si activas a la vez ataques en equipo y combos, no es imposible derrotar a un enemigo poderoso en un solo turno.
+Para realizar un combo, registra las órdenes «Atacar» o «Especial» de manera que ataques consecutivamente al mismo enemigo. Si atacas a otro por el camino, el combo se interrumpirá.
+Los combos también hacen aumentar más fácilmente que los ataques normales el indicador BONUS de la parte superior derecha de la pantalla.
+BONUS se refiere a las recompensas (objetos y dinero) que recibes al completar cada mapa. Puedes consultar cuáles recibirás en la «Tabla de bonificaciones» del menú △.
+¡Encadena combos sin parar y aspira a las bonificaciones de mayor rango!
+Rozalin: ¿Además de infligir grandes daños, se obtienen bonificaciones? Qué provechoso.
+[Evento 2002714 | talk01_jp.dat | registro 906 | 0x26C63 | 13 ocurrencias]
+Adell: 【Tutorial: aprender técnicas especiales】
+Al elegir la orden «Especial», aparece la lista de técnicas especiales del personaje.
+Las técnicas especiales son hechizos o habilidades que consumen SP (poder mágico).
+Hay tres tipos: «Técnicas exclusivas de armas», «Técnicas exclusivas de personajes» y «Magia».
+[Evento 2002730 | talk01_jp.dat | registro 907 | 0x26D76 | 13 ocurrencias]
+Adell: ¿De qué técnicas especiales quieres saber?
+Interlocutor no identificado:
+・Técnicas exclusivas de armas
+・Técnicas exclusivas de personajes
+・Magia
+・Volver
+[Evento 2002731 | talk01_jp.dat | registro 908 | 0x26E0A | 13 ocurrencias]
+Adell: 【Tutorial: técnicas exclusivas de armas】
+Por ejemplo, si un personaje hábil con la espada combate con una equipada, aumenta su destreza y aprende técnicas especiales exclusivas de la espada.
+Cuanto mayor sea esa destreza, mayor será la bonificación de atributos al equipar armas del mismo tipo.
+Esta destreza con las armas se llama «Dominio de armas». Puedes consultarla en el apartado correspondiente de las estadísticas del personaje. El número a la izquierda de la barra indica su nivel.
+Incluso los personajes poco hábiles con la espada pueden aprender sus técnicas exclusivas si aumentan su destreza, pero tardarán más y resultará poco eficiente.
+Además, sea o no su arma predilecta, si se desequipan la espada no podrán utilizar sus técnicas exclusivas. (Podrán volver a utilizarlas si equipan otra espada.)
+Para empezar, recomiendo combatir con el arma que mejor domine cada personaje. Puedes comprobarlo mediante la letra a la derecha de la barra de dominio de armas.
+Hay seis rangos: S, A, B, C, D y E. S es el máximo y E, el mínimo.
+Las técnicas exclusivas tienen características propias según el arma. Para más detalles, pregunta a Papá en Holt.
+Rozalin: Papá... A su edad, ya no estará para que le llamen papá.
+Adell: Qué le vamos a hacer. Papá es su nombre de verdad.
+Rozalin: ¿E-en serio?
+Adell: En serio.
+[Evento 2002732 | talk01_jp.dat | registro 909 | 0x2727E | 13 ocurrencias]
+Adell: 【Tutorial: técnicas exclusivas de personajes】
+Son las técnicas definitivas originales de cada personaje. Se aprenden al alcanzar determinado nivel.
+Naturalmente, tú y yo también tenemos las nuestras. Aunque no sé hasta qué nivel habrá que subir para aprenderlas...
+Rozalin: Mmm. Qué ilusión. Tratándose de mis técnicas exclusivas, habrán de ser inconcebiblemente temibles y espléndidas.
+[Evento 2002733 | talk01_jp.dat | registro 910 | 0x2740B | 13 ocurrencias]
+Adell: 【Tutorial: magia】
+Por lo general, solo aprenden magia los personajes de clases especializadas, como magos y sanadores. Al alcanzar determinados niveles, aprenden los hechizos propios de su clase. (Ejemplo: mago rojo → hechizo «Fuego».)
+También pueden aprender magia los personajes de otras clases. Consulta «Extra Gain» para conocer el método.
+El área de efecto y el alcance de un hechizo aumentan al elevar el dominio del bastón y la destreza con ese hechizo.
+Una de las decisiones importantes será equipar un bastón u otra arma a los magos. Por si te sirve, yo les equiparía un bastón.
+La magia se divide en cuatro elementos: fuego (Fuego), agua (Hielo), viento (Viento) y estrella (Estrella).
+Por ejemplo, un hechizo de viento inflige más daño de lo normal a un personaje con resistencia al viento del −50 %. En cambio, contra un personaje con resistencia al viento del +50 %, inflige menos daño de lo normal.
+Las resistencias elementales pueden aumentarse mediante las capacidades de los objetos. (Especialistas en resistencia al fuego, agua y viento.)
+Estos elementos influyen mucho no solo en la defensa mágica, sino también en el ataque mágico. Un hechizo de Fuego usado por un personaje con fuego +50 % es claramente más potente que el usado por uno con fuego −50 %.
+Por eso, al entrenar a un mago, presta mucha atención a sus afinidades elementales.
+Solo los hechizos de estrella infligen un daño constante sin verse afectados por las resistencias elementales del atacante ni del defensor.
+Recuerda también que hay técnicas especiales elementales que no son magia. Al atacar con ellas, la afinidad elemental del atacante no influye, pero sí la del defensor. Tenlo presente.
+¡Aprovechemos bien este sistema elemental para infligir daño con eficacia!
+[Evento 2002717 | talk01_jp.dat | registro 911 | 0x27A8B | 13 ocurrencias]
+Adell: 【Tutorial: levantar y lanzar】
+Las órdenes de combate «Levantar» y «Lanzar» son un elemento táctico importante. Son exclusivas de los humanoides: los monstruos no pueden utilizarlas.
+Levanta al personaje con «Levantar», elige «Lanzar» y determina la distancia y la dirección con los botones de dirección.
+Veamos algunas aplicaciones. Si el enemigo está lejos, puedes acortar la distancia lanzando a un aliado. Levantando y lanzando sucesivamente varios personajes, podrás desplazarlos aún más lejos.
+Es indispensable, por ejemplo, para quitar obstáculos lejanos, así que recuérdalo. (¡En realidad es muy importante!)
+También puedes impedir que un enemigo difícil actúe levantándolo. Y puedes poner a salvo a un aliado de los ataques enemigos levantándolo.
+Existe incluso el «Ataque en torre», que permite atacar al enemigo mientras sostienes a un aliado. Según tu ingenio, encontrarás muchos otros usos.
+Pero presta atención a lo siguiente: si lanzas a uno de esos monstruos llamados Prinnies, parece que el que hayas lanzado explotará. Hay que manejarlos con mucho cuidado.
+Si terminas el turno sosteniendo a un enemigo, el personaje que lo sostiene sufrirá daño.
+Recuerda también que la distancia de lanzamiento varía según el personaje y que, debido a las diferencias de altura del mapa, hay lugares a los que no se puede lanzar.
+Una vez ejecutada la orden «Lanzar», tampoco podrás realizar acciones como «Atacar» o «Levantar» durante ese turno.
+En algunos mapas, levantar y lanzar es la clave para completarlos. ¡Prueba distintas posibilidades!
+[Evento 2002715 | talk01_jp.dat | registro 912 | 0x2805A | 13 ocurrencias]
+Adell: 【Tutorial: geofectos】
+Las casillas de colores del mapa se llaman «Geopaneles». Los símbolos que hay en el mapa se llaman «Geosímbolos㍉».
+Por ejemplo, si un geosímbolo㍉ de ataque +50 % está sobre un panel rojo, los personajes situados en paneles rojos reciben una bonificación de ataque del +50 %.
+Algunos geosímbolos㍉ tienen efectos perjudiciales y otros pueden aprovecharse. Para principiantes, lo más seguro es destruir los perjudiciales.
+Al destruir un geosímbolo㍉, los geopaneles cambian de color o desaparecen.
+Si combinas bien los cambios de color y eliminas todos los geopaneles, recibirás la bonificación por eliminación total.
+Por cierto, puedes activar o desactivar la visualización de geopaneles con el botón SELECT.
+[Evento 2002740 | talk01_jp.dat | registro 913 | 0x282F6 | 13 ocurrencias]
+Adell: ¿Quieres escuchar la «Lección de eliminación total»?
+Interlocutor no identificado:
+・Por supuesto
+・No deseo escucharla
+[Evento 2002741 | talk01_jp.dat | registro 914 | 0x2835E | 13 ocurrencias]
+Adell: 【Lección de eliminación total】
+Lo importante es eliminar los geosímbolos㍉ uno por uno y sin equivocarse.
+〈Paso 1〉
+Comprueba los geosímbolos㍉ que hay en el mapa. Supongamos que existen geosímbolos㍉ de «Cambio a rojo», «Cambio a azul», «Cambio a verde» y «Eliminación».
+〈Paso 2〉
+Comprueba la lista de geopaneles que aparece arriba a la izquierda al pulsar △. Supongamos que hay cuatro colores: rojo, azul, verde y amarillo.
+〈Paso 3〉
+Compara atentamente los geosímbolos㍉ y los geopaneles. Hay cuatro colores de paneles: rojo, azul, verde y amarillo, pero entre los geosímbolos㍉ no hay ninguno de «Cambio a amarillo», ¿verdad? Debes comenzar pensando en el color que falta, en este caso el amarillo.
+〈Paso 4〉
+Coloca el geosímbolo㍉ de cambio a rojo en un panel amarillo y destrúyelo. Los paneles amarillos se convertirán en rojos. Así has eliminado los amarillos.
+〈Paso 5〉
+Ahora coloca el geosímbolo㍉ de cambio a azul en un panel rojo y destrúyelo. Los paneles rojos se convertirán en azules. Solo quedarán los azules y verdes.
+〈Paso 6〉
+Coloca el geosímbolo㍉ de cambio a verde en un panel azul y destrúyelo. Todos los geopaneles se habrán convertido en verdes. Ya casi está.
+〈Paso 7〉
+Por último, coloca el geosímbolo㍉ de eliminación en un panel verde y destrúyelo. Desaparecerán todos los geopaneles y recibirás la bonificación por eliminación total.
+Rozalin: ...Mmm. Explicas todo con tanta soltura como si lo hubieras ideado tú mismo. ¿No tendrás escondida alguna chuleta por ahí? ¿Eh?
+Adell: ¡I-idiota! ¡No tengo nada escondido! ¡Esto es de lo más básico!
+[Evento 2002716 | talk01_jp.dat | registro 915 | 0x28906 | 13 ocurrencias]
+Adell: 【Tutorial: Extra Gain】
+Por ejemplo, si creas un personaje en la Asamblea Oscura, te conviertes en su maestro.
+Rozalin: Vaya, ¿yo, maestra?
+Adell: Si creas un Luchador, él será tu «Discípulo» y tú, su «Maestro». A medida que el discípulo crece, el maestro recibe puntos adicionales en sus atributos.
+También tienen buena afinidad al realizar ataques en equipo, por lo que aumenta la probabilidad de activarlos.
+Además, en un mapa de combate, mientras el maestro permanezca junto al discípulo, puede utilizar los hechizos que este haya aprendido. Si los utiliza hasta alcanzar una destreza de nivel 1 o superior, aprenderá ese hechizo.
+Esta relación entre maestro y discípulo se llama «Extra Gain» y puedes consultarla en las estadísticas.
+Rozalin: Comprendo, comprendo. Cosechar los frutos del trabajo de mis súbditos. Un sistema digno de alguien de mi elevada condición.
+Adell: Parece que te ha gustado. Bueno, procura entrenar bien a tus discípulos.
+[Evento 2002718 | talk01_jp.dat | registro 916 | 0x28C3D | 13 ocurrencias]
+Adell: 【Tutorial: mapas alternativos】
+Los mapas alternativos son mapas de dificultad extraordinariamente elevada. Si buscas combates de alto nivel y recompensas, lucha en ellos. Pero, salvo que tengas mucha confianza en tu destreza, es mejor evitarlos.
+Las condiciones de acceso son diversas. Al cumplir determinadas condiciones en los mapas normales, se abre el camino a los alternativos. Hay tantos mapas alternativos como normales. Descubrirlos también forma parte de la diversión.
+Una vez superado un mapa alternativo, podrás visitarlo cuantas veces quieras hablando con la «Barquera alternativa del espacio-tiempo».
+Hay otro elemento importante al combatir en ellos. Se trata de...
+【Tutorial: Sol Oscuro】
+En algunos mapas alternativos aparece una cosa bastante molesta llamada «Sol Oscuro». Está en el cielo del mapa y, al transcurrir cierto número de turnos, empieza a producir efectos perjudiciales.
+Puede destruir el panel base, impedir el uso de la orden de movimiento e incluso provocar el fin de la partida.
+Para evitar sus efectos, derrota a todos los enemigos y completa el mapa antes del turno en que se activen.
+También puedes usar la orden «Ascender al cielo» para lanzar a un aliado contra el Sol Oscuro y destruirlo.
+Pero debes estar preparado: tanto si consigues destruirlo como si no, el aliado lanzado quedará incapacitado.
+Aunque no puedas destruirlo con un solo lanzamiento, quizá puedas reducir sus HP y destruirlo sacrificando a varios aliados.
+Sopesa los efectos del Sol Oscuro y el sacrificio de tus aliados, y toma una decisión de la que no te arrepientas.
+...Eso es todo. Cuida mucho tu vida.
+[Evento 2002719 | talk01_jp.dat | registro 917 | 0x291D4 | 13 ocurrencias]
+Adell: 【Tutorial: Magichange】
+Magichange es un arma secreta que permite a un monstruo transformarse en arma y combatir junto a un humanoide. Es muy potente y dispone de técnicas definitivas que solo se pueden usar durante Magichange.
+En combate, selecciona la orden «Magichange» de un monstruo para transformarlo y fusionarlo. El arma en la que se transforma depende de su raza, así que compruébalo en las estadísticas.
+Si quieres usar técnicas especiales propias de Magichange, entrena al monstruo para que aprenda sus técnicas exclusivas.
+Magichange ofrece tres ventajas:
+・Absorber temporalmente las características del monstruo.
+・Usar técnicas especiales exclusivas de Magichange.
+・Ambos personajes obtienen experiencia.
+Las capacidades del arma resultante dependen de los atributos del monstruo, así que cuanto más fuerte sea, más potente será el arma.
+Las desventajas son que Magichange tiene un límite de dos turnos y que dos personajes pasan a actuar como uno solo.
+Una vez agotado el tiempo, el monstruo transformado ya no podrá participar en ese combate. Seguirá contando como personaje desplegado, por lo que, al terminar Magichange, combatirás con menos personajes de lo habitual.
+Además, si el personaje queda incapacitado durante Magichange, ambos quedarán incapacitados. Mucho cuidado.
+Aun teniendo en cuenta estas desventajas, creo que Magichange tiene suficiente potencia y atractivo como para utilizarlo.
+Rozalin: Vaya. Mis súbditos combatirán por mí, entonces. Qué loable disposición.
+Adell: ¿Te ha gustado? Cuanto más los entrenes, más ventajas obtendrás, así que esfuérzate también en entrenar a los monstruos.
+[Evento 2002729 | talk01_jp.dat | registro 918 | 0x29792 | 13 ocurrencias]
+Adell: 【Tutorial: Magichange 2】
+Magichange 2 consiste en efectuar otro Magichange sobre un personaje que ya ha realizado uno.
+Permite absorber además las características del monstruo que realiza Magichange 2 y, sorprendentemente, usar sus técnicas especiales en vez de las técnicas de Magichange. Naturalmente, los tres personajes reciben experiencia.
+Pero el aumento de poder trae consigo mayores desventajas. Primero, se reduce en uno el límite de turnos de Magichange; al agotarse, ninguno de los dos monstruos podrá volver a participar en ese combate. Además, si el personaje queda incapacitado durante Magichange 2, los tres quedarán incapacitados.
+Para utilizarlo, pide a Mao, el encargado de las modificaciones que está en una habitación del Mundo de los Objetos, que modifique a un monstruo. Recuérdalo.
+Un gran poder a veces exige sacrificios. Si vas a usarlo, ¡haz que valga la pena!
+[Evento 2002720 | talk01_jp.dat | registro 919 | 0x29A6C | 13 ocurrencias]
+Adell: 【Tutorial: recepción de lanzamiento】
+Los monstruos no pueden usar «Levantar» y «Lanzar», pero sí «Recepción de lanzamiento».
+Es una técnica práctica: si lanzas algo hacia un monstruo aliado, este no lo atrapa, sino que lo repele y lo hace volar aún más lejos.
+La recepción no cuenta como acción, por lo que puede utilizarse cuantas veces quieras.
+Si colocas bien a tus monstruos, con un único lanzamiento puedes llegar de un extremo del mapa al otro.
+Además, el personaje que ha sido recibido obtiene una bonificación de ataque según el número de recepciones.
+Tanto en humanoides como en monstruos, puedes consultar la distancia en el atributo «TW». Un TW de 5 significa que puedes lanzar hasta cinco casillas.
+[Evento 1216 | talk12_jp.dat | registro 950 | 0x2DB80 | 1 ocurrencias]
+Interlocutor no identificado (rostro 6330):
+................................
+................................
