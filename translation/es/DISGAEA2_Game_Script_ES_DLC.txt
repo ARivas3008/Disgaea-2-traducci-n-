@@ -800,11 +800,11 @@ Rozalin: ¿Qué disparates dices? Para combatir contra un rey demonio es preciso
 Adell: A mí me gustan las cosas sencillas. ¿Qué tiene de malo luchar contra el rey demonio desde el principio?
 Rozalin: Eso es lo que cabe esperar de un palurdo incapaz de comprender la estética... Escucha bien. Desde tiempos inmemoriales, el combate contra el rey demonio comienza por el aumento de nivel, que bien puede considerarse una belleza formal...
 Adell: Bah. No tienes ni idea de cómo combatir, pero de conocimientos inútiles vas sobrada.
-Rozalin: Es evidente. El saber es propio de una persona noble.
-Adell: ¡Qué nobleza ni qué demonios! Un demonio es un demonio. Todos son iguales...
+Rozalin: Es evidente. El saber es parte de la educación de toda persona noble.
+Adell: ¡Qué demonio va a ser noble ni qué nada! Un demonio es un demonio. Todos son iguales...
 
 [Evento 107 | talk01_jp.dat | registro 938 | 0x2CB88 | 1 ocurrencia]
-Hombre enmascarado: ...Majestad, rey demonio Zenon. Acabamos de recibir un mensaje urgente del personal de la mansión de la princesa... La princesa ha desaparecido repentinamente. Y ello ante los ojos de numerosos sirvientes...
+Hombre enmascarado: ...Majestad, rey demonio Zenon. Hace un momento nos llegó un aviso urgente del personal de la mansión de la princesa... La princesa ha desaparecido repentinamente. Y ello ante los ojos de numerosos sirvientes...
 Rey demonio Zenon: ¿Qué has dicho...? ¿Es cierto?
 Mujer enmascarada: ...Al parecer, alguien la ha invocado. Debe de tratarse de un invocador de considerable pericia...
 Rey demonio Zenon: ¿Quién habrá sido...? ¿Cómo ha llegado a conocer la existencia de la princesa...?
@@ -826,21 +826,21 @@ Rozalin: ¡I-insolente! ¡No soy ninguna principiante!
 ========================================================================
 
 [Evento 108 | talk01_jp.dat | registro 942 | 0x2D01D | 1 ocurrencia]
-Rozalin: ...Oye, tú. ¿Por qué albergas el temerario propósito de derrotar a mi padre? ¿Crees que la fuerza de un simple humano puede rivalizar con la de un rey demonio? No harás sino recibir la muerte en vano.
-Adell: Por culpa de la maldición de Zenon, los humanos se han convertido en demonios y nuestro mundo se ha transformado en un mundo demoníaco... Los humanos convertidos en demonios pierden sus recuerdos y su conciencia, hasta acabar siendo verdaderos demonios... Desde niño he visto cómo mis padres y hermanos iban convirtiéndose poco a poco en demonios. ¿Puedes hacerte una idea del sufrimiento que supone...?! Si mi familia acaba convirtiéndose en verdaderos demonios... ¡No voy a permitir que eso ocurra! ¡Derrotaré al rey demonio Zenon, cueste lo que cueste! ¡Protegeré a mi familia sea como sea!
+Rozalin: ...Oye, tú. ¿Por qué albergas el temerario propósito de derrotar a mi padre? ¿Crees que la fuerza de un simple humano puede rivalizar con la de un rey demonio? No conseguirás más que morir inútilmente.
+Adell: Por culpa de la maldición de Zenon, los humanos se han convertido en demonios y nuestro mundo se ha transformado en un mundo demoníaco... Los humanos convertidos en demonios pierden sus recuerdos y su conciencia moral, hasta acabar siendo verdaderos demonios... Desde niño he visto cómo mis padres y hermanos iban convirtiéndose poco a poco en demonios. ¿Puedes hacerte una idea del sufrimiento que supone...?! Si mi familia acaba convirtiéndose en verdaderos demonios... ¡No voy a permitir que eso ocurra! ¡Derrotaré al rey demonio Zenon! ¡Protegeré a mi familia sea como sea!
 Rozalin: Puedes enardecerte cuanto quieras, pero ¿tienes posibilidades de vencer? Ni siquiera piensas tomar rehenes, ¿no es así?
 Adell: No. ¡Yo venceré!
 Rozalin: V-vaya seguridad con que lo afirmas... ¿De dónde procede tal confianza? Dímelo.
-Adell: Mírame. En todo Veldime, por alguna razón, solo yo conservo mi aspecto humano, sin haber perdido los recuerdos ni la conciencia. Soy el único al que no afecta la maldición del rey demonio Zenon. Sigo siendo humano. Tiene que haber algún significado detrás de todo esto.
+Adell: Mírame. En todo Veldime, por alguna razón, solo yo conservo mi aspecto humano, sin haber perdido los recuerdos ni la conciencia moral. Soy el único al que no afecta la maldición del rey demonio Zenon. Sigo siendo humano. Tiene que haber algún significado detrás de todo esto.
 Rozalin: V-vaya... ¿Y?
 Adell: Eso es todo.
 Rozalin: ¿Eh? ¿Eso es todo? ¿Con tan escaso fundamento osas decir una insensatez como que derrotarás al rey demonio Zenon?
 Adell: Sí. ¿Qué tiene de raro?
 Rozalin: No es que sea raro... ¿Eres idiota? ¿No hay algún otro fundamento, como que desciendes de un héroe o que has alcanzado el nivel cien millones? Normalmente, nadie piensa enfrentarse a un enemigo formidable sin razones mucho más claras.
-Adell: Bah. ¿Qué importan las razones? Eso de que no puedes luchar si no tienes motivos para creer que vencerás es la excusa de quienes no tienen voluntad de luchar.
+Adell: Bah. ¿Qué importan las razones? Decir que no puedes luchar sin garantías de victoria no es más que una excusa de quienes no tienen intención de luchar.
 Rozalin: B-bien podría ser así, pero...
 Adell: ¡Lo importante es tener un espíritu que jamás se rinda! ¡Una voluntad que no se quiebre pase lo que pase! ¡Aunque se me rompan las piernas o me arranquen los brazos, seguiré luchando, luchando hasta el final, sin rendirme jamás! ¡Esa es mi manera de luchar!
-Rozalin: ¿Apelar a la fuerza de voluntad en los tiempos que corren? Quién diría que aún existen personas que creen en algo tan indefinible. Seguramente la maldición de mi padre no surtió efecto por lo recalentado que tienes el seso. Haber sido invocada por un sujeto tan extraño... ¡Es la mayor desgracia de la vida de esta Rozalin!
+Rozalin: ¿Apelar a la fuerza de voluntad en los tiempos que corren? Quién diría que aún existen personas que creen en algo tan indefinible. Seguramente la maldición de mi padre no surtió efecto por lo poco que te funciona la sesera. Haber sido invocada por un sujeto tan extraño... ¡Esta Rozalin no ha cometido mayor torpeza en toda su vida!
 (Este individuo... es un idiota de pura cepa. Un necio semejante no merece que mi padre se tome la molestia de ocuparse de él.)
 (Yo misma lo conduciré al infierno. Que se vaya preparando...)
 
@@ -851,7 +851,7 @@ Rozalin: ¿Apelar a la fuerza de voluntad en los tiempos que corren? Quién dir�
 [Evento 109 | talk01_jp.dat | registro 944 | 0x2D9EB | 1 ocurrencia]
 Axel: ...Hemos llegado al remoto mundo de Veldime, donde, según se dice, acechan héroes feroces... ¡Peeero! Lo que nos aguardaba aquí era, ¡quién lo diría!, ¡una trampa espantosa! ¡Cuidado! ¡Un rayo invisible! ¡Sin duda es un ataque de esos héroes que han detectado la presencia de este gran héroe oscuro! ¡Hiyááá! ¡Miren, miren! ¡He esquivado con elegancia el rayo invisible! ¡No estoy mintiendo, ¿eh?!
 Interlocutor no identificado: ¡¡¡Cooooorte!!!
-Directora: ¡Axel! ¿Cuántas veces tengo que decírtelo? ¡Este es un programa de viajes! ¡Un programa de viajes no necesita escenas de acción! ¡Ni trampas ni enemigos!
+Directora: ¡Axel, cariño! ¿Cuántas veces tengo que decírtelo? ¡Este es un programa de viajes! ¡Un programa de viajes no necesita escenas de acción! ¡Ni trampas ni enemigos!
 Axel: Pero, mujer... Ya que sale una estrella como yo, seguro que los espectadores esperan ver las espléndidas hazañas del héroe oscuro.
 Directora: ¡Idiota! ¡Nadie espera nada de ti! ¡La época en que triunfabas como héroe oscuro terminó hace muchísimo!
 Adell: ¿Eh? ¿Y esos quiénes son?
@@ -873,14 +873,14 @@ Rozalin: (Después de todo, era demasiado pretender que un demonio de esa catego
 Adell: ¡Lo he conseguido...! ¡Por fin he derrotado al rey demonio Zenon!
 Rozalin: ¿Hm? No, parece que lo he confundido con otra persona. Ese no es mi padre. Es un simple idiota.
 Adell: ¡¡¡N-no me fastidies!!!
-Rozalin: Vamos, vamos, no te enfades tanto. Cualquiera puede equivocarse. Discúlpame.
+Rozalin: Vamos, vamos, no te enfades tanto. Cualquiera puede equivocarse. Perdóname.
 Adell: ...
 Rozalin: ¿Sospechas de mí? ¿Crees que me he equivocado a propósito? Pero soy incapaz de contravenir el contrato. Me pediste que te guiara hasta mi padre, y aquí me tienes, actuando en consecuencia. Me disgustan las sospechas infundadas. Basta.
-Adell: ...De acuerdo. Caray, para un instante que me había alegrado...
+Adell: ...De acuerdo. Caray, qué tonto fui al alegrarme siquiera un instante...
 Rozalin: Uf. Estoy algo cansada. ¿No hay algún lugar donde pueda descansar?
 Adell: Tú sí que vas a tu aire... Qué remedio. Volvamos al pueblo por ahora. Además, tengo hambre.
 Rozalin: Me pregunto si la comida del vulgo será de mi agrado. Te advierto de antemano que soy algo exigente con el sabor.
-Adell: Me da igual lo que te guste, pero Hanako cocina mucho mejor que cualquier cocinero de por aquí.
+Adell: No tengo ni idea de tus gustos, ni me importan, pero Hanako cocina mucho mejor que cualquier cocinero de por aquí.
 Rozalin: Mmm. Tengo ganas de probarla. Estoy muerta de hambre.
 Adell: ...Tengo que encontrar a Zenon como sea, antes de que su maldición se haga más fuerte... No me gusta tener que recurrir a un demonio, pero de momento no me queda más que confiar en ella...
 
@@ -891,7 +891,7 @@ Adell: ...Tengo que encontrar a Zenon como sea, antes de que su maldición se ha
 [Evento 111 | talk01_jp.dat | registro 948 | 0x2E8EA | 1 ocurrencia]
 Señor Conejo: Es la hora de las noticias. Este programa llega a todo el mundo demoníaco y a todo el universo por Gigavisión. Esta madrugada, el señor Axel, antiguo héroe oscuro, fue asesinado por un desconocido en el remoto mundo de Veldime.
 Texto en pantalla [inferido]: [En blanco]
-Señor Conejo: Según las informaciones recibidas, el señor Axel fue atacado al azar durante el rodaje de un programa de viajes de baja audiencia. Desconocemos los detalles, pero, como da pereza ir a investigar, la policía demoníaca ha determinado que se trata de un homicidio. Y como no se sabe bien quién es el autor, el caso queda sin resolver. El señor Axel fue en otro tiempo toda una sensación, pero ha caído por completo en desgracia, así que no hay nada que hacer. El funeral se celebró rápidamente, con la asistencia de un reducido número de allegados y sin que se escucharan especiales muestras de pesar. Una buena muestra del carácter del difunto.
+Señor Conejo: Según las informaciones recibidas, el señor Axel fue víctima de una agresión callejera durante el rodaje de un programa de viajes de baja audiencia. Desconocemos los detalles, pero, como da pereza ir a investigar, la policía demoníaca ha determinado que se trata de un homicidio. Y como no se sabe bien quién es el autor, el caso queda sin resolver. El señor Axel fue en otro tiempo toda una sensación, pero ha caído por completo en desgracia, así que no hay nada que hacer. El funeral se celebró rápidamente, con la asistencia de un reducido número de allegados y sin que se escucharan especiales muestras de pesar. Todo un testimonio de lo querido que era el difunto.
 Interlocutor no identificado (rostro 6330): ...
 Señor Conejo: A continuación, nuestro reportaje de hoy: «Educación».
 Texto en pantalla [inferido]: [En blanco]
@@ -908,13 +908,13 @@ Taro: ¿De verdad puedes fiarte de esa chica? A lo mejor te está engañando, he
 Mamá: Claro que no puedes fiarte de los demonios. Pero precisamente para eso existen los contratos, ¿no?
 Papá: Adell, ¿tú qué piensas?
 Adell: Le prometí que la llevaría de vuelta con su padre... No se trata de si puedo fiarme de ella o no. Una vez que doy mi palabra, la cumplo hasta el final. Esa es mi manera de actuar.
-Taro: Ya estás haciéndote el interesante. Si no moderas un poco ese entusiasmo, vas a acabar mal.
+Taro: Ya estás haciéndote el interesante. Si no moderas un poco ese ardor heroico, vas a acabar mal.
 Adell: ...Puede ser. Pero soy así desde que nací. No puedo evitarlo.
 Hanako: ¡Hermaaano! ¡Ya he despertado a esa chica!
 Adell: Ah, gracias, Hanako.
 Hanako: Oye, hermano. Me ha parecido que estaba llorando.
 Adell: ¿Llorando, ella? Habrás visto mal.
-Taro: ¿No le habrás hecho alguna indecencia, hermano? ¡A juicio! ¡Juicio por acoso sexual!
+Taro: ¿No le habrás hecho alguna indecencia, hermano? ¡Un juicio! ¡Un juicio por acoso sexual!
 Adell: Sabes que no se me dan bien las mujeres, Taro. No digas esas cosas de demonios.
 Rozalin: Uf. Nunca antes había dormido en una caseta de perro. Me habéis brindado una experiencia de gran valor.
 Adell: ¡No es una caseta de perro! ¡Es mi casa!
@@ -944,20 +944,20 @@ Adell: Oye... ¡Que voy a derrotar a un rey demonio!
 Mamá: Adell, vuelve antes de la hora de cenar, ¿eh?
 
 [Evento 2002152 | talk01_jp.dat | registro 383 | 0x16448 | 13 ocurrencias]
-Hanako: Oye, hermano. Me gustaría que me trajeras una «Barrita de chocolate con carne cruda».
+Hanako: Oye, hermano. De regalo quiero una «Barrita de chocolate con carne cruda».
 Adell: No. Eso es comida de demonios.
 Hanako: ¡Anda, qué más da! Hanako es un demonio desde que nació.
 
 [Evento 2002152 | talk01_jp.dat | registro 384 | 0x16515 | 13 ocurrencias]
-Hanako: Oye, hermano. Me gustaría que me trajeras una «Barrita de chocolate con carne cruda».
+Hanako: Oye, hermano. De regalo quiero una «Barrita de chocolate con carne cruda».
 
 [Evento 2002142 | talk01_jp.dat | registro 371 | 0x15EC7 | 13 ocurrencias]
-Taro: Adell, ¿estás contento de tener una cita con una chica guapa?
+Taro: Hermano Adell, ¿estás contento de tener una cita con una chica guapa?
 Adell: ¡I-idiota! ¡Claro que no estoy contento! ¡No soporto ni a los demonios ni a las mujeres!
 Rozalin: Verdaderamente detestas a las mujeres, ¿eh? ¿Tienes algún trauma?
 
 [Evento 2002142 | talk01_jp.dat | registro 372 | 0x15FBC | 13 ocurrencias]
-Taro: Adell, ¿estás contento de tener una cita con una chica guapa?
+Taro: Hermano Adell, ¿estás contento de tener una cita con una chica guapa?
 
 [Evento 2002322 | talk01_jp.dat | registro 698 | 0x1DEA9 | 13 ocurrencias]
 Interlocutor no identificado (rostro 2921): Como estoy aburrido, a lo mejor cometo alguna fechoría que deje al mundo con la boca abierta.
@@ -983,11 +983,11 @@ Adell: ¿Eh? Bueno, verás... (¿Guardar la partida era cosa de debiluchos?)
 Interlocutor no identificado (rostro 2903): Como eres un muchacho, Adell, no harás una cosa tan propia de debiluchos como guardar la partida, ¿verdad?
 
 [Evento 2002202 | talk01_jp.dat | registro 477 | 0x185C1 | 13 ocurrencias]
-Interlocutor no identificado (rostro 2902): Oye, oye, escucha. Estoy intentando batir el récord del mundo demoníaco de tocar timbres y salir corriendo. Dicen que el récord actual lo tiene un tal Axel: «427 timbrazos con fuga en un solo día». ¡Hay que ver la de gente increíble que existe!
+Interlocutor no identificado (rostro 2902): Oye, oye, escucha. Estoy intentando batir el récord del mundo demoníaco de tocar timbres y salir corriendo. Dicen que el récord actual lo tiene un tal Axel: «427 veces tocando timbres y saliendo corriendo en un solo día». ¡Hay que ver la de gente increíble que existe!
 Adell: ...¿Eso es tan increíble?
 
 [Evento 2002202 | talk01_jp.dat | registro 478 | 0x186C8 | 13 ocurrencias]
-Interlocutor no identificado (rostro 2902): Oye, oye, escucha. Estoy intentando batir el récord del mundo demoníaco de tocar timbres y salir corriendo. Dicen que el récord actual lo tiene un tal Axel: «427 timbrazos con fuga en un solo día». ¡Hay que ver la de gente increíble que existe!
+Interlocutor no identificado (rostro 2902): Oye, oye, escucha. Estoy intentando batir el récord del mundo demoníaco de tocar timbres y salir corriendo. Dicen que el récord actual lo tiene un tal Axel: «427 veces tocando timbres y saliendo corriendo en un solo día». ¡Hay que ver la de gente increíble que existe!
 
 [Evento 2002262 | talk01_jp.dat | registro 590 | 0x1B558 | 13 ocurrencias]
 Interlocutor no identificado (rostro 2904): ¿Has probado alguna vez a lanzar un enemigo al interior del Panel base? Si todavía no lo has intentado, prueba a ver qué sucede. Y por si acaso, no olvides guardar la partida antes. Je, je...
@@ -996,17 +996,17 @@ Interlocutor no identificado (rostro 2904): ¿Has probado alguna vez a lanzar un
 Interlocutor no identificado (rostro 2920): Me han dicho que la señorita Rozy es hija de un rey demonio. ¿Es de esas personas que nacen con la vida resuelta?
 
 [Evento 2002182 | talk01_jp.dat | registro 439 | 0x176EA | 13 ocurrencias]
-Interlocutor no identificado (rostro 2901): Será porque al convertirme en demonio perdí la conciencia, pero ahora puedo gritar sin reparo hasta las palabras prohibidas en televisión. Eso sí, ni siquiera los demonios podemos contra eso que llaman «censura». Qué mundo tan desagradable, ¿verdad?
+Interlocutor no identificado (rostro 2901): Será porque al convertirme en demonio perdí la conciencia moral, ahora puedo gritar sin reparo hasta las palabras prohibidas en televisión. Eso sí, ni siquiera los demonios podemos contra eso que llaman «censura». Qué mundo tan desagradable, ¿verdad?
 
 [Evento 2002282 | talk01_jp.dat | registro 624 | 0x1C09C | 13 ocurrencias]
-Interlocutor no identificado (rostro 2905): Aunque tenga este aspecto, antes era humano. De todos modos, se me están borrando los recuerdos y la conciencia, así que no me preocupa lo más mínimo.
+Interlocutor no identificado (rostro 2905): Aunque tenga este aspecto, antes era humano. De todos modos, se me están desvaneciendo los recuerdos y la conciencia moral, así que no me preocupa lo más mínimo.
 Adell: ...Debería preocuparte un poco.
 
 [Evento 2002282 | talk01_jp.dat | registro 625 | 0x1C158 | 13 ocurrencias]
-Interlocutor no identificado (rostro 2905): Aunque tenga este aspecto, antes era humano. De todos modos, se me están borrando los recuerdos y la conciencia, así que no me preocupa lo más mínimo.
+Interlocutor no identificado (rostro 2905): Aunque tenga este aspecto, antes era humano. De todos modos, se me están desvaneciendo los recuerdos y la conciencia moral, así que no me preocupa lo más mínimo.
 
 [Evento 2002162 | talk01_jp.dat | registro 406 | 0x168C0 | 13 ocurrencias]
-Interlocutor no identificado (rostro 2906): No hay manera de encontrar al rey demonio Zenon, colega. ¿No quieren ayudarnos a buscarlo? Si no lo encontramos, nuestra ama, que es un auténtico ogro, nos dará un castigo tremendo, colega...
+Interlocutor no identificado (rostro 2906): No hay manera de encontrar al rey demonio Zenon, colega. ¿No podrían ayudarnos a buscarlo, colega? Si no lo encontramos, nuestra ama, que es un auténtico ogro, nos dará un castigo tremendo, colega...
 
 ========================================================================
 [CM220] Mapas de combate y conversaciones durante el viaje
@@ -1017,7 +1017,7 @@ Adell: Escucha bien. Esta vez sí vas a llevarme hasta el rey demonio Zenon.
 Rozalin: Lo sé. Déjalo todo en mis manos y asunto resuelto. El lugar donde se halla mi padre es... ¡por allí!
 Adell: ¿Que por allí...?
 Interlocutor no identificado [probablemente Adell]: Estás señalando al tuntún, ¿verdad?
-Rozalin: ¿Q-qué dices? Mi padre y yo estamos unidos por un sólido vínculo familiar. Para saber dónde se encuentra el otro, no hay más que prestar oído al corazón.
+Rozalin: ¿Q-qué dices? Mi padre y yo estamos unidos por un sólido vínculo entre padre e hija. Para saber dónde se encuentra el otro, no hay más que prestar oído al corazón.
 Adell: Prestar oído al corazón...
 Interlocutor no identificado [probablemente Adell]: Bien, entendido. Voy a confiar en ti.
 Rozalin: ...¿D-de verdad pretendes confiar en mí? ¡Soy la hija del rey demonio Zenon! ¡Soy un demonio, enemiga de los humanos como tú! ¿Qué clase de desvarío te permite afirmar tan a la ligera que confías en mí? ¿Te burlas de mí?
@@ -1041,10 +1041,10 @@ Interlocutor no identificado [probablemente Rozalin]: (Je, je... Pobre necio. Le
 [Evento 204 | talk02_jp.dat | registro 926 | 0x2ACE7 | 1 ocurrencia]
 Mamá: ¿Estará bien Adell...?
 Papá: Hace un rato lo amenazabas y ahora te preocupas por él. Qué complicado cambio de parecer.
-Mamá: Será porque el rey demonio Zenon me ha robado la conciencia... Déjalo así, ¿quieres? No puedo decirle cosas que le hagan flaquear el ánimo.
+Mamá: Digamos que es porque el rey demonio Zenon me ha robado la conciencia moral... ¿De acuerdo? Me cuesta decirle cosas que puedan hacer flaquear su determinación.
 Papá: ...Por cierto, ¿has recordado aquello?
 Mamá: Para nada. No consigo recordar absolutamente nada.
-Papá: Arrebatar los recuerdos del pasado junto con la conciencia... La maldición del rey demonio Zenon es sutil y arteramente concebida.
+Papá: Arrebatar los recuerdos del pasado junto con la conciencia moral... La maldición del rey demonio Zenon es sutil y arteramente concebida.
 Mamá: Ya lo creo... Por más que lo intento, no logro recordar nada de antes.
 
 ========================================================================
@@ -1056,7 +1056,7 @@ Tink (rojo): ¿Qué hago, qué hago...? ¡Han destrozado el palacio del señor Z
 ¡Ay, no! ¿¡Princesa!? ¡Es la princesa, ¿verdad?! ¡Ay, qué alegría! ¡Cuánto tiempo sin verla, alteza! ¡Vamos, no se corte: abráceme esta noche!
 Rozalin: ...¿Quién eres tú?
 Tink (rojo): ¡Soy Tink, Tink! ¡Su Tink, adorable como un ángel y tan supermono como un diablillo!
-Rozalin: ¿Tink? ¿Tink, mi amigo de la infancia? No mientas. Tink no es un rana mugrienta como tú.
+Rozalin: ¿Tink? ¿Tink, mi amigo de la infancia? No mientas. Tink no es una rana mugrienta como tú.
 Tink (rojo): ¡Es que me cambiaron de aspecto! ¡Fue ese que atacó el palacio! ¡No se imagina el miedo que pasé! ¡Qué barbaridad, lo fuerte que era! ¡Derribó de un solo golpe, y encima con una mano, a todos esos soldados que presumían de su fuerza!
 Adell: Qué manera de hablar. ¿Es este tu amigo de la infancia?
 Tink (rojo): ¡Oye, oye! ¡¿Qué demonios acaba de decir, caballero?! ¡¿Tú, a la princesa?! ¡¿TÚ?! ¡¿Con quién crees que estás hablando, imbécil?! ¡El derecho a tomarse confianzas con la princesa es privilegio exclusivo del gran Tink, su amigo de la infancia! ¡No vengas a quitarme el puesto por las buenas!
@@ -1067,7 +1067,7 @@ Tink (rojo): ¡Oh! ¡Ya entiendo, conque esas tenemos!
 Interlocutor no identificado [probablemente Tink rojo]: ¡Un momento! ¡Con «esto y lo otro» no se entiende un carajo!
 Adell: ¿Ha comido algo que le haya sentado mal?
 Rozalin: No. Ese es su estado normal. Para hacerle callar...
-Tink (rojo): ¡Oye, desgraciado! ¡Desde hace rato te tomas demasiadas confianzas con la princesa! ¡Seguro que tramas apartar a este servidorcito para quedarte a la princesa en exclusiva! ¡Maldito comandante calenturiento! ¡Para disfrutar de semejante gozada tendrás que pasar antes sobre el cadáver del gran Tink, coño!
+Tink (rojo): ¡Oye, desgraciado! ¡Desde hace rato te tomas demasiadas confianzas con la princesa! ¡Seguro que tramas apartar a este servidorcito para quedarte a la princesa en exclusiva! ¡Maldito mayor calenturiento! ¡Para disfrutar de semejante gozada tendrás que pasar antes sobre el cadáver del gran Tink, coño!
 
 [Evento 206 | talk02_jp.dat | registro 930 | 0x2B87B | 1 ocurrencia]
 Rozalin: ¡Sosiégate, Tink! ¡Dorāku Tinku Maharāku!
@@ -1089,16 +1089,16 @@ Rozalin: (Je, je... Ahora somos dos contra uno. El día de tu muerte se aproxima
 
 [Evento 207 | talk02_jp.dat | registro 932 | 0x2BC18 | 1 ocurrencia]
 Axel: No será un hotel turístico de superlujo, pero supongo que es mejor que dormir a la intemperie. Vaya rodaje emocionante: ¡nos ataca de repente un desconocido! Aunque ese tipo tuvo mucha suerte de salir con vida. Si tan solo hubiera estado mentalmente preparado, habría desatado mi mortífera técnica aérea...
-Directora: ¡Es terrible, Axel! ¡Parece que nos han dado por muertos después de que nos atacara ese desconocido...!
+Directora: ¡Axel, cariño, es terrible! ¡Parece que nos han dado por muertos después de que nos atacara ese desconocido...!
 Axel: ¡¿CÓÓÓMO DICES?!
 Directora: ¿En qué momento habrán tergiversado tanto la historia? Aunque llamo a la cadena, no hacen más que insistir en que «esos están muertos». No hay manera de razonar con ellos. A lo mejor los de la cadena han aprovechado para deshacerse de nosotros...
 Axel: ¡N-no puede ser! ¡Soy un héroe oscuro superpopular!
 Directora: ¡Por eso te lo dije! ¡Tu época ya ha terminado...!
 Axel: ¡Eso no puede ser! ¡Tengo decidido que el episodio final del gran héroe oscuro Axel será mucho más espectacular!
-Directora: Axel...
+Directora: Axel, cariño...
 Axel: ¡El héroe oscuro nunca muere! ¡Transmitiré a todo el mundo demoníaco la noticia de que sigo vivo y protagonizaré un regreso triunfal!
 Tink: Ah, conque el señor Adell invocó a la princesa. ...De todos modos, hay que ser un caballero muy audaz para pretender derrotar al señor Zenon.
-(Alteza, alteza. ¿Sabe que este hombre es un idiota de calibre Magnum? ¿Está segura de que puede seguir en compañía de alguien así?)
+(Alteza, alteza. ¿Sabe que este hombre es un idiota de calibre Big Magnum? ¿Está segura de que puede seguir en compañía de alguien así?)
 Rozalin: (Sé perfectamente que es un idiota. Pero tú, al menos, comprenderás mis intenciones, ¿no?)
 (Este individuo no llegará a encontrarse con mi padre. Jamás...)
 Tink: (Ah, claro. Conque era eso. Qué mala es usted también, alteza. Ja, ja, ja.)
@@ -1120,8 +1120,8 @@ Hombre enmascarado: ...Como ordenéis, majestad...
 Axel: ¡Argh! ¡El atacante de ayer!
 Adell: ...¿A quién llamas atacante? No hables de mí como si fuera un delincuente.
 Axel: ¡N-no te acerques más! ¡No entres en mi territorio sin permiso!
-Directora: ¡Reacciona, Axel! ¡¿No eres un héroe oscuro?!
-Axel: ¡Ah, es verdad! ¡Soy el héroe oscuro! ¡La admiración de todos, nuestra peor pesadilla! ...Aunque eso de que se me dé mal la acción es mi pequeño defecto.
+Directora: ¡Reacciona, Axel, cariño! ¡¿No eres un héroe oscuro?!
+Axel: ¡Ah, es verdad! ¡Soy el héroe oscuro! ¡La admiración de todos, nuestra pesadilla! ...Aunque eso de que se me dé mal la acción es mi pequeño defecto.
 Adell: Ah, vaya. Así que eres un cómico.
 Axel: ¡No soy un cómico! ¡Soy un héroe oscuro! ¡Y uno de categoría excepcional! ¡S-si te enemistas conmigo, los espectadores no se quedarán de brazos cruzados! ¡Nos inundarán las llamadas de protesta de las amas de casa!
 Adell: Hmm. Eso sí que sería desagradable.
@@ -1129,14 +1129,14 @@ Rozalin: Je, je, je... Necio comediante de tercera categoría. Atacas el palacio
 Axel: ¿Eh? ¿Atacar el palacio de tu padre...? ¿De qué estás hablando?
 Rozalin: ¡No te hagas el desentendido! ¡Mi nombre es Rozalin! ¡Soy, ni más ni menos, la hija única del augusto rey demonio Zenon! ¡¿No ves este blasón con un trébol de cuatro hojas?!
 Axel: ¡¿L-la hija única del rey demonio Zenon?!
-Rozalin: Hum. ¿Qué dices? ¿Te has rendido ante mi grandeza? Si vas a suplicar por tu vida, este es el momento.
+Rozalin: Hum. ¿Qué dices? ¿Te he infundido temor? Si vas a suplicar por tu vida, este es el momento.
 Axel: Y-ya, ya... ¡¡¡¡¡ESTO ES LO QUE BUSCABA!!!
 Interlocutor no identificado [probablemente Axel]: ¡Esto, esto! ¡Esto es lo que necesitamos, directora!
-Directora: ¿Q-qué quieres decir, Axel?
+Directora: ¿Q-qué quieres decir, Axel, cariño?
 Axel: ¡Una hermosa jovencita demonio cautiva en un palacio en ruinas! ¡Ella es Rozalin, la hija única del rey demonio Zenon! ¡Y quien la rescatará de las garras de un malhechor y le sacará al rey demonio Zenon una cuantiosa recompensa no será otro que el célebre héroe oscuro Axel! ¿Qué les parece? ¡Un guion de primera, ¿no?! ¡El marco perfecto para mi regreso triunfal! ¡Con esta exclusiva tenemos asegurada la emisión en todo el mundo demoníaco! ¡Y de paso demostraremos que seguimos vivos!
-Directora: Pero, Axel, se te dan mal las escenas de acción, ¿verdad?
+Directora: Pero, Axel, cariño, se te dan mal las escenas de acción, ¿verdad?
 Axel: Idiota... ¿No ves que soy un héroe oscuro? Cierra la boca y prepárate para ver la mejor acción de tu vida.
-Directora: Axel, tú... ¡Qué hombre eres!
+Directora: Axel, cariño... Eres increíble...
 Tink: Ay, qué desagradable. Por culpa de demonios tan idiotas como estos, los prejuicios contra los demonios nunca desaparecen.
 Rozalin: Me gustaría que tu otra personalidad oyera esas palabras...
 Adell: ...Caray. Mientras perdemos el tiempo en un lugar como este, puede que la maldición de Zenon se esté haciendo más fuerte... Si por haberme enredado con esta panda de idiotas mi familia acaba convirtiéndose en verdaderos demonios, sería una desgracia insoportable...
@@ -1166,9 +1166,9 @@ Tink: ¡Es imposible, se lo garantizo! ¡Tiene que ser la deidad demoníaca enfr
 ========================================================================
 
 [Evento 211 | talk02_jp.dat | registro 940 | 0x2D56A | 1 ocurrencia]
-Señor Conejo: Es la hora de las noticias. Gracias a información confidencial obtenida hace unos instantes por conductos clandestinos, se ha confirmado la existencia del legendario rey demonio Zenon. Según parece, vive discretamente en el remoto mundo de Veldime, donde se dedica, a pequeña escala, a convertir humanos en demonios. Repasemos ahora lo que sabemos acerca del rey demonio Zenon.
+Señor Conejo: Es la hora de las noticias. Gracias a información ultrasecreta obtenida hace unos instantes por canales extraoficiales, se ha confirmado la existencia del legendario rey demonio Zenon. Según parece, vive discretamente en el remoto mundo de Veldime, donde se dedica, a pequeña escala, a convertir humanos en demonios. Repasemos ahora lo que sabemos acerca del rey demonio Zenon.
 Texto en pantalla [inferido]: [En blanco]
-Señor Conejo: El rey demonio Zenon ha exterminado a mil reyes demonio. Es el rey de reyes demonio, temido como el «Dios de los Reyes Demonio». Nadie que haya contemplado su figura ha regresado con vida; hoy es un rey demonio convertido en leyenda. Hace dieciocho años se encontraron los cadáveres de noventa y nueve reyes demonio, brutalmente asesinados. Se extendió el rumor de que había sido obra de Zenon, aunque la verdad aún no se ha esclarecido. Sin embargo, gracias a esta nueva información, parece que por fin conoceremos su verdadero rostro. No se pierdan nuestras próximas noticias.
+Señor Conejo: El rey demonio Zenon ha exterminado a mil reyes demonio. Es el rey de reyes demonio, temido como el «Dios de los Reyes Demonio». Nadie que haya contemplado su figura ha regresado con vida; se ha convertido ya en un rey demonio legendario. Hace dieciocho años se encontraron los cadáveres de noventa y nueve reyes demonio, brutalmente asesinados. Se extendió el rumor de que había sido obra de Zenon, aunque la verdad aún no se ha esclarecido. Sin embargo, gracias a esta nueva información, parece que por fin conoceremos su verdadero rostro. No se pierdan nuestras próximas noticias.
 Interlocutor no identificado (rostro 6330): ...
 Texto en pantalla [inferido]: [En blanco]
 Señor Conejo: A continuación, nuestro reportaje de hoy: «Destrucción del medio ambiente». Contaremos como comentarista con el dios de la destrucción Alec..., célebre por enseñarnos a destruir correctamente las ciudades y a devastar con elegancia la naturaleza...
