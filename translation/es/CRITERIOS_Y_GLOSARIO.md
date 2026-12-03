@@ -70,3 +70,25 @@ Lote 001 DLC: eventos 1450 y 1451 completos en los registros indicados.
 - ダークヒーロー: héroe oscuro; 魔神: deidad demoníaca (distinguir de 魔王 y 魔王神).
 - ローゼンクイーン商会: casa comercial Rosen Queen.
 - Las secuencias ㍉ y ￥ de la extracción requieren identificación técnica. No asumir que son unidades o signos visibles del diálogo. El conjuro de Tink se transcribe provisionalmente; revisar fonética y representación final.
+
+## Lote 003 — Historia principal
+- Fuente: líneas 2591–7645 inclusive del guion consolidado: 5 055 líneas, contando encabezados y líneas en blanco. Se cerró tras CM720, antes de CM721, para no cortar registros.
+- 160 registros nuevos (32 + 37 + 32 + 30 + 29); se releyeron los cinco TXT desde GitHub y se cotejaron en orden los identificadores, archivos, números de registro, desplazamientos y cantidades de ocurrencias con la fuente. Cero discrepancias en metadatos. No equivale a una comprobación semántica independiente ni a validación técnica.
+- [Parte 1: epílogo 2 y episodio 3](lote003/01_epilogo2_y_episodio3.txt)
+- [Parte 2: Etna y episodio 4](lote003/02_etna_y_episodio4.txt)
+- [Parte 3: rescate de Taro](lote003/03_rescate_de_taro.txt)
+- [Parte 4: torneo y Yukimaru](lote003/04_torneo_y_yukimaru.txt)
+- [Parte 5: torneo e inicio del episodio 7](lote003/05_torneo_y_episodio7.txt)
+- Acumulado editorial: 244 registros, 242 de historia principal y 2 DLC. Aproximadamente 14,32 % respecto a 1 704 bloques declarados; denominador provisional. Sin avance DLC en este lote.
+- Siguiente punto: línea 7646 del guion consolidado, CM721 (quinta ronda), evento 704, talk07_jp.dat, registro 926, 0x2B112. Próximo objetivo: 5 000 líneas de origen.
+
+### Voces y criterios adicionales
+- Etna: あたし, expresiones coloquiales contemporáneas, tono displicente, amenazas lacónicas e ironía; no arcaizar por su rango.
+- Yukimaru: 拙者, 貴殿, fórmulas de cortesía arcaizantes y muletilla ゴザル. «Servidora» y «por ventura» son propuestas provisionales; esta última introduce un matiz modal no inherente a ござる, por lo que requiere revisión global. Conservar la broma cuando Taro, Hanako y Tink imitan su habla.
+- Personaje identificado por el extractor como 雪丸 que presenta habla distinta: no resolver el misterio antes de que el original lo haga. Se marca identidad pendiente.
+- Anciano Geo: ワシ, terminaciones antiguas, risa característica, tono afable y didáctico.
+- Eleanor: discurso femenino moderno, familiaridad y tono seductor/amenazante; rostro 2042, atribución por contexto.
+- Tink rojo presenta también rasgos regionales distintos de Kansai (p. ej. なんばしょっとかぁ y なおりんしゃい); reproducir variación expresiva sin imponer un dialecto geográfico español fijo.
+- Distinguir 心のつながり (lazos del corazón), 血のつながり (lazos de sangre), 約束 (promesa) y 契約 (contrato); motivos narrativos recurrentes.
+- Terminología provisional: 超魔王 = Superrey Demonio; 前科 = antecedentes penales; 罪状 = cargo; イノセント = Inocente; 万能薬 = remedio universal; 雪一族 = clan de la Nieve; 修羅の国 = Tierra de los Shura; 神螺の塔 = Torre de la Espiral Divina. Nombres geográficos y de objetos deben reconciliarse con las tablas del sistema.
+- ㍉ y ￥ siguen pendientes de interpretación técnica. No reinsertar el guion de lectura directamente en la ISO.
