@@ -1,0 +1,168 @@
+DISGAEA 2 PORTABLE — LOTE 008 — Parte 6
+Fuente: líneas 30960–31674. DLC auténticos; los dos primeros registros son una revisión de los ya traducidos en el lote 001 y no se contabilizan de nuevo.
+
+CONTENIDO DESCARGABLE ADICIONAL (VERSIÓN JAPONESA)
+Fuente: ULJS00183 / DL_JP_00–17.EDAT / start_jp.lzs / talk00.dat.
+Comparación de cinco paquetes distintos; se excluyen combinaciones de evento y texto idénticas a las del juego base. Los encabezados, hablantes y orden de las variantes son estimaciones editoriales. Los espacios y símbolos de control se conservan en la extracción japonesa. Las condiciones de desbloqueo y las ramas no se han comprobado en ejecución.
+Índice:
+DLC01 — Experimentos de invocación de Hanako: introducción
+DLC02 — Pleinair
+DLC03 — Almaz
+DLC04 — Sapphire
+DLC05 — Dark Eclair
+DLC06 — Gig
+DLC07 — Ash
+DLC08 — Marona
+DLC09 — Miabel
+DLC10 — Pram
+DLC11 — Deidad demoníaca Hanako (Hanako diez años después)
+DLC12 — Visita de Toro y Kuro y conversaciones en la aldea
+DLC13 — Armas de Toro y Kuro y Asamblea Oscura
+DLC14 — Tribunal Demoníaco de Toro y Kuro
+
+[DLC01] Experimentos de invocación de Hanako: introducción
+[Evento 1450 | talk00.dat | registro 1631 | 0x3EB10 | DL_JP_00.EDAT]
+Hanako: ¡Te estaba esperando, hermano! ¡Bienvenido a la sección de experimentos de invocación de Hanako!
+Adell: ¿De Hanako...? Me habían dicho que mamá iba a invocar a un montón de tipos increíbles, y por eso he venido.
+Hanako: Ah, ¿eso? Era mentira. Si no te decía algo así, no habrías venido.
+Adell: Uuh... A tu hermano le entristece muchísimo tener una hermana que miente con tanta tranquilidad, ¿sabes?
+Rozalin: Los demonios mienten. Parece que en el futuro Hanako será una demonio ejemplar.
+Adell: ...Precisamente eso es lo que me preocupa. ¿Y bien, Hanako? ¿Para qué me necesitas?
+Hanako: ¡Me alegra que preguntes! ¡Traigo información de lo más interesante para mi hermano, el gran loco de las peleas, el apasionado maniático del combate!
+Adell: Loco de las peleas... Mira cómo me llamas, y eso que me juego la vida luchando por mi familia.
+Hanako: Hanako ha estado estudiando a escondidas las técnicas de invocación con los libros de mamá. ¡Y ahora que por fin ha alcanzado la maestría (según su propio criterio), va a invocar sin parar a adversarios fuertes que puedan satisfacer a su hermano! ¡Hanako quiere serle aún más útil a su hermano! ¿Qué tal? Estás contento, ¿verdad?
+Rozalin: Mmm. Qué hermana tan admirable y tan preocupada por su hermano. Muy bien, Hanako.
+Adell: Dices que quieres serme útil, pero ¿por qué esta sección se llama «Experimentos de invocación»...?
+Hanako: Ja, ja, ja... Qué perspicaz eres, hermano. ¡Hermano! ¡Si te preocupas por esas pequeñeces, nunca llegarás a ser un gran hombre! ¿No consiste la grandeza de un hombre en no fijarse en los detalles y dejarse engañar de buena gana?
+Adell: ...O sea, que al final me estás engañando.
+Rozalin: Dejarse engañar por las mujeres es el destino de los hombres. Resígnate.
+Hanako: ¡Eso mismo! ¡Pues van a comenzar los experimentos de invocación de Hanako! ♪
+
+[DLC02] Pleinair
+[Evento 1451 | talk00.dat | registro 1643 | 0x3F34C | DL_JP_00.EDAT]
+Hanako: ...Un cinturón de campeón galáctico, músculos cósmicos, unas braguitas sexis y un poquito de fideos chinos fríos... Dejamos cocer lentamente estos ingredientes durante veinticuatro horas... ¡Y así deberíamos poder invocar al «personaje más fuerte de la historia»!
+Adell: ¿En serio? ¿Braguitas sexis y fideos chinos fríos...?
+Rozalin: Los ingredientes ya resultan de lo más sospechoso.
+Hanako: ¡No problem! ¡En el diccionario de Hanako no existe la palabra fracaso...!
+Adell: ¿D-detrás de este humo está el más fuerte de la historia...? ¿S-señorita Pleinair?
+Hanako: ¡Ah, Hanako también la ha visto! ¡Es la que siempre sale en las noticias!
+Rozalin: Vaya. ¿Es tan famosa?
+Hanako: ¡Sí, es famosísima! ¡Dicen que consigue una audiencia enorme sin pronunciar una sola palabra en las noticias! ¡Según cuentan, tiene tanto poder entre bastidores que un patrocinador que la hizo enfadar acabó misteriosamente convertido en comida para tiburones al día siguiente!
+Rozalin: Atentar contra un patrocinador... Es bastante osada.
+Adell: Mmm... ¿Quieres que luche contra la señorita Pleinair?
+Hanako: Hermano, ten cuidado. Si se te ocurre golpearla, podrían acabar contigo socialmente a través del programa, ¿sabes?
+Adell: En cierto sentido, sí que es el personaje más fuerte de la historia. Mmm, ¿qué debo hacer...? ¡Bah! ¡Mi manera de actuar es enfrentarme a las cosas de frente y limpiamente! ¡Lo haré!
+Rozalin: ¡Oh, te has decidido!
+Hanako: ¡Eso es, hermano! ¡Tu título de gran loco de las peleas no es en vano!
+Adell: Bueno, ese título me lo has puesto tú por tu cuenta. ¡S-soy admirador suyo, señorita Pleinair! ¡Fírmeme un autógrafo, por favor!
+Rozalin: ¿Esa es tu manera de actuar?
+Adell: ¡Es que...! ¡Es que soy admirador suyo! ¡BUAAAAA!
+Hanako: Me parece que algo se ha roto dentro de mi hermano.
+Pleinair: ................................
+Texto de sistema [inferido]: ¡La señorita Pleinair se ha unido al grupo con una mirada de compasión!
+
+[DLC03] Almaz
+[Evento 1453 | talk00.dat | registro 1646 | 0x3FADB | DL_JP_00.EDAT]
+Hanako: ...Bien, preparativos terminados. [￥] Con esto debería poder invocar al «espadachín más fuerte del mundo».
+Adell: El espadachín más fuerte del mundo, ¿eh? Oye, Hanako, ¿seguro que todo va bien?
+Hanako: ¿Eh? ¿El qué?
+Adell: Tu habilidad para invocar. Estoy empezando a preocuparme muchísimo...
+Hanako: ¡Nada de preocupaciones! ¡Déjalo en mis manos y verás qué bombazo!
+Rozalin: Pues parece que el bombazo ha sido bastante literal.
+Hanako: ¿Eeeh? Qué raro...
+Almaz: ¡Cof, cof! ¿D-dónde estoy...?
+Rozalin: ¿Este es el espadachín más fuerte del mundo?
+Adell: Muy bien, eres un adversario a mi altura. ¡Vamos, atácame por donde quieras!
+Almaz: ¡U-un momento! ¡¿El espadachín más fuerte del mundo?! ¡Aquí parece haber un enorme malentendido!
+Adell: ¿Malentendido? ¿Dices que no eres el espadachín más fuerte del mundo?
+Hanako: ¡E-eso no puede ser! ¡La técnica de invocación de Hanako es perfecta!
+Almaz: ¡M-mírame bien! ¡Esta mirada asustadiza! ¡Estos movimientos nerviosos! ¡Esta postura encogida y llena de puntos débiles! ¡Esta aura de cobardía que desprendo de pies a cabeza! ¡¿Por dónde me mires, cómo puedo parecer el espadachín más fuerte del mundo?!
+Rozalin: Mmm. Qué capacidad de persuasión. Parece que la invocación de Hanako ha acabado en fracaso.
+Hanako: ¡T-todavía no lo sabemos! ¡Quizá solo esté fingiendo ser un debilucho! ¡Tú! ¿Quién eres y de dónde vienes?
+Almaz: ¿Y-yo? Soy Almaz, de la Academia Demoníaca del Mal.
+Adell: ¡¿Demoníaca?! ¡¿Academia del Mal?! ¡¿No será una escuela de demonios?!
+Almaz: ¡S-sííí! (¡Maldición! ¡He hablado de más!)
+Adell: ¡Entonces tú también eres un demonio! ¡Pareces tan cobarde que por poco te dejo escapar! Aunque no seas el espadachín más fuerte del mundo, si eres un demonio, tengo motivos de sobra para derrotarte. ¡Adell, el exterminador de demonios, va a devolverte al mundo demoníaco!
+Almaz: ¡N-n-n-no! ¡No soy un demonio, soy humano!
+Adell: ¡¿Y siendo humano te has puesto de parte de los demonios?! ¡Traidor!
+Almaz: No es eso... Aunque no lo parezca, ¡soy una especie de héroe!
+Adell: ¡¿Un héroe?! ¡¿Y siendo héroe vas a una escuela de demonios?! ¡Eso es todavía más imperdonable!
+Almaz: ¡Uuuh! ¡Que alguien explique por mí mi complicada situación, por favooor!
+[Evento 1453 | talk00.dat | registro 1648 | 0x403B4 | DL_JP_00.EDAT]
+Hanako: ...Bien, preparativos terminados. [￥] Con esto debería poder invocar al «espadachín más fuerte del mundo».
+Adell: El espadachín más fuerte del mundo, ¿eh? Oye, Hanako, ¿seguro que todo va bien?
+Hanako: ¿Eh? ¿El qué?
+Adell: Tu habilidad para invocar. Estoy empezando a preocuparme muchísimo...
+Hanako: ¡Nada de preocupaciones! ¡Déjalo en mis manos y verás qué bombazo!
+Rozalin: Pues parece que el bombazo ha sido bastante literal.
+Hanako: ¿Eeeh? Qué raro...
+Almaz: ¡Cof, cof! ¿D-dónde estoy...?
+Rozalin: ¿Este es el espadachín más fuerte del mundo?
+Adell: Muy bien, eres un adversario a mi altura. ¡Vamos, atácame por donde quieras!
+Almaz: ¡U-un momento! ¡¿El espadachín más fuerte del mundo?! ¡Aquí parece haber un enorme malentendido!
+Adell: ¿Malentendido? ¿Dices que no eres el espadachín más fuerte del mundo?
+Hanako: ¡E-eso no puede ser! ¡La técnica de invocación de Hanako es perfecta!
+Almaz: ¡M-mírame bien! ¡Esta mirada asustadiza! ¡Estos movimientos nerviosos! ¡Esta postura encogida y llena de puntos débiles! ¡Esta aura de cobardía que desprendo de pies a cabeza! ¡¿Por dónde me mires, cómo puedo parecer el espadachín más fuerte del mundo?!
+Rozalin: Mmm. Qué capacidad de persuasión. Parece que la invocación de Hanako ha acabado en fracaso.
+Hanako: ¡T-todavía no lo sabemos! ¡Quizá solo esté fingiendo ser un debilucho! ¡Tú! ¿Quién eres y de dónde vienes?
+Almaz: ¿Y-yo? Soy...
+Sapphire: ¡Almaz! ¿También te han invocado a ti?
+Almaz: ¡A-a-alteza! ¡¿Qué hace aquí, princesa?!
+Sapphire: Perdona por haberte preocupado. Por diversas circunstancias no pude regresar...
+Almaz: Por favor, no se preocupe. Me alegra mucho que esté a salvo. ¡Ah! Y además, gracias a todos los viajes que hice para encontrarla, ¡me he hecho más fuerte!
+Sapphire: ¿Ah, sí? Qué alentador. [￥] ¡Gracias a que desaparecí, entonces! [￥]
+Almaz: La protegeré como es debido para que nunca vuelva a desaparecer. [￥]
+Hanako: Hay una pareja de tórtolos idiotas...
+Adell: Ejem. Perdón por interrumpiros, pero ¿os conocíais?
+Sapphire: Sí. ¡Almaz y yo somos recién casados que hemos superado juntos incontables batallas!
+Adell: ¡¿Cómo?! ¡¿Casados siendo tan jóvenes?!
+Rozalin: ¿Ya son esposos teniendo mi edad...? Qué matrimonio tan precoz.
+[Evento 1471 | talk00.dat | registro 1651 | 0x40CEE | DL_JP_00.EDAT]
+Hanako: ¿Por qué no os casáis también tú y Rozalin, hermano? Creo que haríais una pareja estupenda.
+Rozalin: ¡N-necia! ¡No digas semejantes cosas a la ligera!
+Adell: Eso, Hanako. Ya te he dicho que a tu hermano no se le dan bien las mujeres, ¿verdad?
+Rozalin: Ante todo, entre Adell y yo existe una diferencia de condición social insalvable.
+Hanako: Sí, sí, pareja de tórtolos idiotas.
+[Evento 1472 | talk00.dat | registro 1653 | 0x40EA8 | DL_JP_00.EDAT]
+Adell: En fin... ¿Dijiste que te llamabas Almaz? Te han invocado como el «espadachín más fuerte del mundo». Solo finges ser débil, pero en realidad eres fuerte, ¿verdad?
+Sapphire: Vaya, ¿te han invocado como el «espadachín más fuerte del mundo»? No esperaba menos del héroe Almaz, que ha superado tantas aventuras en el mundo demoníaco.
+Adell: ¡¿Un héroe?! Y si has vivido aventuras en el mundo demoníaco, naturalmente también habrás derrotado a un rey demonio, ¿no? ¡Entonces no puedes ser débil!
+Almaz: ¡U-u-un momento, por favor! No solo no he derrotado a ningún rey demonio, sino que...
+Adell: Además, eres el héroe que protege a esta princesa, ¿verdad?
+Almaz: ¡Sí! ¡Para proteger a la princesa, me meteré en el fuego o en el agua, como una polilla que vuela hacia las llamas! ¡Iré volando adonde sea!
+Adell: ¡Bien dicho! ¡Me has emocionado! ¡Lucha conmigo, Almaz!
+Almaz: ¡Sí! No entiendo muy bien qué pasa, pero ¡acepto el desafío!
+Hanako: ¡Ánimo, hermano!
+Sapphire: Almaz, ¡muéstrale tu poder!
+Rozalin: ...Mmm. También yo habría querido un sirviente tan dócil y leal como Almaz...
+[Evento 1454 | talk00.dat | registro 1655 | 0x412DD | DL_JP_00.EDAT]
+Adell: Uf, uf... No se te da nada mal. Esa mirada franca, esa forma de luchar tan limpia y sin sombra de engaño... ¿No será que no eres un demonio?
+Almaz: ¡Por eso te lo he dicho tantas veces!
+Adell: Vaya, perdona, perdona. Es que, cuando me meto algo en la cabeza, soy incapaz de cambiar de parecer.
+Rozalin: Qué carácter tan insoportable para los demás.
+Almaz: Bueno, si ya se ha aclarado el malentendido, está bien... Vamos, devuélveme pronto a mi mundo.
+Hanako: Ah, eso no se puede. Todavía estoy estudiando, así que solo sé invocar.
+Almaz: ¡¡¡¿QUÉÉÉÉ?!!!
+Rozalin: Vaya, vaya. Qué despistada eres, Hanako.
+Almaz: ¡Eso no es un simple despiste!
+Adell: Bueno, no sirve de nada lamentarse por lo que ya ha ocurrido. Hasta que encontremos la manera de devolverte a tu mundo, quédate tranquilamente en nuestra casa, ¿vale?
+Almaz: ¡BUAAAA! ¡¿Por qué he tenido que nacer bajo una estrella tan desgraciada?!
+Texto de sistema [inferido]: ¡Almaz, incapaz de volver a casa, se ha unido al grupo casi llorando!
+[Evento 1454 | talk00.dat | registro 1657 | 0x41741 | DL_JP_00.EDAT]
+Adell: Uf, uf... No se te da nada mal. Esa mirada franca, esa forma de luchar tan limpia y sin sombra de engaño... ¡Digno del héroe que protege a una princesa!
+Sapphire: Bien hecho, Almaz. No has conseguido vencer al señor Adell, pero ¡has combatido admirablemente!
+Rozalin: Sí, también yo he cambiado de opinión sobre ti. Has perdido, mas parece que no ostentas en vano el nombre de héroe Almaz.
+Almaz: ¡Muchas gracias, princesa! Bueno, ¿regresamos ya?
+Sapphire: ¿Eh? Creo haberte dicho antes que no podemos volver a nuestro mundo.
+Almaz: ...¿Eh?
+Hanako: Eeeh... Como Hanako todavía está estudiando, solo sabe invocar.
+Almaz: ¡¿QUÉÉÉ?!
+Sapphire: Vamos, vamos, ¿qué importa? Como tú también estás en este mundo, estaremos siempre juntos. [￥] Si pensamos que hemos venido gratis de luna de miel, ¿no es una suerte? ♪
+Almaz: ¡Es verdad! ¡Si estoy con usted, princesa, qué más da! [￥]
+Texto de sistema [inferido]: ¡Almaz se ha unido al grupo porque «si estoy con la princesa, qué más da»! [￥]
+Adell: ¿Qué les pasa a estos dos...?
+Rozalin: No sé muy bien por qué, pero tengo ganas de darles un puñetazo.
+[Evento 1473 | talk00.dat | registro 1660 | 0x41C0D | DL_JP_00.EDAT]
+Hanako: ¿No vas a casarte con Rozalin, hermano?
+Rozalin: ¡N-necia! ¡Ya te lo he dicho antes! ¡Entre Adell y yo existe una barrera insalvable...!
+Hanako: Sí, sí, qué tsundere, qué tsundere.
