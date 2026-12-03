@@ -1,0 +1,247 @@
+DISGAEA 2 PORTABLE — LOTE 008 — Parte 3
+Fuente: líneas 29232–29961. Se reutilizan fórmulas de tutoriales ya traducidas, ajustadas a las variantes japonesas de Axel.
+
+[Evento 2003219 | talk17_jp.dat | registro 156 | 0x754E | 4 ocurrencias]
+Hay una tumba.
+«Aquí yace Coles».
+[Evento 2003213 | talk17_jp.dat | registro 157 | 0x759B | 4 ocurrencias]
+Interlocutor no identificado (rostro 3062): ¡Encantado de conoceros! Soy del periódico demoníaco. ¡Confíadme la recopilación de información! Por orden de mi superior, soy el periodista encargado de seguir al señor Axel. Observo vuestras acciones y registro toda clase de información. Si queréis consultar los archivos, preguntadme. Os los mostraré cuando queráis.
+Puedo mostraros tres tipos de archivos: «Registro de colección», «Registro demoníaco» y «Enciclopedia».
+En primer lugar, el «Registro de colección» contiene información sobre los objetos que habéis conseguido. Una vez obtenido un objeto, no se borrará del archivo aunque os deshagáis de él.
+A continuación, el «Registro demoníaco» recoge vuestras acciones en el mundo demoníaco. Utilizadlo como referencia para dominar la senda del juego exhaustivo.
+Por último, la «Enciclopedia» contiene información sobre los personajes que ya podéis crear. Incluye también curiosidades exclusivas, así que no dejéis de consultarla.
+No son más que registros, pero, si aspiráis a ser los más temibles del mundo demoníaco, aprovechad estos archivos.
+¿Qué archivo queréis consultar?
+Interlocutor no identificado:
+・Registro de colección
+・Registro demoníaco
+・Enciclopedia
+・Escuchar la explicación
+・Volver
+[Evento 2003211 | talk17_jp.dat | registro 158 | 0x79B9 | 4 ocurrencias]
+Interlocutor no identificado (rostro 3062): Hola, soy el periodista encargado de seguir al señor Axel. ¿Qué archivo queréis consultar?
+Interlocutor no identificado:
+・Registro de colección
+・Registro demoníaco
+・Enciclopedia
+・Escuchar la explicación
+・Volver
+[Evento 2003212 | talk17_jp.dat | registro 159 | 0x7A8E | 4 ocurrencias]
+Interlocutor no identificado (rostro 3062): 【Tutorial: oficina de registros】
+Me presento de nuevo. Soy del periódico demoníaco. ¡Confíadme la recopilación de información! Por orden de mi superior, soy el periodista encargado de seguir al señor Axel. Observo vuestras acciones y registro toda clase de información. Si queréis consultar los archivos, preguntadme. Os los mostraré cuando queráis.
+Os explicaré el contenido de los archivos que puedo mostraros.
+En primer lugar, el «Registro de colección» contiene información sobre los objetos que habéis conseguido. Una vez obtenido un objeto, no se borrará del archivo aunque os deshagáis de él.
+A continuación, el «Registro demoníaco» recoge vuestras acciones en el mundo demoníaco. Utilizadlo como referencia para dominar la senda del juego exhaustivo.
+Por último, la «Enciclopedia» contiene información sobre los personajes que ya podéis crear. Incluye también curiosidades exclusivas, así que no dejéis de consultarla.
+No son más que registros, pero, si aspiráis a ser los más temibles del mundo demoníaco, aprovechad estos archivos.
+Si puedo serle útil al señor Axel, disfrutaré más de mi trabajo. [￥]
+[Evento 2003509 | talk17_jp.dat | registro 173 | 0x82B2 | 4 ocurrencias]
+Hay una tumba.
+«Aquí yace la directora».
+[Evento 2003501 | talk17_jp.dat | registro 174 | 0x8300 | 4 ocurrencias]
+Interlocutor no identificado (rostro 3050): Toca el espectáculo de héroes, Axel. Elige el lugar al que quieras ir.
+[Evento 2003502 | talk17_jp.dat | registro 175 | 0x836C | 4 ocurrencias]
+Interlocutor no identificado (rostro 3050): Toca el rodaje de la película, Axel. Elige el lugar al que quieras ir.
+[Evento 2003503 | talk17_jp.dat | registro 176 | 0x83D4 | 4 ocurrencias]
+Interlocutor no identificado (rostro 3050): Toca el espectáculo con cena, Axel. Elige el lugar al que quieras ir.
+[Evento 2003504 | talk17_jp.dat | registro 177 | 0x8440 | 4 ocurrencias]
+Interlocutor no identificado (rostro 3050): Toca visitar el hogar infantil, Axel. Elige el lugar al que quieras ir.
+[Evento 2003505 | talk17_jp.dat | registro 178 | 0x84B2 | 4 ocurrencias]
+Interlocutor no identificado (rostro 3050): Axel... ¡Faltan «indicadores» del progreso del guion! Bueno, elige el lugar al que quieras ir. [￥]
+[Evento 2003601 | talk17_jp.dat | registro 190 | 0x861D | 4 ocurrencias]
+Interlocutor no identificado (rostro 3058): ...
+[Evento 2003602 | talk17_jp.dat | registro 191 | 0x864E | 4 ocurrencias]
+Interlocutor no identificado (rostro 3058): ......
+[Evento 2003603 | talk17_jp.dat | registro 192 | 0x8683 | 4 ocurrencias]
+Interlocutor no identificado (rostro 3058): .........
+[Evento 2003604 | talk17_jp.dat | registro 193 | 0x86BC | 4 ocurrencias]
+Interlocutor no identificado (rostro 3058): Esta es la estrecha puerta que solo los fuertes tienen permitido atravesar: la «Puerta alternativa del espacio-tiempo»... Joven temerario, ¿deseas superar mi prueba y conocer un mundo que aún no has visto?
+Interlocutor no identificado:
+Por supuesto
+Mejor no
+[Evento 2003605 | talk17_jp.dat | registro 194 | 0x879B | 4 ocurrencias]
+Interlocutor no identificado (rostro 3058): Mi prueba no será tan fácil... ¿Aun así deseas afrontarla?
+Interlocutor no identificado:
+Es lo que deseo
+Mejor no
+[Evento 2003606 | talk17_jp.dat | registro 195 | 0x882D | 4 ocurrencias]
+Interlocutor no identificado (rostro 3058): Una decisión sensata... Conocerse a uno mismo no es cosa mala.
+[Evento 2002805 | talk17_jp.dat | registro 196 | 0x8887 | 4 ocurrencias]
+Interlocutor no identificado (rostro 3058): Joven temerario. Acabas de obtener el derecho de atravesar la «Puerta alternativa del espacio-tiempo». El mundo del otro lado te dará la bienvenida. Reconoce tu propia inexperiencia y esfuérzate por superarte...
+Axel: La Puerta alternativa del espacio-tiempo, ¿eh? ¿Qué habrá más allá...?
+Interlocutor no identificado (rostro 3050): Tengo un presentimiento bastante inquietante, Axel.
+Interlocutor no identificado (rostro 3058): Je, je, je. No hay remedio, os lo explicaré. Comprended que el mundo que creéis conocer no es sino una pequeña parte...
+【Tutorial: mapas alternativos】
+Los mapas alternativos son mapas de dificultad extraordinariamente elevada. Los fuertes que busquen combates de alto nivel y recompensas harán bien en combatir en ellos. Sin embargo, joven temerario, por tu propio bien conviene evitarlos salvo que tengas muchísima confianza en tu destreza.
+Las condiciones de acceso son diversas. Al cumplir determinadas condiciones en los mapas normales, se abrirá el camino a los alternativos. Hay tantos mapas alternativos como normales. Si tenéis valor, quizá los encontréis...
+Una vez abierto un mapa alternativo, podréis visitarlo cuantas veces queráis hablando conmigo.
+Y existe otro elemento importante al combatir en ellos. Se trata de...
+【Tutorial: Sol Oscuro】
+En algunos mapas alternativos aparece un magnífico incordio llamado «Sol Oscuro». Se encuentra en el cielo del mapa y, al transcurrir cierto número de turnos, produce diversos efectos... Destruir el panel base, impedir el uso de la orden de movimiento e incluso un efecto tan divertido como el fin de la partida...
+Para evitar sus efectos, exterminad a los enemigos y completad el mapa antes del turno en que se activen. También podéis utilizar la orden «Ascender al cielo» para lanzar a un aliado contra el Sol Oscuro y destruirlo.
+Mas debéis estar preparados: el aliado lanzado quedará incapacitado, tanto si logra destruirlo como si no...
+Aunque no podáis destruirlo con un solo lanzamiento, quizá podáis reducir sus HP y destruirlo sacrificando a varios aliados. Sopesad los efectos del Sol Oscuro y el sacrificio de vuestros compañeros, y tomad una decisión de la que no os arrepintáis.
+...Eso es todo, joven temerario. Si seguís vivos, volveremos a vernos... Je, je, je.
+[Evento 2003607 | talk17_jp.dat | registro 197 | 0x8FEF | 4 ocurrencias]
+Interlocutor no identificado (rostro 3058): Elige el lugar al que deseas ir...
+[Evento 2003519 | talk17_jp.dat | registro 203 | 0x90A9 | 4 ocurrencias]
+Hay una tumba.
+«Aquí yace Gigain».
+[Evento 2003511 | talk17_jp.dat | registro 204 | 0x90F3 | 4 ocurrencias]
+Interlocutor no identificado (rostro 3056): Todos los diputados se han resfriado, así que la asamblea ha cerrado por hoy.
+[Evento 2003512 | talk17_jp.dat | registro 205 | 0x9155 | 4 ocurrencias]
+Interlocutor no identificado (rostro 3056): Hoy es el Día de los Prinnies. La asamblea descansa.
+[Evento 2002025 | talk17_jp.dat | registro 210 | 0x99BB | 4 ocurrencias]
+Interlocutor no identificado (rostro 3056): 【Tutorial: ¿Qué es la Asamblea Oscura?】
+En la asamblea puedes presentar distintas propuestas, como crear personajes que se unirán a tu grupo. Las propuestas sencillas no requieren aprobación, pero las importantes sí. Si aprovechas bien este sistema de la Asamblea Oscura, podrás hacer que los acontecimientos se desarrollen a tu favor.
+[Evento 2002028 | talk17_jp.dat | registro 213 | 0x9FB3 | 4 ocurrencias]
+Interlocutor no identificado (rostro 3056): 【Tutorial: características de los diputados】
+Los diputados de la Asamblea Oscura pueden clasificarse por razas, es decir, por facciones. Cada facción tiene características propias que influyen en las votaciones. Por ejemplo, el Partido de los Fantasmas tiene poca influencia y el Partido de los Gólems de Madera tiene mucha.
+Según la facción, algunos se quedan dormidos de repente durante la votación, mientras que otros aborrecen los sobornos y aman la justicia. Las razas del mismo rango de influencia mantienen además relaciones de rivalidad.
+Aunque sean diputados, al fin y al cabo son demonios. Algunos duermen y otros están borrachos. Los diputados dormidos no aceptan sobornos y pueden abstenerse. Los borrachos pueden actuar al contrario de la actitud indicada (también al recibir sobornos).
+Conviene usar con ellos objetos especiales para diputados: objetos para dormirlos, despertarlos, emborracharlos o quitarles la borrachera.
+Por último, existen unos «diputados legendarios» que ejercen una enorme influencia en la votación. Son difíciles de tratar, pero si te los ganas, serán aliados muy valiosos.
+Interlocutor no identificado (rostro 3050): ¡Qué impresionantes son los diputados legendarios! Esforcémonos juntos para que también te conviertas en un héroe oscuro legendario, Axel.
+[Evento 2002017 | talk17_jp.dat | registro 214 | 0xA471 | 4 ocurrencias]
+Interlocutor no identificado (rostro 3056): 【Tutorial: reencarnación】
+Entre las propuestas figura la «Reencarnación». Consiste en adoptar una nueva clase y volver a empezar desde el nivel 1. Si reencarnas a un personaje entrenado, aun en el nivel 1 será más fuerte que antes y sus atributos aumentarán más al subir de nivel.
+Los hechizos y las técnicas exclusivas de armas que haya aprendido se heredan según el «grado de herencia de habilidades» de la aptitud elegida al reencarnar. Este grado indica la probabilidad de conservar el dominio de técnicas especiales como la magia. Cuanto mayor sea la aptitud, mayor será el grado de herencia, pero ni siquiera la máxima aptitud, «Genio», alcanza el 100 %.
+Las técnicas especiales propias de cada personaje no se heredan, por muy alto que sea el grado de herencia (salvo si se reencarna en la misma clase).
+Teniendo en cuenta estos factores, podrás criar personajes más fuertes mediante reencarnaciones planificadas. ¡No es imposible crear al personaje definitivo que domine todos los hechizos y técnicas exclusivas de armas!
+Axel: El personaje definitivo... Parece que costará mucho entrenarlo.
+Interlocutor no identificado (rostro 3050): Pero en todo es importante perseverar poco a poco, Axel.
+[Evento 2002029 | talk17_jp.dat | registro 215 | 0xA863 | 4 ocurrencias]
+Interlocutor no identificado (rostro 3056): 【Tutorial: presentar propuestas a la asamblea】
+A medida que cumplas condiciones, aumentarán las propuestas disponibles. Las que requieren aprobación se deciden por votación de los diputados. Los puntos de cada voto dependen de la influencia del diputado, así que no basta necesariamente con obtener una mayoría de votos a favor.
+Para votar, abre el menú pulsando △. La propuesta se aprueba cuando los puntos a favor superan los puntos en contra. Es decir: «Puntos a favor > puntos en contra».
+Hay una gran variedad de propuestas, desde las útiles para avanzar hasta convertirse en diputado o añadir kanji al campo de introducción de nombres. Si quieres disfrutar de tu vida de demonio, no puedes desaprovechar la asamblea. Je, je.
+Axel: Presentaré toda clase de propuestas y someteré por la fuerza a quienes se opongan. ¡Así estará todo resuelto!
+[Evento 2002019 | talk17_jp.dat | registro 216 | 0xAB7B | 4 ocurrencias]
+Interlocutor no identificado (rostro 3056): 【Tutorial: técnicas de aprobación】
+Si eres un demonio, consigue que aprueben tus propuestas por cualquier medio, por deshonesto que sea. Primero consulta la información de los diputados antes de votar (sitúa el cursor sobre cada diputado durante la sesión para ver su estado).
+Si un diputado influyente es hostil, ofrécele un soborno. Quizá se vuelva más favorable. Sitúa el cursor sobre el diputado al que deseas sobornar y pulsa ○ para elegir un soborno de los objetos de tu inventario. Algunos objetos tienen efectos especiales como soborno, así que aprovéchalos.
+Si consigues el apoyo de un diputado poderoso, obtendrás muchos puntos a favor. Sin embargo, ofrecerle algo que no desea puede tener el efecto contrario. Dale lo que quiere.
+Las impresiones favorables o desfavorables de cada diputado persisten en las sesiones siguientes, por lo que no será un esfuerzo inútil. Recuerda también que afectan a toda su raza (facción).
+Terminados los preparativos, elige «Iniciar votación» o «Volver a la base» en el menú △. Si no confías en la aprobación, retirar la propuesta es una opción, pero el maná consumido no se devuelve.
+Continuemos suponiendo que has elegido «Iniciar votación». Aunque antes de votar un diputado se muestre favorable, los demonios son volubles: no hay un 100 % de garantía de que vote a favor.
+Pero si rechazan la propuesta incluso después de haberles dado sobornos, es imperdonable, ¿verdad? ¡Qué rabia! En ese caso, elige «Persuadir por la fuerza».
+Al hacerlo, comenzará un combate en el que deberás persuadir por la fuerza a los diputados contrarios. Si atacas por error a un diputado favorable, pasará al bando contrario, así que ten cuidado.
+Por supuesto, si todos los personajes desplegados (un máximo de diez) quedan incapacitados, se acaba la partida. Si derrotas a todos los diputados contrarios, la propuesta se aprueba. En este mundo, la victoria es la justicia.
+Sin embargo, cuando vuelvas a encontrarte con los diputados derrotados en la próxima sesión, serán más hostiles que antes. Tenlo presente.
+Axel: Usar la fuerza es peligroso, pero a los señores diputados que se nieguen a escuchar les vendrá de perlas.
+Interlocutor no identificado (rostro 3050): Si antes les das sobornos y te ganas a los diputados, avanzarás con seguridad y ventaja. ¡Mucho ánimo!
+[Evento 2002091 | talk17_jp.dat | registro 242 | 0xBE2B | 4 ocurrencias]
+Interlocutor no identificado (rostro 3051): Este es el Mundo de los Objetos de la «Acusación». Tanto una espada como un chicle tienen su propio Mundo de los Objetos. Consta de muchos pisos y cada piso que avanzas eleva el nivel del objeto en uno. Así que, básicamente, vienes aquí para fortalecer los objetos.
+Axel: Comprendo. Si quieres fortalecer un objeto, basta con avanzar cada vez a pisos más profundos.
+Interlocutor no identificado (rostro 3051): Pero esta vez tu objetivo es ir al «Tribunal» y recibir «antecedentes penales», ¿verdad? El tribunal está en el cuarto piso subterráneo de este Mundo de los Objetos. ¿Ves que las estadísticas del objeto indican «Especialista en juicios 4»? Eso significa que se encuentra en el cuarto piso. Entra por la puerta del tribunal que hay allí y te juzgarán y recibirás antecedentes penales. Esta acusación iba dirigida al señor Tink, pero será juzgado y recibirá los antecedentes quien atraviese la puerta del tribunal.
+Tink: ¿Eh? ¿Entonces también puedo cargarle mis delitos al señor Axel?
+Interlocutor no identificado (rostro 3051): Eso es. Por cierto, aunque termine el juicio, no podrás volver a la aldea hasta avanzar diez pisos. Tenlo presente.
+Rozalin: ¡¿Q-qué dices?! ¡Esas cosas se dicen antes!
+Interlocutor no identificado (rostro 3051): Si quieres regresar a la aldea a toda costa, usa este objeto, «Salida». Aunque escapes con él, podrás retomar la exploración en el piso donde la dejaste, así que no te preocupes. ¡Buena suerte!
+[Evento 2003529 | talk17_jp.dat | registro 247 | 0xC764 | 4 ocurrencias]
+Hay una tumba.
+«Aquí yace ¡Aiworld!».
+[Evento 2003521 | talk17_jp.dat | registro 248 | 0xC7B2 | 4 ocurrencias]
+Interlocutor no identificado (rostro 3051): ¡Nunca sabes qué puede pasar! ¡Bienvenido al Mundo de los Objetos, una mazmorra aleatoria!
+[Evento 2003522 | talk17_jp.dat | registro 250 | 0xC827 | 4 ocurrencias]
+Interlocutor no identificado (rostro 3051): El Mundo de los Objetos es uno de los lugares más peligrosos del mundo demoníaco. Si un novato entra sin cuidado, ¡podría perder la vida! El terreno, los geopaneles y los geosímbolos [㍉] cambian cada vez, así que incluso podría quedar bloqueado el camino. Si entras sin un objeto de escape, no puedo garantizar que salgas con vida. ...Pero, como será duro para un principiante, te regalaré un solo objeto de escape, «Salida».
+[Evento 2003539 | talk17_jp.dat | registro 287 | 0xED11 | 4 ocurrencias]
+Hay una tumba.
+«Aquí yace Manya».
+[Evento 2003531 | talk17_jp.dat | registro 288 | 0xED5B | 4 ocurrencias]
+Interlocutor no identificado (rostro 3052): 【Armería】
+Bienvenido a la Compañía Rosen Queen.
+[Evento 2003532 | talk17_jp.dat | registro 290 | 0xEDCE | 4 ocurrencias]
+Interlocutor no identificado (rostro 3052): Al equipar armas, le recomendamos elegir aquellas que mejor domine cada personaje. Por ejemplo, si un personaje hábil con la espada combate con una equipada, aumenta su destreza y aprende técnicas especiales exclusivas de la espada. (Dominio de armas.) Los personajes poco hábiles con la espada también pueden aprender sus técnicas exclusivas, pero tardarán más. Además, sea o no su arma predilecta, si se desequipan la espada no podrán utilizar sus técnicas exclusivas. (Podrán volver a utilizarlas si equipan una espada.) Al principio, lo mejor es equipar su arma predilecta y concentrar el entrenamiento en ella.
+[Evento 2003549 | talk17_jp.dat | registro 295 | 0xF078 | 4 ocurrencias]
+Hay una tumba.
+«Aquí yace Minya».
+[Evento 2003541 | talk17_jp.dat | registro 296 | 0xF0C2 | 4 ocurrencias]
+Interlocutor no identificado (rostro 3053): 【Tienda de armaduras】
+Bienvenido a la Compañía Rosen Queen.
+[Evento 2003542 | talk17_jp.dat | registro 298 | 0xF135 | 4 ocurrencias]
+Interlocutor no identificado (rostro 3053): En la Compañía Rosen Queen trabajamos día y noche con el propósito de ofrecer un surtido que satisfaga a nuestros clientes. El surtido cambia cada vez que entra en la tienda. Si no encuentra algo de su agrado, salga un momento y vuelva a entrar. Examine los productos con calma.
+[Evento 2003559 | talk17_jp.dat | registro 303 | 0xF2F9 | 4 ocurrencias]
+Hay una tumba.
+«Aquí yace Munya».
+[Evento 2003551 | talk17_jp.dat | registro 304 | 0xF343 | 4 ocurrencias]
+Interlocutor no identificado (rostro 3054): 【Tienda de suministros】
+Bienvenido a la Compañía Rosen Queen.
+[Evento 2003552 | talk17_jp.dat | registro 306 | 0xF3B8 | 4 ocurrencias]
+Interlocutor no identificado (rostro 3054): Cuando pensamos en objetos, tendemos a dar prioridad a las armas y armaduras, pero los objetos de recuperación también son muy importantes, ¿sabes? Esta «tienda de suministros» reúne todo aquello que echarías de menos en un apuro. ¡Vamos, compra cuanto quieras!
+[Evento 2003569 | talk17_jp.dat | registro 331 | 0x10FC4 | 4 ocurrencias]
+Hay una tumba.
+«Aquí yace el cámara».
+[Evento 2003561 | talk17_jp.dat | registro 332 | 0x11010 | 4 ocurrencias]
+Interlocutor no identificado (rostro 3055): 【Tutorial: Hospital Demoníaco】
+Buen trabajo, señor Axel. Soy cámara, pero también sé prestar primeros auxilios. Curaré de una sola vez todos los daños que hayáis sufrido. Os cobraré según la cantidad de HP y SP perdidos. Según el total de HP y SP que haya recuperado hasta entonces, os regalaré premios estupendos. ¡Venid después de que os hayan dado una soberana paliza!
+[Evento 2003562 | talk17_jp.dat | registro 333 | 0x1118E | 4 ocurrencias]
+Interlocutor no identificado (rostro 3055): Buen trabajo, señor Axel.
+[Evento 2003579 | talk17_jp.dat | registro 339 | 0x11268 | 4 ocurrencias]
+Hay una tumba.
+«Aquí yace Messen».
+[Evento 2002086 | talk17_jp.dat | registro 348 | 0x11868 | 4 ocurrencias]
+Interlocutor no identificado (rostro 3057): 【Tutorial: cómo ser juzgado】
+Cuando recibas una acusación, ve al encargado del Mundo de los Objetos. En la acusación vive un habitante llamado «Especialista en juicios». Por ejemplo, si sus estadísticas indican «Especialista en juicios 7», significa que el tribunal está en el séptimo piso subterráneo. Allí encontrarás la puerta del tribunal: entra, recibe el juicio y obtén tus «antecedentes penales». Por cierto, aunque la acusación vaya dirigida al señor Axel, si quien atraviesa la puerta del tribunal es otra persona, el delito se le atribuirá a ella.
+Interlocutor no identificado (rostro 3050): ¿A-así es? Cargarle los delitos a otra persona es terrible.
+Interlocutor no identificado (rostro 3057): No tanto. Tener antecedentes penales tiene sus ventajas.
+[Evento 2003710 | talk17_jp.dat | registro 402 | 0x12F75 | 4 ocurrencias]
+Axel: Si se trata de combatir, déjalo en manos del gran Axel. ¿Qué quieres saber?
+Interlocutor no identificado:
+・Conceptos básicos
+・Ataques en equipo
+・Combos
+・Aprender técnicas especiales
+・Levantar y lanzar
+・Geofectos
+・Extra Gain
+・Terminar
+[Evento 2003710 | talk17_jp.dat | registro 403 | 0x13089 | 4 ocurrencias]
+Axel: Si se trata de combatir, déjalo en manos del gran Axel. ¿Qué quieres saber?
+Interlocutor no identificado:
+・Conceptos básicos
+・Ataques en equipo
+・Combos
+・Aprender técnicas especiales
+・Levantar y lanzar
+・Geofectos
+・Extra Gain
+・Mapas alternativos
+・Terminar
+[Evento 2003710 | talk17_jp.dat | registro 404 | 0x131B7 | 4 ocurrencias]
+Axel: Si se trata de combatir, déjalo en manos del gran Axel. ¿Qué quieres saber?
+Interlocutor no identificado:
+・Conceptos básicos
+・Ataques en equipo
+・Combos
+・Aprender técnicas especiales
+・Levantar y lanzar
+・Geofectos
+・Extra Gain
+→Página siguiente
+・Terminar
+[Evento 2003710 | talk17_jp.dat | registro 405 | 0x132E3 | 4 ocurrencias]
+Axel: Si se trata de combatir, déjalo en manos del gran Axel. ¿Qué quieres saber?
+Interlocutor no identificado:
+・Conceptos básicos
+・Ataques en equipo
+・Combos
+・Aprender técnicas especiales
+・Levantar y lanzar
+・Geofectos
+・Extra Gain
+・Mapas alternativos
+→Página siguiente
+・Terminar
+[Evento 2003711 | talk17_jp.dat | registro 406 | 0x13429 | 4 ocurrencias]
+Axel: 【Tutorial: conceptos básicos】
+¿Qué conceptos básicos quieres conocer?
+Interlocutor no identificado:
+・Movimiento y acciones
+・Dirección de ataque
+・Contraataques
+・Interpretar los parámetros
+・Estados alterados
+・Aptitud de equipo
+・Robar objetos
+・Volver
