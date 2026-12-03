@@ -89,7 +89,7 @@ Interlocutor no identificado:
 Prinny: La Asamblea Oscura está cerrada... colega. Je, je. No puedo parar de reír... colega.
 [CMDON] Hacer que Adell entregue dinero
 [Evento 2601001 | talk00.dat | registro 808 | 0x122E2 | 1 ocurrencias]
-Interlocutor no identificado [Rozalin por contexto]: Desde que fui invocada a este lugar tan provinciano, he padecido toda clase de incomodidades. Proporcionadme los fondos necesarios para llevar una vida elegante, digna de mí. Vamos, Adell. Puedes entregarme tantos HL como desees.
+Interlocutor no identificado [Rozalin por contexto]: Desde que fui invocada a este lugar tan provinciano, he padecido toda clase de incomodidades. Proporcióname los fondos necesarios para llevar una vida elegante, digna de mí. Vamos, Adell. Puedes entregarme tantos HL como desees.
 [Evento 2601011 | talk00.dat | registro 809 | 0x1239B | 1 ocurrencias]
 Interlocutor no identificado [Rozalin por contexto]: Bien, te agradezco el esfuerzo. En adelante, no tengas reparo alguno en seguir entregándome dinero.
 [Evento 2601021 | talk00.dat | registro 810 | 0x123F1 | 1 ocurrencias]
@@ -98,7 +98,7 @@ Interlocutor no identificado [Rozalin por contexto]: ¡¿Q-qué dices?! ¡¿Osas
 [Evento 2608001 | talk00.dat | registro 829 | 0x12C9D | 1 ocurrencias]
 Interlocutor no identificado [Etna por contexto]: La verdadera protagonista de Disgaea 2 no puede ser otra que yo, Etna, ¿verdad? Adell no tiene ninguna gracia. ¡Así que exijo un cambio de protagonista! ¡Vamos, apruébenlo de una vez! ¡O los liquido!
 [Evento 2608011 | talk00.dat | registro 830 | 0x12D84 | 1 ocurrencias]
-Interlocutor no identificado [Etna por contexto]: ¡Ya tengo el puesto de protagonista! ¡Comienza el nuevo programa «Etna, la bella chica mágica»! ¡No se lo pierdan la semana que viene! ¡Registro mágico en tu corazón! [￥]
+Interlocutor no identificado [Etna por contexto]: ¡Ya tengo el puesto de protagonista! ¡Comienza el nuevo programa «Etna, la bella chica mágica»! ¡No se lo pierdan la semana que viene! ¡Aterrizaje mágico en tu corazón! [￥]
 [Evento 2608021 | talk00.dat | registro 831 | 0x12E27 | 1 ocurrencias]
 Interlocutor no identificado [Etna por contexto]: Vaya valor que tienen ustedes. ¡¡LOS VOY A LIQUIDAR!!
 [CMFPA] Hacer protagonista a Flonne
