@@ -1,0 +1,181 @@
+recurso	registro	campo	offset	japones	espanol_editorial	estado
+base/InProgramTxtDB.dat	540	0	0x23E6	プリ男	Prio	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	541	0	0x23EE	議会書記官	Secretario de la Asamblea	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	542	0	0x23FA	時空の渡し人	Guía dimensional	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	543	0	0x2408	衛生兵	Sanitario	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	544	0	0x2410	決定	Confirmar	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	545	0	0x2416	△消去	△Borrar	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	546	0	0x241E	×中止	×Cancelar	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	547	0	0x2426	ランダム	Aleatorio	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	548	0	0x2430	名前を入力してください	Introduce un nombre	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	549	0	0x2448	誰が議会を召集しますか？	¿Quién convocará la Asamblea?	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	550	0	0x2462	いっぱい	Mucho	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	551	0	0x246C	□アイテム表示	□Mostrar objetos	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	552	0	0x247C	□召集者表示	□Mostrar convocante	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	553	0	0x248A	マナが足りません！	¡No tienes suficiente maná!	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	554	0	0x249E	これ以上は高くできません	No puedes aumentar más los precios	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	555	0	0x24B8	お得意様ランクが足りません	Tu rango de cliente es insuficiente	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	556	0	0x24D4	これ以上は下げられません	No puedes reducirlo más	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	557	0	0x24EE	これ以上強くできません	No puedes hacerlos más fuertes	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	558	0	0x2506	その議題は可決されました	La propuesta ya fue aprobada	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	559	0	0x2520	まだ１度も議会を開いていません	Aún no has convocado ninguna Asamblea	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	560	0	0x2540	このキャラの名前は変更できません	No puedes cambiar el nombre de este personaje	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	561	0	0x2562	このキャラはプリニー転生できません	Este personaje no puede reencarnar en Prinny	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	562	0	0x2586	これ以上、人数を増やせません	No puedes aumentar más el número de personajes	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	563	0	0x25A4	出撃可能なプリニーが１匹もいません	No hay ningún Prinny disponible para desplegar	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	564	0	0x25C8	これ以上は発言力を上げれません	No puedes aumentar más tu influencia	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	565	0	0x25E8	これ以上はＰＯＰは増やせません	No puedes aumentar más el POP	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	566	0	0x2608	その願いはもうかないました	Ese deseo ya se ha cumplido	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	567	0	0x2624	議題を決めてください	Elige una propuesta	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	568	0	0x263A	消費マナ	Coste de maná	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	569	0	0x2644	可決率	Probabilidad de aprobación	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	570	0	0x264C	装備適性	Aptitud de equipo	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	571	0	0x2656	基本能力	Atributos básicos	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	572	0	0x2660	所持マナ	Maná disponible	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	573	0	0x266A	所持マナ　　いっぱい	Maná disponible: mucho	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	574	0	0x2680	必要最低マナ	Maná mínimo necesario	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	575	0	0x268E	撃破数	Enemigos derrotados	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	576	0	0x2696	───────	───────	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	577	0	0x26A6	どうしようもないクズ	Desastre irremediable	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	578	0	0x26BC	おちこぼれ	Incompetente	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	579	0	0x26C8	平凡	Normal	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	580	0	0x26CE	優秀	Dotado	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	581	0	0x26D4	極めて優秀	Muy dotado	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	582	0	0x26E0	天才	Genio	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	583	0	0x26E6	―――――――――――	―――――――――――	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	584	0	0x26FE	必要マナ	Maná necesario	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	585	0	0x2708	%d	%d	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	586	0	0x270C	素質能力ボーナス	Bonificación de aptitud	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	587	0	0x271E	技能継承度	Grado de herencia de habilidades	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	588	0	0x272A	技能継承なし	Sin herencia de habilidades	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	589	0	0x2738	議会の承認は必要なし	No requiere aprobación de la Asamblea	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	590	0	0x274E	議会の承認が必要	Requiere aprobación de la Asamblea	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	591	0	0x2760	転生回数	Reencarnaciones	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	592	0	0x276A	総ＬＶ	LV total	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	593	0	0x2772	キャラクターの素質タイプを選択してください	Selecciona la aptitud del personaje	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	594	0	0x279E	ボーナス：%d	Bonificación: %d	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	595	0	0x27AC	○決定	○Confirmar	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	596	0	0x27B4	方向キーで、素質能力値にボーナスを振り分けてください	Distribuye los puntos de aptitud con la cruceta	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	597	0	0x27EA	装備品はＲＱ商会魔界支店が引き取ります	La sucursal demoníaca de RQ se queda con el equipo	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	598	0	0x2812	に転生しました！	¡ha reencarnado!	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	599	0	0x2824	を作成しました！	¡ha sido creado!	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	600	0	0x2836	○終了	○Terminar	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	601	0	0x283E	出席する議題を決めてください	Elige la propuesta a la que asistirás	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	602	0	0x285C	レベル順	Por nivel	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	603	0	0x2866	参加回数順	Por participaciones	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	604	0	0x2872	撃破数順	Por enemigos derrotados	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	605	0	0x287C	レベル	Nivel	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	606	0	0x2884	参加回数	Participaciones	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	607	0	0x288E	撃破数	Enemigos derrotados	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	608	0	0x2896	□ならびかえ	□Ordenar	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	609	0	0x28A4	どうしようもないクズの	De aptitud desastrosa	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	610	0	0x28BC	おちこぼれの	De aptitud incompetente	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	611	0	0x28CA	平凡な	De aptitud normal	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	612	0	0x28D2	優秀な	De aptitud dotada	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	613	0	0x28DA	極めて優秀な	De aptitud muy dotada	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	614	0	0x28E8	天才の	De aptitud genial	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	615	0	0x28F0	%sの名において	En nombre de %s	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	616	0	0x2900	を装備ごと削除します	 será eliminado junto con su equipo	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	617	0	0x2916	本当にいいですか？	¿Estás completamente seguro?	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	618	0	0x292A	殺意を感じる…	Se perciben intenciones asesinas…	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	619	0	0x293A	非常に否定的	Muy en contra	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	620	0	0x2948	かなり否定的	Bastante en contra	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	621	0	0x2956	否定的	En contra	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	622	0	0x295E	やや否定的	Algo en contra	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	623	0	0x296A	どちらでもいい	Indiferente	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	624	0	0x297A	やや好意的	Algo a favor	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	625	0	0x2986	好意的	A favor	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	626	0	0x298E	かなり好意的	Bastante a favor	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	627	0	0x299C	非常に好意的	Muy a favor	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	628	0	0x29AA	愛すら感じる￥	Hasta se siente amor￥	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	629	0	0x29BA	議員にカーソルを合わせて○でワイロ選択　　　△で評決	Sitúa el cursor sobre un senador: ○Sobornar    △Votar	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	630	0	0x29F0	発言力	Influencia	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	631	0	0x29F8	ポイント	Puntos	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	632	0	0x2A02	居眠りしています	Está durmiendo	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	633	0	0x2A14	酔っ払っています	Está borracho	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	634	0	0x2A26	評決開始	Iniciar votación	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	635	0	0x2A30	拠点マップへ戻る	Volver al mapa de la base	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	636	0	0x2A42	賛成して評決開始	Iniciar votación a favor	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	637	0	0x2A54	反対して評決開始	Iniciar votación en contra	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	638	0	0x2A66	このカメラ角度で評決開始できません（○角度変更）	No puedes iniciar la votación desde este ángulo (○Cambiar ángulo)	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	639	0	0x2A98	評決を開始します	Inicia la votación	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	640	0	0x2AAA	拠点マップに戻ります	Vuelve al mapa de la base	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	641	0	0x2AC0	絶対にいらない	No lo quiere para nada	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	642	0	0x2AD0	あまり欲しくなさそう	No parece quererlo mucho	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	643	0	0x2AE6	ちょっと欲しそう	Parece quererlo un poco	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	644	0	0x2AF8	わりと欲しそう	Parece quererlo bastante	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	645	0	0x2B08	すごく欲しそう	Parece quererlo muchísimo	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	646	0	0x2B18	居眠りしているため	Como está durmiendo,	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	647	0	0x2B2C	ワイロを贈れません！！	¡no puedes sobornarlo!	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	648	0	0x2B44	爆撃で議員を	¡Con la explosión	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	649	0	0x2B52	たたき起こしました！！	has despertado al senador!	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	650	0	0x2B6A	被爆した議員の	La simpatía del senador alcanzado	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	651	0	0x2B7A	好感度が下がった！！	¡ha disminuido!	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	652	0	0x2B90	酔っ払っているため	Como estaba borracho,	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	653	0	0x2BA4	贈られたものを勘違いした！！	¡confundió el regalo recibido!	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	654	0	0x2BC2	対立議員の	La simpatía del senador rival	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	655	0	0x2BCE	好感度が下がった！！	¡ha disminuido!	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	656	0	0x2BE4	好感度が上がった！！	¡La simpatía ha aumentado!	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	657	0	0x2BFA	ワイロを受け取ってくれません	No acepta el soborno	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	658	0	0x2C18	とても怒っているようです！！	¡Parece estar muy enfadado!	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	659	0	0x2C36	お酒を送り	Le has dado alcohol	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	660	0	0x2C42	議員を酔っ払わさせた！！	¡y has emborrachado al senador!	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	661	0	0x2C5C	クロロフォルムを匂わせ	Le has dado a oler cloroformo	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	662	0	0x2C74	議員を眠らせた！！	¡y has dormido al senador!	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	663	0	0x2C88	胃薬を飲まして	Le has dado medicina estomacal	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	664	0	0x2C98	議員を酔いを醒ました！！	¡y has despejado al senador!	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	665	0	0x2CB2	お目当てのアイテムがもらえて	Como recibió el objeto que quería,	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	666	0	0x2CD0	ご機嫌なようです！！	¡parece estar de buen humor!	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	667	0	0x2CE6	お目当てのアイテムでないため	Como no era el objeto que quería,	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	668	0	0x2D04	何の反応もないようです！！	¡parece no reaccionar!	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	669	0	0x2D20	本人と友好議員の	La simpatía del senador y sus aliados	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	670	0	0x2D32	好感度が上がった！！	¡ha aumentado!	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	671	0	0x2D48	好感度が下がった！！	¡La simpatía ha disminuido!	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	672	0	0x2D5E	ワイロを贈ります。アイテムを選んでください	Vas a sobornar. Selecciona un objeto	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	673	0	0x2D8A	提案者を騙りワイロを贈ります。アイテムを選んでください	Vas a sobornar en nombre del proponente. Selecciona un objeto	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	674	0	0x2DC2	爆弾を投げつけます	Lanza una bomba	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	675	0	0x2DD6	酔いを醒まします	Quita la borrachera	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	676	0	0x2DE8	酔っ払わせます	Emborracha al senador	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	677	0	0x2DF8	眠らせます	Duerme al senador	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	678	0	0x2E04	お目当てのアイテムです	Es el objeto que desea	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	679	0	0x2E1C	まったく興味なし	No le interesa en absoluto	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	680	0	0x2E2E	を貰い受けました！	¡has recibido!	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	681	0	0x2E42	そちもワルよのぉ～。	Je, je, tú tampoco eres ningún santo.	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	682	0	0x2E58	を貰い受けましたが	 has recibido, pero	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	683	0	0x2E6C	アイテムがいっぱいで持ちきれません	no tienes espacio para más objetos	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	684	0	0x2E90	ワイロの要求を拒否されました！	¡Han rechazado tu petición de soborno!	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	685	0	0x2EB0	ワイロの要求がばれちゃいました！	¡Han descubierto tu petición de soborno!	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	686	0	0x2ED2	みんな怒っています！	¡Todos están enfadados!	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	687	0	0x2EE8	ワイロを要求します。アイテムを選んでください	Vas a exigir un soborno. Selecciona un objeto	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	688	0	0x2F16	ワイロ袋	Bolsa de sobornos	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	689	0	0x2F20	（なし）	(Ninguno)	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	690	0	0x2F2A	残り発言力　%3dポイント	Influencia restante: %3d puntos	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	691	0	0x2F43	伝説の議員	Senador legendario	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	692	0	0x2F4F	が	 ha	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	693	0	0x2F53	となりの議員を攻撃した！！	¡atacado al senador de al lado!	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	694	0	0x2F6F	が	 ha	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	695	0	0x2F73	ピンク色のオーラを発した！！	¡emitido un aura rosa!	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	696	0	0x2F91	が	 ha	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	697	0	0x2F95	スリープの魔法を唱えた！！	¡lanzado el hechizo Sueño!	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	698	0	0x2FB1	は	 está	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	699	0	0x2FB5	お目当てのアイテムをもらえてご機嫌です	de buen humor porque recibió el objeto que quería	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	700	0	0x2FDD	お目当てのアイテムをもらえずご立腹です	enfadado porque no recibió el objeto que quería	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	701	0	0x3005	アーチャー親衛隊	Club de fans de las arqueras	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	702	0	0x3017	が出席しています！	¡ha asistido!	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	703	0	0x302B	下級議員	Senador de rango bajo	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	704	0	0x3035	中級議員	Senador de rango medio	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	705	0	0x303F	上級議員	Senador de rango alto	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	706	0	0x3049	%dヘル巻き上げました！	¡Has sacado %d HL!	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	707	0	0x3061	議員のみなさんから	 de todos los senadores	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	708	0	0x3075	「金の延べ棒」を	«Lingote de oro»	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	709	0	0x3087	渡しそびれました！	¡No has podido entregarlo!	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	710	0	0x309B	渡しました！	¡Lo has entregado!	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	711	0	0x30A9	「スライムの粘液」を	«Mucosidad de slime»	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	712	0	0x30BF	「グングニル」を	«Gungnir»	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	713	0	0x30D1	ＨＬを	 HL	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	714	0	0x30D9	軍資金として支払った！	¡pagados como fondos militares!	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	715	0	0x30F1	「%s」	«%s»	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	716	0	0x30F9	が否決されました！	¡ha sido rechazada!	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	717	0	0x310D	が可決されましたが	 ha sido aprobada, pero	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	718	0	0x3121	が可決されました！	¡ha sido aprobada!	PROVISIONAL_SISTEMA
+base/InProgramTxtDB.dat	719	0	0x3135	出撃可能なプリニーがいません！	¡No hay Prinnies disponibles para desplegar!	PROVISIONAL_SISTEMA
