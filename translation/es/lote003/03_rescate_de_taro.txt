@@ -1,0 +1,282 @@
+DISGAEA 2 PORTABLE — LOTE 003 — Parte 3
+Fuente: líneas 4524–5687 del guion japonés consolidado. Versión de lectura; revisión técnica pendiente.
+
+[CM423] La poza de la cascada carmesí
+[Evento 407 | talk04_jp.dat | registro 932 | 0x2C0F2 | 1 ocurrencias]
+Hanako: Oye, oye, señor con cara de tonto. ¿Todavía no llegan los dulces?
+Taro: Deberías estar agradecido. Hoy en día no es fácil encontrar niños que se dejen secuestrar solo por unos dulces.
+Axel: Grr... Qué mocosos tan poco simpáticos. ¿Les doy un pellizco hasta que lloren? ¡Voy a dejarles salir en un programa protagonizado por el gran Axel, el héroe oscuro! ¡Podrían mostrar un poco más de entusiasmo!
+Hanako: ¡Pues no me hace ninguna ilusión! ¡Nos has secuestrado para hacer venir a Adell!
+Taro: A mí me parece que con esto solo vas a conseguir enfadar a mi hermano.
+Axel: Je, je, je. Aunque pierda, tengo guardado un «plan secreto» infalible.
+Hanako: Seguro que es una trampa de lo más tonta. Los planes secretos que se te ocurren tienen pinta de ser de idiotas.
+Axel: ¡De verdad que eres una mocosa insoportable! ¡Te voy a dar un buen escarmiento! ¡Es peligroso hacer enfadar a un héroe oscuro! ¡Te quitaré el sueño con una tormenta de timbrazos con fuga y llamadas de broma!
+Hanako: ¡Bah! ¡No me das miedo! Tengo un hermano muy fuerte. Él es nuestro héroe, el que va a derrotar al rey demonio Zenon.
+Axel: ¿Eh? ¿Ese tipo piensa derrotar al rey demonio Zenon? Vaya temerario.
+Taro: Oye, yo también soy importante. La princesa, la hija única del rey demonio Zenon, me va a aceptar como vasallo.
+Hanako: Taro, ¿de verdad quieres ser vasallo de Rozalín? ¡Qué tonto!
+Taro: ¿Por qué soy tonto? ¡La princesa es increíble! ¡Es importantísima!
+Axel: Ya, ya. Si van a pelearse entre hermanos, yo seré el árbitro. ¡Venga, despáchense a gusto!
+Directora: Axel, perdona la espera. Ya he comprado los dulces.
+Hanako: ¡Aaah! ¡Taro, esa barrita de chocolate con carne cruda es mi favorita! ¡Dámela!
+Taro: ¡No, no! ¡A mí también me encanta!
+Axel: ¡Eh, eh! ¡Si quieren algo, quítenselo por la fuerza! Y si la fuerza no es su fuerte, usen la cabeza. ¡Eso es ser un demonio!
+Hanako: Ya lo has oído. ¿Qué hacemos, Taro? ¿Nos peleamos?
+Taro: N-no quiero... Si peleo contigo, no voy a ganar.
+Interlocutor no identificado [probablemente Taro]: Toma, te doy la barrita. Qué dura es la vida en el mundo demoníaco...
+Hanako: Je, je. Gracias, Taro. [￥]
+Axel: Sí, sí, así se hace. Un ejemplo de amor fraternal digno de un drama televisivo de antaño. Je, je, je...
+Rozalin: ...Mmm. Parece que tampoco están aquí. Ese bufón llamado Axel... Cuando lo encuentre, no saldrá indemne. Secuestrar a niños pequeños es una ignominia. Es un acto imperdonable.
+Adell: Eres un demonio bastante raro. A un demonio no debería importarle demasiado algo como secuestrar niños, ¿no?
+Tink: La princesa ha vivido más que sobreprotegida. Su manera de pensar es un tanto diferente de la de esos demonios vulgares que abundan por ahí.
+Rozalin: ¿Qué dices? Taro y Hanako son mis vasallos. No necesito motivo alguno para socorrer a mis vasallos.
+Adell: No conviertas a mis hermanos en tus vasallos por tu cuenta... ...Bueno, es verdad que parece un poco diferente de los demás demonios. Creía que todos eran iguales, pero resulta que los hay de todas clases.
+[Evento 408 | talk04_jp.dat | registro 934 | 0x2CF23 | 1 ocurrencias]
+Axel: ...¿Ah, hola? Soy yo. ¿Cómo están todos? Me apetecía oír sus voces. ¡No es que me sienta solo, eh! Ah, y respecto al dinero que les mando... Por ciertas circunstancias, parece que no voy a poder enviarlo. Lo siento de veras... ...¿Eh? ¿Quién soy? ¡Soy yo! ¡Axel! ¿No me reconoces por la voz? ...¡¿Qué?! ¿Que Axel ha muerto? ¡No! ¡Todo es una conspiración de la cadena de televisión! ¡De verdad, mamá! ¿No me crees? ...Está bien. Dentro de poco saldré en televisión y verás que sigo vivo, ¿de acuerdo? ¡Ten fe en mí y espérame, mamá! ¡Volveré convertido en una estrella todavía más grande!
+[CM424] Las fauces del dragón demoníaco
+[Evento 409 | talk04_jp.dat | registro 936 | 0x2D1FE | 1 ocurrencias]
+Adell: ¡Taro! ¡Hanako!
+Hanako: ¡Ah! ¡Es mi hermano! ¡Holaaa!
+Taro: ¡Ah, alteza! ¡Ha venido a rescatarme!
+Axel: ¡Ja, ja, ja! ¡Bienvenidos a mi programa! ¡Al menos te felicito por el valor de aparecer con esa cara de idiota aun sabiendo que es una trampa! ¡Si quieres que te devuelva a los mocosos sanos y salvos, entrégame dócilmente a la princesa! ¡Y déjame darte una buena paliza!
+Adell: ¿Qué estás tramando...?
+Axel: ¡El que trama algo eres tú! He descubierto tu siniestra conspiración: ¡tomar a la princesa como rehén y derrotar al rey demonio Zenon! ¡Yo haré añicos tus ambiciones! ¡Si rescato a la princesa del rey demonio Zenon, atraeré una atención inmensa! ¡Mi figura heroica se emitirá por todo el mundo demoníaco y se alzará el telón de mi regreso triunfal! ¡Vamos, luchemos en buena lid! Eso sí: ¡si no me dejas golpearte sin responder, no respondo de lo que les ocurra a los mocosos!
+Adell: ...¿Y qué tiene eso de buena lid?
+Tink: ¿Y si no obedecemos? Si acaba hecho polvo y se pone en ridículo ante todo el mundo demoníaco, adiós a su glorioso regreso, ¿no?
+Axel: ¡No hay de qué preocuparse! ¡Tengo un «plan secreto»! Aunque me den una paliza de muerte, puedo editar las imágenes cuanto quiera con las técnicas de efectos especiales más modernas. ¡Por humillante que sea mi derrota, por patéticas que sean mis súplicas de clemencia, las imágenes se transformarán en una gran victoria del magnífico Axel! ¡Je, je, je! ¿Qué les parece? ¡Una astuta trampa doble! ¡Están tan aterrados que se han quedado sin palabras!
+Adell: ...No. Solo estamos pasmados.
+Rozalin: ¡No te lo perdonaré! ¡Secuestrar a criaturas inocentes por el mero deseo de llamar la atención es una infamia intolerable! ¡Prepárate! ¡Yo misma te castigaré!
+Axel: ¿Eh? ¿Por qué estás enfadada? ¡En teoría, estoy intentando rescatarte!
+Rozalin: ¡Necio! ¡No necesito que me rescates! ¡Actúo por voluntad propia! ¡No soy rehén de nadie!
+Axel: ¡E-eso es imposible! ¡Las princesas siempre están cautivas de un malvado, esperando al príncipe de su caballo blanco!
+Rozalin: ¡Idiota! ¡Eso no es más que una fantasía tuya!
+Axel: E-entonces, ¿qué va a ser de este programa?
+Tink: Habrá que cambiar el contenido. ¿Qué le parece «¡Último episodio! ¡Axel muere entre atroces convulsiones!»? ¡Ja, ja, ja!
+Axel: ¡¡No quiero un episodio final con semejante título!! ¡¡Al menos denme un final feliz!!
+Adell: ¡Eso no va a poder ser! ¡Un final malo te viene como anillo al dedo! ¡Voy a agradecerte como es debido todo lo que has hecho por Taro y Hanako!
+[Evento 410 | talk04_jp.dat | registro 938 | 0x2DB95 | 1 ocurrencias]
+Axel: Y-ya veo, ¡lo he comprendido...! ¡La princesa ha sido modificada por una misteriosa organización secreta! ¿Podré rescatar a una princesa a la que han robado la memoria y convertido en una feroz guerrera...?
+Adell: ¿Todavía sigues con esas cosas? Ya va siendo hora de que madures y abras los ojos.
+Axel: ¡Je, je, je! ¡No puedes engañarme...! ¡Has usado misteriosas tecnologías del futuro, modificaciones corporales, mutilación de ganado y cosas por el estilo...!
+Hanako: ¡Ya está bien, idiota! ¡Adell no ha hecho nada de eso! ¡Mi hermano, a diferencia de ti, jamás recurriría a algo tan rastrero! ¡Toma, feo!
+Taro: Ten cuidado, Hanako. Sería terrible que resbalaras y cayeras al río. ¡¿Ah?! ¡¡Aaaaah...!!
+Adell: ¡Esto es grave!
+Axel: ¡N-no puede ser...!
+[CM430] Epílogo del episodio 4
+[Evento 411 | talk04_jp.dat | registro 940 | 0x2DEE6 | 1 ocurrencias]
+Señor Conejo: Es la hora de las noticias. Hoy volvemos al lugar más candente del momento: Veldime, ese mundo remoto. Una tierra que conserva en gran medida la belleza de su naturaleza. Hoy les ofrecemos imágenes del majestuoso río que la atraviesa, el «Gran río Daros». Tenemos conexión en directo. ¡Señor Tiburón, desde Veldime!
+Interlocutor no identificado (nombre 22) [probablemente Señor Tiburón]: Sí, les habla Tiburón desde Veldime. A primera vista parece un río apacible, pero su corriente es rápida y arrastra fácilmente a los niños. Y, como atractivo exclusivo, río abajo se encuentra una temible caverna conocida como la «Gran caverna demoníaca», de la que se dice que nadie que sea engullido por ella regresa con vida. En fin, nos da igual que se ahoguen los demás, pero, si vienen de visita, quizá también resulte entretenido tomar ciertas precauciones.
+Taro: ¡¡Aaaaah...!!
+Interlocutor no identificado (nombre 22) [probablemente Señor Tiburón]: Esto ha sido todo. Les ha informado Tiburón desde Veldime.
+Señor Conejo: Muchas gracias, señor Tiburón. Me ha parecido ver al fondo a alguien que se parecía al señor Axel, quien supuestamente murió asesinado por un atacante desconocido... En fin, deben de haber sido imaginaciones mías. Ja, ja, ja.
+Interlocutor no identificado (rostro 6330): ...
+Señor Conejo: Después de la publicidad, nuestra popular sección: «Adivinación con cabezas cortadas», con la profetisa Pram. Les recordamos que, debido a la prolongación de la retransmisión del partido de béisbol, emitimos el programa con cuarenta minutos de retraso. Una verdadera molestia.
+Hermano de Axel: ¿No era mi hermano el que acaba de salir? ¡Está vivo!
+Madre de Axel: No digas tonterías... En las noticias dijeron bien claro que Axel había muerto... Primero esa llamada de broma y ahora esto... ¡No le causen más sufrimiento a una madre que acaba de perder a su hijo...!
+Hermano de Axel: Pero... Yo diría que era mi hermano.
+[CM500] Episodio 5
+[Evento 501 | talk05_jp.dat | registro 920 | 0x2992B | 1 ocurrencias]
+Taro: ¡¡Aaaaah...!!
+Adell: ¡E-esto es grave!
+Axel: ¡N-no puede ser...!
+Hanako: Vaya, qué problema. Más adelante está la «Gran caverna demoníaca». Si lo engulle, Taro habrá llegado al último capítulo de su historia. Tenemos que hacer algo.
+Tink: Ahora que lo recuerdo, era una buena persona, incapaz de hacer daño a nadie. Que Buda lo acoja, que Buda lo acoja...
+Rozalin: ¡Necio! ¡Taro es mi vasallo! ¡No permitiré que muera de esta manera!
+Adell: Sea o no tu vasallo, ¡ahora es el momento de actuar! ¡Vamos!
+Hanako: ¡Espera, hermano! ¡Hanako también va!
+Adell: ¡No! ¡Quédate aquí! ¡Puede que tengamos que entrar en la gran caverna!
+Hanako: ¡Pues con más razón voy! ¡Te voy a demostrar lo útil que puede ser Hanako!
+Rozalin: ¡Adell! ¡No es momento de discutir! ¡Acabas de decir que debemos actuar!
+Adell: ...¡E-está bien! Pero vas a obedecer lo que te diga, ¿entendido, Hanako?
+Hanako: ¡Siiií! [￥]
+Interlocutor no identificado [texto de sistema inferido]: ¡«Hanako» se ha unido al grupo por la fuerza!
+Hanako: (Ji, ji, ji. Gracias a que Taro se ha caído al agua, he podido unirme al grupo de mi hermano.) (Ahora estaremos siempre juntos. [￥] ¡Tengo que darle las gracias a Taro!)
+Adell: ¡¿Qué haces, Hanako?!
+Axel: E-esto no era lo que pretendía... Yo solo...
+Papá: Dios... Te ruego que protejas a Taro y Hanako.
+Mamá: ¿Qué haces, rezándole a Dios siendo un demonio? Tranquilo, Adell los protegerá.
+Papá: Sí, tienes razón. Adell seguro que los protegerá.
+Mamá: Por cierto, ¿has recordado algo de los padres de Adell?
+Papá: Mmm. No consigo recordar absolutamente nada.
+Mamá: A mí me pasa lo mismo. Recuerdo vagamente sus rostros, pero...
+[CM510] Conversaciones en la base y preparativos
+[Evento 2002105 | talk01_jp.dat | registro 306 | 0x13FE8 | 13 ocurrencias]
+Papá: ¡Ah, Hanako! Qué alegría que estés a salvo.
+Hanako: ¡Sí!
+Papá: ...¿Eh? ¿Y Taro? ¿Dónde está?
+Hanako: Se lo llevó la corriente y se ahogó.
+Papá: ¡¿C-c-cómo?!
+[Evento 2002125 | talk01_jp.dat | registro 346 | 0x1513B | 13 ocurrencias]
+Mamá: ¿Que Taro se ha ahogado en el río? Mira que es torpe ese niño. ¿A quién habrá salido?
+Hanako: Seguro que a papá.
+Adell: Oigan, ¡un miembro de la familia está ahogándose y corre peligro! ¿No podrían preocuparse un poco más?
+Hanako: ¡Eso dices, pero tú también te has desviado del camino, hermano!
+[Evento 2002125 | talk01_jp.dat | registro 347 | 0x15254 | 13 ocurrencias]
+Mamá: ¿Que Taro se ha ahogado en el río? Mira que es torpe ese niño. ¿A quién habrá salido?
+[Evento 2002325 | talk01_jp.dat | registro 704 | 0x1E299 | 13 ocurrencias]
+Interlocutor no identificado (rostro 2921): Los antecedentes penales son como una condecoración para un demonio. Solo cuando te conviertes en un delincuente con antecedentes eres un demonio hecho y derecho.
+Hanako: ¡Ya veo! ¡Muy bien! ¡Hanako se esforzará!
+Adell: No hace falta que te esfuerces. ¡No voy a permitir que mi hermana se convierta en una delincuente!
+Hanako: Ay, hermano, ¡qué serio eres!
+[Evento 2002325 | talk01_jp.dat | registro 705 | 0x1E3A7 | 13 ocurrencias]
+Interlocutor no identificado (rostro 2921): Los antecedentes penales son como una condecoración para un demonio. Solo cuando te conviertes en un delincuente con antecedentes eres un demonio hecho y derecho.
+[Evento 2002245 | talk01_jp.dat | registro 559 | 0x1AC2C | 13 ocurrencias]
+Interlocutor no identificado (rostro 2900): He visto las noticias. Qué suerte... Yo también quisiera salir en televisión.
+[Evento 2002225 | talk01_jp.dat | registro 520 | 0x19C5A | 13 ocurrencias]
+Interlocutor no identificado (rostro 2903): Vaya, Hana. ¿Cómo estás?
+Hanako: ¡Muy bien, muy bien! Pero resulta que Taro está a punto de morir y hay un problema enorme. Ji, ji.
+[Evento 2002225 | talk01_jp.dat | registro 521 | 0x19CEE | 13 ocurrencias]
+Interlocutor no identificado (rostro 2903): Vaya, Hana. ¿Cómo estás?
+[Evento 2002205 | talk01_jp.dat | registro 483 | 0x18B3A | 13 ocurrencias]
+Interlocutor no identificado (rostro 2902): Oye, oye, escucha. Dicen que dentro de poco se celebrará un gran torneo de combate por esta zona. ¡Voy a reunir compañeros y participar! ¡Mi objetivo es quedar campeón!
+Rozalin: Vaya. Un torneo de combate...
+[Evento 2002205 | talk01_jp.dat | registro 484 | 0x18C0B | 13 ocurrencias]
+Interlocutor no identificado (rostro 2902): Oye, oye, escucha. Dicen que dentro de poco se celebrará un gran torneo de combate por esta zona. ¡Voy a reunir compañeros y participar! ¡Mi objetivo es quedar campeón!
+[Evento 2002265 | talk01_jp.dat | registro 593 | 0x1B7C4 | 13 ocurrencias]
+Interlocutor no identificado (rostro 2904): Si acumulas pecados (antecedentes penales), te convertirás en alguien importante... En muchos sentidos.
+Rozalin: ¿Q-qué insinúas con semejantes palabras? ¿Se activa algún mecanismo cuando uno adquiere antecedentes?
+[Evento 2002265 | talk01_jp.dat | registro 594 | 0x1B886 | 13 ocurrencias]
+Interlocutor no identificado (rostro 2904): Si acumulas pecados (antecedentes penales), te convertirás en alguien importante... En muchos sentidos.
+[Evento 2002305 | talk01_jp.dat | registro 666 | 0x1D329 | 13 ocurrencias]
+Interlocutor no identificado (rostro 2920): No hay flores de un tamaño adecuado para mi cuerpo, así que tengo problemas para encontrar suficiente alimento.
+Hanako: ¿No te sirve el néctar de una Alraune?
+Interlocutor no identificado (rostro 2920): Mmm, eso es un poco...
+[Evento 2002305 | talk01_jp.dat | registro 667 | 0x1D3DA | 13 ocurrencias]
+Interlocutor no identificado (rostro 2920): No hay flores de un tamaño adecuado para mi cuerpo, así que tengo problemas para encontrar suficiente alimento.
+[Evento 2002185 | talk01_jp.dat | registro 443 | 0x17992 | 13 ocurrencias]
+Interlocutor no identificado (rostro 2901): Juzgar las cosas solo por su apariencia o por la especie a la que pertenecen es propio de necios. Me gustaría que dejaran de mirarnos con prejuicios por el mero hecho de ser demonios.
+Adell: ...
+[Evento 2002185 | talk01_jp.dat | registro 444 | 0x17A41 | 13 ocurrencias]
+Interlocutor no identificado (rostro 2901): Juzgar las cosas solo por su apariencia o por la especie a la que pertenecen es propio de necios. Me gustaría que dejaran de mirarnos con prejuicios por el mero hecho de ser demonios.
+[Evento 2002285 | talk01_jp.dat | registro 629 | 0x1C376 | 13 ocurrencias]
+Interlocutor no identificado (rostro 2905): ¿Te cepillas los dientes? Yo me los cepillo cada día, por la mañana, al mediodía y por la noche. ¡Estoy sanísimo y no tengo ni una caries!
+Adell: ...¿De verdad estás sano?
+[Evento 2002285 | talk01_jp.dat | registro 630 | 0x1C412 | 13 ocurrencias]
+Interlocutor no identificado (rostro 2905): ¿Te cepillas los dientes? Yo me los cepillo cada día, por la mañana, al mediodía y por la noche. ¡Estoy sanísimo y no tengo ni una caries!
+[Evento 2002165 | talk01_jp.dat | registro 410 | 0x16BEC | 13 ocurrencias]
+Interlocutor no identificado (rostro 2906): Si sigues usando un objeto determinado durante mucho tiempo, en su interior nace un Inocente llamado «Aficionado a [personaje]», colega. Su principal efecto consiste en potenciar las capacidades especiales de ese personaje y aumentar sus atributos en general, colega.
+Adell: Ya veo... Así que tiene sus ventajas seguir usando un mismo objeto.
+[Evento 2002165 | talk01_jp.dat | registro 411 | 0x16D19 | 13 ocurrencias]
+Interlocutor no identificado (rostro 2906): Si sigues usando un objeto determinado durante mucho tiempo, en su interior nace un Inocente llamado «Aficionado a [personaje]», colega. Su principal efecto consiste en potenciar las capacidades especiales de ese personaje y aumentar sus atributos en general, colega.
+[CM520] Mapas de combate y conversaciones durante el viaje
+[Evento 502 | talk05_jp.dat | registro 922 | 0x2A126 | 1 ocurrencias]
+Hombre enmascarado: ...Señor Zenon. Los preparativos para hacer frente a esa deidad demoníaca avanzan sin contratiempos...
+Rey demonio Zenon: Bien... Dejaré ese asunto en tus manos... Mas ¿aún no habéis hallado a la princesa...?
+Hombre enmascarado: ...Sí, majestad. Nos encontramos buscándola mediante el ritual de visión a distancia... Sin embargo, al tratarse de una operación secreta, no podemos recurrir a nuestros subordinados...
+Rey demonio Zenon: No quiero excusas. Encontrad a la princesa cuanto antes... Las flores muestran su belleza y esplendor precisamente en el invernadero. No deben quedar expuestas a la intemperie...
+Hombre enmascarado: ...Como ordenéis, majestad...
+Rozalin: Así que esta es la «Gran caverna demoníaca»... Había oído rumores acerca de ella, pero en verdad ofrece una vista magnífica.
+Adell: Taro está ahí dentro...
+Tink: Me duele la barriga. ¿Puedo volver a casa? Creo que hasta me he hecho un poquito encima. ¡La rana se larga!
+Hanako: Oye, oye, entremos de una vez. Aunque Taro haya tenido la suerte de no morir ahogado, no nos servirá de nada si se lo comen los monstruos de aquí.
+Adell: ¡S-sí, tienes razón! ¡Entremos!
+[CM521] Las fauces del glotón
+[Evento 503 | talk05_jp.dat | registro 924 | 0x2A696 | 1 ocurrencias]
+Adell: No me extraña que este sitio sea temido como la Gran caverna demoníaca. La fuerza de sus monstruos es de otro nivel.
+Rozalin: Pareces bastante contento, ¿no? En verdad eres un hombre belicoso. ¡Fanático de los combates...!
+Adell: ¡¿Q-quién?! ¡Solo lucho por mi familia!
+Tink: Entonces es usted un fanático de su familia. Siempre que habla de algo, es la familia por aquí y la familia por allá.
+Hanako: ¡Pues claro! Mi hermano lucha contra el rey demonio para devolvernos nuestra condición humana. Un hermano cualquiera jamás podría hacer eso.
+Rozalin: Je, je, je. Para Hanako, eres un hermano del que se siente orgullosa.
+(La familia... ¿Considerará también mi padre que soy parte de su verdadera familia?)
+(¡Qué pensamientos tan impíos! ¿No ha sido mi padre, y nadie más, quien me ha criado con tanto esmero hasta ahora?)
+(¡Y yo me atrevo a dudar de ello...! Padre... Os ruego que me perdonéis...)
+[CM522] Tinieblas eternas
+[Evento 504 | talk05_jp.dat | registro 926 | 0x2AA0A | 1 ocurrencias]
+Directora: Vámonos ya, Axel. Este rodaje ha sido un fracaso. Empecemos de nuevo. Seguro que hay otras formas de comunicar a todo el mundo demoníaco que seguimos vivos. No te rindas. Sigamos intentándolo.
+Axel: ...¿Qué debo hacer? ¿Qué debo hacer como héroe oscuro?
+Directora: Axel...
+Axel: Los golpes bajos y los montajes televisivos forman parte de mi repertorio. Haría cualquier cosa para demostrar a los espectadores que sigo vivo. ¡Pero no tenía intención de hacer daño a unos mocosos tan pequeños...!
+Directora: Eso dices, pero los tomaste como rehenes.
+Axel: ¡Eso es otra cosa! ¡De todos modos, me voy!
+Directora: ¿Q-que te vas? ¿Adónde? ¿A hacer qué?
+Axel: ¡Para seguir siendo quien soy! ¡Tengo el deber de ir! ¡¡Eh, taxi!!
+Adell: ¡¿Hm?!
+Hanako: ¿Qué pasa, hermano?
+Adell: Acabo de sentir un escalofrío extraño. Tengo un mal presentimiento...
+[Evento 505 | talk05_jp.dat | registro 928 | 0x2AE05 | 1 ocurrencias]
+Mujer enmascarada: ...
+Adell: ¡¿Q-quién eres...?! ¿Otro enemigo?
+Mujer enmascarada: ...No tienen por qué temerme...
+Adell: ¡¿Qué dices...?!
+Mujer enmascarada: ...Alteza. Cuánto os hemos buscado...
+Rozalin: ¿Hm? ¿Estás al servicio de mi padre?
+Mujer enmascarada: ...Por orden del señor Zenon, debéis regresar a vuestra mansión...
+Rozalin: Si conociera su ubicación, habría regresado hace mucho. Además, ya no tengo intención de volver a la mansión. Puestos a guiarme, condúceme hasta mi padre.
+Mujer enmascarada: ...Eso no es posible. El señor Zenon me ordenó que llevara a vuestra alteza de vuelta a la mansión...
+Rozalin: ¿Q-qué...? ¡¿Qué has dicho?! ¡¿Mi padre no quiere recibirme?! ¡No puede ser semejante absurdo! ¡Mi padre me ama! ¡Estás mintiendo...!
+Mujer enmascarada: ...
+Rozalin: ¿Mi padre... se niega a verme?
+Mujer enmascarada: ...Si hubiese tenido intención de veros, entiendo que lo habría hecho mucho antes...
+Rozalin: ¿Por qué...? ¿Por qué no quiere verme mi padre...?
+Adell: Hum... No hace falta que dependas de alguien como ella. Si él no quiere venir a verte, habrá que ir a verlo.
+Rozalin: Adell...
+Adell: Te prometí que te llevaría de vuelta con tu padre, ¿no?
+Rozalin: ¡N-no te hagas el interesante, necio! ¡La culpa es tuya por no haberme llevado antes de vuelta!
+Adell: ¿P-por qué me regañas a mí?
+Mujer enmascarada: ...¿Es usted el humano que invocó a la princesa? Si se interpone, podría resultar herido...
+Adell: Je... Hay que ver quién lo dice. Mejor no se interponga usted en nuestro camino. La vida de mi hermano está en juego. Digan lo que digan, no daré marcha atrás hasta encontrarlo.
+Mujer enmascarada: ...¿Aunque le cueste la vida...?
+Adell: ¡Aunque me cueste la vida!
+Mujer enmascarada: ...Es usted un joven temerario... Pero me parece que hacía mucho que no encontraba sentimientos tan humanos... Está bien. En atención a vuestra alteza y a la determinación de este joven, los dejaré pasar en esta ocasión...
+Rozalin: ¿D-de verdad? ¿No he de regresar a la mansión?
+Mujer enmascarada: ...No me he encontrado con nadie. Eso es todo...
+Rozalin: Te pido disculpas. Está en juego la vida de alguien importante también para mí. Perdóname.
+Mujer enmascarada: ...Alteza. En este lugar habitan monstruos feroces... Si os encontráis con alguno, quizá os convenga emplear esto...
+Adell: ¿Una flauta...?
+Mujer enmascarada: ...Es una flauta mágica utilizada por los invocadores. Permite incluso controlar a los monstruos de escasa inteligencia...
+Adell: Usted es una subordinada de Zenon, ¿no? ¿Por qué hace algo que nos beneficia...?
+Mujer enmascarada: ...Ni yo misma lo sé. Simplemente he querido hacerlo...
+Rozalin: Mi padre me está buscando... Mas ¿no quiere verme? ¿Por qué motivo...?
+Adell: Tú... En el fondo querías ir a ver a tu padre, aunque tuvieras que suplicárselo a esa mujer, ¿verdad? Y has renunciado a ello por Taro...
+Rozalin: ¡Q-qué disparates dices! ¡Ahora es Taro quien corre un grave peligro! ¡Es evidente que debemos darle prioridad! ¡Espérame, Taro! ¡Te rescataré sin falta!
+Tink: Ay, ay. Se está haciendo la fuerte. En realidad, tiene que haber sido un golpe terrible para ella.
+Hanako: ¡Qué obstinada eres, Rozalín! ¡Qué mona! [￥]
+Adell: Ella...
+[CM523] La agonía de los difuntos
+[Evento 506 | talk05_jp.dat | registro 930 | 0x2BB31 | 1 ocurrencias]
+Axel: Uf... Por poco no lo cuentas, mocoso. Si no hubiera llegado en taxi a toda prisa, ya serías un cadáver flotando en el agua.
+Taro: U-ugh...
+Axel: Oye, despierta. Si te quedas durmiendo aquí, te comerán los monstruos.
+Taro: A-ayuda...
+Axel: ...Lo siento, mocoso. Te he hecho pasar un susto terrible. Toma. Aquí tienes la factura del taxi. Cuando regreses, encárgate de dársela a tus padres.
+Interlocutor no identificado: Grrrr...
+Axel: ¿Q-qué ha sido ese ruido...? No será el típico ruido de un estómago hambriento, ¿verdad? ¿Me toca a mí pasar miedo ahora? Ja, ja... No puede ser...
+¡¿AAAAARGH?! ¡¡ESTOY EN UN TREMENDO APURO!!
+Tink (rojo): ¡¡¡Aaaaah!!! ¡¡Está lleno de monstruos!!
+Adell: ¿Axel? ¿Qué demonios estás haciendo aquí?
+Axel: ¡S-solo estoy de paso! Pasaba por aquí por pura casualidad y estos monstruos me han tomado cariño. ¡Al parecer son admiradores míos! ¡Me están suplicando autógrafos con un entusiasmo feroz!
+Rozalin: Qué admiradores tan fervorosos. Parece que están a punto de hincarte el diente.
+Hanako: Oye, oye. ¿No has visto a Taro?
+Axel: ¡Ese mocoso ha huido hacia el interior! ¡Por lo menos, aún no ha muerto!
+Adell: Axel... ¿No me digas que tú...?
+Tink (rojo): ¡¡Oye, Adell!! ¡¿No serán estos los monstruos de los que hablaba la enmascarada de antes?! ¡Toca la flauta de una vez, la flauta!
+Adell: ¡D-de acuerdo! ...¿Cómo se toca esto? Nunca he tocado una flauta.
+Tink (rojo): ¡¡OIIINC!! ¡¡Pues no la sostengas como si supieras lo que haces!! ¡Ya está bien, dámela! ¡Tome, alteza!
+Rozalin: B-bien. Tampoco he tocado nunca una flauta, mas, como dama, poseo conocimientos de música. Algo podré hacer. Déjamelo a mí.
+Hanako: ¿Q-qué pasa, Rozalín?
+Rozalin: S-si lo pienso bien, ¿no ha puesto Adell los labios en esta flauta...?
+Hanako: Ah, es verdad. ¡Es un beso indirecto!
+Rozalin: ¡¡¡N-no puedo tocar una cosa tan asquerosa!!!
+[Evento 507 | talk05_jp.dat | registro 932 | 0x2C336 | 1 ocurrencias]
+Axel: ¡Je, je, je! ¡¿Han visto mi espléndida manera de combatir?! ¡Qué pena que no haya cámaras...!
+Adell: ...Parece que los monstruos de los que hablaba la enmascarada no eran estos. No podían ser unos adversarios tan fáciles.
+Rozalin: Entonces no podemos bajar aún la guardia. No debemos perder tiempo. Hemos de salvar a Taro.
+Adell: Estás bastante empeñada en ello.
+Rozalin: Naturalmente. No soy una soberana tan necia como para hacer caso omiso del peligro que corre un vasallo.
+Axel: E-esto, princesa... ¿No estarás actuando por voluntad propia?
+Rozalin: ¿Hm? ¿No te lo dije antes? Ni soy rehén de nadie ni he sido sometida a modificación alguna.
+Axel: ¡Pero los mocosos me dijeron que ese tipo pretende derrotar al rey demonio Zenon! ¡¿Por qué estás con alguien así?!
+Rozalin: E-eso...
+Axel: ¡¿No estarás tramando una rebelión?! ¡La hija única del rey demonio Zenon se rebela contra su padre! ¡Una lucha despiadada entre padre e hija, en la que la sangre se lava con sangre! ¡Si los espectadores se enteran de esto, se armará un escándalo gigantesco! ¡Con esta exclusiva tengo asegurada la emisión por todo el mundo demoníaco! ¡Qué suerte! ♪
+Rozalin: ¿R-rebelarme? ¿Yo contra mi padre...? ¡No! ¡N-no es eso!
+Tink: Bueno, alteza... Desde fuera parece exactamente eso. Al fin y al cabo, se ha unido al grupo de alguien que pretende derrotar al señor Zenon.
+Rozalin: ¿Tink...? ¿Lo sabías desde el principio?
+Tink: ¿Eh? ¿Acaso no se había dado cuenta, alteza? Qué despistada es usted.
+Rozalin: ¡Necio! ¡Es deber de un vasallo advertir de semejantes cosas a su soberana!
+Hanako: Oye, oye. ¿No se están olvidando de Taro? A lo mejor ya se lo han comido los monstruos.
+Rozalin: ¡E-es verdad! ¡Ahora hemos de concentrarnos en salvar a Taro!
+Adell: Nunca imaginé que las cosas acabarían así... Todo es porque yo te invoqué.
+Rozalin: ¡Silencio! ¡No me obligues a pensar en asuntos innecesarios! ¡Concéntrate también tú en salvar a tu hermano!
+Adell: ¡D-de acuerdo!
+Axel: ¡U-ugh...! ¡El gran Axel se encuentra ante un dilema! ¡El Axel que desea destacar como héroe oscuro lucha ferozmente contra el Axel que tiene prisa por comunicar esta exclusiva a los espectadores! ¡¡¡Aaaaaah...!!! ¡Dime, sol oscuro que me iluminas! ¡¡¡¿Qué debo hacer?!!!
