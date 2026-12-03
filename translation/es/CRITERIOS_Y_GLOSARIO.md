@@ -115,3 +115,23 @@ Lote 001 DLC: eventos 1450 y 1451 completos en los registros indicados.
 - 爪: «garra» en los nombres de materiales, «uña» cuando se refiere al cuerpo o las uñas postizas. 魔神の爪 = Garra de deidad demoníaca; 小悪魔の付け爪 = Uñas postizas de diablilla.
 - Alche City, Yukishirabe, Nijiranger, Fubuki, Shura, Serion y nombres de habilidades/mapas: grafías provisionales sujetas a cotejo con las tablas de nombres japonesas e internacionales.
 - Las atribuciones de hablantes inferidas, signos de control y secciones sin bloque identificado siguen pendientes de reconciliación. Sin validación en PPSSPP.
+
+## Lote 005 — Desenlace, extras y campaña de Axel (PSP)
+- Fuente: líneas 12689–17705 inclusive (5 017 líneas originales, incluidas etiquetas, nombres de hablantes y espacios). Se cerró el evento 2006 antes de comenzar el 2007.
+- 96 registros nuevos (20 + 19 + 24 + 19 + 14). Se cotejaron en orden los identificadores, archivos, números de registro, desplazamientos y cantidades de ocurrencias de los cinco TXT publicados con la fuente japonesa, sin discrepancias de metadatos. No constituye una certificación semántica independiente ni una validación binaria.
+- [Parte 1: desenlace y finales alternativos](lote005/01_final_y_variantes.txt)
+- [Parte 2: eventos extra y Kurtis](lote005/02_eventos_extra_y_kurtis.txt)
+- [Parte 3: extras y comienzo de la campaña de Axel](lote005/03_extras_y_campana_axel.txt)
+- [Parte 4: tutoriales PSP y cine](lote005/04_axel_tutoriales_y_cine.txt)
+- [Parte 5: espectáculo y familia de Axel](lote005/05_axel_espectaculo_y_familia.txt)
+- Acumulado editorial: 492 registros (490 del juego base y 2 DLC), equivalente al 28,87 % del total provisional de 1 704 bloques. Sin avance DLC en este lote.
+- Próximo punto: línea 17706, campaña de Axel, episodio 4, evento 2007, talk20_jp.dat, registro 459, 0x1D646. Próximo objetivo: unas 5 000 líneas.
+
+### Criterios adicionales
+- Mantener las repeticiones y divergencias de los finales alternativos como registros separados. La fórmula 我は孤独なる者 se conserva como «Soy el ser solitario» y 咎人 como «pecador» en este contexto; las denominaciones de los finales son provisionales.
+- Diferenciar el habla de los héroes de la Tierra: Kurtis, lacónico y marcial; Gordon, retórica heroica; Thursday, expresión robótica en mayúsculas; Jennifer, discurso directo y cooperativo. 漢（おとこ） se traslada por su valor enfático de entereza, no como mera indicación de sexo.
+- Flonne: cortesía moderna, entusiasmo y alusiones al amor y la justicia. Asagi: distinguir su inseguridad en el encuentro extra de su arrogancia como supuesta protagonista de la película.
+- En la campaña de Axel, preservar el contraste entre las fanfarronadas de オレ様 y los momentos de intimidad familiar. Aku Rosa (rostro 3020) usa ニャ, «miau»; la actriz (rostro 3023) habla con fórmulas femeninas refinadas; el ángel (rostro 3024) usa tono informal y desenfadado; el especulador (rostro 3027) tiene la muletilla でガス, adaptada provisionalmente como «digo». Los nombres inferidos conservan sus identificadores.
+- 投げレシーブ = recepción de lanzamiento; 魔チェンジ = Magichange (provisional, cotejar con el parche); conservar TW, duración de dos turnos, orientación, experiencia para ambos personajes y las limitaciones indicadas en el tutorial.
+- グロサワ = Gurosawa, grafía provisional que conserva el juego de palabras con el apellido Kurosawa; 魔界ウォーズ = Guerras del mundo demoníaco, título provisional. アクタレオ = Aktareon (pendiente de contraste con la grafía oficial); アクレンジャー = Akuranger; 檻炎樽ホテル = Hotel Oriental (pendiente de solución para el juego gráfico de kanji).
+- Persisten la revisión de la muletilla de Yukimaru, la normalización de tratamientos plurales, las atribuciones de interlocutor, los marcadores ￥ y la reconciliación de terminología con las tablas de sistema. El texto de lectura no está listo para reinsertarse directamente en la ISO; falta revisión técnica y prueba en PPSSPP.
