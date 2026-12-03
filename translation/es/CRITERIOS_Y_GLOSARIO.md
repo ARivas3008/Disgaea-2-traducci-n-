@@ -92,3 +92,26 @@ Lote 001 DLC: eventos 1450 y 1451 completos en los registros indicados.
 - Distinguir 心のつながり (lazos del corazón), 血のつながり (lazos de sangre), 約束 (promesa) y 契約 (contrato); motivos narrativos recurrentes.
 - Terminología provisional: 超魔王 = Superrey Demonio; 前科 = antecedentes penales; 罪状 = cargo; イノセント = Inocente; 万能薬 = remedio universal; 雪一族 = clan de la Nieve; 修羅の国 = Tierra de los Shura; 神螺の塔 = Torre de la Espiral Divina. Nombres geográficos y de objetos deben reconciliarse con las tablas del sistema.
 - ㍉ y ￥ siguen pendientes de interpretación técnica. No reinsertar el guion de lectura directamente en la ISO.
+
+## Lote 004 — Historia principal
+- Fuente: líneas 7646–12688 inclusive (5 043 líneas originales, incluidas etiquetas y espacios). Se cerró el evento 1303 para no cortar una escena.
+- 152 registros nuevos (13 + 28 + 38 + 34 + 39). Se verificaron en GitHub los cinco archivos contra los metadatos de la fuente: identificador, archivo, registro, desplazamiento y ocurrencias, sin discrepancias. Esta comprobación no certifica equivalencia semántica línea por línea ni compatibilidad binaria.
+- [Parte 1: final del torneo y encuentro con Zenon](lote004/01_final_torneo_y_zenon.txt)
+- [Parte 2: huida y episodio 9](lote004/02_huida_y_episodio9.txt)
+- [Parte 3: invocación de Etna y Fubuki](lote004/03_invocacion_etna_y_fubuki.txt)
+- [Parte 4: torre y Laharl](lote004/04_torre_y_laharl.txt)
+- [Parte 5: castillo e inicio del episodio final](lote004/05_castillo_y_episodio_final.txt)
+- Acumulado: 396 registros editoriales, 394 del juego base y 2 de DLC. 23,24 % del total provisional de 1 704 bloques. Los DLC no avanzaron en este lote.
+- Siguiente punto: línea 12689, sección CM1302, evento 1304, talk13_jp.dat, registro 926, 0x2A888. Objetivo siguiente: unas 5 000 líneas.
+
+### Voces y decisiones del lote
+- Rozalin cambia de 余 a ワタクシ ante su padre, con fórmulas honoríficas y súplicas; se conserva mediante «vos», reverencia explícita y sintaxis solemne. La voz de rostro 500 emplea 我 y un tono grave, impersonal y arcaizante; no anticipar la identidad que todavía no establece la escena.
+- Axel, tras su regreso televisivo, cambia de オレ様 a ぼく y adopta un tono amable y comercial; al recuperar su identidad de héroe oscuro vuelve a su grandilocuencia. No uniformar esos registros.
+- Fubuki: 拙者, lenguaje marcial sobrio y severo, fórmulas de misión y honor, sin añadir la muletilla de Yukimaru.
+- Laharl: オレ様, autoridad infantil y arrogancia hiperbólica; Etna mantiene el tratamiento 殿下 como «alteza» o «príncipe», en contraste con sus insultos al enfadarse.
+- Nijiranger: retórica teatral de héroes de acción y repetición del motivo de los siete colores; nombre provisional.
+- 諸行無常、盛者必衰: conservar las dos máximas de raíz budista; no sustituirlas por un proverbio occidental.
+- ウナギの鯉のぼり: deformación cómica de una expresión de crecimiento rápido; solución española provisional, requiere revisión de la alusión cultural.
+- 爪: «garra» en los nombres de materiales, «uña» cuando se refiere al cuerpo o las uñas postizas. 魔神の爪 = Garra de deidad demoníaca; 小悪魔の付け爪 = Uñas postizas de diablilla.
+- Alche City, Yukishirabe, Nijiranger, Fubuki, Shura, Serion y nombres de habilidades/mapas: grafías provisionales sujetas a cotejo con las tablas de nombres japonesas e internacionales.
+- Las atribuciones de hablantes inferidas, signos de control y secciones sin bloque identificado siguen pendientes de reconciliación. Sin validación en PPSSPP.
