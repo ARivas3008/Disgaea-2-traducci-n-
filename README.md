@@ -13,5 +13,14 @@ Repositorio de trabajo para el proyecto de traducción al español (ULJS00183). 
 - 31 376 campos estructurados, 6 108 entradas no vacías conservadas en el catálogo por registro y variante; cero errores CP932 en esos campos.
 - El guion y el catálogo estructurado se verificaron con hashes Git idénticos a los archivos locales.
 
+## Tablas de correspondencias
+- [Juego base y modo de アクターレ](mapping/DISGAEA2_section_map.csv): 1 000 registros del CSV original disponible, 130 etiquetas de sección y 18 archivos de conversación. 508 registros llevan la etiqueta provisional `EXTRA`.
+- [DLC japoneses](mapping/DISGAEA2_DLC_section_map.csv): 120 registros de 14 secciones.
+- Ambas tablas fueron verificadas fila por fila tras su publicación en GitHub; se conservan los valores originales, incluidos los ceros iniciales de `first_pack`. Se normalizaron únicamente la codificación UTF-8 con BOM y los finales de línea CRLF.
+
+Campos: `section` identifica la sección editorial; `file` el archivo de origen; `event_id` el evento; `record` el registro; `offset` el desplazamiento original; `text_lines` la cantidad de líneas; `identical_occurrences` las ocurrencias idénticas; `first_pack` el primer paquete DLC en que se registró el bloque.
+
+Las tablas son provisionales. El CSV del juego base recuperado contiene 1 000 registros y no demuestra por sí solo la cobertura de los 1 584 bloques distintos declarados en la extracción anterior. La clasificación de `EXTRA` y la reconciliación de los registros restantes requieren una auditoría adicional; no deben confundirse con una pérdida confirmada de diálogos.
+
 ## Límites y próximos pasos
 No se certifica el 100 % de todos los textos del juego. La cobertura del 100 % se refiere a los bloques previamente extraídos. Quedan por resolver la interpretación completa de los comandos, 88 candidatos descartados por el filtro anterior, los campos de tablas aún no analizados, textos en imágenes y vídeos, atribución de interlocutores, condiciones de activación y correspondencia completa de escenas con la referencia inglesa. No se ha validado todo el juego en PPSSPP. No se incluyen ISO, ejecutables ni paquetes de DLC originales. Los candidatos no deben considerarse traducciones listas para insertar.
