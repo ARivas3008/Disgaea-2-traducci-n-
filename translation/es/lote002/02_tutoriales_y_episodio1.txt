@@ -14,7 +14,7 @@ Rozalin: ¡Necio! Era una manera de hablar. ¿Cómo iba a hacer algo semejante..
 Adell: [Tutorial: levantar y lanzar]
 Puede que no puedas mandarlos al otro mundo, pero sí puedes «Levantar» y «Lanzar». Por ejemplo, cuando el enemigo está tan lejos que no puedes alcanzarlo con tus ataques. Utiliza la orden «Levantar» para levantarte y...
 Rozalin: ¡I-insolente! ¡Suéltame!
-Adell: Elige la orden «Lanzar» y determina con los botones de dirección la distancia y el rumbo del lanzamiento. ¡Y lánzate junto al enemigo!
+Adell: Elige la orden «Lanzar» y determina con los botones de dirección la distancia y el rumbo del lanzamiento. ¡Y te lanzo junto al enemigo!
 Rozalin: ¡¿Cómo?!
 Adell: ¿Qué te parece? Hemos acortado de golpe la distancia con el enemigo. Ahora ya puedes atacar. Si levantas y lanzas a varios aliados sucesivamente, podrás hacer que lleguen aún más lejos. Es indispensable para cosas como quitar obstáculos distantes, así que recuérdalo. Hay muchas otras aplicaciones de «Levantar» y «Lanzar»...
 Rozalin: ¡¡¡Maldito insolente!!! ¡¿Cómo osas lanzar por los aires a una dama?!
@@ -94,7 +94,7 @@ Hombre enmascarado: ...Como ordenéis, majestad...
 Mamá: Bienvenido, Adell. Parece que el encargado del Mundo de los Objetos ya está listo.
 Papá: El Mundo de los Objetos es un mundo distinto que existe dentro de cada objeto. Es indispensable para fortalecerlos, aunque quizá sea un poco pronto para una principiante como la señorita Rozalin.
 Rozalin: ¡I-insolente! ¡No soy ninguna principiante!
-[CM132] El refugio del misántropo
+[CM132] El refugio del huraño
 [Evento 108 | talk01_jp.dat | registro 942 | 0x2D01D | 1 ocurrencias]
 Rozalin: ...Oye, tú. ¿Por qué albergas el temerario propósito de derrotar a mi padre? ¿Crees que la fuerza de un simple humano puede rivalizar con la de un rey demonio? No harás sino recibir la muerte en vano.
 Adell: Por culpa de la maldición de Zenon, los humanos se han convertido en demonios y nuestro mundo se ha transformado en un mundo demoníaco... Los humanos convertidos en demonios pierden sus recuerdos y su conciencia, hasta acabar siendo verdaderos demonios... Desde niño he visto cómo mis padres y hermanos iban convirtiéndose poco a poco en demonios. ¿Puedes hacerte una idea del sufrimiento que supone...?! Si mi familia acaba convirtiéndose en verdaderos demonios... ¡No voy a permitir que eso ocurra! ¡Derrotaré al rey demonio Zenon, cueste lo que cueste! ¡Protegeré a mi familia sea como sea!
@@ -106,7 +106,7 @@ Rozalin: V-vaya... ¿Y?
 Adell: Eso es todo.
 Rozalin: ¿Eh? ¿Eso es todo? ¿Con tan escaso fundamento osas decir una insensatez como que derrotarás al rey demonio Zenon?
 Adell: Sí. ¿Qué tiene de raro?
-Rozalin: No es que sea raro... ¿Eres idiota? ¿No hay algún otro fundamento, como que desciendes de un héroe o que tienes cien millones de niveles? Normalmente, nadie piensa enfrentarse a un enemigo formidable sin razones mucho más claras.
+Rozalin: No es que sea raro... ¿Eres idiota? ¿No hay algún otro fundamento, como que desciendes de un héroe o que has alcanzado el nivel cien millones? Normalmente, nadie piensa enfrentarse a un enemigo formidable sin razones mucho más claras.
 Adell: Bah. ¿Qué importan las razones? Eso de que no puedes luchar si no tienes motivos para creer que vencerás es la excusa de quienes no tienen voluntad de luchar.
 Rozalin: B-bien podría ser así, pero...
 Adell: ¡Lo importante es tener un espíritu que jamás se rinda! ¡Una voluntad que no se quiebre pase lo que pase! ¡Aunque se me rompan las piernas o me arranquen los brazos, seguiré luchando, luchando hasta el final, sin rendirme jamás! ¡Esa es mi manera de luchar!
