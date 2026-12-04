@@ -247,3 +247,8 @@ En el desenlace y sus variantes, conservar repeticiones y contraste de concienci
 - ファイター = Guerrero; 特性 = rasgos; distinguir alcance TW de lanzamiento y rebote, aptitud y dominio de armas, y posibilidad de contraataque. Mantener variantes de tutoriales Adell/Axel y terminología de interfaz provisional.
 - 内職 = encargos remunerados a domicilio; スタントマン = doble de acción; 色紙 = cartulina de autógrafos. Conservar tratamientos, promesas y variantes de DLC. No se certifican condiciones de activación ni identidad de interlocutores inciertos.
 - Próximo punto: línea 32763, evento 1461, talk00.dat, registro 1702, 0x469DE, DL_JP_00.EDAT. Restan 93 bloques; terminar el guion en el siguiente lote. Sin reinserción ni pruebas PPSSPP.
+
+## V30 — Cierre del cotejo editorial del guion recuperado
+- Líneas 32763–35408, 2646 líneas físicas y 93 bloques; 1704/1704 (100 % editorial del inventario). [Informe](revision/REVISION_010_V30.md) y [cambios](revision/CAMBIOS_V30.tsv).
+- Ash y Marona: Phantom/Confine, Écarlate/Chartreuse provisionales; destapador de inodoro conserva el objeto cómico. Hanako futura deja una copia sustitutiva. Toro y Kuro conservan miau y distinta actitud judicial; 前科§犯 es cantidad de antecedentes, no título. Mantener reverencia y variantes con acompañantes.
+- Los lotes históricos se conservan; el guion consolidado V30 es la edición editorial vigente. Referencias culturales, nombres de sistema, interfaz, atribuciones, desbloqueos y comparación con traducción previa pendientes. Sin reinserción ni PPSSPP.
