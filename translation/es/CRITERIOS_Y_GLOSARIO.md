@@ -252,3 +252,9 @@ En el desenlace y sus variantes, conservar repeticiones y contraste de concienci
 - Líneas 32763–35408, 2646 líneas físicas y 93 bloques; 1704/1704 (100 % editorial del inventario). [Informe](revision/REVISION_010_V30.md) y [cambios](revision/CAMBIOS_V30.tsv).
 - Ash y Marona: Phantom/Confine, Écarlate/Chartreuse provisionales; destapador de inodoro conserva el objeto cómico. Hanako futura deja una copia sustitutiva. Toro y Kuro conservan miau y distinta actitud judicial; 前科§犯 es cantidad de antecedentes, no título. Mantener reverencia y variantes con acompañantes.
 - Los lotes históricos se conservan; el guion consolidado V30 es la edición editorial vigente. Referencias culturales, nombres de sistema, interfaz, atribuciones, desbloqueos y comparación con traducción previa pendientes. Sin reinserción ni PPSSPP.
+
+
+## V32 — Cotejo cultural especializado inicial
+- [Informe](revision/REVISION_012_V32.md) y [cambios](revision/CAMBIOS_V32.tsv). 11 ajustes en 11 bloques; 1704 claves y 154 secciones preservadas.
+- 土下座 = postrarse; 特撮ヒーローマニア = fanática de series de héroes con efectos especiales; お約束 = tópico recurrente según contexto. Mantener Namu, gozaru, Nijiranger y Wasabinikov; Demon of Demons sin duplicación. Alusiones de Toro a Hokuto no Ken y de Kuro a Golgo 13 documentadas con grados de confianza; máscara de cristal y sardinas supremas conservadas sin inventar referencias explícitas.
+- V33: cotejo de nomenclatura de habilidades, objetos, clases e interfaz. Sin reinserción ni pruebas PPSSPP.
