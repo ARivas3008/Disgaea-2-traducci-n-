@@ -1,0 +1,24 @@
+componente	evidencia	estado
+Catálogo gráfico V77	265/267 heredado	No localizado; no recertificado
+Registros gráficos adicionales	11 reportados	No localizado catálogo
+Inscripciones	4 inspecciones prioritarias	No cerradas
+Mapas	287/287 inventario; 253 tablas + 34 directos	Inspección visual pendiente
+Animaciones	565/565 registros inventariados	Decodificación gráfica interna pendiente
+DLC gráficos	No cuantificado	Paquetes JP separados no localizados
+Extracción audiovisual	9/9 PMF encabezado y extensión válidos	Extracción previa heredada, no repetida
+Recuperación audio	11/11 extensiones de tablas SOUND válidas	Decodificación y transcripción no certificadas
+Textos visuales	224/224 TXP round-trip	Transcripción parcial heredada
+Diálogos hablados	No cuantificado	Pendiente
+Canciones	No cuantificado	Pendiente
+Legibilidad subtítulos	88/104 heredado	No localizado SRT V89
+Narrativa editorial	1422/1704 según V90-P07	282 pendientes
+Sistema editorial	6108/6108 según V90-P07	Sin recertificación semántica nueva
+Atlas interlocutores	Original name.txp 256x256 4 bits 16 colores	Binario V87 modificado no recuperado
+Portadas	0/17 nuevas verificadas	Edición pendiente
+Créditos	0/22 nuevas verificadas	Edición pendiente
+Demás gráficos	No cuantificado	Edición pendiente
+Subtítulos nativos	No verificado	Pendiente
+Reinserción	No realizada en esta sesión	Pendiente
+Verificación estructura fuente	47/47 archivos; 1112/1112 NISPACK	Recursos modificados no certificados
+Parche	No generado	Pendiente
+Publicación	1 informe verificado en GitHub	Publicación integral pendiente
