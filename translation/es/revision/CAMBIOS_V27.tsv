@@ -333,3 +333,54 @@ indice_lote	clave	anterior	nuevo	criterio
 460	4602100|talk00.dat|1445|0x2D995	¿Me estáis viendo?	¿Me están viendo?	Naturalidad y fidelidad contextual
 464	4603040|talk00.dat|1449|0x2DB1B	¡A mí encantar el sukiyaki, sííí!	¡A mí encantar sukiyaki, sííí!	Conservar habla deliberadamente no gramatical
 477	4800001|talk00.dat|1462|0x2E047	amarnos sin cambiar durante toda la vida	amarnos toda la vida sin que cambie nuestro amor	Naturalidad y fidelidad contextual
+34	2616021|talk00.dat|852|0x1399D	Qué deshonra.	Qué pesar.	無念 expresa pesar o frustración, no deshonra
+114	2668001|talk00.dat|932|0x16AF2	un inconfundible aire de fin de siglo	un inconfundible aire de fin de siglo apocalíptico	Conservar el sentido y la posible alusión cultural de 世紀末
+355	3030100|talk00.dat|1324|0x2994A	¿Te he dado algo que roer?	¿He sido un hueso duro de roer, aunque sea un poco?	骨がある: doble sentido de resistencia y hueso
+194	2802001|talk00.dat|1036|0x1A3D4	les concede, al acusado «＃» y sus compañeros,	concede al acusado «＃» y a sus compañeros	Eliminar coma innecesaria y asegurar paralelismo
+195	2802002|talk00.dat|1037|0x1A5E6	les concede, al acusado «＃» y sus compañeros,	concede al acusado «＃» y a sus compañeros	Eliminar coma innecesaria y asegurar paralelismo
+196	2803001|talk00.dat|1038|0x1A7FF	les concede, al acusado «＃» y sus compañeros,	concede al acusado «＃» y a sus compañeros	Eliminar coma innecesaria y asegurar paralelismo
+197	2803002|talk00.dat|1039|0x1AA52	les concede, al acusado «＃» y sus compañeros,	concede al acusado «＃» y a sus compañeros	Eliminar coma innecesaria y asegurar paralelismo
+200	2812001|talk00.dat|1042|0x1B174	les concede, al acusado «＃» y sus compañeros,	concede al acusado «＃» y a sus compañeros	Eliminar coma innecesaria y asegurar paralelismo
+201	2813001|talk00.dat|1043|0x1B41C	les concede, al acusado «＃» y sus compañeros,	concede al acusado «＃» y a sus compañeros	Eliminar coma innecesaria y asegurar paralelismo
+204	2822001|talk00.dat|1046|0x1BBF3	les concede, al acusado «＃» y sus compañeros,	concede al acusado «＃» y a sus compañeros	Eliminar coma innecesaria y asegurar paralelismo
+205	2823001|talk00.dat|1047|0x1BEAC	les concede, al acusado «＃» y sus compañeros,	concede al acusado «＃» y a sus compañeros	Eliminar coma innecesaria y asegurar paralelismo
+208	2832001|talk00.dat|1050|0x1C744	les concede, al acusado «＃» y sus compañeros,	concede al acusado «＃» y a sus compañeros	Eliminar coma innecesaria y asegurar paralelismo
+209	2833001|talk00.dat|1051|0x1CA55	les concede, al acusado «＃» y sus compañeros,	concede al acusado «＃» y a sus compañeros	Eliminar coma innecesaria y asegurar paralelismo
+212	2842001|talk00.dat|1054|0x1D294	y a su séquito, que acepten	y a su séquito, que tengan a bien aceptar	Mantener cortesía
+212	2842001|talk00.dat|1054|0x1D294	ilustre acusado «＃», y a su séquito, que tengan a bien aceptar	ilustre acusado «＃», absolutamente invencible, y a su séquito, que tengan a bien aceptar	Restituir elogio explícito 絶対最強無敵
+212	2842001|talk00.dat|1054|0x1D294	que humildemente le ofrecemos	que humildemente les ofrecemos	Receptor plural
+213	2843001|talk00.dat|1055|0x1D551	y a su séquito, que acepten	y a su séquito, que tengan a bien aceptar	Mantener cortesía
+213	2843001|talk00.dat|1055|0x1D551	ilustre acusado «＃», y a su séquito, que tengan a bien aceptar	ilustre acusado «＃», absolutamente invencible, y a su séquito, que tengan a bien aceptar	Restituir elogio explícito 絶対最強無敵
+213	2843001|talk00.dat|1055|0x1D551	que humildemente le ofrecemos	que humildemente les ofrecemos	Receptor plural
+218	2902001|talk00.dat|1084|0x1E0A2	les concede, al acusado «＃» y sus compañeros,	concede al acusado «＃» y a sus compañeros	Eliminar coma innecesaria y asegurar paralelismo
+219	2902002|talk00.dat|1085|0x1E2B1	les concede, al acusado «＃» y sus compañeros,	concede al acusado «＃» y a sus compañeros	Eliminar coma innecesaria y asegurar paralelismo
+220	2903001|talk00.dat|1086|0x1E4C7	les concede, al acusado «＃» y sus compañeros,	concede al acusado «＃» y a sus compañeros	Eliminar coma innecesaria y asegurar paralelismo
+221	2903002|talk00.dat|1087|0x1E711	les concede, al acusado «＃» y sus compañeros,	concede al acusado «＃» y a sus compañeros	Eliminar coma innecesaria y asegurar paralelismo
+224	2912001|talk00.dat|1090|0x1EE42	les concede, al acusado «＃» y sus compañeros,	concede al acusado «＃» y a sus compañeros	Eliminar coma innecesaria y asegurar paralelismo
+225	2913001|talk00.dat|1091|0x1F0F0	les concede, al acusado «＃» y sus compañeros,	concede al acusado «＃» y a sus compañeros	Eliminar coma innecesaria y asegurar paralelismo
+228	2922001|talk00.dat|1094|0x1F8C7	les concede, al acusado «＃» y sus compañeros,	concede al acusado «＃» y a sus compañeros	Eliminar coma innecesaria y asegurar paralelismo
+229	2923001|talk00.dat|1095|0x1FB7A	les concede, al acusado «＃» y sus compañeros,	concede al acusado «＃» y a sus compañeros	Eliminar coma innecesaria y asegurar paralelismo
+232	2932001|talk00.dat|1098|0x20406	les concede, al acusado «＃» y sus compañeros,	concede al acusado «＃» y a sus compañeros	Eliminar coma innecesaria y asegurar paralelismo
+233	2933001|talk00.dat|1099|0x20711	les concede, al acusado «＃» y sus compañeros,	concede al acusado «＃» y a sus compañeros	Eliminar coma innecesaria y asegurar paralelismo
+236	2942001|talk00.dat|1102|0x20FD6	y a su séquito, que acepten	y a su séquito, que tengan a bien aceptar	Mantener cortesía
+236	2942001|talk00.dat|1102|0x20FD6	ilustre acusado «＃», y a su séquito, que tengan a bien aceptar	ilustre acusado «＃», absolutamente invencible, y a su séquito, que tengan a bien aceptar	Restituir elogio explícito 絶対最強無敵
+236	2942001|talk00.dat|1102|0x20FD6	que humildemente le ofrecemos	que humildemente les ofrecemos	Receptor plural
+237	2943001|talk00.dat|1103|0x212D9	y a su séquito, que acepten	y a su séquito, que tengan a bien aceptar	Mantener cortesía
+237	2943001|talk00.dat|1103|0x212D9	ilustre acusado «＃», y a su séquito, que tengan a bien aceptar	ilustre acusado «＃», absolutamente invencible, y a su séquito, que tengan a bien aceptar	Restituir elogio explícito 絶対最強無敵
+237	2943001|talk00.dat|1103|0x212D9	que humildemente le ofrecemos	que humildemente les ofrecemos	Receptor plural
+242	2906001|talk00.dat|1132|0x21E70	les concede, al acusado «＃» y sus compañeros,	concede al acusado «＃» y a sus compañeros	Eliminar coma innecesaria y asegurar paralelismo
+243	2906002|talk00.dat|1133|0x2207F	les concede, al acusado «＃» y sus compañeros,	concede al acusado «＃» y a sus compañeros	Eliminar coma innecesaria y asegurar paralelismo
+244	2907001|talk00.dat|1134|0x22295	les concede, al acusado «＃» y sus compañeros,	concede al acusado «＃» y a sus compañeros	Eliminar coma innecesaria y asegurar paralelismo
+245	2907002|talk00.dat|1135|0x224DF	les concede, al acusado «＃» y sus compañeros,	concede al acusado «＃» y a sus compañeros	Eliminar coma innecesaria y asegurar paralelismo
+248	2916001|talk00.dat|1138|0x22C10	les concede, al acusado «＃» y sus compañeros,	concede al acusado «＃» y a sus compañeros	Eliminar coma innecesaria y asegurar paralelismo
+249	2917001|talk00.dat|1139|0x22EBE	les concede, al acusado «＃» y sus compañeros,	concede al acusado «＃» y a sus compañeros	Eliminar coma innecesaria y asegurar paralelismo
+252	2926001|talk00.dat|1142|0x23695	les concede, al acusado «＃» y sus compañeros,	concede al acusado «＃» y a sus compañeros	Eliminar coma innecesaria y asegurar paralelismo
+253	2927001|talk00.dat|1143|0x23948	les concede, al acusado «＃» y sus compañeros,	concede al acusado «＃» y a sus compañeros	Eliminar coma innecesaria y asegurar paralelismo
+256	2936001|talk00.dat|1146|0x241D4	les concede, al acusado «＃» y sus compañeros,	concede al acusado «＃» y a sus compañeros	Eliminar coma innecesaria y asegurar paralelismo
+257	2937001|talk00.dat|1147|0x244DF	les concede, al acusado «＃» y sus compañeros,	concede al acusado «＃» y a sus compañeros	Eliminar coma innecesaria y asegurar paralelismo
+260	2946001|talk00.dat|1150|0x24DA0	y a su séquito, que acepten	y a su séquito, que tengan a bien aceptar	Mantener cortesía
+260	2946001|talk00.dat|1150|0x24DA0	ilustre acusado «＃», y a su séquito, que tengan a bien aceptar	ilustre acusado «＃», absolutamente invencible, y a su séquito, que tengan a bien aceptar	Restituir elogio explícito 絶対最強無敵
+260	2946001|talk00.dat|1150|0x24DA0	que humildemente le ofrecemos	que humildemente les ofrecemos	Receptor plural
+261	2947001|talk00.dat|1151|0x250A1	y a su séquito, que acepten	y a su séquito, que tengan a bien aceptar	Mantener cortesía
+261	2947001|talk00.dat|1151|0x250A1	ilustre acusado «＃», y a su séquito, que tengan a bien aceptar	ilustre acusado «＃», absolutamente invencible, y a su séquito, que tengan a bien aceptar	Restituir elogio explícito 絶対最強無敵
+261	2947001|talk00.dat|1151|0x250A1	que humildemente le ofrecemos	que humildemente les ofrecemos	Receptor plural
