@@ -1,0 +1,4 @@
+seccion	archivo	registro	evento	offset	fase	condicion_documental	fuentes	estado
+CMADH	talk00.dat	1640	1429	0x39A48	Final de Axel	Derrota del grupo frente a Axel en combate de historia (episodios 1, 2, 4 o 7).	https://w.atwiki.jp/dhisg/pages/24.html ; https://gamefaqs.gamespot.com/psp/955515-disgaea-2-dark-hero-days/cheats	CANDIDATO_DE_RAMA_NO_PREDICADO_BINARIO
+CMMID	talk00.dat	1602	1411	0x338B2	Final del jefe intermedio	Aprobar petición de ver el final y vencer a Jefe intermedio en mapa habilitado; límite de capítulo difiere entre guías.	https://w.atwiki.jp/dhisg/pages/24.html ; https://wikiwiki.jp/msdp2/EXマップ攻略	CANDIDATO_DE_RAMA_NO_PREDICADO_BINARIO
+CMMID	talk00.dat	1600	1438	0x3381A	Final del jefe intermedio	Aprobar petición de ver el final y vencer a Jefe intermedio en mapa habilitado; límite de capítulo difiere entre guías.	https://w.atwiki.jp/dhisg/pages/24.html ; https://wikiwiki.jp/msdp2/EXマップ攻略	CANDIDATO_DE_RAMA_NO_PREDICADO_BINARIO
