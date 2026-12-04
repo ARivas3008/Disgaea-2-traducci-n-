@@ -1,0 +1,18 @@
+japones	campos	variantes	claves	decision
+音楽屋	5	Tienda de música | Vendedor de música	base/room.dat:38:0 | base/char.dat:303:1 | base/char.dat:473:1 | base/char.dat:487:1 | base/InProgramTxtDB.dat:929:0	Persona/establecimiento.
+男	3	Hombres | Hombre	base/darksun1.dat:14:0 | base/darksun1.dat:20:0 | base/InProgramTxtDB.dat:1019:0	Singular/plural.
+女	3	Mujeres | Mujer	base/darksun1.dat:15:0 | base/darksun1.dat:21:0 | base/InProgramTxtDB.dat:1020:0	Singular/plural.
+ギブス	3	Yeso ortopédico | Yeso	base/darksun1.dat:45:0 | base/darksun1.dat:51:0 | base/InProgramTxtDB.dat:737:0	Yeso ortopédico en categoría de objetivo, Yeso abreviado.
+アデルの弟	3	Hermano de Adell | Hermano menor de Adell	base/char.dat:9:1 | base/char.dat:289:1 | base/InProgramTxtDB.dat:865:0	Hermano menor en etiqueta explícita, hermano en nombre corto.
+無敵	2	Invencible | Invencibilidad	base/char.dat:48:0 | base/InProgramTxtDB.dat:299:0	Nombre frente a estado.
+宝箱	3	Cofre del tesoro | Cofre	base/char.dat:270:0 | base/char.dat:270:1 | base/InProgramTxtDB.dat:101:0	Unidad frente a etiqueta abreviada.
+議会書記官	6	Secretaria de la Asamblea | Secretaría de la Asamblea	base/char.dat:285:1 | base/char.dat:324:1 | base/char.dat:351:1 | base/char.dat:391:1 | base/char.dat:482:1 | base/InProgramTxtDB.dat:541:0	Persona femenina frente a servicio; activación pendiente.
+パネル上のキャラを	3	Al derrotar a los personajes sobre el panel | Los personajes sobre el panel	base/charhelp.dat:86:0 | base/charhelp.dat:87:0 | base/charhelp.dat:100:0	Fragmentos de derrotar/levantar; no unificar.
+デール	2	Salida de emergencia | Salida	base/mitem.dat:551:0 | base/InProgramTxtDB.dat:741:0	Nombre de objeto frente a etiqueta breve.
+連続攻撃	2	Ataque consecutivo | Ataques consecutivos	base/InProgramTxtDB.dat:288:0 | base/InProgramTxtDB.dat:780:0	Singular/plural.
+移住させることができません	2	por lo que no puedes trasladarlo | no pueden trasladarse	base/InProgramTxtDB.dat:429:0 | base/InProgramTxtDB.dat:435:0	Sujeto y sintaxis del fragmento precedente.
+裁判屋は	2	Solo puede haber | Los especialistas en juicios	base/InProgramTxtDB.dat:432:0 | base/InProgramTxtDB.dat:441:0	432+433 frente a 441+442; ambos usan Especialista en juicios al concatenar.
+合体させることはできません	2	así que no puedes fusionarlos | no pueden fusionarse	base/InProgramTxtDB.dat:440:0 | base/InProgramTxtDB.dat:442:0	Sujeto y sintaxis del fragmento precedente.
+好感度が下がった！！	3	¡ha disminuido! | ¡La simpatía ha disminuido!	base/InProgramTxtDB.dat:651:0 | base/InProgramTxtDB.dat:655:0 | base/InProgramTxtDB.dat:671:0	Sujeto explícito o precedente.
+好感度が上がった！！	2	¡La simpatía ha aumentado! | ¡ha aumentado!	base/InProgramTxtDB.dat:656:0 | base/InProgramTxtDB.dat:670:0	Sujeto explícito o precedente.
+防具	2	Armadura | Armaduras	base/InProgramTxtDB.dat:731:0 | base/InProgramTxtDB.dat:989:0	Singular/plural.
