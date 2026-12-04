@@ -10,7 +10,7 @@ japones	campos	variantes_v77	estado	regla
 宝箱	3	Cofre del tesoro | Cofre	VARIANTE_CONTEXTUAL_O_ANCHO	Nombre completo de unidad y etiqueta breve de cofre.
 議会書記官	6	Secretaria de la Asamblea | Secretaría de la Asamblea	VARIANTE_CONTEXTUAL_O_ANCHO	Secretaría para servicio; Secretaria para NPC, pendiente de activación.
 音楽屋	5	Tienda de música | Vendedor de música	VARIANTE_CONTEXTUAL_O_ANCHO	Sufijo 屋 designa persona o establecimiento según contexto.
-パネル上のキャラを	3	Al derrotar a los personajes sobre el panel	UNIFICADO	Fragmentos seguidos por derrotar o levantar, traducciones distintas necesarias.
+パネル上のキャラを	3	Al derrotar a los personajes sobre el panel | Los personajes sobre el panel	VARIANTE_CONTEXTUAL_O_ANCHO	86/87 derrotar; 100 levantar. Se corrigieron los dos fragmentos de 100.
 ゲームオーバー	2	Fin de la partida	UNIFICADO	Preferir Fin de la partida en ambas etiquetas.
 男	3	Hombres | Hombre	VARIANTE_CONTEXTUAL_O_ANCHO	Plural de grupo objetivo y singular de categoría.
 女	3	Mujeres | Mujer	VARIANTE_CONTEXTUAL_O_ANCHO	Plural de grupo objetivo y singular de categoría.
