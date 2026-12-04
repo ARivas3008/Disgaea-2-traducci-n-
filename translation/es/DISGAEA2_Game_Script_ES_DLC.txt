@@ -11546,7 +11546,7 @@ Adell: Bueno, no creo que eso tenga nada que ver con la fuerza.
 Hanako: ¡Vamos, comparece ante nosotros! ¡Hanako de dentro de diez años!
 Adell: ¿E-esta es Hanako... dentro de diez años?
 Hanako: ¿Eh...? ¿Y las curvas?
-Tink: ¡Eh, eh! ¡No hay motivo para desanimarse, baby! ¡Aunque no tengas grandes curvas, si eres guapa, todo está perfecto! ¡Déjenlo en manos del gran Tink, amante de la humanidad, limitado a las bellezas de entre dieciséis y cuarenta y nueve años! Vaya, vaya, mademoiselle de atuendo tan atrevido que no deja nada a la imaginación. ¡Parece que ha perdido usted el camino! ¡Muy bien! Con su permiso, este Tink tendrá el placer de escoltarla íntimamente... ¡hasta el altar de nuestra boda! Q-qué crueldad...
+Tink: ¡Eh, eh! ¡No hay motivo para desanimarse, baby! ¡Aunque no tengas grandes curvas, si eres guapa, todo está perfecto! ¡Déjenlo en manos del gran Tink, filántropo que solo se interesa por las bellezas de entre dieciséis y cuarenta y nueve años! Vaya, vaya, mademoiselle de atuendo tan atrevido que no deja nada a la imaginación. ¡Parece que ha perdido usted el camino! ¡Muy bien! Con su permiso, este Tink tendrá el placer de escoltarla íntimamente... ¡hasta el altar de nuestra boda! Q-qué crueldad...
 Adell: ¡Q-qué instinto asesino...! ¡Cuidado, todos! ¡Esta va en serio! ¡No bajen la guardia pensando que es Hanako! ¡Tiene como mínimo el poder mágico de una deidad demoníaca!
 
 [Evento 1470 | talk00.dat | registro 1726 | 0x4AF93 | DL_JP_00.EDAT]
@@ -11572,7 +11572,7 @@ Deidad demoníaca Hanako: Oye, ¿con quién crees que estás hablando? ¡Soy tú
 Hanako: ¿Fácilmente...? Pero esa técnica es sumamente avanzada. La Hanako del futuro sí que es increíble...
 Deidad demoníaca Hanako: Más importante que eso: vuelve a entrenarte como es debido y devuelve cuanto antes a todos los que has invocado a sus mundos. Dejaré aquí una copia de mí como sustituta. Si holgazaneas en el entrenamiento o no consigues devolverlos a sus mundos... ¿entiendes?
 Hanako: ¡E-entendido! ¡Hanako se entrenará como es debido!
-Deidad demoníaca Hanako: Bien. Así me gusta. Esa sí es mi yo del pasado. ...Hasta luego, todos.
+Deidad demoníaca Hanako: Bien. Así me gusta. Esa es la actitud que espero de mi yo del pasado. ...Hasta luego, todos.
 Texto de sistema [inferido]: ¡La deidad demoníaca Hanako ha dejado una copia de sí misma en su lugar!
 Hanako: ¡¡PUAAAH!! ¡¡QUÉ SUSTO!! Vaya, vaya. Esta vez sí que pensé que iba a morir de verdad.
 Adell: Tú... No muestras ni el menor indicio de arrepentimiento.
@@ -11774,7 +11774,7 @@ Toro / Juez presidente [inferido]:
 Este, este... ¡Delinquir es motivo de honor para los demonios, miau!
 ¡Ahora dictaremos sentencia conforme a las leyes del mundo demoníaco, miau!
 ¿Miau? Me parece que hasta hay personas en el banquillo a las que no recuerdo haber convocado, miau.
-Mmm... ¿Podemos considerarlas amistades, miau?
+Mmm... ¿Podemos decir que son amigos tuyos, miau?
 Nuestro Tribunal Demoníaco honra «＄»...
 y te concede, acusado «＃», el honor de sumar «§ antecedentes penales», miau!
 ...Como atención especial, he añadido unos cuantos de regalo, miau. [￥]
@@ -11789,7 +11789,7 @@ Toro / Juez presidente [inferido]:
 Este, este... ¡Delinquir es motivo de honor para los demonios, miau!
 ¡Ahora dictaremos sentencia conforme a las leyes del mundo demoníaco, miau!
 ¿Miau? Me parece que hasta hay personas en el banquillo a las que no recuerdo haber convocado, miau.
-Mmm... ¿Podemos considerarlas amistades, miau?
+Mmm... ¿Podemos decir que son amigos tuyos, miau?
 Nuestro Tribunal Demoníaco honra «＄»...
 y te concede, acusado «＃», el honor de sumar «§ antecedentes penales», miau!
 ...Como atención especial, he añadido unos cuantos de regalo, miau. [￥]
@@ -11906,7 +11906,7 @@ Este, este... ¡Delinquir es motivo de honor para los demonios, miau!
 Que nos encomienden conceder este honor por tan glorioso delito es una alegría inmensa para este Tribunal Demoníaco, miau.
 ¡Toro también está contentísimo, miau!
 Con inmensa alegría, nuestro Tribunal Demoníaco honra «＄»...
-y te concede, acusado «＃», el ilustre honor de sumar «§ antecedentes penales», miau!
+y te concede, acusado «＃», el honor de sumar «§ antecedentes penales», miau!
 Para celebrarlo he añadido unos antecedentes de regalo, miau.
 Es una muestra del cariño de Toro, miau. [￥]
 ¡Enhorabuena, miau!
@@ -11926,7 +11926,7 @@ Como no lo entiendo muy bien, no me preocuparé por ello, miau.
 Que nos encomienden conceder este honor por tan glorioso delito es una alegría inmensa para este Tribunal Demoníaco, miau.
 ¡Toro también está contentísimo, miau!
 Con inmensa alegría, nuestro Tribunal Demoníaco honra «＄»...
-y te concede, acusado «＃», el ilustre honor de sumar «§ antecedentes penales», miau!
+y te concede, acusado «＃», el honor de sumar «§ antecedentes penales», miau!
 Para celebrarlo he añadido unos antecedentes de regalo, miau.
 Es una muestra del cariño de Toro, miau. [￥]
 ¡Enhorabuena, miau!
@@ -11942,11 +11942,11 @@ Toro / Juez presidente [inferido]:
 Este, este... ¡Delinquir es motivo de honor para los demonios, miau!
 ¡Ahora dictaremos sentencia conforme a las leyes del mundo demoníaco, miau!
 ¿Eh? Me parece que hay en el banquillo personas a las que no recuerdo haber convocado, miau.
-¿Podemos considerarlas amistades, miau?
+¿Podemos decir que son amigos tuyos, miau?
 Que nos encomienden conceder este honor por tan glorioso delito es una alegría inmensa para este Tribunal Demoníaco, miau.
 ¡Toro también está contentísimo, miau!
 Con inmensa alegría, nuestro Tribunal Demoníaco honra «＄»...
-y te concede, acusado «＃», el ilustre honor de sumar «§ antecedentes penales», miau!
+y te concede, acusado «＃», el honor de sumar «§ antecedentes penales», miau!
 Para celebrarlo he añadido unos antecedentes de regalo, miau.
 Es una muestra del cariño de Toro, miau. [￥]
 ¡Enhorabuena, miau!
@@ -11966,7 +11966,7 @@ Este, este... ¡Delinquir es motivo de honor para los demonios, miau!
 Que nos encomienden conceder este honor por tan glorioso delito es una alegría inmensa para este Tribunal Demoníaco, miau.
 ¡Toro también está contentísimo, miau!
 Con inmensa alegría, nuestro Tribunal Demoníaco honra «＄»...
-y te concede, acusado «＃», el ilustre honor de sumar «§ antecedentes penales», miau!
+y te concede, acusado «＃», el honor de sumar «§ antecedentes penales», miau!
 Para celebrarlo he añadido unos antecedentes de regalo, miau.
 Es una muestra del cariño de Toro, miau. [￥]
 ¡Enhorabuena, miau!
@@ -12022,7 +12022,7 @@ Toro / Juez presidente [inferido]:
 Este, este... ¡Delinquir es motivo de honor para los demonios, miau!
 ¡Ahora dictaremos sentencia conforme a las leyes del mundo demoníaco, miau!
 ¿Eh? ¿Hasta hay personas en el banquillo a las que no recuerdo haber convocado, miau?
-Mmm... ¿Podemos considerarlas amistades, miau?
+Mmm... ¿Podemos decir que son amigos tuyos, miau?
 Estoy nerviosísimo, miau.
 Hace muchísimo tiempo que no tenemos el honor de ver a un demonio semejante, miau.
 Se rumorea que no ha habido un gran demonio como tú desde el Superrey Demonio Baal, que antaño arrasó el mundo demoníaco, miau.
@@ -12318,7 +12318,7 @@ Kuro / Juez presidente [inferido]:
 ¡Ahora dictaremos sentencia conforme a las leyes del mundo demoníaco, miau!
 Que nos encomienden conceder este honor por tan glorioso delito es una alegría suprema tanto para este Tribunal Demoníaco como para su juez presidente, Kuro, miau.
 Con inmensa alegría, nuestro Tribunal Demoníaco honra «＄»...
-y te concede, acusado «＃», el ilustre honor de sumar «§ antecedentes penales», miau!
+y te concede, acusado «＃», el honor de sumar «§ antecedentes penales», miau!
 ¡Y he añadido unos antecedentes de regalo, miau!
 Es una felicitación de mi parte, miau.
 ¡Enhorabuena, miau!
@@ -12337,7 +12337,7 @@ Ahora que me fijo, parece que la persona convocada y la que ocupa el banquillo d
 Bueno, soy un gato magnánimo que no se preocupa por los detalles, miau.
 Que nos encomienden conceder este honor por tan glorioso delito es una alegría suprema tanto para este Tribunal Demoníaco como para su juez presidente, Kuro, miau.
 Con inmensa alegría, nuestro Tribunal Demoníaco honra «＄»...
-y te concede, acusado «＃», el ilustre honor de sumar «§ antecedentes penales», miau!
+y te concede, acusado «＃», el honor de sumar «§ antecedentes penales», miau!
 ¡Y he añadido unos antecedentes de regalo, miau!
 Es una felicitación de mi parte, miau.
 ¡Enhorabuena, miau!
@@ -12356,7 +12356,7 @@ Kuro / Juez presidente [inferido]:
 Bueno, lo resolveremos considerándolas cómplices, miau.
 Que nos encomienden conceder este honor por tan glorioso delito es una alegría suprema tanto para este Tribunal Demoníaco como para su juez presidente, Kuro, miau.
 Con inmensa alegría, nuestro Tribunal Demoníaco honra «＄»...
-y te concede, acusado «＃», el ilustre honor de sumar «§ antecedentes penales», miau!
+y te concede, acusado «＃», el honor de sumar «§ antecedentes penales», miau!
 ¡Y he añadido unos antecedentes de regalo, miau!
 Es una felicitación de mi parte, miau.
 ¡Enhorabuena, miau!
@@ -12375,7 +12375,7 @@ Ahora que me fijo, parece que la persona convocada y la que ocupa el banquillo d
 ¡Y además hay personas que no tienen nada que ver, miau! ¡Sigamos adelante de una vez, miau!
 Que nos encomienden conceder este honor por tan glorioso delito es una alegría suprema tanto para este Tribunal Demoníaco como para su juez presidente, Kuro, miau.
 Con inmensa alegría, nuestro Tribunal Demoníaco honra «＄»...
-y te concede, acusado «＃», el ilustre honor de sumar «§ antecedentes penales», miau!
+y te concede, acusado «＃», el honor de sumar «§ antecedentes penales», miau!
 ¡Y he añadido unos antecedentes de regalo, miau!
 Es una felicitación de mi parte, miau.
 ¡Enhorabuena, miau!
