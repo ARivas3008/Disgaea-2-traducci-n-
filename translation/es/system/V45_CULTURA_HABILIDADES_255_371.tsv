@@ -1,0 +1,235 @@
+recurso	registro	campo	offset	japones	es_v3	es_propuesto	categoria	decision	justificacion	fuente	lote
+base/magic.dat	255	0	0x6FA2	ドラゴンカンフー	Kung-fu del dragón	Kung-fu del dragón	cultura marcial	CONSERVAR	Kung-fu y 徒手空拳, combate sin armas del linaje de dragones.		V45
+base/magic.dat	255	1	0x6FB9	πドラゴン族に伝わる徒手空拳の技	πTécnica de combate sin armas transmitida entre dragones	πTécnica de combate sin armas transmitida entre dragones	cultura marcial	CONSERVAR	Kung-fu y 徒手空拳, combate sin armas del linaje de dragones.		V45
+base/magic.dat	256	0	0x7012	ドラゴンフレア	Fulgor del dragón	Fulgor del dragón	humor culinario	CONSERVAR	Aliento de dragón asa la presa como alimento; recuperar こんがり, bien dorada.		V45
+base/magic.dat	256	1	0x7029	π炎の息でエモノをこんがりと焼き上げます（炎属性）	πAsa a la presa con su aliento de fuego (elemento fuego)	πDeja a la presa bien doradita con su aliento de fuego (elemento fuego)	humor culinario	PROPUESTA	Aliento de dragón asa la presa como alimento; recuperar こんがり, bien dorada.		V45
+base/magic.dat	257	0	0x7082	ドラゴンノヴァ	Nova del dragón	Nova del dragón	fantasía	CONSERVAR	Nova, recurso final de dragones.		V45
+base/magic.dat	257	1	0x7099	πすべての生命を滅ぼすドラゴン族の最終手段（炎属性）	πÚltimo recurso del linaje de dragones, capaz de extinguir toda vida (elemento fuego)	πÚltimo recurso del linaje de dragones, capaz de extinguir toda vida (elemento fuego)	fantasía	CONSERVAR	Nova, recurso final de dragones.		V45
+base/magic.dat	258	0	0x70F2	魔双邪竜閃	Destello de dragón maligno doble	Destello de dragón maligno doble	humor	CONSERVAR	Sacrificio que probablemente no es grave, contraste.		V45
+base/magic.dat	258	1	0x7109	魔チェンジ技：πなんという自己犠牲。しかしまず大丈夫	Técnica Magichange: π¡Qué sacrificio! Pero seguramente saldrá bien	Técnica Magichange: π¡Qué sacrificio! Pero seguramente saldrá bien	humor	CONSERVAR	Sacrificio que probablemente no es grave, contraste.		V45
+base/magic.dat	259	0	0x7162	ビートウォッシュ	Onda de golpes	Onda de golpes	alusión probable	CONSERVAR	技を閃く al combatir enemigos fuertes recuerda sistema de aprendizaje de técnicas de SaGa; no confirmar por frase sola.		V45
+base/magic.dat	259	1	0x7179	魔チェンジ技：π技ってのは強敵との戦いで閃くのだ	Técnica Magichange: πLas técnicas se descubren al combatir contra enemigos fuertes	Técnica Magichange: πLas técnicas se descubren al combatir contra enemigos fuertes	alusión probable	CONSERVAR	技を閃く al combatir enemigos fuertes recuerda sistema de aprendizaje de técnicas de SaGa; no confirmar por frase sola.		V45
+base/magic.dat	260	0	0x71D2	プリニー連射	Ráfaga Prinny	Ráfaga Prinny	referencia interna	CONSERVAR	Resistencia modesta de Prinnies.		V45
+base/magic.dat	260	1	0x71E9	πプリニーどものささやかなる抵抗	πLa modesta resistencia de los Prinnies	πLa modesta resistencia de los Prinnies	referencia interna	CONSERVAR	Resistencia modesta de Prinnies.		V45
+base/magic.dat	261	0	0x7242	プリニー踊り	Baile Prinny	Baile Prinny	parodia culinaria	CONSERVAR	シェフのきまぐれサラダ, ensalada al capricho del chef, menú con estados alterados de guarnición.		V45
+base/magic.dat	261	1	0x7259	πシェフのきまぐれサラダ。状態異常を添えてω〃Д	πEnsalada al capricho del chef, con estados alterados de guarniciónω〃Д	πEnsalada al capricho del chef, con estados alterados de guarniciónω〃Д	parodia culinaria	CONSERVAR	シェフのきまぐれサラダ, ensalada al capricho del chef, menú con estados alterados de guarnición.		V45
+base/magic.dat	262	0	0x72B2	プリニー爆弾	Bomba Prinny	Bomba Prinny	referencia interna	CONSERVAR	Bomba Prinny y esfuerzo máximo.		V45
+base/magic.dat	262	1	0x72C9	πこれがプリニーどもの精一杯です（炎属性）	πEsto es todo lo que pueden hacer los Prinnies (elemento fuego)	πEsto es todo lo que pueden hacer los Prinnies (elemento fuego)	referencia interna	CONSERVAR	Bomba Prinny y esfuerzo máximo.		V45
+base/magic.dat	263	0	0x7322	プリニガービーム	Rayo Prinniger	Rayo Prinniger	V34 ampliado	CONSERVAR	Igual al registro 188; conservar grafía V3 Prinniger hasta armonización.		V45
+base/magic.dat	263	1	0x7339	π幻のスーパーロボ『プリニガーＸ』の必殺技（星属性）	πTécnica definitiva del legendario superrobot «Prinniger X» (elemento estelar)	πTécnica definitiva del legendario superrobot «Prinniger X» (elemento estelar)	V34 ampliado	CONSERVAR	Igual al registro 188; conservar grafía V3 Prinniger hasta armonización.		V45
+base/magic.dat	264	0	0x7392	あたふたレーザー	Láser atolondrado	Láser atolondrado	onomatopeya	CONSERVAR	あたふた expresa atolondramiento, búsqueda fallida.		V45
+base/magic.dat	264	1	0x73A9	魔チェンジ技：ηあれれ？見つからないよ～Д	Técnica Magichange: η¿Eh? ¡No lo encuentro!Д	Técnica Magichange: η¿Eh? ¡No lo encuentro!Д	onomatopeya	CONSERVAR	あたふた expresa atolondramiento, búsqueda fallida.		V45
+base/magic.dat	265	0	0x7402	プリニカショック	Choque Prinica	Choque Prinica	registro Prinny	CONSERVAR	ッス, muletilla característica; mantener criterio del diálogo español y no imponer inglés.		V45
+base/magic.dat	265	1	0x7419	魔チェンジ技：ηオレ達の魂の叫びッス！！（星属性）	Técnica Magichange: η¡¡Es el grito de nuestras almas, colega!! (elemento estelar)	Técnica Magichange: η¡¡Es el grito de nuestras almas, colega!! (elemento estelar)	registro Prinny	CONSERVAR	ッス, muletilla característica; mantener criterio del diálogo español y no imponer inglés.		V45
+base/magic.dat	266	0	0x7472	オークコンボ	Combo orco	Combo orco	fantasía	CONSERVAR	Orcos y combo pequeño.		V45
+base/magic.dat	266	1	0x7489	πオーク族に伝わるプチコンボです	πPequeño combo transmitido por el linaje de orcos	πPequeño combo transmitido por el linaje de orcos	fantasía	CONSERVAR	Orcos y combo pequeño.		V45
+base/magic.dat	267	0	0x74E2	オークぶん殴り	Puñetazo orco	Puñetazo orco	humor	CONSERVAR	Paliza tradicional de orcos.		V45
+base/magic.dat	267	1	0x74F9	πオーク族の伝統的なぶん殴り方Д	πManera tradicional de dar puñetazos entre orcosД	πManera tradicional de dar puñetazos entre orcosД	humor	CONSERVAR	Paliza tradicional de orcos.		V45
+base/magic.dat	268	0	0x7552	オークお手玉	Malabarismo orco	Malabarismo orco	cultura japonesa	CONSERVAR	お手玉, juego de saquitos, y 忘年会, fiesta de fin de año; arte tradicional de orcos.		V45
+base/magic.dat	268	1	0x7569	πオーク族の伝統芸。忘年会には必ず披露される	πArte tradicional orco que siempre se exhibe en las fiestas de fin de año	πArte tradicional orco que siempre se exhibe en las fiestas de fin de año	cultura japonesa	CONSERVAR	お手玉, juego de saquitos, y 忘年会, fiesta de fin de año; arte tradicional de orcos.		V45
+base/magic.dat	269	0	0x75C2	オークの神様	Dios de los orcos	Dios de los orcos	religión	CONSERVAR	Descenso de deidad orca con honorífico.		V45
+base/magic.dat	269	1	0x75D9	πオークの神様が降臨なさいますж	πDesciende el dios de los orcosж	πDesciende el dios de los orcosж	religión	CONSERVAR	Descenso de deidad orca con honorífico.		V45
+base/magic.dat	270	0	0x7632	トン割スペシャル	Especial de cerdo partido	Especial de cerdo partido	parodia culinaria	CONSERVAR	トン evoca cerdo, 割 partir, menú del día; mantener doble sentido.		V45
+base/magic.dat	270	1	0x7649	魔チェンジ技：πプチオーク料理長の本日オススメ定食	Técnica Magichange: πMenú del día recomendado por el chef de los pequeños orcos	Técnica Magichange: πMenú del día recomendado por el chef de los pequeños orcos	parodia culinaria	CONSERVAR	トン evoca cerdo, 割 partir, menú del día; mantener doble sentido.		V45
+base/magic.dat	271	0	0x76A2	金の斧？銀の斧？	¿Hacha de oro o de plata?	¿Hacha de oro o de plata?	folclore	CONSERVAR	金の斧銀の斧, fábula del hacha de oro y plata, conocida en Japón; conservar pregunta y moraleja.		V45
+base/magic.dat	271	1	0x76B9	魔チェンジ技：πプチオーク族に伝わるありがたい教訓	Técnica Magichange: πMoraleja venerable transmitida por los pequeños orcos	Técnica Magichange: πMoraleja venerable transmitida por los pequeños orcos	folclore	CONSERVAR	金の斧銀の斧, fábula del hacha de oro y plata, conocida en Japón; conservar pregunta y moraleja.		V45
+base/magic.dat	272	0	0x7712	地獄のリン粉	Polvo infernal de escamas	Polvo infernal de escamas	léxico	CONSERVAR	鱗粉, escamas de alas de lepidópteros; definición de narrador, no corregir ficción.		V45
+base/magic.dat	272	1	0x7729	πリン粉とは羽の表面にある袋状の付属物のことω	πLas escamas son apéndices en forma de saco sobre las alasω	πLas escamas son apéndices en forma de saco sobre las alasω	léxico	CONSERVAR	鱗粉, escamas de alas de lepidópteros; definición de narrador, no corregir ficción.		V45
+base/magic.dat	273	0	0x7782	バグ催眠	Hipnosis de insecto	Hipnosis de insecto	tópico	CONSERVAR	Ultrasonido de insecto provoca sueño.		V45
+base/magic.dat	273	1	0x7799	π虫の超音波で心地よい眠りをξ	πUn sueño placentero mediante ultrasonidos de insectosξ	πUn sueño placentero mediante ultrasonidos de insectosξ	tópico	CONSERVAR	Ultrasonido de insecto provoca sueño.		V45
+base/magic.dat	274	0	0x77F2	超超音波	Superultrasonido	Superultrasonido	juego verbal	CONSERVAR	超超音波, super + ultrasonido, repetición de intensificador.		V45
+base/magic.dat	274	1	0x7809	π超のつく超音波で嫌な衝撃を与えますД	πUltrasonidos de los de verdad que producen una sacudida desagradableД	π¡Ultrasonido con un extra de ultra, para darte una sacudida desagradable!Д	juego verbal	PROPUESTA	超超音波, super + ultrasonido, repetición de intensificador.		V45
+base/magic.dat	275	0	0x7862	きりもみダイブ	Picado en tirabuzón	Picado en tirabuzón	dialecto	CONSERVAR	そのままやんけ, réplica de Kansai por descripción tautológica.		V45
+base/magic.dat	275	1	0x7879	πきりもみ回転してダイブします。そのままやんけ！	πSe zambulle girando en tirabuzón. ¡Tal cual!	πSe zambulle girando en tirabuzón. ¡Pero si eso ya lo dice el nombre!	dialecto	PROPUESTA	そのままやんけ, réplica de Kansai por descripción tautológica.		V45
+base/magic.dat	276	0	0x78D2	モスマンぱちんこ	Tirachinas de hombre polilla	Tirachinas de hombre polilla	juego verbal	CONSERVAR	一人二役, una persona interpreta dos papeles; tirachinas y bola.		V45
+base/magic.dat	276	1	0x78E9	魔チェンジ技：εパチンコと玉の一人二役同時プレイだ！	Técnica Magichange: ε¡Una misma persona hace de tirachinas y proyectil a la vez!	Técnica Magichange: ε¡Una misma persona hace de tirachinas y proyectil a la vez!	juego verbal	CONSERVAR	一人二役, una persona interpreta dos papeles; tirachinas y bola.		V45
+base/magic.dat	277	0	0x7942	モスマンダーゴー	Mothmander Go	Mothmander Go	parodia de género	CONSERVAR	Nombre terminado en Go y sueño de los hombres, tópico de superrobot; origen exacto pendiente.		V45
+base/magic.dat	277	1	0x7959	魔チェンジ技：εうーん、男のロマンですね	Técnica Magichange: εMmm, el sueño de todo hombre	Técnica Magichange: εMmm, el sueño de todo hombre	parodia de género	CONSERVAR	Nombre terminado en Go y sueño de los hombres, tópico de superrobot; origen exacto pendiente.		V45
+base/magic.dat	278	0	0x79B2	エレキショック	Choque eléctrico	Choque eléctrico	juego verbal	CONSERVAR	しびれる, paralizar/electrizar y fascinar.		V45
+base/magic.dat	278	1	0x79C9	Эしびれるほどの衝撃体験	ЭUna experiencia de impacto electrizante	ЭUna experiencia de impacto electrizante	juego verbal	CONSERVAR	しびれる, paralizar/electrizar y fascinar.		V45
+base/magic.dat	279	0	0x7A22	プラズマチャージ	Carga de plasma	Carga de plasma	genérico	CONSERVAR	Carga de electricidad aumenta INT.		V45
+base/magic.dat	279	1	0x7A39	電力エネルギーでＩＮＴを上昇（最高２倍まで可能）	Aumenta INT mediante energía eléctrica (hasta duplicarla)	Aumenta INT mediante energía eléctrica (hasta duplicarla)	genérico	CONSERVAR	Carga de electricidad aumenta INT.		V45
+base/magic.dat	280	0	0x7A92	インドラアロー	Flecha de Indra	Flecha de Indra	mitología	CONSERVAR	Indra, deidad védica asociada al rayo; derroche energético antiecológico.		V45
+base/magic.dat	280	1	0x7AA9	Э体内に溜め込んだ超電力を無駄に放出する反エコ技	ЭTécnica antiecológica que desperdicia la enorme carga eléctrica acumulada en el cuerpo	ЭTécnica antiecológica que desperdicia la enorme carga eléctrica acumulada en el cuerpo	mitología	CONSERVAR	Indra, deidad védica asociada al rayo; derroche energético antiecológico.		V45
+base/magic.dat	281	0	0x7B02	電撃ヘヴン	Cielo eléctrico	Dengeki Heaven	parodia editorial	PROPUESTA	電撃 aparece en títulos de revistas japonesas, remate dice que no es nueva publicación; mantener nombre reconocible de Dengeki.		V45
+base/magic.dat	281	1	0x7B19	Э（注）新しく創刊される雑誌名ではありません	Э(Nota) No es el nombre de una revista nueva	Э(Nota) No es el título de una nueva revista	parodia editorial	PROPUESTA	電撃 aparece en títulos de revistas japonesas, remate dice que no es nueva publicación; mantener nombre reconocible de Dengeki.		V45
+base/magic.dat	282	0	0x7B72	戦槍双月衝	Lanza de las lunas gemelas	Lanza de las lunas gemelas	registro	CONSERVAR	Entrega cortés de descarga eléctrica.		V45
+base/magic.dat	282	1	0x7B89	魔チェンジ技：Эこのシビレをお受け取り下さい〃	Técnica Magichange: ЭReciba esta descarga, por favor〃	Técnica Magichange: ЭReciba esta descarga, por favor〃	registro	CONSERVAR	Entrega cortés de descarga eléctrica.		V45
+base/magic.dat	283	0	0x7BE2	雷神演舞	Danza del dios del trueno	Danza del dios del trueno	parodia escénica	CONSERVAR	演舞, exhibición de danza marcial, frente a コント, sketch cómico.		V45
+base/magic.dat	283	1	0x7BF9	魔チェンジ技：Э演舞っていうか……コント？〃	Técnica Magichange: ЭMás que una danza… ¿es una comedia?〃	Técnica Magichange: ЭMás que una danza… ¿es una comedia?〃	parodia escénica	CONSERVAR	演舞, exhibición de danza marcial, frente a コント, sketch cómico.		V45
+base/magic.dat	284	0	0x7C52	グリーンニードル	Aguja verde	Aguja verde	proverbio	CONSERVAR	美しい花には棘がある, las flores hermosas tienen espinas.		V45
+base/magic.dat	284	1	0x7C69	π美しい花にはトゲがあるもんなんです	πLas flores hermosas tienen espinas	πLas flores hermosas tienen espinas	proverbio	CONSERVAR	美しい花には棘がある, las flores hermosas tienen espinas.		V45
+base/magic.dat	285	0	0x7CC2	フラワーダンス	Danza floral	Danza floral	fantasía	CONSERVAR	Danza floral y curación aromática.		V45
+base/magic.dat	285	1	0x7CD9	Ξお花のダンスで素敵な香りとともに回復します	ΞCura con una danza de flores y un aroma maravilloso	ΞCura con una danza de flores y un aroma maravilloso	fantasía	CONSERVAR	Danza floral y curación aromática.		V45
+base/magic.dat	286	0	0x7D32	ハリケンブルーム	Floración huracán	Floración huracán	humor	CONSERVAR	Huracán floral con olor de ambientador de baño.		V45
+base/magic.dat	286	1	0x7D49	Эラベンダーの香りです。トイレの芳香剤に（風属性）	ЭAroma de lavanda. Ideal como ambientador del baño (elemento viento)	ЭAroma de lavanda. Ideal como ambientador del baño (elemento viento)	humor	CONSERVAR	Huracán floral con olor de ambientador de baño.		V45
+base/magic.dat	287	0	0x7DA2	フラワーハザード	Peligro floral	Peligro floral	tópico	CONSERVAR	Rebelión de naturaleza.		V45
+base/magic.dat	287	1	0x7DB9	π自然界の反乱が今、巻き起こるかも！？	π¡Quizá esté a punto de comenzar la rebelión de la naturaleza!	π¡Quizá esté a punto de comenzar la rebelión de la naturaleza!	tópico	CONSERVAR	Rebelión de naturaleza.		V45
+base/magic.dat	288	0	0x7E12	死招きイバラ突き	Estocada de espinas mortales	Estocada de espinas mortales	alusión probable	CONSERVAR	咲いた咲いた reproduce inicio de canción infantil Tulipán; sustituye flores por flores mortales, conservar repetición cantada.		V45
+base/magic.dat	288	1	0x7E29	魔チェンジ技：π咲いた咲いた死招きの花が♪ω	Técnica Magichange: πFlorecen, florecen las flores que llaman a la muerte♪ω	Técnica Magichange: πFlorecen, florecen las flores que llaman a la muerte♪ω	alusión probable	CONSERVAR	咲いた咲いた reproduce inicio de canción infantil Tulipán; sustituye flores por flores mortales, conservar repetición cantada.		V45
+base/magic.dat	289	0	0x7E82	散り花飛び八槍	Ocho lanzas de pétalos dispersos	Ocho lanzas de pétalos dispersos	juego verbal	CONSERVAR	魅せる, cautivar por espectáculo, no solo atacar.		V45
+base/magic.dat	289	1	0x7E99	魔チェンジ技：π魅せるからこそ必殺技なのだξ	Técnica Magichange: π¡Una técnica es definitiva porque fascina!ξ	Técnica Magichange: π¡Una técnica es definitiva porque fascina!ξ	juego verbal	CONSERVAR	魅せる, cautivar por espectáculo, no solo atacar.		V45
+base/magic.dat	290	0	0x7EF2	ワイルドラッシュ	Embestida salvaje	Embestida salvaje	humor	CONSERVAR	Explicación circular de ataque salvaje.		V45
+base/magic.dat	290	1	0x7F09	πそれはもう野性的な攻撃だそうな（風属性）	πSegún dicen, es un ataque realmente salvaje (elemento viento)	πSegún dicen, es un ataque realmente salvaje (elemento viento)	humor	CONSERVAR	Explicación circular de ataque salvaje.		V45
+base/magic.dat	291	0	0x7F62	デスファング	Colmillo mortal	Colmillo mortal	registro	CONSERVAR	Aviso infantil para huir de colmillos.		V45
+base/magic.dat	291	1	0x7F79	πするどいキバが襲いかかる！　にげてー！	π¡Te atacan unos colmillos afilados! ¡Huye!	π¡Te atacan unos colmillos afilados! ¡Huye!	registro	CONSERVAR	Aviso infantil para huir de colmillos.		V45
+base/magic.dat	292	0	0x7FD2	カマイタチ	Kamaitachi	Kamaitachi	folclore	CONSERVAR	Kamaitachi, criatura japonesa que corta con ráfagas; conservar nombre.		V45
+base/magic.dat	292	1	0x7FE9	π超音速が作り出す風の刃で攻撃（風属性）	πAtaca con cuchillas de viento creadas a velocidad supersónica (elemento viento)	πAtaca con cuchillas de viento creadas a velocidad supersónica (elemento viento)	folclore	CONSERVAR	Kamaitachi, criatura japonesa que corta con ráfagas; conservar nombre.		V45
+base/magic.dat	293	0	0x8042	動物ファミリー	Familia animal	Familia animal	parodia de género	CONSERVAR	Relato familiar conmovedor y crítica a humanos.		V45
+base/magic.dat	293	1	0x8059	π人間が忘れかけた心温まる家族の物語です	πUna entrañable historia familiar que los humanos casi han olvidado	πUna entrañable historia familiar que los humanos casi han olvidado	parodia de género	CONSERVAR	Relato familiar conmovedor y crítica a humanos.		V45
+base/magic.dat	294	0	0x80B2	大車輪盾割の太刀	Gran rueda rompeescudos	Gran rueda rompeescudos	humor	CONSERVAR	Giro de rueda sin mareo.		V45
+base/magic.dat	294	1	0x80C9	魔チェンジ技：π目が回ったりはしません（風属性）	Técnica Magichange: πNo te vas a marear ni nada (elemento viento)	Técnica Magichange: πNo te vas a marear ni nada (elemento viento)	humor	CONSERVAR	Giro de rueda sin mareo.		V45
+base/magic.dat	295	0	0x8122	ワンワン動物園	Zoológico de perritos	Zoológico de perritos	onomatopeya	CONSERVAR	ワンワン, ladrido infantil, perritos de zoológico.		V45
+base/magic.dat	295	1	0x8139	魔チェンジ技：πみんなー、集まっておいでー！	Técnica Magichange: π¡Vengan todos, reúnanse aquí!	Técnica Magichange: π¡Vengan todos, reúnanse aquí!	onomatopeya	CONSERVAR	ワンワン, ladrido infantil, perritos de zoológico.		V45
+base/magic.dat	296	0	0x8192	スピンナーボム	Bomba giratoria	Bomba giratoria	genérico	CONSERVAR	Ataque giratorio.		V45
+base/magic.dat	296	1	0x81A9	π器用に回転しながら攻撃を加えます	πAtaca mientras gira con habilidad	πAtaca mientras gira con habilidad	genérico	CONSERVAR	Ataque giratorio.		V45
+base/magic.dat	297	0	0x8202	ポイズンポイズン	Veneno venenoso	Veneno venenoso	juego verbal	CONSERVAR	Poison repetido, definición circular.		V45
+base/magic.dat	297	1	0x8219	πとにかく毒なんですω	πEn resumen, es venenoω	πEn resumen, es venenoω	juego verbal	CONSERVAR	Poison repetido, definición circular.		V45
+base/magic.dat	298	0	0x8272	マジカルナイフ	Cuchillo mágico	Cuchillo mágico	registro	CONSERVAR	Reprimenda doméstica por uso de cuchillo.		V45
+base/magic.dat	298	1	0x8289	πそんなことしたら、あぶないって！　もう！	π¡Si haces eso, es peligroso! ¡Caramba!	π¡Si haces eso, es peligroso! ¡Caramba!	registro	CONSERVAR	Reprimenda doméstica por uso de cuchillo.		V45
+base/magic.dat	299	0	0x82E2	イリュージョン	Ilusión	Ilusión	cultura audiovisual	CONSERVAR	総天然色, expresión publicitaria antigua de cine a todo color.		V45
+base/magic.dat	299	1	0x82F9	πマジシャンもビックリの総天然色イリュージョン	πIlusión a todo color que sorprendería hasta a un mago	πIlusión a todo color que sorprendería hasta a un mago	cultura audiovisual	CONSERVAR	総天然色, expresión publicitaria antigua de cine a todo color.		V45
+base/magic.dat	300	0	0x8352	オプティカルアイ	Ojo óptico	Ojo óptico	parodia de género	CONSERVAR	Sueño de disparar rayos por ojos.		V45
+base/magic.dat	300	1	0x8369	魔チェンジ技：εいつか目からビームが出せるとイイナ	Técnica Magichange: εOjalá algún día pueda lanzar rayos por los ojos	Técnica Magichange: εOjalá algún día pueda lanzar rayos por los ojos	parodia de género	CONSERVAR	Sueño de disparar rayos por ojos.		V45
+base/magic.dat	301	0	0x83C2	傀儡組弓	Arco de marionetas	Arco de marionetas	humor	CONSERVAR	Marionetas ponen literalmente el cuerpo.		V45
+base/magic.dat	301	1	0x83D9	魔チェンジ技：εみんな身体を張って頑張ってます！	Técnica Magichange: ε¡Todos se esfuerzan poniendo el cuerpo!	Técnica Magichange: ε¡Todos se esfuerzan poniendo el cuerpo!	humor	CONSERVAR	Marionetas ponen literalmente el cuerpo.		V45
+base/magic.dat	302	0	0x8432	セントインパクト	Impacto santo	Impacto santo	religión	CONSERVAR	Ataque santo extermina malvados.		V45
+base/magic.dat	302	1	0x8449	Э聖なる攻撃で邪悪なる者どもを打ち滅ぼします	ЭExtermina a los malvados con un ataque sagrado	ЭExtermina a los malvados con un ataque sagrado	religión	CONSERVAR	Ataque santo extermina malvados.		V45
+base/magic.dat	303	0	0x84A2	ドラゴンキュア	Curación del dragón	Curación del dragón	fantasía	CONSERVAR	Aliento misterioso cura heridas.		V45
+base/magic.dat	303	1	0x84B9	Ξ神秘の息吹で相手の怪我を回復させます	ΞCura las heridas del objetivo con un aliento misterioso	ΞCura las heridas del objetivo con un aliento misterioso	fantasía	CONSERVAR	Aliento misterioso cura heridas.		V45
+base/magic.dat	304	0	0x8512	ホーリーフレア	Fulgor sagrado	Fulgor sagrado	registro épico	CONSERVAR	Alma furiosa de dragón sagrado.		V45
+base/magic.dat	304	1	0x8529	Э神聖なる竜の荒ぶる魂の叫びを聞くがよい（水属性）	ЭEscucha el rugido del alma furiosa del dragón sagrado (elemento agua)	ЭEscucha el rugido del alma furiosa del dragón sagrado (elemento agua)	registro épico	CONSERVAR	Alma furiosa de dragón sagrado.		V45
+base/magic.dat	305	0	0x8582	ニルヴァーナ	Nirvana	Nirvana	religión	CONSERVAR	Nirvana es concepto budista; juego lo trata como tierra ideal de destierro, no corregir ficción.		V45
+base/magic.dat	305	1	0x8599	Э敵対する者どもを理想郷へと追放する最終兵器（水属性）	ЭArma definitiva que destierra a los adversarios a una tierra ideal (elemento agua)	ЭArma definitiva que destierra a los adversarios a una tierra ideal (elemento agua)	religión	CONSERVAR	Nirvana es concepto budista; juego lo trata como tierra ideal de destierro, no corregir ficción.		V45
+base/magic.dat	306	0	0x85F2	ホーリーシュート	Disparo sagrado	Disparo sagrado	humor	CONSERVAR	Suspenso sobre contenido de objeto congelado y roto.		V45
+base/magic.dat	306	1	0x8609	魔チェンジ技：Э凍らせて破壊したら中身は…（水属性）	Técnica Magichange: ЭSi lo congelas y lo rompes, dentro hay… (elemento agua)	Técnica Magichange: ЭSi lo congelas y lo rompes, dentro hay… (elemento agua)	humor	CONSERVAR	Suspenso sobre contenido de objeto congelado y roto.		V45
+base/magic.dat	307	0	0x8662	ケンタウロスの矢	Flecha del centauro	Flecha del centauro	mitología	CONSERVAR	Centauro y remate de aparición tardía.		V45
+base/magic.dat	307	1	0x8679	魔チェンジ技：Эやっと出た！って感じですな	Técnica Magichange: Э¡Por fin salió!, más o menos	Técnica Magichange: Э¡Por fin salió!, más o menos	mitología	CONSERVAR	Centauro y remate de aparición tardía.		V45
+base/magic.dat	308	0	0x86D2	大地割り	Quebrantatierra	Quebrantatierra	humor	CONSERVAR	Partir tierra sería problema real.		V45
+base/magic.dat	308	1	0x86E9	π本当に大地が割れたら困るよね	πSi de verdad se partiera la tierra, sería un problema	πSi de verdad se partiera la tierra, sería un problema	humor	CONSERVAR	Partir tierra sería problema real.		V45
+base/magic.dat	309	0	0x8742	怒れる大木	Gran árbol furioso	Gran árbol furioso	humor	CONSERVAR	Árbol se enfada y se defiende verbalmente.		V45
+base/magic.dat	309	1	0x8759	π木だって怒るときは怒るんだよ！　悪いか！？	π¡Hasta los árboles se enfadan cuando toca! ¿¡Algún problema!?	π¡Hasta los árboles se enfadan cuando toca! ¿¡Algún problema!?	humor	CONSERVAR	Árbol se enfada y se defiende verbalmente.		V45
+base/magic.dat	310	0	0x87B2	ラッシュアワー	Hora punta	Hora punta	cultura japonesa	CONSERVAR	Tren matutino abarrotado, imagen urbana de hora punta.		V45
+base/magic.dat	310	1	0x87C9	πまるで朝の満員電車のようにハードな攻撃	πAtaque tan duro como un tren abarrotado por la mañana	πAtaque tan duro como un tren abarrotado por la mañana	cultura japonesa	CONSERVAR	Tren matutino abarrotado, imagen urbana de hora punta.		V45
+base/magic.dat	311	0	0x8822	大自然の怒り	Ira de la naturaleza	Ira de la naturaleza	tópico	CONSERVAR	Naturaleza oprimida libera ira.		V45
+base/magic.dat	311	1	0x8839	π虐げられてきた大自然の怒りを大解放！	π¡Libera toda la ira de la naturaleza oprimida!	π¡Libera toda la ira de la naturaleza oprimida!	tópico	CONSERVAR	Naturaleza oprimida libera ira.		V45
+base/magic.dat	312	0	0x8892	モーフィングダン	Bala metamórfica	Bala metamórfica	cultura deportiva	CONSERVAR	Uppercut de derecha, técnica de boxeo.		V45
+base/magic.dat	312	1	0x88A9	魔チェンジ技：ヾ幻の右アッパーを受けてみよ！	Técnica Magichange: ヾ¡Prueba este legendario uppercut de derecha!	Técnica Magichange: ヾ¡Prueba este legendario uppercut de derecha!	cultura deportiva	CONSERVAR	Uppercut de derecha, técnica de boxeo.		V45
+base/magic.dat	313	0	0x8902	樹巨人１８号召喚	Invocar gigante arbóreo n.º 18	Invocar gigante arbóreo n.º 18	alusión posible	CONSERVAR	Número 18 y criatura gigante podrían evocar series de robots; no identificar una concreta.		V45
+base/magic.dat	313	1	0x8919	魔チェンジ技：ヾでかっ！！？	Técnica Magichange: ヾ¿¡Qué enorme!?	Técnica Magichange: ヾ¿¡Qué enorme!?	alusión posible	CONSERVAR	Número 18 y criatura gigante podrían evocar series de robots; no identificar una concreta.		V45
+base/magic.dat	314	0	0x8972	全滅バスター	Cañón de exterminio	Cañón de exterminio	hipérbole	CONSERVAR	Aniquilación total.		V45
+base/magic.dat	314	1	0x8989	π敵を全滅する勢いで放つ恐るべき銃撃（星属性）	πDisparo aterrador lanzado con ímpetu para aniquilar a los enemigos (elemento estelar)	πDisparo aterrador lanzado con ímpetu para aniquilar a los enemigos (elemento estelar)	hipérbole	CONSERVAR	Aniquilación total.		V45
+base/magic.dat	315	0	0x89E2	超消滅ビーム	Rayo de superextinción	Rayo de superextinción	hipérbole	CONSERVAR	Rayo prohibido capaz de extinguir vida.		V45
+base/magic.dat	315	1	0x89F9	πあらゆる生命を消滅しかねない禁断のビーム（星属性）	πRayo prohibido que podría extinguir toda forma de vida (elemento estelar)	πRayo prohibido que podría extinguir toda forma de vida (elemento estelar)	hipérbole	CONSERVAR	Rayo prohibido capaz de extinguir vida.		V45
+base/magic.dat	316	0	0x8A52	皆殺しインパクト	Impacto de masacre	Impacto de masacre	ironía	CONSERVAR	Narrador reprueba nombre de masacre.		V45
+base/magic.dat	316	1	0x8A69	π皆殺しって…、そんなことしちゃダメ！！（星属性）	π¿Matar a todos…? ¡Eso no se hace! (elemento estelar)	π¿Matar a todos…? ¡Eso no se hace! (elemento estelar)	ironía	CONSERVAR	Narrador reprueba nombre de masacre.		V45
+base/magic.dat	317	0	0x8AC2	世界破滅砲	Cañón del fin del mundo	Cañón del fin del mundo	ironía	CONSERVAR	Consejo de uso si no importa fin del mundo.		V45
+base/magic.dat	317	1	0x8AD9	π世界が破滅してもいいなら、使って下さい（星属性）	πÚsalo si no te importa que el mundo se destruya (elemento estelar)	πÚsalo si no te importa que el mundo se destruya (elemento estelar)	ironía	CONSERVAR	Consejo de uso si no importa fin del mundo.		V45
+base/magic.dat	318	0	0x8B32	ランチャーパンチ	Puñetazo lanzador	Puñetazo lanzador	parodia de género	CONSERVAR	Puño lanzador pero no cohete; juega con rocket punch.		V45
+base/magic.dat	318	1	0x8B49	魔チェンジ技：ηロケットではありません	Técnica Magichange: ηNo es un cohete	Técnica Magichange: ηNo es un cohete	parodia de género	CONSERVAR	Puño lanzador pero no cohete; juega con rocket punch.		V45
+base/magic.dat	319	0	0x8BA2	手動式連結砲	Cañón acoplado manual	Cañón acoplado manual	humor	CONSERVAR	結晶, fruto/cristal de amor y esfuerzo de dos.		V45
+base/magic.dat	319	1	0x8BB9	魔チェンジ技：η二人の愛と努力の結晶技です（星属性）	Técnica Magichange: ηTécnica que cristaliza el amor y esfuerzo de ambos (elemento estelar)	Técnica Magichange: ηTécnica que cristaliza el amor y esfuerzo de ambos (elemento estelar)	humor	CONSERVAR	結晶, fruto/cristal de amor y esfuerzo de dos.		V45
+base/magic.dat	320	0	0x8C12	ノロイブレス	Aliento maldito	Aliento maldito	parodia de registro	CONSERVAR	Dedicatoria romántica sustituye amor por maldición.		V45
+base/magic.dat	320	1	0x8C29	πあなたのために、胸いっぱいの呪いを込めてж	πPara ti, con el pecho lleno de maldicionesж	πPara ti, con el pecho lleno de maldicionesж	parodia de registro	CONSERVAR	Dedicatoria romántica sustituye amor por maldición.		V45
+base/magic.dat	321	0	0x8C82	執念のかみつき	Mordisco obstinado	Mordisco obstinado	humor	CONSERVAR	Mordisco causa daño y malestar emocional.		V45
+base/magic.dat	321	1	0x8C99	π執念深く噛み付き、嫌な気分とダメージを与える	πMuerde con saña, causa daño y deja mal cuerpo	πMuerde con saña, causa daño y deja mal cuerpo	humor	CONSERVAR	Mordisco causa daño y malestar emocional.		V45
+base/magic.dat	322	0	0x8CF2	ダークネスブレス	Aliento de tinieblas	Aliento de tinieblas	humor	CONSERVAR	Olor a oscuridad que duele.		V45
+base/magic.dat	322	1	0x8D09	π暗黒臭い息を吐きかける。臭いっつーか痛いж	πExhala un aliento que huele a oscuridad. Más que oler mal, dueleж	πExhala un aliento que huele a oscuridad. Más que oler mal, dueleж	humor	CONSERVAR	Olor a oscuridad que duele.		V45
+base/magic.dat	323	0	0x8D62	追尾型怨念	Rencor perseguidor	Rencor perseguidor	folclore	CONSERVAR	怨念, rencor sobrenatural que persigue.		V45
+base/magic.dat	323	1	0x8D79	πしつこくつきまとう、ただならぬ怨念ж	πRencor extraordinario que te persigue sin descansoж	πRencor extraordinario que te persigue sin descansoж	folclore	CONSERVAR	怨念, rencor sobrenatural que persigue.		V45
+base/magic.dat	324	0	0x8DD2	クラッシュジョウ	Mandíbula trituradora	Mandíbula trituradora	parodia culinaria	CONSERVAR	Mandíbula y huesos tratados como ingredientes de caldo.		V45
+base/magic.dat	324	1	0x8DE9	魔チェンジ技：π骨をよく煮込むと濃厚なスープが出ます	Técnica Magichange: πSi cueces bien los huesos, obtienes un caldo espeso	Técnica Magichange: πSi cueces bien los huesos, obtienes un caldo espeso	parodia culinaria	CONSERVAR	Mandíbula y huesos tratados como ingredientes de caldo.		V45
+base/magic.dat	325	0	0x8E42	怨念乱打千本脳苦	Mil golpes de rencor al cráneo	Mil pelotazos al cráneo	juego fonético	PROPUESTA	千本脳苦 se lee senbon nokku, homófono de 千本ノック, entrenamiento repetitivo de fildeo en béisbol; no bateo. Nombre usa caracteres cerebro/sufrimiento.		V45
+base/magic.dat	325	1	0x8E59	魔チェンジ技：π千本脳苦（せんぼんのっく）と読みます	Técnica Magichange: πSe lee «mil prácticas de bateo» en un juego de palabras	Técnica Magichange: πSe lee «senbon nokku»: mil pelotas de entrenamiento	juego fonético	PROPUESTA	千本脳苦 se lee senbon nokku, homófono de 千本ノック, entrenamiento repetitivo de fildeo en béisbol; no bateo. Nombre usa caracteres cerebro/sufrimiento.		V45
+base/magic.dat	326	0	0x8EB2	石化ブレス	Aliento petrificante	Aliento petrificante	onomatopeya	CONSERVAR	Canto de gallina deformado, preservar.		V45
+base/magic.dat	326	1	0x8EC9	πコケェェーーーーーッ、コッコッ！！〃	π¡Cocorocóoooo, coc, coc!〃	π¡Cocorocóoooo, coc, coc!〃	onomatopeya	CONSERVAR	Canto de gallina deformado, preservar.		V45
+base/magic.dat	327	0	0x8F22	砂嵐ストーム	Tormenta de arena	Tormenta de arena	juego verbal	CONSERVAR	砂嵐 y storm redundantes, conservar descripción molesta.		V45
+base/magic.dat	327	1	0x8F39	π激しく羽ばたき迷惑にも砂嵐を巻き起こします（風属性）	πAletea con fuerza y levanta una molesta tormenta de arena (elemento viento)	πAletea con fuerza y levanta una molesta tormenta de arena (elemento viento)	juego verbal	CONSERVAR	砂嵐 y storm redundantes, conservar descripción molesta.		V45
+base/magic.dat	328	0	0x8F92	サイクロンブレス	Aliento ciclónico	Aliento ciclónico	humor	CONSERVAR	Aliento de tornado y frescura bucal.		V45
+base/magic.dat	328	1	0x8FA9	π竜巻の息吹。意外にも爽やかな口臭ω	πAliento de tornado. Sorprendentemente frescoω	πAliento de tornado. Sorprendentemente frescoω	humor	CONSERVAR	Aliento de tornado y frescura bucal.		V45
+base/magic.dat	329	0	0x9002	スーパーエッグ	Superhuevo	Superhuevo	parodia culinaria	CONSERVAR	Huevos recién puestos y ataque delicioso.		V45
+base/magic.dat	329	1	0x9019	π産みたてホヤホヤの新鮮卵で美味しく攻撃Д	πAtaca deliciosamente con huevos frescos recién puestosД	πAtaca deliciosamente con huevos frescos recién puestosД	parodia culinaria	CONSERVAR	Huevos recién puestos y ataque delicioso.		V45
+base/magic.dat	330	0	0x9072	秘技！タマゴ割り	¡Técnica secreta: romper huevos!	¡Técnica secreta: romper huevos!	humor	CONSERVAR	Técnica secreta para tarea cotidiana de romper huevos.		V45
+base/magic.dat	330	1	0x9089	魔チェンジ技：πタマゴを割る？　簡単だぜ！！〃	Técnica Magichange: π¿Romper huevos? ¡Pan comido!〃	Técnica Magichange: π¿Romper huevos? ¡Pan comido!〃	humor	CONSERVAR	Técnica secreta para tarea cotidiana de romper huevos.		V45
+base/magic.dat	331	0	0x90E2	禍鳥風月	Ave funesta, viento y luna	Calamidad, aves, viento y luna	juego gráfico	PROPUESTA	禍鳥風月 altera 花鳥風月, motivo estético de flores, aves, viento y luna, sustituyendo flor por calamidad.		V45
+base/magic.dat	331	1	0x90F9	魔チェンジ技：πためらい……そして旅立ちж	Técnica Magichange: πVacilación… y luego la partidaж	Técnica Magichange: πVacilación… y luego la partidaж	juego gráfico	CONSERVAR	禍鳥風月 altera 花鳥風月, motivo estético de flores, aves, viento y luna, sustituyendo flor por calamidad.		V45
+base/magic.dat	332	0	0x9152	デスコーン	Cono mortal	Cono mortal	onomatopeya	CONSERVAR	デスコーン y スコーン, sonido de impacto, juego fonético; mantener cono y pum.		V45
+base/magic.dat	332	1	0x9169	πスコーン！と攻撃	πAtaca con un ¡pum!	πAtaca con un ¡pum!	onomatopeya	CONSERVAR	デスコーン y スコーン, sonido de impacto, juego fonético; mantener cono y pum.		V45
+base/magic.dat	333	0	0x91C2	デススイング	Columpio mortal	Columpio mortal	pendiente	CONSERVAR_ORIGEN_PENDIENTE	Columpio mortal y comentario de desaparición, objeto de referencia no identificado.		V45
+base/magic.dat	333	1	0x91D9	π最近見なくなりましたよね	πÚltimamente ya no se ve mucho, ¿verdad?	πÚltimamente ya no se ve mucho, ¿verdad?	pendiente	CONSERVAR_ORIGEN_PENDIENTE	Columpio mortal y comentario de desaparición, objeto de referencia no identificado.		V45
+base/magic.dat	334	0	0x9232	デスパッケージ	Paquete mortal	Paquete mortal	onomatopeya	CONSERVAR	マキマキ, envolver repetidamente.		V45
+base/magic.dat	334	1	0x9249	πマキマキー！とパッケージングしてやんよ（ＨＰ吸収）	πTe envolveré dando vueltas y más vueltas (absorbe HP)	πTe envolveré dando vueltas y más vueltas (absorbe HP)	onomatopeya	CONSERVAR	マキマキ, envolver repetidamente.		V45
+base/magic.dat	335	0	0x92A2	デスウイーング	Ala mortaaal	Ala mortaaal	juego fonético	CONSERVAR	ウイーング prolonga wing; conservar ala mortaaal aunque el alargamiento cambia de posición.		V45
+base/magic.dat	335	1	0x92B9	πデスウイングは空を飛び	πEl ala mortal vuela por los cielos	πEl ala mortal vuela por los cielos	juego fonético	CONSERVAR	ウイーング prolonga wing; conservar ala mortaaal aunque el alargamiento cambia de posición.		V45
+base/magic.dat	336	0	0x9312	デススタンプ	Pisotón mortal	Pisotón mortal	humor	CONSERVAR	Preferencia por morir bajo almohadillas de gato.		V45
+base/magic.dat	336	1	0x9329	魔チェンジ技：ヾ肉球に踏まれるなら本望	Técnica Magichange: ヾSi me pisa con sus almohadillas, moriré feliz	Técnica Magichange: ヾSi me pisa con sus almohadillas, moriré feliz	humor	CONSERVAR	Preferencia por morir bajo almohadillas de gato.		V45
+base/magic.dat	337	0	0x9382	デス魔球返し	Devolución de bola demoníaca mortal	Devolución de bola demoníaca mortal	cultura deportiva	CONSERVAR	消える魔球 y habla ですタイ evocan manga de béisbol; serie exacta sin confirmar.		V45
+base/magic.dat	337	1	0x9399	魔チェンジ技：ヾ消える魔球は水に弱いですタイ	Técnica Magichange: ヾLa bola demoníaca que desaparece es débil al agua	Técnica Magichange: ヾLa bola demoníaca que desaparece es débil al agua	cultura deportiva	CONSERVAR	消える魔球 y habla ですタイ evocan manga de béisbol; serie exacta sin confirmar.		V45
+base/magic.dat	338	0	0x93F2	鬼炎斬	Tajo de llamas ogro	Tajo de llamas ogro	registro	CONSERVAR	Aviso de esquivar prolongado.		V45
+base/magic.dat	338	1	0x9409	πよけろーーっ！（炎属性）	π¡Esquivaaaa! (elemento fuego)	π¡Esquivaaaa! (elemento fuego)	registro	CONSERVAR	Aviso de esquivar prolongado.		V45
+base/magic.dat	339	0	0x9462	炎の噴水	Fuente de fuego	Fuente de fuego	juego verbal	CONSERVAR	噴水 contiene agua, contradicción con fuego explícita.		V45
+base/magic.dat	339	1	0x9479	π炎なのに噴水とはこれいかに（炎属性）	π¿Cómo puede ser una fuente de agua si es de fuego? (elemento fuego)	π¿Cómo puede ser una fuente de agua si es de fuego? (elemento fuego)	juego verbal	CONSERVAR	噴水 contiene agua, contradicción con fuego explícita.		V45
+base/magic.dat	340	0	0x94D2	螺旋炎	Espiral de llamas	Espiral de llamas	onomatopeya	CONSERVAR	Orden de arremolinarse con fuego en katakana.		V45
+base/magic.dat	340	1	0x94E9	πうずまけホノオ（炎属性）	πArremolínate, fuego (elemento fuego)	πArremolínate, fuego (elemento fuego)	onomatopeya	CONSERVAR	Orden de arremolinarse con fuego en katakana.		V45
+base/magic.dat	341	0	0x9542	シャインテイカー	Absorbesol	Absorbesol	fantasía	CONSERVAR	Absorber sol.		V45
+base/magic.dat	341	1	0x9559	π太陽を吸収して強襲します（炎属性）	πAbsorbe el sol y embiste con fuerza (elemento fuego)	πAbsorbe el sol y embiste con fuerza (elemento fuego)	fantasía	CONSERVAR	Absorber sol.		V45
+base/magic.dat	342	0	0x95B2	灼熱三段跳	Triple salto abrasador	Triple salto abrasador	juego verbal	CONSERVAR	Hop step jump sustituye jump por fire; conservar secuencia.		V45
+base/magic.dat	342	1	0x95C9	魔チェンジ技：πホップステップ、ファイヤー！（炎属性）	Técnica Magichange: π¡Salto, paso y fuego! (elemento fuego)	Técnica Magichange: π¡Hop, step… fuego! (elemento fuego)	juego verbal	PROPUESTA	Hop step jump sustituye jump por fire; conservar secuencia.		V45
+base/magic.dat	343	0	0x9622	爆炎旋風	Torbellino de llamas explosivas	Torbellino de llamas explosivas	registro	CONSERVAR	Final arcaico じゃ y pequeña autolesión térmica, humor.		V45
+base/magic.dat	343	1	0x9639	魔チェンジ技：π自分もちょっとだけ熱いんじゃ（炎属性）	Técnica Magichange: πA uno mismo también le da un poquito de calor (elemento fuego)	Técnica Magichange: πA uno mismo también le da un poquito de calor (elemento fuego)	registro	CONSERVAR	Final arcaico じゃ y pequeña autolesión térmica, humor.		V45
+base/magic.dat	344	0	0x9692	ダークボム	Bomba oscura	Bomba oscura	marcador	CONSERVAR	Descripción ？？？, conservar exactamente.		V45
+base/magic.dat	344	1	0x96A9	？？？	？？？	？？？	marcador	MARCADOR_CONSERVADO	Descripción ？？？, conservar exactamente.		V45
+base/magic.dat	345	0	0x9702	ハッピーボム	Bomba feliz	Bomba feliz	marcador	CONSERVAR	Descripción ？？？, conservar exactamente.		V45
+base/magic.dat	345	1	0x9719	？？？	？？？	？？？	marcador	MARCADOR_CONSERVADO	Descripción ？？？, conservar exactamente.		V45
+base/magic.dat	346	0	0x9772	アンラッキーボム	Bomba desafortunada	Bomba desafortunada	marcador	CONSERVAR	Descripción ？？？, conservar exactamente.		V45
+base/magic.dat	346	1	0x9789	？？？	？？？	？？？	marcador	MARCADOR_CONSERVADO	Descripción ？？？, conservar exactamente.		V45
+base/magic.dat	347	0	0x97E2	チェンジボム	Bomba de cambio	Bomba de cambio	marcador	CONSERVAR	Descripción ？？？, conservar exactamente.		V45
+base/magic.dat	347	1	0x97F9	？？？	？？？	？？？	marcador	MARCADOR_CONSERVADO	Descripción ？？？, conservar exactamente.		V45
+base/magic.dat	348	0	0x9852	プレゼントボム	Bomba de regalo	Bomba de regalo	marcador	CONSERVAR	Descripción ？？？, conservar exactamente.		V45
+base/magic.dat	348	1	0x9869	？？？	？？？	？？？	marcador	MARCADOR_CONSERVADO	Descripción ？？？, conservar exactamente.		V45
+base/magic.dat	349	0	0x98C2	魔チェンジ	Magichange	Magichange	referencia interna	CONSERVAR	Definición de Magichange, conservar.		V45
+base/magic.dat	349	1	0x98D9	武器に姿を変えて戦います	Combate transformándose en arma	Combate transformándose en arma	referencia interna	CONSERVAR	Definición de Magichange, conservar.		V45
+base/magic.dat	350	0	0x9932	アサルトスター	Estrella de asalto	Estrella de asalto	metanarrativa	CONSERVAR	Asagi, reina de personajes secundarios.		V45
+base/magic.dat	350	1	0x9949	ηサブキャラの女王の地位を確立か？	η¿Consolidará su posición de reina de los secundarios?	η¿Consolidará su posición de reina de los secundarios?	metanarrativa	CONSERVAR	Asagi, reina de personajes secundarios.		V45
+base/magic.dat	351	0	0x99A2	マジカルバレット	Bala mágica	Bala mágica	metanarrativa	CONSERVAR	Asagi sueña protagonismo, variante de bala mágica.		V45
+base/magic.dat	351	1	0x99B9	ηいつか主人公になる日を夢見て……（星属性）	ηSoñando con el día en que llegue a ser protagonista… (elemento estelar)	ηSoñando con el día en que llegue a ser protagonista… (elemento estelar)	metanarrativa	CONSERVAR	Asagi sueña protagonismo, variante de bala mágica.		V45
+base/magic.dat	352	0	0x9A12	クックック	Je, je, je	Je, je, je	registro	CONSERVAR	Risa villanesca de Gig y narrador desconcertado.		V45
+base/magic.dat	352	1	0x9A29	π「クックック」っと言われましてもね	πAunque me digas «je, je, je»…	πAunque me digas «je, je, je»…	registro	CONSERVAR	Risa villanesca de Gig y narrador desconcertado.		V45
+base/magic.dat	353	0	0x9A82	オレ様の力！	¡Mi poder supremo!	¡Mi poder supremo!	metanarrativa	CONSERVAR	Ataque amenaza con adelantar final del juego.		V45
+base/magic.dat	353	1	0x9A99	π気を抜くとエンディングを迎えてしまいそうな技	πTécnica que podría llevarte al final si bajas la guardia	πTécnica que podría llevarte al final si bajas la guardia	metanarrativa	CONSERVAR	Ataque amenaza con adelantar final del juego.		V45
+base/magic.dat	354	0	0x9AF2	やっちまえよ！	¡Acaba con ellos!	¡Acaba con ellos!	cruce NIS	CONSERVAR	Devoradores de mundos, referencia directa a Soul Nomad.		V45
+base/magic.dat	354	1	0x9B09	π三基の「世界を喰らう者」が一斉に……	πTres «Devoradores de mundos» a la vez…	πTres «Devoradores de mundos» a la vez…	cruce NIS	CONSERVAR	Devoradores de mundos, referencia directa a Soul Nomad.		V45
+base/magic.dat	355	0	0x9B62	ギグパワー超注入	Superinyección de poder Gig	Superinyección de poder Gig	metalenguaje	CONSERVAR	Nivel temporal y frase defensiva tipo tsundere de Gig.		V45
+base/magic.dat	355	1	0x9B79	魔チェンジ技：π一時的にＬＶｕｐしただけなんだからっ！	Técnica Magichange: π¡Solo te he subido el nivel temporalmente!	Técnica Magichange: π¡Solo te he subido el nivel temporalmente!	metalenguaje	CONSERVAR	Nivel temporal y frase defensiva tipo tsundere de Gig.		V45
+base/magic.dat	356	0	0x9BD2	殺神遊戯	Juego del matadioses	Juego del matadioses	registro	CONSERVAR	Juego de matar dioses, superlativos de técnica.		V45
+base/magic.dat	356	1	0x9BE9	魔チェンジ技：π無数の連激を叩き込む超抜無敵な戦技	Técnica Magichange: πTécnica de combate excepcional e invencible que asesta incontables golpes	Técnica Magichange: πTécnica de combate excepcional e invencible que asesta incontables golpes	registro	CONSERVAR	Juego de matar dioses, superlativos de técnica.		V45
+base/magic.dat	357	0	0x9C42	ミアベル技１	Técnica Miabel 1	Técnica Miabel 1	interno	CONSERVAR	Marcador de técnica Miabel 1.		V45
+base/magic.dat	357	1	0x9C59	ミアベル技１説明	Descripción de técnica Miabel 1	Descripción de técnica Miabel 1	interno	CONSERVAR	Marcador de técnica Miabel 1.		V45
+base/magic.dat	358	0	0x9CB2	ミアベル技２	Técnica Miabel 2	Técnica Miabel 2	interno	CONSERVAR	Marcador de técnica Miabel 2.		V45
+base/magic.dat	358	1	0x9CC9	ミアベル技２説明	Descripción de técnica Miabel 2	Descripción de técnica Miabel 2	interno	CONSERVAR	Marcador de técnica Miabel 2.		V45
+base/magic.dat	359	0	0x9D22	ミアベル技３	Técnica Miabel 3	Técnica Miabel 3	interno	CONSERVAR	Marcador de técnica Miabel 3.		V45
+base/magic.dat	359	1	0x9D39	ミアベル技３説明	Descripción de técnica Miabel 3	Descripción de técnica Miabel 3	interno	CONSERVAR	Marcador de técnica Miabel 3.		V45
+base/magic.dat	360	0	0x9D92	アッシュ技１	Técnica Ash 1	Técnica Ash 1	interno	CONSERVAR	Marcador de técnica Ash 1.		V45
+base/magic.dat	360	1	0x9DA9	アッシュ技１	Técnica Ash 1	Técnica Ash 1	interno	CONSERVAR	Marcador de técnica Ash 1.		V45
+base/magic.dat	361	0	0x9E02	アッシュ技２	Técnica Ash 2	Técnica Ash 2	interno	CONSERVAR	Marcador de técnica Ash 2.		V45
+base/magic.dat	361	1	0x9E19	アッシュ技２	Técnica Ash 2	Técnica Ash 2	interno	CONSERVAR	Marcador de técnica Ash 2.		V45
+base/magic.dat	362	0	0x9E72	アッシュ技３	Técnica Ash 3	Técnica Ash 3	interno	CONSERVAR	Marcador de técnica Ash 3.		V45
+base/magic.dat	362	1	0x9E89	アッシュ技３	Técnica Ash 3	Técnica Ash 3	interno	CONSERVAR	Marcador de técnica Ash 3.		V45
+base/magic.dat	363	0	0x9EE2	魔神ハナコ技１	Técnica deidad demoníaca Hanako 1	Técnica deidad demoníaca Hanako 1	interno	CONSERVAR	Marcador de técnica Hanako 1.		V45
+base/magic.dat	363	1	0x9EF9	魔神ハナコ技１	Técnica deidad demoníaca Hanako 1	Técnica deidad demoníaca Hanako 1	interno	CONSERVAR	Marcador de técnica Hanako 1.		V45
+base/magic.dat	364	0	0x9F52	魔神ハナコ技２	Técnica deidad demoníaca Hanako 2	Técnica deidad demoníaca Hanako 2	interno	CONSERVAR	Marcador de técnica Hanako 2.		V45
+base/magic.dat	364	1	0x9F69	魔神ハナコ技２	Técnica deidad demoníaca Hanako 2	Técnica deidad demoníaca Hanako 2	interno	CONSERVAR	Marcador de técnica Hanako 2.		V45
+base/magic.dat	365	0	0x9FC2	魔神ハナコ技３	Técnica deidad demoníaca Hanako 3	Técnica deidad demoníaca Hanako 3	interno	CONSERVAR	Marcador de técnica Hanako 3.		V45
+base/magic.dat	365	1	0x9FD9	魔神ハナコ技３	Técnica deidad demoníaca Hanako 3	Técnica deidad demoníaca Hanako 3	interno	CONSERVAR	Marcador de técnica Hanako 3.		V45
+base/magic.dat	366	0	0xA032	パティ	Patty	Patty	cruce NIS	CONSERVAR	Patty, técnica de Marona; descripción provisional, no completar sin variante.		V45
+base/magic.dat	366	1	0xA049	マローネ技１	Técnica Marona 1	Técnica Marona 1	cruce NIS	CONSERVAR	Patty, técnica de Marona; descripción provisional, no completar sin variante.		V45
+base/magic.dat	367	0	0xA0A2	コンファイン！	¡Confine!	¡Confine!	cruce NIS	CONSERVAR	Confine, mecánica de invocación de Phantom Brave; descripción provisional.		V45
+base/magic.dat	367	1	0xA0B9	マローネ技２	Técnica Marona 2	Técnica Marona 2	cruce NIS	CONSERVAR	Confine, mecánica de invocación de Phantom Brave; descripción provisional.		V45
+base/magic.dat	368	0	0xA112	シャルトルーズ！	¡Chartreuse!	¡Chartreuse!	cruce NIS	CONSERVAR	Chartreuse, nombre de técnica de Marona; descripción provisional.		V45
+base/magic.dat	368	1	0xA129	マローネ技３	Técnica Marona 3	Técnica Marona 3	cruce NIS	CONSERVAR	Chartreuse, nombre de técnica de Marona; descripción provisional.		V45
+base/magic.dat	369	0	0xA182	ゼタビーム	Rayo Zetta	Rayo Zetta	referencia interna	CONSERVAR	Repetición íntegra del registro 167.		V45
+base/magic.dat	369	1	0xA199	πビームは、いつの時代も男の憧れですよ（星属性）	πLos rayos han sido siempre el sueño de los hombres (elemento estelar)	πLos rayos han sido siempre el sueño de los hombres (elemento estelar)	referencia interna	CONSERVAR	Repetición íntegra del registro 167.		V45
+base/magic.dat	370	0	0xA1F2	ゼタビィィィィム	Rayoooo Zetta	Rayoooo Zetta	metalenguaje	CONSERVAR	Repetición íntegra de registro 168, preservar vocales.		V45
+base/magic.dat	370	1	0xA209	πビィィィィムと伸ばした分だけ飛距離増加（星属性）	πEl alcance aumenta tanto como alargues el «rayoooo» (elemento estelar)	πEl alcance aumenta tanto como alargues el «rayoooo» (elemento estelar)	metalenguaje	CONSERVAR	Repetición íntegra de registro 168, preservar vocales.		V45
+base/magic.dat	371	0	0xA262	オメガドライブ	Impulso omega	Impulso omega	referencia interna	CONSERVAR	Repetición íntegra del registro 169.		V45
+base/magic.dat	371	1	0xA279	π宇宙最強魔王の真の力を見よ！	π¡Contempla el verdadero poder del rey demonio más fuerte del universo!	π¡Contempla el verdadero poder del rey demonio más fuerte del universo!	referencia interna	CONSERVAR	Repetición íntegra del registro 169.		V45
