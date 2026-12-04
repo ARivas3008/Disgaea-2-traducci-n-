@@ -1,0 +1,6 @@
+clave	antes	después	motivo
+2003031|talk17_jp.dat|48|0x4CD6	El Escuadrón Malvado Akuranger	El Escuadrón Maligno Akuranger	Unificar nombre del escuadrón Akuranger con evento 1702.
+2002253|talk01_jp.dat|570|0x1B170	¡Déjenlo en nuestras manos, gozaru!	¡Dejadlo en nuestras manos, gozaru!	Restituir imperativo arcaico plural coherente con Yukimaru.
+1403|talk00.dat|1582|0x31032	Procura que esa afición tuya al combate sirva de algo de vez en cuando.	Procura que ese fanático de los combates sirva de algo de vez en cuando.	Asagi como personaje de otro juego; recuperar segundo fanático de los combates.
+1305|talk13_jp.dat|928|0x2AB4F	¿Acaso buscáis la muerte?	¿Acaso buscáis la muerte, gozaru?	Fubuki usa registro sobrio; restituir variante negativa de gozaru a Yukimaru.
+1110|talk11_jp.dat|934|0x2BD01	¡Percibo un poder aterrador!	¡Percibo un poder aterrador, gozaru!	Restituir segundo gozaru, omitido en percepción del poder.
