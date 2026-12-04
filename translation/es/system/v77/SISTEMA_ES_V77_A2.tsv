@@ -276,8 +276,8 @@ base/charhelp.dat	98	0	0x3A38	パネル上のキャラが	Los personajes sobre e
 base/charhelp.dat	98	1	0x3A6A	毎ターン、ランダムにワープします。	se teletransportan al azar cada turno.	PROVISIONAL_SISTEMA
 base/charhelp.dat	99	0	0x3AD0	パネル上を通過できなくなります。	No se puede atravesar el panel.	PROVISIONAL_SISTEMA
 base/charhelp.dat	99	1	0x3B02	（投げても進入不可）	(Tampoco se puede entrar mediante lanzamiento).	PROVISIONAL_SISTEMA
-base/charhelp.dat	100	0	0x3B68	パネル上のキャラを	Al derrotar a los personajes sobre el panel	PROVISIONAL_SISTEMA
-base/charhelp.dat	100	1	0x3B9A	持ち上げることができなくなります。	No se puede levantar.	PROVISIONAL_SISTEMA
+base/charhelp.dat	100	0	0x3B68	パネル上のキャラを	Los personajes sobre el panel	PROVISIONAL_SISTEMA
+base/charhelp.dat	100	1	0x3B9A	持ち上げることができなくなります。	no se pueden levantar.	PROVISIONAL_SISTEMA
 base/charhelp.dat	101	0	0x3C00	パネル上での色変化を禁止します。	Prohíbe el cambio de color del panel.	PROVISIONAL_SISTEMA
 base/charhelp.dat	102	0	0x3C98	パネル上の味方キャラだけに	Solo a los aliados sobre el panel	PROVISIONAL_SISTEMA
 base/charhelp.dat	102	1	0x3CCA	毎ターン、ダメージを与えます。	les inflige daño cada turno.	PROVISIONAL_SISTEMA
