@@ -1,0 +1,73 @@
+{
+  "version": "V92-P02",
+  "source": "MASTER 95feb2905f2f15e8c5ab4dd67d56ef2b9c945a45",
+  "verified_base_start_sha256": "16ee1a4d54e714a4583db53b88574573f3a11074506fb31f77ee822840860b18",
+  "structural_comparison": "Actual base START decoded locally. Each conservative slot had NUL and zero padding. Nonempty original strings and offsets agree with the master by counts, offsets and FNV-1a sequence checks; exact per-record verification implemented in tool.",
+  "tables": [
+    {
+      "resource": "HABIT.dat",
+      "records": 125,
+      "estimated_fit": 124,
+      "estimated_blocked": 1,
+      "jp_fnv": "80051494"
+    },
+    {
+      "resource": "char.dat",
+      "records": 1000,
+      "estimated_fit": 946,
+      "estimated_blocked": 54,
+      "jp_fnv": "77a91900"
+    },
+    {
+      "resource": "charhelp.dat",
+      "records": 431,
+      "estimated_fit": 244,
+      "estimated_blocked": 187,
+      "jp_fnv": "565d12b6"
+    },
+    {
+      "resource": "dungeon.dat",
+      "records": 218,
+      "estimated_fit": 73,
+      "estimated_blocked": 145,
+      "jp_fnv": "ef1c4340"
+    },
+    {
+      "resource": "magic.dat",
+      "records": 744,
+      "estimated_fit": 410,
+      "estimated_blocked": 334,
+      "jp_fnv": "d494b886"
+    },
+    {
+      "resource": "mitem.dat",
+      "records": 1216,
+      "estimated_fit": 735,
+      "estimated_blocked": 481,
+      "jp_fnv": "d5669ed2"
+    },
+    {
+      "resource": "music.dat",
+      "records": 172,
+      "estimated_fit": 170,
+      "estimated_blocked": 2,
+      "jp_fnv": "50b4a715"
+    }
+  ],
+  "actual_local_dungeon_probe": {
+    "records": 218,
+    "written": 73,
+    "blocked": 145,
+    "original_sha256": "8d33971bf4db3746b3dba5ed0588f5fd5ed48a70781d62398ea0f674f2f659b7",
+    "patched_sha256": "17c82f3b8f02ae23cfa64b342081b71d5b5a15f0194125a7a4deaa1a1f6802e8",
+    "output_start_sha256": "e32d13489e62db524e5975e8c1f61e5e9abfc6149beb28df2df74004dca9085a",
+    "output_bytes": 5014197,
+    "lzs_roundtrip": true,
+    "nontext_unchanged": true,
+    "font_applied": false,
+    "runtime_certified": false,
+    "es_fnv": "4a971b",
+    "method": "Local equivalent probe, not invocation of committed script. Full ES sequence verified by FNV; JP sequence verified by FNV. All inserted strings reread with V91 code mapping."
+  },
+  "limitations": "Fit counts for other tables are estimates from editorial character lengths, not actual native insertion. No PPSSPP, ISO replacement, font integration in dungeon probe, pointer relocation, DLC, or narrative insertion."
+}
