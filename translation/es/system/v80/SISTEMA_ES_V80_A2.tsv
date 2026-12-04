@@ -27,7 +27,7 @@ base/charhelp.dat	8	0	0x4C8	堕天使として魔界で研修中の天使。	Án
 base/charhelp.dat	8	1	0x4FA	すべてを愛で包み込もうとする愛マニア。	Fanática del amor que pretende envolverlo todo en afecto.	PROVISIONAL_SISTEMA
 base/charhelp.dat	8	2	0x52C	回復魔法を使用した際の効果が高い。	Potencia los efectos de la magia curativa.	PROVISIONAL_SISTEMA
 base/charhelp.dat	9	0	0x560	アデルの弟で、思春期の男の子。	Hermano de Adell, un chico en plena adolescencia.	PROVISIONAL_SISTEMA
-base/charhelp.dat	9	1	0x592	魔王ゼノンの呪いで頭にツノが生えている。	La maldición de Zenon le hizo crecer cuernos en la cabeza.	PROVISIONAL_SISTEMA
+base/charhelp.dat	9	1	0x592	魔王ゼノンの呪いで頭にツノが生えている。	La maldición del rey demonio Zenon le hizo crecer cuernos en la cabeza.	PROVISIONAL_SISTEMA
 base/charhelp.dat	9	2	0x5C4	危機に陥るとＤＥＦとＲＥＳがＵＰする。	En peligro, aumentan DEF y RES.	PROVISIONAL_SISTEMA
 base/charhelp.dat	10	0	0x5F8	アデルの妹で、おしゃまな女の子。	Hermana de Adell, una niña precoz.	PROVISIONAL_SISTEMA
 base/charhelp.dat	10	1	0x62A	将来の夢はセクシーな悪魔になること？	¿Sueña con convertirse en una demonio sensual?	PROVISIONAL_SISTEMA
@@ -363,7 +363,7 @@ base/charhelp.dat	139	1	0x52C2	愛くるしい姿で魔物の敵意を和らげ�
 base/charhelp.dat	139	2	0x52F4	移動マスの数だけダメージがＵＰする。	El daño aumenta por cada casilla recorrida.	PROVISIONAL_SISTEMA
 base/charhelp.dat	140	0	0x5328	灼熱の肉体を持つ炎の魔神。	Deidad demoníaca de fuego con un cuerpo abrasador.	PROVISIONAL_SISTEMA
 base/charhelp.dat	140	1	0x535A	激しい戦いが更なる力を呼ぶ。	Las batallas intensas despiertan más poder.	PROVISIONAL_SISTEMA
-base/charhelp.dat	140	2	0x538C	マップ上の味方炎帝族の数だけ能力ＵＰ。	Aumenta capacidades por cada aliado del clan Entei en el mapa.	PROVISIONAL_SISTEMA
+base/charhelp.dat	140	2	0x538C	マップ上の味方炎帝族の数だけ能力ＵＰ。	Aumenta capacidades por cada emperador de las llamas aliado en el mapa.	PROVISIONAL_SISTEMA
 base/charhelp.dat	141	0	0x53C0	地球防衛軍の技術で作られたロボット。	Robot construido con tecnología de la Fuerza de Defensa de la Tierra.	PROVISIONAL_SISTEMA
 base/charhelp.dat	141	1	0x53F2	命令に忠実で、過酷な状況も意に介さない。	Obedece fielmente las órdenes sin importarle las condiciones adversas.	PROVISIONAL_SISTEMA
 base/charhelp.dat	141	2	0x5424	移動せず通常攻撃をすると、二回攻撃する。	Si ataca normalmente sin moverse, ataca dos veces.	PROVISIONAL_SISTEMA
@@ -378,7 +378,7 @@ base/charhelp.dat	144	1	0x55BA	ショーを邪魔する奴は死ねば良いと�
 base/charhelp.dat	144	2	0x55EC	危機に陥るとクリティカル時のダメージがＵＰ。	En peligro, aumenta el daño de los golpes críticos.	PROVISIONAL_SISTEMA
 base/charhelp.dat	145	0	0x5620	言わずと知れた大女優。	La gran actriz de todos conocida.	PROVISIONAL_SISTEMA
 base/charhelp.dat	145	1	0x5652	実はアクターレの大ファンらしい。	Al parecer, es una gran fan de Axel.	PROVISIONAL_SISTEMA
-base/charhelp.dat	145	2	0x5684	マップ上の味方炎帝族の数だけ能力ＵＰ。	Aumenta capacidades por cada aliado del clan Entei en el mapa.	PROVISIONAL_SISTEMA
+base/charhelp.dat	145	2	0x5684	マップ上の味方炎帝族の数だけ能力ＵＰ。	Aumenta capacidades por cada emperador de las llamas aliado en el mapa.	PROVISIONAL_SISTEMA
 base/charhelp.dat	146	0	0x56B8	天使の中でも珍しい、筋金入りのマゾ。	Masoquista empedernido, algo raro entre los ángeles.	PROVISIONAL_SISTEMA
 base/charhelp.dat	146	1	0x56EA	刺激的な出来事が大好き￥	Le encantan las situaciones excitantes￥	PROVISIONAL_SISTEMA
 base/charhelp.dat	146	2	0x571C	隣接する味方が受ける無属性攻撃を軽減。	Reduce los ataques sin elemento que reciben los aliados adyacentes.	PROVISIONAL_SISTEMA
@@ -388,7 +388,7 @@ base/charhelp.dat	147	2	0x57B4	毎ターンＨＰが一定値回復する。	Rec
 base/charhelp.dat	148	0	0x57E8	ワガママで、すぐに駄々をこねる困ったちゃん。	Niño caprichoso que monta berrinches enseguida.	PROVISIONAL_SISTEMA
 base/charhelp.dat	148	1	0x581A	口癖は「痛いよ～骨が折れた～！」	Su frase habitual: «¡Me dueleee, me rompí un hueso!».	PROVISIONAL_SISTEMA
 base/charhelp.dat	148	2	0x584C	水属性の攻撃を無効化する。	Anula los ataques de elemento agua.	PROVISIONAL_SISTEMA
-base/charhelp.dat	149	0	0x5880	周辺の家を取り壊すために走り回る地上げ屋。	Especulador que va de un lado a otro para derribar viviendas.	PROVISIONAL_SISTEMA
+base/charhelp.dat	149	0	0x5880	周辺の家を取り壊すために走り回る地上げ屋。	Especulador inmobiliario que va de un lado a otro para derribar viviendas.	PROVISIONAL_SISTEMA
 base/charhelp.dat	149	1	0x58B2	従わない住人にはキタナイ手も使う。	Recurre a métodos sucios con los vecinos que no obedecen.	PROVISIONAL_SISTEMA
 base/charhelp.dat	149	2	0x58E4	邪悪なオーラで物理攻撃のダメージを軽減する。	Su aura maligna reduce el daño de ataques físicos.	PROVISIONAL_SISTEMA
 base/charhelp.dat	150	0	0x5918	地上げ屋の部下。	Subordinado del especulador inmobiliario.	PROVISIONAL_SISTEMA
@@ -412,7 +412,7 @@ base/charhelp.dat	155	2	0x5C74	絶対に攻撃を命中させる能力を持つ�
 base/charhelp.dat	156	0	0x5CA8	スタッフを管理する責任者。	Responsable de dirigir al personal.	PROVISIONAL_SISTEMA
 base/charhelp.dat	156	1	0x5CDA	言う事を聞かないお客様に容赦なく鉄槌を下す。	Castiga sin piedad a los clientes desobedientes.	PROVISIONAL_SISTEMA
 base/charhelp.dat	156	2	0x5D0C	絶対に攻撃を命中させる能力を持つ。	Posee la capacidad de acertar siempre sus ataques.	PROVISIONAL_SISTEMA
-base/charhelp.dat	157	0	0x5D40	チビッコハウスの園長先生。	Director de la Casa de los Pequeños.	PROVISIONAL_SISTEMA
+base/charhelp.dat	157	0	0x5D40	チビッコハウスの園長先生。	Director del Hogar infantil.	PROVISIONAL_SISTEMA
 base/charhelp.dat	157	1	0x5D72	子供たちの良き理解者であり、遊び相手。	Comprende a los niños y juega con ellos.	PROVISIONAL_SISTEMA
 base/charhelp.dat	157	2	0x5DA4	毎ターンＳＰが一定値回復する。	Recupera una cantidad fija de SP cada turno.	PROVISIONAL_SISTEMA
 base/charhelp.dat	158	0	0x5DD8	ディナーショーの司会者。	Presentador del espectáculo con cena.	PROVISIONAL_SISTEMA
@@ -420,7 +420,7 @@ base/charhelp.dat	158	1	0x5E0A	陽気な語り口調でお客様に大人気。	
 base/charhelp.dat	158	2	0x5E3C	連携に参加するとダメージがＵＰする。	Al participar en ataques en equipo, aumenta el daño.	REVISION_TERMINO_V22
 base/charhelp.dat	159	0	0x5E70	アクターレに襲い掛かるコワモテの悪漢。	Malhechor de aspecto temible que ataca a Axel.	PROVISIONAL_SISTEMA
 base/charhelp.dat	159	1	0x5EA2	アクターレの勘違いなのか。真相は……？	¿Será un malentendido de Axel? La verdad…	PROVISIONAL_SISTEMA
-base/charhelp.dat	159	2	0x5ED4	マップ上の味方炎帝族の数だけ能力ＵＰ。	Aumenta capacidades por cada aliado del clan Entei en el mapa.	PROVISIONAL_SISTEMA
+base/charhelp.dat	159	2	0x5ED4	マップ上の味方炎帝族の数だけ能力ＵＰ。	Aumenta capacidades por cada emperador de las llamas aliado en el mapa.	PROVISIONAL_SISTEMA
 base/charhelp.dat	160	0	0x5F08	数年越しで主人公の座を待ち続ける少女。	Chica que lleva años esperando ser protagonista.	PROVISIONAL_SISTEMA
 base/charhelp.dat	160	1	0x5F3A	永遠の隠しキャラから解放されるのか？	¿Dejará de ser eternamente un personaje oculto?	PROVISIONAL_SISTEMA
 base/charhelp.dat	160	2	0x5F6C	マップ上の味方男性キャラの数だけ能力ＵＰ。	Aumenta sus capacidades por cada aliado masculino en el mapa.	PROVISIONAL_SISTEMA
@@ -506,7 +506,7 @@ base/zukan.dat	8	0	0xC2C	咎人	Pecador	PROVISIONAL_SISTEMA
 base/zukan.dat	8	1	0xC41	魔界でも特に凶悪な罪を犯した者達の事を	Se llama «pecadores» a quienes han cometido	PROVISIONAL_SISTEMA
 base/zukan.dat	8	2	0xC6E	『咎人』と言う。　魔界でも特殊な刑務所	delitos especialmente atroces en el mundo demoníaco.	PROVISIONAL_SISTEMA
 base/zukan.dat	8	3	0xC9B	で日々過酷な肉体労働をしており、罪を償	Cumplen trabajos físicos extenuantes en prisiones especiales	PROVISIONAL_SISTEMA
-base/zukan.dat	8	4	0xCC8	う為に魔界裁判所の命令で戦場に参加する。	y van al campo de batalla por orden del Tribunal para expiar sus delitos.	PROVISIONAL_SISTEMA
+base/zukan.dat	8	4	0xCC8	う為に魔界裁判所の命令で戦場に参加する。	y van al campo de batalla por orden del Tribunal Demoníaco para expiar sus delitos.	PROVISIONAL_SISTEMA
 base/zukan.dat	8	5	0xCF5	脱走等を防ぐため、武器や魔法を禁止し、	Para impedir fugas, se les prohíben armas y magia	PROVISIONAL_SISTEMA
 base/zukan.dat	8	6	0xD22	素手での戦闘のみを許される。	y solo se les permite combatir con las manos desnudas.	PROVISIONAL_SISTEMA
 base/zukan.dat	8	7	0xD4F	制限はあるものの、刑務所での肉体労働よ	Pese a estas restricciones, parecen divertirse más	PROVISIONAL_SISTEMA
@@ -775,7 +775,7 @@ base/zukan.dat	37	8	0x3970	さを思い知るだけだろう。	descubrir tu pro
 base/zukan.dat	38	0	0x39A4	量産型兵器	Arma de producción en serie	PROVISIONAL_SISTEMA
 base/zukan.dat	38	1	0x39B9	見た目はカーチスだが中身はロボット。	Tiene el aspecto de Kurtis, pero por dentro es un robot.	PROVISIONAL_SISTEMA
 base/zukan.dat	38	2	0x39E6	悪に染まった地球防衛軍が、サイボーグだ	La Fuerza de Defensa de la Tierra, corrompida por el mal,	PROVISIONAL_SISTEMA
-base/zukan.dat	38	3	0x3A13	った地球勇者カーチスの情報を悪用し、量	usó indebidamente los datos del héroe terrestre cíborg Kurtis	PROVISIONAL_SISTEMA
+base/zukan.dat	38	3	0x3A13	った地球勇者カーチスの情報を悪用し、量	usó indebidamente los datos del héroe de la Tierra cíborg Kurtis	PROVISIONAL_SISTEMA
 base/zukan.dat	38	4	0x3A40	産型の兵器として作り出した物。	para fabricar armas en serie.	PROVISIONAL_SISTEMA
 base/zukan.dat	38	5	0x3A6D	大事な心が欠けているとして欠陥品の烙印	Al carecer del corazón indispensable, se le tildó de defectuoso;	PROVISIONAL_SISTEMA
 base/zukan.dat	38	6	0x3A9A	を押され、怒りに任せてカーチスを執念深	lleno de ira, persigue obstinadamente a Kurtis.	PROVISIONAL_SISTEMA
@@ -1172,7 +1172,7 @@ base/magic.dat	193	1	0x5499	魔チェンジ技：πぐるぐる、ぐるぐる�
 base/magic.dat	194	0	0x54F2	インスクライブ	Inscripción	PROVISIONAL_SISTEMA
 base/magic.dat	194	1	0x5509	魔チェンジ技：π中ボスの名を刻み付けます	Técnica Magichange: πGraba el nombre del jefe intermedio	PROVISIONAL_SISTEMA
 base/magic.dat	195	0	0x5562	ゴードンスパーク	Chispa Gordon	PROVISIONAL_SISTEMA
-base/magic.dat	195	1	0x5579	π星々に願いを込めた地球勇者ゴードンの必殺技	πTécnica definitiva del héroe terrestre Gordon, con un deseo dirigido a las estrellas	PROVISIONAL_SISTEMA
+base/magic.dat	195	1	0x5579	π星々に願いを込めた地球勇者ゴードンの必殺技	πTécnica definitiva del héroe de la Tierra Gordon, con un deseo dirigido a las estrellas	PROVISIONAL_SISTEMA
 base/magic.dat	196	0	0x55D2	マグネチック	Magnético	PROVISIONAL_SISTEMA
 base/magic.dat	196	1	0x55E9	魔チェンジ技：πビビビ……この攻撃から逃れられるかな？	Técnica Magichange: πBzzzz… ¿Podrás escapar de este ataque?	PROVISIONAL_SISTEMA
 base/magic.dat	197	0	0x5642	ディメンジョン	Dimensión	PROVISIONAL_SISTEMA
