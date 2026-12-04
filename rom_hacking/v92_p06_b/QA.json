@@ -1,0 +1,28 @@
+{
+  "version": "V92-P06-B",
+  "scope": "38 previously excluded environment messages; independent static experiment",
+  "source_pack_sha256": "9fdf5b66163047b999d84519a8e26d4c1405a4471d3bed3b1c1b9183f1d68812",
+  "master_blob": "95feb2905f2f15e8c5ab4dd67d56ef2b9c945a45",
+  "source_sequence_fnv1a": "24c5e327",
+  "output_pack_sha256": "3d41572c81074952d61e783265fc0fefbe40b1cfc4d79ee588c48afc2f6b3190",
+  "output_bytes": 3364941,
+  "editorial_entries": 38,
+  "native_records": 425,
+  "talk_files": 17,
+  "other_records_unchanged": 13723,
+  "other_members_unchanged": 17,
+  "one_page": 38,
+  "multiple_pages": 0,
+  "width_candidate": 272,
+  "rows_candidate": 3,
+  "editorial_annotation_excluded": " [Comilla inicial ausente en la fuente.]",
+  "marker_pending_records": [
+    530,
+    349,
+    560,
+    596
+  ],
+  "runtime_certified": false,
+  "release_ready": false,
+  "execution": "Actual local Python test on recovered ISO SCRIPTPACK. Master transferred sequence matched FNV1a; JP native extracted lines matched per-entry FNV1a. Reversible byte deltas, native header and other record checks, NISPACK member reread. Published CLI not executed end to end."
+}
