@@ -1,5 +1,5 @@
 DISGAEA 2 PORTABLE
-GUION ESPAÑOL CONSOLIDADO — REVISIÓN EDITORIAL V35
+GUION ESPAÑOL CONSOLIDADO — REVISIÓN EDITORIAL V36
 
 Traducción directa del japonés. ISO ULJS00183 y DLC japoneses.
 Fuente: script/DISGAEA2_Game_Script_JP_DLC.txt (blob 432745937bc609b6cb23f56b2adc2e2eda58ac2f).
@@ -3849,7 +3849,7 @@ Interlocutor no identificado: ¡¡Viva!! ¡¡Viva!!
 ========================================================================
 
 [Evento 1110 | talk11_jp.dat | registro 934 | 0x2BD01 | 1 ocurrencia]
-Yukimaru: ¡¿Q-qué es esto, gozaru?! ¡Percibo un poder aterrador!
+Yukimaru: ¡¿Q-qué es esto, gozaru?! ¡Percibo un poder aterrador, gozaru!
 Adell: ¡¿El falso Zenon?!
 Interlocutor no identificado: ¡¡JA, JA, JA, JA, JA!!
 Etna: Esa risa tan idiota... ¡No puede ser!
@@ -4283,7 +4283,7 @@ Directora: No esperaba menos de ti, Axel, cariño. No luchar personalmente y end
 [Evento 1305 | talk13_jp.dat | registro 928 | 0x2AB4F | 1 ocurrencia]
 Yukimaru: ¡Hermano! ¡¿Estáis bien, gozaru?!
 Fubuki: ¿Yukimaru...? ¿Por qué has venido?
-Yukimaru: ¡¿Y vos qué pretendéis hacer en semejante estado, gozaru?! ¿Acaso buscáis la muerte?
+Yukimaru: ¡¿Y vos qué pretendéis hacer en semejante estado, gozaru?! ¿Acaso buscáis la muerte, gozaru?
 Fubuki: ...No me importa perder la vida si con ello cumplo mi misión. Además, basta con que muera yo.
 Yukimaru: ¡Hermano! ¡Aunque venguéis a nuestro clan a costa de vuestra vida, nuestros difuntos no se alegrarán de ello!
 Fubuki: Yukimaru... ¿Qué dices? El verdadero ninja cumple su misión aun a costa de su vida. Eso es lo que nos han enseñado, ¿no...?
@@ -4708,7 +4708,7 @@ Rozalin: En tal caso, ¿qué te parecería combatir contra nosotros? Quizá pued
 Asagi: ¿D-de verdad les parece bien?
 Rozalin: Sí, por supuesto. Por fortuna, contamos con un fanático de los combates.
 Adell: ¿Lo dices por mí?
-Rozalin: Naturalmente. ¿Por quién más? Procura que esa afición tuya al combate sirva de algo de vez en cuando.
+Rozalin: Naturalmente. ¿Por quién más? Procura que ese fanático de los combates sirva de algo de vez en cuando.
 Adell: ...Está bien. Pero no pienso contenerme. Mi manera de luchar es tomarme siempre en serio los combates.
 Asagi: ¡M-muchas gracias! ¡Cuento con ustedes!
 
@@ -9165,7 +9165,7 @@ Interlocutor no identificado (rostro 2900): Aunque hayamos adquirido el aspecto 
 
 [Evento 2002253 | talk01_jp.dat | registro 570 | 0x1B170 | 13 ocurrencias]
 Interlocutor no identificado (rostro 2900): ¡Mucho ánimo! ¡La paz del mundo depende de ustedes!
-Yukimaru: ¡Entendido! ¡Déjenlo en nuestras manos, gozaru!
+Yukimaru: ¡Entendido! ¡Dejadlo en nuestras manos, gozaru!
 Interlocutor no identificado (rostro 2900): Ay, no, era broma. Si el mundo viviera en paz, sería aburrido.
 
 [Evento 2002253 | talk01_jp.dat | registro 571 | 0x1B241 | 13 ocurrencias]
@@ -10020,7 +10020,7 @@ Hay una tumba.
 «Aquí yace Richard».
 
 [Evento 2003031 | talk17_jp.dat | registro 48 | 0x4CD6 | 4 ocurrencias]
-Interlocutor no identificado (rostro 2991): El Escuadrón Malvado Akuranger es muy popular entre los niños. Aunque también entre las mujeres jóvenes.
+Interlocutor no identificado (rostro 2991): El Escuadrón Maligno Akuranger es muy popular entre los niños. Aunque también entre las mujeres jóvenes.
 
 [Evento 2003032 | talk17_jp.dat | registro 49 | 0x4D51 | 4 ocurrencias]
 Axel: Eso es un problema. Quizá mis admiradores se agolpen en la mansión Axel. Por favor, hazte el desentendido.
