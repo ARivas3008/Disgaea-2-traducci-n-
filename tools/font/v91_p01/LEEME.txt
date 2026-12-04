@@ -1,0 +1,13 @@
+V91-P01 — Prototipo nativo de glifos españoles para Disgaea 2 Portable ULJS00183
+Fuente: START_JP.LZS SHA-256 16ee1a4d54e714a4583db53b88574573f3a11074506fb31f77ee822840860b18
+31 glifos nuevos en celdas 2490–2520; 27 códigos privados CP932 F040–F05A; cuatro ASCII (?, q, v, z).
+Se conservan las celdas 0–2489, la paleta de ambas texturas y los demás recursos de START_JP.
+Los acentos se construyen reutilizando muestras de píxeles de /, i, ～ y －. Las mayúsculas se ajustan verticalmente por vecino más cercano para mantener la línea base. Las métricas son heredadas o propuestas según el glifo.
+La vista es una ampliación 5x del atlas, no una captura del juego.
+Requisitos: Python 3, numpy, Pillow.
+  python -m pip install numpy Pillow
+  python crear_glifos_v91.py "ruta a ISO o ZIP japonés" salida
+La herramienta crea START_JP_V91_P01.dec localmente, un START_JP descomprimido modificado, no una ISO ni un parche ejecutable.
+No se distribuyen archivos de fuente originales ni modificados completos.
+Pendiente: prueba del mapeo F0xx y ASCII, anchura/espaciado, recompresión LZS, reinserción ISO y PPSSPP.
+El ZIP original montado carece de directorio central y está truncado; se pudo recuperar íntegro START_JP.LZS del flujo DEFLATE y se verificó su SHA-256 contra la auditoría del repositorio. No se certifica el ZIP completo.
