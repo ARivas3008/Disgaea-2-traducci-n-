@@ -5599,9 +5599,9 @@ Axel: ¡JA, JA, JA, JA, JA! ¡¡Has bajado la guardia!!
 Interlocutor no identificado (rostro 3027): ¡¡¡Q-QUÉ JUEGO TAN SUCIO!!!
 
 [Evento 2007 | talk20_jp.dat | registro 459 | 0x1D646 | 1 ocurrencia]
-Axel: ¿Qué tal? ¡Así demuestra un héroe oscuro de lo que es capaz!
+Axel: ¿Qué tal? ¡Así demuestra el héroe oscuro de lo que es capaz!
 Interlocutor no identificado (rostro 3025): ¡Vaya, eres increíble! ¡Esa astucia tan rastrera mola mucho más que los Akuranger!
-Interlocutor no identificado (rostro 3026): Oye, oye, ¿no tienes algún accesorio para transformarse? ¡Si tienes uno, dámelo! ¡¡Gratis!!
+Interlocutor no identificado (rostro 3026): Oye, oye, ¿no tienes algún accesorio para transformarte? ¡Si tienes uno, dámelo! ¡¡Gratis!!
 Axel: Vaya, vaya, ¿qué les pasa, mocosos? Si se me pegan tanto, acabaré derrotándolos sin querer.
 Hermano de Axel: ¡Hermano...!
 Axel: ¿Lo has visto, Aktareon? ¿Qué tal? Tu hermano ha estado genial, ¿verdad?
@@ -5613,17 +5613,17 @@ Interlocutor no identificado (rostro 3020): ¿Te han entrado ganas de tener una 
 Interlocutor no identificado (rostro 3023): Sí. Un poquito. [sonrojo] [￥]
 Directora: Aquí estabas, Axel. Está a punto de vencerse el plazo para lo de Veldime. ¿Lo has reconsiderado?
 Axel: ...Oye, directora. Un héroe oscuro es quien ríe el último, sea cual sea el medio que emplee, ¿verdad?
-Directora: Sí... Eran palabras que tú mismo repetías mucho antes.
+Directora: Sí... Era lo que siempre solías decir.
 Axel: ¡Bien, ya lo he decidido, directora! ¡Me voy a Veldime!
 Directora: ¡Axel...!
 Axel: ¡Qué importa que sea un pueblo perdido! ¡Qué importa que sea un programa de viajes! ¡Puedo apoderarme del programa y convertirlo en uno de héroes! ¡Puedo hasta inventarme una exclusiva tremenda! ¡Voy a llegar otra vez a lo más alto!
-Directora: Lo de la exclusiva está bien, pero si te apoderas de la emisión, me pondrás en un aprieto... Bueno, qué más da. [￥] Ya es una ganancia que hayas recuperado el entusiasmo. Axel, ¡también yo te acompañaré en ese rodaje hasta el final!
+Directora: Lo de la exclusiva está bien, pero si te apoderas de la emisión, me pondrás en un aprieto... Bueno, qué más da. [￥] Con que hayas recuperado las ganas, ya salgo ganando. Axel, ¡yo también te acompañaré en ese rodaje hasta las últimas consecuencias!
 Axel: Sí, directora... ¡Volvamos a lanzar juntos unos fuegos artificiales espectaculares!
 Directora: Axel...
 Interlocutor no identificado (rostro 3023): ...Aquí nos toca despedirnos, pues.
 Interlocutor no identificado (rostro 3024): Ha sido divertido, con tantas emociones interesantes. ♪
 Interlocutor no identificado (rostro 3020): Velaré por el señor Axel desde el más allá, miau. [￥]
-Axel: Sí, habéis sido unos buenos figurantes, todos. ¡En cuanto vuelva a triunfar, os llamaré sin falta! Solo queda... lo de mi familia.
+Axel: Sí, todos han sido unos buenos figurantes. ¡En cuanto vuelva a triunfar, los llamaré sin falta! Solo queda... lo de mi familia.
 Madre de Axel: ...Axel, te vas, ¿verdad?
 Axel: ¡¿M-mamá?! ¿Cómo es que estás aquí...?
 Madre de Axel: Lo sabía. Que no te iba bien en el trabajo y que habías rechazado el rodaje... Me preocupé y vine a verte.
@@ -5631,13 +5631,13 @@ Axel: Mamá...
 Madre de Axel: No te preocupes por la casa y vete. Solo con verte en la televisión ya nos animamos todos. Eso sí, acuérdate de llamar por teléfono, ¿de acuerdo?
 Axel: Mamá...
 Hermano de Axel: ...Hermano, ¿te vas muy lejos?
-Axel: Sí, porque creo que ahora puedo confiarte a mamá y a los demás. ¡Dentro de poco tu hermano hará grandes hazañas en televisión, que harán temblar a todo el mundo demoníaco! ¡Escucha, te lo aseguro! Tu hermano nunca cumple sus promesas, ¡pero este juramento sí lo cumpliré! ¡Te encargo las cosas de casa!
-Hermano de Axel: ...Entendido, hermano. ¡Estaré siempre pendiente de ti! ¡Sin falta!
+Axel: Sí, porque creo que ahora puedo confiarte a mamá y a los demás. ¡Dentro de poco tu hermano hará grandes hazañas en televisión, que harán temblar a todo el mundo demoníaco! ¡Escucha, te lo aseguro! Tu hermano nunca cumple sus promesas, ¡pero este juramento sí lo cumpliré! ¡Te dejo a cargo de la familia!
+Hermano de Axel: ...Entendido, hermano. ¡Siempre estaré viéndote! ¡Sin falta!
 
 [Evento 2009 | talk20_jp.dat | registro 462 | 0x1E3CE | 1 ocurrencia]
 Señor Conejo: «Guerras del mundo demoníaco: episodio 2» ha sido un gran éxito desde su estreno la semana pasada. ¿Ya la han visto? Un regreso milagroso tras el fracaso del episodio 1 hace un año. Pese a la absurda decisión de estrenarla empezando directamente por el segundo episodio, ha tenido una excelente acogida. Veamos las entrevistas a los protagonistas, seleccionados a toda prisa.
 Interlocutor no identificado (rostro 3023): Bueno, dados mis méritos, es natural que me hayan concedido el papel protagonista. No es algo que merezca tanto alboroto.
-Interlocutor no identificado (rostro 3024): Pues parece que, por casualidad, llamé la atención del director. ¿También será cosa de mi talento? ¡Cada día está lleno de emociones! ♪
+Interlocutor no identificado (rostro 3024): Pues parece que, por casualidad, llamé la atención del director. ¿Será que también tengo talento para esto? ¡Cada día está lleno de emociones! ♪
 Interlocutor no identificado (rostro 3020): Señor Axel, ¿nos está viendo, miau? [￥] Si quiere, esta vez puedo contratarlo yo como figurante, miau. [￥]
 
 ========================================================================
@@ -5657,7 +5657,7 @@ Qué lástima, colega... Después de todo, no somos más que Prinnies, colega...
 Si vas a derrotar al rey demonio Zenon, ¡te prestaré mis fuerzas en representación de los defensores de la justicia! ¡Pero con una condición! ¡Que te hagas amigo mío! ¡Por favor, sé mi amigo!
 
 [Evento 2603011 | talk00.dat | registro 815 | 0x1266B | 1 ocurrencia]
-¡Ya veo! ¡Tantas ganas tienes de ser mi amigo! ¡Muy bien, amigo mío! ¡Desde hoy somos colegas del alma (expresión pasada de moda)!
+¡Ya veo! ¡Conque tantas ganas tienes de ser mi amigo! ¡Muy bien, amigo mío! ¡Desde hoy somos colegas del alma (expresión pasada de moda)!
 
 [Evento 2603021 | talk00.dat | registro 816 | 0x126FB | 1 ocurrencia]
 I-imposible... No me hagas esto, amigo mío...
@@ -5678,7 +5678,7 @@ Me apetece comer curry. Quiero un amigo que me invite a comer curry.
 ¡Yujuuu! ¡Quiero una ración grande de curry, por favor!
 
 [Evento 2605021 | talk00.dat | registro 822 | 0x1294F | 1 ocurrencia]
-¡¿Q-que no hay curry?! ¡¿Y una hamburguesa entonces?!
+¡¿Q-que no hay curry?! ¡¿Y una hamburguesa al plato entonces?!
 
 [Evento 2606001 | talk00.dat | registro 823 | 0x129AF | 1 ocurrencia]
 S-se me da bien estudiar, pero soy muy malo peleando... ¡Señor Adell! ¡Sea mi amigo y enséñeme el secreto para hacerme fuerte en las peleas!
@@ -5693,7 +5693,7 @@ N-no puede ser... Snif, snif...
 Llevaba tiempo queriendo decírtelo... Adellcito, eres exactamente mi tipo. [￥] Por favor, seamos amigos muy, muy íntimos. [￥]
 
 [Evento 2607011 | talk00.dat | registro 827 | 0x12BA3 | 1 ocurrencia]
-¡Bieeen! ¡¡Lo conseguí!! Ahora Adellcito y yo estamos enamorados. [￥] ¡Avancemos a rastras hacia una relación apasionada!
+¡Bieeen! ¡¡Lo conseguí!! ¡Ahora sí que Adellcito y yo vamos a enamorarnos! [￥] ¡Avancemos a rastras hacia una relación apasionada!
 
 [Evento 2607021 | talk00.dat | registro 828 | 0x12C2F | 1 ocurrencia]
 ¿A-Adellcito, pretendes hacerte de rogar? Resulta que se te dan sorprendentemente bien los juegos del amor. [￥]
@@ -5705,19 +5705,19 @@ Llevaba tiempo queriendo decírtelo... Adellcito, eres exactamente mi tipo. [￥
 ¡Gracias! ¡Salva a Kurtis! ¡Salva al héroe de la Tierra!
 
 [Evento 2612021 | talk00.dat | registro 840 | 0x13379 | 1 ocurrencia]
-¡¿Qué dices?! ¡¿No tenéis sentido de la justicia?! ¡¿Y os hacéis llamar protagonistas?!
+¡¿Qué dices?! ¡¿No tienen sentido de la justicia?! ¡¿Y se hacen llamar protagonistas?!
 
 [Evento 2613001 | talk00.dat | registro 841 | 0x133E7 | 1 ocurrencia]
-¡G-gravísimo problema! ¡Nuestro héroe de la Tierra Kurtis ha vuelto a caer en un apuro tremendo! ¡Joven de corazón justiciero! ¡Seguro que también arde en ti el espíritu del héroe de la Tierra! ¡Vamos, acude a salvar a Kurtis!
+¡E-es una emergencia! ¡Nuestro héroe de la Tierra Kurtis ha vuelto a caer en un apuro tremendo! ¡Joven de corazón justiciero! ¡Seguro que también arde en ti el espíritu del héroe de la Tierra! ¡Vamos, acude a salvar a Kurtis!
 
 [Evento 2613011 | talk00.dat | registro 842 | 0x134C8 | 1 ocurrencia]
 ¡Gracias! Sé que es una molestia volver otra vez, ¡pero salva a nuestro héroe!
 
 [Evento 2613021 | talk00.dat | registro 843 | 0x1353A | 1 ocurrencia]
-¡¿Qué dices?! ¡Increíble! ¡¿No corre sangre ardiente por vuestras venas?!
+¡¿Qué dices?! ¡Increíble! ¡¿No les hierve la sangre en las venas?!
 
 [Evento 2614001 | talk00.dat | registro 844 | 0x135A4 | 1 ocurrencia]
-¡Dejad de decidirlo todo según las apariencias! ¡Nosotros, el Partido de los Fantasmas, exigimos que se eleven nuestra posición y nuestra influencia!
+¡Dejen de decidirlo todo según las apariencias! ¡Nosotros, el Partido de los Fantasmas, exigimos que se eleven nuestra posición y nuestra influencia!
 
 [Evento 2614011 | talk00.dat | registro 845 | 0x13643 | 1 ocurrencia]
 ¡Eres el salvador del Partido de los Fantasmas! ¡No olvidaremos este favor en toda nuestra vida!
@@ -5735,25 +5735,25 @@ Así que al final solo importan las apariencias...
 ¡Oinc, oinc! ¡¿Dices que no te interesan las chicas atractivas?! ¡Imposible!
 
 [Evento 2616001 | talk00.dat | registro 850 | 0x13892 | 1 ocurrencia]
-¡Nuestra misión, la del Partido de los Dragones Blancos, es traer justicia y orden a la Asamblea Oscura! ¡Concedednos, pues, vuestro honrado voto para elevar nuestra posición e influencia!
+¡Nuestra misión, la del Partido de los Dragones Blancos, es traer justicia y orden a la Asamblea Oscura! ¡Concédannos, pues, su honrado voto para elevar nuestra posición e influencia!
 
 [Evento 2616011 | talk00.dat | registro 851 | 0x13937 | 1 ocurrencia]
 ¡Agradezco tu honrado voto! ¡Traeremos sin falta justicia y orden a la Asamblea Oscura!
 
 [Evento 2616021 | talk00.dat | registro 852 | 0x1399D | 1 ocurrencia]
-Así que tú también eras una raíz podrida del mal... Qué pesar.
+Así que tú también eras una raíz podrida de la maldad... Qué deshonra.
 
 [Evento 2617001 | talk00.dat | registro 853 | 0x139E9 | 1 ocurrencia]
 ¿No sería estupendo que unos tipos tan poco llamativos como nosotros eleváramos nuestra posición e influencia y reináramos en la Asamblea Oscura? ¡¿Verdad?! ...¡Así que apoyen al Partido de los Hombres Polilla!
 
 [Evento 2617011 | talk00.dat | registro 854 | 0x13A92 | 1 ocurrencia]
-Apoyar a unos tipos tan anodinos como nosotros... ¡Qué gustos tan raros tienes! ¡Vivan los gustos raros! ¡Vivan!
+Apoyar a unos tipos tan anodinos como nosotros... ¡Qué gustos tan raros tienes! ¡Vivan los que tienen gustos raros! ¡Vivan!
 
 [Evento 2617021 | talk00.dat | registro 855 | 0x13B1A | 1 ocurrencia]
 Al final nadie apoya a los personajes poco llamativos... Qué desánimo...
 
 [Evento 2618001 | talk00.dat | registro 856 | 0x13B7A | 1 ocurrencia]
-¡Hemos de vencer al Partido de los Bakiel a cualquier precio! ¡Haremos que nuestra facción sea aún más poderosa! ¡Vamos, tú también deseas votar a favor, ¿verdad?! ¡Vota a favor de una vez, mocoso!
+¡Hemos de vencer al Partido de los Bakiel a cualquier precio! ¡Haremos que nuestra facción sea aún más poderosa! ¡Vamos, tú también quieres votar a favor, ¿no?! ¡Vota a favor de una vez, mocoso!
 
 [Evento 2618011 | talk00.dat | registro 857 | 0x13C39 | 1 ocurrencia]
 ¡Bien! ¡Has hecho bien en votar a favor! ¡Después te acariciaré la cabeza, mocoso!
@@ -5774,31 +5774,31 @@ Ya veo. Deseas morir... Muy bien, te mataré.
 Te desdeñé por ser un simple humano... ¡Concededme la oportunidad de una revancha! ¡Entonces convertiré Veldime en un mar de sangre!
 
 [Evento 2620011 | talk00.dat | registro 863 | 0x13EC5 | 1 ocurrencia]
-Agradezco que me hayáis concedido esta oportunidad. ¡En señal de gratitud, convertiré Veldime en un mar de sangre, tal como deseáis!
+Agradezco que me hayan concedido esta oportunidad. ¡En señal de gratitud, convertiré Veldime en un mar de sangre, tal como desean!
 
 [Evento 2620021 | talk00.dat | registro 864 | 0x13F4D | 1 ocurrencia]
-¡Qué mezquinos sois! Mas no creáis que esto ha terminado...
+¡Qué mezquinos son! Mas no crean que esto ha terminado...
 
 [Evento 2621001 | talk00.dat | registro 865 | 0x13FAD | 1 ocurrencia]
 Ya es hora de que el señor Laharl y la señorita Etna se reconcilien. Así que quisiera preparar una ocasión para que ambos hagan las paces.
 
 [Evento 2621011 | talk00.dat | registro 866 | 0x1404A | 1 ocurrencia]
-¡Gracias a todos por su amor! ¡Flonne, la guerrera del amor, se responsabilizará de reconciliar a los dos!
+¡Gracias a todos por su amor! ¡Esta guerrera del amor, Flonne, se encargará personalmente de que los dos hagan las paces!
 
 [Evento 2621021 | talk00.dat | registro 867 | 0x140CE | 1 ocurrencia]
 ¿Eh...? ¿Piensan dejar que los dos sigan así? Qué... triste.
 
 [Evento 2640001 | talk00.dat | registro 868 | 0x1413E | 1 ocurrencia]
-Soy un herrero sin igual bajo el cielo que habita en la Tierra de los Shura. Sueño con forjar el arma más poderosa del universo, mas no consigo reunir los materiales que preciso... Por ello os pido un favor. ¿Alguien podría darme un «Lingote de oro»?
+Soy un herrero sin igual en el mundo que habita en la Tierra de los Shura. Sueño con forjar el arma más poderosa del universo, mas no consigo reunir los materiales que preciso... Por ello les pido un favor. ¿Alguien podría darme un «Lingote de oro»?
 
 [Evento 2640011 | talk00.dat | registro 869 | 0x14224 | 1 ocurrencia]
-Bien, os lo agradezco. He dado un paso hacia el arma más poderosa del universo.
+Bien, se lo agradezco. He dado un paso hacia el arma más poderosa del universo.
 
 [Evento 2640021 | talk00.dat | registro 870 | 0x1427A | 1 ocurrencia]
-¿No confiáis en mí? ¡Entonces no volveré a pediros nada!
+¿No confían en mí? ¡Entonces no volveré a pedirles nada!
 
 [Evento 2640101 | talk00.dat | registro 871 | 0x142CE | 1 ocurrencia]
-Gracias a vosotros he podido dar el primer paso hacia el arma más poderosa del universo... Mas todavía no basta. ¿Podría alguien darme «Mucosidad de slime»? La preciso a toda costa.
+Gracias a ustedes he podido dar el primer paso hacia el arma más poderosa del universo... Mas todavía no basta. ¿Podría alguien darme «Mucosidad de slime»? La preciso a toda costa.
 
 [Evento 2640111 | talk00.dat | registro 872 | 0x1438D | 1 ocurrencia]
 Bien, bien, esto es. ¡Me he acercado aún más al arma más poderosa del universo!
@@ -5807,31 +5807,31 @@ Bien, bien, esto es. ¡Me he acercado aún más al arma más poderosa del univer
 ¡Qué tacaño! ¡No volveré a pedirte nada!
 
 [Evento 2640201 | talk00.dat | registro 874 | 0x1443D | 1 ocurrencia]
-Ya falta poco para completar el arma más poderosa del universo... ¡Sin duda será la última y más sublime obra maestra de mi vida, la gran proeza del mejor herrero del mundo! ¡Esta es la última petición! ¡Dadme «Gungnir»! ¡Me resulta indispensable para el acabado final! Si cumplís mi deseo y obtenéis el derecho de entrar en la Tierra de los Shura, os entregaré el arma más poderosa del universo.
+Ya falta poco para completar el arma más poderosa del universo... ¡Sin duda será la última y más sublime obra maestra de mi vida, la gran proeza del mejor herrero del mundo! ¡Esta es la última petición! ¡Denme «Gungnir»! ¡Me resulta indispensable para el acabado final! Si cumplen mi deseo y obtienen el derecho de entrar en la Tierra de los Shura, les entregaré el arma más poderosa del universo.
 
 [Evento 2640211 | talk00.dat | registro 875 | 0x14585 | 1 ocurrencia]
-¡Se acerca el día en que terminaré el arma más poderosa! ¡Os aguardaré en la Tierra de los Shura!
+¡Se acerca el día en que terminaré el arma más poderosa! ¡Los aguardaré en la Tierra de los Shura!
 
 [Evento 2640221 | talk00.dat | registro 876 | 0x145E9 | 1 ocurrencia]
 A punto de terminar... ¡No eres digno de poseer el arma más poderosa del universo!
 
 [Evento 2650001 | talk00.dat | registro 877 | 0x14651 | 1 ocurrencia]
-¡Saludos! ¡Soy Kotaro, héroe de la aldea de Sarukoke, a sus órdenes! ¡Soy un joven espadachín que, llevando sobre sus hombros las esperanzas de toda la aldea, ha emprendido un viaje para derrotar al rey demonio Zenon! ¡Un héroe tan admirable necesita fondos de campaña igualmente admirables! ¡Cuento con ustedes, señores!
+¡Saludos! ¡Soy Kotaro, héroe de la aldea de Sarukoke, a sus órdenes! ¡Soy un joven espadachín que, cargando con todas las esperanzas de toda la aldea, ha emprendido un viaje para derrotar al rey demonio Zenon! ¡Un héroe tan admirable necesita fondos de campaña igualmente admirables! ¡Cuento con ustedes, señores!
 
 [Evento 2650011 | talk00.dat | registro 878 | 0x1475F | 1 ocurrencia]
 ¡Saludos! ¡Con esto no me faltará dinero de bolsillo durante una buena temporada, señores!
 
 [Evento 2650021 | talk00.dat | registro 879 | 0x147B9 | 1 ocurrencia]
-¡Saludos! ¡¿No puede ser?! ¡Me lavaré la cara y volveré a intentarlo, señores!
+¡Saludos! ¡¿Me lo deniegan?! ¡Me lavaré la cara y volveré a intentarlo, señores!
 
 [Evento 2650101 | talk00.dat | registro 880 | 0x1481B | 1 ocurrencia]
 ¡Saludos! ¡Soy el héroe Kotaro, a sus órdenes! ¡Aunque en mi aldea natal, Sarukoke, nunca había perdido, un adorable pingüino me ha dado una soberana paliza! ¡Sin duda aquel pingüino era el célebre «Prinny Baal»! ¡Como también me ha quitado todo mi dinero de bolsillo, necesito dinero para recuperarme en el hospital, señores! ¡Por favor, una mano caritativa!
 
 [Evento 2650111 | talk00.dat | registro 881 | 0x14976 | 1 ocurrencia]
-¡Saludos! ¡Usaré este dinero para hacer amistad con la señorita del hospital, señores!
+¡Saludos! ¡Usaré este dinero para hacerme amigo de la señorita del hospital, señores!
 
 [Evento 2650121 | talk00.dat | registro 882 | 0x149E8 | 1 ocurrencia]
-¡Saludos! ¡¿No puede ser?! ¡Me lavaré la cara y volveré a intentarlo, señores!
+¡Saludos! ¡¿Me lo deniegan?! ¡Me lavaré la cara y volveré a intentarlo, señores!
 
 [Evento 2650201 | talk00.dat | registro 883 | 0x14A4A | 1 ocurrencia]
 ¡Saludos! ¡Soy el héroe Kotaro, a sus órdenes! ¡He oído que el palacio del rey demonio Zenon está cerca de la aldea de Holt! ¡Pero un héroe tan admirable no quiere molestarse en ir caminando, señores! ¡Por eso exijo dinero para comprarme un coche de lo más sexy!
@@ -5840,16 +5840,16 @@ A punto de terminar... ¡No eres digno de poseer el arma más poderosa del unive
 ¡Saludos! ¡Voy enseguida a comprarme un coche y a ligar con chicas, señores!
 
 [Evento 2650221 | talk00.dat | registro 885 | 0x14BD9 | 1 ocurrencia]
-¡Saludos! ¡¿No puede ser?! ¡Me lavaré la cara y volveré a intentarlo, señores!
+¡Saludos! ¡¿Me lo deniegan?! ¡Me lavaré la cara y volveré a intentarlo, señores!
 
 [Evento 2650301 | talk00.dat | registro 886 | 0x14C3B | 1 ocurrencia]
 ¡Saludos! ¡Soy el héroe Kotaro, a sus órdenes! ¡Parece que hay un temerario que pretende imitarme y derrotar al rey demonio Zenon! ¡Para aventajar a ese falso héroe, quiero comprar equipo lujoso e impresionante! ¡Quiero que me conviertan en un héroe aún más rico y popular entre las chicas! ¡Por eso, denme dinero, señores!
 
 [Evento 2650311 | talk00.dat | registro 887 | 0x14D94 | 1 ocurrencia]
-¡Saludos! ¡Les doy las gracias, por lo menos! ¡Son ustedes afortunados por haber contribuido a la causa del fabuloso héroe Kotaro!
+¡Saludos! ¡Les daré las gracias, al menos! ¡Son ustedes afortunados por haber contribuido a la causa del fabuloso héroe Kotaro!
 
 [Evento 2650321 | talk00.dat | registro 888 | 0x14E24 | 1 ocurrencia]
-¡Saludos! ¡¿No puede ser?! ¡Me lavaré la cara y volveré a intentarlo, señores!
+¡Saludos! ¡¿Me lo deniegan?! ¡Me lavaré la cara y volveré a intentarlo, señores!
 
 [Evento 2650401 | talk00.dat | registro 889 | 0x14E86 | 1 ocurrencia]
 ¡Saludos! ¡Soy el héroe Kotaro, a sus órdenes! ¡Me ha llegado una carta de mi mamá, desde mi tierra natal! ¡Como no quería preocuparla, presumí de haber derrotado a una deidad demoníaca! ¡Y entonces me pidió que le mandara pruebas! ¡Qué desconfiada es mi mamá! ¡Por favor, denme dinero para comprar un objeto que sirva de prueba de que he derrotado a una deidad demoníaca!
@@ -5858,16 +5858,16 @@ A punto de terminar... ¡No eres digno de poseer el arma más poderosa del unive
 ¡Saludos! ¡Como hacen todo lo que les pido, mi vida es comodísima! ¡Sigan así, señores!
 
 [Evento 2650421 | talk00.dat | registro 891 | 0x15057 | 1 ocurrencia]
-¡Saludos! ¡¿No puede ser?! ¡Me lavaré la cara y volveré a intentarlo, señores!
+¡Saludos! ¡¿Me lo deniegan?! ¡Me lavaré la cara y volveré a intentarlo, señores!
 
 [Evento 2650501 | talk00.dat | registro 892 | 0x150B9 | 1 ocurrencia]
-¡Saludos! ¡Soy el héroe Kotaro, a sus órdenes! ¡He podido comprar sin problemas la prueba de haber derrotado a una deidad demoníaca! ¡Gracias a eso, mamá me ha creído! ¡Pero ahora se le ha ocurrido decirme: «¡Si derrotaste a una deidad demoníaca, también podrás derrotar a un rey demonio!»! ¡Qué mamá tan problemática! ¡Quiero comprar una armadura superresistente, para que, llegado el caso, no me duelan los golpes del rey demonio Zenon! ¡Denme más dinero, señores!
+¡Saludos! ¡Soy el héroe Kotaro, a sus órdenes! ¡He podido comprar sin problemas la prueba de haber derrotado a una deidad demoníaca! ¡Gracias a eso, mamá me ha creído! ¡Pero ahora se le ha ocurrido decirme: «¡Si derrotaste a una deidad demoníaca, también podrás derrotar a un rey demonio!»! ¡Vaya dolores de cabeza que me da mi mamá! ¡Quiero comprar una armadura superresistente, para que, llegado el caso, no me duelan los golpes del rey demonio Zenon! ¡Denme más dinero, señores!
 
 [Evento 2650511 | talk00.dat | registro 893 | 0x15244 | 1 ocurrencia]
 ¡Saludos! ¡Al equiparme con una armadura superresistente, mi atractivo brillará aún más! ¿Están contentos, señores?
 
 [Evento 2650521 | talk00.dat | registro 894 | 0x152DA | 1 ocurrencia]
-¡Saludos! ¡¿No puede ser?! ¡Me lavaré la cara y volveré a intentarlo, señores!
+¡Saludos! ¡¿Me lo deniegan?! ¡Me lavaré la cara y volveré a intentarlo, señores!
 
 [Evento 2650601 | talk00.dat | registro 895 | 0x1533C | 1 ocurrencia]
 ¡Saludos! ¡Soy el héroe Kotaro, a sus órdenes! ¡La armadura superresistente que compré al señor Axel es de lo más genial! ¡Pero con una armadura sola no puedo derrotar al rey demonio Zenon! ¡Quiero comprar un arma increíblemente poderosa que pueda atravesar hasta al rey demonio Zenon de un solo golpe! ¡Denme mucho más dinero, señores!
@@ -5876,7 +5876,7 @@ A punto de terminar... ¡No eres digno de poseer el arma más poderosa del unive
 ¡Saludos! ¡Con esto ya soy el chico perfecto! ¡También agradezco su amabilidad al señor Axel!
 
 [Evento 2650621 | talk00.dat | registro 897 | 0x15515 | 1 ocurrencia]
-¡Saludos! ¡¿No puede ser?! ¡Me lavaré la cara y volveré a intentarlo, señores!
+¡Saludos! ¡¿Me lo deniegan?! ¡Me lavaré la cara y volveré a intentarlo, señores!
 
 [Evento 2650701 | talk00.dat | registro 898 | 0x15577 | 1 ocurrencia]
 ¡Saludos! ¡Soy el héroe Kotaro, a sus órdenes! ¡Gracias a mi armadura superresistente y mi arma increíblemente poderosa, mi categoría de héroe ha subido por las nubes! ¡No puedo consentir que alguien tan genial como yo tenga por título un simple «Héroe»! ¡Para cambiar mi título por «Héroe número uno del universo» tengo que pagarle al señor Axel! ¡No sean tacaños y denme un buen montón de dinero, señores!
@@ -5885,16 +5885,16 @@ A punto de terminar... ¡No eres digno de poseer el arma más poderosa del unive
 ¡Saludos! ¡Soy Kotaro, el héroe número uno del universo! ¡Sin duda son ustedes los seres más afortunados por presenciar este momento histórico!
 
 [Evento 2650721 | talk00.dat | registro 900 | 0x157A1 | 1 ocurrencia]
-¡Saludos! ¡¿No puede ser?! ¡Me lavaré la cara y volveré a intentarlo, señores!
+¡Saludos! ¡¿Me lo deniegan?! ¡Me lavaré la cara y volveré a intentarlo, señores!
 
 [Evento 2650801 | talk00.dat | registro 901 | 0x15803 | 1 ocurrencia]
 ¡Saludos! ¡Soy el héroe Kotaro, a sus órdenes! Ahora que me he convertido en el mejor héroe del universo, ¡creo que va siendo hora de derrotar al rey demonio Zenon! ¡Para que el señor Axel me guíe hasta él necesito dinero para el taxi! ¡Dénmelo cuanto antes, señores!
 
 [Evento 2650811 | talk00.dat | registro 902 | 0x15919 | 1 ocurrencia]
-¡Saludos! Podrían haberme dado el dinero del taxi sin más. Qué molestia tener que hacer todo esto, señores. En fin...
+¡Saludos! Podrían haberme dado el dinero del taxi sin más. Qué fastidio tener que pasar por todo esto, señores. En fin...
 
 [Evento 2650821 | talk00.dat | registro 903 | 0x159AB | 1 ocurrencia]
-¡Saludos! ¡¿No puede ser?! ¡Me lavaré la cara y volveré a intentarlo, señores!
+¡Saludos! ¡¿Me lo deniegan?! ¡Me lavaré la cara y volveré a intentarlo, señores!
 
 [Evento 2650901 | talk00.dat | registro 904 | 0x15A0D | 1 ocurrencia]
 ...Soy Kotaro, a sus órdenes. Fui a derrotar al rey demonio Zenon, pero tanto mi arma como mi armadura eran falsas, y perdí contra el monstruo que vigilaba la entrada... Parece que el señor Axel me engañó... Les ruego que me den algo de dinero para regresar a mi aldea natal, Sarukoke...
@@ -5906,25 +5906,25 @@ A punto de terminar... ¡No eres digno de poseer el arma más poderosa del unive
 Saludos... Parece que ya no podré seguir viviendo... Adiós, señores...
 
 [Evento 2690001 | talk00.dat | registro 907 | 0x15C44 | 1 ocurrencia]
-No es más que un pensamiento en voz alta... Me gustaría tener «＃». Si me lo dierais, quizá aceptaría votar a favor...
+Solo estoy hablando conmigo mismo... Me gustaría tener «＃». Si me lo dierais, quizá aceptaría votar a favor...
 
 [Evento 2660001 | talk00.dat | registro 908 | 0x15CD9 | 1 ocurrencia]
 ¡Nadie puede vencer a este cerebro con un índice de maldad de 1 800 000! ¡Yo soy quien merece protagonizar este juego! ¡Ja, ja, ja!
 
 [Evento 2660011 | talk00.dat | registro 909 | 0x15D6A | 1 ocurrencia]
-¡Ja, ja, ja! ¡Veo que eres un protagonista razonable! ¡Nuevo programa: «Bienvenidos a mi laboratorio»! ¡No os cortéis, os modificaré a todos!
+¡Ja, ja, ja! ¡Veo que eres un protagonista razonable! ¡Nuevo programa: «Bienvenidos a mi laboratorio»! ¡No se corten, los modificaré a todos!
 
 [Evento 2660021 | talk00.dat | registro 910 | 0x15E06 | 1 ocurrencia]
 ¿Rechazado...? ¿Acaso deseáis que os modifique...?
 
 [Evento 2661001 | talk00.dat | registro 911 | 0x15E5A | 1 ocurrencia]
-¿Qué es este ambiente tan apático en el mundo demoníaco? Sois demonios, pero no os comportáis como tales. No hay remedio. ¡La profesora Beryl os dará a vosotros, holgazanes, una lección apasionada!
+¿Qué es este ambiente tan apático en el mundo demoníaco? Son demonios, pero no se comportan como tales. No hay remedio. ¡Esta profesora Beryl les dará una lección llena de fervor a todos ustedes, holgazanes!
 
 [Evento 2661011 | talk00.dat | registro 912 | 0x15F1F | 1 ocurrencia]
-¡Oh, eres un protagonista razonable! ¡Nuevo programa: «Tercero, clase de la Muerte: profesora Beryl»! ¡No os lo perdáis!
+¡Oh, eres un protagonista razonable! ¡Nuevo programa: «Tercero, clase de la Muerte: profesora Beryl»! ¡No se lo pierdan!
 
 [Evento 2661021 | talk00.dat | registro 913 | 0x15F93 | 1 ocurrencia]
-Parece que no he conseguido transmitirte mis sentimientos. Qué protagonista tan cobarde, que no se atreve a recibir mi instrucción feroz.
+Parece que no he conseguido transmitirte mis sentimientos. Qué protagonista tan cobarde, que no se atreve a recibir mi feroz educación.
 
 [Evento 2662001 | talk00.dat | registro 914 | 0x16021 | 1 ocurrencia]
 El protagonista de este juego debería ser un hombre de verdad, de corazón ardiente, como este servidor. ¡Ese tal Adell que está ahí no tiene suficiente fervor en su corazón! ¡Un corazón tan ardiente que hasta derrita una olla!
@@ -5933,7 +5933,7 @@ El protagonista de este juego debería ser un hombre de verdad, de corazón ardi
 ¡Nuevo programa: «Champloo, el luchador culinario»! ¡Esperadlo con ilusión!
 
 [Evento 2662021 | talk00.dat | registro 916 | 0x16158 | 1 ocurrencia]
-¿No he conseguido transmitirte mis sentimientos...? ¡Sea, pues! ¡Observaré atentamente vuestra destreza como jefe de cocina!
+¿No he conseguido transmitirte mis sentimientos...? ¡Sea, pues! ¡Observaré atentamente tu destreza como jefe de cocina!
 
 [Evento 2663001 | talk00.dat | registro 917 | 0x161E4 | 1 ocurrencia]
 Señor Axel... [￥] ¡Déjeme unirme al grupo, miau! ¡Quiero que me arrastre con sus acciones disparatadas, miau! [￥]
@@ -5946,14 +5946,14 @@ No esperaba menos del señor Axel. ¡Aceptar también mi petición demuestra lo 
 No esperaba menos del señor Axel. ¡Rechazar mi petición sin pensárselo dos veces demuestra lo grande que es, miau! [￥]
 
 [Evento 2664001 | talk00.dat | registro 920 | 0x163A0 | 1 ocurrencia]
-He venido porque quisiera adquirir más experiencia como actriz. ¿Tendríais la bondad de contratarme? N-no es que desee estar cerca del señor Axel, ni mucho menos. Solo pretendo aprender el oficio.
+He venido porque quisiera adquirir más experiencia como actriz. ¿Tendría la bondad de contratarme? N-no es que desee estar cerca del señor Axel, ni mucho menos. Solo pretendo aprender el oficio.
 
 [Evento 2664011 | talk00.dat | registro 921 | 0x16485 | 1 ocurrencia]
 Muchas gracias. Espero que sigamos llevándonos bien. [sonrojo] [￥]
 ¡La gran actriz se ha unido al grupo!
 
 [Evento 2664021 | talk00.dat | registro 922 | 0x1653C | 1 ocurrencia]
-¿No he pasado la prueba? ¿Qué habré hecho mal...? Volveré a empezar como figurante. Les deseo a todos un buen día...
+¿No he pasado la prueba? ¿Qué habré hecho mal...? Volveré a empezar como figurante. Que tengan todos un buen día...
 
 [Evento 2665001 | talk00.dat | registro 923 | 0x165E5 | 1 ocurrencia]
 Quería experimentar cosas todavía más emocionantes y por eso he venido hasta aquí. Parece que, estando cerca de ustedes, sucederán cosas muy estimulantes. No soy como los ángeles corrientes: soy masoquista, así que pueden hacerme lo que quieran. ♪
@@ -5984,7 +5984,7 @@ Qué pena, miau...
 Volveré a presentar la propuesta cuantas veces haga falta, miau. ¡Hasta el día en que la aprueben!
 
 [Evento 2668001 | talk00.dat | registro 932 | 0x16AF2 | 1 ocurrencia]
-Hoy les he traído un regalo, miau. ¡Se llama «Puño de Toro»! Desprende un inconfundible aire apocalíptico, miau. ¿Quieren utilizarlo, por favor?
+Hoy les he traído un regalo, miau. ¡Se llama «Puño de Toro»! Desprende un inconfundible aire de fin de siglo, miau. ¿Quieren utilizarlo, por favor?
 
 [Evento 2668011 | talk00.dat | registro 933 | 0x16B99 | 1 ocurrencia]
 ¡Qué alegría que Adell y sus compañeros vayan a usarlo, miau! ¡Adelante, úsenlo, miau!
@@ -6065,10 +6065,10 @@ Vaya, ¿tantas ganas tenéis de verlo? Je, je, no parpadeéis. ¡Je, je! ¿Qué 
 ¡H-hum! ¡No pienso enseñároslo! ¡N-no es que me importe que lo veáis ni nada de eso!
 
 [Evento 2679001 | talk00.dat | registro 959 | 0x17928 | 1 ocurrencia]
-Buenos días a todos. Mi nombre es Kagami. He venido a esta asamblea para dar a conocer a tantas personas como sea posible el videojuego en el que aparezco, «Musō Tōrō». Al parecer, es «un juego que pueden disfrutar desde los muchachos y muchachas mayores de quince años hasta los muchachos ya creciditos», pero no lo entiendo muy bien. ¿Me permitirían presentarles aquí «Musō Tōrō»?
+Buenos días a todos. Mi nombre es Kagami. He venido a esta asamblea para dar a conocer a tantas personas como sea posible el videojuego en el que aparezco, «Musō Tōrō». Al parecer, es «un juego que pueden disfrutar desde los chicos y chicas de quince años en adelante hasta los chicos ya creciditos», pero no lo entiendo muy bien. ¿Me permitirían presentarles aquí «Musō Tōrō»?
 
 [Evento 2679011 | talk00.dat | registro 960 | 0x17AA6 | 1 ocurrencia]
-Muchas gracias. Ahora, por favor, vean el vídeo. Aunque el juego en sí no tiene voces, me alegraría que cuantas más personas mejor probaran «Musō Tōrō».
+Muchas gracias. Ahora, por favor, vean el vídeo. Aunque el juego en sí no tiene voces, me alegraría que el mayor número posible de personas se animara a probar «Musō Tōrō».
 
 [Evento 2679021 | talk00.dat | registro 961 | 0x17B87 | 1 ocurrencia]
 ...¿Por qué?
@@ -6080,10 +6080,10 @@ Muchas gracias. Ahora, por favor, vean el vídeo. Aunque el juego en sí no tien
 Bueno, era de esperar. Les encargo la emisión. ¡Hasta el final como es debido! ¡Por favor! ¡Ah! ¿Cómo que vuelve a terminar en ese punto? ¿Que da demasiado miedo? ¡¿Entonces para qué lo han aprobado?! ¡Ya basta! ¡Lo más rápido será que conozcan directamente nuestras actividades mediante la serie «Hayarigami»! ¡Cómprenla! ¡Todos ustedes, los miembros de la asamblea! ¡Eso es todo!
 
 [Evento 2680021 | talk00.dat | registro 964 | 0x17F02 | 1 ocurrencia]
-¡¿Cómo?! ¡¿Por qué?! ¡¿Qué significa esto?! ¡No lo comprendo! ¡Voy a explicárselo una vez más, así que siéntense de rodillas ahí mismo!
+¡¿Cómo?! ¡¿Por qué?! ¡¿Qué significa esto?! ¡No lo comprendo! ¡Voy a explicárselo una vez más, así que pónganse de rodillas ahí mismo!
 
 [Evento 2682001 | talk00.dat | registro 965 | 0x17F99 | 1 ocurrencia]
-¡Miembros de la Asamblea Oscura! Encantada de conocerlos. Soy la subinspectora Kagome Kamoizumi, del Departamento de Policía Metropolitana. ...Eeeh... ¿Aquí también se permite asistir disfrazado o con trajes de mascota? Pero qué realistas. Parecen auténticos... ¿Acaso lo son? ¡No, no, los demonios y los monstruos no existen! ¿Estaré cansada para pensar en semejantes asuntos ocultistas? En fin. Hoy he venido a solicitar apoyo para ampliar las competencias y el presupuesto de actividades de nuestra Oficina de Compilación de la Policía Metropolitana. Desearía contar también con el apoyo de esta asamblea. Por tanto, les solicito autorización para emitir el vídeo promocional de «Hayarigami» que hemos preparado. Bueno, no es posible que rechacen una solicitud mía. Adelante, pronúnciense a favor.
+¡Miembros de la Asamblea Oscura! Encantada de conocerlos. Soy la subinspectora Kagome Kamoizumi, del Departamento de Policía Metropolitana. ...Eeeh... ¿Aquí también se permite asistir disfrazado o con trajes de mascota? Pero qué realistas. Parecen auténticos... ¿Acaso lo son? ¡No, no, los demonios y los monstruos no existen! ¿Estaré tan cansada que hasta me pongo a pensar en cosas del ocultismo? En fin. Hoy he venido a solicitar apoyo para ampliar las competencias y el presupuesto de actividades de nuestra Oficina de Compilación de la Policía Metropolitana. Desearía contar también con el apoyo de esta asamblea. Por tanto, les solicito autorización para emitir el vídeo promocional de «Hayarigami» que hemos preparado. Bueno, no es posible que rechacen una solicitud mía. Adelante, pronúnciense a favor.
 
 [Evento 2682011 | talk00.dat | registro 966 | 0x1823D | 1 ocurrencia]
 Era de esperar. No hacía falta ni debatirlo. Bien, vean esto. ¡¿Eh?! ¡¿Por qué acaba en ese punto?! ¿Que da demasiado miedo? ¡Qué están diciendo! ¡Sus caras dan mucho más miedo! ¡Eh, oigan! ¡No se disuelvan, vuelvan a empezar!
@@ -6096,7 +6096,7 @@ Si no puedo ser protagonista, ¡iré ascendiendo poco a poco desde un papel secu
 
 [Evento 2685011 | talk00.dat | registro 969 | 0x1847F | 1 ocurrencia]
 ¡Bien! ¡Para empezar, me esforzaré hasta poder derrocar al protagonista de este juego!
-¡Asagi se ha unido al grupo, albergando grandes ambiciones en su corazón!
+¡Asagi se ha unido al grupo con grandes ambiciones guardadas en su corazón!
 
 [Evento 2685021 | talk00.dat | registro 970 | 0x1853E | 1 ocurrencia]
 ¡¿Eeeh?! ¿N-no puede ser? Las espléndidas hazañas de la gran Asagi...
@@ -6132,14 +6132,14 @@ Creo que, después de todo, era mejor no ser humana. Es que los humanos son tan 
 ¡Jo, jo, jo, jo, jo! ¿Qué pasa, quieres valerte de mi poder? Podría unirme a ti para matar el aburrimiento, pero con una condición: tráeme un buen montón de galanes de sonrisa encantadora.
 
 [Evento 2687011 | talk00.dat | registro 981 | 0x18B69 | 1 ocurrencia]
-...Ahora que te miro bien, eres bastante apuesto. Te prestaré mis fuerzas excepcionalmente. Pero tráeme esos galanes sin falta. ¡No importa cuánto tardes!
+...Ahora que te miro bien, eres bastante apuesto. Haré una excepción y te prestaré mi poder. Pero tráeme esos galanes sin falta. ¡No importa cuánto tardes!
 ¡Marjoly se ha unido al grupo!
 
 [Evento 2687021 | talk00.dat | registro 982 | 0x18C6F | 1 ocurrencia]
 Qué hombre tan aburrido. Así no vas a tener éxito con las mujeres.
 
 [Evento 2688001 | talk00.dat | registro 983 | 0x18CC5 | 1 ocurrencia]
-...¡Admitidme en vuestro grupo! ¡Quiero luchar contra adversarios poderosos...!
+...¡Admítanme en su grupo! ¡Quiero luchar contra adversarios poderosos...!
 
 [Evento 2688011 | talk00.dat | registro 984 | 0x18D27 | 1 ocurrencia]
 ...Je, je, je... ¡Ya me pican las manos por luchar...!
@@ -6172,20 +6172,20 @@ Ja, ja... Tienes unas bromas bastante pesadas...
 ¡Camarada! Somos grandes amigos, ¿verdad? Entonces también escucharás mi petición. Iré al grano: ¡admíteme en tu grupo!
 
 [Evento 2691011 | talk00.dat | registro 993 | 0x192B1 | 1 ocurrencia]
-Vaya, ¿tantas ganas tenías de que me uniera a ti? ¡Sí que eres tímido! Muy bien, me uniré a tu grupo. ¡Nuestra amistad es inmortal!
+Vaya, ¿tantas ganas tenías de que me uniera a ti? ¡Sí que eres tímido! Muy bien, me uniré a tu grupo. ¡Nuestra amistad es imperecedera!
 ¡Niji Rojo se ha unido al grupo!
 
 [Evento 2691021 | talk00.dat | registro 994 | 0x193A1 | 1 ocurrencia]
 ...¡N-no es que me sienta solo ni nada de eso! ¡Soy yo quien no quiere unirse a ti! ¡Idiota, idiota!
 
 [Evento 2681001 | talk00.dat | registro 995 | 0x19434 | 1 ocurrencia]
-La Academia del Mal es una magnífica institución que produce en masa alumnos ejemplares del mundo demoníaco. ¡Y yo soy su director general! Os haré el favor de presentaros la academia. ¿Qué tal? Queréis verla, ¿verdad?
+La Academia del Mal es una magnífica institución que produce en masa alumnos ejemplares del mundo demoníaco. ¡Y yo soy su director general! Les haré el favor de presentarles la academia. ¿Qué tal? Quieren verla, ¿verdad?
 
 [Evento 2681011 | talk00.dat | registro 996 | 0x194E6 | 1 ocurrencia]
-¡Bien, que empiece el vídeo! Saboread a fondo el ambiente de la Academia del Mal. ¿Qué tal? Ahora queréis tenerlo, ¿verdad? ¡Ya está a la venta «Disgaea 3», exclusivo de «PLAYSTATION⑫3»! Por cierto, si queréis matricularos como alumnicidas de la academia, admitimos solicitudes todos los días del año. Os exprimiremos hasta el último céntimo de la matrícula. ¡Ja, ja, ja!
+¡Bien, que empiece el vídeo! Disfruten a fondo del ambiente de la Academia del Mal. ¿Qué tal? Ahora quieren tenerlo, ¿verdad? ¡Ya está a la venta «Disgaea 3», exclusivo de «PLAYSTATION⑫3»! Por cierto, si quieren matricularse como alumnicidas de la academia, admitimos solicitudes todos los días del año. Les exprimiremos hasta el último céntimo de la matrícula. ¡Ja, ja, ja!
 
 [Evento 2681021 | talk00.dat | registro 997 | 0x19658 | 1 ocurrencia]
-Qué mezquinos sois. No necesitamos alumnicidas como vosotros.
+Qué mezquinos son. No necesitamos alumnicidas como ustedes.
 
 [Evento 2002900 | talk00.dat | registro 998 | 0x196AA | 1 ocurrencia]
 Interlocutor no identificado (rostro 850): ¡Esta es la aldea de Holt, miau!
@@ -6206,40 +6206,40 @@ Interlocutor no identificado (rostro 850): La comida de Hanako es digna de una p
 Interlocutor no identificado (rostro 860): Adell debería seguir mi ejemplo y convertirse en un protagonista admirable, miau.
 
 [Evento 2002911 | talk00.dat | registro 1004 | 0x1993C | 1 ocurrencia]
-Interlocutor no identificado (rostro 860): ¡Ahora estoy intentando batir el récord demoníaco de tocar timbres y salir corriendo, miau! ¡No pienso perder contra ese Axel imbécil, miau!
+Interlocutor no identificado (rostro 860): ¡Ahora estoy intentando batir el récord del mundo demoníaco de tocar timbres y salir corriendo, miau! ¡No pienso perder contra ese Axel imbécil, miau!
 
 [Evento 2002912 | talk00.dat | registro 1005 | 0x199B8 | 1 ocurrencia]
 Interlocutor no identificado (rostro 860): Esta aldea está llena de chicas bien formadas, miau. ¡Ha valido la pena traer la cámara, miau!
 
 [Evento 2002913 | talk00.dat | registro 1006 | 0x19A3E | 1 ocurrencia]
-Interlocutor no identificado (rostro 860): He traído la consola más moderna, pero este sitio es tan provinciano que no hay conexión a internet, miau...
+Interlocutor no identificado (rostro 860): He traído la consola más moderna, pero este sitio está tan alejado de todo que no hay conexión a internet, miau...
 
 [Evento 2002914 | talk00.dat | registro 1007 | 0x19AB4 | 1 ocurrencia]
 Interlocutor no identificado (rostro 860): También yo quisiera dominar algún mundo como rey demonio negro, miau. ¡Y montar un harén solo para mí, miau!
 
 [Evento 2800001 | talk00.dat | registro 1032 | 0x19C76 | 1 ocurrencia]
-¡Toc, toc! ¡Silencio, por favor, colega! ¡Cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, colega! Este Tribunal Demoníaco, en reconocimiento de «＄»... te concede a ti, acusado «＃», el glorioso título de «§ antecedentes penales», colega. ¡Los antecedentes penales son símbolo de prestigio demoníaco, colega! ¡Esfuérzate por convertirte en un gran malhechor, colega! ¡Caso resuelto, colega! ¡Se levanta la sesión, colega!
+¡Toc, toc! ¡Silencio, por favor, colega! ¡Cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, colega! Este Tribunal Demoníaco, en reconocimiento de «＄»... te concede a ti, acusado «＃», el honor de sumar «§ antecedentes penales», colega. ¡Los antecedentes penales son símbolo de prestigio demoníaco, colega! ¡Esfuérzate por convertirte en un gran malhechor, colega! ¡Caso resuelto, colega! ¡Se levanta la sesión, colega!
 
 [Evento 2800002 | talk00.dat | registro 1033 | 0x19E14 | 1 ocurrencia]
-¡Toc, toc! ¡Silencio, por favor, colega! ¡Cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, colega! Este Tribunal Demoníaco, en reconocimiento de «＄»... te concede a ti, acusado «＃», el glorioso título de «§ antecedentes penales», colega. ¡Los antecedentes penales son símbolo de prestigio demoníaco, colega! ¡Esfuérzate por convertirte en un gran malhechor, colega! ¡Caso resuelto, colega! ¡Se levanta la sesión, colega!
+¡Toc, toc! ¡Silencio, por favor, colega! ¡Cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, colega! Este Tribunal Demoníaco, en reconocimiento de «＄»... te concede a ti, acusado «＃», el honor de sumar «§ antecedentes penales», colega. ¡Los antecedentes penales son símbolo de prestigio demoníaco, colega! ¡Esfuérzate por convertirte en un gran malhechor, colega! ¡Caso resuelto, colega! ¡Se levanta la sesión, colega!
 
 [Evento 2801001 | talk00.dat | registro 1034 | 0x19FB9 | 1 ocurrencia]
-¡Toc, toc! ¡Silencio, por favor, colega! ¡Cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, colega! Vaya, me parece que la persona convocada no es la que ocupa el banquillo, colega. Bueno, no nos preocupemos por minucias, colega. Este Tribunal Demoníaco, en reconocimiento de «＄»... te concede a ti, acusado «＃», el glorioso título de «§ antecedentes penales», colega. ¡Los antecedentes penales son símbolo de prestigio demoníaco, colega! ¡Esfuérzate por convertirte en un gran malhechor, colega! ¡Caso resuelto, colega! ¡Se levanta la sesión, colega!
+¡Toc, toc! ¡Silencio, por favor, colega! ¡Cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, colega! Vaya, me parece que la persona convocada no es la que ocupa el banquillo, colega. Bueno, no nos preocupemos por minucias, colega. Este Tribunal Demoníaco, en reconocimiento de «＄»... te concede a ti, acusado «＃», el honor de sumar «§ antecedentes penales», colega. ¡Los antecedentes penales son símbolo de prestigio demoníaco, colega! ¡Esfuérzate por convertirte en un gran malhechor, colega! ¡Caso resuelto, colega! ¡Se levanta la sesión, colega!
 
 [Evento 2801002 | talk00.dat | registro 1035 | 0x1A1C3 | 1 ocurrencia]
-¡Toc, toc! ¡Silencio, por favor, colega! ¡Cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, colega! Vaya, me parece que la persona convocada no es la que ocupa el banquillo, colega. Bueno, no nos preocupemos por minucias, colega. Este Tribunal Demoníaco, en reconocimiento de «＄»... te concede a ti, acusado «＃», el glorioso título de «§ antecedentes penales», colega. ¡Los antecedentes penales son símbolo de prestigio demoníaco, colega! ¡Esfuérzate por convertirte en un gran malhechor, colega! ¡Caso resuelto, colega! ¡Se levanta la sesión, colega!
+¡Toc, toc! ¡Silencio, por favor, colega! ¡Cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, colega! Vaya, me parece que la persona convocada no es la que ocupa el banquillo, colega. Bueno, no nos preocupemos por minucias, colega. Este Tribunal Demoníaco, en reconocimiento de «＄»... te concede a ti, acusado «＃», el honor de sumar «§ antecedentes penales», colega. ¡Los antecedentes penales son símbolo de prestigio demoníaco, colega! ¡Esfuérzate por convertirte en un gran malhechor, colega! ¡Caso resuelto, colega! ¡Se levanta la sesión, colega!
 
 [Evento 2802001 | talk00.dat | registro 1036 | 0x1A3D4 | 1 ocurrencia]
-¡Toc, toc! ¡Silencio, por favor, colega! ¡Cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, colega! Vaya, parece que hay personas a las que no recuerdo haber convocado en el banquillo de los acusados, colega. Bueno, las consideraremos cómplices y asunto resuelto, colega. Este Tribunal Demoníaco, en reconocimiento de «＄»... os concede a vosotros, acusado «＃» y compañeros, el glorioso título de «§ antecedentes penales», colega. ¡Los antecedentes penales son símbolo de prestigio demoníaco, colega! ¡Esfuérzate por convertirte en un gran malhechor, colega! ¡Caso resuelto, colega! ¡Se levanta la sesión, colega!
+¡Toc, toc! ¡Silencio, por favor, colega! ¡Cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, colega! Vaya, parece que hay personas a las que no recuerdo haber convocado en el banquillo de los acusados, colega. Bueno, las consideraremos cómplices y asunto resuelto, colega. Este Tribunal Demoníaco, en reconocimiento de «＄»... les concede, al acusado «＃» y sus compañeros, el honor de sumar «§ antecedentes penales», colega. ¡Los antecedentes penales son símbolo de prestigio demoníaco, colega! ¡Esfuércense por convertirse en grandes malhechores, colega! ¡Caso resuelto, colega! ¡Se levanta la sesión, colega!
 
 [Evento 2802002 | talk00.dat | registro 1037 | 0x1A5E6 | 1 ocurrencia]
-¡Toc, toc! ¡Silencio, por favor, colega! ¡Cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, colega! Vaya, parece que hay personas a las que no recuerdo haber convocado en el banquillo de los acusados, colega. Bueno, las consideraremos cómplices y asunto resuelto, colega. Este Tribunal Demoníaco, en reconocimiento de «＄»... os concede a vosotros, acusado «＃» y compañeros, el glorioso título de «§ antecedentes penales», colega. ¡Los antecedentes penales son símbolo de prestigio demoníaco, colega! ¡Esfuérzate por convertirte en un gran malhechor, colega! ¡Caso resuelto, colega! ¡Se levanta la sesión, colega!
+¡Toc, toc! ¡Silencio, por favor, colega! ¡Cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, colega! Vaya, parece que hay personas a las que no recuerdo haber convocado en el banquillo de los acusados, colega. Bueno, las consideraremos cómplices y asunto resuelto, colega. Este Tribunal Demoníaco, en reconocimiento de «＄»... les concede, al acusado «＃» y sus compañeros, el honor de sumar «§ antecedentes penales», colega. ¡Los antecedentes penales son símbolo de prestigio demoníaco, colega! ¡Esfuércense por convertirse en grandes malhechores, colega! ¡Caso resuelto, colega! ¡Se levanta la sesión, colega!
 
 [Evento 2803001 | talk00.dat | registro 1038 | 0x1A7FF | 1 ocurrencia]
-¡Toc, toc! ¡Silencio, por favor, colega! ¡Cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, colega! Vaya, me parece que la persona convocada no es la que ocupa el banquillo, colega. ¡Y encima hay un montón de personas que no tienen nada que ver, colega! Ya no entiendo nada, colega. Sigamos adelante de todos modos, colega. Este Tribunal Demoníaco, en reconocimiento de «＄»... os concede a vosotros, acusado «＃» y compañeros, el glorioso título de «§ antecedentes penales», colega. ¡Los antecedentes penales son símbolo de prestigio demoníaco, colega! ¡Esfuérzate por convertirte en un gran malhechor, colega! ¡Caso resuelto, colega! ¡Se levanta la sesión, colega!
+¡Toc, toc! ¡Silencio, por favor, colega! ¡Cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, colega! Vaya, me parece que la persona convocada no es la que ocupa el banquillo, colega. ¡Y encima hay un montón de personas que no tienen nada que ver, colega! Ya no entiendo nada, colega. Sigamos adelante de todos modos, colega. Este Tribunal Demoníaco, en reconocimiento de «＄»... les concede, al acusado «＃» y sus compañeros, el honor de sumar «§ antecedentes penales», colega. ¡Los antecedentes penales son símbolo de prestigio demoníaco, colega! ¡Esfuércense por convertirse en grandes malhechores, colega! ¡Caso resuelto, colega! ¡Se levanta la sesión, colega!
 
 [Evento 2803002 | talk00.dat | registro 1039 | 0x1AA52 | 1 ocurrencia]
-¡Toc, toc! ¡Silencio, por favor, colega! ¡Cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, colega! Vaya, me parece que la persona convocada no es la que ocupa el banquillo, colega. ¡Y encima hay un montón de personas que no tienen nada que ver, colega! Ya no entiendo nada, colega. Sigamos adelante de todos modos, colega. Este Tribunal Demoníaco, en reconocimiento de «＄»... os concede a vosotros, acusado «＃» y compañeros, el glorioso título de «§ antecedentes penales», colega. ¡Los antecedentes penales son símbolo de prestigio demoníaco, colega! ¡Esfuérzate por convertirte en un gran malhechor, colega! ¡Caso resuelto, colega! ¡Se levanta la sesión, colega!
+¡Toc, toc! ¡Silencio, por favor, colega! ¡Cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, colega! Vaya, me parece que la persona convocada no es la que ocupa el banquillo, colega. ¡Y encima hay un montón de personas que no tienen nada que ver, colega! Ya no entiendo nada, colega. Sigamos adelante de todos modos, colega. Este Tribunal Demoníaco, en reconocimiento de «＄»... les concede, al acusado «＃» y sus compañeros, el honor de sumar «§ antecedentes penales», colega. ¡Los antecedentes penales son símbolo de prestigio demoníaco, colega! ¡Esfuércense por convertirse en grandes malhechores, colega! ¡Caso resuelto, colega! ¡Se levanta la sesión, colega!
 
 [Evento 2810001 | talk00.dat | registro 1040 | 0x1ACAC | 1 ocurrencia]
 ¡Toc, toc! ¡Silencio, por favor, colega! ¡Cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, colega! Vaya, sí que eres un buen malhechor, colega. Cometer un delito semejante... ¡No eres cualquier cosa, colega! ...Por tanto, este Tribunal Demoníaco, en reconocimiento de «＄»... te concede a ti, acusado «＃», «§ antecedentes penales» de los que podrás presumir ante todos, colega. ¡Tu esfuerzo ha dado fruto, colega! ¡Bravo, gran canalla! ¡Malhechor de primera! ¡La próxima vez, ven con más delitos a tus espaldas, colega! ¡El Tribunal Demoníaco espera mucho de ti, colega!
@@ -6248,10 +6248,10 @@ Interlocutor no identificado (rostro 860): También yo quisiera dominar algún m
 ¡Toc, toc! ¡Silencio, por favor, colega! ¡Cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, colega! Vaya, me parece que la persona convocada no es la que ocupa el banquillo, colega. Bueno, no nos preocupemos por minucias, colega. Vaya, sí que eres un buen malhechor, colega. Cometer un delito semejante... ¡No eres cualquier cosa, colega! ...Por tanto, este Tribunal Demoníaco, en reconocimiento de «＄»... te concede a ti, acusado «＃», «§ antecedentes penales» de los que podrás presumir ante todos, colega. ¡Tu esfuerzo ha dado fruto, colega! ¡Bravo, gran canalla! ¡Malhechor de primera! ¡La próxima vez, ven con más delitos a tus espaldas, colega! ¡El Tribunal Demoníaco espera mucho de ti, colega!
 
 [Evento 2812001 | talk00.dat | registro 1042 | 0x1B174 | 1 ocurrencia]
-¡Toc, toc! ¡Silencio, por favor, colega! ¡Cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, colega! Vaya, parece que hay personas a las que no recuerdo haber convocado en el banquillo de los acusados, colega. Bueno, las consideraremos cómplices y asunto resuelto, colega. Vaya, sí que sois unos buenos malhechores, colega. Cometer un delito semejante... ¡No eres cualquier cosa, colega! ...Por tanto, este Tribunal Demoníaco, en reconocimiento de «＄»... os concede a vosotros, acusado «＃» y compañeros, «§ antecedentes penales» de los que podrás presumir ante todos, colega. ¡Tu esfuerzo ha dado fruto, colega! ¡Bravo, gran canalla! ¡Malhechor de primera! ¡La próxima vez, ven con más delitos a tus espaldas, colega! ¡El Tribunal Demoníaco espera mucho de vosotros, colega!
+¡Toc, toc! ¡Silencio, por favor, colega! ¡Cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, colega! Vaya, parece que hay personas a las que no recuerdo haber convocado en el banquillo de los acusados, colega. Bueno, las consideraremos cómplices y asunto resuelto, colega. Vaya, sí que son unos buenos malhechores, colega. Cometer un delito semejante... ¡No son cualquier cosa, colega! ...Por tanto, este Tribunal Demoníaco, en reconocimiento de «＄»... les concede, al acusado «＃» y sus compañeros, «§ antecedentes penales» de los que podrán presumir ante todos, colega. ¡Su esfuerzo ha dado fruto, colega! ¡Bravo, grandes canallas! ¡Malhechores de primera! ¡La próxima vez, vengan con más delitos a sus espaldas, colega! ¡El Tribunal Demoníaco espera mucho de ustedes, colega!
 
 [Evento 2813001 | talk00.dat | registro 1043 | 0x1B41C | 1 ocurrencia]
-¡Toc, toc! ¡Silencio, por favor, colega! ¡Cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, colega! Vaya, me parece que la persona convocada no es la que ocupa el banquillo, colega. ¡Y encima hay un montón de personas que no tienen nada que ver, colega! Ya no entiendo nada, colega. Sigamos adelante de todos modos, colega. Vaya, sí que sois unos buenos malhechores, colega. Cometer un delito semejante... ¡No eres cualquier cosa, colega! ...Por tanto, este Tribunal Demoníaco, en reconocimiento de «＄»... os concede a vosotros, acusado «＃» y compañeros, «§ antecedentes penales» de los que podrás presumir ante todos, colega. ¡Tu esfuerzo ha dado fruto, colega! ¡Bravo, gran canalla! ¡Malhechor de primera! ¡La próxima vez, ven con más delitos a tus espaldas, colega! ¡El Tribunal Demoníaco espera mucho de vosotros, colega!
+¡Toc, toc! ¡Silencio, por favor, colega! ¡Cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, colega! Vaya, me parece que la persona convocada no es la que ocupa el banquillo, colega. ¡Y encima hay un montón de personas que no tienen nada que ver, colega! Ya no entiendo nada, colega. Sigamos adelante de todos modos, colega. Vaya, sí que son unos buenos malhechores, colega. Cometer un delito semejante... ¡No son cualquier cosa, colega! ...Por tanto, este Tribunal Demoníaco, en reconocimiento de «＄»... les concede, al acusado «＃» y sus compañeros, «§ antecedentes penales» de los que podrán presumir ante todos, colega. ¡Su esfuerzo ha dado fruto, colega! ¡Bravo, grandes canallas! ¡Malhechores de primera! ¡La próxima vez, vengan con más delitos a sus espaldas, colega! ¡El Tribunal Demoníaco espera mucho de ustedes, colega!
 
 [Evento 2820001 | talk00.dat | registro 1044 | 0x1B705 | 1 ocurrencia]
 ¡Toc, toc! ¡Silencio, por favor, colega! ¡Cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, colega! Que se nos encomiende premiar tan honorable delito es motivo de suprema alegría para este Tribunal Demoníaco, colega. Así pues, con inmenso júbilo, este Tribunal Demoníaco, en reconocimiento de «＄»... te concede a ti, acusado «＃», el insigne reconocimiento de «§ antecedentes penales», colega. ¡Enhorabuena, colega! ¡Ya eres un auténtico malhechor, colega! ¡Tus padres estarán muy orgullosos, colega! ¡Y así llegamos a un final feliz, colega! ¡Quizá llegues a ser un criminal que pase a la historia, colega!
@@ -6260,10 +6260,10 @@ Interlocutor no identificado (rostro 860): También yo quisiera dominar algún m
 ¡Toc, toc! ¡Silencio, por favor, colega! ¡Cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, colega! Vaya, me parece que la persona convocada no es la que ocupa el banquillo, colega. Bueno, no nos preocupemos por minucias, colega. Que se nos encomiende premiar tan honorable delito es motivo de suprema alegría para este Tribunal Demoníaco, colega. Así pues, con inmenso júbilo, este Tribunal Demoníaco, en reconocimiento de «＄»... te concede a ti, acusado «＃», el insigne reconocimiento de «§ antecedentes penales», colega. ¡Enhorabuena, colega! ¡Ya eres un auténtico malhechor, colega! ¡Tus padres estarán muy orgullosos, colega! ¡Y así llegamos a un final feliz, colega! ¡Quizá llegues a ser un criminal que pase a la historia, colega!
 
 [Evento 2822001 | talk00.dat | registro 1046 | 0x1BBF3 | 1 ocurrencia]
-¡Toc, toc! ¡Silencio, por favor, colega! ¡Cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, colega! Vaya, parece que hay personas a las que no recuerdo haber convocado en el banquillo de los acusados, colega. Bueno, las consideraremos cómplices y asunto resuelto, colega. Que se nos encomiende premiar tan honorable delito es motivo de suprema alegría para este Tribunal Demoníaco, colega. Así pues, con inmenso júbilo, este Tribunal Demoníaco, en reconocimiento de «＄»... os concede a vosotros, acusado «＃» y compañeros, el insigne reconocimiento de «§ antecedentes penales», colega. ¡Enhorabuena, colega! ¡Ya eres un auténtico malhechor, colega! ¡Tus padres estarán muy orgullosos, colega! ¡Y así llegamos a un final feliz, colega! ¡Quizá lleguéis a ser criminales que pasen a la historia, colega!
+¡Toc, toc! ¡Silencio, por favor, colega! ¡Cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, colega! Vaya, parece que hay personas a las que no recuerdo haber convocado en el banquillo de los acusados, colega. Bueno, las consideraremos cómplices y asunto resuelto, colega. Que se nos encomiende premiar tan honorable delito es motivo de suprema alegría para este Tribunal Demoníaco, colega. Así pues, con inmenso júbilo, este Tribunal Demoníaco, en reconocimiento de «＄»... les concede, al acusado «＃» y sus compañeros, el insigne reconocimiento de «§ antecedentes penales», colega. ¡Enhorabuena, colega! ¡Ya son auténticos malhechores, colega! ¡Sus padres estarán muy orgullosos, colega! ¡Y así llegamos a un final feliz, colega! ¡Quizá lleguen a ser criminales que pasen a la historia, colega!
 
 [Evento 2823001 | talk00.dat | registro 1047 | 0x1BEAC | 1 ocurrencia]
-¡Toc, toc! ¡Silencio, por favor, colega! ¡Cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, colega! Vaya, me parece que la persona convocada no es la que ocupa el banquillo, colega. ¡Y encima hay un montón de personas que no tienen nada que ver, colega! Ya no entiendo nada, colega. Sigamos adelante de todos modos, colega. Que se nos encomiende premiar tan honorable delito es motivo de suprema alegría para este Tribunal Demoníaco, colega. Así pues, con inmenso júbilo, este Tribunal Demoníaco, en reconocimiento de «＄»... os concede a vosotros, acusado «＃» y compañeros, el insigne reconocimiento de «§ antecedentes penales», colega. ¡Enhorabuena, colega! ¡Ya eres un auténtico malhechor, colega! ¡Tus padres estarán muy orgullosos, colega! ¡Y así llegamos a un final feliz, colega! ¡Quizá lleguéis a ser criminales que pasen a la historia, colega!
+¡Toc, toc! ¡Silencio, por favor, colega! ¡Cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, colega! Vaya, me parece que la persona convocada no es la que ocupa el banquillo, colega. ¡Y encima hay un montón de personas que no tienen nada que ver, colega! Ya no entiendo nada, colega. Sigamos adelante de todos modos, colega. Que se nos encomiende premiar tan honorable delito es motivo de suprema alegría para este Tribunal Demoníaco, colega. Así pues, con inmenso júbilo, este Tribunal Demoníaco, en reconocimiento de «＄»... les concede, al acusado «＃» y sus compañeros, el insigne reconocimiento de «§ antecedentes penales», colega. ¡Enhorabuena, colega! ¡Ya son auténticos malhechores, colega! ¡Sus padres estarán muy orgullosos, colega! ¡Y así llegamos a un final feliz, colega! ¡Quizá lleguen a ser criminales que pasen a la historia, colega!
 
 [Evento 2830001 | talk00.dat | registro 1048 | 0x1C1A6 | 1 ocurrencia]
 ¡Toc, toc! ¡S-silencio, por favor, colega! ¡C-cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, colega! Uf... Qué nervios, colega. Hacía muchísimo tiempo que no veíamos a un criminal de semejante talla, colega. No, de verdad, es impresionante, colega. ¿Acaso hemos visto a un criminal tan grande como tú desde los tiempos del Superrey Demonio Baal, que antaño asoló el mundo demoníaco, colega? ...Por tanto, este Tribunal Demoníaco, en reconocimiento de «＄»... te concede a ti, acusado «＃», el extraordinario reconocimiento de «§ antecedentes penales», pocas veces visto en la historia criminal demoníaca, colega. ¡Viva, colega! ¡Con esto, ya eres un demonio de primerísima categoría, colega! ¡Una gran estrella indiscutible, colega!
@@ -6272,46 +6272,46 @@ Interlocutor no identificado (rostro 860): También yo quisiera dominar algún m
 ¡Toc, toc! ¡S-silencio, por favor, colega! ¡C-cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, colega! Vaya, me parece que la persona convocada no es la que ocupa el banquillo, colega. Bueno, no nos preocupemos por minucias, colega. Uf... Qué nervios, colega. Hacía muchísimo tiempo que no veíamos a un criminal de semejante talla, colega. No, de verdad, es impresionante, colega. ¿Acaso hemos visto a un criminal tan grande como tú desde los tiempos del Superrey Demonio Baal, que antaño asoló el mundo demoníaco, colega? ...Por tanto, este Tribunal Demoníaco, en reconocimiento de «＄»... te concede a ti, acusado «＃», el extraordinario reconocimiento de «§ antecedentes penales», pocas veces visto en la historia criminal demoníaca, colega. ¡Viva, colega! ¡Con esto, ya eres un demonio de primerísima categoría, colega! ¡Una gran estrella indiscutible, colega!
 
 [Evento 2832001 | talk00.dat | registro 1050 | 0x1C744 | 1 ocurrencia]
-¡Toc, toc! ¡S-silencio, por favor, colega! ¡C-cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, colega! Vaya, parece que hay personas a las que no recuerdo haber convocado en el banquillo de los acusados, colega. Bueno, las consideraremos cómplices y asunto resuelto, colega. Uf... Qué nervios, colega. Hacía muchísimo tiempo que no veíamos a un criminal de semejante talla, colega. No, de verdad, es impresionante, colega. ¿Acaso hemos visto criminales tan grandes como vosotros desde los tiempos del Superrey Demonio Baal, que antaño asoló el mundo demoníaco, colega? ...Por tanto, este Tribunal Demoníaco, en reconocimiento de «＄»... os concede a vosotros, acusado «＃» y compañeros, el extraordinario reconocimiento de «§ antecedentes penales», pocas veces visto en la historia criminal demoníaca, colega. ¡Viva, colega! ¡Con esto, ya sois demonios de primerísima categoría, colega! ¡Una gran estrella indiscutible, colega!
+¡Toc, toc! ¡S-silencio, por favor, colega! ¡C-cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, colega! Vaya, parece que hay personas a las que no recuerdo haber convocado en el banquillo de los acusados, colega. Bueno, las consideraremos cómplices y asunto resuelto, colega. Uf... Qué nervios, colega. Hacía muchísimo tiempo que no veíamos a un criminal de semejante talla, colega. No, de verdad, es impresionante, colega. ¿Acaso hemos visto criminales tan grandes como ustedes desde los tiempos del Superrey Demonio Baal, que antaño asoló el mundo demoníaco, colega? ...Por tanto, este Tribunal Demoníaco, en reconocimiento de «＄»... les concede, al acusado «＃» y sus compañeros, el extraordinario reconocimiento de «§ antecedentes penales», pocas veces visto en la historia criminal demoníaca, colega. ¡Viva, colega! ¡Con esto, ya son demonios de primerísima categoría, colega! ¡Grandes estrellas indiscutibles, colega!
 
 [Evento 2833001 | talk00.dat | registro 1051 | 0x1CA55 | 1 ocurrencia]
-¡Toc, toc! ¡S-silencio, por favor, colega! ¡C-cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, colega! Vaya, me parece que la persona convocada no es la que ocupa el banquillo, colega. ¡Y encima hay un montón de personas que no tienen nada que ver, colega! Ya no entiendo nada, colega. Sigamos adelante de todos modos, colega. Uf... Qué nervios, colega. Hacía muchísimo tiempo que no veíamos a un criminal de semejante talla, colega. No, de verdad, es impresionante, colega. ¿Acaso hemos visto criminales tan grandes como vosotros desde los tiempos del Superrey Demonio Baal, que antaño asoló el mundo demoníaco, colega? ...Por tanto, este Tribunal Demoníaco, en reconocimiento de «＄»... os concede a vosotros, acusado «＃» y compañeros, el extraordinario reconocimiento de «§ antecedentes penales», pocas veces visto en la historia criminal demoníaca, colega. ¡Viva, colega! ¡Con esto, ya sois demonios de primerísima categoría, colega! ¡Una gran estrella indiscutible, colega!
+¡Toc, toc! ¡S-silencio, por favor, colega! ¡C-cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, colega! Vaya, me parece que la persona convocada no es la que ocupa el banquillo, colega. ¡Y encima hay un montón de personas que no tienen nada que ver, colega! Ya no entiendo nada, colega. Sigamos adelante de todos modos, colega. Uf... Qué nervios, colega. Hacía muchísimo tiempo que no veíamos a un criminal de semejante talla, colega. No, de verdad, es impresionante, colega. ¿Acaso hemos visto criminales tan grandes como ustedes desde los tiempos del Superrey Demonio Baal, que antaño asoló el mundo demoníaco, colega? ...Por tanto, este Tribunal Demoníaco, en reconocimiento de «＄»... les concede, al acusado «＃» y sus compañeros, el extraordinario reconocimiento de «§ antecedentes penales», pocas veces visto en la historia criminal demoníaca, colega. ¡Viva, colega! ¡Con esto, ya son demonios de primerísima categoría, colega! ¡Grandes estrellas indiscutibles, colega!
 
 [Evento 2840001 | talk00.dat | registro 1052 | 0x1CDA7 | 1 ocurrencia]
-Eeeh... Brrr... Nos abruma que os hayáis tomado la molestia de acudir a este Tribunal Demoníaco, colega... Es un honor recibir a un criminal sin precedentes como vuestra señoría, el más terrible, malvado, estremecedor y desconcertante de toda la historia, un supercriminal de semejante magnitud, colega... A-así pues, nosotros, el Tribunal Demoníaco, en homenaje a «＄»... rogamos a vuestra señoría, ilustre acusado «＃», que, siendo absolutamente invencible, acepte «§ antecedentes penales» que humildemente le ofrecemos, colega... ¡Viva el excelentísimo «＃», colega! ¡Maravilloso «＃», colega! B-bien, podéis retiraros, colega...
+Eeeh... Brrr... Nos abruma que se haya tomado la molestia de acudir a este Tribunal Demoníaco, colega... Es un honor recibir a un criminal sin precedentes como su señoría, el más terrible, malvado, estremecedor y desconcertante de toda la historia, un supercriminal de semejante magnitud, colega... A-así pues, nosotros, el Tribunal Demoníaco, en homenaje a «＄»... rogamos a su señoría, ilustre acusado «＃», que, siendo absolutamente invencible, acepte «§ antecedentes penales» que humildemente le ofrecemos, colega... ¡Viva el excelentísimo «＃», colega! ¡Maravilloso «＃», colega! B-bien, puede retirarse, colega...
 
 [Evento 2841001 | talk00.dat | registro 1053 | 0x1CFF1 | 1 ocurrencia]
-Eeeh... Brrr... Nos abruma que os hayáis tomado la molestia de acudir a este Tribunal Demoníaco, colega... Es un honor recibir a un criminal sin precedentes como vuestra señoría, el más terrible, malvado, estremecedor y desconcertante de toda la historia, un supercriminal de semejante magnitud, colega... Parece que no sois la persona convocada, mas ante vuestra señoría eso carece de importancia, colega... A-así pues, nosotros, el Tribunal Demoníaco, en homenaje a «＄»... rogamos a vuestra señoría, ilustre acusado «＃», que, siendo absolutamente invencible, acepte «§ antecedentes penales» que humildemente le ofrecemos, colega... ¡Viva el excelentísimo «＃», colega! ¡Maravilloso «＃», colega! B-bien, podéis retiraros, colega...
+Eeeh... Brrr... Nos abruma que se haya tomado la molestia de acudir a este Tribunal Demoníaco, colega... Es un honor recibir a un criminal sin precedentes como su señoría, el más terrible, malvado, estremecedor y desconcertante de toda la historia, un supercriminal de semejante magnitud, colega... Parece que no es la persona convocada, mas ante su señoría eso carece de importancia, colega... A-así pues, nosotros, el Tribunal Demoníaco, en homenaje a «＄»... rogamos a su señoría, ilustre acusado «＃», que, siendo absolutamente invencible, acepte «§ antecedentes penales» que humildemente le ofrecemos, colega... ¡Viva el excelentísimo «＃», colega! ¡Maravilloso «＃», colega! B-bien, puede retirarse, colega...
 
 [Evento 2842001 | talk00.dat | registro 1054 | 0x1D294 | 1 ocurrencia]
-Eeeh... Brrr... Nos abruma que os hayáis tomado la molestia de acudir a este Tribunal Demoníaco, colega... Es un honor recibir a un criminal sin precedentes como vuestra señoría, el más terrible, malvado, estremecedor y desconcertante de toda la historia, un supercriminal de semejante magnitud, colega... Como parece que vuestra señoría viene con numerosos acompañantes, desearíamos concederles también antecedentes penales, colega... A-así pues, nosotros, el Tribunal Demoníaco, en homenaje a «＄»... rogamos a vuestra señoría, ilustre acusado «＃», y a su séquito, que, siendo absolutamente invencible, acepte «§ antecedentes penales» que humildemente le ofrecemos, colega... ¡Viva el excelentísimo «＃», colega! ¡Maravilloso «＃», colega! B-bien, podéis retiraros, colega...
+Eeeh... Brrr... Nos abruma que se haya tomado la molestia de acudir a este Tribunal Demoníaco, colega... Es un honor recibir a un criminal sin precedentes como su señoría, el más terrible, malvado, estremecedor y desconcertante de toda la historia, un supercriminal de semejante magnitud, colega... Como parece que su señoría viene con numerosos acompañantes, desearíamos concederles también antecedentes penales, colega... A-así pues, nosotros, el Tribunal Demoníaco, en homenaje a «＄»... rogamos a su señoría, ilustre acusado «＃», y a su séquito, que acepten «§ antecedentes penales» que humildemente le ofrecemos, colega... ¡Viva el excelentísimo «＃», colega! ¡Maravilloso «＃», colega! B-bien, puede retirarse, colega...
 
 [Evento 2843001 | talk00.dat | registro 1055 | 0x1D551 | 1 ocurrencia]
-Eeeh... Brrr... Nos abruma que os hayáis tomado la molestia de acudir a este Tribunal Demoníaco, colega... Es un honor recibir a un criminal sin precedentes como vuestra señoría, el más terrible, malvado, estremecedor y desconcertante de toda la historia, un supercriminal de semejante magnitud, colega... Aunque vuestra entrada en la sala haya sido bastante irregular, mas ante vuestra señoría eso carece de importancia, colega... A-así pues, nosotros, el Tribunal Demoníaco, en homenaje a «＄»... rogamos a vuestra señoría, ilustre acusado «＃», y a su séquito, que, siendo absolutamente invencible, acepte «§ antecedentes penales» que humildemente le ofrecemos, colega... ¡Viva el excelentísimo «＃», colega! ¡Maravilloso «＃», colega! B-bien, podéis retiraros, colega...
+Eeeh... Brrr... Nos abruma que se haya tomado la molestia de acudir a este Tribunal Demoníaco, colega... Es un honor recibir a un criminal sin precedentes como su señoría, el más terrible, malvado, estremecedor y desconcertante de toda la historia, un supercriminal de semejante magnitud, colega... Aunque su entrada en la sala haya sido bastante irregular, ante su señoría eso carece de importancia, colega... A-así pues, nosotros, el Tribunal Demoníaco, en homenaje a «＄»... rogamos a su señoría, ilustre acusado «＃», y a su séquito, que acepten «§ antecedentes penales» que humildemente le ofrecemos, colega... ¡Viva el excelentísimo «＃», colega! ¡Maravilloso «＃», colega! B-bien, puede retirarse, colega...
 
 [Evento 2900001 | talk00.dat | registro 1080 | 0x1D938 | 1 ocurrencia]
-¡Toc, toc! ¡Silencio, por favor, miau! ¡Cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, miau! Este Tribunal Demoníaco, en reconocimiento de «＄»... te concede a ti, acusado «＃», el glorioso título de «§ antecedentes penales», miau. ...Excepcionalmente, hemos añadido un pequeño extra, miau. ¡Los antecedentes penales son símbolo de prestigio demoníaco, miau! ¡Esfuérzate por convertirte en un gran malhechor, miau! ¡Caso resuelto, miau! ¡Se levanta la sesión, miau!
+¡Toc, toc! ¡Silencio, por favor, miau! ¡Cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, miau! Este Tribunal Demoníaco, en reconocimiento de «＄»... te concede a ti, acusado «＃», el honor de sumar «§ antecedentes penales», miau. ...Excepcionalmente, hemos añadido un pequeño extra, miau. ¡Los antecedentes penales son símbolo de prestigio demoníaco, miau! ¡Esfuérzate por convertirte en un gran malhechor, miau! ¡Caso resuelto, miau! ¡Se levanta la sesión, miau!
 
 [Evento 2900002 | talk00.dat | registro 1081 | 0x1DADF | 1 ocurrencia]
-¡Toc, toc! ¡Silencio, por favor, miau! ¡Cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, miau! Este Tribunal Demoníaco, en reconocimiento de «＄»... te concede a ti, acusado «＃», el glorioso título de «§ antecedentes penales», miau. ...Excepcionalmente, hemos añadido un pequeño extra, miau. ¡Los antecedentes penales son símbolo de prestigio demoníaco, miau! ¡Esfuérzate por convertirte en un gran malhechor, miau! ¡Caso resuelto, miau! ¡Se levanta la sesión, miau!
+¡Toc, toc! ¡Silencio, por favor, miau! ¡Cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, miau! Este Tribunal Demoníaco, en reconocimiento de «＄»... te concede a ti, acusado «＃», el honor de sumar «§ antecedentes penales», miau. ...Excepcionalmente, hemos añadido un pequeño extra, miau. ¡Los antecedentes penales son símbolo de prestigio demoníaco, miau! ¡Esfuérzate por convertirte en un gran malhechor, miau! ¡Caso resuelto, miau! ¡Se levanta la sesión, miau!
 
 [Evento 2901001 | talk00.dat | registro 1082 | 0x1DC8D | 1 ocurrencia]
-¡Toc, toc! ¡Silencio, por favor, miau! ¡Cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, miau! Vaya, me parece que la persona convocada no es la que ocupa el banquillo, miau. Bueno, no nos preocupemos por minucias, miau. Este Tribunal Demoníaco, en reconocimiento de «＄»... te concede a ti, acusado «＃», el glorioso título de «§ antecedentes penales», miau. ...Excepcionalmente, hemos añadido un pequeño extra, miau. ¡Los antecedentes penales son símbolo de prestigio demoníaco, miau! ¡Esfuérzate por convertirte en un gran malhechor, miau! ¡Caso resuelto, miau! ¡Se levanta la sesión, miau!
+¡Toc, toc! ¡Silencio, por favor, miau! ¡Cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, miau! Vaya, me parece que la persona convocada no es la que ocupa el banquillo, miau. Bueno, no nos preocupemos por minucias, miau. Este Tribunal Demoníaco, en reconocimiento de «＄»... te concede a ti, acusado «＃», el honor de sumar «§ antecedentes penales», miau. ...Excepcionalmente, hemos añadido un pequeño extra, miau. ¡Los antecedentes penales son símbolo de prestigio demoníaco, miau! ¡Esfuérzate por convertirte en un gran malhechor, miau! ¡Caso resuelto, miau! ¡Se levanta la sesión, miau!
 
 [Evento 2901002 | talk00.dat | registro 1083 | 0x1DE94 | 1 ocurrencia]
-¡Toc, toc! ¡Silencio, por favor, miau! ¡Cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, miau! Vaya, me parece que la persona convocada no es la que ocupa el banquillo, miau. Bueno, no nos preocupemos por minucias, miau. Este Tribunal Demoníaco, en reconocimiento de «＄»... te concede a ti, acusado «＃», el glorioso título de «§ antecedentes penales», miau. ...Excepcionalmente, hemos añadido un pequeño extra, miau. ¡Los antecedentes penales son símbolo de prestigio demoníaco, miau! ¡Esfuérzate por convertirte en un gran malhechor, miau! ¡Caso resuelto, miau! ¡Se levanta la sesión, miau!
+¡Toc, toc! ¡Silencio, por favor, miau! ¡Cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, miau! Vaya, me parece que la persona convocada no es la que ocupa el banquillo, miau. Bueno, no nos preocupemos por minucias, miau. Este Tribunal Demoníaco, en reconocimiento de «＄»... te concede a ti, acusado «＃», el honor de sumar «§ antecedentes penales», miau. ...Excepcionalmente, hemos añadido un pequeño extra, miau. ¡Los antecedentes penales son símbolo de prestigio demoníaco, miau! ¡Esfuérzate por convertirte en un gran malhechor, miau! ¡Caso resuelto, miau! ¡Se levanta la sesión, miau!
 
 [Evento 2902001 | talk00.dat | registro 1084 | 0x1E0A2 | 1 ocurrencia]
-¡Toc, toc! ¡Silencio, por favor, miau! ¡Cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, miau! Vaya, parece que hay personas a las que no recuerdo haber convocado en el banquillo de los acusados, miau. Bueno, las consideraremos cómplices y asunto resuelto, miau. Este Tribunal Demoníaco, en reconocimiento de «＄»... os concede a vosotros, acusado «＃» y compañeros, el glorioso título de «§ antecedentes penales», miau. ...Excepcionalmente, hemos añadido un pequeño extra, miau. ¡Los antecedentes penales son símbolo de prestigio demoníaco, miau! ¡Esfuérzate por convertirte en un gran malhechor, miau! ¡Caso resuelto, miau! ¡Se levanta la sesión, miau!
+¡Toc, toc! ¡Silencio, por favor, miau! ¡Cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, miau! Vaya, parece que hay personas a las que no recuerdo haber convocado en el banquillo de los acusados, miau. Bueno, las consideraremos cómplices y asunto resuelto, miau. Este Tribunal Demoníaco, en reconocimiento de «＄»... les concede, al acusado «＃» y sus compañeros, el honor de sumar «§ antecedentes penales», miau. ...Excepcionalmente, hemos añadido un pequeño extra, miau. ¡Los antecedentes penales son símbolo de prestigio demoníaco, miau! ¡Esfuércense por convertirse en grandes malhechores, miau! ¡Caso resuelto, miau! ¡Se levanta la sesión, miau!
 
 [Evento 2902002 | talk00.dat | registro 1085 | 0x1E2B1 | 1 ocurrencia]
-¡Toc, toc! ¡Silencio, por favor, miau! ¡Cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, miau! Vaya, parece que hay personas a las que no recuerdo haber convocado en el banquillo de los acusados, miau. Bueno, las consideraremos cómplices y asunto resuelto, miau. Este Tribunal Demoníaco, en reconocimiento de «＄»... os concede a vosotros, acusado «＃» y compañeros, el glorioso título de «§ antecedentes penales», miau. ...Excepcionalmente, hemos añadido un pequeño extra, miau. ¡Los antecedentes penales son símbolo de prestigio demoníaco, miau! ¡Esfuérzate por convertirte en un gran malhechor, miau! ¡Caso resuelto, miau! ¡Se levanta la sesión, miau!
+¡Toc, toc! ¡Silencio, por favor, miau! ¡Cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, miau! Vaya, parece que hay personas a las que no recuerdo haber convocado en el banquillo de los acusados, miau. Bueno, las consideraremos cómplices y asunto resuelto, miau. Este Tribunal Demoníaco, en reconocimiento de «＄»... les concede, al acusado «＃» y sus compañeros, el honor de sumar «§ antecedentes penales», miau. ...Excepcionalmente, hemos añadido un pequeño extra, miau. ¡Los antecedentes penales son símbolo de prestigio demoníaco, miau! ¡Esfuércense por convertirse en grandes malhechores, miau! ¡Caso resuelto, miau! ¡Se levanta la sesión, miau!
 
 [Evento 2903001 | talk00.dat | registro 1086 | 0x1E4C7 | 1 ocurrencia]
-¡Toc, toc! ¡Silencio, por favor, miau! ¡Cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, miau! Vaya, me parece que la persona convocada no es la que ocupa el banquillo, miau. ¡Y encima hay un montón de personas que no tienen nada que ver, miau! Ya no entiendo nada, miau. Sigamos adelante de todos modos, miau. Este Tribunal Demoníaco, en reconocimiento de «＄»... os concede a vosotros, acusado «＃» y compañeros, el glorioso título de «§ antecedentes penales», miau. ...Excepcionalmente, hemos añadido un pequeño extra, miau. ¡Los antecedentes penales son símbolo de prestigio demoníaco, miau! ¡Esfuérzate por convertirte en un gran malhechor, miau! ¡Caso resuelto, miau! ¡Se levanta la sesión, miau!
+¡Toc, toc! ¡Silencio, por favor, miau! ¡Cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, miau! Vaya, me parece que la persona convocada no es la que ocupa el banquillo, miau. ¡Y encima hay un montón de personas que no tienen nada que ver, miau! Ya no entiendo nada, miau. Sigamos adelante de todos modos, miau. Este Tribunal Demoníaco, en reconocimiento de «＄»... les concede, al acusado «＃» y sus compañeros, el honor de sumar «§ antecedentes penales», miau. ...Excepcionalmente, hemos añadido un pequeño extra, miau. ¡Los antecedentes penales son símbolo de prestigio demoníaco, miau! ¡Esfuércense por convertirse en grandes malhechores, miau! ¡Caso resuelto, miau! ¡Se levanta la sesión, miau!
 
 [Evento 2903002 | talk00.dat | registro 1087 | 0x1E711 | 1 ocurrencia]
-¡Toc, toc! ¡Silencio, por favor, miau! ¡Cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, miau! Vaya, me parece que la persona convocada no es la que ocupa el banquillo, miau. ¡Y encima hay un montón de personas que no tienen nada que ver, miau! Ya no entiendo nada, miau. Sigamos adelante de todos modos, miau. Este Tribunal Demoníaco, en reconocimiento de «＄»... os concede a vosotros, acusado «＃» y compañeros, el glorioso título de «§ antecedentes penales», miau. ...Excepcionalmente, hemos añadido un pequeño extra, miau. ¡Los antecedentes penales son símbolo de prestigio demoníaco, miau! ¡Esfuérzate por convertirte en un gran malhechor, miau! ¡Caso resuelto, miau! ¡Se levanta la sesión, miau!
+¡Toc, toc! ¡Silencio, por favor, miau! ¡Cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, miau! Vaya, me parece que la persona convocada no es la que ocupa el banquillo, miau. ¡Y encima hay un montón de personas que no tienen nada que ver, miau! Ya no entiendo nada, miau. Sigamos adelante de todos modos, miau. Este Tribunal Demoníaco, en reconocimiento de «＄»... les concede, al acusado «＃» y sus compañeros, el honor de sumar «§ antecedentes penales», miau. ...Excepcionalmente, hemos añadido un pequeño extra, miau. ¡Los antecedentes penales son símbolo de prestigio demoníaco, miau! ¡Esfuércense por convertirse en grandes malhechores, miau! ¡Caso resuelto, miau! ¡Se levanta la sesión, miau!
 
 [Evento 2910001 | talk00.dat | registro 1088 | 0x1E962 | 1 ocurrencia]
 ¡Toc, toc! ¡Silencio, por favor, miau! ¡Cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, miau! Vaya, sí que eres un buen malhechor, miau. Cometer un delito semejante... ¡No eres cualquier cosa, miau! ...Por tanto, este Tribunal Demoníaco, en reconocimiento de «＄»... te concede a ti, acusado «＃», «§ antecedentes penales» de los que podrás presumir ante todos, miau. ¡Qué alegría que tu esfuerzo haya dado fruto, miau! ¡Para celebrarlo, hemos añadido unos cuantos antecedentes de regalo, miau! ¡Bravo, gran canalla! ¡Malhechor de primera! ¡La próxima vez, ven con más delitos a tus espaldas, miau! ¡El Tribunal Demoníaco espera mucho de ti, miau!
@@ -6320,10 +6320,10 @@ Eeeh... Brrr... Nos abruma que os hayáis tomado la molestia de acudir a este Tr
 ¡Toc, toc! ¡Silencio, por favor, miau! ¡Cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, miau! Vaya, me parece que la persona convocada no es la que ocupa el banquillo, miau. Bueno, no nos preocupemos por minucias, miau. Vaya, sí que eres un buen malhechor, miau. Cometer un delito semejante... ¡No eres cualquier cosa, miau! ...Por tanto, este Tribunal Demoníaco, en reconocimiento de «＄»... te concede a ti, acusado «＃», «§ antecedentes penales» de los que podrás presumir ante todos, miau. ¡Qué alegría que tu esfuerzo haya dado fruto, miau! ¡Para celebrarlo, hemos añadido unos cuantos antecedentes de regalo, miau! ¡Bravo, gran canalla! ¡Malhechor de primera! ¡La próxima vez, ven con más delitos a tus espaldas, miau! ¡El Tribunal Demoníaco espera mucho de ti, miau!
 
 [Evento 2912001 | talk00.dat | registro 1090 | 0x1EE42 | 1 ocurrencia]
-¡Toc, toc! ¡Silencio, por favor, miau! ¡Cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, miau! Vaya, parece que hay personas a las que no recuerdo haber convocado en el banquillo de los acusados, miau. Bueno, las consideraremos cómplices y asunto resuelto, miau. Vaya, sí que sois unos buenos malhechores, miau. Cometer un delito semejante... ¡No eres cualquier cosa, miau! ...Por tanto, este Tribunal Demoníaco, en reconocimiento de «＄»... os concede a vosotros, acusado «＃» y compañeros, «§ antecedentes penales» de los que podrás presumir ante todos, miau. ¡Qué alegría que tu esfuerzo haya dado fruto, miau! ¡Para celebrarlo, hemos añadido unos cuantos antecedentes de regalo, miau! ¡Bravo, gran canalla! ¡Malhechor de primera! ¡La próxima vez, ven con más delitos a tus espaldas, miau! ¡El Tribunal Demoníaco espera mucho de vosotros, miau!
+¡Toc, toc! ¡Silencio, por favor, miau! ¡Cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, miau! Vaya, parece que hay personas a las que no recuerdo haber convocado en el banquillo de los acusados, miau. Bueno, las consideraremos cómplices y asunto resuelto, miau. Vaya, sí que son unos buenos malhechores, miau. Cometer un delito semejante... ¡No son cualquier cosa, miau! ...Por tanto, este Tribunal Demoníaco, en reconocimiento de «＄»... les concede, al acusado «＃» y sus compañeros, «§ antecedentes penales» de los que podrán presumir ante todos, miau. ¡Qué alegría que su esfuerzo haya dado fruto, miau! ¡Para celebrarlo, hemos añadido unos cuantos antecedentes de regalo, miau! ¡Bravo, grandes canallas! ¡Malhechores de primera! ¡La próxima vez, vengan con más delitos a sus espaldas, miau! ¡El Tribunal Demoníaco espera mucho de ustedes, miau!
 
 [Evento 2913001 | talk00.dat | registro 1091 | 0x1F0F0 | 1 ocurrencia]
-¡Toc, toc! ¡Silencio, por favor, miau! ¡Cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, miau! Vaya, me parece que la persona convocada no es la que ocupa el banquillo, miau. ¡Y encima hay un montón de personas que no tienen nada que ver, miau! Ya no entiendo nada, miau. Sigamos adelante de todos modos, miau. Vaya, sí que sois unos buenos malhechores, miau. Cometer un delito semejante... ¡No eres cualquier cosa, miau! ...Por tanto, este Tribunal Demoníaco, en reconocimiento de «＄»... os concede a vosotros, acusado «＃» y compañeros, «§ antecedentes penales» de los que podrás presumir ante todos, miau. ¡Qué alegría que tu esfuerzo haya dado fruto, miau! ¡Para celebrarlo, hemos añadido unos cuantos antecedentes de regalo, miau! ¡Bravo, gran canalla! ¡Malhechor de primera! ¡La próxima vez, ven con más delitos a tus espaldas, miau! ¡El Tribunal Demoníaco espera mucho de vosotros, miau!
+¡Toc, toc! ¡Silencio, por favor, miau! ¡Cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, miau! Vaya, me parece que la persona convocada no es la que ocupa el banquillo, miau. ¡Y encima hay un montón de personas que no tienen nada que ver, miau! Ya no entiendo nada, miau. Sigamos adelante de todos modos, miau. Vaya, sí que son unos buenos malhechores, miau. Cometer un delito semejante... ¡No son cualquier cosa, miau! ...Por tanto, este Tribunal Demoníaco, en reconocimiento de «＄»... les concede, al acusado «＃» y sus compañeros, «§ antecedentes penales» de los que podrán presumir ante todos, miau. ¡Qué alegría que su esfuerzo haya dado fruto, miau! ¡Para celebrarlo, hemos añadido unos cuantos antecedentes de regalo, miau! ¡Bravo, grandes canallas! ¡Malhechores de primera! ¡La próxima vez, vengan con más delitos a sus espaldas, miau! ¡El Tribunal Demoníaco espera mucho de ustedes, miau!
 
 [Evento 2920001 | talk00.dat | registro 1092 | 0x1F3D9 | 1 ocurrencia]
 ¡Toc, toc! ¡Silencio, por favor, miau! ¡Cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, miau! Que se nos encomiende premiar tan honorable delito es motivo de suprema alegría para este Tribunal Demoníaco, miau. Así pues, con inmenso júbilo, este Tribunal Demoníaco, en reconocimiento de «＄»... te concede a ti, acusado «＃», el insigne reconocimiento de «§ antecedentes penales», miau. ¡Para celebrarlo, hemos añadido unos cuantos antecedentes de regalo, miau! ¡Enhorabuena, miau! ¡Ya eres un auténtico malhechor, miau! ¡Tus padres estarán muy orgullosos, miau! ¡Y así llegamos a un final feliz, miau! ¡Quizá llegues a ser un criminal que pase a la historia, miau!
@@ -6332,10 +6332,10 @@ Eeeh... Brrr... Nos abruma que os hayáis tomado la molestia de acudir a este Tr
 ¡Toc, toc! ¡Silencio, por favor, miau! ¡Cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, miau! Vaya, me parece que la persona convocada no es la que ocupa el banquillo, miau. Bueno, no nos preocupemos por minucias, miau. Que se nos encomiende premiar tan honorable delito es motivo de suprema alegría para este Tribunal Demoníaco, miau. Así pues, con inmenso júbilo, este Tribunal Demoníaco, en reconocimiento de «＄»... te concede a ti, acusado «＃», el insigne reconocimiento de «§ antecedentes penales», miau. ¡Para celebrarlo, hemos añadido unos cuantos antecedentes de regalo, miau! ¡Enhorabuena, miau! ¡Ya eres un auténtico malhechor, miau! ¡Tus padres estarán muy orgullosos, miau! ¡Y así llegamos a un final feliz, miau! ¡Quizá llegues a ser un criminal que pase a la historia, miau!
 
 [Evento 2922001 | talk00.dat | registro 1094 | 0x1F8C7 | 1 ocurrencia]
-¡Toc, toc! ¡Silencio, por favor, miau! ¡Cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, miau! Vaya, parece que hay personas a las que no recuerdo haber convocado en el banquillo de los acusados, miau. Bueno, las consideraremos cómplices y asunto resuelto, miau. Que se nos encomiende premiar tan honorable delito es motivo de suprema alegría para este Tribunal Demoníaco, miau. Así pues, con inmenso júbilo, este Tribunal Demoníaco, en reconocimiento de «＄»... os concede a vosotros, acusado «＃» y compañeros, el insigne reconocimiento de «§ antecedentes penales», miau. ¡Para celebrarlo, hemos añadido unos cuantos antecedentes de regalo, miau! ¡Enhorabuena, miau! ¡Ya eres un auténtico malhechor, miau! ¡Tus padres estarán muy orgullosos, miau! ¡Y así llegamos a un final feliz, miau! ¡Quizá lleguéis a ser criminales que pasen a la historia, miau!
+¡Toc, toc! ¡Silencio, por favor, miau! ¡Cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, miau! Vaya, parece que hay personas a las que no recuerdo haber convocado en el banquillo de los acusados, miau. Bueno, las consideraremos cómplices y asunto resuelto, miau. Que se nos encomiende premiar tan honorable delito es motivo de suprema alegría para este Tribunal Demoníaco, miau. Así pues, con inmenso júbilo, este Tribunal Demoníaco, en reconocimiento de «＄»... les concede, al acusado «＃» y sus compañeros, el insigne reconocimiento de «§ antecedentes penales», miau. ¡Para celebrarlo, hemos añadido unos cuantos antecedentes de regalo, miau! ¡Enhorabuena, miau! ¡Ya son auténticos malhechores, miau! ¡Sus padres estarán muy orgullosos, miau! ¡Y así llegamos a un final feliz, miau! ¡Quizá lleguen a ser criminales que pasen a la historia, miau!
 
 [Evento 2923001 | talk00.dat | registro 1095 | 0x1FB7A | 1 ocurrencia]
-¡Toc, toc! ¡Silencio, por favor, miau! ¡Cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, miau! Vaya, me parece que la persona convocada no es la que ocupa el banquillo, miau. ¡Y encima hay un montón de personas que no tienen nada que ver, miau! Ya no entiendo nada, miau. Sigamos adelante de todos modos, miau. Que se nos encomiende premiar tan honorable delito es motivo de suprema alegría para este Tribunal Demoníaco, miau. Así pues, con inmenso júbilo, este Tribunal Demoníaco, en reconocimiento de «＄»... os concede a vosotros, acusado «＃» y compañeros, el insigne reconocimiento de «§ antecedentes penales», miau. ¡Para celebrarlo, hemos añadido unos cuantos antecedentes de regalo, miau! ¡Enhorabuena, miau! ¡Ya eres un auténtico malhechor, miau! ¡Tus padres estarán muy orgullosos, miau! ¡Y así llegamos a un final feliz, miau! ¡Quizá lleguéis a ser criminales que pasen a la historia, miau!
+¡Toc, toc! ¡Silencio, por favor, miau! ¡Cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, miau! Vaya, me parece que la persona convocada no es la que ocupa el banquillo, miau. ¡Y encima hay un montón de personas que no tienen nada que ver, miau! Ya no entiendo nada, miau. Sigamos adelante de todos modos, miau. Que se nos encomiende premiar tan honorable delito es motivo de suprema alegría para este Tribunal Demoníaco, miau. Así pues, con inmenso júbilo, este Tribunal Demoníaco, en reconocimiento de «＄»... les concede, al acusado «＃» y sus compañeros, el insigne reconocimiento de «§ antecedentes penales», miau. ¡Para celebrarlo, hemos añadido unos cuantos antecedentes de regalo, miau! ¡Enhorabuena, miau! ¡Ya son auténticos malhechores, miau! ¡Sus padres estarán muy orgullosos, miau! ¡Y así llegamos a un final feliz, miau! ¡Quizá lleguen a ser criminales que pasen a la historia, miau!
 
 [Evento 2930001 | talk00.dat | registro 1096 | 0x1FE68 | 1 ocurrencia]
 ¡Toc, toc! ¡S-silencio, por favor, miau! ¡C-cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, miau! Uf... Qué nervios, miau. Hacía muchísimo tiempo que no veíamos a un criminal de semejante talla, miau. No, de verdad, es impresionante, miau. ¿Acaso hemos visto a un criminal tan grande como tú desde los tiempos del Superrey Demonio Baal, que antaño asoló el mundo demoníaco, miau? ...Por tanto, este Tribunal Demoníaco, en reconocimiento de «＄»... te concede a ti, acusado «＃», el extraordinario reconocimiento de «§ antecedentes penales», pocas veces visto en la historia criminal demoníaca, miau. ¡Para celebrarlo, hemos añadido unos cuantos antecedentes de regalo, miau! ¡Viva, miau! ¡Con esto, ya eres un demonio de primerísima categoría, miau! ¡Una gran estrella indiscutible, miau!
@@ -6344,46 +6344,46 @@ Eeeh... Brrr... Nos abruma que os hayáis tomado la molestia de acudir a este Tr
 ¡Toc, toc! ¡S-silencio, por favor, miau! ¡C-cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, miau! Vaya, me parece que la persona convocada no es la que ocupa el banquillo, miau. Bueno, no nos preocupemos por minucias, miau. Uf... Qué nervios, miau. Hacía muchísimo tiempo que no veíamos a un criminal de semejante talla, miau. No, de verdad, es impresionante, miau. ¿Acaso hemos visto a un criminal tan grande como tú desde los tiempos del Superrey Demonio Baal, que antaño asoló el mundo demoníaco, miau? ...Por tanto, este Tribunal Demoníaco, en reconocimiento de «＄»... te concede a ti, acusado «＃», el extraordinario reconocimiento de «§ antecedentes penales», pocas veces visto en la historia criminal demoníaca, miau. ¡Para celebrarlo, hemos añadido unos cuantos antecedentes de regalo, miau! ¡Viva, miau! ¡Con esto, ya eres un demonio de primerísima categoría, miau! ¡Una gran estrella indiscutible, miau!
 
 [Evento 2932001 | talk00.dat | registro 1098 | 0x20406 | 1 ocurrencia]
-¡Toc, toc! ¡S-silencio, por favor, miau! ¡C-cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, miau! Vaya, parece que hay personas a las que no recuerdo haber convocado en el banquillo de los acusados, miau. Bueno, las consideraremos cómplices y asunto resuelto, miau. Uf... Qué nervios, miau. Hacía muchísimo tiempo que no veíamos a un criminal de semejante talla, miau. No, de verdad, es impresionante, miau. ¿Acaso hemos visto criminales tan grandes como vosotros desde los tiempos del Superrey Demonio Baal, que antaño asoló el mundo demoníaco, miau? ...Por tanto, este Tribunal Demoníaco, en reconocimiento de «＄»... os concede a vosotros, acusado «＃» y compañeros, el extraordinario reconocimiento de «§ antecedentes penales», pocas veces visto en la historia criminal demoníaca, miau. ¡Para celebrarlo, hemos añadido unos cuantos antecedentes de regalo, miau! ¡Viva, miau! ¡Con esto, ya sois demonios de primerísima categoría, miau! ¡Una gran estrella indiscutible, miau!
+¡Toc, toc! ¡S-silencio, por favor, miau! ¡C-cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, miau! Vaya, parece que hay personas a las que no recuerdo haber convocado en el banquillo de los acusados, miau. Bueno, las consideraremos cómplices y asunto resuelto, miau. Uf... Qué nervios, miau. Hacía muchísimo tiempo que no veíamos a un criminal de semejante talla, miau. No, de verdad, es impresionante, miau. ¿Acaso hemos visto criminales tan grandes como ustedes desde los tiempos del Superrey Demonio Baal, que antaño asoló el mundo demoníaco, miau? ...Por tanto, este Tribunal Demoníaco, en reconocimiento de «＄»... les concede, al acusado «＃» y sus compañeros, el extraordinario reconocimiento de «§ antecedentes penales», pocas veces visto en la historia criminal demoníaca, miau. ¡Para celebrarlo, hemos añadido unos cuantos antecedentes de regalo, miau! ¡Viva, miau! ¡Con esto, ya son demonios de primerísima categoría, miau! ¡Grandes estrellas indiscutibles, miau!
 
 [Evento 2933001 | talk00.dat | registro 1099 | 0x20711 | 1 ocurrencia]
-¡Toc, toc! ¡S-silencio, por favor, miau! ¡C-cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, miau! Vaya, me parece que la persona convocada no es la que ocupa el banquillo, miau. ¡Y encima hay un montón de personas que no tienen nada que ver, miau! Ya no entiendo nada, miau. Sigamos adelante de todos modos, miau. Uf... Qué nervios, miau. Hacía muchísimo tiempo que no veíamos a un criminal de semejante talla, miau. No, de verdad, es impresionante, miau. ¿Acaso hemos visto criminales tan grandes como vosotros desde los tiempos del Superrey Demonio Baal, que antaño asoló el mundo demoníaco, miau? ...Por tanto, este Tribunal Demoníaco, en reconocimiento de «＄»... os concede a vosotros, acusado «＃» y compañeros, el extraordinario reconocimiento de «§ antecedentes penales», pocas veces visto en la historia criminal demoníaca, miau. ¡Para celebrarlo, hemos añadido unos cuantos antecedentes de regalo, miau! ¡Viva, miau! ¡Con esto, ya sois demonios de primerísima categoría, miau! ¡Una gran estrella indiscutible, miau!
+¡Toc, toc! ¡S-silencio, por favor, miau! ¡C-cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, miau! Vaya, me parece que la persona convocada no es la que ocupa el banquillo, miau. ¡Y encima hay un montón de personas que no tienen nada que ver, miau! Ya no entiendo nada, miau. Sigamos adelante de todos modos, miau. Uf... Qué nervios, miau. Hacía muchísimo tiempo que no veíamos a un criminal de semejante talla, miau. No, de verdad, es impresionante, miau. ¿Acaso hemos visto criminales tan grandes como ustedes desde los tiempos del Superrey Demonio Baal, que antaño asoló el mundo demoníaco, miau? ...Por tanto, este Tribunal Demoníaco, en reconocimiento de «＄»... les concede, al acusado «＃» y sus compañeros, el extraordinario reconocimiento de «§ antecedentes penales», pocas veces visto en la historia criminal demoníaca, miau. ¡Para celebrarlo, hemos añadido unos cuantos antecedentes de regalo, miau! ¡Viva, miau! ¡Con esto, ya son demonios de primerísima categoría, miau! ¡Grandes estrellas indiscutibles, miau!
 
 [Evento 2940001 | talk00.dat | registro 1100 | 0x20A57 | 1 ocurrencia]
-Eeeh... Brrr... Nos abruma que os hayáis tomado la molestia de acudir a este Tribunal Demoníaco, miau... Es un honor recibir a un criminal sin precedentes como vuestra señoría, el más terrible, malvado, estremecedor y desconcertante de toda la historia, un supercriminal de semejante magnitud, miau... A-así pues, nosotros, el Tribunal Demoníaco, en homenaje a «＄»... rogamos a vuestra señoría, ilustre acusado «＃», que, siendo absolutamente invencible, acepte «§ antecedentes penales» que humildemente le ofrecemos, miau... Como muestra de felicitación, hemos aumentado un poco los antecedentes penales que os concedemos, miau. Tened la bondad de aceptarlos, miau... ¡Viva el excelentísimo «＃», miau! ¡Maravilloso «＃», miau! B-bien, podéis retiraros, miau...
+Eeeh... Brrr... Nos abruma que se haya tomado la molestia de acudir a este Tribunal Demoníaco, miau... Es un honor recibir a un criminal sin precedentes como su señoría, el más terrible, malvado, estremecedor y desconcertante de toda la historia, un supercriminal de semejante magnitud, miau... A-así pues, nosotros, el Tribunal Demoníaco, en homenaje a «＄»... rogamos a su señoría, ilustre acusado «＃», que, siendo absolutamente invencible, acepte «§ antecedentes penales» que humildemente le ofrecemos, miau... Como muestra de felicitación, hemos aumentado un poco los antecedentes penales que le concedemos, miau. Tenga la bondad de aceptarlos, miau... ¡Viva el excelentísimo «＃», miau! ¡Maravilloso «＃», miau! B-bien, puede retirarse, miau...
 
 [Evento 2941001 | talk00.dat | registro 1101 | 0x20CED | 1 ocurrencia]
-Eeeh... Brrr... Nos abruma que os hayáis tomado la molestia de acudir a este Tribunal Demoníaco, miau... Es un honor recibir a un criminal sin precedentes como vuestra señoría, el más terrible, malvado, estremecedor y desconcertante de toda la historia, un supercriminal de semejante magnitud, miau... Parece que no sois la persona convocada, mas ante vuestra señoría eso carece de importancia, miau... A-así pues, nosotros, el Tribunal Demoníaco, en homenaje a «＄»... rogamos a vuestra señoría, ilustre acusado «＃», que, siendo absolutamente invencible, acepte «§ antecedentes penales» que humildemente le ofrecemos, miau... Como muestra de felicitación, hemos aumentado un poco los antecedentes penales que os concedemos, miau. Tened la bondad de aceptarlos, miau... ¡Viva el excelentísimo «＃», miau! ¡Maravilloso «＃», miau! B-bien, podéis retiraros, miau...
+Eeeh... Brrr... Nos abruma que se haya tomado la molestia de acudir a este Tribunal Demoníaco, miau... Es un honor recibir a un criminal sin precedentes como su señoría, el más terrible, malvado, estremecedor y desconcertante de toda la historia, un supercriminal de semejante magnitud, miau... Parece que no es la persona convocada, mas ante su señoría eso carece de importancia, miau... A-así pues, nosotros, el Tribunal Demoníaco, en homenaje a «＄»... rogamos a su señoría, ilustre acusado «＃», que, siendo absolutamente invencible, acepte «§ antecedentes penales» que humildemente le ofrecemos, miau... Como muestra de felicitación, hemos aumentado un poco los antecedentes penales que le concedemos, miau. Tenga la bondad de aceptarlos, miau... ¡Viva el excelentísimo «＃», miau! ¡Maravilloso «＃», miau! B-bien, puede retirarse, miau...
 
 [Evento 2942001 | talk00.dat | registro 1102 | 0x20FD6 | 1 ocurrencia]
-Eeeh... Brrr... Nos abruma que os hayáis tomado la molestia de acudir a este Tribunal Demoníaco, miau... Es un honor recibir a un criminal sin precedentes como vuestra señoría, el más terrible, malvado, estremecedor y desconcertante de toda la historia, un supercriminal de semejante magnitud, miau... Como parece que vuestra señoría viene con numerosos acompañantes, desearíamos concederles también antecedentes penales, miau... A-así pues, nosotros, el Tribunal Demoníaco, en homenaje a «＄»... rogamos a vuestra señoría, ilustre acusado «＃», y a su séquito, que, siendo absolutamente invencible, acepte «§ antecedentes penales» que humildemente le ofrecemos, miau... Como muestra de felicitación, hemos aumentado un poco los antecedentes penales que os concedemos, miau. Tened la bondad de aceptarlos, miau... ¡Viva el excelentísimo «＃», miau! ¡Maravilloso «＃», miau! B-bien, podéis retiraros, miau...
+Eeeh... Brrr... Nos abruma que se haya tomado la molestia de acudir a este Tribunal Demoníaco, miau... Es un honor recibir a un criminal sin precedentes como su señoría, el más terrible, malvado, estremecedor y desconcertante de toda la historia, un supercriminal de semejante magnitud, miau... Como parece que su señoría viene con numerosos acompañantes, desearíamos concederles también antecedentes penales, miau... A-así pues, nosotros, el Tribunal Demoníaco, en homenaje a «＄»... rogamos a su señoría, ilustre acusado «＃», y a su séquito, que acepten «§ antecedentes penales» que humildemente le ofrecemos, miau... Como muestra de felicitación, hemos aumentado un poco los antecedentes penales que le concedemos, miau. Tenga la bondad de aceptarlos, miau... ¡Viva el excelentísimo «＃», miau! ¡Maravilloso «＃», miau! B-bien, puede retirarse, miau...
 
 [Evento 2943001 | talk00.dat | registro 1103 | 0x212D9 | 1 ocurrencia]
-Eeeh... Brrr... Nos abruma que os hayáis tomado la molestia de acudir a este Tribunal Demoníaco, miau... Es un honor recibir a un criminal sin precedentes como vuestra señoría, el más terrible, malvado, estremecedor y desconcertante de toda la historia, un supercriminal de semejante magnitud, miau... Aunque vuestra entrada en la sala haya sido bastante irregular, mas ante vuestra señoría eso carece de importancia, miau... A-así pues, nosotros, el Tribunal Demoníaco, en homenaje a «＄»... rogamos a vuestra señoría, ilustre acusado «＃», y a su séquito, que, siendo absolutamente invencible, acepte «§ antecedentes penales» que humildemente le ofrecemos, miau... Como muestra de felicitación, hemos aumentado un poco los antecedentes penales que os concedemos, miau. Tened la bondad de aceptarlos, miau... ¡Viva el excelentísimo «＃», miau! ¡Maravilloso «＃», miau! B-bien, podéis retiraros, miau...
+Eeeh... Brrr... Nos abruma que se haya tomado la molestia de acudir a este Tribunal Demoníaco, miau... Es un honor recibir a un criminal sin precedentes como su señoría, el más terrible, malvado, estremecedor y desconcertante de toda la historia, un supercriminal de semejante magnitud, miau... Aunque su entrada en la sala haya sido bastante irregular, ante su señoría eso carece de importancia, miau... A-así pues, nosotros, el Tribunal Demoníaco, en homenaje a «＄»... rogamos a su señoría, ilustre acusado «＃», y a su séquito, que acepten «§ antecedentes penales» que humildemente le ofrecemos, miau... Como muestra de felicitación, hemos aumentado un poco los antecedentes penales que le concedemos, miau. Tenga la bondad de aceptarlos, miau... ¡Viva el excelentísimo «＃», miau! ¡Maravilloso «＃», miau! B-bien, puede retirarse, miau...
 
 [Evento 2904001 | talk00.dat | registro 1128 | 0x21706 | 1 ocurrencia]
-¡Toc, toc! ¡Silencio, por favor, miau! ¡Cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, miau! Este Tribunal Demoníaco, en reconocimiento de «＄»... te concede a ti, acusado «＃», el glorioso título de «§ antecedentes penales», miau. ...Excepcionalmente, hemos añadido un pequeño extra, miau. ¡Los antecedentes penales son símbolo de prestigio demoníaco, miau! ¡Esfuérzate por convertirte en un gran malhechor, miau! ¡Caso resuelto, miau! ¡Se levanta la sesión, miau!
+¡Toc, toc! ¡Silencio, por favor, miau! ¡Cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, miau! Este Tribunal Demoníaco, en reconocimiento de «＄»... te concede a ti, acusado «＃», el honor de sumar «§ antecedentes penales», miau. ...Excepcionalmente, hemos añadido un pequeño extra, miau. ¡Los antecedentes penales son símbolo de prestigio demoníaco, miau! ¡Esfuérzate por convertirte en un gran malhechor, miau! ¡Caso resuelto, miau! ¡Se levanta la sesión, miau!
 
 [Evento 2904002 | talk00.dat | registro 1129 | 0x218AD | 1 ocurrencia]
-¡Toc, toc! ¡Silencio, por favor, miau! ¡Cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, miau! Este Tribunal Demoníaco, en reconocimiento de «＄»... te concede a ti, acusado «＃», el glorioso título de «§ antecedentes penales», miau. ...Excepcionalmente, hemos añadido un pequeño extra, miau. ¡Los antecedentes penales son símbolo de prestigio demoníaco, miau! ¡Esfuérzate por convertirte en un gran malhechor, miau! ¡Caso resuelto, miau! ¡Se levanta la sesión, miau!
+¡Toc, toc! ¡Silencio, por favor, miau! ¡Cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, miau! Este Tribunal Demoníaco, en reconocimiento de «＄»... te concede a ti, acusado «＃», el honor de sumar «§ antecedentes penales», miau. ...Excepcionalmente, hemos añadido un pequeño extra, miau. ¡Los antecedentes penales son símbolo de prestigio demoníaco, miau! ¡Esfuérzate por convertirte en un gran malhechor, miau! ¡Caso resuelto, miau! ¡Se levanta la sesión, miau!
 
 [Evento 2905001 | talk00.dat | registro 1130 | 0x21A5B | 1 ocurrencia]
-¡Toc, toc! ¡Silencio, por favor, miau! ¡Cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, miau! Vaya, me parece que la persona convocada no es la que ocupa el banquillo, miau. Bueno, no nos preocupemos por minucias, miau. Este Tribunal Demoníaco, en reconocimiento de «＄»... te concede a ti, acusado «＃», el glorioso título de «§ antecedentes penales», miau. ...Excepcionalmente, hemos añadido un pequeño extra, miau. ¡Los antecedentes penales son símbolo de prestigio demoníaco, miau! ¡Esfuérzate por convertirte en un gran malhechor, miau! ¡Caso resuelto, miau! ¡Se levanta la sesión, miau!
+¡Toc, toc! ¡Silencio, por favor, miau! ¡Cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, miau! Vaya, me parece que la persona convocada no es la que ocupa el banquillo, miau. Bueno, no nos preocupemos por minucias, miau. Este Tribunal Demoníaco, en reconocimiento de «＄»... te concede a ti, acusado «＃», el honor de sumar «§ antecedentes penales», miau. ...Excepcionalmente, hemos añadido un pequeño extra, miau. ¡Los antecedentes penales son símbolo de prestigio demoníaco, miau! ¡Esfuérzate por convertirte en un gran malhechor, miau! ¡Caso resuelto, miau! ¡Se levanta la sesión, miau!
 
 [Evento 2905002 | talk00.dat | registro 1131 | 0x21C62 | 1 ocurrencia]
-¡Toc, toc! ¡Silencio, por favor, miau! ¡Cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, miau! Vaya, me parece que la persona convocada no es la que ocupa el banquillo, miau. Bueno, no nos preocupemos por minucias, miau. Este Tribunal Demoníaco, en reconocimiento de «＄»... te concede a ti, acusado «＃», el glorioso título de «§ antecedentes penales», miau. ...Excepcionalmente, hemos añadido un pequeño extra, miau. ¡Los antecedentes penales son símbolo de prestigio demoníaco, miau! ¡Esfuérzate por convertirte en un gran malhechor, miau! ¡Caso resuelto, miau! ¡Se levanta la sesión, miau!
+¡Toc, toc! ¡Silencio, por favor, miau! ¡Cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, miau! Vaya, me parece que la persona convocada no es la que ocupa el banquillo, miau. Bueno, no nos preocupemos por minucias, miau. Este Tribunal Demoníaco, en reconocimiento de «＄»... te concede a ti, acusado «＃», el honor de sumar «§ antecedentes penales», miau. ...Excepcionalmente, hemos añadido un pequeño extra, miau. ¡Los antecedentes penales son símbolo de prestigio demoníaco, miau! ¡Esfuérzate por convertirte en un gran malhechor, miau! ¡Caso resuelto, miau! ¡Se levanta la sesión, miau!
 
 [Evento 2906001 | talk00.dat | registro 1132 | 0x21E70 | 1 ocurrencia]
-¡Toc, toc! ¡Silencio, por favor, miau! ¡Cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, miau! Vaya, parece que hay personas a las que no recuerdo haber convocado en el banquillo de los acusados, miau. Bueno, las consideraremos cómplices y asunto resuelto, miau. Este Tribunal Demoníaco, en reconocimiento de «＄»... os concede a vosotros, acusado «＃» y compañeros, el glorioso título de «§ antecedentes penales», miau. ...Excepcionalmente, hemos añadido un pequeño extra, miau. ¡Los antecedentes penales son símbolo de prestigio demoníaco, miau! ¡Esfuérzate por convertirte en un gran malhechor, miau! ¡Caso resuelto, miau! ¡Se levanta la sesión, miau!
+¡Toc, toc! ¡Silencio, por favor, miau! ¡Cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, miau! Vaya, parece que hay personas a las que no recuerdo haber convocado en el banquillo de los acusados, miau. Bueno, las consideraremos cómplices y asunto resuelto, miau. Este Tribunal Demoníaco, en reconocimiento de «＄»... les concede, al acusado «＃» y sus compañeros, el honor de sumar «§ antecedentes penales», miau. ...Excepcionalmente, hemos añadido un pequeño extra, miau. ¡Los antecedentes penales son símbolo de prestigio demoníaco, miau! ¡Esfuércense por convertirse en grandes malhechores, miau! ¡Caso resuelto, miau! ¡Se levanta la sesión, miau!
 
 [Evento 2906002 | talk00.dat | registro 1133 | 0x2207F | 1 ocurrencia]
-¡Toc, toc! ¡Silencio, por favor, miau! ¡Cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, miau! Vaya, parece que hay personas a las que no recuerdo haber convocado en el banquillo de los acusados, miau. Bueno, las consideraremos cómplices y asunto resuelto, miau. Este Tribunal Demoníaco, en reconocimiento de «＄»... os concede a vosotros, acusado «＃» y compañeros, el glorioso título de «§ antecedentes penales», miau. ...Excepcionalmente, hemos añadido un pequeño extra, miau. ¡Los antecedentes penales son símbolo de prestigio demoníaco, miau! ¡Esfuérzate por convertirte en un gran malhechor, miau! ¡Caso resuelto, miau! ¡Se levanta la sesión, miau!
+¡Toc, toc! ¡Silencio, por favor, miau! ¡Cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, miau! Vaya, parece que hay personas a las que no recuerdo haber convocado en el banquillo de los acusados, miau. Bueno, las consideraremos cómplices y asunto resuelto, miau. Este Tribunal Demoníaco, en reconocimiento de «＄»... les concede, al acusado «＃» y sus compañeros, el honor de sumar «§ antecedentes penales», miau. ...Excepcionalmente, hemos añadido un pequeño extra, miau. ¡Los antecedentes penales son símbolo de prestigio demoníaco, miau! ¡Esfuércense por convertirse en grandes malhechores, miau! ¡Caso resuelto, miau! ¡Se levanta la sesión, miau!
 
 [Evento 2907001 | talk00.dat | registro 1134 | 0x22295 | 1 ocurrencia]
-¡Toc, toc! ¡Silencio, por favor, miau! ¡Cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, miau! Vaya, me parece que la persona convocada no es la que ocupa el banquillo, miau. ¡Y encima hay un montón de personas que no tienen nada que ver, miau! Ya no entiendo nada, miau. Sigamos adelante de todos modos, miau. Este Tribunal Demoníaco, en reconocimiento de «＄»... os concede a vosotros, acusado «＃» y compañeros, el glorioso título de «§ antecedentes penales», miau. ...Excepcionalmente, hemos añadido un pequeño extra, miau. ¡Los antecedentes penales son símbolo de prestigio demoníaco, miau! ¡Esfuérzate por convertirte en un gran malhechor, miau! ¡Caso resuelto, miau! ¡Se levanta la sesión, miau!
+¡Toc, toc! ¡Silencio, por favor, miau! ¡Cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, miau! Vaya, me parece que la persona convocada no es la que ocupa el banquillo, miau. ¡Y encima hay un montón de personas que no tienen nada que ver, miau! Ya no entiendo nada, miau. Sigamos adelante de todos modos, miau. Este Tribunal Demoníaco, en reconocimiento de «＄»... les concede, al acusado «＃» y sus compañeros, el honor de sumar «§ antecedentes penales», miau. ...Excepcionalmente, hemos añadido un pequeño extra, miau. ¡Los antecedentes penales son símbolo de prestigio demoníaco, miau! ¡Esfuércense por convertirse en grandes malhechores, miau! ¡Caso resuelto, miau! ¡Se levanta la sesión, miau!
 
 [Evento 2907002 | talk00.dat | registro 1135 | 0x224DF | 1 ocurrencia]
-¡Toc, toc! ¡Silencio, por favor, miau! ¡Cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, miau! Vaya, me parece que la persona convocada no es la que ocupa el banquillo, miau. ¡Y encima hay un montón de personas que no tienen nada que ver, miau! Ya no entiendo nada, miau. Sigamos adelante de todos modos, miau. Este Tribunal Demoníaco, en reconocimiento de «＄»... os concede a vosotros, acusado «＃» y compañeros, el glorioso título de «§ antecedentes penales», miau. ...Excepcionalmente, hemos añadido un pequeño extra, miau. ¡Los antecedentes penales son símbolo de prestigio demoníaco, miau! ¡Esfuérzate por convertirte en un gran malhechor, miau! ¡Caso resuelto, miau! ¡Se levanta la sesión, miau!
+¡Toc, toc! ¡Silencio, por favor, miau! ¡Cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, miau! Vaya, me parece que la persona convocada no es la que ocupa el banquillo, miau. ¡Y encima hay un montón de personas que no tienen nada que ver, miau! Ya no entiendo nada, miau. Sigamos adelante de todos modos, miau. Este Tribunal Demoníaco, en reconocimiento de «＄»... les concede, al acusado «＃» y sus compañeros, el honor de sumar «§ antecedentes penales», miau. ...Excepcionalmente, hemos añadido un pequeño extra, miau. ¡Los antecedentes penales son símbolo de prestigio demoníaco, miau! ¡Esfuércense por convertirse en grandes malhechores, miau! ¡Caso resuelto, miau! ¡Se levanta la sesión, miau!
 
 [Evento 2914001 | talk00.dat | registro 1136 | 0x22730 | 1 ocurrencia]
 ¡Toc, toc! ¡Silencio, por favor, miau! ¡Cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, miau! Vaya, sí que eres un buen malhechor, miau. Cometer un delito semejante... ¡No eres cualquier cosa, miau! ...Por tanto, este Tribunal Demoníaco, en reconocimiento de «＄»... te concede a ti, acusado «＃», «§ antecedentes penales» de los que podrás presumir ante todos, miau. ¡Qué alegría que tu esfuerzo haya dado fruto, miau! ¡Para celebrarlo, hemos añadido unos cuantos antecedentes de regalo, miau! ¡Bravo, gran canalla! ¡Malhechor de primera! ¡La próxima vez, ven con más delitos a tus espaldas, miau! ¡El Tribunal Demoníaco espera mucho de ti, miau!
@@ -6392,10 +6392,10 @@ Eeeh... Brrr... Nos abruma que os hayáis tomado la molestia de acudir a este Tr
 ¡Toc, toc! ¡Silencio, por favor, miau! ¡Cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, miau! Vaya, me parece que la persona convocada no es la que ocupa el banquillo, miau. Bueno, no nos preocupemos por minucias, miau. Vaya, sí que eres un buen malhechor, miau. Cometer un delito semejante... ¡No eres cualquier cosa, miau! ...Por tanto, este Tribunal Demoníaco, en reconocimiento de «＄»... te concede a ti, acusado «＃», «§ antecedentes penales» de los que podrás presumir ante todos, miau. ¡Qué alegría que tu esfuerzo haya dado fruto, miau! ¡Para celebrarlo, hemos añadido unos cuantos antecedentes de regalo, miau! ¡Bravo, gran canalla! ¡Malhechor de primera! ¡La próxima vez, ven con más delitos a tus espaldas, miau! ¡El Tribunal Demoníaco espera mucho de ti, miau!
 
 [Evento 2916001 | talk00.dat | registro 1138 | 0x22C10 | 1 ocurrencia]
-¡Toc, toc! ¡Silencio, por favor, miau! ¡Cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, miau! Vaya, parece que hay personas a las que no recuerdo haber convocado en el banquillo de los acusados, miau. Bueno, las consideraremos cómplices y asunto resuelto, miau. Vaya, sí que sois unos buenos malhechores, miau. Cometer un delito semejante... ¡No eres cualquier cosa, miau! ...Por tanto, este Tribunal Demoníaco, en reconocimiento de «＄»... os concede a vosotros, acusado «＃» y compañeros, «§ antecedentes penales» de los que podrás presumir ante todos, miau. ¡Qué alegría que tu esfuerzo haya dado fruto, miau! ¡Para celebrarlo, hemos añadido unos cuantos antecedentes de regalo, miau! ¡Bravo, gran canalla! ¡Malhechor de primera! ¡La próxima vez, ven con más delitos a tus espaldas, miau! ¡El Tribunal Demoníaco espera mucho de vosotros, miau!
+¡Toc, toc! ¡Silencio, por favor, miau! ¡Cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, miau! Vaya, parece que hay personas a las que no recuerdo haber convocado en el banquillo de los acusados, miau. Bueno, las consideraremos cómplices y asunto resuelto, miau. Vaya, sí que son unos buenos malhechores, miau. Cometer un delito semejante... ¡No son cualquier cosa, miau! ...Por tanto, este Tribunal Demoníaco, en reconocimiento de «＄»... les concede, al acusado «＃» y sus compañeros, «§ antecedentes penales» de los que podrán presumir ante todos, miau. ¡Qué alegría que su esfuerzo haya dado fruto, miau! ¡Para celebrarlo, hemos añadido unos cuantos antecedentes de regalo, miau! ¡Bravo, grandes canallas! ¡Malhechores de primera! ¡La próxima vez, vengan con más delitos a sus espaldas, miau! ¡El Tribunal Demoníaco espera mucho de ustedes, miau!
 
 [Evento 2917001 | talk00.dat | registro 1139 | 0x22EBE | 1 ocurrencia]
-¡Toc, toc! ¡Silencio, por favor, miau! ¡Cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, miau! Vaya, me parece que la persona convocada no es la que ocupa el banquillo, miau. ¡Y encima hay un montón de personas que no tienen nada que ver, miau! Ya no entiendo nada, miau. Sigamos adelante de todos modos, miau. Vaya, sí que sois unos buenos malhechores, miau. Cometer un delito semejante... ¡No eres cualquier cosa, miau! ...Por tanto, este Tribunal Demoníaco, en reconocimiento de «＄»... os concede a vosotros, acusado «＃» y compañeros, «§ antecedentes penales» de los que podrás presumir ante todos, miau. ¡Qué alegría que tu esfuerzo haya dado fruto, miau! ¡Para celebrarlo, hemos añadido unos cuantos antecedentes de regalo, miau! ¡Bravo, gran canalla! ¡Malhechor de primera! ¡La próxima vez, ven con más delitos a tus espaldas, miau! ¡El Tribunal Demoníaco espera mucho de vosotros, miau!
+¡Toc, toc! ¡Silencio, por favor, miau! ¡Cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, miau! Vaya, me parece que la persona convocada no es la que ocupa el banquillo, miau. ¡Y encima hay un montón de personas que no tienen nada que ver, miau! Ya no entiendo nada, miau. Sigamos adelante de todos modos, miau. Vaya, sí que son unos buenos malhechores, miau. Cometer un delito semejante... ¡No son cualquier cosa, miau! ...Por tanto, este Tribunal Demoníaco, en reconocimiento de «＄»... les concede, al acusado «＃» y sus compañeros, «§ antecedentes penales» de los que podrán presumir ante todos, miau. ¡Qué alegría que su esfuerzo haya dado fruto, miau! ¡Para celebrarlo, hemos añadido unos cuantos antecedentes de regalo, miau! ¡Bravo, grandes canallas! ¡Malhechores de primera! ¡La próxima vez, vengan con más delitos a sus espaldas, miau! ¡El Tribunal Demoníaco espera mucho de ustedes, miau!
 
 [Evento 2924001 | talk00.dat | registro 1140 | 0x231A7 | 1 ocurrencia]
 ¡Toc, toc! ¡Silencio, por favor, miau! ¡Cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, miau! Que se nos encomiende premiar tan honorable delito es motivo de suprema alegría para este Tribunal Demoníaco, miau. Así pues, con inmenso júbilo, este Tribunal Demoníaco, en reconocimiento de «＄»... te concede a ti, acusado «＃», el insigne reconocimiento de «§ antecedentes penales», miau. ¡Para celebrarlo, hemos añadido unos cuantos antecedentes de regalo, miau! ¡Enhorabuena, miau! ¡Ya eres un auténtico malhechor, miau! ¡Tus padres estarán muy orgullosos, miau! ¡Y así llegamos a un final feliz, miau! ¡Quizá llegues a ser un criminal que pase a la historia, miau!
@@ -6404,10 +6404,10 @@ Eeeh... Brrr... Nos abruma que os hayáis tomado la molestia de acudir a este Tr
 ¡Toc, toc! ¡Silencio, por favor, miau! ¡Cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, miau! Vaya, me parece que la persona convocada no es la que ocupa el banquillo, miau. Bueno, no nos preocupemos por minucias, miau. Que se nos encomiende premiar tan honorable delito es motivo de suprema alegría para este Tribunal Demoníaco, miau. Así pues, con inmenso júbilo, este Tribunal Demoníaco, en reconocimiento de «＄»... te concede a ti, acusado «＃», el insigne reconocimiento de «§ antecedentes penales», miau. ¡Para celebrarlo, hemos añadido unos cuantos antecedentes de regalo, miau! ¡Enhorabuena, miau! ¡Ya eres un auténtico malhechor, miau! ¡Tus padres estarán muy orgullosos, miau! ¡Y así llegamos a un final feliz, miau! ¡Quizá llegues a ser un criminal que pase a la historia, miau!
 
 [Evento 2926001 | talk00.dat | registro 1142 | 0x23695 | 1 ocurrencia]
-¡Toc, toc! ¡Silencio, por favor, miau! ¡Cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, miau! Vaya, parece que hay personas a las que no recuerdo haber convocado en el banquillo de los acusados, miau. Bueno, las consideraremos cómplices y asunto resuelto, miau. Que se nos encomiende premiar tan honorable delito es motivo de suprema alegría para este Tribunal Demoníaco, miau. Así pues, con inmenso júbilo, este Tribunal Demoníaco, en reconocimiento de «＄»... os concede a vosotros, acusado «＃» y compañeros, el insigne reconocimiento de «§ antecedentes penales», miau. ¡Para celebrarlo, hemos añadido unos cuantos antecedentes de regalo, miau! ¡Enhorabuena, miau! ¡Ya eres un auténtico malhechor, miau! ¡Tus padres estarán muy orgullosos, miau! ¡Y así llegamos a un final feliz, miau! ¡Quizá lleguéis a ser criminales que pasen a la historia, miau!
+¡Toc, toc! ¡Silencio, por favor, miau! ¡Cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, miau! Vaya, parece que hay personas a las que no recuerdo haber convocado en el banquillo de los acusados, miau. Bueno, las consideraremos cómplices y asunto resuelto, miau. Que se nos encomiende premiar tan honorable delito es motivo de suprema alegría para este Tribunal Demoníaco, miau. Así pues, con inmenso júbilo, este Tribunal Demoníaco, en reconocimiento de «＄»... les concede, al acusado «＃» y sus compañeros, el insigne reconocimiento de «§ antecedentes penales», miau. ¡Para celebrarlo, hemos añadido unos cuantos antecedentes de regalo, miau! ¡Enhorabuena, miau! ¡Ya son auténticos malhechores, miau! ¡Sus padres estarán muy orgullosos, miau! ¡Y así llegamos a un final feliz, miau! ¡Quizá lleguen a ser criminales que pasen a la historia, miau!
 
 [Evento 2927001 | talk00.dat | registro 1143 | 0x23948 | 1 ocurrencia]
-¡Toc, toc! ¡Silencio, por favor, miau! ¡Cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, miau! Vaya, me parece que la persona convocada no es la que ocupa el banquillo, miau. ¡Y encima hay un montón de personas que no tienen nada que ver, miau! Ya no entiendo nada, miau. Sigamos adelante de todos modos, miau. Que se nos encomiende premiar tan honorable delito es motivo de suprema alegría para este Tribunal Demoníaco, miau. Así pues, con inmenso júbilo, este Tribunal Demoníaco, en reconocimiento de «＄»... os concede a vosotros, acusado «＃» y compañeros, el insigne reconocimiento de «§ antecedentes penales», miau. ¡Para celebrarlo, hemos añadido unos cuantos antecedentes de regalo, miau! ¡Enhorabuena, miau! ¡Ya eres un auténtico malhechor, miau! ¡Tus padres estarán muy orgullosos, miau! ¡Y así llegamos a un final feliz, miau! ¡Quizá lleguéis a ser criminales que pasen a la historia, miau!
+¡Toc, toc! ¡Silencio, por favor, miau! ¡Cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, miau! Vaya, me parece que la persona convocada no es la que ocupa el banquillo, miau. ¡Y encima hay un montón de personas que no tienen nada que ver, miau! Ya no entiendo nada, miau. Sigamos adelante de todos modos, miau. Que se nos encomiende premiar tan honorable delito es motivo de suprema alegría para este Tribunal Demoníaco, miau. Así pues, con inmenso júbilo, este Tribunal Demoníaco, en reconocimiento de «＄»... les concede, al acusado «＃» y sus compañeros, el insigne reconocimiento de «§ antecedentes penales», miau. ¡Para celebrarlo, hemos añadido unos cuantos antecedentes de regalo, miau! ¡Enhorabuena, miau! ¡Ya son auténticos malhechores, miau! ¡Sus padres estarán muy orgullosos, miau! ¡Y así llegamos a un final feliz, miau! ¡Quizá lleguen a ser criminales que pasen a la historia, miau!
 
 [Evento 2934001 | talk00.dat | registro 1144 | 0x23C36 | 1 ocurrencia]
 ¡Toc, toc! ¡S-silencio, por favor, miau! ¡C-cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, miau! Uf... Qué nervios, miau. Hacía muchísimo tiempo que no veíamos a un criminal de semejante talla, miau. No, de verdad, es impresionante, miau. ¿Acaso hemos visto a un criminal tan grande como tú desde los tiempos del Superrey Demonio Baal, que antaño asoló el mundo demoníaco, miau? ...Por tanto, este Tribunal Demoníaco, en reconocimiento de «＄»... te concede a ti, acusado «＃», el extraordinario reconocimiento de «§ antecedentes penales», pocas veces visto en la historia criminal demoníaca, miau. ¡Para celebrarlo, hemos añadido unos cuantos antecedentes de regalo, miau! ¡Viva, miau! ¡Con esto, ya eres un demonio de primerísima categoría, miau! ¡Una gran estrella indiscutible, miau!
@@ -6416,22 +6416,22 @@ Eeeh... Brrr... Nos abruma que os hayáis tomado la molestia de acudir a este Tr
 ¡Toc, toc! ¡S-silencio, por favor, miau! ¡C-cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, miau! Vaya, me parece que la persona convocada no es la que ocupa el banquillo, miau. Bueno, no nos preocupemos por minucias, miau. Uf... Qué nervios, miau. Hacía muchísimo tiempo que no veíamos a un criminal de semejante talla, miau. No, de verdad, es impresionante, miau. ¿Acaso hemos visto a un criminal tan grande como tú desde los tiempos del Superrey Demonio Baal, que antaño asoló el mundo demoníaco, miau? ...Por tanto, este Tribunal Demoníaco, en reconocimiento de «＄»... te concede a ti, acusado «＃», el extraordinario reconocimiento de «§ antecedentes penales», pocas veces visto en la historia criminal demoníaca, miau. ¡Para celebrarlo, hemos añadido unos cuantos antecedentes de regalo, miau! ¡Viva, miau! ¡Con esto, ya eres un demonio de primerísima categoría, miau! ¡Una gran estrella indiscutible, miau!
 
 [Evento 2936001 | talk00.dat | registro 1146 | 0x241D4 | 1 ocurrencia]
-¡Toc, toc! ¡S-silencio, por favor, miau! ¡C-cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, miau! Vaya, parece que hay personas a las que no recuerdo haber convocado en el banquillo de los acusados, miau. Bueno, las consideraremos cómplices y asunto resuelto, miau. Uf... Qué nervios, miau. Hacía muchísimo tiempo que no veíamos a un criminal de semejante talla, miau. No, de verdad, es impresionante, miau. ¿Acaso hemos visto criminales tan grandes como vosotros desde los tiempos del Superrey Demonio Baal, que antaño asoló el mundo demoníaco, miau? ...Por tanto, este Tribunal Demoníaco, en reconocimiento de «＄»... os concede a vosotros, acusado «＃» y compañeros, el extraordinario reconocimiento de «§ antecedentes penales», pocas veces visto en la historia criminal demoníaca, miau. ¡Para celebrarlo, hemos añadido unos cuantos antecedentes de regalo, miau! ¡Viva, miau! ¡Con esto, ya sois demonios de primerísima categoría, miau! ¡Una gran estrella indiscutible, miau!
+¡Toc, toc! ¡S-silencio, por favor, miau! ¡C-cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, miau! Vaya, parece que hay personas a las que no recuerdo haber convocado en el banquillo de los acusados, miau. Bueno, las consideraremos cómplices y asunto resuelto, miau. Uf... Qué nervios, miau. Hacía muchísimo tiempo que no veíamos a un criminal de semejante talla, miau. No, de verdad, es impresionante, miau. ¿Acaso hemos visto criminales tan grandes como ustedes desde los tiempos del Superrey Demonio Baal, que antaño asoló el mundo demoníaco, miau? ...Por tanto, este Tribunal Demoníaco, en reconocimiento de «＄»... les concede, al acusado «＃» y sus compañeros, el extraordinario reconocimiento de «§ antecedentes penales», pocas veces visto en la historia criminal demoníaca, miau. ¡Para celebrarlo, hemos añadido unos cuantos antecedentes de regalo, miau! ¡Viva, miau! ¡Con esto, ya son demonios de primerísima categoría, miau! ¡Grandes estrellas indiscutibles, miau!
 
 [Evento 2937001 | talk00.dat | registro 1147 | 0x244DF | 1 ocurrencia]
-¡Toc, toc! ¡S-silencio, por favor, miau! ¡C-cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, miau! Vaya, me parece que la persona convocada no es la que ocupa el banquillo, miau. ¡Y encima hay un montón de personas que no tienen nada que ver, miau! Ya no entiendo nada, miau. Sigamos adelante de todos modos, miau. Uf... Qué nervios, miau. Hacía muchísimo tiempo que no veíamos a un criminal de semejante talla, miau. No, de verdad, es impresionante, miau. ¿Acaso hemos visto criminales tan grandes como vosotros desde los tiempos del Superrey Demonio Baal, que antaño asoló el mundo demoníaco, miau? ...Por tanto, este Tribunal Demoníaco, en reconocimiento de «＄»... os concede a vosotros, acusado «＃» y compañeros, el extraordinario reconocimiento de «§ antecedentes penales», pocas veces visto en la historia criminal demoníaca, miau. ¡Para celebrarlo, hemos añadido unos cuantos antecedentes de regalo, miau! ¡Viva, miau! ¡Con esto, ya sois demonios de primerísima categoría, miau! ¡Una gran estrella indiscutible, miau!
+¡Toc, toc! ¡S-silencio, por favor, miau! ¡C-cometer delitos es un honor para los demonios! ¡Procederemos a dictar sentencia conforme a la ley demoníaca, miau! Vaya, me parece que la persona convocada no es la que ocupa el banquillo, miau. ¡Y encima hay un montón de personas que no tienen nada que ver, miau! Ya no entiendo nada, miau. Sigamos adelante de todos modos, miau. Uf... Qué nervios, miau. Hacía muchísimo tiempo que no veíamos a un criminal de semejante talla, miau. No, de verdad, es impresionante, miau. ¿Acaso hemos visto criminales tan grandes como ustedes desde los tiempos del Superrey Demonio Baal, que antaño asoló el mundo demoníaco, miau? ...Por tanto, este Tribunal Demoníaco, en reconocimiento de «＄»... les concede, al acusado «＃» y sus compañeros, el extraordinario reconocimiento de «§ antecedentes penales», pocas veces visto en la historia criminal demoníaca, miau. ¡Para celebrarlo, hemos añadido unos cuantos antecedentes de regalo, miau! ¡Viva, miau! ¡Con esto, ya son demonios de primerísima categoría, miau! ¡Grandes estrellas indiscutibles, miau!
 
 [Evento 2944001 | talk00.dat | registro 1148 | 0x24825 | 1 ocurrencia]
-Eeeh... Brrr... Nos abruma que os hayáis tomado la molestia de acudir a este Tribunal Demoníaco, miau... Es un honor recibir a un criminal sin precedentes como vuestra señoría, el más terrible, malvado, estremecedor y desconcertante de toda la historia, un supercriminal de semejante magnitud, miau... A-así pues, nosotros, el Tribunal Demoníaco, en homenaje a «＄»... rogamos a vuestra señoría, ilustre acusado «＃», que, siendo absolutamente invencible, acepte «§ antecedentes penales» que humildemente le ofrecemos, miau... Como muestra de felicitación, hemos aumentado un poco los antecedentes penales que os concedemos, miau Tened la bondad de aceptarlos, miau... ¡Viva el excelentísimo «＃», miau! ¡Maravilloso «＃», miau! B-bien, podéis retiraros, miau...
+Eeeh... Brrr... Nos abruma que se haya tomado la molestia de acudir a este Tribunal Demoníaco, miau... Es un honor recibir a un criminal sin precedentes como su señoría, el más terrible, malvado, estremecedor y desconcertante de toda la historia, un supercriminal de semejante magnitud, miau... A-así pues, nosotros, el Tribunal Demoníaco, en homenaje a «＄»... rogamos a su señoría, ilustre acusado «＃», que, siendo absolutamente invencible, acepte «§ antecedentes penales» que humildemente le ofrecemos, miau... Como muestra de felicitación, hemos aumentado un poco los antecedentes penales que le concedemos, miau. Tenga la bondad de aceptarlos, miau... ¡Viva el excelentísimo «＃», miau! ¡Maravilloso «＃», miau! B-bien, puede retirarse, miau...
 
 [Evento 2945001 | talk00.dat | registro 1149 | 0x24AB9 | 1 ocurrencia]
-Eeeh... Brrr... Nos abruma que os hayáis tomado la molestia de acudir a este Tribunal Demoníaco, miau... Es un honor recibir a un criminal sin precedentes como vuestra señoría, el más terrible, malvado, estremecedor y desconcertante de toda la historia, un supercriminal de semejante magnitud, miau... Parece que no sois la persona convocada, mas ante vuestra señoría eso carece de importancia, miau... A-así pues, nosotros, el Tribunal Demoníaco, en homenaje a «＄»... rogamos a vuestra señoría, ilustre acusado «＃», que, siendo absolutamente invencible, acepte «§ antecedentes penales» que humildemente le ofrecemos, miau... Como muestra de felicitación, hemos aumentado un poco los antecedentes penales que os concedemos, miau Tened la bondad de aceptarlos, miau... ¡Viva el excelentísimo «＃», miau! ¡Maravilloso «＃», miau! B-bien, podéis retiraros, miau...
+Eeeh... Brrr... Nos abruma que se haya tomado la molestia de acudir a este Tribunal Demoníaco, miau... Es un honor recibir a un criminal sin precedentes como su señoría, el más terrible, malvado, estremecedor y desconcertante de toda la historia, un supercriminal de semejante magnitud, miau... Parece que no es la persona convocada, mas ante su señoría eso carece de importancia, miau... A-así pues, nosotros, el Tribunal Demoníaco, en homenaje a «＄»... rogamos a su señoría, ilustre acusado «＃», que, siendo absolutamente invencible, acepte «§ antecedentes penales» que humildemente le ofrecemos, miau... Como muestra de felicitación, hemos aumentado un poco los antecedentes penales que le concedemos, miau. Tenga la bondad de aceptarlos, miau... ¡Viva el excelentísimo «＃», miau! ¡Maravilloso «＃», miau! B-bien, puede retirarse, miau...
 
 [Evento 2946001 | talk00.dat | registro 1150 | 0x24DA0 | 1 ocurrencia]
-Eeeh... Brrr... Nos abruma que os hayáis tomado la molestia de acudir a este Tribunal Demoníaco, miau... Es un honor recibir a un criminal sin precedentes como vuestra señoría, el más terrible, malvado, estremecedor y desconcertante de toda la historia, un supercriminal de semejante magnitud, miau... Como parece que vuestra señoría viene con numerosos acompañantes, desearíamos concederles también antecedentes penales, miau... A-así pues, nosotros, el Tribunal Demoníaco, en homenaje a «＄»... rogamos a vuestra señoría, ilustre acusado «＃», y a su séquito, que, siendo absolutamente invencible, acepte «§ antecedentes penales» que humildemente le ofrecemos, miau... Como muestra de felicitación, hemos aumentado un poco los antecedentes penales que os concedemos, miau Tened la bondad de aceptarlos, miau... ¡Viva el excelentísimo «＃», miau! ¡Maravilloso «＃», miau! B-bien, podéis retiraros, miau...
+Eeeh... Brrr... Nos abruma que se haya tomado la molestia de acudir a este Tribunal Demoníaco, miau... Es un honor recibir a un criminal sin precedentes como su señoría, el más terrible, malvado, estremecedor y desconcertante de toda la historia, un supercriminal de semejante magnitud, miau... Como parece que su señoría viene con numerosos acompañantes, desearíamos concederles también antecedentes penales, miau... A-así pues, nosotros, el Tribunal Demoníaco, en homenaje a «＄»... rogamos a su señoría, ilustre acusado «＃», y a su séquito, que acepten «§ antecedentes penales» que humildemente le ofrecemos, miau... Como muestra de felicitación, hemos aumentado un poco los antecedentes penales que le concedemos, miau. Tenga la bondad de aceptarlos, miau... ¡Viva el excelentísimo «＃», miau! ¡Maravilloso «＃», miau! B-bien, puede retirarse, miau...
 
 [Evento 2947001 | talk00.dat | registro 1151 | 0x250A1 | 1 ocurrencia]
-Eeeh... Brrr... Nos abruma que os hayáis tomado la molestia de acudir a este Tribunal Demoníaco, miau... Es un honor recibir a un criminal sin precedentes como vuestra señoría, el más terrible, malvado, estremecedor y desconcertante de toda la historia, un supercriminal de semejante magnitud, miau... Aunque vuestra entrada en la sala haya sido bastante irregular, mas ante vuestra señoría eso carece de importancia, miau... A-así pues, nosotros, el Tribunal Demoníaco, en homenaje a «＄»... rogamos a vuestra señoría, ilustre acusado «＃», y a su séquito, que, siendo absolutamente invencible, acepte «§ antecedentes penales» que humildemente le ofrecemos, miau... Como muestra de felicitación, hemos aumentado un poco los antecedentes penales que os concedemos, miau Tened la bondad de aceptarlos, miau... ¡Viva el excelentísimo «＃», miau! ¡Maravilloso «＃», miau! B-bien, podéis retiraros, miau...
+Eeeh... Brrr... Nos abruma que se haya tomado la molestia de acudir a este Tribunal Demoníaco, miau... Es un honor recibir a un criminal sin precedentes como su señoría, el más terrible, malvado, estremecedor y desconcertante de toda la historia, un supercriminal de semejante magnitud, miau... Aunque su entrada en la sala haya sido bastante irregular, ante su señoría eso carece de importancia, miau... A-así pues, nosotros, el Tribunal Demoníaco, en homenaje a «＄»... rogamos a su señoría, ilustre acusado «＃», y a su séquito, que acepten «§ antecedentes penales» que humildemente le ofrecemos, miau... Como muestra de felicitación, hemos aumentado un poco los antecedentes penales que le concedemos, miau. Tenga la bondad de aceptarlos, miau... ¡Viva el excelentísimo «＃», miau! ¡Maravilloso «＃», miau! B-bien, puede retirarse, miau...
 
 [Evento 2701001 | talk00.dat | registro 1171 | 0x2543F | 1 ocurrencia]
 ¡Has llamado a un número cualquiera de la agenda del móvil!
@@ -6442,7 +6442,7 @@ Clic.
 «¡Vamos para allá! ¡Espéranos! ¡No se te ocurra resolverlo por tu cuenta!»
 
 [Evento 2702001 | talk00.dat | registro 1172 | 0x255B1 | 1 ocurrencia]
-¡Has llamado a al héroe de la Tierra usando la agenda del móvil!
+¡Has llamado al héroe de la Tierra usando la agenda del móvil!
 Riiing, riiing, riiing...
 Clic.
 «¿Diga? Soy Kurtis, el 38.º héroe de la Tierra. ¡¿Qué?! ¡¿Pides ayuda?!»
@@ -6451,7 +6451,7 @@ Clic.
 «¡Iré a ayudarte enseguida, así que espera!»
 
 [Evento 2702002 | talk00.dat | registro 1173 | 0x2574D | 1 ocurrencia]
-¡Has llamado a al héroe de la Tierra usando la agenda del móvil!
+¡Has llamado al héroe de la Tierra usando la agenda del móvil!
 Riiing, riiing, riiing...
 Clic.
 «¿Diga? Soy Kurtis, el 38.º héroe de la Tierra. ¡¿Qué?! ¡¿Otra vez necesitas ayuda?!»
@@ -6461,28 +6461,28 @@ Clic.
 «¡Iré a ayudarte enseguida, así que espera! ¡No se te ocurra morir!»
 
 [Evento 2702003 | talk00.dat | registro 1174 | 0x25916 | 1 ocurrencia]
-¡Has llamado a al héroe de la Tierra usando la agenda del móvil!
+¡Has llamado al héroe de la Tierra usando la agenda del móvil!
 Riiing, riiing, riiing...
 Clic.
-«¿Diga? Soy Kurtis, el 38.º héroe de la Tierra. ¡¿Qué?! ¡¿Otra vez vosotros?!»
-«En fin... ¿Hasta cuándo pensáis obligarme a cuidar de unos mocosos?»
+«¿Diga? Soy Kurtis, el 38.º héroe de la Tierra. ¡¿Qué?! ¡¿Otra vez ustedes?!»
+«En fin... ¿Hasta cuándo piensan obligarme a cuidar de unos mocosos?»
 «...Aunque tampoco es desagradable que cuenten conmigo.»
-«¡Muy bien! ¡Voy a ayudaros ahora mismo!»
+«¡Muy bien! ¡Voy a ayudarlos ahora mismo!»
 
 [Evento 2702004 | talk00.dat | registro 1175 | 0x25A9A | 1 ocurrencia]
 ¡Has llamado a un número cualquiera de la agenda del móvil!
 Riiing, riiing, riiing...
 Clic.
-«¿Diga? Soy Kurtis, el 38.º héroe de la Tierra. ¡¿Qué?! ¡¿Necesitáis ayuda?!»
-«¿Pero qué pasa? ¡Qué poco valor tenéis!»
+«¿Diga? Soy Kurtis, el 38.º héroe de la Tierra. ¡¿Qué?! ¡¿Necesitan ayuda?!»
+«¿Pero qué pasa? ¡Qué poco valor tienen!»
 «¡No recuerdo haber hecho amistad con tipos tan lamentables que se acobardan antes de empezar a luchar!»
 
 [Evento 2703001 | talk00.dat | registro 1176 | 0x25BFA | 1 ocurrencia]
-¡Has llamado a al héroe oscuro para gastarle una broma telefónica usando la agenda del móvil!
+¡Has llamado al héroe oscuro para gastarle una broma telefónica usando la agenda del móvil!
 Riiing, riiing, riiing...
 Clic.
 «¡Aquí habla la admiración de todos, nuestra peor pesadilla! ¡El gran Axel, el héroe oscuro!»
-«¡¿Eh?! ¡¿Necesitáis ayuda?!»
+«¡¿Eh?! ¡¿Necesitan ayuda?!»
 «¡Entendido! ¡Pero lamentablemente no puedo ir enseguida!»
 «¡¿Por qué?! ¡Porque los héroes siempre llegan tarde!»
 (Je, je, je... Aunque diga eso, ¡voy enseguida porque quiero salir en escena!)
@@ -6555,7 +6555,7 @@ Clic.
 ¡Has llamado a la sede del Partido de los Bakiel de la Asamblea Oscura usando la agenda del móvil!
 Riiing, riiing, riiing...
 Clic.
-«¿Quién eres? ¿Sabes que has llamado a la sede del Partido de los Bakiel, que hace callar hasta a los niños que lloran?»
+«¿Quién eres? ¿Sabes que has llamado a la sede del Partido de los Bakiel, tan temible que hace callar hasta a un niño que llora?»
 «¡¿Qué?! ¡¿La próxima propuesta es “Exterminar al Partido de los Gólems de Madera”?!»
 «¡Ja, ja, ja, ja! ¡Ese sí que es un deseo genial!»
 «¡Por supuesto, nosotros votaremos a favor! ¡Déjalo en nuestras manos!»
@@ -6580,7 +6580,7 @@ Clic.
 Riiing, riiing, riiing...
 Riiing, riiing, riiing...
 Clic.
-Parece que la llamada no conecta...
+Parece que no se establece la comunicación...
 
 [Evento 2799001 | talk00.dat | registro 1189 | 0x26EF3 | 1 ocurrencia]
 ¡Has llamado a un número cualquiera de la agenda del móvil!
@@ -6610,7 +6610,7 @@ Prinny: Bienvenido, colega. ¡Bienvenido a la tienda de móviles, colega! Solo p
 Prinny: Gracias por tu visita, colega. Esperamos volver a verte, colega.
 
 [Evento 3003003 | talk00.dat | registro 1256 | 0x274FE | 1 ocurrencia]
-Prinny: ¡No sé qué hacer si me hablas tanto, colega!
+Prinny: ¡Me pones en un aprieto si sigues hablándome tanto, colega!
 
 [Evento 3003004 | talk00.dat | registro 1257 | 0x27548 | 1 ocurrencia]
 Prinny: ...
@@ -6631,7 +6631,7 @@ Interlocutor no identificado (rostro 1032): Bienvenido. Te damos la bienvenida a
 Interlocutor no identificado (rostro 1032): Gracias por tu visita. Esperamos volver a verte.
 
 [Evento 3005001 | talk00.dat | registro 1263 | 0x27818 | 1 ocurrencia]
-Interlocutor no identificado (rostro 2040): Bienvenido. Te damos la bienvenida al paraíso de ensueño, «La habitación de Empusa». [￥] Te haremos soñar largo y tendido con cosas divertidas. [￥] Por cierto, ¿cómo prefieres pagar?
+Interlocutor no identificado (rostro 2040): Bienvenido. Te damos la bienvenida al paraíso de ensueño, «La habitación de Empusa». [￥] Haremos que disfrutes de los sueños más placenteros. [￥] Por cierto, ¿cómo prefieres pagar?
 Interlocutor no identificado:
 ・10 000 HL
 ・Trabajo físico
@@ -6647,7 +6647,7 @@ Interlocutor no identificado (rostro 2040): ¡A nadie le gustan los hombres pesa
 Interlocutor no identificado (rostro 2040): Tómate tu tiempo y diviértete. Je, je. [￥]
 
 [Evento 3005012 | talk00.dat | registro 1267 | 0x27A23 | 1 ocurrencia]
-Interlocutor no identificado (rostro 2040): Vaya, parece que no tienes suficientes HL. Lávate la cara y vuelve a intentarlo. Je, je. [￥]
+Interlocutor no identificado (rostro 2040): Vaya, parece que no tienes suficientes HL. Vuelve cuando estés en condiciones de pagar. Je, je. [￥]
 
 [Evento 3005021 | talk00.dat | registro 1268 | 0x27A87 | 1 ocurrencia]
 Interlocutor no identificado (rostro 2040): Diviértete mucho. Je, je. [￥]
@@ -6656,7 +6656,7 @@ Interlocutor no identificado (rostro 2040): Diviértete mucho. Je, je. [￥]
 Interlocutor no identificado (rostro 2040): Vuelve pronto. Je, je. [￥]
 
 [Evento 3005041 | talk00.dat | registro 1270 | 0x27B0C | 1 ocurrencia]
-Interlocutor no identificado (rostro 2042): Hoy voy a mimarte mucho. No te dejaré marchar hasta mañana por la mañana. [￥]
+Interlocutor no identificado (rostro 2042): Hoy voy a mimarte mucho. No te dejaré marchar hasta el amanecer. [￥]
 
 [Evento 3005051 | talk00.dat | registro 1271 | 0x27B68 | 1 ocurrencia]
 Interlocutor no identificado (rostro 2054): Te haré tener dulces sueños. No tienes nada que temer, relájate... [￥]
@@ -6665,7 +6665,7 @@ Interlocutor no identificado (rostro 2054): Te haré tener dulces sueños. No ti
 Interlocutor no identificado (rostro 2140): Je, je. [￥] Bienvenido al país de los sueños.
 
 [Evento 3006001 | talk00.dat | registro 1273 | 0x27C08 | 1 ocurrencia]
-Interlocutor no identificado (rostro 1110): Bienvenido. Soy un adivino que predice la fortuna de los objetos. Te adivinaré la fortuna del objeto en el que ahora mismo estás adentrándote... ¿Deseas que lo haga?
+Interlocutor no identificado (rostro 1110): Bienvenido. Soy un adivino de objetos. Te leeré la fortuna del objeto en el que te encuentras... ¿Deseas que lo haga?
 Interlocutor no identificado:
 ・Sí, por favor
 ・No, gracias
@@ -6683,7 +6683,7 @@ Interlocutor no identificado (rostro 1110): Por hoy he cerrado la tienda. Vuelve
 Interlocutor no identificado (rostro 1110): ¡Ya te he dicho que regreses en otra ocasión! ¡A alguien como tú le espera un CASTIGO DIVINO!
 
 [Evento 3007001 | talk00.dat | registro 1278 | 0x27E85 | 1 ocurrencia]
-Interlocutor no identificado (rostro 1110): Bienvenido. Soy un adivino que predice la fortuna de los objetos. Te adivinaré la fortuna del objeto en el que ahora mismo estás adentrándote... ¿Deseas que lo haga?
+Interlocutor no identificado (rostro 1110): Bienvenido. Soy un adivino de objetos. Te leeré la fortuna del objeto en el que te encuentras... ¿Deseas que lo haga?
 Interlocutor no identificado:
 ・Sí, por favor
 ・No, gracias
@@ -6695,7 +6695,7 @@ Interlocutor no identificado (rostro 1110): Mmm... La fortuna de este objeto es.
 Interlocutor no identificado (rostro 1110): Qué lástima... Vuelve cuando te apetezca.
 
 [Evento 3008001 | talk00.dat | registro 1281 | 0x2803A | 1 ocurrencia]
-Interlocutor no identificado (rostro 1110): Bienvenido. Soy un adivino que predice la fortuna de los objetos. Te adivinaré la fortuna del objeto en el que ahora mismo estás adentrándote... ¿Deseas que lo haga?
+Interlocutor no identificado (rostro 1110): Bienvenido. Soy un adivino de objetos. Te leeré la fortuna del objeto en el que te encuentras... ¿Deseas que lo haga?
 Interlocutor no identificado:
 ・Sí, por favor
 ・No, gracias
@@ -6707,7 +6707,7 @@ Interlocutor no identificado (rostro 1110): Mmm... La fortuna de este objeto es.
 Interlocutor no identificado (rostro 1110): Qué lástima... Vuelve cuando te apetezca.
 
 [Evento 3009001 | talk00.dat | registro 1284 | 0x281ED | 1 ocurrencia]
-Interlocutor no identificado (rostro 1110): Bienvenido. Soy un adivino que predice la fortuna de los objetos. Te adivinaré la fortuna del objeto en el que ahora mismo estás adentrándote... ¿Deseas que lo haga?
+Interlocutor no identificado (rostro 1110): Bienvenido. Soy un adivino de objetos. Te leeré la fortuna del objeto en el que te encuentras... ¿Deseas que lo haga?
 Interlocutor no identificado:
 ・Sí, por favor
 ・No, gracias
@@ -6750,7 +6750,7 @@ Interlocutor no identificado (rostro 3512): ¡Eh, eh, eh, eh! ¿Qué tal? Ya hab
 Interlocutor no identificado (rostro 3513): Aah, uuh. Quiero comer carne... Déjame comer tu carne...
 
 [Evento 3016100 | talk00.dat | registro 1296 | 0x2887C | 1 ocurrencia]
-Interlocutor no identificado (rostro 3513): Aah, uuh. No sabéis nada bien... Quiero comer carne más sabrosa...
+Interlocutor no identificado (rostro 3513): Aah, uuh. No saben nada bien... Quiero comer carne más sabrosa...
 
 [Evento 3017000 | talk00.dat | registro 1297 | 0x288EB | 1 ocurrencia]
 Interlocutor no identificado (rostro 3514): ¿Vaya? Entrar en la habitación de una dama sin llamar... Qué persona tan descortés. Te daré un escarmiento. [￥]
@@ -6784,16 +6784,16 @@ Interlocutor no identificado (rostro 3518): ¡Oinc! ¡Oinc, oinc! (¡Enemigos! �
 Interlocutor no identificado (rostro 3518): ¡Oinc, oinc! ¡Oinc, oinc, oinc! (¡No está mal! ¡Veo que no eres cualquiera!) ¡Oinc, oinc, oinc! ¡Oinc, oinc! (¡Me habría gustado conocerte en otro lugar! ¡Hasta otra, camarada!)
 
 [Evento 3022000 | talk00.dat | registro 1307 | 0x28F58 | 1 ocurrencia]
-Interlocutor no identificado (rostro 3519): Venir hasta aquí... Sí que os sobra el tiempo. Me dais pena, así que os haré compañía.
+Interlocutor no identificado (rostro 3519): Venir hasta aquí... Sí que les sobra el tiempo. Me dan pena, así que les haré compañía.
 
 [Evento 3022100 | talk00.dat | registro 1308 | 0x28FDE | 1 ocurrencia]
-Interlocutor no identificado (rostro 3519): ¿Habéis conseguido matar el aburrimiento? Cuando volváis a aburriros, venid a jugar.
+Interlocutor no identificado (rostro 3519): ¿Han conseguido matar el aburrimiento? Cuando vuelvan a aburrirse, vengan a jugar.
 
 [Evento 3023000 | talk00.dat | registro 1309 | 0x29043 | 1 ocurrencia]
 Interlocutor no identificado (rostro 3520): Qué buena es esta sensación viscosa. Pegajoso, viscoso, resbaladizo... Habéis venido a robarme mi viscosidad, ¿verdad? No pienso permitirlo...
 
 [Evento 3023100 | talk00.dat | registro 1310 | 0x29101 | 1 ocurrencia]
-Interlocutor no identificado (rostro 3520): Mmm... Vosotros también sois bastante viscosos. No sois unos cualquiera... Para no quedarme atrás, yo también seguiré por la senda de la viscosidad hasta cotas todavía más altas...
+Interlocutor no identificado (rostro 3520): Mmm... Ustedes también son bastante viscosos. No son unos cualquiera... Para no quedarme atrás, yo también seguiré por la senda de la viscosidad hasta cotas todavía más altas...
 
 [Evento 3024000 | talk00.dat | registro 1311 | 0x291BA | 1 ocurrencia]
 Interlocutor no identificado (rostro 3521): ¡¡Meee habéis vistooo!! Ya que os habéis entrometido en mi vida privada... ¡No puedo dejaros vivir!
@@ -6833,16 +6833,16 @@ Interlocutor no identificado: ¡¡YUJUÚÚÚ!!
 Interlocutor no identificado (rostro 3526): ¡Qué divertido es luchar! ¡Por eso no puedo dejar de ser un demonio! ¡¡SER DEMONIO ES LO MEJOR!!
 
 [Evento 3030000 | talk00.dat | registro 1323 | 0x298F2 | 1 ocurrencia]
-Interlocutor no identificado (rostro 3527): Chúpame hasta los huesos. [￥] Vamos, no tengas reparos. [￥]
+Interlocutor no identificado (rostro 3527): Chúpame hasta el último hueso. [￥] Vamos, no tengas reparos. [￥]
 
 [Evento 3030100 | talk00.dat | registro 1324 | 0x2994A | 1 ocurrencia]
-Interlocutor no identificado (rostro 3527): ¿Qué tal ha estado? [￥] ¿Había algo de sustancia? [￥] Si te ha gustado, vuelve a probarme. [￥]
+Interlocutor no identificado (rostro 3527): ¿Qué tal ha estado? [￥] ¿Te he dado algo que roer? [￥] Si te ha gustado, vuelve a probarme. [￥]
 
 [Evento 3031000 | talk00.dat | registro 1325 | 0x299BF | 1 ocurrencia]
 Interlocutor no identificado (rostro 3528): ¡Quiquiriquííí! No me asustes así. ¡Casi me hago encima!
 
 [Evento 3031100 | talk00.dat | registro 1326 | 0x29A35 | 1 ocurrencia]
-Interlocutor no identificado (rostro 3528): ¡Quiquiriquííí! La próxima vez ataca sin dejar que perciban tu presencia. ¡Es el mínimo de cortesía exigible a un demonio!
+Interlocutor no identificado (rostro 3528): ¡Quiquiriquííí! La próxima vez ataca sin dejar que note tu presencia. ¡Es el mínimo de cortesía exigible a un demonio!
 
 [Evento 3032001 | talk00.dat | registro 1327 | 0x29ABA | 1 ocurrencia]
 Interlocutor no identificado (rostro 3529): ¡Saludos! ¡Bienvenido al dojo Rosen Queen! ¡Si pagas, obtendrás el certificado de maestro el mismo día! ¡Peeero solo tienes una oportunidad!
@@ -6935,7 +6935,7 @@ Gracias. ¡A partir de ahora trabajaré diligentemente como Inocente!
 No pasa nada, no pasa nada... Seguiré vagando por ahí un poco más...
 
 [Evento 3037005 | talk00.dat | registro 1356 | 0x2AC0F | 1 ocurrencia]
-Mao: ¡Bienvenidos a mi laboratorio! ¿Hay entre vosotros algún personaje de tipo monstruo al que queráis potenciar? Mediante mis modificaciones, instalaré una nueva habilidad en un personaje de tipo monstruo. Se trata del «Magichange 2», que permite efectuar otro Magichange sobre un personaje que ya ha realizado uno. Su peculiaridad es que se absorben además las características del monstruo que realiza el Magichange 2, ¡y hasta se pueden utilizar sus técnicas especiales! Por supuesto, los tres personajes obtienen experiencia. Mas, cuanto mayor es el poder, mayores son también las desventajas. En primer lugar, el tiempo límite del Magichange se reduce en un turno, y cuando se agota, ninguno de los dos monstruos puede volver a participar en ese combate. Además, si el personaje queda incapacitado durante el Magichange 2, los tres quedan fuera de combate. ...Un gran poder exige sacrificios. Ahora bien, excepcionalmente modificaré a un solo personaje. ¿Quién desea que lo modifique?
+Mao: ¡Bienvenidos a mi laboratorio! ¿Hay entre vosotros algún personaje de tipo monstruo al que queráis potenciar? Mediante mis modificaciones, instalaré una nueva habilidad en un personaje de tipo monstruo. Se trata del «Magichange 2», que permite efectuar otro Magichange sobre un personaje que ya está usando Magichange. Su peculiaridad es que se absorben además los rasgos del monstruo que realiza el Magichange 2, ¡y hasta se pueden utilizar sus técnicas especiales! Por supuesto, los tres personajes obtienen experiencia. Mas, cuanto mayor es el poder, mayores son también las desventajas. En primer lugar, el tiempo límite del Magichange se reduce en un turno, y cuando se agota, ninguno de los dos monstruos puede volver a participar en ese combate. Además, si el personaje queda incapacitado durante el Magichange 2, los tres quedan fuera de combate. ...Un gran poder exige sacrificios. Ahora bien, excepcionalmente modificaré a un solo personaje. ¿Quién desea que lo modifique?
 Interlocutor no identificado:
 ・Modificar
 ・Escuchar la explicación
@@ -6953,7 +6953,7 @@ Mao: Si deseáis que os modifique, volved cuando queráis. Acepto encantado que 
 
 [Evento 3037003 | talk00.dat | registro 1359 | 0x2B07B | 1 ocurrencia]
 Mao: 【Tutorial: laboratorio de modificaciones】
-¿Hay entre vosotros algún personaje de tipo monstruo al que queráis potenciar? Mediante mis modificaciones, instalaré una nueva habilidad en un personaje de tipo monstruo. Se trata del «Magichange 2», que permite efectuar otro Magichange sobre un personaje que ya ha realizado uno. Su peculiaridad es que se absorben además las características del monstruo que realiza el Magichange 2, ¡y hasta se pueden utilizar sus técnicas especiales! Por supuesto, los tres personajes obtienen experiencia. Mas, cuanto mayor es el poder, mayores son también las desventajas. En primer lugar, el tiempo límite del Magichange se reduce en un turno, y cuando se agota, ninguno de los dos monstruos puede volver a participar en ese combate. Además, si el personaje queda incapacitado durante el Magichange 2, los tres quedan fuera de combate. ...Un gran poder exige sacrificios.
+¿Hay entre vosotros algún personaje de tipo monstruo al que queráis potenciar? Mediante mis modificaciones, instalaré una nueva habilidad en un personaje de tipo monstruo. Se trata del «Magichange 2», que permite efectuar otro Magichange sobre un personaje que ya está usando Magichange. Su peculiaridad es que se absorben además los rasgos del monstruo que realiza el Magichange 2, ¡y hasta se pueden utilizar sus técnicas especiales! Por supuesto, los tres personajes obtienen experiencia. Mas, cuanto mayor es el poder, mayores son también las desventajas. En primer lugar, el tiempo límite del Magichange se reduce en un turno, y cuando se agota, ninguno de los dos monstruos puede volver a participar en ese combate. Además, si el personaje queda incapacitado durante el Magichange 2, los tres quedan fuera de combate. ...Un gran poder exige sacrificios.
 ¡Por lo pronto, dejad que os modifique!
 
 [Evento 3037004 | talk00.dat | registro 1360 | 0x2B34F | 1 ocurrencia]
@@ -6976,7 +6976,7 @@ Interlocutor no identificado (rostro 2170): ¿Te ha venido bien el cambio?
 [Evento 3038003 | talk00.dat | registro 1363 | 0x2B494 | 1 ocurrencia]
 Interlocutor no identificado (rostro 2170): 【Tutorial: cambio de color】
 Aquí puedes cambiar el color del personaje seleccionado. Sin embargo, solo puedes elegir los colores de los rangos que hayas desbloqueado.
-Mientras yo esté aquí, solo podrás hacer un cambio, pero a cambio te lo haré gratis.
+Cuando me encuentres aquí, solo podrás cambiar el color una vez, pero te lo haré gratis.
 ¡Tiñe a tu personaje favorito con el color que más te guste! [￥]
 
 [Evento 3040000 | talk00.dat | registro 1364 | 0x2B5ED | 1 ocurrencia]
@@ -7023,7 +7023,7 @@ Ya estoy empezando a cansarme de vivir en el Mundo de los Objetos. ¿Cuándo pod
 ¡Señor magistrado! ¡No cometáis semejante atropello...! ...Ah, era un sueño. Bah.
 
 [Evento 4500006 | talk00.dat | registro 1392 | 0x2BCF8 | 1 ocurrencia]
-Hace ya bastante tiempo, un demonio raro me obligó a aceptar un cartón con su autógrafo. Su nombre era... ¿Hana-tare? No, ¿sería Baka-tare...? ¡Eso, ya me acuerdo! ¡Axo-tonto!
+Hace ya bastante tiempo, un demonio raro me obligó a aceptar una cartulina con su autógrafo. Su nombre era... ¿Hana-tare? No, ¿sería Baka-tare...? ¡Eso, ya me acuerdo! ¡Axo-tonto!
 
 [Evento 4500007 | talk00.dat | registro 1393 | 0x2BE04 | 1 ocurrencia]
 Este juego es una obra de ficción.
@@ -7050,10 +7050,10 @@ Mis gafas... Mis gafas...
 ¡Por fin he conseguido el móvil que tanto quería! Voy a enviarles enseguida un mensaje en cadena a mis amigos. [￥]
 
 [Evento 4500015 | talk00.dat | registro 1401 | 0x2C121 | 1 ocurrencia]
-La verdad es que ahora estoy en una pequeña escapada de casa. Quería hacerme el malote.
+La verdad es que me he escapado de casa por un tiempo. Quería hacerme el malote.
 
 [Evento 4500016 | talk00.dat | registro 1402 | 0x2C181 | 1 ocurrencia]
-Ayer le cedí mi asiento a una persona mayor en el tren. ¿Eso me descalifica como demonio?
+Ayer le cedí mi asiento a una persona mayor en el tren. ¿Eso significa que no sirvo como demonio?
 
 [Evento 4500017 | talk00.dat | registro 1403 | 0x2C1F1 | 1 ocurrencia]
 «Ahora que me he convertido en demonio, ¡aspiraré a ser el rey demonio más poderoso!». ...Y ya ha transcurrido un millón de años desde que tomé aquella decisión.
@@ -7071,7 +7071,7 @@ Me lo contó el amigo de un amigo... ¿Crees que los fantasmas existen de verdad
 Los demonios con antecedentes penales sí que molan. Los admiro.
 
 [Evento 4500022 | talk00.dat | registro 1408 | 0x2C3CD | 1 ocurrencia]
-Para un demonio es importante el espíritu de cometer una maldad cada día. Hay que ir poco a poco, empezando por pequeñas maldades.
+Para un demonio lo importante es seguir el lema de una maldad al día. Hay que ir poco a poco, empezando por pequeñas maldades.
 
 [Evento 4500023 | talk00.dat | registro 1409 | 0x2C439 | 1 ocurrencia]
 A ver... ¿Qué mentira contaré hoy?
@@ -7086,7 +7086,7 @@ Vaaaya, jovencito. [￥] ¿No quieres pasártelo bien conmigo?
 ¡En contra! ...Ah, esto es el Mundo de los Objetos. Lo confundí con la Asamblea. Je.
 
 [Evento 4500027 | talk00.dat | registro 1413 | 0x2C575 | 1 ocurrencia]
-¿A ti también te gustan los videojuegos? Je, je, je, eres un buen malhechor.
+¿A ti también te gustan los videojuegos? Je, je, je, sí que eres un malvado.
 
 [Evento 4500028 | talk00.dat | registro 1414 | 0x2C5D1 | 1 ocurrencia]
 ¡No debes dirigirte a cualquiera con tanta familiaridad!
@@ -7102,22 +7102,22 @@ Axel: Je, je, je. ¡Has hecho bien en venir!
 Adell: ¡Tú eres...!
 Axel: ¡Eh, no te confundas! ¡No es que me haya perdido ni mucho menos!
 Adell: ...Te has perdido, ¿verdad?
-Axel: Parece que me estás subestimando, ¡pero eso te costará caro! ¡Juguemos a la pilla! ¡Intenta atrapar al gran Axel!
+Axel: Parece que me estás subestimando, ¡pero eso te costará caro! ¡Te reto a atraparme! ¡A ver si atrapas al gran Axel!
 
 [Evento 4600012 | talk00.dat | registro 1418 | 0x2C8DE | 1 ocurrencia]
-Axel: ¡Juguemos a la pilla! ¡Intenta atrapar al gran Axel!
+Axel: ¡Te reto a atraparme! ¡A ver si atrapas al gran Axel!
 Adell: Pero si ya te he atrapado... ¿Esto no cuenta?
 
 [Evento 4600020 | talk00.dat | registro 1419 | 0x2C987 | 1 ocurrencia]
-Axel: ¡Je, je, je! ¡La competición no ha hecho más que empezar! ¡¿Podrás seguir mi supervelocidad?!
+Axel: ¡Je, je, je! ¡La competición no ha hecho más que empezar! ¡¿Podrás seguirme el ritmo a supervelocidad?!
 Adell: ...¿Todavía quieres seguir?
 
 [Evento 4600030 | talk00.dat | registro 1420 | 0x2CA32 | 1 ocurrencia]
-Axel: ¡Uf... Uf...! ¡N-no está nada mal! ¡He cambiado de opinión sobre ti! ¡Pero ahora empieza lo bueno! ¡Vamos! ¡¡MODO SUPERSÓNICO MORTAL!! (Mentira.)
+Axel: ¡Uf... Uf...! ¡N-no está nada mal! ¡Te había subestimado! ¡Pero ahora empieza lo bueno! ¡Vamos! ¡¡MODO SUPERSÓNICO MORTAL!! (Mentira.)
 Adell: No sé por qué, pero al verte se me están humedeciendo los ojos...
 
 [Evento 4600040 | talk00.dat | registro 1421 | 0x2CB56 | 1 ocurrencia]
-Axel: ¡Uf, uf...! ¡Uf, uf...! ¡Q-qué persistentes sois! ¿Tanto os gusta el gran Axel? ¡Siendo así, voy a ponerme completamente en serio! ¡Con esto decidiré la competición!
+Axel: ¡Uf, uf...! ¡Uf, uf...! ¡Q-qué persistentes son! ¿Tanto les gusta el gran Axel? ¡Siendo así, voy a ponerme completamente en serio! ¡Con esto decidiré la competición!
 Rozalin: Se te nota a la legua que estás agotado. ¿No acabarás muriéndote?
 
 [Evento 4600051 | talk00.dat | registro 1422 | 0x2CC9A | 1 ocurrencia]
@@ -7162,7 +7162,7 @@ Prinny: Me has encontrado, colega. Encuéntrame otras 2 veces, por favor, colega
 Prinny: Me has encontrado, colega. Encuéntrame una vez más, por favor, colega. ¡Ya casi lo tienes, colega!
 
 [Evento 4601111 | talk00.dat | registro 1434 | 0x2D469 | 1 ocurrencia]
-Prinny: Ah, al fin me has encontrado diez veces, colega. Has conseguido superar el desafío de este «Prinny del escondite», colega. Lo has hecho muy bien, así que toma esto, colega.
+Prinny: Ah, al fin me has encontrado diez veces, colega. Has conseguido superar la prueba de este «Prinny del escondite», colega. Lo has hecho muy bien, así que toma esto, colega.
 Interlocutor no identificado [texto de sistema inferido]: ¡Adell ha recibido el «Collar de Pravda»!
 Prinny: Quizá algún día volvamos a encontrarnos en otro Mundo de los Objetos, colega. Entonces volveremos a jugar, colega.
 
@@ -7185,7 +7185,7 @@ Kurtis: ¿Acabas de reírte al verme?
 Kurtis: Quisiera luchar contra un adversario más fuerte.
 
 [Evento 4602060 | talk00.dat | registro 1441 | 0x2D811 | 1 ocurrencia]
-Kurtis: No puedo pasar por alto ni la más pequeña maldad... Qué carácter tan problemático tengo.
+Kurtis: No puedo pasar por alto ni la más pequeña maldad... Qué manera de ser tan complicada la mía.
 
 [Evento 4602070 | talk00.dat | registro 1442 | 0x2D875 | 1 ocurrencia]
 Kurtis: El próximo combate me está llamando.
@@ -7197,7 +7197,7 @@ Kurtis: Salvar a los débiles también es deber del héroe de la Tierra. Eso sí
 Kurtis: ¿Que luchar solo es una temeridad...? Je, temeridad es mi segundo nombre.
 
 [Evento 4602100 | talk00.dat | registro 1445 | 0x2D995 | 1 ocurrencia]
-Kurtis: Esposa mía, hija mía... ¿Me estáis viendo? Hoy también lucho por la paz.
+Kurtis: Esposa mía, hija mía... ¿Me están viendo? Hoy también lucho por la paz.
 
 [Evento 4603010 | talk00.dat | registro 1446 | 0x2D9FB | 1 ocurrencia]
 Interlocutor no identificado (rostro 690): ¡Oh! ¡Qué problema tener! ¡Yo estar perdido, sííí!
@@ -7209,7 +7209,7 @@ Interlocutor no identificado (rostro 690): ¡¿Niji Rojo?! ¿Dónde estar? ¡Hel
 Interlocutor no identificado (rostro 690): ¿Tú ser samurái? ¿O tú ser geisha?
 
 [Evento 4603040 | talk00.dat | registro 1449 | 0x2DB1B | 1 ocurrencia]
-Interlocutor no identificado (rostro 690): ¡A mí encantar el sukiyaki, sííí!
+Interlocutor no identificado (rostro 690): ¡A mí encantar sukiyaki, sííí!
 
 [Evento 4603050 | talk00.dat | registro 1450 | 0x2DB61 | 1 ocurrencia]
 Interlocutor no identificado (rostro 690): ¡Hey, you! ¿Tú creer en Dios?
@@ -7250,7 +7250,7 @@ Parece ser un simple Geosímbolo.
 
 [Evento 4800001 | talk00.dat | registro 1462 | 0x2E047 | 1 ocurrencia]
 Parece que se está celebrando una boda. En medio de un ambiente solemne, resuenan las palabras de los votos...
-Novio y novia: «Juramos ayudarnos tanto en la salud como en la enfermedad y amarnos sin cambiar durante toda la vida».
+Novio y novia: «Juramos ayudarnos tanto en la salud como en la enfermedad y amarnos toda la vida sin que cambie nuestro amor».
 
 [Evento 4800002 | talk00.dat | registro 1463 | 0x2E154 | 1 ocurrencia]
 Parece que se está celebrando una boda. En medio de un ambiente belicoso, resuenan las palabras de los votos...
