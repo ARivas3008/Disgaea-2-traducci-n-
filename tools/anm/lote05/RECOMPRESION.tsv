@@ -1,0 +1,7 @@
+member	state	original_size	modified_size	notes
+anm0000.dat	MIEMBRO_DESCODIFICADO_NO_RECOMPRIMIDO	2680176	2680176	incluye CHECK y HELP anteriores
+anm9003.lzs	LZS_EXACTO	17158	17158	greedy 15397 target 17158
+anm9007.lzs	LZS_EXACTO	7559	7559	greedy 4752 target 7559
+anm9007.dat	RAW	8192	8192	
+anm7311.dat	RAW	32768	32768	
+anm8609.dat	RAW	65536	65536	
