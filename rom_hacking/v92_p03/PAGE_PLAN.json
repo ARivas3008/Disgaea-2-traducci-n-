@@ -1,0 +1,142 @@
+{
+  "version": "V92-P03",
+  "master_blob": "95feb2905f2f15e8c5ab4dd67d56ef2b9c945a45",
+  "font_manifest_blob": "ac362f9d87776a396232e7e620308655dc6277c1",
+  "section": "CMP02",
+  "event": 101,
+  "resource": "talk01_jp.dat",
+  "record": 920,
+  "offset": "0x29CEB",
+  "groups": [
+    {
+      "group": 1,
+      "jp": [
+        "───なぁ、本気でやるのかよ？"
+      ],
+      "es": "—Oye, ¿de verdad vas a hacerlo?",
+      "pages": [
+        [
+          "—Oye, ¿de verdad vas ",
+          "a hacerlo?"
+        ]
+      ]
+    },
+    {
+      "group": 2,
+      "jp": [
+        "こんなことしなくてもオレが魔王ゼノンを",
+        "探し出せば済むことじゃねぇか。"
+      ],
+      "es": "No hace falta todo esto. Con que yo encuentre al rey demonio Zenon, basta.",
+      "pages": [
+        [
+          "No hace falta todo ",
+          "esto. Con que yo ",
+          "encuentre al rey "
+        ],
+        [
+          "demonio Zenon, basta."
+        ]
+      ]
+    },
+    {
+      "group": 3,
+      "jp": [
+        "ダーメ。",
+        "あれだけ探し続けて見つからないんだから、",
+        "もうこれしか方法はないわよ。"
+      ],
+      "es": "¡De eso nada! Por más que lo hemos buscado, no hemos dado con él. Ya no nos queda otro remedio.",
+      "pages": [
+        [
+          "¡De eso nada! Por más ",
+          "que lo hemos buscado, ",
+          "no hemos dado con él. "
+        ],
+        [
+          "Ya no nos queda otro ",
+          "remedio."
+        ]
+      ]
+    },
+    {
+      "group": 4,
+      "jp": [
+        "それに、やっと魔王ゼノンを召喚する",
+        "準備が整ったのよ？"
+      ],
+      "es": "Además, ¡por fin está todo listo para invocar al rey demonio Zenon!",
+      "pages": [
+        [
+          "Además, ¡por fin está ",
+          "todo listo para ",
+          "invocar al rey "
+        ],
+        [
+          "demonio Zenon!"
+        ]
+      ]
+    },
+    {
+      "group": 5,
+      "jp": [
+        "ドラゴンの黒焼き、妖精の油、シュラの剣に、",
+        "魔竜の骨……、その他諸々、全部そろったわ。"
+      ],
+      "es": "Dragón carbonizado, aceite de hada, espada Shura, huesos de dragón demoníaco... Tenemos eso y todo lo demás.",
+      "pages": [
+        [
+          "Dragón carbonizado, ",
+          "aceite de hada, ",
+          "espada Shura, huesos "
+        ],
+        [
+          "de dragón ",
+          "demoníaco... Tenemos ",
+          "eso y todo lo demás."
+        ]
+      ]
+    },
+    {
+      "group": 6,
+      "jp": [
+        "あとはイケニエの寿命をちょこっと捧げれば、",
+        "魔王ゼノンを召喚できる……はずよ。"
+      ],
+      "es": "Ahora solo falta ofrecer un poquito de la vida de los sacrificios y podremos invocar al rey demonio Zenon... En teoría.",
+      "pages": [
+        [
+          "Ahora solo falta ",
+          "ofrecer un poquito de ",
+          "la vida de los "
+        ],
+        [
+          "sacrificios y ",
+          "podremos invocar al ",
+          "rey demonio Zenon... "
+        ],
+        [
+          "En teoría."
+        ]
+      ]
+    },
+    {
+      "group": 7,
+      "jp": [
+        "だから、あんたは召喚された魔王ゼノンを",
+        "倒すことだけ考えてなさい。ね？"
+      ],
+      "es": "Así que tú preocúpate únicamente de derrotarlo cuando aparezca. ¿De acuerdo?",
+      "pages": [
+        [
+          "Así que tú preocúpate ",
+          "únicamente de ",
+          "derrotarlo cuando "
+        ],
+        [
+          "aparezca. ¿De acuerdo?"
+        ]
+      ]
+    }
+  ]
+}
