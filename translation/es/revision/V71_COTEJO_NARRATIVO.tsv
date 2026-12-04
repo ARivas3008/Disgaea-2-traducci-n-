@@ -1,0 +1,16 @@
+evento	archivo	registro	offset	linea_jp	marcador	decision_V71	observacion
+2002141	talk01_jp.dat	369	0x15DD4	623	主人公	CONSERVAR	Ruptura de cuarta pared: conservar protagonista; no atribuir a obra concreta.
+2002141	talk01_jp.dat	370	0x15E67	635	主人公	CONSERVAR	Ruptura de cuarta pared: conservar protagonista; no atribuir a obra concreta.
+111	talk01_jp.dat	948	0x2E8EA	1734	視聴率	CONSERVAR	Sátira de audiencia y noticiero; conservar.
+207	talk02_jp.dat	932	0x2BC18	2337	テレビ	CONSERVAR	Sátira de cadena televisiva que abandona equipo; conservar.
+207	talk02_jp.dat	932	0x2BC18	2339	テレビ	CONSERVAR	Sátira de cadena televisiva que abandona equipo; conservar.
+2002203	talk01_jp.dat	479	0x187AD	2890	テレビ	CONSERVAR	Televisión como fuente de información; no referencia externa demostrada.
+2002203	talk01_jp.dat	480	0x18919	2905	テレビ	CONSERVAR	Televisión como fuente de información; no referencia externa demostrada.
+309	talk03_jp.dat	938	0x2D4AB	3480	テレビ	CONSERVAR	Televisión y metahumor del guion conveniente; conservar.
+311	talk03_jp.dat	942	0x2F036	3818	テレビ	CONSERVAR	Sátira de cadena, honorarios y fama; conservar.
+311	talk03_jp.dat	942	0x2F036	3830	テレビ	CONSERVAR	Sátira de cadena, honorarios y fama; conservar.
+408	talk04_jp.dat	934	0x2CF23	4676	テレビ	CONSERVAR	Conspiración de cadena y anuncio de emisión; conservar.
+408	talk04_jp.dat	934	0x2CF23	4680	テレビ	CONSERVAR	Conspiración de cadena y anuncio de emisión; conservar.
+2002245	talk01_jp.dat	559	0x1AC2C	5055	テレビ	CONSERVAR	Deseo de salir en televisión; no referencia externa demostrada.
+506	talk05_jp.dat	930	0x2BB31	5519	お約束	CONSERVAR	お約束: tópico recurrente del ruido del estómago; conservar «típico».
+509	talk05_jp.dat	936	0x2D582	5890	テレビ	CONSERVAR	Cadena de televisión y fama; conservar.
