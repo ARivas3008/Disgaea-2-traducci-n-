@@ -215,3 +215,7 @@ Lote 001 DLC: eventos 1450 y 1451 completos en los registros indicados.
 
 ## Vigencia editorial V22–V23
 Estas reglas prevalecen sobre las propuestas históricas de lotes anteriores: 良心 = conciencia moral en la maldición de Zenon; 連携 = Ataque en equipo; ローゼンクイーン商会 = Compañía Rosen Queen; 罪状 = Acusación; 裁判屋 = Especialista en juicios; 堕落 = Depravación; エスポワール = Espoir. Las formas de V22 siguen sujetas al cotejo con el parche español. En V23: 兄ちゃん conserva el vínculo fraternal; アクターレちゃん en boca de la directora se adapta como «Axel, cariño» cuando procede; 親子の絆 = vínculo entre padre e hija (según contexto); ピンポンダッシュ = tocar timbres y salir corriendo. No generalizar mecánicamente los tratamientos a otras escenas.
+
+
+## Vigencia editorial V24
+Mantener los motivos 約束 = promesa, 契約 = contrato, 血のつながり = lazos de sangre, 心のつながり = lazos del corazón. 不戦勝 = victoria sin combatir (no inferir incomparecencia); 南無 = Namu en la recitación cómica de Tink (provisional, revisar alusión budista); 心眼 = ojo interior; ケジメをつける = asumir responsabilidad en el episodio 5; ダーク太陽 = Sol Oscuro. Etna y Axel: ustedes, Rozalin: vosotros cuando se dirige al plural; preservar variantes de habla y apodos. No fijar definitivamente nombres de objetos ni gozaru sin cotejo ulterior.
