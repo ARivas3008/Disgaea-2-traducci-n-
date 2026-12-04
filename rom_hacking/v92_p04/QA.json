@@ -1,0 +1,143 @@
+{
+  "version": "V92-P04",
+  "scope": "five original dialogue groups; independent extension of V92-P03; not cumulative binary",
+  "master_blob": "95feb2905f2f15e8c5ab4dd67d56ef2b9c945a45",
+  "font_manifest_blob": "ac362f9d87776a396232e7e620308655dc6277c1",
+  "section": "CMP02",
+  "event": 101,
+  "record": 920,
+  "resource": "talk01_jp.dat",
+  "source_record_sha256": "9e4557f3ce1a57b0d696047b7eaddf44b06c479016471430830fe2bc0e5653b7",
+  "patched_record_sha256": "390eb0159cb0d16d06ad92f004307301c55890cbb4a3e6f7237fee36d64f4d4f",
+  "source_talk_sha256": "45950b132a7e1948c865867565120e0b02974bc81d130f41e9f52f43bee743af",
+  "patched_talk_sha256": "22515cbbe2f5b8e787e5fc9cc57c4fdf14c2d06628ace1bee2325c002bd93d7a",
+  "source_pack_sha256": "9fdf5b66163047b999d84519a8e26d4c1405a4471d3bed3b1c1b9183f1d68812",
+  "patched_pack_sha256": "139148360a361a6a3ad89b115140723efdc17969d39d14078a203e0a8038c4d5",
+  "record_bytes": [
+    2774,
+    2792
+  ],
+  "talk_bytes": [
+    202734,
+    202752
+  ],
+  "pack_bytes": [
+    3362798,
+    3362816
+  ],
+  "original_groups": 5,
+  "generated_pages": 5,
+  "additional_pages": 0,
+  "other_records_unchanged": 969,
+  "other_resources_unchanged": 33,
+  "layout": {
+    "width_candidate": 272,
+    "rows_candidate": 3,
+    "advance_hypothesis": "14-(ftd_u16>>8)",
+    "boundary_spaces": "represented by line break; reconstruct with ASCII space"
+  },
+  "runtime_certified": false,
+  "groups": [
+    {
+      "jp": [
+        "ぶはぁっ！"
+      ],
+      "es": "¡Puf!",
+      "offset": 727,
+      "terminal": 2,
+      "pages": [
+        [
+          "¡Puf!"
+        ]
+      ],
+      "widths": [
+        [
+          31
+        ]
+      ]
+    },
+    {
+      "jp": [
+        "ママー。こんなところに詰め込まれたら、",
+        "寿命をちょこっとどころか死んでしまうよー。"
+      ],
+      "es": "¡Mamá! Si nos metes aquí a presión, no vamos a perder unos añitos de vida: ¡nos vamos a morir!",
+      "offset": 750,
+      "terminal": 3,
+      "pages": [
+        [
+          "¡Mamá! Si nos metes aquí a presión,",
+          "no vamos a perder unos añitos de",
+          "vida: ¡nos vamos a morir!"
+        ]
+      ],
+      "widths": [
+        [
+          269,
+          261,
+          198
+        ]
+      ]
+    },
+    {
+      "jp": [
+        "そうだよー。",
+        "なんでボクらの寿命がいるのさー。"
+      ],
+      "es": "¡Eso! ¿Por qué tiene que ser nuestra vida?",
+      "offset": 851,
+      "terminal": 3,
+      "pages": [
+        [
+          "¡Eso! ¿Por qué tiene que ser",
+          "nuestra vida?"
+        ]
+      ],
+      "widths": [
+        [
+          222,
+          94
+        ]
+      ]
+    },
+    {
+      "jp": [
+        "それが母親のすることか……？"
+      ],
+      "es": "¿Así se comporta una madre...?",
+      "offset": 1421,
+      "terminal": 3,
+      "pages": [
+        [
+          "¿Así se comporta una madre...?"
+        ]
+      ],
+      "widths": [
+        [
+          221
+        ]
+      ]
+    },
+    {
+      "jp": [
+        "どうしても寿命が必要だっていうなら、",
+        "オレの寿命を使えばいいだろ？"
+      ],
+      "es": "Si tanto necesitas años de vida, ¿por qué no usas los míos?",
+      "offset": 1468,
+      "terminal": 3,
+      "pages": [
+        [
+          "Si tanto necesitas años de vida,",
+          "¿por qué no usas los míos?"
+        ]
+      ],
+      "widths": [
+        [
+          246,
+          211
+        ]
+      ]
+    }
+  ]
+}
