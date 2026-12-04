@@ -1,0 +1,191 @@
+evento	archivo	registro	offset	marcador	categoría	interpretación	criterio_es	estado	fuente
+122	talk01_jp.dat	954	0x2FABA	黄泉	mitología	Mundo de los muertos	otro mundo (mantener repetición cómica)	conservar	
+2002202	talk01_jp.dat	477	0x185C1	ピンポンダッシュ	costumbre	Travesura de llamar al timbre y huir	tocar timbres y salir corriendo	cotejar_variantes	
+2002202	talk01_jp.dat	478	0x186C8	ピンポンダッシュ	costumbre	Travesura de llamar al timbre y huir	tocar timbres y salir corriendo	cotejar_variantes	
+407	talk04_jp.dat	932	0x2C0F2	ピンポンダッシュ	costumbre	Travesura de llamar al timbre y huir	tocar timbres y salir corriendo	cotejar_variantes	
+409	talk04_jp.dat	936	0x2D1FE	特撮	televisión	Género de héroes y efectos especiales	Conservar efectos especiales y género televisivo	conservar	https://disgaea.jp/4/download/dlc3.html
+411	talk04_jp.dat	940	0x2DEE6	プラム	cruce_franquicia	Makai Kingdom	Pram	cotejar_variantes	https://www.nisamerica.com/news/20090724.html
+501	talk05_jp.dat	920	0x2992B	南無	religión	Fórmula budista de invocación	Namu repetido	conservar	
+503	talk05_jp.dat	924	0x2A696	オタク	registro	Fanatismo, paralelo combate/familia	fanático de los combates / de su familia	cotejar_variantes	
+506	talk05_jp.dat	930	0x2BB31	間接キッス	convención_anime	Beso indirecto	beso indirecto	conservar	
+506	talk05_jp.dat	930	0x2BB31	ドザエモン	idioma	Cadáver ahogado; término coloquial	cadáver flotando en el agua	conservar	
+506	talk05_jp.dat	930	0x2BB31	お約束	metalenguaje	Tópico recurrente	típico	conservar	
+602	talk06_jp.dat	922	0x2A0A4	ゴザル	registro	Muletilla arcaizante citada por personajes	gozaru	cotejar_variantes	
+602	talk06_jp.dat	922	0x2A0A4	拙者	registro	Primera persona arcaizante	servidor/a o yo según contexto	cotejar_variantes	
+604	talk06_jp.dat	926	0x2BE07	土下座	costumbre	Postración de súplica	postrarse	conservar	
+604	talk06_jp.dat	926	0x2BE07	オタク	registro	Fanatismo, paralelo combate/familia	fanático de los combates / de su familia	cotejar_variantes	
+2002381	talk01_jp.dat	797	0x204AE	アイドル	cultura_pop	Estrella juvenil	estrella juvenil	cotejar_variantes	
+2002381	talk01_jp.dat	798	0x2056F	アイドル	cultura_pop	Estrella juvenil	estrella juvenil	cotejar_variantes	
+607	talk06_jp.dat	932	0x2D363	ゴザル	registro	Muletilla arcaizante citada por personajes	gozaru	cotejar_variantes	
+607	talk06_jp.dat	932	0x2D363	拙者	registro	Primera persona arcaizante	servidor/a o yo según contexto	cotejar_variantes	
+611	talk06_jp.dat	940	0x2F09F	ゴザル	registro	Muletilla arcaizante citada por personajes	gozaru	cotejar_variantes	
+612	talk06_jp.dat	942	0x2FA42	ゴザル	registro	Muletilla arcaizante citada por personajes	gozaru	cotejar_variantes	
+703	talk07_jp.dat	924	0x2AB95	拙者	registro	Primera persona arcaizante	servidor/a o yo según contexto	cotejar_variantes	
+704	talk07_jp.dat	926	0x2B112	ニジレンジャー	televisión	Equipo de héroes, parodia genérica sentai	Nijiranger, Escuadrón Arcoíris	cotejar_variantes	https://disgaea.jp/4/download/dlc3.html
+704	talk07_jp.dat	926	0x2B112	戦隊	televisión	Convención sentai	Escuadrón según contexto	cotejar_variantes	https://disgaea.jp/4/download/dlc3.html
+704	talk07_jp.dat	926	0x2B112	萌え	doble_sentido	萌える: fervor o afecto otaku según contexto	arder de fervor / tener loquitos	conservar	
+705	talk07_jp.dat	928	0x2BA10	特撮	televisión	Género de héroes y efectos especiales	Conservar efectos especiales y género televisivo	conservar	https://disgaea.jp/4/download/dlc3.html
+705	talk07_jp.dat	928	0x2BA10	ニジレンジャー	televisión	Equipo de héroes, parodia genérica sentai	Nijiranger, Escuadrón Arcoíris	cotejar_variantes	https://disgaea.jp/4/download/dlc3.html
+706	talk07_jp.dat	930	0x2C4CF	武士道	costumbre	Código ético guerrero	bushidō / código guerrero según contexto	cotejar_variantes	
+706	talk07_jp.dat	930	0x2C4CF	ゴザル	registro	Muletilla arcaizante citada por personajes	gozaru	cotejar_variantes	
+706	talk07_jp.dat	930	0x2C4CF	拙者	registro	Primera persona arcaizante	servidor/a o yo según contexto	cotejar_variantes	
+707	talk07_jp.dat	932	0x2CEA5	武士道	costumbre	Código ético guerrero	bushidō / código guerrero según contexto	cotejar_variantes	
+707	talk07_jp.dat	932	0x2CEA5	ゴザル	registro	Muletilla arcaizante citada por personajes	gozaru	cotejar_variantes	
+707	talk07_jp.dat	932	0x2CEA5	拙者	registro	Primera persona arcaizante	servidor/a o yo según contexto	cotejar_variantes	
+708	talk07_jp.dat	934	0x2D70B	ゴザル	registro	Muletilla arcaizante citada por personajes	gozaru	cotejar_variantes	
+709	talk07_jp.dat	936	0x2DDBC	ゴザル	registro	Muletilla arcaizante citada por personajes	gozaru	cotejar_variantes	
+801	talk08_jp.dat	920	0x298AB	ゴザル	registro	Muletilla arcaizante citada por personajes	gozaru	cotejar_variantes	
+801	talk08_jp.dat	920	0x298AB	拙者	registro	Primera persona arcaizante	servidor/a o yo según contexto	cotejar_variantes	
+802	talk08_jp.dat	922	0x2A05D	ゴザル	registro	Muletilla arcaizante citada por personajes	gozaru	cotejar_variantes	
+802	talk08_jp.dat	922	0x2A05D	拙者	registro	Primera persona arcaizante	servidor/a o yo según contexto	cotejar_variantes	
+803	talk08_jp.dat	924	0x2AF4C	ゴザル	registro	Muletilla arcaizante citada por personajes	gozaru	cotejar_variantes	
+803	talk08_jp.dat	924	0x2AF4C	拙者	registro	Primera persona arcaizante	servidor/a o yo según contexto	cotejar_variantes	
+804	talk08_jp.dat	926	0x2BD21	ゴザル	registro	Muletilla arcaizante citada por personajes	gozaru	cotejar_variantes	
+805	talk08_jp.dat	932	0x2C272	ゴザル	registro	Muletilla arcaizante citada por personajes	gozaru	cotejar_variantes	
+805	talk08_jp.dat	932	0x2C272	拙者	registro	Primera persona arcaizante	servidor/a o yo según contexto	cotejar_variantes	
+901	talk09_jp.dat	920	0x2996B	ゴザル	registro	Muletilla arcaizante citada por personajes	gozaru	cotejar_variantes	
+2002289	talk01_jp.dat	633	0x1C668	ゴザル	registro	Muletilla arcaizante citada por personajes	gozaru	cotejar_variantes	
+2002169	talk01_jp.dat	413	0x16E7A	ゴザル	registro	Muletilla arcaizante citada por personajes	gozaru	cotejar_variantes	
+903	talk09_jp.dat	924	0x2A83A	ゴザル	registro	Muletilla arcaizante citada por personajes	gozaru	cotejar_variantes	
+904	talk09_jp.dat	926	0x2ACA6	ゴザル	registro	Muletilla arcaizante citada por personajes	gozaru	cotejar_variantes	
+907	talk09_jp.dat	932	0x2BE85	ゴザル	registro	Muletilla arcaizante citada por personajes	gozaru	cotejar_variantes	
+907	talk09_jp.dat	932	0x2BE85	拙者	registro	Primera persona arcaizante	servidor/a o yo según contexto	cotejar_variantes	
+910	talk09_jp.dat	938	0x2CC34	ゴザル	registro	Muletilla arcaizante citada por personajes	gozaru	cotejar_variantes	
+910	talk09_jp.dat	938	0x2CC34	拙者	registro	Primera persona arcaizante	servidor/a o yo según contexto	cotejar_variantes	
+2002250	talk01_jp.dat	564	0x1AE76	ゴザル	registro	Muletilla arcaizante citada por personajes	gozaru	cotejar_variantes	
+1002	talk10_jp.dat	922	0x2A449	ゴザル	registro	Muletilla arcaizante citada por personajes	gozaru	cotejar_variantes	
+1003	talk10_jp.dat	924	0x2AB74	ゴザル	registro	Muletilla arcaizante citada por personajes	gozaru	cotejar_variantes	
+1006	talk10_jp.dat	930	0x2B6DD	アイドル	cultura_pop	Estrella juvenil	estrella juvenil	cotejar_variantes	
+1007	talk10_jp.dat	932	0x2BAB4	ゴザル	registro	Muletilla arcaizante citada por personajes	gozaru	cotejar_variantes	
+1009	talk10_jp.dat	936	0x2C3DC	ゴザル	registro	Muletilla arcaizante citada por personajes	gozaru	cotejar_variantes	
+1009	talk10_jp.dat	936	0x2C3DC	拙者	registro	Primera persona arcaizante	servidor/a o yo según contexto	cotejar_variantes	
+1010	talk10_jp.dat	938	0x2CC2C	ゴザル	registro	Muletilla arcaizante citada por personajes	gozaru	cotejar_variantes	
+1010	talk10_jp.dat	938	0x2CC2C	拙者	registro	Primera persona arcaizante	servidor/a o yo según contexto	cotejar_variantes	
+1102	talk11_jp.dat	922	0x29C2D	ゴザル	registro	Muletilla arcaizante citada por personajes	gozaru	cotejar_variantes	
+2002111	talk01_jp.dat	314	0x145B2	ゴザル	registro	Muletilla arcaizante citada por personajes	gozaru	cotejar_variantes	
+2002211	talk01_jp.dat	492	0x19288	ニジレンジャー	televisión	Equipo de héroes, parodia genérica sentai	Nijiranger, Escuadrón Arcoíris	cotejar_variantes	https://disgaea.jp/4/download/dlc3.html
+2002211	talk01_jp.dat	493	0x193C6	ニジレンジャー	televisión	Equipo de héroes, parodia genérica sentai	Nijiranger, Escuadrón Arcoíris	cotejar_variantes	https://disgaea.jp/4/download/dlc3.html
+2002191	talk01_jp.dat	453	0x17FE1	ゴザル	registro	Muletilla arcaizante citada por personajes	gozaru	cotejar_variantes	
+1103	talk11_jp.dat	924	0x2A147	ゴザル	registro	Muletilla arcaizante citada por personajes	gozaru	cotejar_variantes	
+1105	talk11_jp.dat	928	0x2AA78	ゴザル	registro	Muletilla arcaizante citada por personajes	gozaru	cotejar_variantes	
+1105	talk11_jp.dat	928	0x2AA78	拙者	registro	Primera persona arcaizante	servidor/a o yo según contexto	cotejar_variantes	
+1110	talk11_jp.dat	934	0x2BD01	ゴザル	registro	Muletilla arcaizante citada por personajes	gozaru	cotejar_variantes	
+1202	talk12_jp.dat	922	0x29F93	ゴザル	registro	Muletilla arcaizante citada por personajes	gozaru	cotejar_variantes	
+2002112	talk01_jp.dat	317	0x14855	ゴザル	registro	Muletilla arcaizante citada por personajes	gozaru	cotejar_variantes	
+2002172	talk01_jp.dat	417	0x1727B	ゴザル	registro	Muletilla arcaizante citada por personajes	gozaru	cotejar_variantes	
+1204	talk12_jp.dat	926	0x2A8C4	ゴザル	registro	Muletilla arcaizante citada por personajes	gozaru	cotejar_variantes	
+1207	talk12_jp.dat	932	0x2B403	ゴザル	registro	Muletilla arcaizante citada por personajes	gozaru	cotejar_variantes	
+1208	talk12_jp.dat	934	0x2B740	ゴザル	registro	Muletilla arcaizante citada por personajes	gozaru	cotejar_variantes	
+1208	talk12_jp.dat	934	0x2B740	拙者	registro	Primera persona arcaizante	servidor/a o yo según contexto	cotejar_variantes	
+1210	talk12_jp.dat	938	0x2BCC5	土下座	costumbre	Postración de súplica	postrarse	conservar	
+1302	talk13_jp.dat	922	0x29C88	ラスボス	metalenguaje	Jefe final	jefe final	conservar	
+1303	talk13_jp.dat	924	0x2A2D8	ゴザル	registro	Muletilla arcaizante citada por personajes	gozaru	cotejar_variantes	
+1305	talk13_jp.dat	928	0x2AB4F	ゴザル	registro	Muletilla arcaizante citada por personajes	gozaru	cotejar_variantes	
+1305	talk13_jp.dat	928	0x2AB4F	拙者	registro	Primera persona arcaizante	servidor/a o yo según contexto	cotejar_variantes	
+1306	talk13_jp.dat	930	0x2B41A	ゴザル	registro	Muletilla arcaizante citada por personajes	gozaru	cotejar_variantes	
+1306	talk13_jp.dat	930	0x2B41A	拙者	registro	Primera persona arcaizante	servidor/a o yo según contexto	cotejar_variantes	
+1308	talk13_jp.dat	934	0x2BB9C	ゴザル	registro	Muletilla arcaizante citada por personajes	gozaru	cotejar_variantes	
+1308	talk13_jp.dat	934	0x2BB9C	拙者	registro	Primera persona arcaizante	servidor/a o yo según contexto	cotejar_variantes	
+1309	talk13_jp.dat	936	0x2C1DF	ゴザル	registro	Muletilla arcaizante citada por personajes	gozaru	cotejar_variantes	
+1403	talk00.dat	1582	0x31032	オタク	registro	Fanatismo, paralelo combate/familia	fanático de los combates / de su familia	cotejar_variantes	
+1403	talk00.dat	1582	0x31032	アサギ	cruce_franquicia	Cameo recurrente, búsqueda de protagonismo	Asagi	cotejar_variantes	https://document.4gamer.net/games/082/G008212/20090220039/
+1404	talk00.dat	1584	0x315F5	アサギ	cruce_franquicia	Cameo recurrente, búsqueda de protagonismo	Asagi	cotejar_variantes	https://document.4gamer.net/games/082/G008212/20090220039/
+1414	talk00.dat	1608	0x34ADB	マージョリー	cruce_franquicia	Bruja de Marl Kingdom	Marjoly	cotejar_variantes	https://document.4gamer.net/games/082/G008212/20090220039/
+1401	talk00.dat	1578	0x305DA	ニジレンジャー	televisión	Equipo de héroes, parodia genérica sentai	Nijiranger, Escuadrón Arcoíris	cotejar_variantes	https://disgaea.jp/4/download/dlc3.html
+1401	talk00.dat	1578	0x305DA	戦隊	televisión	Convención sentai	Escuadrón según contexto	cotejar_variantes	https://disgaea.jp/4/download/dlc3.html
+1401	talk00.dat	1578	0x305DA	萌え	doble_sentido	萌える: fervor o afecto otaku según contexto	arder de fervor / tener loquitos	conservar	
+1401	talk00.dat	1578	0x305DA	フジヤマ	estereotipo	Habla estereotipada de extranjero	Fujiyama	conservar	
+1401	talk00.dat	1578	0x305DA	ゲイシャ	estereotipo	Habla estereotipada de extranjero	geisha	conservar	
+1402	talk00.dat	1580	0x30BA1	ニジレンジャー	televisión	Equipo de héroes, parodia genérica sentai	Nijiranger, Escuadrón Arcoíris	cotejar_variantes	https://disgaea.jp/4/download/dlc3.html
+2608001	talk00.dat	829	0x12C9D	魔界戦記	metalenguaje	Alusión al propio título	Disgaea 2	cotejar_variantes	
+2609001	talk00.dat	832	0x12E87	魔界戦記	metalenguaje	Alusión al propio título	Disgaea 2	cotejar_variantes	
+2610011	talk00.dat	836	0x1314C	魔界戦記	metalenguaje	Alusión al propio título	Disgaea 2	cotejar_variantes	
+1702	talk17_jp.dat	449	0x1AFCA	戦隊	televisión	Convención sentai	Escuadrón según contexto	cotejar_variantes	https://disgaea.jp/4/download/dlc3.html
+1703	talk17_jp.dat	451	0x1B53C	戦隊	televisión	Convención sentai	Escuadrón según contexto	cotejar_variantes	https://disgaea.jp/4/download/dlc3.html
+1703	talk17_jp.dat	451	0x1B53C	アイドル	cultura_pop	Estrella juvenil	estrella juvenil	cotejar_variantes	
+1705	talk17_jp.dat	465	0x1D5F7	アイドル	cultura_pop	Estrella juvenil	estrella juvenil	cotejar_variantes	
+1806	talk18_jp.dat	457	0x1BBC9	アサギ	cruce_franquicia	Cameo recurrente, búsqueda de protagonismo	Asagi	cotejar_variantes	https://document.4gamer.net/games/082/G008212/20090220039/
+2662001	talk00.dat	914	0x16021	拙者	registro	Primera persona arcaizante	servidor/a o yo según contexto	cotejar_variantes	
+2662021	talk00.dat	916	0x16158	拙者	registro	Primera persona arcaizante	servidor/a o yo según contexto	cotejar_variantes	
+2668001	talk00.dat	932	0x16AF2	世紀末	parodia_manga	Probable eco de Hokuto no Ken	fin de siglo apocalíptico	conservar	
+2672001	talk00.dat	944	0x16FEA	ワサビニコフ	juego_nombre	Posible mezcla wasabi/Kalashnikov, no confirmada	Wasabinikov	origen_pendiente	
+2685011	talk00.dat	969	0x1847F	アサギ	cruce_franquicia	Cameo recurrente, búsqueda de protagonismo	Asagi	cotejar_variantes	https://document.4gamer.net/games/082/G008212/20090220039/
+2685021	talk00.dat	970	0x1853E	アサギ	cruce_franquicia	Cameo recurrente, búsqueda de protagonismo	Asagi	cotejar_variantes	https://document.4gamer.net/games/082/G008212/20090220039/
+2692001	talk00.dat	971	0x1859E	アサギ	cruce_franquicia	Cameo recurrente, búsqueda de protagonismo	Asagi	cotejar_variantes	https://document.4gamer.net/games/082/G008212/20090220039/
+2692011	talk00.dat	972	0x1866B	アサギ	cruce_franquicia	Cameo recurrente, búsqueda de protagonismo	Asagi	cotejar_variantes	https://document.4gamer.net/games/082/G008212/20090220039/
+2694011	talk00.dat	975	0x187FC	アサギ	cruce_franquicia	Cameo recurrente, búsqueda de protagonismo	Asagi	cotejar_variantes	https://document.4gamer.net/games/082/G008212/20090220039/
+2687011	talk00.dat	981	0x18B69	マージョリー	cruce_franquicia	Bruja de Marl Kingdom	Marjoly	cotejar_variantes	https://document.4gamer.net/games/082/G008212/20090220039/
+2681001	talk00.dat	995	0x19434	邪悪学園	cruce_franquicia	Academia demoníaca de Disgaea 3	Academia Demoníaca del Mal	cotejar_variantes	https://nisamerica.com/nis-classics/timeline/
+2681011	talk00.dat	996	0x194E6	生屠	juego_kanji	生徒 con 屠 matar	alumnicidas	conservar	
+2681011	talk00.dat	996	0x194E6	邪悪学園	cruce_franquicia	Academia demoníaca de Disgaea 3	Academia Demoníaca del Mal	cotejar_variantes	https://nisamerica.com/nis-classics/timeline/
+2681011	talk00.dat	996	0x194E6	魔界戦記	metalenguaje	Alusión al propio título	Disgaea 2	cotejar_variantes	
+2681021	talk00.dat	997	0x19658	生屠	juego_kanji	生徒 con 屠 matar	alumnicidas	conservar	
+2002911	talk00.dat	1004	0x1993C	ピンポンダッシュ	costumbre	Travesura de llamar al timbre y huir	tocar timbres y salir corriendo	cotejar_variantes	
+2701001	talk00.dat	1171	0x2543F	ニジレンジャー	televisión	Equipo de héroes, parodia genérica sentai	Nijiranger, Escuadrón Arcoíris	cotejar_variantes	https://disgaea.jp/4/download/dlc3.html
+2701001	talk00.dat	1171	0x2543F	戦隊	televisión	Convención sentai	Escuadrón según contexto	cotejar_variantes	https://disgaea.jp/4/download/dlc3.html
+3033102	talk00.dat	1332	0x29DCA	ニジレンジャー	televisión	Equipo de héroes, parodia genérica sentai	Nijiranger, Escuadrón Arcoíris	cotejar_variantes	https://disgaea.jp/4/download/dlc3.html
+3033102	talk00.dat	1332	0x29DCA	戦隊	televisión	Convención sentai	Escuadrón según contexto	cotejar_variantes	https://disgaea.jp/4/download/dlc3.html
+4603030	talk00.dat	1448	0x2DAB9	ゲイシャ	estereotipo	Habla estereotipada de extranjero	geisha	conservar	
+4605020	talk00.dat	1457	0x2DE2B	ニジレンジャー	televisión	Equipo de héroes, parodia genérica sentai	Nijiranger, Escuadrón Arcoíris	cotejar_variantes	https://disgaea.jp/4/download/dlc3.html
+1409	talk00.dat	1596	0x3329C	ラスボス	metalenguaje	Jefe final	jefe final	conservar	
+1440	talk00.dat	1652	0x3B309	凶師	juego_kanji	教師 sustituido por 凶 funesto	maestra feroz	cotejar_variantes	
+1440	talk00.dat	1652	0x3B309	ラズベリル	cruce_franquicia	Disgaea 3	Raspberyl	cotejar_variantes	https://www.nisamerica.com/news/20090724.html
+1441	talk00.dat	1657	0x3B600	拙者	registro	Primera persona arcaizante	servidor/a o yo según contexto	cotejar_variantes	
+1441	talk00.dat	1657	0x3B600	やり込み道	metalenguaje	Parodia de senda de dominio/exploración exhaustiva	senda del juego exhaustivo	conservar	
+1441	talk00.dat	1657	0x3B600	凶師	juego_kanji	教師 sustituido por 凶 funesto	maestra feroz	cotejar_variantes	
+1441	talk00.dat	1657	0x3B600	邪悪学園	cruce_franquicia	Academia demoníaca de Disgaea 3	Academia Demoníaca del Mal	cotejar_variantes	https://nisamerica.com/nis-classics/timeline/
+1442	talk00.dat	1659	0x3BBBE	拙者	registro	Primera persona arcaizante	servidor/a o yo según contexto	cotejar_variantes	
+1442	talk00.dat	1659	0x3BBBE	やり込み道	metalenguaje	Parodia de senda de dominio/exploración exhaustiva	senda del juego exhaustivo	conservar	
+1443	talk00.dat	1662	0x3BEBB	やり込み道	metalenguaje	Parodia de senda de dominio/exploración exhaustiva	senda del juego exhaustivo	conservar	
+1443	talk00.dat	1662	0x3BEBB	生屠	juego_kanji	生徒 con 屠 matar	alumnicidas	conservar	
+1443	talk00.dat	1662	0x3BEBB	凶師	juego_kanji	教師 sustituido por 凶 funesto	maestra feroz	cotejar_variantes	
+1443	talk00.dat	1662	0x3BEBB	邪悪学園	cruce_franquicia	Academia demoníaca de Disgaea 3	Academia Demoníaca del Mal	cotejar_variantes	https://nisamerica.com/nis-classics/timeline/
+1443	talk00.dat	1662	0x3BEBB	ラズベリル	cruce_franquicia	Disgaea 3	Raspberyl	cotejar_variantes	https://www.nisamerica.com/news/20090724.html
+1444	talk00.dat	1664	0x3C6CE	やり込み道	metalenguaje	Parodia de senda de dominio/exploración exhaustiva	senda del juego exhaustivo	conservar	
+1444	talk00.dat	1664	0x3C6CE	生屠	juego_kanji	生徒 con 屠 matar	alumnicidas	conservar	
+1444	talk00.dat	1664	0x3C6CE	凶師	juego_kanji	教師 sustituido por 凶 funesto	maestra feroz	cotejar_variantes	
+1444	talk00.dat	1664	0x3C6CE	ラズベリル	cruce_franquicia	Disgaea 3	Raspberyl	cotejar_variantes	https://www.nisamerica.com/news/20090724.html
+1445	talk00.dat	1667	0x3C9FE	邪悪学園	cruce_franquicia	Academia demoníaca de Disgaea 3	Academia Demoníaca del Mal	cotejar_variantes	https://nisamerica.com/nis-classics/timeline/
+1446	talk00.dat	1669	0x3D162	邪悪学園	cruce_franquicia	Academia demoníaca de Disgaea 3	Academia Demoníaca del Mal	cotejar_variantes	https://nisamerica.com/nis-classics/timeline/
+1447	talk00.dat	1671	0x3D562	至高のイワシ	parodia_gastronomía	Posible eco de manga gastronómico	sardinas supremas	origen_pendiente	
+1447	talk00.dat	1671	0x3D562	邪悪学園	cruce_franquicia	Academia demoníaca de Disgaea 3	Academia Demoníaca del Mal	cotejar_variantes	https://nisamerica.com/nis-classics/timeline/
+1447	talk00.dat	1671	0x3D562	お約束	metalenguaje	Tópico recurrente	típico	conservar	
+1447	talk00.dat	1671	0x3D562	マージョリー	cruce_franquicia	Bruja de Marl Kingdom	Marjoly	cotejar_variantes	https://document.4gamer.net/games/082/G008212/20090220039/
+1465	talk00.dat	1703	0x3E825	ミアベル	cruce_franquicia	Heroína de Antiphona; conservar nombre	Miabel	cotejar_variantes	https://www.nisamerica.com/games/disgaea-2-pc
+1466	talk00.dat	1705	0x3E939	ミアベル	cruce_franquicia	Heroína de Antiphona; conservar nombre	Miabel	cotejar_variantes	https://www.nisamerica.com/games/disgaea-2-pc
+1467	talk00.dat	1707	0x3EA0D	プラム	cruce_franquicia	Makai Kingdom	Pram	cotejar_variantes	https://www.nisamerica.com/news/20090724.html
+1468	talk00.dat	1709	0x3EB1F	プラム	cruce_franquicia	Makai Kingdom	Pram	cotejar_variantes	https://www.nisamerica.com/news/20090724.html
+2002207	talk01_jp.dat	486	0x18D57	ピンポンダッシュ	costumbre	Travesura de llamar al timbre y huir	tocar timbres y salir corriendo	cotejar_variantes	
+2002207	talk01_jp.dat	487	0x18E4E	ピンポンダッシュ	costumbre	Travesura de llamar al timbre y huir	tocar timbres y salir corriendo	cotejar_variantes	
+2002253	talk01_jp.dat	570	0x1B170	ゴザル	registro	Muletilla arcaizante citada por personajes	gozaru	cotejar_variantes	
+2002253	talk01_jp.dat	570	0x1B170	拙者	registro	Primera persona arcaizante	servidor/a o yo según contexto	cotejar_variantes	
+2002446	talk01_jp.dat	858	0x21D97	ゴザル	registro	Muletilla arcaizante citada por personajes	gozaru	cotejar_variantes	
+2003031	talk17_jp.dat	48	0x4CD6	戦隊	televisión	Convención sentai	Escuadrón según contexto	cotejar_variantes	https://disgaea.jp/4/download/dlc3.html
+2003505	talk17_jp.dat	178	0x84B2	フラグ	metalenguaje	Flag de evento/condición narrativa	flags de la historia por activar	corregido	
+1450	talk00.dat	1631	0x3EB10	格闘バカ一代	parodia_manga	Alta inferencia: eco de Karate Baka Ichidai	Repetir loco de las artes marciales de toda una vida	corregido	https://www.kodansha.co.jp/comic/products/0000003780
+1451	talk00.dat	1643	0x3F34C	格闘バカ一代	parodia_manga	Alta inferencia: eco de Karate Baka Ichidai	Repetir loco de las artes marciales de toda una vida	corregido	https://www.kodansha.co.jp/comic/products/0000003780
+1451	talk00.dat	1643	0x3F34C	冷やし中華	gastronomía	Plato de fideos fríos japonés de estilo chino	fideos chinos fríos	conservar	
+1453	talk00.dat	1646	0x3FADB	邪悪学園	cruce_franquicia	Academia demoníaca de Disgaea 3	Academia Demoníaca del Mal	cotejar_variantes	https://nisamerica.com/nis-classics/timeline/
+1473	talk00.dat	1660	0x41C0D	ツンデレ	convención_anime	Arquetipo tsundere	tsundere	conservar	
+1478	talk00.dat	1692	0x44C18	ラ・ピュセル	cruce_franquicia	Organización exorcista, título de la franquicia	La Pucelle	conservar	
+1461	talk00.dat	1702	0x469DE	ファントム	cruce_franquicia	Ash/Marona de Phantom Brave	Phantom	conservar	https://nisamerica.com/nis-classics/vol-1/phantom-brave
+1461	talk00.dat	1702	0x469DE	コンファイン	cruce_franquicia	Mecánica de posesión de Phantom Brave	Confine	conservar	https://nisamerica.com/nis-classics/vol-1/phantom-brave
+1463	talk00.dat	1709	0x479BA	アイドル	cultura_pop	Estrella juvenil	estrella juvenil	cotejar_variantes	
+1464	talk00.dat	1713	0x48578	ファントム	cruce_franquicia	Ash/Marona de Phantom Brave	Phantom	conservar	https://nisamerica.com/nis-classics/vol-1/phantom-brave
+1465	talk00.dat	1716	0x48AD8	萌え	doble_sentido	萌える: fervor o afecto otaku según contexto	arder de fervor / tener loquitos	conservar	
+1465	talk00.dat	1716	0x48AD8	ミアベル	cruce_franquicia	Heroína de Antiphona; conservar nombre	Miabel	cotejar_variantes	https://www.nisamerica.com/games/disgaea-2-pc
+1467	talk00.dat	1719	0x495BE	ガラスのお面	parodia_manga	Posible eco de Glass Mask, no idéntico	máscara de cristal	origen_pendiente	
+1467	talk00.dat	1719	0x495BE	キングダーク	cruce_franquicia	Nombre de ingrediente; origen específico pendiente	Royal King Dark III	origen_pendiente	
+1467	talk00.dat	1719	0x495BE	プラム	cruce_franquicia	Makai Kingdom	Pram	cotejar_variantes	https://www.nisamerica.com/news/20090724.html
+1468	talk00.dat	1721	0x49E78	ガラスのお面	parodia_manga	Posible eco de Glass Mask, no idéntico	máscara de cristal	origen_pendiente	
+1468	talk00.dat	1721	0x49E78	キングダーク	cruce_franquicia	Nombre de ingrediente; origen específico pendiente	Royal King Dark III	origen_pendiente	
+1468	talk00.dat	1721	0x49E78	プラム	cruce_franquicia	Makai Kingdom	Pram	cotejar_variantes	https://www.nisamerica.com/news/20090724.html
+1470	talk00.dat	1726	0x4AF93	プラム	cruce_franquicia	Makai Kingdom	Pram	cotejar_variantes	https://www.nisamerica.com/news/20090724.html
+2002911	talk00.dat	960	0x19C95	ピンポンダッシュ	costumbre	Travesura de llamar al timbre y huir	tocar timbres y salir corriendo	cotejar_variantes	
+2668001	talk00.dat	888	0x1671C	世紀末	parodia_manga	Probable eco de Hokuto no Ken	fin de siglo apocalíptico	conservar	
+2672001	talk00.dat	900	0x17032	後ろに立つ	parodia_manga	Probable eco de Golgo 13	No te pongas detrás de mí, miau	conservar	https://www.saito-pro.co.jp/archives/5593
+2672001	talk00.dat	900	0x17032	ワサビニコフ	juego_nombre	Posible mezcla wasabi/Kalashnikov, no confirmada	Wasabinikov	origen_pendiente	
+2924001	talk00.dat	1096	0x23EC6	悪魔オブ悪魔	híbrido	Hipérbole híbrida	Demon of Demons	conservar	
+2925001	talk00.dat	1097	0x24155	悪魔オブ悪魔	híbrido	Hipérbole híbrida	Demon of Demons	conservar	
+2926001	talk00.dat	1098	0x24460	悪魔オブ悪魔	híbrido	Hipérbole híbrida	Demon of Demons	conservar	
+2927001	talk00.dat	1099	0x24751	悪魔オブ悪魔	híbrido	Hipérbole híbrida	Demon of Demons	conservar	
