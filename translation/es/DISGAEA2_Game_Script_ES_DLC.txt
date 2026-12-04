@@ -1,9 +1,9 @@
 DISGAEA 2 PORTABLE
-GUION ESPAÑOL CONSOLIDADO — REVISIÓN EDITORIAL V30 / AUDITORÍA V31
+GUION ESPAÑOL CONSOLIDADO — REVISIÓN EDITORIAL V32
 
 Traducción directa del japonés. ISO ULJS00183 y DLC japoneses.
 Fuente: script/DISGAEA2_Game_Script_JP_DLC.txt (blob 432745937bc609b6cb23f56b2adc2e2eda58ac2f).
-Estructura, secciones y variantes según la extracción japonesa; atribuciones inferidas se conservan como tales. Los 1704 registros del inventario están presentes. Se mantienen las secciones sin diálogo independiente confirmado; no se reconstruyen con el inglés. Los símbolos de control se conservan para auditoría, no para reinserción directa. El recorrido editorial del inventario recuperado se cerró en V30. V31 comprueba estructura y correspondencias; quedan pendientes el cotejo exhaustivo del parche existente, las referencias culturales y terminología no resueltas, la certificación binaria y las pruebas en PPSSPP.
+Estructura, secciones y variantes según la extracción japonesa; atribuciones inferidas se conservan como tales. Los 1704 registros del inventario están presentes. Se mantienen las secciones sin diálogo independiente confirmado; no se reconstruyen con el inglés. Los símbolos de control se conservan para auditoría, no para reinserción directa. El recorrido editorial del inventario recuperado se cerró en V30. V31 comprobó estructura y correspondencias; V32 incorpora un cotejo cultural localizado; quedan pendientes el cotejo exhaustivo del parche existente, las referencias culturales y terminología no resueltas, la certificación binaria y las pruebas en PPSSPP.
 
 ÍNDICE
 [CMP01] Prólogo y apertura
@@ -2269,7 +2269,7 @@ Axel: Je, je. ¡Soy el presentador y árbitro del torneo! ¡En otras palabras, s
 Rozalin: ¡¿Q-qué dices?!
 Axel: El propio rey demonio Zenon me pidió personalmente que el celebérrimo héroe oscuro, el gran Axel, presentara el torneo. Qué dura es la vida de una celebridad.
 Adell: ¿El propio rey demonio Zenon? ...Me huele a mentira.
-Directora: En realidad, se arrodilló ante los subordinados del rey demonio Zenon y les suplicó: «¡Haré cualquier cosa, pero contrátenme!». También corren rumores de que se retransmitirá por televisión. Está desesperado por volver a salir en pantalla.
+Directora: En realidad, se postró ante los subordinados del rey demonio Zenon y les suplicó: «¡Haré cualquier cosa, pero contrátenme!». También corren rumores de que se retransmitirá por televisión. Está desesperado por volver a salir en pantalla.
 Axel: ¡¡Aaargh!! ¡¡N-no lo cuentes, directora!! ¡¿Qué haremos si los niños pierden sus ilusiones por revelar los secretos del mundo de los adultos?!
 Adell: No creo que nadie haya depositado nunca ilusiones ni esperanzas en ti...
 Axel: ¡¿Qué?! ¡¿Crees que puedes hablarme de esa manera en este coliseo?! ¡Entonces te daré una lección! ¡¡¡Que comience ahora mismo la primera ronda!!!
@@ -2738,7 +2738,7 @@ Taro: ¡Eso! La maldición del rey demonio Zenon no tiene efecto sobre mi herman
 Adell: Así es. Si ya lo has entendido, desaparece de una vez.
 Nijiranger (rojo): ¡Maldición! ¡Esto no acaba aquí! ¡Hay que reclutar nuevos miembros urgentemente! ¡Conseguiremos a dos integrantes más y completaremos el verdadero Escuadrón Nijiranger!
 Rozalin: Necios. Eso os ocurre por llamaros Nijiranger sin reunir los siete colores.
-Tink: Cuánto insiste en eso, alteza. ¿No será usted en secreto una aficionada a las series de superhéroes?
+Tink: Cuánto insiste en eso, alteza. ¿No será usted en secreto una fanática de las series de héroes con efectos especiales?
 Mujer enmascarada: ...
 Adell: Tú...
 Mujer enmascarada: ...Volvemos a encontrarnos. ¿Os ha sido útil la flauta mágica que os entregué...?
@@ -4121,7 +4121,7 @@ Papá: Pues verás...
 ========================================================================
 
 [Evento 1210 | talk12_jp.dat | registro 938 | 0x2BCC5 | 1 ocurrencia]
-Etna: (...) (Pero mira que venir a buscarme hasta un lugar tan remoto. Debe de haber estado realmente en apuros el príncipe.) (Bueno, si se arrodilla llorando y me suplica perdón, quizá acepte volver a ser su vasalla...) (Pero todavía no. Hasta recuperar un nivel que me satisfaga, seguiré pegada a estos tipos...) (Incluso si vuelvo a servir al príncipe, mi orgullo no me permitirá hacerlo a menos que yo sea más fuerte que él.) (Voy a liquidar al falso Zenon y aprovechar para subir de nivel. Je, je, je...)
+Etna: (...) (Pero mira que venir a buscarme hasta un lugar tan remoto. Debe de haber estado realmente en apuros el príncipe.) (Bueno, si se postra llorando y me suplica perdón, quizá acepte volver a ser su vasalla...) (Pero todavía no. Hasta recuperar un nivel que me satisfaga, seguiré pegada a estos tipos...) (Incluso si vuelvo a servir al príncipe, mi orgullo no me permitirá hacerlo a menos que yo sea más fuerte que él.) (Voy a liquidar al falso Zenon y aprovechar para subir de nivel. Je, je, je...)
 
 [Evento 1211 | talk12_jp.dat | registro 940 | 0x2BF2F | 1 ocurrencia]
 Rey demonio Zenon: ¡Malditos seáis...! ¡¿Reyes demonio de otros mundos?!
@@ -5984,7 +5984,7 @@ Qué pena, miau...
 Volveré a presentar la propuesta cuantas veces haga falta, miau. ¡Hasta el día en que la aprueben!
 
 [Evento 2668001 | talk00.dat | registro 932 | 0x16AF2 | 1 ocurrencia]
-Hoy les he traído un regalo, miau. ¡Se llama «Puño de Toro»! Desprende un inconfundible aire de fin de siglo apocalíptico, miau. ¿Quieren utilizarlo, por favor?
+Hoy les he traído un regalo, miau. ¡Se llama «Puño de Toro»! ¡Huele a fin de siglo apocalíptico por los cuatro costados, miau! ¿Quieren utilizarlo, por favor?
 
 [Evento 2668011 | talk00.dat | registro 933 | 0x16B99 | 1 ocurrencia]
 ¡Qué alegría que Adell y sus compañeros vayan a usarlo, miau! ¡Adelante, úsenlo, miau!
@@ -7596,7 +7596,7 @@ Interlocutor no identificado (rostro 7060): ¡Aramis, uno de los principales cri
 Interlocutor no identificado (rostro 230): ¡Priere, reina demonio y antigua exorcista, rezó: «Por favor, que funcione bien»!
 Interlocutor no identificado (rostro 220): ¡Marjoly, la más terrible y malvada de las brujas, miró de reojo a Aramis pensando «Quizá sea un poquito mono. [￥]»!
 Zetta: ¡Y Zetta, libro omnisciente y omnipotente que gobierna cuanto existe y rey demonio más poderoso de la historia, dio su aprobación diciendo que era increíble!
-Mao: ¡Uaaah! ¡El inevitable descontrol!
+Mao: ¡Uaaah! ¡El típico accidente de estos experimentos!
 Jennifer: ¡Oh! ¡El Pringer X: Gō ha empezado a moverse por su cuenta!
 Zetta: ¡No podemos con él! ¡Huyan todos!
 Adell: Justo cuando creía que por fin habíamos llegado al escenario de la auténtica y última batalla final... ¿Qué es esta comedia barata, metida con calzador?
@@ -11631,7 +11631,7 @@ Kuro: A mí también me gustaría hacerme llamar el Rey Demonio Negro y dominar 
 ========================================================================
 
 [Evento 2668001 | talk00.dat | registro 888 | 0x1671C | DL_JP_00.EDAT]
-Toro: Hola, miau. ¿Cómo están todos, miau? Hoy he traído un regalo para quienes luchan a diario contra el estrés de la sociedad, miau. ¡Se llama «Puño de Toro»! ¡Ese nombre con aires de fin de siglo apocalíptico me hace palpitar el corazón, miau! ¡Si aprueban la propuesta, se lo regalaré, miau! ¿Qué les parece, miau?
+Toro: Hola, miau. ¿Cómo están todos, miau? Hoy he traído un regalo para quienes luchan a diario contra el estrés de la sociedad, miau. ¡Se llama «Puño de Toro»! ¡Cómo me late el corazón al oír ese nombre tan de fin de siglo apocalíptico, miau! ¡Si aprueban la propuesta, se lo regalaré, miau! ¿Qué les parece, miau?
 
 [Evento 2668011 | talk00.dat | registro 889 | 0x1682B | DL_JP_00.EDAT]
 Toro: ¡Qué ilusión que el señor Adell y sus compañeros vayan a utilizarlo, miau! ¡Adelante, úsenlo, miau! Es tan bonito que hasta aliviará su estrés cuando lo utilicen, miau. ¡Espero que les guste, miau!
@@ -11655,7 +11655,7 @@ Toro: ¡Hola, miau! ¿Están enamorados, miau? He traído un regalo maravilloso 
 Toro: Si hay alguien por quien suspiran de amor, cuéntenselo a Toro, miau. ¡Toro será su Cupido, miau! [￥] ¿Eh? ¿No será esto un arma, miau? Quizá no sirva para conquistar corazones... Je, je, me he equivocado, miau.
 
 [Evento 2672001 | talk00.dat | registro 900 | 0x17032 | DL_JP_00.EDAT]
-Kuro: Je, je, je... Hoy soy un pistolero. ¡No te pongas detrás de mí! Miau. ¡Por eso he venido a regalarles la «Pistola de Kuro», miau! Es una pistola increíble que le encargué diseñar al señor Wasabinikov, miau. ¡No les queda más remedio que aprobar la propuesta, miau!
+Kuro: Je, je, je... Hoy soy un pistolero. ¡No te pongas detrás de mí, miau! ¡Por eso he venido a regalarles la «Pistola de Kuro», miau! Es una pistola increíble que le encargué diseñar al señor Wasabinikov, miau. ¡No les queda más remedio que aprobar la propuesta, miau!
 
 [Evento 2672011 | talk00.dat | registro 901 | 0x17140 | DL_JP_00.EDAT]
 Kuro: ¡Mi pistola no falla ni un tiro, miau! ...Aunque todavía no la he utilizado ni una sola vez, miau. Ah, por cierto, creo que la «Pistola de Kuro» le quedaría bien a alguna señorita hermosa, miau. [￥]
@@ -12322,7 +12322,7 @@ y te concede, acusado «＃», el honor de sumar «§ antecedentes penales», mi
 ¡Y he añadido unos antecedentes de regalo, miau!
 Es una felicitación de mi parte, miau.
 ¡Enhorabuena, miau!
-¡Ya eres el demonio entre los demonios, el Demon of Demons, miau!
+¡Ya eres el Demon of Demons, miau!
 Tus padres estarán encantados, miau.
 ¡Y con esto llegamos al gran desenlace, miau!
 ¡Espero que llegues a ser un demonio extraordinario que deje su nombre en la historia, miau!
@@ -12341,7 +12341,7 @@ y te concede, acusado «＃», el honor de sumar «§ antecedentes penales», mi
 ¡Y he añadido unos antecedentes de regalo, miau!
 Es una felicitación de mi parte, miau.
 ¡Enhorabuena, miau!
-¡Ya eres el demonio entre los demonios, el Demon of Demons, miau!
+¡Ya eres el Demon of Demons, miau!
 Tus padres estarán encantados, miau.
 ¡Y con esto llegamos al gran desenlace, miau!
 ¡Espero que llegues a ser un demonio extraordinario que deje su nombre en la historia, miau!
@@ -12360,7 +12360,7 @@ y te concede, acusado «＃», el honor de sumar «§ antecedentes penales», mi
 ¡Y he añadido unos antecedentes de regalo, miau!
 Es una felicitación de mi parte, miau.
 ¡Enhorabuena, miau!
-¡Ya eres el demonio entre los demonios, el Demon of Demons, miau!
+¡Ya eres el Demon of Demons, miau!
 Tus padres estarán encantados, miau.
 ¡Y con esto llegamos al gran desenlace, miau!
 ¡Espero que llegues a ser un demonio extraordinario que deje su nombre en la historia, miau!
@@ -12379,7 +12379,7 @@ y te concede, acusado «＃», el honor de sumar «§ antecedentes penales», mi
 ¡Y he añadido unos antecedentes de regalo, miau!
 Es una felicitación de mi parte, miau.
 ¡Enhorabuena, miau!
-¡Ya eres el demonio entre los demonios, el Demon of Demons, miau!
+¡Ya eres el Demon of Demons, miau!
 Tus padres estarán encantados, miau.
 ¡Y con esto llegamos al gran desenlace, miau!
 ¡Espero que llegues a ser un demonio extraordinario que deje su nombre en la historia, miau!
