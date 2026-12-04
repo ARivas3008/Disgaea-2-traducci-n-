@@ -1,0 +1,202 @@
+indice_lote	clave	anterior	nuevo	criterio
+0	2002722|talk01_jp.dat|898|0x24D90	(Botón □ + botones de dirección para cambiar la orientación.)	(Pulsa □ y los botones de dirección para cambiar la orientación.)	Fidelidad y naturalidad contextual
+169	2003722|talk17_jp.dat|410|0x13AD3	(Botón □ + botones de dirección para cambiar la orientación.)	(Pulsa □ y los botones de dirección para cambiar la orientación.)	Fidelidad y naturalidad contextual
+1	2002723|talk01_jp.dat|899|0x24FF9	Al recibir un ataque normal, puedes contraatacar.	Al recibir un ataque normal, existe la posibilidad de contraatacar.	反撃することがある: posibilidad, no acción garantizada
+170	2003723|talk17_jp.dat|411|0x13D3C	Al recibir un ataque normal, puedes contraatacar.	Al recibir un ataque normal, existe la posibilidad de contraatacar.	反撃することがある: posibilidad, no acción garantizada
+2	2002724|talk01_jp.dat|900|0x25253	Equipar calzado lo aumenta.	Equipar calzado aumenta el movimiento.	Fidelidad y naturalidad contextual
+2	2002724|talk01_jp.dat|900|0x25253	También influye en la cantidad que recuperan hechizos curativos como «Curación».	También influye en la cantidad de HP que restauran hechizos curativos como «Curación».	Fidelidad y naturalidad contextual
+171	2003724|talk17_jp.dat|412|0x13FC8	Equipar calzado lo aumenta.	Equipar calzado aumenta el movimiento.	Fidelidad y naturalidad contextual
+171	2003724|talk17_jp.dat|412|0x13FC8	También influye en la cantidad que recuperan hechizos curativos como «Curación».	También influye en la cantidad de HP que restauran hechizos curativos como «Curación».	Fidelidad y naturalidad contextual
+3	2002725|talk01_jp.dat|901|0x259A7	Los efectos de las técnicas especiales pueden provocar	Las técnicas especiales y otros efectos pueden provocar	特殊など: no limitar a técnicas
+3	2002725|talk01_jp.dat|901|0x259A7	reduce todos los atributos en un 20 %.	reduce los atributos de forma generalizada en un 20 %.	軒並み: de forma generalizada; no afirmar alcance de todos los campos
+172	2003725|talk17_jp.dat|413|0x1478C	Los efectos de las técnicas especiales pueden provocar	Las técnicas especiales y otros efectos pueden provocar	特殊など: no limitar a técnicas
+172	2003725|talk17_jp.dat|413|0x1478C	reduce todos los atributos en un 20 %.	reduce los atributos de forma generalizada en un 20 %.	軒並み: de forma generalizada; no afirmar alcance de todos los campos
+4	2002726|talk01_jp.dat|902|0x25CFC	No todas las armas y armaduras manifiestan el cien por ciento de sus capacidades.	No todos los personajes aprovechan al cien por ciento los atributos de las armas y armaduras.	装備適性: depende del personaje
+173	2003726|talk17_jp.dat|414|0x14AE7	No todas las armas y armaduras manifiestan el cien por ciento de sus capacidades.	No todos los personajes aprovechan al cien por ciento los atributos de las armas y armaduras.	装備適性: depende del personaje
+5	2002727|talk01_jp.dat|903|0x2605D	Esto va en contra de mis principios	Esto va en contra de mi manera de luchar	流儀: motivo recurrente
+5	2002727|talk01_jp.dat|903|0x2605D	Afirmas que va en contra de tus principios	Afirmas que va en contra de tu manera de luchar	Fidelidad y naturalidad contextual
+5	2002727|talk01_jp.dat|903|0x2605D	¡Mi manera de actuar es de frente y limpiamente!	¡Mi manera de luchar es de frente y limpiamente!	Fidelidad y naturalidad contextual
+5	2002727|talk01_jp.dat|903|0x2605D	Si por casualidad fracasas	Si el robo falla	Fidelidad y naturalidad contextual
+5	2002727|talk01_jp.dat|903|0x2605D	un personaje de una clase de ladrón	un personaje de la clase Ladrón	Fidelidad y naturalidad contextual
+174	2003727|talk17_jp.dat|415|0x14E27	Si por casualidad fracasas	Si el robo falla	Fidelidad y naturalidad contextual
+174	2003727|talk17_jp.dat|415|0x14E27	un personaje de una clase de ladrón	un personaje de la clase Ladrón	Fidelidad y naturalidad contextual
+6	2002712|talk01_jp.dat|904|0x264BB	desde una posición separada por una o más casillas	desde una posición con una o más casillas de separación	Distinguir de adyacencia; conservar condición de fuente
+175	2003712|talk17_jp.dat|416|0x1520E	desde una posición separada por una o más casillas	desde una posición con una o más casillas de separación	Distinguir de adyacencia; conservar condición de fuente
+7	2002713|talk01_jp.dat|905|0x2688D	el número de golpes: «COMBO...».	el contador de combos: «COMBO...».	コンボの回数: contador
+7	2002713|talk01_jp.dat|905|0x2688D	no es imposible derrotar a un enemigo poderoso en un solo turno.	hasta puedes derrotar a un enemigo poderoso en un solo turno.	Fidelidad y naturalidad contextual
+176	2003713|talk17_jp.dat|417|0x15578	el número de golpes: «COMBO...».	el contador de combos: «COMBO...».	コンボの回数: contador
+176	2003713|talk17_jp.dat|417|0x15578	no es imposible derrotar a un enemigo poderoso en un solo turno.	hasta puedes derrotar a un enemigo poderoso en un solo turno.	Fidelidad y naturalidad contextual
+9	2002730|talk01_jp.dat|907|0x26D76	¿De qué técnicas especiales quieres saber?	¿Sobre qué técnicas especiales quieres saber?	Fidelidad y naturalidad contextual
+178	2003730|talk17_jp.dat|419|0x15A5E	¿De qué técnicas especiales quieres saber?	¿Sobre qué técnicas especiales quieres saber?	Fidelidad y naturalidad contextual
+10	2002731|talk01_jp.dat|908|0x26E0A	Para empezar, recomiendo combatir con el arma que mejor domine cada personaje.	Para empezar, recomiendo combatir con el arma para la que cada personaje tenga mayor aptitud.	得意: aptitud, no destreza adquirida
+10	2002731|talk01_jp.dat|908|0x26E0A	Puedes comprobarlo mediante la letra a la derecha de la barra de dominio de armas.	Puedes comprobar esa aptitud mediante la letra a la derecha de la barra de dominio de armas.	Fidelidad y naturalidad contextual
+179	2003731|talk17_jp.dat|420|0x15AF2	Para empezar, recomiendo combatir con el arma que mejor domine cada personaje.	Para empezar, recomiendo combatir con el arma para la que cada personaje tenga mayor aptitud.	得意: aptitud, no destreza adquirida
+179	2003731|talk17_jp.dat|420|0x15AF2	Puedes comprobarlo mediante la letra a la derecha de la barra de dominio de armas.	Puedes comprobar esa aptitud mediante la letra a la derecha de la barra de dominio de armas.	Fidelidad y naturalidad contextual
+10	2002731|talk01_jp.dat|908|0x26E0A	A su edad, ya no estará para que le llamen papá.	A tu edad, ¿todavía lo llamas Papá?	Rozalin se dirige a Adell; broma sobre su nombre
+12	2002733|talk01_jp.dat|910|0x2740B	Solo los hechizos de estrella infligen un daño constante sin verse afectados por las resistencias elementales del atacante ni del defensor.	Solo los hechizos de estrella infligen daño sin verse afectados por las resistencias elementales del atacante ni del defensor.	Daño constante respecto a resistencias, no valor fijo universal
+181	2003733|talk17_jp.dat|422|0x16025	Solo los hechizos de estrella infligen un daño constante sin verse afectados por las resistencias elementales del atacante ni del defensor.	Solo los hechizos de estrella infligen daño sin verse afectados por las resistencias elementales del atacante ni del defensor.	Daño constante respecto a resistencias, no valor fijo universal
+16	2002741|talk01_jp.dat|914|0x2835E	Lo importante es eliminar los geosímbolos㍉ uno por uno y sin equivocarse.	Lo importante es ir eliminando los geosímbolos㍉ uno por uno, de manera segura.	Fidelidad y naturalidad contextual
+185	2003741|talk17_jp.dat|426|0x16F8E	Lo importante es eliminar los geosímbolos㍉ uno por uno y sin equivocarse.	Lo importante es ir eliminando los geosímbolos㍉ uno por uno, de manera segura.	Fidelidad y naturalidad contextual
+17	2002716|talk01_jp.dat|915|0x28906	un Luchador	un Guerrero	ファイター: glosario consolidado
+17	2002716|talk01_jp.dat|915|0x28906	A medida que el discípulo crece	A medida que el discípulo se fortalece	Fidelidad y naturalidad contextual
+186	2003717|talk17_jp.dat|427|0x1759E	un Luchador	un Guerrero	ファイター: glosario consolidado
+186	2003717|talk17_jp.dat|427|0x1759E	A medida que el discípulo crece	A medida que el discípulo se fortalece	Fidelidad y naturalidad contextual
+18	2002718|talk01_jp.dat|916|0x28C3D	Cuida mucho tu vida.	Ante todo, cuida tu vida.	Fidelidad y naturalidad contextual
+187	2003718|talk17_jp.dat|428|0x178DF	Cuida mucho tu vida.	Ante todo, cuida tu vida.	Fidelidad y naturalidad contextual
+19	2002719|talk01_jp.dat|917|0x291D4	Absorber temporalmente las características del monstruo.	Absorber temporalmente los rasgos del monstruo.	特性: rasgos, criterio V27
+188	2003719|talk17_jp.dat|429|0x17E8C	Absorber temporalmente las características del monstruo.	Absorber temporalmente los rasgos del monstruo.	特性: rasgos, criterio V27
+20	2002729|talk01_jp.dat|918|0x29792	sobre un personaje que ya ha realizado uno.	sobre un personaje que ya está usando Magichange.	Coherencia con V27
+20	2002729|talk01_jp.dat|918|0x29792	las características del monstruo	los rasgos del monstruo	Fidelidad y naturalidad contextual
+20	2002729|talk01_jp.dat|918|0x29792	se reduce en uno el límite de turnos	se reduce en un turno el límite	Fidelidad y naturalidad contextual
+189	2003729|talk17_jp.dat|430|0x184B0	sobre un personaje que ya ha realizado uno.	sobre un personaje que ya está usando Magichange.	Coherencia con V27
+189	2003729|talk17_jp.dat|430|0x184B0	las características del monstruo	los rasgos del monstruo	Fidelidad y naturalidad contextual
+189	2003729|talk17_jp.dat|430|0x184B0	se reduce en uno el límite de turnos	se reduce en un turno el límite	Fidelidad y naturalidad contextual
+21	2002720|talk01_jp.dat|919|0x29A6C	si lanzas algo hacia un monstruo aliado, este no lo atrapa, sino que lo repele y lo hace volar aún más lejos.	si lanzas a un personaje hacia un monstruo aliado, este no lo atrapa, sino que lo hace rebotar aún más lejos.	Fidelidad y naturalidad contextual
+21	2002720|talk01_jp.dat|919|0x29A6C	el personaje que ha sido recibido	el personaje que ha rebotado	Fidelidad y naturalidad contextual
+21	2002720|talk01_jp.dat|919|0x29A6C	según el número de recepciones.	según el número de rebotes.	Fidelidad y naturalidad contextual
+21	2002720|talk01_jp.dat|919|0x29A6C	puedes consultar la distancia en el atributo «TW». Un TW de 5 significa que puedes lanzar hasta cinco casillas.	puedes consultar el alcance del lanzamiento o del rebote en el atributo «TW». Un TW de 5 equivale a un alcance de hasta cinco casillas.	Distinguir TW de humanoide y monstruo
+190	2003720|talk17_jp.dat|431|0x187D0	si lanzas algo hacia un monstruo aliado, este no lo atrapa, sino que lo repele y lo hace volar aún más lejos.	si lanzas a un personaje hacia un monstruo aliado, este no lo atrapa, sino que lo hace rebotar aún más lejos.	Fidelidad y naturalidad contextual
+190	2003720|talk17_jp.dat|431|0x187D0	el personaje que ha sido recibido	el personaje que ha rebotado	Fidelidad y naturalidad contextual
+190	2003720|talk17_jp.dat|431|0x187D0	según el número de recepciones.	según el número de rebotes.	Fidelidad y naturalidad contextual
+190	2003720|talk17_jp.dat|431|0x187D0	puedes consultar la distancia en el atributo «TW». Un TW de 5 significa que puedes lanzar hasta cinco casillas.	puedes consultar el alcance del lanzamiento o del rebote en el atributo «TW». Un TW de 5 equivale a un alcance de hasta cinco casillas.	Distinguir TW de humanoide y monstruo
+24	2003001|talk17_jp.dat|6|0x3BE6	¡Contrata más personal, colega!	¡Necesitamos refuerzos, colega!	Fidelidad y naturalidad contextual
+28	2003005|talk17_jp.dat|10|0x3E30	¿No estarán acosando a tu hermano, colega?	¿No habrán estado acosando a tu hermano, colega?	Pasado イジメられた
+33	2003011|talk17_jp.dat|20|0x4173	vecino de un solo éxito.	vecino que solo tuvo un éxito.	一発屋
+34	2003012|talk17_jp.dat|21|0x41EE	Además, ahora no estás en terreno llano, sino en el fondo de un barranco, ¿no?	Además, ahora no estás en terreno llano: estás en el fondo del valle, ¿no?	Fidelidad y naturalidad contextual
+38	2003016|talk17_jp.dat|25|0x44C3	el de una dueña de bar de Ginza.	el de la madama de un bar de Ginza.	銀座のママ: encargada/anfitriona; adaptación provisional
+39	2003017|talk17_jp.dat|26|0x45B9	Noticias inventadas, falsas, tendenciosas	Noticias fabricadas, errores informativos, cobertura tendenciosa	Diferenciar ねつ造, 誤報 y 偏向報道
+42	2003021|talk17_jp.dat|34|0x473C	Me preguntaron por Axel y les conté cosas ciertas e inventadas.	Me preguntaron por ti, Axel, y les conté de todo, fuera verdad o mentira.	Fidelidad y naturalidad contextual
+45	2003024|talk17_jp.dat|37|0x4909	volvería a debutar sin tropiezos.	volvería a los escenarios sin ningún tropiezo.	Fidelidad y naturalidad contextual
+53	2003033|talk17_jp.dat|50|0x4E4F	Si se te arranca una mano	Si pierdes una mano	Fidelidad y naturalidad contextual
+56	2003037|talk17_jp.dat|53|0x5038	Yo también estoy huyendo de casa a escondidas	Yo también me he fugado de casa en plena noche	夜逃げ: huida nocturna, situación económica sugerida
+59	2003042|talk17_jp.dat|61|0x51F5	cien tarjetas con el autógrafo	cien cartulinas con el autógrafo	色紙: cartulina de autógrafos, V27
+60	2003043|talk17_jp.dat|62|0x52E4	por qué os mudasteis aquí	por qué se mudaron aquí	Fidelidad y naturalidad contextual
+63	2003046|talk17_jp.dat|65|0x5491	ha aumentado el trabajo que hace en casa.	ha aceptado más encargos remunerados a domicilio.	内職: criterio V26
+63	2003046|talk17_jp.dat|65|0x5491	me paguéis el alquiler	me paguen el alquiler	Fidelidad y naturalidad contextual
+70	2003054|talk17_jp.dat|76|0x590B	Para las situaciones peligrosas están los especialistas, ¿no?	Para las escenas peligrosas están los dobles de acción, ¿no?	スタントマン: criterio V26
+71	2003055|talk17_jp.dat|77|0x59F6	Uf... Qué soledad.	Uf... Qué triste es.	Fidelidad y naturalidad contextual
+75	2003062|talk17_jp.dat|84|0x5C3F	¡Así podré colarme en el tren sin pagar y sin esconderme!	¡Así podré viajar en tren sin pagar y con toda la cara!	Fidelidad y naturalidad contextual
+79	2003071|talk17_jp.dat|93|0x5E58	El hermano Tareo tenía muchísimas ganas	Mi hermano Tareo tenía muchísimas ganas	Fidelidad y naturalidad contextual
+83	2003075|talk17_jp.dat|97|0x60A9	los amigos del hermano Tareo	los amigos de mi hermano Tareo	Fidelidad y naturalidad contextual
+86	2003078|talk17_jp.dat|100|0x6267	el pañuelo usado	el pañuelo de papel usado	ティッシュ
+88	2003081|talk17_jp.dat|107|0x63C8	un lugar remotísimo y provinciano	un lugar perdido en medio de la nada	Fidelidad y naturalidad contextual
+95	2003088|talk17_jp.dat|114|0x676C	en un pueblo lejano	en un lugar remoto	Fidelidad y naturalidad contextual
+102	2003096|talk17_jp.dat|126|0x6A56	¡Te traeré en un recipiente las sobras del espectáculo con cena!	¡Te traeré empaquetada la comida que sobre del espectáculo con cena!	Fidelidad y naturalidad contextual
+104	2003098|talk17_jp.dat|128|0x6B46	Has aguantado muy bien hasta el último episodio.	Has sabido mantener el papel hasta el último episodio.	Fidelidad y naturalidad contextual
+107	2003102|talk17_jp.dat|136|0x6C71	Eres un modelo de mascota.	¡Eres una mascota ejemplar!	Fidelidad y naturalidad contextual
+109	2003104|talk17_jp.dat|138|0x6D14	Estoy interpretando el papel de mascota adorable para conseguir salir en un anuncio.	Estoy haciéndome pasar por una mascota adorable para conseguir un papel en un anuncio.	Fidelidad y naturalidad contextual
+111	2003106|talk17_jp.dat|140|0x6E79	Me conmueve el bajo nivel del señor Axel, que compite en serio con su mascota	Me impresiona lo bajo que ha caído el señor Axel, compitiendo en serio con su mascota	Fidelidad y naturalidad contextual
+115	2003201|talk17_jp.dat|146|0x70AD	hasta quedar satisfecho	a tu antojo	Coherencia V28
+118	2003213|talk17_jp.dat|157|0x759B	¡Confíadme la recopilación de información!	¡Déjenme a mí la recopilación de información!	Fidelidad y naturalidad contextual
+118	2003213|talk17_jp.dat|157|0x759B	Observo vuestras acciones	Observo sus acciones	Fidelidad y naturalidad contextual
+118	2003213|talk17_jp.dat|157|0x759B	Si queréis consultar los archivos, preguntadme. Os los mostraré cuando queráis.	Si quieren consultar los archivos, pregúntenme. Se los mostraré cuando quieran.	Fidelidad y naturalidad contextual
+118	2003213|talk17_jp.dat|157|0x759B	que habéis conseguido	que han conseguido	Fidelidad y naturalidad contextual
+118	2003213|talk17_jp.dat|157|0x759B	aunque os deshagáis de él	aunque se deshagan de él	Fidelidad y naturalidad contextual
+118	2003213|talk17_jp.dat|157|0x759B	recoge vuestras acciones	recoge sus acciones	Fidelidad y naturalidad contextual
+118	2003213|talk17_jp.dat|157|0x759B	Utilizadlo como referencia	Utilícenlo como referencia	Fidelidad y naturalidad contextual
+118	2003213|talk17_jp.dat|157|0x759B	que ya podéis crear	que ya pueden crear	Fidelidad y naturalidad contextual
+118	2003213|talk17_jp.dat|157|0x759B	no dejéis de consultarla	no dejen de consultarla	Fidelidad y naturalidad contextual
+118	2003213|talk17_jp.dat|157|0x759B	si aspiráis a ser los más temibles del mundo demoníaco, aprovechad estos archivos.	si aspiran a ser los más temibles del mundo demoníaco, aprovechen estos archivos.	Fidelidad y naturalidad contextual
+120	2003212|talk17_jp.dat|159|0x7A8E	¡Confíadme la recopilación de información!	¡Déjenme a mí la recopilación de información!	Fidelidad y naturalidad contextual
+120	2003212|talk17_jp.dat|159|0x7A8E	Observo vuestras acciones	Observo sus acciones	Fidelidad y naturalidad contextual
+120	2003212|talk17_jp.dat|159|0x7A8E	Si queréis consultar los archivos, preguntadme. Os los mostraré cuando queráis.	Si quieren consultar los archivos, pregúntenme. Se los mostraré cuando quieran.	Fidelidad y naturalidad contextual
+120	2003212|talk17_jp.dat|159|0x7A8E	que habéis conseguido	que han conseguido	Fidelidad y naturalidad contextual
+120	2003212|talk17_jp.dat|159|0x7A8E	aunque os deshagáis de él	aunque se deshagan de él	Fidelidad y naturalidad contextual
+120	2003212|talk17_jp.dat|159|0x7A8E	recoge vuestras acciones	recoge sus acciones	Fidelidad y naturalidad contextual
+120	2003212|talk17_jp.dat|159|0x7A8E	Utilizadlo como referencia	Utilícenlo como referencia	Fidelidad y naturalidad contextual
+120	2003212|talk17_jp.dat|159|0x7A8E	que ya podéis crear	que ya pueden crear	Fidelidad y naturalidad contextual
+120	2003212|talk17_jp.dat|159|0x7A8E	no dejéis de consultarla	no dejen de consultarla	Fidelidad y naturalidad contextual
+120	2003212|talk17_jp.dat|159|0x7A8E	si aspiráis a ser los más temibles del mundo demoníaco, aprovechad estos archivos.	si aspiran a ser los más temibles del mundo demoníaco, aprovechen estos archivos.	Fidelidad y naturalidad contextual
+118	2003213|talk17_jp.dat|157|0x759B	Puedo mostraros	Puedo mostrarles	Fidelidad y naturalidad contextual
+120	2003212|talk17_jp.dat|159|0x7A8E	Os explicaré el contenido de los archivos que puedo mostraros.	Les explicaré el contenido de los archivos que puedo mostrarles.	Fidelidad y naturalidad contextual
+118	2003213|talk17_jp.dat|157|0x759B	¿Qué archivo queréis consultar?	¿Qué archivo quieren consultar?	Fidelidad y naturalidad contextual
+119	2003211|talk17_jp.dat|158|0x79B9	¿Qué archivo queréis consultar?	¿Qué archivo quieren consultar?	Fidelidad y naturalidad contextual
+122	2003501|talk17_jp.dat|174|0x8300	, Axel. Elige	, Axel, cariño. Elige	アクターレちゃん: directora, V23
+123	2003502|talk17_jp.dat|175|0x836C	, Axel. Elige	, Axel, cariño. Elige	アクターレちゃん: directora, V23
+124	2003503|talk17_jp.dat|176|0x83D4	, Axel. Elige	, Axel, cariño. Elige	アクターレちゃん: directora, V23
+125	2003504|talk17_jp.dat|177|0x8440	, Axel. Elige	, Axel, cariño. Elige	アクターレちゃん: directora, V23
+126	2003505|talk17_jp.dat|178|0x84B2	Axel... ¡Faltan «indicadores» del progreso del guion!	Axel, cariño... ¡Faltan «indicadores» del progreso del guion!	Fidelidad y naturalidad contextual
+130	2003604|talk17_jp.dat|193|0x86BC	Esta es la estrecha puerta que solo los fuertes tienen permitido atravesar	Esta es la puerta estrecha que solo los fuertes pueden atravesar	Fidelidad y naturalidad contextual
+131	2003605|talk17_jp.dat|194|0x879B	Es lo que deseo	¡Eso es justo lo que quiero!	Fidelidad y naturalidad contextual
+133	2002805|talk17_jp.dat|196|0x8887	Tengo un presentimiento bastante inquietante, Axel.	Tengo un presentimiento bastante inquietante, Axel, cariño.	Fidelidad y naturalidad contextual
+133	2002805|talk17_jp.dat|196|0x8887	os lo explicaré. Comprended que el mundo que creéis conocer no es sino una pequeña parte	se lo explicaré. Entiendan que el mundo en el que creen no es más que una pequeña parte	Fidelidad y naturalidad contextual
+133	2002805|talk17_jp.dat|196|0x8887	Los fuertes que busquen combates de alto nivel y recompensas harán bien en combatir en ellos.	Los fuertes que busquen combates de alto nivel y recompensas pueden luchar en ellos.	Fidelidad y naturalidad contextual
+133	2002805|talk17_jp.dat|196|0x8887	Si tenéis valor, quizá los encontréis	Si tienen valor, quizá los encuentren	Fidelidad y naturalidad contextual
+133	2002805|talk17_jp.dat|196|0x8887	podréis visitarlo cuantas veces queráis	podrán visitarlo cuantas veces quieran	Fidelidad y naturalidad contextual
+133	2002805|talk17_jp.dat|196|0x8887	exterminad a los enemigos y completad el mapa	exterminen a los enemigos y completen el mapa	Fidelidad y naturalidad contextual
+133	2002805|talk17_jp.dat|196|0x8887	También podéis utilizar	También pueden utilizar	Fidelidad y naturalidad contextual
+133	2002805|talk17_jp.dat|196|0x8887	Mas debéis estar preparados	Mas deben estar preparados	Fidelidad y naturalidad contextual
+133	2002805|talk17_jp.dat|196|0x8887	Aunque no podáis destruirlo con un solo lanzamiento, quizá podáis	Aunque no puedan destruirlo con un solo lanzamiento, quizá puedan	Fidelidad y naturalidad contextual
+133	2002805|talk17_jp.dat|196|0x8887	Sopesad los efectos del Sol Oscuro y el sacrificio de vuestros compañeros, y tomad una decisión de la que no os arrepintáis.	Sopesen los efectos del Sol Oscuro y el sacrificio de sus compañeros, y tomen una decisión de la que no se arrepientan.	Fidelidad y naturalidad contextual
+133	2002805|talk17_jp.dat|196|0x8887	Si seguís vivos, volveremos a vernos	Si siguen vivos, volveremos a vernos	Fidelidad y naturalidad contextual
+138	2002025|talk17_jp.dat|210|0x99BB	podrás hacer que los acontecimientos se desarrollen a tu favor.	podrás favorecer tu avance en el juego.	Fidelidad y naturalidad contextual
+140	2002017|talk17_jp.dat|214|0xA471	Este grado indica la probabilidad de conservar el dominio	Este grado indica la probabilidad de conservar la destreza adquirida	Fidelidad y naturalidad contextual
+140	2002017|talk17_jp.dat|214|0xA471	podrás criar personajes más fuertes	podrás desarrollar personajes más fuertes	Fidelidad y naturalidad contextual
+141	2002029|talk17_jp.dat|215|0xA863	no basta necesariamente con obtener una mayoría de votos a favor.	obtener una mayoría de votos a favor no garantiza la aprobación.	Fidelidad y naturalidad contextual
+142	2002019|talk17_jp.dat|216|0xAB7B	elegir un soborno de los objetos de tu inventario.	elegir un soborno entre los objetos de tu inventario.	Fidelidad y naturalidad contextual
+143	2002091|talk17_jp.dat|242|0xBE2B	recibir «antecedentes penales»	obtener «antecedentes penales»	Fidelidad y naturalidad contextual
+143	2002091|talk17_jp.dat|242|0xBE2B	hasta avanzar diez pisos.	hasta completar diez pisos.	Fidelidad y naturalidad contextual
+143	2002091|talk17_jp.dat|242|0xBE2B	retomar la exploración en el piso donde la dejaste	retomar la exploración desde el piso siguiente	Coherencia editorial V28; confirmar en juego
+144	2003529|talk17_jp.dat|247|0xC764	«Aquí yace ¡Aiworld!».	«¡Aquí yace Aiworld!».	Puntuación abarca inscripción
+149	2003532|talk17_jp.dat|290|0xEDCE	aquellas que mejor domine cada personaje.	aquellas para las que cada personaje tenga mayor aptitud.	Fidelidad y naturalidad contextual
+156	2003569|talk17_jp.dat|331|0x10FC4	«Aquí yace el cámara».	«Aquí yace el camarógrafo».	Fidelidad y naturalidad contextual
+157	2003561|talk17_jp.dat|332|0x11010	Soy cámara	Soy camarógrafo	Fidelidad y naturalidad contextual
+157	2003561|talk17_jp.dat|332|0x11010	que hayáis sufrido. Os cobraré	que hayan sufrido. Les cobraré	Fidelidad y naturalidad contextual
+157	2003561|talk17_jp.dat|332|0x11010	os regalaré premios estupendos. ¡Venid después de que os hayan dado	les regalaré premios estupendos. ¡Vengan después de que les hayan dado	Fidelidad y naturalidad contextual
+160	2002086|talk17_jp.dat|348|0x11868	recibe el juicio y obtén	sométete a juicio y obtén	Fidelidad y naturalidad contextual
+184	2003740|talk17_jp.dat|425|0x16F12	・Enséñame, Axel	・Enséñame, Axel, cariño	Fidelidad y naturalidad contextual
+194	2003880|talk17_jp.dat|437|0x18C2E	¿De qué arma quieres saber?	¿Sobre qué arma quieres saber?	Fidelidad y naturalidad contextual
+195	2003881|talk17_jp.dat|438|0x18D28	añade dos contraataques.	aumenta en dos el número de contraataques.	Fidelidad y naturalidad contextual
+195	2003881|talk17_jp.dat|438|0x18D28	desplazan al adversario.	cambian la posición del adversario.	Fidelidad y naturalidad contextual
+197	2003883|talk17_jp.dat|440|0x19199	La lanza es, después de la espada, un arma popular.	La lanza es la segunda arma más popular, después de la espada.	Fidelidad y naturalidad contextual
+197	2003883|talk17_jp.dat|440|0x19199	enriquece mucho la variedad de estrategias.	amplía mucho tus posibilidades tácticas.	Fidelidad y naturalidad contextual
+198	2003884|talk17_jp.dat|441|0x19419	Es ideal para buscar grandes daños combinándola con ataques en equipo y combos.	Combinada con ataques en equipo y combos, es ideal para infligir grandes cantidades de daño.	Fidelidad y naturalidad contextual
+199	2003885|talk17_jp.dat|442|0x19710	Otra ventaja agradable es que	Otra ventaja es que	Fidelidad y naturalidad contextual
+201	2003887|talk17_jp.dat|444|0x19E5C	llevar el combate de forma muy ventajosa.	conseguir una gran ventaja en combate.	Fidelidad y naturalidad contextual
+202	2003888|talk17_jp.dat|445|0x1A0EC	al no tener esas restricciones	al no tener esas limitaciones	Fidelidad y naturalidad contextual
+203	2003889|talk17_jp.dat|446|0x1A2F3	siendo S el rango del arma que mejor se domina.	siendo S el rango de mayor aptitud.	Fidelidad y naturalidad contextual
+204	1450|talk00.dat|1631|0x3EB10	según su propio criterio	según ella misma	Fidelidad y naturalidad contextual
+204	1450|talk00.dat|1631|0x3EB10	¡Pues van a comenzar los experimentos de invocación de Hanako!	¡Pues que comiencen los experimentos de invocación de Hanako!	Fidelidad y naturalidad contextual
+205	1451|talk00.dat|1643|0x3F34C	Atentar contra un patrocinador...	Deshacerse de un patrocinador...	Fidelidad y naturalidad contextual
+205	1451|talk00.dat|1643|0x3F34C	¡Mi manera de actuar es enfrentarme a las cosas de frente y limpiamente!	¡Mi manera de luchar es enfrentarme a todo de frente y limpiamente!	Fidelidad y naturalidad contextual
+205	1451|talk00.dat|1643|0x3F34C	¿Esa es tu manera de actuar?	¿Esa es tu manera de luchar?	Fidelidad y naturalidad contextual
+206	1453|talk00.dat|1646|0x3FADB	¡¿Por dónde me mires, cómo puedo parecer el espadachín más fuerte del mundo?!	¡¿Por dónde se supone que parezco el espadachín más fuerte del mundo?!	Fidelidad y naturalidad contextual
+206	1453|talk00.dat|1646|0x3FADB	¡Esta postura encogida y llena de puntos débiles!	¡Esta postura acobardada que me deja completamente expuesto!	Fidelidad y naturalidad contextual
+206	1453|talk00.dat|1646|0x3FADB	Mmm. Qué capacidad de persuasión.	Mmm. Qué argumento tan convincente.	Fidelidad y naturalidad contextual
+207	1453|talk00.dat|1648|0x403B4	¡¿Por dónde me mires, cómo puedo parecer el espadachín más fuerte del mundo?!	¡¿Por dónde se supone que parezco el espadachín más fuerte del mundo?!	Fidelidad y naturalidad contextual
+207	1453|talk00.dat|1648|0x403B4	¡Esta postura encogida y llena de puntos débiles!	¡Esta postura acobardada que me deja completamente expuesto!	Fidelidad y naturalidad contextual
+207	1453|talk00.dat|1648|0x403B4	Mmm. Qué capacidad de persuasión.	Mmm. Qué argumento tan convincente.	Fidelidad y naturalidad contextual
+206	1453|talk00.dat|1646|0x3FADB	¡soy una especie de héroe!	¡en teoría soy un héroe!	一応: al menos nominalmente
+207	1453|talk00.dat|1648|0x403B4	¡Gracias a que desaparecí, entonces!	¡Entonces todo gracias a que desaparecí!	Fidelidad y naturalidad contextual
+208	1471|talk00.dat|1651|0x40CEE	¿Por qué no os casáis también tú y Rozalin, hermano? Creo que haríais una pareja estupenda.	¿Por qué no se casan también tú y Rozalin, hermano? Creo que harían una pareja estupenda.	Fidelidad y naturalidad contextual
+209	1472|talk00.dat|1653|0x40EA8	Solo finges ser débil, pero en realidad eres fuerte, ¿verdad?	Finges ser débil, pero en realidad eres fuerte, ¿verdad?	Fidelidad y naturalidad contextual
+210	1454|talk00.dat|1655|0x412DD	No se te da nada mal.	Eres bastante bueno.	Fidelidad y naturalidad contextual
+211	1454|talk00.dat|1657|0x41741	No se te da nada mal.	Eres bastante bueno.	Fidelidad y naturalidad contextual
+213	1455|talk00.dat|1663|0x41D6F	¡Llevo toda una semana pensando sin dormir, mientras dormía, y por fin he llegado a una respuesta!	¡Después de una semana entera pensando en vela mientras dormía, por fin he llegado a una respuesta!	Conservar contradicción humorística 徹夜で寝ながら
+214	1455|talk00.dat|1665|0x420ED	¡Llevo toda una semana pensando sin dormir, mientras dormía, y por fin he llegado a una respuesta!	¡Después de una semana entera pensando en vela mientras dormía, por fin he llegado a una respuesta!	Conservar contradicción humorística 徹夜で寝ながら
+215	1474|talk00.dat|1667|0x42544	sino que tú...	es que tú me...	Confesión interrumpida お前のことが
+215	1474|talk00.dat|1667|0x42544	ya sabemos que sois una pareja	ya sabemos que son una pareja	Fidelidad y naturalidad contextual
+218	1475|talk00.dat|1673|0x42BE8	mi credo es asestar el golpe decisivo primero.	mi credo es atacar primero y acabar de un golpe.	Fidelidad y naturalidad contextual
+219	1475|talk00.dat|1675|0x42D34	hay un motivo muy serio para esto...	hay una explicación muy complicada para esto...	Fidelidad y naturalidad contextual
+219	1475|talk00.dat|1675|0x42D34	abandonar a tu esposa siendo recién casados	dejar plantada a tu esposa en plena luna de miel	新婚: recién casados; evitar afirmar viaje
+219	1475|talk00.dat|1675|0x42D34	en plena luna de miel	cuando acabamos de casarnos	No inferir viaje
+219	1475|talk00.dat|1675|0x42D34	¡¿estáis casados?!	¡¿están casados?!	Fidelidad y naturalidad contextual
+220	1456|talk00.dat|1677|0x43096	¡vuestro objetivo es el mismo!	¡tienen el mismo objetivo!	Fidelidad y naturalidad contextual
+222	1457|talk00.dat|1682|0x43F0F	qué otras princesas y damas de sangre real existen aparte de mí.	qué otras princesas y herederas reales existen aparte de mí.	Fidelidad y naturalidad contextual
+223	1476|talk00.dat|1684|0x4403B	Las guerreras como esa se apartan de la verdadera senda.	Las princesas guerreras como esa son una aberración.	邪道: juicio de Rozalin
+225	1477|talk00.dat|1688|0x442EB	¿Quiénes sois vosotros? Nunca os había visto...	¿Quiénes son? Nunca los había visto...	Fidelidad y naturalidad contextual
+225	1477|talk00.dat|1688|0x442EB	¡¡¡CALLAOOOOS!!!	¡¡¡CÁLLENSEEEE!!!	Fidelidad y naturalidad contextual
+226	1458|talk00.dat|1690|0x447EC	mas eras una princesa de verdad.	mas en efecto eres una princesa.	Fidelidad y naturalidad contextual
+227	1478|talk00.dat|1692|0x44C18	¿Habrá sido mejor que ocurriera así?	¿Habrá estado bien que acabara así?	Fidelidad y naturalidad contextual
+228	1478|talk00.dat|1694|0x45263	haré que vuelvas a ver a esa hermana tuya.	haré que vuelvas a ver a tu hermana.	Conservar promesa de Rozalin
+229	1459|talk00.dat|1697|0x455D3	Seguro que os vais a llevar una sorpresa.	Seguro que se van a llevar una sorpresa.	Fidelidad y naturalidad contextual
+229	1459|talk00.dat|1697|0x455D3	¡Ya que habéis invocado al incomparable e invencible gran Gig, supongo que estaréis preparados	¡Ya que han invocado al incomparable e invencible gran Gig, supongo que estarán preparados	Fidelidad y naturalidad contextual
+229	1459|talk00.dat|1697|0x455D3	No sé para qué me habéis invocado	No sé para qué me han invocado	Fidelidad y naturalidad contextual
+230	1460|talk00.dat|1699|0x45EDB	¡¿Resulta que solo podéis vencerme si me contengo hasta el extremo?!	¡¿Resulta que solo pueden vencerme si me contengo hasta el extremo?!	Fidelidad y naturalidad contextual
+230	1460|talk00.dat|1699|0x45EDB	no dais para más	no dan para más	Fidelidad y naturalidad contextual
+230	1460|talk00.dat|1699|0x45EDB	¡Buena cobertura, hermano!	¡Gracias por cubrirme, hermano!	Fidelidad y naturalidad contextual
+230	1460|talk00.dat|1699|0x45EDB	[￥] Gracias.	[￥] Te lo agradezco.	Evitar repetición, conservar marcador
+230	1460|talk00.dat|1699|0x45EDB	¡¡¡¿CÓMO DEMONIOS QUE ME INVOCÁIS Y NO PODÉIS DEVOLVERME?!!!	¡¡¡¿CÓMO DEMONIOS QUE ME INVOCAN Y NO PUEDEN DEVOLVERME?!!!	Fidelidad y naturalidad contextual
+230	1460|talk00.dat|1699|0x45EDB	¡¡Os mataré a todos!!	¡¡Los mataré a todos!!	Fidelidad y naturalidad contextual
+230	1460|talk00.dat|1699|0x45EDB	¿Estáis todos bien?	¿Están todos bien?	Fidelidad y naturalidad contextual
+230	1460|talk00.dat|1699|0x45EDB	¡Bien, me uniré a vosotros!	¡Bien, me uniré a ustedes!	Fidelidad y naturalidad contextual
