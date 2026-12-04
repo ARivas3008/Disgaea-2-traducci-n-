@@ -1,0 +1,64 @@
+{
+  "version": "V91-P02",
+  "source_commit": "78b7bb58cddabf55a261a03fac6458ade3575ab2",
+  "counts": {
+    "total": 7812,
+    "narrative": 1704,
+    "narrative_base": 1584,
+    "narrative_dlc": 120,
+    "sections": 154,
+    "sections_without_confirmed_block": 13,
+    "system": 6108,
+    "system_base": 5973,
+    "system_dlc": 135,
+    "system_resources": 28,
+    "selected_narrative_marker_order_differences": 0,
+    "source_status_counts": {
+      "PROVISIONAL_SISTEMA": 4826,
+      "REVISION_TERMINO_V22": 115,
+      "PROVISIONAL_NOMBRE_CLASE": 1073,
+      "MARCADOR_CONSERVADO": 94
+    }
+  },
+  "checks": {
+    "narrative_source_roundtrip_exact": 2,
+    "system_source_roundtrip_exact": 4,
+    "unique_narrative_ids": 1704,
+    "unique_system_ids": 6108,
+    "section_order_matches": true,
+    "selected_marker_order_matches": true,
+    "source_text_edited": false,
+    "runtime_certified": false
+  },
+  "sources": [
+    {
+      "path": "script/DISGAEA2_Game_Script_JP_DLC.txt",
+      "blob_sha": "432745937bc609b6cb23f56b2adc2e2eda58ac2f"
+    },
+    {
+      "path": "translation/es/revision/DISGAEA2_Game_Script_ES_DLC_V90_P09.txt",
+      "blob_sha": "0159a327a4d60a71bb2e71126865406daf6220f6"
+    },
+    {
+      "path": "translation/es/system/v90/SISTEMA_ES_V90_P05_A1.tsv",
+      "blob_sha": "62b8097c70f31252d4384d9d3550d4cf40b1a461"
+    },
+    {
+      "path": "translation/es/system/v89/SISTEMA_ES_V89_A2.tsv",
+      "blob_sha": "d7cf6a679b40a5fa45cae16d623cca06c84992ef"
+    },
+    {
+      "path": "translation/es/system/v90/SISTEMA_ES_V90_P05_B.tsv",
+      "blob_sha": "28127911ad409076dcec6daae5a417ffecbd0a4f"
+    },
+    {
+      "path": "translation/es/system/v90/SISTEMA_ES_V90_P06_C.tsv",
+      "blob_sha": "0f78b55cd6516e0e43a16cfbddcf1f2e8edae256"
+    }
+  ],
+  "output_character_counts": {
+    "GAME_SCRIPT_JP_MASTER.txt": 917382,
+    "GAME_SCRIPT_ES_MASTER.txt": 1605272,
+    "GAME_SCRIPT_MASTER.json": 1936881
+  }
+}
