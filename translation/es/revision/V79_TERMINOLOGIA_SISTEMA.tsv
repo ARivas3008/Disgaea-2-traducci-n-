@@ -1,0 +1,29 @@
+recurso	registro	campo	offset	japones	anterior	nuevo	criterio
+base/dungeon.dat	204	0	0x3FC8	不思議な小部屋	Sala misteriosa pequeña	Sala misteriosa	不思議な小部屋
+base/char.dat	264	0	0xFDB8	ダーク太陽	Sol oscuro	Sol Oscuro	ダーク太陽
+base/char.dat	264	1	0xFDCF	ダーク太陽	Sol oscuro	Sol Oscuro	ダーク太陽
+base/char.dat	265	0	0xFEAE	ダーク太陽	Sol oscuro	Sol Oscuro	ダーク太陽
+base/char.dat	265	1	0xFEC5	ダーク太陽	Sol oscuro	Sol Oscuro	ダーク太陽
+base/char.dat	266	0	0xFFA4	ダーク太陽	Sol oscuro	Sol Oscuro	ダーク太陽
+base/char.dat	266	1	0xFFBB	ダーク太陽	Sol oscuro	Sol Oscuro	ダーク太陽
+base/char.dat	293	1	0x119AD	裏時空の渡し人	Guía dimensional oscura	Guía dimensional de mapas alternativos	裏時空の渡し人
+base/char.dat	356	1	0x15637	裏時空の渡し人	Guía dimensional oscura	Guía dimensional de mapas alternativos	裏時空の渡し人
+base/char.dat	484	1	0x1D137	裏時空の渡し人	Guía dimensional oscura	Guía dimensional de mapas alternativos	裏時空の渡し人
+base/InProgramTxtDB.dat	83	0	0x748	裏面に突入しますか？	¿Entrar en el Mundo Oscuro?	¿Entrar en el mapa alternativo?	裏面
+base/InProgramTxtDB.dat	89	0	0x7AE	遭遇住人数	Residentes encontrados	Habitantes encontrados	住人
+base/InProgramTxtDB.dat	90	0	0x7BA	撃破住人数	Residentes derrotados	Habitantes derrotados	住人
+base/InProgramTxtDB.dat	109	0	0x8E6	裏面への扉が開いた！！	¡Se ha abierto la puerta al Mundo Oscuro!	¡Se ha abierto el acceso al mapa alternativo!	裏面
+base/InProgramTxtDB.dat	110	0	0x8FE	裏面へ引き込まれてしまった！！	¡Te han arrastrado al Mundo Oscuro!	¡Te han arrastrado al mapa alternativo!	裏面
+base/InProgramTxtDB.dat	389	0	0x1A2D	神螺の塔	Torre Shinra	Torre de la Espiral Divina	神螺の塔
+base/InProgramTxtDB.dat	416	0	0x1C27	住人の移住	Trasladar residentes	Trasladar habitantes	住人
+base/InProgramTxtDB.dat	417	0	0x1C33	住人の合体	Fusionar residentes	Fusionar habitantes	住人
+base/InProgramTxtDB.dat	419	0	0x1C55	アイテム界から別のアイテム界へ住人を移住します	Traslada residentes de un Mundo de los Objetos a otro	Traslada habitantes de un Mundo de los Objetos a otro	住人
+base/InProgramTxtDB.dat	420	0	0x1C85	１つのアイテムの中の同じ職業の住人をすべて合体します	Fusiona todos los residentes del mismo oficio de un objeto	Fusiona todos los habitantes del mismo oficio de un objeto	住人
+base/InProgramTxtDB.dat	422	0	0x1CDD	%s界%d階に行きます。住人ＬＶ%d～	Mundo de %s, piso %d. Residentes LV %d～	Mundo de %s, piso %d. Habitantes LV %d～	住人
+base/InProgramTxtDB.dat	433	0	0x1DB9	１アイテムにつき１人のみです	un agente judicial por objeto	un especialista en juicios por objeto	裁判屋 (432+433)
+base/InProgramTxtDB.dat	436	0	0x1E0F	移住させたい住人がいるアイテムを選んでください	Selecciona el objeto con el residente que quieres trasladar	Selecciona el objeto con el habitante que quieres trasladar	住人
+base/InProgramTxtDB.dat	438	0	0x1E61	移住させたい住人を選んでください	Selecciona el residente que quieres trasladar	Selecciona el habitante que quieres trasladar	住人
+base/InProgramTxtDB.dat	439	0	0x1E83	同じ職業の住人がいないので	No hay residentes del mismo oficio,	No hay habitantes del mismo oficio,	住人
+base/InProgramTxtDB.dat	443	0	0x1EE1	同じ職業の住人を合体させました	Se han fusionado los residentes del mismo oficio	Se han fusionado los habitantes del mismo oficio	住人
+base/InProgramTxtDB.dat	444	0	0x1F01	どのアイテムの住人を合体させるか選んでください	Selecciona el objeto cuyos residentes quieres fusionar	Selecciona el objeto cuyos habitantes quieres fusionar	住人
+base/InProgramTxtDB.dat	445	0	0x1F31	同じ職業の住人を	Los residentes del mismo oficio	Los habitantes del mismo oficio	住人
