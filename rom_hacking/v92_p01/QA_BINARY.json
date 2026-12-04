@@ -1,0 +1,22 @@
+{
+  "version": "V92-P01",
+  "source_master_blob": "95feb2905f2f15e8c5ab4dd67d56ef2b9c945a45",
+  "source_font_manifest_blob": "ac362f9d87776a396232e7e620308655dc6277c1",
+  "records": 7812,
+  "narrative": 1704,
+  "system": 6108,
+  "roundtrip_exact": 7812,
+  "unsupported_characters": 0,
+  "private_code_occurrences": 28485,
+  "minus_alias_occurrences": 4,
+  "payload_bytes": 1007111,
+  "payload_by_type": {
+    "narrative": 832732,
+    "system": 174379
+  },
+  "index_bytes": 93756,
+  "container_bytes": 1100867,
+  "format": "D2ESB001 intermediate, NOT native DAT",
+  "runtime_certified": false,
+  "native_reinserted": 0
+}
