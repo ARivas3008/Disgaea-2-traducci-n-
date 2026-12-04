@@ -1,0 +1,26 @@
+recurso	registro	campo	offset	japones	anterior	nuevo	criterio
+base/HABIT.dat	98	0	0x1888	魔物使い大好き屋	Fan de Domador de monstruos	Fan de Domadora de monstruos	Nombre de clase V77 y zukan 16/17
+base/HABIT.dat	99	0	0x18C8	魔法剣士大好き屋	Fan de Espadachín mágico	Fan de Espadachina mágica	Nombre de clase V77 y zukan 16/17
+base/darksun1.dat	67	0	0xA80	魔物使い好き	Afición: Domador de monstruos	Afición: Domadora de monstruos	Nombre de clase V77
+base/darksun1.dat	68	0	0xAA8	魔法剣士好き	Afición: Espadachín mágico	Afición: Espadachina mágica	Nombre de clase V77
+base/darksun1.dat	102	0	0xFF8	魔物使い嫌い	Aversión: Domador de monstruos	Aversión: Domadora de monstruos	Nombre de clase V77
+base/darksun1.dat	103	0	0x1020	魔法剣士嫌い	Aversión: Espadachín mágico	Aversión: Espadachina mágica	Nombre de clase V77
+base/char.dat	55	0	0x34E2	プリニガーＸ・轟	Prinniger X: Trueno	Pringer X: Trueno	Pringer según guion y logro; sufijo Trueno del registro char
+base/char.dat	410	1	0x18A1B	クローム	Chrome	Chroma	Profesión en descripción de Marona; no metal ni navegador
+base/InProgramTxtDB.dat	950	0	0x40D5	ニジレッド撃破	Ranger Rojo derrotado	Nijiranger rojo derrotado	Nombre canónico char.dat
+base/InProgramTxtDB.dat	953	0	0x40FF	量産型カーチス撃破	Kurtis de producción en masa derrotado	Kurtis de serie derrotado	Nombre canónico char.dat
+base/InProgramTxtDB.dat	954	0	0x4113	中ボス撃破	Mid-Boss derrotado	Jefe intermedio derrotado	Nombre canónico char.dat
+base/InProgramTxtDB.dat	968	0	0x41E1	プリニガーＸ・轟撃破	Pringer X: Rugido derrotado	Pringer X: Trueno derrotado	Nombre canónico char.dat
+base/InProgramTxtDB.dat	1093	0	0x498A	量産型兵器が	¡Las armas de producción en masa	¡Las armas de producción en serie	Nombre canónico char.dat
+base/magic.dat	188	0	0x5252	プリニガービーム	Rayo Prinniger	Rayo Pringer	Nombre canónico del robot
+base/magic.dat	188	1	0x5269	π幻のスーパーロボ『プリニガーＸ』の必殺技（星属性）	πTécnica definitiva del legendario superrobot «Prinniger X» (elemento estelar)	πTécnica definitiva del legendario superrobot «Pringer X» (elemento estelar)	Nombre canónico del robot
+base/magic.dat	263	0	0x7322	プリニガービーム	Rayo Prinniger	Rayo Pringer	Nombre canónico del robot
+base/magic.dat	263	1	0x7339	π幻のスーパーロボ『プリニガーＸ』の必殺技（星属性）	πTécnica definitiva del legendario superrobot «Prinniger X» (elemento estelar)	πTécnica definitiva del legendario superrobot «Pringer X» (elemento estelar)	Nombre canónico del robot
+base/magic.dat	132	0	0x39D2	乱れ吹雪の舞	Danza de ventisca	Danza de la Ventisca Furiosa	Nombre explícito en adquisición del guion JP 乱れ吹雪の舞
+base/magic.dat	136	0	0x3B92	乱れ吹雪の舞	Danza de ventisca	Danza de la Ventisca Furiosa	Nombre explícito en adquisición del guion JP 乱れ吹雪の舞
+base/mitem.dat	490	0	0xE5B8	魔界ウォーズ	Guerras del mundo demoníaco	Makai Wars	Título V77/79 en narrativa y rodaje
+base/mitem.dat	600	0	0x11948	魔チェンジ秘伝書	Manual secreto Magichange	Manual secreto de Magichange	Nombre de objeto recibido en narrativa
+base/magic.dat	175	1	0x4CB9	π生ける伝説となった魔王プリエの必殺技。やきぶた	πTécnica definitiva de Priere, rey demonio y leyenda viviente. Cerdo asado	πTécnica definitiva de Priere, reina demonio y leyenda viviente. Cerdo asado	Género del personaje y nombre de hablante Reina demonio Priere
+base/charhelp.dat	4	0	0x268	使命を背負い戦う女忍者。	Ninja que combate movida por su misión.	Kunoichi que combate movida por su misión.	Clase 女忍者 en char y zukan
+base/InProgramTxtDB.dat	835	0	0x37D9	アクターレの実家に怪しい影が現れた…	ha aparecido una sombra sospechosa en casa de Axel…	ha aparecido una sombra sospechosa en la casa familiar de Axel…	Topónimo アクターレの実家
+base/InProgramTxtDB.dat	871	0	0x3AF7	ローゼンクイーン商会ホルルト村支店	Compañía Rosen Queen, sucursal de Holt	Compañía Rosen Queen, sucursal de la aldea de Holt	Topónimo ホルルト村
