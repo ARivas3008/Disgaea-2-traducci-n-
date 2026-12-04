@@ -1,0 +1,335 @@
+indice_lote	clave	anterior	nuevo	criterio
+0	2007|talk20_jp.dat|459|0x1D646	¡Así demuestra un héroe oscuro de lo que es capaz!	¡Así demuestra el héroe oscuro de lo que es capaz!	Naturalidad y fidelidad contextual
+0	2007|talk20_jp.dat|459|0x1D646	algún accesorio para transformarse?	algún accesorio para transformarte?	Interlocutor tutea a Axel
+0	2007|talk20_jp.dat|459|0x1D646	Eran palabras que tú mismo repetías mucho antes.	Era lo que siempre solías decir.	Naturalidad y fidelidad contextual
+0	2007|talk20_jp.dat|459|0x1D646	Ya es una ganancia que hayas recuperado el entusiasmo.	Con que hayas recuperado las ganas, ya salgo ganando.	Naturalidad y fidelidad contextual
+0	2007|talk20_jp.dat|459|0x1D646	¡también yo te acompañaré en ese rodaje hasta el final!	¡yo también te acompañaré en ese rodaje hasta las últimas consecuencias!	Naturalidad y fidelidad contextual
+0	2007|talk20_jp.dat|459|0x1D646	Sí, habéis sido unos buenos figurantes, todos. ¡En cuanto vuelva a triunfar, os llamaré sin falta!	Sí, todos han sido unos buenos figurantes. ¡En cuanto vuelva a triunfar, los llamaré sin falta!	Axel usa ustedes
+0	2007|talk20_jp.dat|459|0x1D646	¡Te encargo las cosas de casa!	¡Te dejo a cargo de la familia!	Naturalidad y fidelidad contextual
+0	2007|talk20_jp.dat|459|0x1D646	¡Estaré siempre pendiente de ti!	¡Siempre estaré viéndote!	Motivo de seguir a Axel por televisión
+1	2009|talk20_jp.dat|462|0x1E3CE	¿También será cosa de mi talento?	¿Será que también tengo talento para esto?	Naturalidad y fidelidad contextual
+6	2603011|talk00.dat|815|0x1266B	¡Tantas ganas tienes de ser mi amigo!	¡Conque tantas ganas tienes de ser mi amigo!	Naturalidad y fidelidad contextual
+13	2605021|talk00.dat|822|0x1294F	¡¿Y una hamburguesa entonces?!	¡¿Y una hamburguesa al plato entonces?!	ハンバーグ: preparación de carne, no necesariamente un bocadillo
+18	2607011|talk00.dat|827|0x12BA3	Ahora Adellcito y yo estamos enamorados.	¡Ahora sí que Adellcito y yo vamos a enamorarnos!	Expectativa del hablante, no reciprocidad ya establecida
+22	2612021|talk00.dat|840|0x13379	¡¿No tenéis sentido de la justicia?! ¡¿Y os hacéis llamar protagonistas?!	¡¿No tienen sentido de la justicia?! ¡¿Y se hacen llamar protagonistas?!	Plural general ustedes
+23	2613001|talk00.dat|841|0x133E7	¡G-gravísimo problema!	¡E-es una emergencia!	Naturalidad y fidelidad contextual
+25	2613021|talk00.dat|843|0x1353A	¡¿No corre sangre ardiente por vuestras venas?!	¡¿No les hierve la sangre en las venas?!	Plural general y retórica
+26	2614001|talk00.dat|844|0x135A4	¡Dejad de decidirlo todo según las apariencias!	¡Dejen de decidirlo todo según las apariencias!	Naturalidad y fidelidad contextual
+32	2616001|talk00.dat|850|0x13892	¡Concedednos, pues, vuestro honrado voto para elevar nuestra posición e influencia!	¡Concédannos, pues, su honrado voto para elevar nuestra posición e influencia!	Naturalidad y fidelidad contextual
+34	2616021|talk00.dat|852|0x1399D	Así que tú también eras una raíz podrida del mal... Qué pesar.	Así que tú también eras una raíz podrida de la maldad... Qué deshonra.	Naturalidad y fidelidad contextual
+36	2617011|talk00.dat|854|0x13A92	¡Vivan los gustos raros! ¡Vivan!	¡Vivan los que tienen gustos raros! ¡Vivan!	物好き se refiere a personas
+38	2618001|talk00.dat|856|0x13B7A	¡Vamos, tú también deseas votar a favor, ¿verdad?!	¡Vamos, tú también quieres votar a favor, ¿no?!	Naturalidad y fidelidad contextual
+45	2620011|talk00.dat|863|0x13EC5	Agradezco que me hayáis concedido esta oportunidad.	Agradezco que me hayan concedido esta oportunidad.	Naturalidad y fidelidad contextual
+45	2620011|talk00.dat|863|0x13EC5	tal como deseáis	tal como desean	Naturalidad y fidelidad contextual
+46	2620021|talk00.dat|864|0x13F4D	¡Qué mezquinos sois! Mas no creáis que esto ha terminado...	¡Qué mezquinos son! Mas no crean que esto ha terminado...	Naturalidad y fidelidad contextual
+48	2621011|talk00.dat|866|0x1404A	¡Flonne, la guerrera del amor, se responsabilizará de reconciliar a los dos!	¡Esta guerrera del amor, Flonne, se encargará personalmente de que los dos hagan las paces!	Autorreferencia enfática
+50	2640001|talk00.dat|868|0x1413E	Soy un herrero sin igual bajo el cielo	Soy un herrero sin igual en el mundo	Naturalidad y fidelidad contextual
+50	2640001|talk00.dat|868|0x1413E	Por ello os pido un favor.	Por ello les pido un favor.	Naturalidad y fidelidad contextual
+51	2640011|talk00.dat|869|0x14224	Bien, os lo agradezco.	Bien, se lo agradezco.	Naturalidad y fidelidad contextual
+52	2640021|talk00.dat|870|0x1427A	¿No confiáis en mí? ¡Entonces no volveré a pediros nada!	¿No confían en mí? ¡Entonces no volveré a pedirles nada!	Naturalidad y fidelidad contextual
+53	2640101|talk00.dat|871|0x142CE	Gracias a vosotros	Gracias a ustedes	Naturalidad y fidelidad contextual
+56	2640201|talk00.dat|874|0x1443D	¡Dadme «Gungnir»!	¡Denme «Gungnir»!	Naturalidad y fidelidad contextual
+56	2640201|talk00.dat|874|0x1443D	Si cumplís mi deseo y obtenéis el derecho de entrar en la Tierra de los Shura, os entregaré	Si cumplen mi deseo y obtienen el derecho de entrar en la Tierra de los Shura, les entregaré	Naturalidad y fidelidad contextual
+57	2640211|talk00.dat|875|0x14585	¡Os aguardaré	¡Los aguardaré	Naturalidad y fidelidad contextual
+59	2650001|talk00.dat|877|0x14651	llevando sobre sus hombros las esperanzas	cargando con todas las esperanzas	Naturalidad y fidelidad contextual
+61	2650021|talk00.dat|879|0x147B9	¡¿No puede ser?!	¡¿Me lo deniegan?!	ダメでありますか: rechazo de petición
+64	2650121|talk00.dat|882|0x149E8	¡¿No puede ser?!	¡¿Me lo deniegan?!	Respuesta repetida de Kotaro
+67	2650221|talk00.dat|885|0x14BD9	¡¿No puede ser?!	¡¿Me lo deniegan?!	Respuesta repetida de Kotaro
+70	2650321|talk00.dat|888|0x14E24	¡¿No puede ser?!	¡¿Me lo deniegan?!	Respuesta repetida de Kotaro
+73	2650421|talk00.dat|891|0x15057	¡¿No puede ser?!	¡¿Me lo deniegan?!	Respuesta repetida de Kotaro
+76	2650521|talk00.dat|894|0x152DA	¡¿No puede ser?!	¡¿Me lo deniegan?!	Respuesta repetida de Kotaro
+79	2650621|talk00.dat|897|0x15515	¡¿No puede ser?!	¡¿Me lo deniegan?!	Respuesta repetida de Kotaro
+82	2650721|talk00.dat|900|0x157A1	¡¿No puede ser?!	¡¿Me lo deniegan?!	Respuesta repetida de Kotaro
+85	2650821|talk00.dat|903|0x159AB	¡¿No puede ser?!	¡¿Me lo deniegan?!	Respuesta repetida de Kotaro
+63	2650111|talk00.dat|881|0x14976	hacer amistad con la señorita	hacerme amigo de la señorita	Naturalidad y fidelidad contextual
+69	2650311|talk00.dat|887|0x14D94	¡Les doy las gracias, por lo menos!	¡Les daré las gracias, al menos!	Naturalidad y fidelidad contextual
+74	2650501|talk00.dat|892|0x150B9	¡Qué mamá tan problemática!	¡Vaya dolores de cabeza que me da mi mamá!	Naturalidad y fidelidad contextual
+84	2650811|talk00.dat|902|0x15919	Qué molestia tener que hacer todo esto, señores.	Qué fastidio tener que pasar por todo esto, señores.	Naturalidad y fidelidad contextual
+89	2690001|talk00.dat|907|0x15C44	No es más que un pensamiento en voz alta...	Solo estoy hablando conmigo mismo...	Naturalidad y fidelidad contextual
+91	2660011|talk00.dat|909|0x15D6A	¡No os cortéis, os modificaré a todos!	¡No se corten, los modificaré a todos!	Naturalidad y fidelidad contextual
+93	2661001|talk00.dat|911|0x15E5A	Sois demonios, pero no os comportáis como tales.	Son demonios, pero no se comportan como tales.	Naturalidad y fidelidad contextual
+93	2661001|talk00.dat|911|0x15E5A	¡La profesora Beryl os dará a vosotros, holgazanes, una lección apasionada!	¡Esta profesora Beryl les dará una lección llena de fervor a todos ustedes, holgazanes!	Naturalidad y fidelidad contextual
+94	2661011|talk00.dat|912|0x15F1F	¡No os lo perdáis!	¡No se lo pierdan!	Naturalidad y fidelidad contextual
+95	2661021|talk00.dat|913|0x15F93	mi instrucción feroz	mi feroz educación	Juego de palabras 凶育, educación siniestra
+98	2662021|talk00.dat|916|0x16158	vuestra destreza como jefe de cocina	tu destreza como jefe de cocina	おぬし singular
+102	2664001|talk00.dat|920|0x163A0	¿Tendríais la bondad de contratarme?	¿Tendría la bondad de contratarme?	Gran actriz usa usted
+104	2664021|talk00.dat|922|0x1653C	Les deseo a todos un buen día...	Que tengan todos un buen día...	Naturalidad y fidelidad contextual
+114	2668001|talk00.dat|932|0x16AF2	Desprende un inconfundible aire apocalíptico	Desprende un inconfundible aire de fin de siglo	世紀末: alusión cultural, conservar literalidad
+141	2679001|talk00.dat|959|0x17928	los muchachos y muchachas mayores de quince años hasta los muchachos ya creciditos	los chicos y chicas de quince años en adelante hasta los chicos ya creciditos	１５歳以上 incluye quince
+142	2679011|talk00.dat|960|0x17AA6	me alegraría que cuantas más personas mejor probaran	me alegraría que el mayor número posible de personas se animara a probar	Naturalidad y fidelidad contextual
+146	2680021|talk00.dat|964|0x17F02	siéntense de rodillas ahí mismo	pónganse de rodillas ahí mismo	正座 postura japonesa, equivalencia aproximada
+147	2682001|talk00.dat|965|0x17F99	¿Estaré cansada para pensar en semejantes asuntos ocultistas?	¿Estaré tan cansada que hasta me pongo a pensar en cosas del ocultismo?	Naturalidad y fidelidad contextual
+151	2685011|talk00.dat|969|0x1847F	¡Asagi se ha unido al grupo, albergando grandes ambiciones en su corazón!	¡Asagi se ha unido al grupo con grandes ambiciones guardadas en su corazón!	Naturalidad y fidelidad contextual
+163	2687011|talk00.dat|981|0x18B69	Te prestaré mis fuerzas excepcionalmente.	Haré una excepción y te prestaré mi poder.	Naturalidad y fidelidad contextual
+165	2688001|talk00.dat|983|0x18CC5	¡Admitidme en vuestro grupo!	¡Admítanme en su grupo!	Naturalidad y fidelidad contextual
+175	2691011|talk00.dat|993|0x192B1	¡Nuestra amistad es inmortal!	¡Nuestra amistad es imperecedera!	Naturalidad y fidelidad contextual
+177	2681001|talk00.dat|995|0x19434	Os haré el favor de presentaros la academia. ¿Qué tal? Queréis verla, ¿verdad?	Les haré el favor de presentarles la academia. ¿Qué tal? Quieren verla, ¿verdad?	Naturalidad y fidelidad contextual
+178	2681011|talk00.dat|996|0x194E6	Saboread a fondo el ambiente	Disfruten a fondo del ambiente	Naturalidad y fidelidad contextual
+178	2681011|talk00.dat|996|0x194E6	Ahora queréis tenerlo, ¿verdad?	Ahora quieren tenerlo, ¿verdad?	Naturalidad y fidelidad contextual
+178	2681011|talk00.dat|996|0x194E6	si queréis matricularos como alumnicidas	si quieren matricularse como alumnicidas	Naturalidad y fidelidad contextual
+178	2681011|talk00.dat|996|0x194E6	Os exprimiremos	Les exprimiremos	Naturalidad y fidelidad contextual
+179	2681021|talk00.dat|997|0x19658	Qué mezquinos sois. No necesitamos alumnicidas como vosotros.	Qué mezquinos son. No necesitamos alumnicidas como ustedes.	Naturalidad y fidelidad contextual
+186	2002911|talk00.dat|1004|0x1993C	el récord demoníaco de tocar timbres y salir corriendo	el récord del mundo demoníaco de tocar timbres y salir corriendo	Naturalidad y fidelidad contextual
+188	2002913|talk00.dat|1006|0x19A3E	este sitio es tan provinciano	este sitio está tan alejado de todo	Naturalidad y fidelidad contextual
+190	2800001|talk00.dat|1032|0x19C76	el glorioso título de «§ antecedentes penales»	el honor de sumar «§ antecedentes penales»	前科§犯: número de antecedentes, no título
+191	2800002|talk00.dat|1033|0x19E14	el glorioso título de «§ antecedentes penales»	el honor de sumar «§ antecedentes penales»	前科§犯: número de antecedentes, no título
+192	2801001|talk00.dat|1034|0x19FB9	el glorioso título de «§ antecedentes penales»	el honor de sumar «§ antecedentes penales»	前科§犯: número de antecedentes, no título
+193	2801002|talk00.dat|1035|0x1A1C3	el glorioso título de «§ antecedentes penales»	el honor de sumar «§ antecedentes penales»	前科§犯: número de antecedentes, no título
+194	2802001|talk00.dat|1036|0x1A3D4	os concede a vosotros, acusado «＃» y compañeros	les concede, al acusado «＃» y sus compañeros	Concordancia de la variante colectiva del tribunal
+194	2802001|talk00.dat|1036|0x1A3D4	¡Esfuérzate por convertirte en un gran malhechor	¡Esfuércense por convertirse en grandes malhechores	Concordancia de la variante colectiva del tribunal
+194	2802001|talk00.dat|1036|0x1A3D4	el glorioso título de «§ antecedentes penales»	el honor de sumar «§ antecedentes penales»	前科§犯: número de antecedentes, no título
+195	2802002|talk00.dat|1037|0x1A5E6	os concede a vosotros, acusado «＃» y compañeros	les concede, al acusado «＃» y sus compañeros	Concordancia de la variante colectiva del tribunal
+195	2802002|talk00.dat|1037|0x1A5E6	¡Esfuérzate por convertirte en un gran malhechor	¡Esfuércense por convertirse en grandes malhechores	Concordancia de la variante colectiva del tribunal
+195	2802002|talk00.dat|1037|0x1A5E6	el glorioso título de «§ antecedentes penales»	el honor de sumar «§ antecedentes penales»	前科§犯: número de antecedentes, no título
+196	2803001|talk00.dat|1038|0x1A7FF	os concede a vosotros, acusado «＃» y compañeros	les concede, al acusado «＃» y sus compañeros	Concordancia de la variante colectiva del tribunal
+196	2803001|talk00.dat|1038|0x1A7FF	¡Esfuérzate por convertirte en un gran malhechor	¡Esfuércense por convertirse en grandes malhechores	Concordancia de la variante colectiva del tribunal
+196	2803001|talk00.dat|1038|0x1A7FF	el glorioso título de «§ antecedentes penales»	el honor de sumar «§ antecedentes penales»	前科§犯: número de antecedentes, no título
+197	2803002|talk00.dat|1039|0x1AA52	os concede a vosotros, acusado «＃» y compañeros	les concede, al acusado «＃» y sus compañeros	Concordancia de la variante colectiva del tribunal
+197	2803002|talk00.dat|1039|0x1AA52	¡Esfuérzate por convertirte en un gran malhechor	¡Esfuércense por convertirse en grandes malhechores	Concordancia de la variante colectiva del tribunal
+197	2803002|talk00.dat|1039|0x1AA52	el glorioso título de «§ antecedentes penales»	el honor de sumar «§ antecedentes penales»	前科§犯: número de antecedentes, no título
+200	2812001|talk00.dat|1042|0x1B174	os concede a vosotros, acusado «＃» y compañeros	les concede, al acusado «＃» y sus compañeros	Concordancia de la variante colectiva del tribunal
+200	2812001|talk00.dat|1042|0x1B174	sois unos buenos malhechores	son unos buenos malhechores	Concordancia de la variante colectiva del tribunal
+200	2812001|talk00.dat|1042|0x1B174	¡No eres cualquier cosa	¡No son cualquier cosa	Concordancia de la variante colectiva del tribunal
+200	2812001|talk00.dat|1042|0x1B174	de los que podrás presumir	de los que podrán presumir	Concordancia de la variante colectiva del tribunal
+200	2812001|talk00.dat|1042|0x1B174	¡Tu esfuerzo ha dado fruto	¡Su esfuerzo ha dado fruto	Concordancia de la variante colectiva del tribunal
+200	2812001|talk00.dat|1042|0x1B174	¡Bravo, gran canalla! ¡Malhechor de primera!	¡Bravo, grandes canallas! ¡Malhechores de primera!	Concordancia de la variante colectiva del tribunal
+200	2812001|talk00.dat|1042|0x1B174	ven con más delitos a tus espaldas	vengan con más delitos a sus espaldas	Concordancia de la variante colectiva del tribunal
+200	2812001|talk00.dat|1042|0x1B174	espera mucho de vosotros	espera mucho de ustedes	Concordancia de la variante colectiva del tribunal
+201	2813001|talk00.dat|1043|0x1B41C	os concede a vosotros, acusado «＃» y compañeros	les concede, al acusado «＃» y sus compañeros	Concordancia de la variante colectiva del tribunal
+201	2813001|talk00.dat|1043|0x1B41C	sois unos buenos malhechores	son unos buenos malhechores	Concordancia de la variante colectiva del tribunal
+201	2813001|talk00.dat|1043|0x1B41C	¡No eres cualquier cosa	¡No son cualquier cosa	Concordancia de la variante colectiva del tribunal
+201	2813001|talk00.dat|1043|0x1B41C	de los que podrás presumir	de los que podrán presumir	Concordancia de la variante colectiva del tribunal
+201	2813001|talk00.dat|1043|0x1B41C	¡Tu esfuerzo ha dado fruto	¡Su esfuerzo ha dado fruto	Concordancia de la variante colectiva del tribunal
+201	2813001|talk00.dat|1043|0x1B41C	¡Bravo, gran canalla! ¡Malhechor de primera!	¡Bravo, grandes canallas! ¡Malhechores de primera!	Concordancia de la variante colectiva del tribunal
+201	2813001|talk00.dat|1043|0x1B41C	ven con más delitos a tus espaldas	vengan con más delitos a sus espaldas	Concordancia de la variante colectiva del tribunal
+201	2813001|talk00.dat|1043|0x1B41C	espera mucho de vosotros	espera mucho de ustedes	Concordancia de la variante colectiva del tribunal
+204	2822001|talk00.dat|1046|0x1BBF3	os concede a vosotros, acusado «＃» y compañeros	les concede, al acusado «＃» y sus compañeros	Concordancia de la variante colectiva del tribunal
+204	2822001|talk00.dat|1046|0x1BBF3	¡Ya eres un auténtico malhechor	¡Ya son auténticos malhechores	Concordancia de la variante colectiva del tribunal
+204	2822001|talk00.dat|1046|0x1BBF3	¡Tus padres estarán muy orgullosos	¡Sus padres estarán muy orgullosos	Concordancia de la variante colectiva del tribunal
+204	2822001|talk00.dat|1046|0x1BBF3	¡Quizá lleguéis a ser criminales	¡Quizá lleguen a ser criminales	Concordancia de la variante colectiva del tribunal
+205	2823001|talk00.dat|1047|0x1BEAC	os concede a vosotros, acusado «＃» y compañeros	les concede, al acusado «＃» y sus compañeros	Concordancia de la variante colectiva del tribunal
+205	2823001|talk00.dat|1047|0x1BEAC	¡Ya eres un auténtico malhechor	¡Ya son auténticos malhechores	Concordancia de la variante colectiva del tribunal
+205	2823001|talk00.dat|1047|0x1BEAC	¡Tus padres estarán muy orgullosos	¡Sus padres estarán muy orgullosos	Concordancia de la variante colectiva del tribunal
+205	2823001|talk00.dat|1047|0x1BEAC	¡Quizá lleguéis a ser criminales	¡Quizá lleguen a ser criminales	Concordancia de la variante colectiva del tribunal
+208	2832001|talk00.dat|1050|0x1C744	os concede a vosotros, acusado «＃» y compañeros	les concede, al acusado «＃» y sus compañeros	Concordancia de la variante colectiva del tribunal
+208	2832001|talk00.dat|1050|0x1C744	criminales tan grandes como vosotros	criminales tan grandes como ustedes	Concordancia de la variante colectiva del tribunal
+208	2832001|talk00.dat|1050|0x1C744	ya sois demonios	ya son demonios	Concordancia de la variante colectiva del tribunal
+208	2832001|talk00.dat|1050|0x1C744	¡Una gran estrella indiscutible	¡Grandes estrellas indiscutibles	Concordancia de la variante colectiva del tribunal
+209	2833001|talk00.dat|1051|0x1CA55	os concede a vosotros, acusado «＃» y compañeros	les concede, al acusado «＃» y sus compañeros	Concordancia de la variante colectiva del tribunal
+209	2833001|talk00.dat|1051|0x1CA55	criminales tan grandes como vosotros	criminales tan grandes como ustedes	Concordancia de la variante colectiva del tribunal
+209	2833001|talk00.dat|1051|0x1CA55	ya sois demonios	ya son demonios	Concordancia de la variante colectiva del tribunal
+209	2833001|talk00.dat|1051|0x1CA55	¡Una gran estrella indiscutible	¡Grandes estrellas indiscutibles	Concordancia de la variante colectiva del tribunal
+210	2840001|talk00.dat|1052|0x1CDA7	os hayáis tomado	se haya tomado	Registro reverencial y concordancia
+210	2840001|talk00.dat|1052|0x1CDA7	podéis retiraros	puede retirarse	Registro reverencial y concordancia
+210	2840001|talk00.dat|1052|0x1CDA7	vuestra señoría	su señoría	Registro reverencial en todas las apariciones restantes
+211	2841001|talk00.dat|1053|0x1CFF1	os hayáis tomado	se haya tomado	Registro reverencial y concordancia
+211	2841001|talk00.dat|1053|0x1CFF1	Parece que no sois la persona convocada	Parece que no es la persona convocada	Registro reverencial y concordancia
+211	2841001|talk00.dat|1053|0x1CFF1	podéis retiraros	puede retirarse	Registro reverencial y concordancia
+211	2841001|talk00.dat|1053|0x1CFF1	vuestra señoría	su señoría	Registro reverencial en todas las apariciones restantes
+212	2842001|talk00.dat|1054|0x1D294	os hayáis tomado	se haya tomado	Registro reverencial y concordancia
+212	2842001|talk00.dat|1054|0x1D294	podéis retiraros	puede retirarse	Registro reverencial y concordancia
+212	2842001|talk00.dat|1054|0x1D294	vuestra señoría	su señoría	Registro reverencial en todas las apariciones restantes
+212	2842001|talk00.dat|1054|0x1D294	y a su séquito, que, siendo absolutamente invencible, acepte	y a su séquito, que acepten	Tratamiento del grupo
+213	2843001|talk00.dat|1055|0x1D551	os hayáis tomado	se haya tomado	Registro reverencial y concordancia
+213	2843001|talk00.dat|1055|0x1D551	vuestra entrada en la sala	su entrada en la sala	Registro reverencial y concordancia
+213	2843001|talk00.dat|1055|0x1D551	podéis retiraros	puede retirarse	Registro reverencial y concordancia
+213	2843001|talk00.dat|1055|0x1D551	Aunque su entrada en la sala haya sido bastante irregular, mas	Aunque su entrada en la sala haya sido bastante irregular,	Registro reverencial y concordancia
+213	2843001|talk00.dat|1055|0x1D551	vuestra señoría	su señoría	Registro reverencial en todas las apariciones restantes
+213	2843001|talk00.dat|1055|0x1D551	y a su séquito, que, siendo absolutamente invencible, acepte	y a su séquito, que acepten	Tratamiento del grupo
+214	2900001|talk00.dat|1080|0x1D938	el glorioso título de «§ antecedentes penales»	el honor de sumar «§ antecedentes penales»	前科§犯: número de antecedentes, no título
+215	2900002|talk00.dat|1081|0x1DADF	el glorioso título de «§ antecedentes penales»	el honor de sumar «§ antecedentes penales»	前科§犯: número de antecedentes, no título
+216	2901001|talk00.dat|1082|0x1DC8D	el glorioso título de «§ antecedentes penales»	el honor de sumar «§ antecedentes penales»	前科§犯: número de antecedentes, no título
+217	2901002|talk00.dat|1083|0x1DE94	el glorioso título de «§ antecedentes penales»	el honor de sumar «§ antecedentes penales»	前科§犯: número de antecedentes, no título
+218	2902001|talk00.dat|1084|0x1E0A2	os concede a vosotros, acusado «＃» y compañeros	les concede, al acusado «＃» y sus compañeros	Concordancia de la variante colectiva del tribunal
+218	2902001|talk00.dat|1084|0x1E0A2	¡Esfuérzate por convertirte en un gran malhechor	¡Esfuércense por convertirse en grandes malhechores	Concordancia de la variante colectiva del tribunal
+218	2902001|talk00.dat|1084|0x1E0A2	el glorioso título de «§ antecedentes penales»	el honor de sumar «§ antecedentes penales»	前科§犯: número de antecedentes, no título
+219	2902002|talk00.dat|1085|0x1E2B1	os concede a vosotros, acusado «＃» y compañeros	les concede, al acusado «＃» y sus compañeros	Concordancia de la variante colectiva del tribunal
+219	2902002|talk00.dat|1085|0x1E2B1	¡Esfuérzate por convertirte en un gran malhechor	¡Esfuércense por convertirse en grandes malhechores	Concordancia de la variante colectiva del tribunal
+219	2902002|talk00.dat|1085|0x1E2B1	el glorioso título de «§ antecedentes penales»	el honor de sumar «§ antecedentes penales»	前科§犯: número de antecedentes, no título
+220	2903001|talk00.dat|1086|0x1E4C7	os concede a vosotros, acusado «＃» y compañeros	les concede, al acusado «＃» y sus compañeros	Concordancia de la variante colectiva del tribunal
+220	2903001|talk00.dat|1086|0x1E4C7	¡Esfuérzate por convertirte en un gran malhechor	¡Esfuércense por convertirse en grandes malhechores	Concordancia de la variante colectiva del tribunal
+220	2903001|talk00.dat|1086|0x1E4C7	el glorioso título de «§ antecedentes penales»	el honor de sumar «§ antecedentes penales»	前科§犯: número de antecedentes, no título
+221	2903002|talk00.dat|1087|0x1E711	os concede a vosotros, acusado «＃» y compañeros	les concede, al acusado «＃» y sus compañeros	Concordancia de la variante colectiva del tribunal
+221	2903002|talk00.dat|1087|0x1E711	¡Esfuérzate por convertirte en un gran malhechor	¡Esfuércense por convertirse en grandes malhechores	Concordancia de la variante colectiva del tribunal
+221	2903002|talk00.dat|1087|0x1E711	el glorioso título de «§ antecedentes penales»	el honor de sumar «§ antecedentes penales»	前科§犯: número de antecedentes, no título
+224	2912001|talk00.dat|1090|0x1EE42	os concede a vosotros, acusado «＃» y compañeros	les concede, al acusado «＃» y sus compañeros	Concordancia de la variante colectiva del tribunal
+224	2912001|talk00.dat|1090|0x1EE42	sois unos buenos malhechores	son unos buenos malhechores	Concordancia de la variante colectiva del tribunal
+224	2912001|talk00.dat|1090|0x1EE42	¡No eres cualquier cosa	¡No son cualquier cosa	Concordancia de la variante colectiva del tribunal
+224	2912001|talk00.dat|1090|0x1EE42	de los que podrás presumir	de los que podrán presumir	Concordancia de la variante colectiva del tribunal
+224	2912001|talk00.dat|1090|0x1EE42	tu esfuerzo haya dado fruto	su esfuerzo haya dado fruto	Concordancia de la variante colectiva del tribunal
+224	2912001|talk00.dat|1090|0x1EE42	¡Bravo, gran canalla! ¡Malhechor de primera!	¡Bravo, grandes canallas! ¡Malhechores de primera!	Concordancia de la variante colectiva del tribunal
+224	2912001|talk00.dat|1090|0x1EE42	ven con más delitos a tus espaldas	vengan con más delitos a sus espaldas	Concordancia de la variante colectiva del tribunal
+224	2912001|talk00.dat|1090|0x1EE42	espera mucho de vosotros	espera mucho de ustedes	Concordancia de la variante colectiva del tribunal
+225	2913001|talk00.dat|1091|0x1F0F0	os concede a vosotros, acusado «＃» y compañeros	les concede, al acusado «＃» y sus compañeros	Concordancia de la variante colectiva del tribunal
+225	2913001|talk00.dat|1091|0x1F0F0	sois unos buenos malhechores	son unos buenos malhechores	Concordancia de la variante colectiva del tribunal
+225	2913001|talk00.dat|1091|0x1F0F0	¡No eres cualquier cosa	¡No son cualquier cosa	Concordancia de la variante colectiva del tribunal
+225	2913001|talk00.dat|1091|0x1F0F0	de los que podrás presumir	de los que podrán presumir	Concordancia de la variante colectiva del tribunal
+225	2913001|talk00.dat|1091|0x1F0F0	tu esfuerzo haya dado fruto	su esfuerzo haya dado fruto	Concordancia de la variante colectiva del tribunal
+225	2913001|talk00.dat|1091|0x1F0F0	¡Bravo, gran canalla! ¡Malhechor de primera!	¡Bravo, grandes canallas! ¡Malhechores de primera!	Concordancia de la variante colectiva del tribunal
+225	2913001|talk00.dat|1091|0x1F0F0	ven con más delitos a tus espaldas	vengan con más delitos a sus espaldas	Concordancia de la variante colectiva del tribunal
+225	2913001|talk00.dat|1091|0x1F0F0	espera mucho de vosotros	espera mucho de ustedes	Concordancia de la variante colectiva del tribunal
+228	2922001|talk00.dat|1094|0x1F8C7	os concede a vosotros, acusado «＃» y compañeros	les concede, al acusado «＃» y sus compañeros	Concordancia de la variante colectiva del tribunal
+228	2922001|talk00.dat|1094|0x1F8C7	¡Ya eres un auténtico malhechor	¡Ya son auténticos malhechores	Concordancia de la variante colectiva del tribunal
+228	2922001|talk00.dat|1094|0x1F8C7	¡Tus padres estarán muy orgullosos	¡Sus padres estarán muy orgullosos	Concordancia de la variante colectiva del tribunal
+228	2922001|talk00.dat|1094|0x1F8C7	¡Quizá lleguéis a ser criminales	¡Quizá lleguen a ser criminales	Concordancia de la variante colectiva del tribunal
+229	2923001|talk00.dat|1095|0x1FB7A	os concede a vosotros, acusado «＃» y compañeros	les concede, al acusado «＃» y sus compañeros	Concordancia de la variante colectiva del tribunal
+229	2923001|talk00.dat|1095|0x1FB7A	¡Ya eres un auténtico malhechor	¡Ya son auténticos malhechores	Concordancia de la variante colectiva del tribunal
+229	2923001|talk00.dat|1095|0x1FB7A	¡Tus padres estarán muy orgullosos	¡Sus padres estarán muy orgullosos	Concordancia de la variante colectiva del tribunal
+229	2923001|talk00.dat|1095|0x1FB7A	¡Quizá lleguéis a ser criminales	¡Quizá lleguen a ser criminales	Concordancia de la variante colectiva del tribunal
+232	2932001|talk00.dat|1098|0x20406	os concede a vosotros, acusado «＃» y compañeros	les concede, al acusado «＃» y sus compañeros	Concordancia de la variante colectiva del tribunal
+232	2932001|talk00.dat|1098|0x20406	criminales tan grandes como vosotros	criminales tan grandes como ustedes	Concordancia de la variante colectiva del tribunal
+232	2932001|talk00.dat|1098|0x20406	ya sois demonios	ya son demonios	Concordancia de la variante colectiva del tribunal
+232	2932001|talk00.dat|1098|0x20406	¡Una gran estrella indiscutible	¡Grandes estrellas indiscutibles	Concordancia de la variante colectiva del tribunal
+233	2933001|talk00.dat|1099|0x20711	os concede a vosotros, acusado «＃» y compañeros	les concede, al acusado «＃» y sus compañeros	Concordancia de la variante colectiva del tribunal
+233	2933001|talk00.dat|1099|0x20711	criminales tan grandes como vosotros	criminales tan grandes como ustedes	Concordancia de la variante colectiva del tribunal
+233	2933001|talk00.dat|1099|0x20711	ya sois demonios	ya son demonios	Concordancia de la variante colectiva del tribunal
+233	2933001|talk00.dat|1099|0x20711	¡Una gran estrella indiscutible	¡Grandes estrellas indiscutibles	Concordancia de la variante colectiva del tribunal
+234	2940001|talk00.dat|1100|0x20A57	os hayáis tomado	se haya tomado	Registro reverencial y concordancia
+234	2940001|talk00.dat|1100|0x20A57	los antecedentes penales que os concedemos	los antecedentes penales que le concedemos	Registro reverencial y concordancia
+234	2940001|talk00.dat|1100|0x20A57	Tened la bondad	Tenga la bondad	Registro reverencial y concordancia
+234	2940001|talk00.dat|1100|0x20A57	podéis retiraros	puede retirarse	Registro reverencial y concordancia
+234	2940001|talk00.dat|1100|0x20A57	vuestra señoría	su señoría	Registro reverencial en todas las apariciones restantes
+235	2941001|talk00.dat|1101|0x20CED	os hayáis tomado	se haya tomado	Registro reverencial y concordancia
+235	2941001|talk00.dat|1101|0x20CED	Parece que no sois la persona convocada	Parece que no es la persona convocada	Registro reverencial y concordancia
+235	2941001|talk00.dat|1101|0x20CED	los antecedentes penales que os concedemos	los antecedentes penales que le concedemos	Registro reverencial y concordancia
+235	2941001|talk00.dat|1101|0x20CED	Tened la bondad	Tenga la bondad	Registro reverencial y concordancia
+235	2941001|talk00.dat|1101|0x20CED	podéis retiraros	puede retirarse	Registro reverencial y concordancia
+235	2941001|talk00.dat|1101|0x20CED	vuestra señoría	su señoría	Registro reverencial en todas las apariciones restantes
+236	2942001|talk00.dat|1102|0x20FD6	os hayáis tomado	se haya tomado	Registro reverencial y concordancia
+236	2942001|talk00.dat|1102|0x20FD6	los antecedentes penales que os concedemos	los antecedentes penales que le concedemos	Registro reverencial y concordancia
+236	2942001|talk00.dat|1102|0x20FD6	Tened la bondad	Tenga la bondad	Registro reverencial y concordancia
+236	2942001|talk00.dat|1102|0x20FD6	podéis retiraros	puede retirarse	Registro reverencial y concordancia
+236	2942001|talk00.dat|1102|0x20FD6	vuestra señoría	su señoría	Registro reverencial en todas las apariciones restantes
+236	2942001|talk00.dat|1102|0x20FD6	y a su séquito, que, siendo absolutamente invencible, acepte	y a su séquito, que acepten	Tratamiento del grupo
+237	2943001|talk00.dat|1103|0x212D9	os hayáis tomado	se haya tomado	Registro reverencial y concordancia
+237	2943001|talk00.dat|1103|0x212D9	vuestra entrada en la sala	su entrada en la sala	Registro reverencial y concordancia
+237	2943001|talk00.dat|1103|0x212D9	los antecedentes penales que os concedemos	los antecedentes penales que le concedemos	Registro reverencial y concordancia
+237	2943001|talk00.dat|1103|0x212D9	Tened la bondad	Tenga la bondad	Registro reverencial y concordancia
+237	2943001|talk00.dat|1103|0x212D9	podéis retiraros	puede retirarse	Registro reverencial y concordancia
+237	2943001|talk00.dat|1103|0x212D9	Aunque su entrada en la sala haya sido bastante irregular, mas	Aunque su entrada en la sala haya sido bastante irregular,	Registro reverencial y concordancia
+237	2943001|talk00.dat|1103|0x212D9	vuestra señoría	su señoría	Registro reverencial en todas las apariciones restantes
+237	2943001|talk00.dat|1103|0x212D9	y a su séquito, que, siendo absolutamente invencible, acepte	y a su séquito, que acepten	Tratamiento del grupo
+238	2904001|talk00.dat|1128|0x21706	el glorioso título de «§ antecedentes penales»	el honor de sumar «§ antecedentes penales»	前科§犯: número de antecedentes, no título
+239	2904002|talk00.dat|1129|0x218AD	el glorioso título de «§ antecedentes penales»	el honor de sumar «§ antecedentes penales»	前科§犯: número de antecedentes, no título
+240	2905001|talk00.dat|1130|0x21A5B	el glorioso título de «§ antecedentes penales»	el honor de sumar «§ antecedentes penales»	前科§犯: número de antecedentes, no título
+241	2905002|talk00.dat|1131|0x21C62	el glorioso título de «§ antecedentes penales»	el honor de sumar «§ antecedentes penales»	前科§犯: número de antecedentes, no título
+242	2906001|talk00.dat|1132|0x21E70	os concede a vosotros, acusado «＃» y compañeros	les concede, al acusado «＃» y sus compañeros	Concordancia de la variante colectiva del tribunal
+242	2906001|talk00.dat|1132|0x21E70	¡Esfuérzate por convertirte en un gran malhechor	¡Esfuércense por convertirse en grandes malhechores	Concordancia de la variante colectiva del tribunal
+242	2906001|talk00.dat|1132|0x21E70	el glorioso título de «§ antecedentes penales»	el honor de sumar «§ antecedentes penales»	前科§犯: número de antecedentes, no título
+243	2906002|talk00.dat|1133|0x2207F	os concede a vosotros, acusado «＃» y compañeros	les concede, al acusado «＃» y sus compañeros	Concordancia de la variante colectiva del tribunal
+243	2906002|talk00.dat|1133|0x2207F	¡Esfuérzate por convertirte en un gran malhechor	¡Esfuércense por convertirse en grandes malhechores	Concordancia de la variante colectiva del tribunal
+243	2906002|talk00.dat|1133|0x2207F	el glorioso título de «§ antecedentes penales»	el honor de sumar «§ antecedentes penales»	前科§犯: número de antecedentes, no título
+244	2907001|talk00.dat|1134|0x22295	os concede a vosotros, acusado «＃» y compañeros	les concede, al acusado «＃» y sus compañeros	Concordancia de la variante colectiva del tribunal
+244	2907001|talk00.dat|1134|0x22295	¡Esfuérzate por convertirte en un gran malhechor	¡Esfuércense por convertirse en grandes malhechores	Concordancia de la variante colectiva del tribunal
+244	2907001|talk00.dat|1134|0x22295	el glorioso título de «§ antecedentes penales»	el honor de sumar «§ antecedentes penales»	前科§犯: número de antecedentes, no título
+245	2907002|talk00.dat|1135|0x224DF	os concede a vosotros, acusado «＃» y compañeros	les concede, al acusado «＃» y sus compañeros	Concordancia de la variante colectiva del tribunal
+245	2907002|talk00.dat|1135|0x224DF	¡Esfuérzate por convertirte en un gran malhechor	¡Esfuércense por convertirse en grandes malhechores	Concordancia de la variante colectiva del tribunal
+245	2907002|talk00.dat|1135|0x224DF	el glorioso título de «§ antecedentes penales»	el honor de sumar «§ antecedentes penales»	前科§犯: número de antecedentes, no título
+248	2916001|talk00.dat|1138|0x22C10	os concede a vosotros, acusado «＃» y compañeros	les concede, al acusado «＃» y sus compañeros	Concordancia de la variante colectiva del tribunal
+248	2916001|talk00.dat|1138|0x22C10	sois unos buenos malhechores	son unos buenos malhechores	Concordancia de la variante colectiva del tribunal
+248	2916001|talk00.dat|1138|0x22C10	¡No eres cualquier cosa	¡No son cualquier cosa	Concordancia de la variante colectiva del tribunal
+248	2916001|talk00.dat|1138|0x22C10	de los que podrás presumir	de los que podrán presumir	Concordancia de la variante colectiva del tribunal
+248	2916001|talk00.dat|1138|0x22C10	tu esfuerzo haya dado fruto	su esfuerzo haya dado fruto	Concordancia de la variante colectiva del tribunal
+248	2916001|talk00.dat|1138|0x22C10	¡Bravo, gran canalla! ¡Malhechor de primera!	¡Bravo, grandes canallas! ¡Malhechores de primera!	Concordancia de la variante colectiva del tribunal
+248	2916001|talk00.dat|1138|0x22C10	ven con más delitos a tus espaldas	vengan con más delitos a sus espaldas	Concordancia de la variante colectiva del tribunal
+248	2916001|talk00.dat|1138|0x22C10	espera mucho de vosotros	espera mucho de ustedes	Concordancia de la variante colectiva del tribunal
+249	2917001|talk00.dat|1139|0x22EBE	os concede a vosotros, acusado «＃» y compañeros	les concede, al acusado «＃» y sus compañeros	Concordancia de la variante colectiva del tribunal
+249	2917001|talk00.dat|1139|0x22EBE	sois unos buenos malhechores	son unos buenos malhechores	Concordancia de la variante colectiva del tribunal
+249	2917001|talk00.dat|1139|0x22EBE	¡No eres cualquier cosa	¡No son cualquier cosa	Concordancia de la variante colectiva del tribunal
+249	2917001|talk00.dat|1139|0x22EBE	de los que podrás presumir	de los que podrán presumir	Concordancia de la variante colectiva del tribunal
+249	2917001|talk00.dat|1139|0x22EBE	tu esfuerzo haya dado fruto	su esfuerzo haya dado fruto	Concordancia de la variante colectiva del tribunal
+249	2917001|talk00.dat|1139|0x22EBE	¡Bravo, gran canalla! ¡Malhechor de primera!	¡Bravo, grandes canallas! ¡Malhechores de primera!	Concordancia de la variante colectiva del tribunal
+249	2917001|talk00.dat|1139|0x22EBE	ven con más delitos a tus espaldas	vengan con más delitos a sus espaldas	Concordancia de la variante colectiva del tribunal
+249	2917001|talk00.dat|1139|0x22EBE	espera mucho de vosotros	espera mucho de ustedes	Concordancia de la variante colectiva del tribunal
+252	2926001|talk00.dat|1142|0x23695	os concede a vosotros, acusado «＃» y compañeros	les concede, al acusado «＃» y sus compañeros	Concordancia de la variante colectiva del tribunal
+252	2926001|talk00.dat|1142|0x23695	¡Ya eres un auténtico malhechor	¡Ya son auténticos malhechores	Concordancia de la variante colectiva del tribunal
+252	2926001|talk00.dat|1142|0x23695	¡Tus padres estarán muy orgullosos	¡Sus padres estarán muy orgullosos	Concordancia de la variante colectiva del tribunal
+252	2926001|talk00.dat|1142|0x23695	¡Quizá lleguéis a ser criminales	¡Quizá lleguen a ser criminales	Concordancia de la variante colectiva del tribunal
+253	2927001|talk00.dat|1143|0x23948	os concede a vosotros, acusado «＃» y compañeros	les concede, al acusado «＃» y sus compañeros	Concordancia de la variante colectiva del tribunal
+253	2927001|talk00.dat|1143|0x23948	¡Ya eres un auténtico malhechor	¡Ya son auténticos malhechores	Concordancia de la variante colectiva del tribunal
+253	2927001|talk00.dat|1143|0x23948	¡Tus padres estarán muy orgullosos	¡Sus padres estarán muy orgullosos	Concordancia de la variante colectiva del tribunal
+253	2927001|talk00.dat|1143|0x23948	¡Quizá lleguéis a ser criminales	¡Quizá lleguen a ser criminales	Concordancia de la variante colectiva del tribunal
+256	2936001|talk00.dat|1146|0x241D4	os concede a vosotros, acusado «＃» y compañeros	les concede, al acusado «＃» y sus compañeros	Concordancia de la variante colectiva del tribunal
+256	2936001|talk00.dat|1146|0x241D4	criminales tan grandes como vosotros	criminales tan grandes como ustedes	Concordancia de la variante colectiva del tribunal
+256	2936001|talk00.dat|1146|0x241D4	ya sois demonios	ya son demonios	Concordancia de la variante colectiva del tribunal
+256	2936001|talk00.dat|1146|0x241D4	¡Una gran estrella indiscutible	¡Grandes estrellas indiscutibles	Concordancia de la variante colectiva del tribunal
+257	2937001|talk00.dat|1147|0x244DF	os concede a vosotros, acusado «＃» y compañeros	les concede, al acusado «＃» y sus compañeros	Concordancia de la variante colectiva del tribunal
+257	2937001|talk00.dat|1147|0x244DF	criminales tan grandes como vosotros	criminales tan grandes como ustedes	Concordancia de la variante colectiva del tribunal
+257	2937001|talk00.dat|1147|0x244DF	ya sois demonios	ya son demonios	Concordancia de la variante colectiva del tribunal
+257	2937001|talk00.dat|1147|0x244DF	¡Una gran estrella indiscutible	¡Grandes estrellas indiscutibles	Concordancia de la variante colectiva del tribunal
+258	2944001|talk00.dat|1148|0x24825	os hayáis tomado	se haya tomado	Registro reverencial y concordancia
+258	2944001|talk00.dat|1148|0x24825	los antecedentes penales que os concedemos	los antecedentes penales que le concedemos	Registro reverencial y concordancia
+258	2944001|talk00.dat|1148|0x24825	Tened la bondad	Tenga la bondad	Registro reverencial y concordancia
+258	2944001|talk00.dat|1148|0x24825	miau Tenga	miau. Tenga	Registro reverencial y concordancia
+258	2944001|talk00.dat|1148|0x24825	podéis retiraros	puede retirarse	Registro reverencial y concordancia
+258	2944001|talk00.dat|1148|0x24825	vuestra señoría	su señoría	Registro reverencial en todas las apariciones restantes
+259	2945001|talk00.dat|1149|0x24AB9	os hayáis tomado	se haya tomado	Registro reverencial y concordancia
+259	2945001|talk00.dat|1149|0x24AB9	Parece que no sois la persona convocada	Parece que no es la persona convocada	Registro reverencial y concordancia
+259	2945001|talk00.dat|1149|0x24AB9	los antecedentes penales que os concedemos	los antecedentes penales que le concedemos	Registro reverencial y concordancia
+259	2945001|talk00.dat|1149|0x24AB9	Tened la bondad	Tenga la bondad	Registro reverencial y concordancia
+259	2945001|talk00.dat|1149|0x24AB9	miau Tenga	miau. Tenga	Registro reverencial y concordancia
+259	2945001|talk00.dat|1149|0x24AB9	podéis retiraros	puede retirarse	Registro reverencial y concordancia
+259	2945001|talk00.dat|1149|0x24AB9	vuestra señoría	su señoría	Registro reverencial en todas las apariciones restantes
+260	2946001|talk00.dat|1150|0x24DA0	os hayáis tomado	se haya tomado	Registro reverencial y concordancia
+260	2946001|talk00.dat|1150|0x24DA0	los antecedentes penales que os concedemos	los antecedentes penales que le concedemos	Registro reverencial y concordancia
+260	2946001|talk00.dat|1150|0x24DA0	Tened la bondad	Tenga la bondad	Registro reverencial y concordancia
+260	2946001|talk00.dat|1150|0x24DA0	miau Tenga	miau. Tenga	Registro reverencial y concordancia
+260	2946001|talk00.dat|1150|0x24DA0	podéis retiraros	puede retirarse	Registro reverencial y concordancia
+260	2946001|talk00.dat|1150|0x24DA0	vuestra señoría	su señoría	Registro reverencial en todas las apariciones restantes
+260	2946001|talk00.dat|1150|0x24DA0	y a su séquito, que, siendo absolutamente invencible, acepte	y a su séquito, que acepten	Tratamiento del grupo
+261	2947001|talk00.dat|1151|0x250A1	os hayáis tomado	se haya tomado	Registro reverencial y concordancia
+261	2947001|talk00.dat|1151|0x250A1	vuestra entrada en la sala	su entrada en la sala	Registro reverencial y concordancia
+261	2947001|talk00.dat|1151|0x250A1	los antecedentes penales que os concedemos	los antecedentes penales que le concedemos	Registro reverencial y concordancia
+261	2947001|talk00.dat|1151|0x250A1	Tened la bondad	Tenga la bondad	Registro reverencial y concordancia
+261	2947001|talk00.dat|1151|0x250A1	miau Tenga	miau. Tenga	Registro reverencial y concordancia
+261	2947001|talk00.dat|1151|0x250A1	podéis retiraros	puede retirarse	Registro reverencial y concordancia
+261	2947001|talk00.dat|1151|0x250A1	Aunque su entrada en la sala haya sido bastante irregular, mas	Aunque su entrada en la sala haya sido bastante irregular,	Registro reverencial y concordancia
+261	2947001|talk00.dat|1151|0x250A1	vuestra señoría	su señoría	Registro reverencial en todas las apariciones restantes
+261	2947001|talk00.dat|1151|0x250A1	y a su séquito, que, siendo absolutamente invencible, acepte	y a su séquito, que acepten	Tratamiento del grupo
+263	2702001|talk00.dat|1172|0x255B1	llamado a al	llamado al	Errata
+264	2702002|talk00.dat|1173|0x2574D	llamado a al	llamado al	Errata
+265	2702003|talk00.dat|1174|0x25916	llamado a al	llamado al	Errata
+267	2703001|talk00.dat|1176|0x25BFA	llamado a al	llamado al	Errata
+265	2702003|talk00.dat|1174|0x25916	¡¿Otra vez vosotros?!	¡¿Otra vez ustedes?!	Naturalidad y fidelidad contextual
+265	2702003|talk00.dat|1174|0x25916	¿Hasta cuándo pensáis obligarme	¿Hasta cuándo piensan obligarme	Naturalidad y fidelidad contextual
+265	2702003|talk00.dat|1174|0x25916	¡Voy a ayudaros ahora mismo!	¡Voy a ayudarlos ahora mismo!	Naturalidad y fidelidad contextual
+266	2702004|talk00.dat|1175|0x25A9A	¡¿Necesitáis ayuda?!	¡¿Necesitan ayuda?!	Naturalidad y fidelidad contextual
+266	2702004|talk00.dat|1175|0x25A9A	¡Qué poco valor tenéis!	¡Qué poco valor tienen!	Naturalidad y fidelidad contextual
+267	2703001|talk00.dat|1176|0x25BFA	¡¿Necesitáis ayuda?!	¡¿Necesitan ayuda?!	Naturalidad y fidelidad contextual
+276	2736001|talk00.dat|1185|0x26A70	que hace callar hasta a los niños que lloran	tan temible que hace callar hasta a un niño que llora	Naturalidad y fidelidad contextual
+279	2793001|talk00.dat|1188|0x26E18	Parece que la llamada no conecta	Parece que no se establece la comunicación	Naturalidad y fidelidad contextual
+287	3003003|talk00.dat|1256|0x274FE	¡No sé qué hacer si me hablas tanto, colega!	¡Me pones en un aprieto si sigues hablándome tanto, colega!	Naturalidad y fidelidad contextual
+294	3005001|talk00.dat|1263|0x27818	Te haremos soñar largo y tendido con cosas divertidas.	Haremos que disfrutes de los sueños más placenteros.	Naturalidad y fidelidad contextual
+298	3005012|talk00.dat|1267|0x27A23	Lávate la cara y vuelve a intentarlo.	Vuelve cuando estés en condiciones de pagar.	顔を洗って出直す: volver preparado, contexto de falta de HL
+301	3005041|talk00.dat|1270|0x27B0C	hasta mañana por la mañana	hasta el amanecer	Naturalidad y fidelidad contextual
+304	3006001|talk00.dat|1273|0x27C08	Soy un adivino que predice la fortuna de los objetos. Te adivinaré la fortuna del objeto en el que ahora mismo estás adentrándote...	Soy un adivino de objetos. Te leeré la fortuna del objeto en el que te encuentras...	Descripción del servicio, no entrada en progreso
+309	3007001|talk00.dat|1278|0x27E85	Soy un adivino que predice la fortuna de los objetos. Te adivinaré la fortuna del objeto en el que ahora mismo estás adentrándote...	Soy un adivino de objetos. Te leeré la fortuna del objeto en el que te encuentras...	Descripción del servicio, no entrada en progreso
+312	3008001|talk00.dat|1281|0x2803A	Soy un adivino que predice la fortuna de los objetos. Te adivinaré la fortuna del objeto en el que ahora mismo estás adentrándote...	Soy un adivino de objetos. Te leeré la fortuna del objeto en el que te encuentras...	Descripción del servicio, no entrada en progreso
+315	3009001|talk00.dat|1284|0x281ED	Soy un adivino que predice la fortuna de los objetos. Te adivinaré la fortuna del objeto en el que ahora mismo estás adentrándote...	Soy un adivino de objetos. Te leeré la fortuna del objeto en el que te encuentras...	Descripción del servicio, no entrada en progreso
+327	3016100|talk00.dat|1296|0x2887C	No sabéis nada bien...	No saben nada bien...	Naturalidad y fidelidad contextual
+338	3022000|talk00.dat|1307|0x28F58	Sí que os sobra el tiempo. Me dais pena, así que os haré compañía.	Sí que les sobra el tiempo. Me dan pena, así que les haré compañía.	Naturalidad y fidelidad contextual
+339	3022100|talk00.dat|1308|0x28FDE	¿Habéis conseguido matar el aburrimiento? Cuando volváis a aburriros, venid a jugar.	¿Han conseguido matar el aburrimiento? Cuando vuelvan a aburrirse, vengan a jugar.	Naturalidad y fidelidad contextual
+341	3023100|talk00.dat|1310|0x29101	Vosotros también sois bastante viscosos. No sois unos cualquiera...	Ustedes también son bastante viscosos. No son unos cualquiera...	Naturalidad y fidelidad contextual
+354	3030000|talk00.dat|1323|0x298F2	Chúpame hasta los huesos.	Chúpame hasta el último hueso.	Naturalidad y fidelidad contextual
+355	3030100|talk00.dat|1324|0x2994A	¿Había algo de sustancia?	¿Te he dado algo que roer?	骨がある: juego entre dureza y hueso
+357	3031100|talk00.dat|1326|0x29A35	sin dejar que perciban tu presencia	sin dejar que note tu presencia	Naturalidad y fidelidad contextual
+387	3037005|talk00.dat|1356|0x2AC0F	sobre un personaje que ya ha realizado uno	sobre un personaje que ya está usando Magichange	Magichange 2: sobre personaje en transformación previa
+387	3037005|talk00.dat|1356|0x2AC0F	las características del monstruo que realiza el Magichange 2	los rasgos del monstruo que realiza el Magichange 2	特性: rasgos
+390	3037003|talk00.dat|1359|0x2B07B	sobre un personaje que ya ha realizado uno	sobre un personaje que ya está usando Magichange	Magichange 2: sobre personaje en transformación previa
+390	3037003|talk00.dat|1359|0x2B07B	las características del monstruo que realiza el Magichange 2	los rasgos del monstruo que realiza el Magichange 2	特性: rasgos
+394	3038003|talk00.dat|1363|0x2B494	Mientras yo esté aquí, solo podrás hacer un cambio, pero a cambio te lo haré gratis.	Cuando me encuentres aquí, solo podrás cambiar el color una vez, pero te lo haré gratis.	Naturalidad y fidelidad contextual
+407	4500006|talk00.dat|1392|0x2BCF8	un cartón con su autógrafo	una cartulina con su autógrafo	色紙: cartulina de autógrafos
+416	4500015|talk00.dat|1401|0x2C121	ahora estoy en una pequeña escapada de casa	me he escapado de casa por un tiempo	Naturalidad y fidelidad contextual
+417	4500016|talk00.dat|1402|0x2C181	¿Eso me descalifica como demonio?	¿Eso significa que no sirvo como demonio?	Naturalidad y fidelidad contextual
+423	4500022|talk00.dat|1408|0x2C3CD	es importante el espíritu de cometer una maldad cada día	lo importante es seguir el lema de una maldad al día	Naturalidad y fidelidad contextual
+428	4500027|talk00.dat|1413|0x2C575	eres un buen malhechor	sí que eres un malvado	Naturalidad y fidelidad contextual
+432	4600011|talk00.dat|1417|0x2C73A	¡Juguemos a la pilla! ¡Intenta atrapar al gran Axel!	¡Te reto a atraparme! ¡A ver si atrapas al gran Axel!	鬼ごっこ, formulación panhispánica
+433	4600012|talk00.dat|1418|0x2C8DE	¡Juguemos a la pilla! ¡Intenta atrapar al gran Axel!	¡Te reto a atraparme! ¡A ver si atrapas al gran Axel!	鬼ごっこ, formulación panhispánica
+434	4600020|talk00.dat|1419|0x2C987	¡¿Podrás seguir mi supervelocidad?!	¡¿Podrás seguirme el ritmo a supervelocidad?!	Naturalidad y fidelidad contextual
+435	4600030|talk00.dat|1420|0x2CA32	¡He cambiado de opinión sobre ti!	¡Te había subestimado!	Naturalidad y fidelidad contextual
+436	4600040|talk00.dat|1421|0x2CB56	¡Q-qué persistentes sois! ¿Tanto os gusta el gran Axel?	¡Q-qué persistentes son! ¿Tanto les gusta el gran Axel?	Naturalidad y fidelidad contextual
+449	4601111|talk00.dat|1434|0x2D469	Has conseguido superar el desafío de este «Prinny del escondite»	Has conseguido superar la prueba de este «Prinny del escondite»	Naturalidad y fidelidad contextual
+456	4602060|talk00.dat|1441|0x2D811	Qué carácter tan problemático tengo.	Qué manera de ser tan complicada la mía.	Naturalidad y fidelidad contextual
+460	4602100|talk00.dat|1445|0x2D995	¿Me estáis viendo?	¿Me están viendo?	Naturalidad y fidelidad contextual
+464	4603040|talk00.dat|1449|0x2DB1B	¡A mí encantar el sukiyaki, sííí!	¡A mí encantar sukiyaki, sííí!	Conservar habla deliberadamente no gramatical
+477	4800001|talk00.dat|1462|0x2E047	amarnos sin cambiar durante toda la vida	amarnos toda la vida sin que cambie nuestro amor	Naturalidad y fidelidad contextual
