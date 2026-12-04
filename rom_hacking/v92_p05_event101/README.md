@@ -16,7 +16,7 @@ La lógica equivalente a P04 se ejecutó localmente sobre SCRIPTPACK recuperado 
 ## Reproducción
 Desde raíz, con archivos locales de origen verificados:
 ```sh
-python rom_hacking/v92_p05/apply_event101.py SCRIPTPACK.DAT START_JP_V91_P01.dec SCRIPTPACK_EVENT101_TEST.DAT --allow-experimental
+python rom_hacking/v92_p05_event101/apply_event101.py SCRIPTPACK.DAT START_JP_V91_P01.dec SCRIPTPACK_EVENT101_TEST.DAT --allow-experimental
 ```
 
 No se distribuye el SCRIPTPACK original ni reconstruido completo. No se ha integrado en la ISO. La semántica de 02 y el botón círculo, dimensiones y métricas deben validarse en PPSSPP. El alcance es un evento completo de 1704, no la traducción final del juego. Los restantes grupos deben tener correspondencia nativa explícita; no aplicar automáticamente a elecciones o variables, ni a campos de menús. Ver [QA_EVENT101.json](QA_EVENT101.json) y [EVENT101_PLAN.json](EVENT101_PLAN.json).
