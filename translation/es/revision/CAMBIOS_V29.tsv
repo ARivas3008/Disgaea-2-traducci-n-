@@ -200,3 +200,8 @@ indice_lote	clave	anterior	nuevo	criterio
 230	1460|talk00.dat|1699|0x45EDB	¡¡Os mataré a todos!!	¡¡Los mataré a todos!!	Fidelidad y naturalidad contextual
 230	1460|talk00.dat|1699|0x45EDB	¿Estáis todos bien?	¿Están todos bien?	Fidelidad y naturalidad contextual
 230	1460|talk00.dat|1699|0x45EDB	¡Bien, me uniré a vosotros!	¡Bien, me uniré a ustedes!	Fidelidad y naturalidad contextual
+38	2003016|talk17_jp.dat|25|0x44C3	la madama de un bar de Ginza	la encargada de un bar de Ginza	Evitar connotación no sustentada de madama; mantener alusión de Ginza
+75	2003062|talk17_jp.dat|84|0x5C3F	¡Así podré viajar en tren sin pagar y con toda la cara!	¡Así podré viajar en tren sin pagar, y a plena vista!	堂々と: abiertamente
+215	1474|talk00.dat|1667|0x42544	no es que me gusten las princesas, es que tú me...	no es que me gusten las princesas, sino que tú me...	Restituir contraste de confesión interrumpida
+230	1460|talk00.dat|1699|0x45EDB	¡Gracias por cubrirme, hermano! [￥] Te lo agradezco.	¡Bien hecho cubriéndome, hermano! [￥] Gracias.	ナイスカバー: elogio seguido de agradecimiento
+229	1459|talk00.dat|1697|0x455D3	pero quieres luchar contra mí, ¿no?	pero tú quieres luchar contra mí, ¿no?	Distinguir destinatario individual de grupo invocador
