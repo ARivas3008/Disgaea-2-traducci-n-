@@ -9975,7 +9975,7 @@ Interlocutor no identificado (rostro 2989): Dicen que han vuelto a cancelar Guer
 
 [Evento 2003016 | talk17_jp.dat | registro 25 | 0x44C3 | 4 ocurrencias]
 Axel: Maldición. Con la oportunidad tan buena que era...
-Interlocutor no identificado (rostro 3023): Un simple papel protagonista no supone pérdida alguna para una gran actriz como yo. Si lo desea, le cederé mi próximo papel protagonista, aunque sea el de la madama de un bar de Ginza.
+Interlocutor no identificado (rostro 3023): Un simple papel protagonista no supone pérdida alguna para una gran actriz como yo. Si lo desea, le cederé mi próximo papel protagonista, aunque sea el de la encargada de un bar de Ginza.
 
 [Evento 2003017 | talk17_jp.dat | registro 26 | 0x45B9 | 4 ocurrencias]
 Interlocutor no identificado (rostro 2989): Noticias fabricadas, errores informativos, cobertura tendenciosa... La televisión demoníaca está que arde. Me entran escalofríos de emoción.
@@ -10108,7 +10108,7 @@ Interlocutor no identificado (rostro 2981): Esa directora siempre te trae trabaj
 
 [Evento 2003062 | talk17_jp.dat | registro 84 | 0x5C3F | 4 ocurrencias]
 Axel: Sí. Reconoce el talento de tu hermano.
-Interlocutor no identificado (rostro 2981): ¡Qué genial eres, hermano! ¡Yo también quiero ser un héroe oscuro! ¡Así podré viajar en tren sin pagar y con toda la cara!
+Interlocutor no identificado (rostro 2981): ¡Qué genial eres, hermano! ¡Yo también quiero ser un héroe oscuro! ¡Así podré viajar en tren sin pagar, y a plena vista!
 
 [Evento 2003063 | talk17_jp.dat | registro 85 | 0x5D00 | 4 ocurrencias]
 Interlocutor no identificado (rostro 2981): ¡Hermano, enséñame el guion!
@@ -11121,7 +11121,7 @@ Rozalin: Vaya. ¿Así que era eso? Que te gusten tanto las princesas revela unos
 Adell: ¡No, no! ¡Yo nunca he dicho eso!
 
 [Evento 1474 | talk00.dat | registro 1667 | 0x42544 | DL_JP_00.EDAT]
-Adell: ...A-además, no es que me gusten las princesas, es que tú me...
+Adell: ...A-además, no es que me gusten las princesas, sino que tú me...
 Rozalin: ¡N-necio! ¡¿A qué viene decir eso tan de repente?!
 Hanako: Sí, sí, ya sabemos que son una pareja de tórtolos idiotas. ¿Podrías ocuparte de esta princesa?
 
@@ -11308,7 +11308,7 @@ Hanako: Ahora solo falta echar esto. ♪ ¡Bien! Por una vez voy a recitar el co
 Gig: ¡JI, JA, JA, JA, JA! ¡¿Quién demonios me ha invocado?! ¡Ya que han invocado al incomparable e invencible gran Gig, supongo que estarán preparados para las consecuencias! ¡Eh! ¿Quién ha sido? ¡Que salga de una maldita vez!
 Hanako: ¡H-hermano!
 Adell: Hanako, déjalo en manos de tu hermano. Yo soy quien te ha invocado.
-Gig: ¿Ah? Pensaba que aparecería alguien impresionante y no eres más que un insecto miserable. Qué aburrimiento. No sé para qué me han invocado, pero quieres luchar contra mí, ¿no? ¡Atácame de una maldita vez! ¡A un pringado como tú lo mato con una sola mano!
+Gig: ¿Ah? Pensaba que aparecería alguien impresionante y no eres más que un insecto miserable. Qué aburrimiento. No sé para qué me han invocado, pero tú quieres luchar contra mí, ¿no? ¡Atácame de una maldita vez! ¡A un pringado como tú lo mato con una sola mano!
 Adell: ¡Eso es justamente lo que quiero!
 
 [Evento 1460 | talk00.dat | registro 1699 | 0x45EDB | DL_JP_00.EDAT]
@@ -11322,7 +11322,7 @@ Rozalin: Adell, lo tuyo no tiene remedio... No sirves para nada.
 Adell: P-pero es que...
 Gig: Ya me he hartado de este sitio tan aburrido. Oye, tú. Ya va siendo hora de que devuelvas al gran Gig a su mundo.
 Adell: B-bueno, respecto a eso... Soy un aprendiz de invocador. Puedo invocar, pero no devolver a nadie.
-Hanako: ¡Gracias por cubrirme, hermano! [￥] Te lo agradezco.
+Hanako: ¡Bien hecho cubriéndome, hermano! [￥] Gracias.
 Gig: ¡¡¡¿CÓMO DEMONIOS QUE ME INVOCAN Y NO PUEDEN DEVOLVERME?!!! Je, je, je... ¡JI, JA, JA, JA, JA! ¡Voy a hacer pedazos este mundo! ¡¡Los mataré a todos!!
 Adell: ...¿Están todos bien?
 Gig: ¿Q-qué demonios? Mi ataque no ha surtido efecto...
