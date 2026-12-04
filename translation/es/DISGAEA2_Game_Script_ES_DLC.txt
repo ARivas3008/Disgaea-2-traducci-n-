@@ -1,9 +1,9 @@
 DISGAEA 2 PORTABLE
-GUION ESPAÑOL CONSOLIDADO — REVISION EDITORIAL 2 — V22
+GUION ESPAÑOL CONSOLIDADO — REVISIÓN EDITORIAL V30 / AUDITORÍA V31
 
 Traducción directa del japonés. ISO ULJS00183 y DLC japoneses.
 Fuente: script/DISGAEA2_Game_Script_JP_DLC.txt (blob 432745937bc609b6cb23f56b2adc2e2eda58ac2f).
-Estructura, secciones y variantes según la extracción japonesa; atribuciones inferidas se conservan como tales. Los 1704 registros del inventario están presentes. Se mantienen las secciones sin diálogo independiente confirmado; no se reconstruyen con el inglés. Los símbolos de control se conservan para auditoría, no para reinserción directa. La revisión filológica integral está pendiente; esta revisión incluye normalización de términos y correcciones localizadas contrastadas con el japonés.
+Estructura, secciones y variantes según la extracción japonesa; atribuciones inferidas se conservan como tales. Los 1704 registros del inventario están presentes. Se mantienen las secciones sin diálogo independiente confirmado; no se reconstruyen con el inglés. Los símbolos de control se conservan para auditoría, no para reinserción directa. El recorrido editorial del inventario recuperado se cerró en V30. V31 comprueba estructura y correspondencias; quedan pendientes el cotejo exhaustivo del parche existente, las referencias culturales y terminología no resueltas, la certificación binaria y las pruebas en PPSSPP.
 
 ÍNDICE
 [CMP01] Prólogo y apertura
