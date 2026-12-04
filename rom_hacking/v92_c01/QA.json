@@ -1,0 +1,41 @@
+{
+  "version": "V92-C01",
+  "master_blob": "95feb2905f2f15e8c5ab4dd67d56ef2b9c945a45",
+  "source_sha256": "9fdf5b66163047b999d84519a8e26d4c1405a4471d3bed3b1c1b9183f1d68812",
+  "source_bytes": 3362798,
+  "inputs": {
+    "p06": {
+      "sha256": "c176574b226dfe92747687b14e6a9e59233d0b53279215618ad2ad1ba6583fe2",
+      "records": 1514
+    },
+    "p06b": {
+      "sha256": "3d41572c81074952d61e783265fc0fefbe40b1cfc4d79ee588c48afc2f6b3190",
+      "records": 425
+    },
+    "event101": {
+      "sha256": "813da08e873b23058e79b8caa7be78b9b40c7807fc2cdfe27689115362baa66c",
+      "records": 1
+    },
+    "p07a": {
+      "sha256": "5994d913b8ad1c2f18ad2e4141fa9d72270ae1848efd6cabd86d09752def18ff",
+      "records": 2
+    }
+  },
+  "output_sha256": "4c440480b77fd498e6e02aff8d484d586efa77c9b1f2cc0add6cdde02517be2a",
+  "output_bytes": 3402061,
+  "records_modified": 1942,
+  "talk_files": 17,
+  "other_records_unchanged": 12206,
+  "other_members_unchanged": 17,
+  "unique_simple": 155,
+  "unique_complete_scenes": 2,
+  "unique_partial_scenes": 1,
+  "unique_fully_reinserted": 157,
+  "narrative_inventory": 1704,
+  "overlap_count": 0,
+  "local_delta_sha256": "ee9a185014f01d655d6b6b8604913a331e0e165a683dfe628a58a2c28f4e699e",
+  "local_zip_sha256": "5dca5b9ebee49f744d5dfa245030d860fe8b94f2dfacc82c8f73f9c0ef06c06b",
+  "verification": "Four independent outputs regenerated locally from original ISO using master-derived text, matched all four published hashes. Consolidated by native keys; verified every TALK record, directory and member. Standalone local delta applicator executed against original ISO and output matched byte for byte. Repository consolidate.py is equivalent merger, not yet invoked end-to-end.",
+  "runtime_certified": false,
+  "release_ready": false
+}
