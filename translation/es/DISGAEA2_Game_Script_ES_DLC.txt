@@ -7253,11 +7253,11 @@ Parece que se está celebrando una boda. En medio de un ambiente solemne, resuen
 Novio y novia: «Juramos ayudarnos tanto en la salud como en la enfermedad y amarnos toda la vida sin que cambie nuestro amor».
 
 [Evento 4800002 | talk00.dat | registro 1463 | 0x2E154 | 1 ocurrencia]
-Parece que se está celebrando una boda. En medio de un ambiente belicoso, resuenan las palabras de los votos...
-Novio y novia: «¡Nosotros, los esposos, juramos aquí vivir juntos para la batalla y morir juntos en ella! ¡Muerte a la traición! ¡Acero contra el odio!»
+Parece que se está celebrando una boda. En medio de un ambiente cargado de hostilidad, resuenan las palabras de los votos...
+Novio y novia: «¡Nosotros, los esposos, juramos aquí vivir juntos para la batalla y morir juntos en ella! ¡Muerte a la traición! ¡Al odio, la espada!»
 
 [Evento 4800003 | talk00.dat | registro 1464 | 0x2E269 | 1 ocurrencia]
-Parece que se está celebrando una boda. En medio de un ambiente apático, resuenan las palabras de los votos...
+Parece que se está celebrando una boda. En medio de un ambiente de total desgana, resuenan las palabras de los votos...
 Novio y novia: «¿Y por qué tenemos que casarnos nosotros...? ¡Como si existiera el amor entre los demonios!»
 
 [Evento 4800004 | talk00.dat | registro 1465 | 0x2E376 | 1 ocurrencia]
@@ -7266,23 +7266,23 @@ Novio y novia: «¡Ah, qué más dan los votos! ¡Ya no puedo aguantar más! ¡�
 
 [Evento 4800005 | talk00.dat | registro 1466 | 0x2E485 | 1 ocurrencia]
 Parece que se está celebrando una boda. En medio de un ambiente inquietante, resuenan las palabras de los votos...
-Novio y novia: «Juramos odiarnos tanto en la salud como en la enfermedad y matarnos mutuamente durante toda la vida, sin cambiar jamás.»
+Novio y novia: «Juramos odiarnos tanto en la salud como en la enfermedad y matarnos el uno al otro durante toda nuestra vida, sin que cambie nuestro odio.»
 
 [Evento 4800006 | talk00.dat | registro 1467 | 0x2E594 | 1 ocurrencia]
-Parece que se está celebrando una boda. En medio de un ambiente animado y deportivo, resuenan las palabras de los votos...
+Parece que se está celebrando una boda. En medio de un ambiente de entusiasmo deportivo, resuenan las palabras de los votos...
 Novio y novia: «¡Todos los deportistas aquí presentes juramos competir con honor, respetando el espíritu deportivo y luchando limpiamente!»
 
 [Evento 4800007 | talk00.dat | registro 1468 | 0x2E69F | 1 ocurrencia]
-Parece que se está celebrando una boda. En medio de un ambiente impregnado del aroma de los melocotoneros, resuenan las palabras de los votos...
+Parece que se está celebrando una boda. En medio de un ambiente impregnado del aroma de los melocotones, resuenan las palabras de los votos...
 Novio y novia: «¡Juramos ante el cielo! Aunque nosotros, los esposos, hayamos nacido en días distintos, ¡deseamos morir el mismo día y a la misma hora!»
 
 [Evento 4800008 | talk00.dat | registro 1469 | 0x2E7AA | 1 ocurrencia]
 Parece que se está celebrando una boda. En medio de un ambiente entrañable, resuenan las palabras de los votos...
-Novio y novia: «Promesa de meñique, si mientes, mil agujas te haré tragar. ♪ ¡Prometido queda! ♪»
+Novio y novia: «Promesa de meñique: si mientes, mil agujas te haré tragar. ♪ ¡Meñique sellado! ♪»
 
 [Evento 4800009 | talk00.dat | registro 1470 | 0x2E89F | 1 ocurrencia]
 Parece que se está celebrando una boda. En medio de un ambiente fanático, resuenan las palabras de los votos...
-Novio y novia: «¡Alzaos, demonios! ¡Transformad el odio en poder mágico y alzaos, demonios! ¡Salve, Zenon!»
+Novio y novia: «¡Álcense, demonios! ¡Transformen el odio en poder mágico y álcense, demonios! ¡Salve, Zenon!»
 
 [Evento 4800010 | talk00.dat | registro 1471 | 0x2E996 | 1 ocurrencia]
 Parece que se está celebrando una boda. ¡Entonces, para sorpresa de todos, ha nacido una nueva vida!
@@ -7306,7 +7306,7 @@ Mi dulce amor... [￥]
 ¡Muerte a los traidores!
 
 [Evento 4802007 | talk00.dat | registro 1478 | 0x2EB97 | 1 ocurrencia]
-Para un hombre, el matrimonio es la prueba de conformarse con una sola mujer durante el resto de su vida.
+Para un hombre, el matrimonio es una prueba: tener que conformarse con una sola mujer durante el resto de su vida.
 
 [Evento 4802008 | talk00.dat | registro 1479 | 0x2EC01 | 1 ocurrencia]
 ¿De verdad habrá sido buena idea?
@@ -7333,7 +7333,7 @@ Je, je, je, qué apetitoso... [￥]
 ¡Te mataré...!
 
 [Evento 4804006 | talk00.dat | registro 1487 | 0x2EDF5 | 1 ocurrencia]
-Primero contrataré un seguro de vida por una buena suma...
+Primero, un seguro de vida con una indemnización bien jugosa...
 
 [Evento 4804007 | talk00.dat | registro 1488 | 0x2EE3F | 1 ocurrencia]
 El matrimonio es la tumba de la vida.
@@ -7348,7 +7348,7 @@ Je, je, qué felicidad... [￥]
 Parece un sueño haber conseguido casarme de verdad.
 
 [Evento 4900001 | talk00.dat | registro 1492 | 0x2EF35 | 1 ocurrencia]
-Vaya, para ser un Inocente, parece que tienes bastante potencial. Yo haré aflorar tus capacidades.
+Vaya, para ser un Inocente, parece que tienes bastante potencial. Permíteme ayudarte a desarrollar ese potencial.
 
 [Evento 4900002 | talk00.dat | registro 1493 | 0x2EFCC | 1 ocurrencia]
 Je, je, je. Tú, el de ahí. Voy a hacerte unas modificaciones estupendas...
@@ -7369,10 +7369,10 @@ Je, je, je. Tú, el de ahí. Voy a hacerte unas modificaciones estupendas...
 ¡Sígueme si quieres hacerte todavía más fuerte, discípulo mío!
 
 [Evento 4900008 | talk00.dat | registro 1499 | 0x2F247 | 1 ocurrencia]
-¡Soy Inocencio, el mejor artista marcial bajo el cielo! ¡El entrenamiento del estilo Inocente es muy riguroso!
+¡Soy Inocencio, el mejor maestro de artes marciales del mundo! ¡El entrenamiento del estilo Inocente es muy riguroso!
 
 [Evento 4900009 | talk00.dat | registro 1500 | 0x2F2B7 | 1 ocurrencia]
-Ya no tengo nada que enseñarte... ¡Has alcanzado la maestría!
+Ya no tengo nada que enseñarte... ¡Ya dominas todo lo que podía enseñarte!
 
 [Evento 4900010 | talk00.dat | registro 1501 | 0x2F311 | 1 ocurrencia]
 Je, je. Es cuestión de tiempo que me superes.
@@ -7393,19 +7393,19 @@ S-si es para hacerme más fuerte... haz conmigo lo que quieras. [￥]
 ¡Se acerca el día en que superaré al legendario Dios de los Reyes Demonio!
 
 [Evento 4902006 | talk00.dat | registro 1507 | 0x2F4F7 | 1 ocurrencia]
-¡No pienso perder!
+¡Yo no pienso perder!
 
 [Evento 4902007 | talk00.dat | registro 1508 | 0x2F52F | 1 ocurrencia]
 ¿Qué habrá al final del camino hacia la fuerza? ¡Me haré fuerte para descubrirlo!
 
 [Evento 4902008 | talk00.dat | registro 1509 | 0x2F58F | 1 ocurrencia]
-¡Ja, ja, ja, ja! ¡Ya no siento que pueda perder contra nadie!
+¡Ja, ja, ja, ja! ¡Ya no creo que nadie pueda vencerme!
 
 [Evento 4902009 | talk00.dat | registro 1510 | 0x2F5E1 | 1 ocurrencia]
 ¡Sí, entrenador! ¡Me esforzaré! [￥]
 
 [Evento 4902010 | talk00.dat | registro 1511 | 0x2F627 | 1 ocurrencia]
-Bien, ya no me queda nada que aprender. Creo que va siendo hora de que el maestro estire la pata.
+Bien, ya no me queda nada que aprender. Creo que va siendo hora de hacer que el maestro estire la pata.
 
 [Evento 4606010 | talk00.dat | registro 1512 | 0x2F69D | 1 ocurrencia]
 Interlocutor no identificado (rostro 850): Hola, miau. ¡Vamos a jugar al escondite con Toro, miau! Si consigues encontrar a Toro diez veces en el Mundo de los Objetos, te dará un regalo, miau. ¡Que empiece el juego, miau!
@@ -7438,7 +7438,7 @@ Interlocutor no identificado (rostro 850): Has encontrado a Toro, miau. ¡Encuen
 Interlocutor no identificado (rostro 850): Has encontrado a Toro, miau. ¡Encuentra a Toro una vez más, miau! ¡Ya casi lo consigues, miau!
 
 [Evento 4606111 | talk00.dat | registro 1522 | 0x2FADD | 1 ocurrencia]
-Interlocutor no identificado (rostro 850): ¡Has encontrado a Toro diez veces, miau! ¡Increíble, has superado el escondite, miau! Ahora mismo te entregaré el regalo, miau.
+Interlocutor no identificado (rostro 850): ¡Has encontrado a Toro diez veces, miau! ¡Increíble, has ganado la partida de escondite, miau! Ahora mismo te entregaré el regalo, miau.
 Interlocutor no identificado [texto de sistema inferido]: ¡Adell ha recibido el «Manual secreto de Magichange»!
 Interlocutor no identificado (rostro 850): Toro piensa seguir jugando en el Mundo de los Objetos, miau. Si volvemos a encontrarnos, me gustaría que jugaras conmigo, miau.
 
@@ -7476,7 +7476,7 @@ Interlocutor no identificado (rostro 860): Me has descubierto, miau. ¡Encuéntr
 Interlocutor no identificado (rostro 860): Me has descubierto, miau. ¡Encuéntrame una vez más, miau! ¡Recta final, miau!
 
 [Evento 4607111 | talk00.dat | registro 1534 | 0x3015B | 1 ocurrencia]
-Interlocutor no identificado (rostro 860): Al final me has encontrado diez veces, miau. Je, je, je... ¡Has superado el escondite, miau! Ni yo puedo ocultar mi sorpresa, miau. ¡Toma esto como premio, miau!
+Interlocutor no identificado (rostro 860): Al final me has encontrado diez veces, miau. Je, je, je... ¡Has superado el escondite, miau! Ni siquiera yo puedo disimular mi sorpresa, miau. ¡Toma esto como premio, miau!
 Interlocutor no identificado [texto de sistema inferido]: ¡Adell ha recibido el «Manual secreto de Magichange»!
 Interlocutor no identificado (rostro 860): ¡Todavía no me he divertido lo suficiente en el Mundo de los Objetos, miau! Pienso seguir explorándolo, así que, si nos encontramos, volveremos a jugar, miau.
 
@@ -7489,70 +7489,70 @@ Adell: Otra vez un tipo que tiene toda la pinta de ser un idiota...
 Jefe intermedio: Soy un noble que ama por encima de todo la belleza y la fuerza, el barón de la belleza Vya...
 Rozalin: ¿Quién eres tú? ¿El jefe final?
 Adell: No, este como mucho llegará a jefe intermedio.
-Jefe intermedio: ¡¿J-j-jefe intermedio, decís?! ¡No se lo perdonaré! ¡No solo pretenden ver el final sin derrotar siquiera al jefe final, ahorrándose el trabajo, sino que además me tratan como a un jefe intermedio! ¡Necesitan un escarmiento! ¡Prepárense!
+Jefe intermedio: ¡¿J-j-jefe intermedio, dicen?! ¡No se lo perdonaré! ¡No solo pretenden ver el final sin derrotar siquiera al jefe final, ahorrándose el trabajo, sino que además me tratan como a un jefe intermedio! ¡Les hace falta un escarmiento! ¡Prepárense!
 
 [Evento 1410 | talk00.dat | registro 1598 | 0x3352B | 1 ocurrencia]
-Jefe intermedio: ¡¡NOOOOO!! ¡Que el barón de la belleza haya sido derrotado!
+Jefe intermedio: ¡¡NOOOOO!! ¡¿Cómo es posible que hayan derrotado al barón de la belleza?!
 Adell: No eres gran cosa.
-Jefe intermedio: ¡E-es una ilusión óptica! ¡Casualmente hoy tenía molestias de estómago!
+Jefe intermedio: ¡E-es una ilusión óptica! ¡Es que hoy tenía el estómago revuelto!
 Adell: Está bien que pongas excusas por haber perdido, pero ¿no tienes alguna mejor?
 Jefe intermedio: Por muchas molestias de estómago que tuviera, una derrota es una derrota. Muy bien. ¡Les concederé el deseo de ver el final!
 Rozalin: Podrías haberlo hecho desde el principio, en vez de hacernos perder el tiempo...
-Jefe intermedio: ¡Pues contemplen atentamente este final digno del patrimonio mundial, elegante y exquisito, solemne y majestuoso! ¡Que empiece la música! ♪
+Jefe intermedio: ¡Pues bien! ¡Elegante y exquisito! ¡Solemne y majestuoso! ¡Contemplen este final digno de ser patrimonio mundial! ¡Que empiece la música! ♪
 
 [Evento 1440 | talk00.dat | registro 1652 | 0x3B309 | 1 ocurrencia]
-Mao: Je, je, je... Hay que tener gustos raros para buscar voluntariamente la muerte. Tendré que diseccionarlo para ver qué clase de cerebro tiene.
-Raspberyl: Ya lo creo. Hay muchos que se dedican tanto al juego que casi acaban hechos unos despojos. Aquí les daré una lección con el puño de hierro del amor. Una hora de videojuegos al día, como máximo. Hay que cuidarse, ¿entendido?
-Champloo [etiqueta original: Sakakibara]: ¡La juventud consiste en no mirar atrás! ¡Que hierva la sangre, que se estremezca la carne y que se juegue sin descanso! Preparar un manjar con semejantes jóvenes es el deber de un maestro feroz... ¡y de un cocinero, a fe mía!
-Mao: ¡Deprisa! ¡No os quedéis atrás!
+Mao: Je, je, je... Hay que ser muy raro para buscar la muerte por voluntad propia. Tendré que diseccionarlo para ver qué clase de cerebro tiene.
+Raspberyl: Ya lo creo. Hay muchos que se dedican tanto al juego que casi acaban reducidos a una ruina humana. Aquí les daré una lección con el puño de hierro del amor. Una hora de videojuegos al día, como máximo. Hay que cuidarse, ¿entendido?
+Champloo [etiqueta original: Sakakibara]: ¡La juventud consiste en no mirar atrás! ¡Que hierva la sangre, que se estremezca la carne y que se juegue sin descanso! Convertir a semejantes jóvenes en un manjar es el deber de un maestro feroz... ¡y de un cocinero, a fe mía!
+Mao: ¡Deprisa! ¡No se queden atrás!
 
 [Evento 1441 | talk00.dat | registro 1657 | 0x3B600 | 1 ocurrencia]
 Rozalin: ¿Hm? ¿Qué sucede? De alguna parte llega un aroma delicioso...
 Adell: ¡¿Q-qué es eso?!
-Champloo [etiqueta original: Sakakibara]: ¡Ja, ja, ja, ja! ¿Sois vosotros los jóvenes prometedores que aspiran a dominar la senda del juego exhaustivo?
+Champloo [etiqueta original: Sakakibara]: ¡Ja, ja, ja, ja! ¿Son ustedes los jóvenes prometedores que aspiran a dominar la senda del juego exhaustivo?
 Adell: ¿L-la senda del juego exhaustivo? ¿De qué hablas?
 Champloo [etiqueta original: Sakakibara]: ¡Soy uno de los tres grandes maestros feroces que han venido de la Academia Demoníaca del Mal para transmitir la esencia de esa senda! ¡Maestro del Puño de Cocina, escuela del Fuego Vivo, rama del Caos! ¡Soy Champloo, encargado de Economía Doméstica de la Academia del Mal, a fe mía!
 Adell: ...Oye. ¿Y qué hacemos ahora con esto?
-Rozalin: No lo comprendo muy bien, mas ¿no querrá enseñarnos a cocinar? Aunque no necesito conocimientos culinarios. Cocinar es cosa de mis sirvientes.
+Rozalin: No lo comprendo muy bien, mas ¿no querrá enseñarnos a cocinar? Aunque no necesito conocimientos culinarios. La comida es algo que se manda preparar a otros.
 Champloo [etiqueta original: Sakakibara]: ¡¡ROTUNDAMENTE FALSO!! ¡La cocina es corazón! ¡Cocinar exige siempre arriesgar la vida! ¡La cocina es, en suma, la vida misma, a fe mía!
 Adell: Me parece que te desvías cada vez más de esa senda del juego exhaustivo... ¿A qué has venido?
 Rozalin: Así es. No es más que cocina. ¿Qué necesidad hay de tomárselo tan a pecho?
 Champloo [etiqueta original: Sakakibara]: ¡¿Cómo?! ¡¿No es más que cocina?! ¡Retira esas palabras! De lo contrario... ¡resolveremos esto en un duelo culinario, a fe mía!
-Rozalin: Si tanto insistes, ¡sea! ¡Yo, Rozalin, cuya preparación para el matrimonio es impecable, acepto tu desafío!
+Rozalin: Si tanto insistes, ¡sea! ¡Yo, Rozalin, que estoy perfectamente preparada para ser esposa, acepto tu desafío!
 Champloo [etiqueta original: Sakakibara]: ¡Pues vamos allá, a fe mía! ¡¡QUE COMIENCE EL DUELO CULINARIO!!
 Adell: ...Oigan, esto se está convirtiendo en otra clase de combate.
 
 [Evento 1442 | talk00.dat | registro 1659 | 0x3BBBE | 1 ocurrencia]
-Champloo [etiqueta original: Sakakibara]: ¡Ja, ja, ja! ¡Bravo! ¡He contemplado vuestra destreza! ¡Habéis cocinado admirablemente, a fe mía! ¡Ya no tengo nada que enseñaros! ¡Habéis alcanzado la maestría! ¡En adelante podréis ostentar el título de maestros adjuntos del Puño de Cocina, escuela del Fuego Vivo, rama del Caos!
+Champloo [etiqueta original: Sakakibara]: ¡Ja, ja, ja! ¡Bravo! ¡He contemplado su destreza! ¡Han cocinado admirablemente, a fe mía! ¡Ya no tengo nada que enseñarles! ¡Han alcanzado la maestría! ¡En adelante podrán ostentar el título de maestros adjuntos del Puño de Cocina, escuela del Fuego Vivo, rama del Caos!
 Rozalin: ¡Bien! ¡Así lo haré!
 Adell: ¡¿Vas a aceptar?!
-Champloo [etiqueta original: Sakakibara]: ¡Mas la senda de la cocina es la senda de los Shura! ¡Un viaje eterno sin fin! También yo me propongo continuar mi entrenamiento junto a vosotros, a fe mía.
-Interlocutor no identificado [texto de sistema inferido]: ¡Aunque nadie entiende muy bien qué está pasando, el profesor Champloo se ha unido al grupo!
+Champloo [etiqueta original: Sakakibara]: ¡Mas la senda de la cocina es la senda de los Shura! ¡Un viaje eterno sin fin! También yo me propongo continuar mi entrenamiento junto a ustedes, a fe mía.
+Interlocutor no identificado [texto de sistema inferido]: ¡Sin que se entienda muy bien qué está pasando, el profesor Champloo se ha unido al grupo!
 Adell: ...Oye, ¿y qué ha sido de esa senda del juego exhaustivo? Me muero de curiosidad.
 
 [Evento 1443 | talk00.dat | registro 1662 | 0x3BEBB | 1 ocurrencia]
-Interlocutor no identificado: Esperad un momento, vosotros.
-Raspberyl: ¿Sois vosotros? ¿Los alumnicidas que quieren que la profesora Raspberyl les enseñe la senda del juego exhaustivo? Vaya, tenéis buena cara. Me gustáis. Parece que con vosotros podría correr a toda velocidad hacia el sol poniente, hasta quedarme satisfecha. ¡Pues empecemos la clase enseguida!
+Interlocutor no identificado: Un momento, ustedes.
+Raspberyl: ¿Son ustedes? ¿Los alumnicidas que quieren que la profesora Raspberyl les enseñe la senda del juego exhaustivo? Vaya, tienen cara de gente decidida. Me caen bien. Parece que con ustedes podría correr a toda velocidad hacia el sol poniente hasta saciarme. ¡Pues empecemos la clase enseguida!
 Adell: ¡Espera, espera, espera! ¿Qué es eso de alumnos y clases? ¿De qué hablas?
 Rozalin: Así es. Y mostrarte tan descortés conmigo cuando acabamos de conocernos... Preséntate como es debido.
-Raspberyl: Uy, qué descuido el mío. Disculpad. ¡Soy Raspberyl, la legendaria maestra feroz que ha venido de la Academia Demoníaca del Mal a enseñar la senda del juego exhaustivo! ¡Vamos, confirmemos nuestro amor y amistad a puñetazos hasta quedar cubiertos de sangre!
+Raspberyl: Uy, qué descuido el mío. Disculpen. ¡Soy Raspberyl, la legendaria maestra feroz que ha venido de la Academia Demoníaca del Mal a enseñar la senda del juego exhaustivo! ¡Vamos, confirmemos nuestro amor y amistad a puñetazos hasta quedar cubiertos de sangre!
 Adell: ¿Cubiertos de sangre para confirmar el amor y la amistad? ...¿Qué opinas de esta tipa?
-Rozalin: ¿Será alguien de aficiones extravagantes? ¿O una necia apasionada como tú?
-Adell: ¡Soy apasionado, pero no necio!
-Raspberyl: ¡Eh, parad! ¡Hay que tener descaro para mantener relaciones indecorosas entre sexos a plena luz del día y delante de una profesora! ¿Sois reincidentes?
+Rozalin: ¿Será una de esas personas de aficiones ridículas? ¿O una cabeza caliente e idiota como tú?
+Adell: ¡Soy un apasionado, pero no un idiota!
+Raspberyl: ¡Eh, paren! ¡Hay que tener descaro para mantener relaciones indecorosas entre sexos a plena luz del día y delante de una profesora! ¿Son reincidentes?
 Adell: ¡¿C-c-cómo?! ¡¿Qué estás diciendo?!
 Rozalin: ¡N-necia! ¿Qué relaciones indecorosas ni qué nada? Adell y yo no hacíamos sino discutir...
-Raspberyl: ¡No! ¡A mí no me engañáis! ¡Aunque el sol del cielo lo pasara por alto, la profesora Raspberyl no lo dejará pasar! ¡Esa cercanía! ¡Ese calor! ¡Y esas miradas ardientes que os dirigís! ¡Sin duda sois una «pareja en carne y hueso», como la que vi en la enciclopedia!
+Raspberyl: ¡No! ¡A mí no me engañan! ¡Aunque el mismísimo sol los dejara pasar, la profesora Raspberyl no lo hará! ¡Esa cercanía! ¡Ese calor! ¡Y esas miradas ardientes que se dirigen! ¡Sin duda son una «pareja en carne y hueso», como la que vi en la enciclopedia!
 Rozalin: ¡N-no, no es cierto! ¡¿Por qué habría de estar yo, de noble linaje demoníaco, con un humano...?!
-Raspberyl: ¿Un demonio y un humano? ¡Oh! ¡Eso sí que es lo más raro entre lo raro! ¡¿Un «amor prohibido en carne y hueso»?! ¡Increíble! ¡Dadme un autógrafo cuando termine la clase!
+Raspberyl: ¿Un demonio y un humano? ¡Oh! ¡Eso sí que es lo más raro entre lo raro! ¡¿Un «amor prohibido en carne y hueso»?! ¡Increíble! ¡Denme un autógrafo cuando termine la clase!
 Rozalin: ¡Q-que te estoy diciendo que no es cierto!
 Adell: ...Date por vencida. Parece inútil decirle nada.
-Raspberyl: Quién diría que habíais madurado tanto sin que me diera cuenta. ¡Qué orgullosa está vuestra profesora! ¡Pero tampoco pienso quedarme atrás en cuestiones de amor! ¡Pasemos tres días y tres noches hablando de amor sin pegar ojo!
+Raspberyl: Quién diría que habían madurado tanto sin que me diera cuenta. ¡Qué orgullosa está su profesora! ¡Pero tampoco pienso quedarme atrás en cuestiones de amor! ¡Pasemos tres días y tres noches hablando de amor sin pegar ojo!
 
 [Evento 1444 | talk00.dat | registro 1664 | 0x3C6CE | 1 ocurrencia]
-Adell: Uf, uf... Ha conseguido tenernos aquí tres días y tres noches de verdad. Qué tipo tan aterrador.
+Adell: Uf, uf... Ha conseguido tenernos aquí tres días y tres noches de verdad. Qué mujer tan aterradora.
 Rozalin: Uf, uf... ¿Por qué hemos de padecer semejante suplicio?
-Raspberyl: Je, je, je. Gracias a vosotros he sudado a gusto. Eso es lo que se llama el sudor de la juventud. Ya no tengo nada que enseñaros. Parece que ha llegado la hora de partir.
+Raspberyl: Je, je, je. Gracias a ustedes he sudado a gusto. ¡Esto sí que es el sudor de la juventud! Ya no tengo nada que enseñarles. Parece que ha llegado la hora de partir.
 Adell: (Uf... ¿Por fin nos dejará libres?)
 Rozalin: (Un baño... Necesito un baño, ante todo.)
 Raspberyl: ¡De ahora en adelante ya no seremos maestra feroz y alumnicidas, sino compañeros predicadores del amor, y seguiremos viajando juntos!
@@ -7560,17 +7560,17 @@ Interlocutor no identificado [texto de sistema inferido]: ¡Sin que nadie se lo 
 Adell: Y-ya me da igual, pero ¿no habías venido a enseñar la senda del juego exhaustivo?
 
 [Evento 1445 | talk00.dat | registro 1667 | 0x3C9FE | 1 ocurrencia]
-Interlocutor no identificado: Llegáis tarde. Os estaba esperando.
+Interlocutor no identificado: Llegan tarde. Ya estaba harto de esperar.
 Adell: ¡¿Quién eres?!
-Mao: «¿Quién eres?», ¿eh? Una frase vulgar y trillada. Mas su sonido rebosa confianza. Está llena de la presunción de quien cree que ya no queda nadie en el mundo capaz de vencerle.
+Mao: «¿Quién eres?», ¿eh? Una frase corriente y trillada. Mas su sonido rebosa confianza. Está llena de la presunción de quien cree que ya no queda nadie en el mundo capaz de vencerle.
 Adell: ¡...!
-Mao: Je, je, je... No deberíais confundir mi persona con los individuos contra los que habéis combatido hasta ahora. Aunque yo mismo lo diga, ¡soy el enemigo más poderoso del universo! ¡La última estación del juego exhaustivo! ¡El Superrey Demonio que supera a los Superreyes Demonio! ¡El director general de la Academia Demoníaca del Mal!
-Adell: Vaya, solo era otro personaje idiota. Qué desperdicio haberme asustado siquiera un instante.
+Mao: Je, je, je... No deberían ponerme al mismo nivel que los tipos contra los que han combatido hasta ahora. Aunque yo mismo lo diga, ¡soy el enemigo más poderoso del universo! ¡La última estación del juego exhaustivo! ¡El Superrey Demonio que supera a los Superreyes Demonio! ¡El director general de la Academia Demoníaca del Mal!
+Adell: Vaya, solo era otro personaje idiota. Y yo que me asusté por un instante. ¡Qué pérdida de tiempo!
 Mao: ¡Ja, ja, ja, ja! ¡No podrás seguir hablando así mucho tiempo! Veamos cuánto has avanzado en el juego. ¡Ante este cerebro de índice de maldad de 1 800 000, cualquiera queda como si estuviera desnudo!
 Rozalin: ...¿No será una mera fantasía?
-Mao: ¡Abuelo! ¡Los datos de estos tipos!
+Mao: ¡Viejo! ¡Los datos de estos tipos!
 Interlocutor no identificado: Sí, joven amo. Previendo algo así, he preparado los datos del señor Adell, la señorita Rozalin y sus acompañantes.
-Adell: ¡Pero si no piensas nada por ti mismo! ¡¿Dónde está ese cerebro de un millón ochocientos mil?!
+Adell: ¡Pero si no piensas nada por ti mismo! ¡¿Y dónde quedó ese cerebro con un índice de maldad de un millón ochocientos mil?!
 Mao: Je, je, je. Hacer que los demás actúen sin moverme yo mismo: esa es precisamente la prueba de mi índice de maldad de 1 800 000. Vaya, estos datos... Tu fuerza es tal como había previsto. Más importante aún: pese a que en Veldime todos los humanos se han convertido en demonios, por alguna razón solo tú no te has transformado... Este punto merece especial atención. Jaa, jaa...
 Adell: ¿Q-qué pasa? Respiras muy deprisa.
 Mao: No le des importancia. Solo estoy excitado.
@@ -7585,24 +7585,24 @@ Mao: ¡No, no, no! ¡Antes de nada hemos de regresar de inmediato a la Academia 
 Adell: ¡Tú...! ¡¿Todavía estás vivo?!
 Mao: ¡Naturalmente! ¡No es momento de estar muerto! ¡Al fin he encontrado al sujeto experimental ideal que llevaba tanto tiempo buscando!
 Adell: ¿S-sujeto experimental...?
-Mao: ¡Así es! Si utilizo tu cuerpo como sujeto experimental y aprovecho mi cerebro al dos mil por ciento, ¡hasta los dioses serán como bebés! ¡Podré crear el ser vivo más poderoso desde el comienzo de la era cósmica! Y no solo eso... ¡Así están las cosas! ¿Aceptarás ser mi sujeto experimental? ¡¡Pero si ya no está!! ¡E-espera! ¡No te dejaré escapar!
-Interlocutor no identificado [texto de sistema inferido]: ¡Unas horas después, Mao consiguió alcanzar como pudo a Adell y sus compañeros y se unió al grupo, casi llorando!
+Mao: ¡Así es! Si utilizo tu cuerpo como sujeto experimental y aprovecho mi cerebro al dos mil por ciento, ¡hasta los dioses serán como bebés! ¡Podré crear el ser vivo más poderoso desde el comienzo de la era cósmica! Y no solo eso... ¡Así están las cosas! ¿Aceptarás ser mi sujeto experimental? ¡¡Pero si ya se fueron!! ¡E-esperen! ¡No los dejaré escapar!
+Interlocutor no identificado [texto de sistema inferido]: ¡Unas horas después, Mao consiguió alcanzar a duras penas a Adell y sus compañeros y se unió al grupo, casi llorando!
 
 [Evento 1447 | talk00.dat | registro 1671 | 0x3D562 | 1 ocurrencia]
 Prinny: ¡Tomando como base al señor Rashō, líder de los Prinnies Shura, que dicen que fue pescado con las sardinas supremas recomendadas por el profesor gourmet Sakakibara!
 Mao: ¡El director de la Academia del Mal, Mao, con su cerebro de índice de maldad de 1 800 000, trazó los planos!
-Jennifer: ¡Jennifer, la mujer de talento que posee los mejores conocimientos médicos y científicos de la Tierra, se encargó de la mecánica!
+Jennifer: ¡Jennifer, la prodigiosa mujer que posee los mejores conocimientos médicos y científicos de la Tierra, se encargó de la mecánica!
 Interlocutor no identificado (rostro 7060): ¡Aramis, uno de los principales criadores de zombis del mundo demoníaco, transfirió el alma de Prinny Baal al señor Rashō!
 Interlocutor no identificado (rostro 230): ¡Priere, reina demonio y antigua exorcista, rezó: «Por favor, que funcione bien»!
-Interlocutor no identificado (rostro 220): ¡Marjoly, la más terrible y malvada de las brujas, miró de reojo a Aramis pensando «Quizá sea un poquito mono». [￥]!
+Interlocutor no identificado (rostro 220): ¡Marjoly, la más terrible y malvada de las brujas, miró de reojo a Aramis pensando «Quizá sea un poquito mono. [￥]»!
 Zetta: ¡Y Zetta, libro omnisciente y omnipotente que gobierna cuanto existe y rey demonio más poderoso de la historia, dio su aprobación diciendo que era increíble!
 Mao: ¡Uaaah! ¡El inevitable descontrol!
 Jennifer: ¡Oh! ¡El Pringer X: Gō ha empezado a moverse por su cuenta!
-Zetta: ¡No podemos con él! ¡Huid todos!
+Zetta: ¡No podemos con él! ¡Huyan todos!
 Adell: Justo cuando creía que por fin habíamos llegado al escenario de la auténtica y última batalla final... ¿Qué es esta comedia barata, metida con calzador?
 Rozalin: Resulta desalentador, y eso que estamos a punto de librar el último combate.
 Adell: Este tipo... ¡No es un simple personaje idiota!
-Rozalin: ¡Qué inmenso espíritu combativo! ¡Es como si el planeta entero temblara de miedo!
+Rozalin: ¡Qué inmensa aura de combate! ¡Es como si el planeta entero temblara de miedo!
 
 [Evento 1451 | talk00.dat | registro 1675 | 0x3DAB9 | 1 ocurrencia]
 Interlocutor no identificado (rostro 400):
@@ -7907,8 +7907,6 @@ Prueba
 [Evento 1471 | talk00.dat | registro 1715 | 0x3EDE1 | 1 ocurrencia]
 Interlocutor no identificado (rostro 420):
 Demo 1471
-
-Interlocutor no identificado:
 Evento previo al combate.
 
 Rozalin:
@@ -7927,8 +7925,6 @@ Prueba
 [Evento 1472 | talk00.dat | registro 1717 | 0x3EEE5 | 1 ocurrencia]
 Interlocutor no identificado (rostro 420):
 Demo 1472
-
-Interlocutor no identificado:
 Evento posterior al combate.
 
 Rozalin:
@@ -7939,8 +7935,6 @@ Prueba
 [Evento 1473 | talk00.dat | registro 1719 | 0x3EFA9 | 1 ocurrencia]
 Interlocutor no identificado (rostro 430):
 Demo 1473
-
-Interlocutor no identificado:
 Evento previo al combate.
 
 Rozalin:
@@ -7959,8 +7953,6 @@ Prueba
 [Evento 1474 | talk00.dat | registro 1721 | 0x3F0AD | 1 ocurrencia]
 Interlocutor no identificado (rostro 430):
 Demo 1474
-
-Interlocutor no identificado:
 Evento posterior al combate.
 
 Rozalin:
@@ -7971,8 +7963,6 @@ Prueba
 [Evento 1475 | talk00.dat | registro 1723 | 0x3F171 | 1 ocurrencia]
 Interlocutor no identificado (rostro 440):
 Demo 1475
-
-Interlocutor no identificado:
 Evento previo al combate.
 
 Rozalin:
@@ -7991,8 +7981,6 @@ Prueba
 [Evento 1476 | talk00.dat | registro 1725 | 0x3F275 | 1 ocurrencia]
 Interlocutor no identificado (rostro 440):
 Demo 1476
-
-Interlocutor no identificado:
 Evento posterior al combate.
 
 Rozalin:
@@ -8003,8 +7991,6 @@ Prueba
 [Evento 1477 | talk00.dat | registro 1727 | 0x3F339 | 1 ocurrencia]
 Interlocutor no identificado (rostro 450):
 Demo 1477
-
-Interlocutor no identificado:
 Evento previo al combate.
 
 Rozalin:
@@ -8023,8 +8009,6 @@ Prueba
 [Evento 1478 | talk00.dat | registro 1729 | 0x3F43D | 1 ocurrencia]
 Interlocutor no identificado (rostro 450):
 Demo 1478
-
-Interlocutor no identificado:
 Evento posterior al combate.
 
 Rozalin:
@@ -8035,8 +8019,6 @@ Prueba
 [Evento 1479 | talk00.dat | registro 1731 | 0x3F501 | 1 ocurrencia]
 Interlocutor no identificado (rostro 460):
 Demo 1479
-
-Interlocutor no identificado:
 Evento previo al combate.
 
 Rozalin:
@@ -8055,8 +8037,6 @@ Prueba
 [Evento 1480 | talk00.dat | registro 1733 | 0x3F605 | 1 ocurrencia]
 Interlocutor no identificado (rostro 460):
 Demo 1480
-
-Interlocutor no identificado:
 Evento posterior al combate.
 
 Rozalin:
@@ -8067,8 +8047,6 @@ Prueba
 [Evento 1481 | talk00.dat | registro 1735 | 0x3F6C9 | 1 ocurrencia]
 Interlocutor no identificado (rostro 470):
 Demo 1481
-
-Interlocutor no identificado:
 Evento previo al combate.
 
 Rozalin:
@@ -8087,8 +8065,6 @@ Prueba
 [Evento 1482 | talk00.dat | registro 1737 | 0x3F7CD | 1 ocurrencia]
 Interlocutor no identificado (rostro 470):
 Demo 1482
-
-Interlocutor no identificado:
 Evento posterior al combate.
 
 Rozalin:
@@ -8099,8 +8075,6 @@ Prueba
 [Evento 1483 | talk00.dat | registro 1739 | 0x3F891 | 1 ocurrencia]
 Interlocutor no identificado (rostro 480):
 Demo 1483
-
-Interlocutor no identificado:
 Evento previo al combate.
 
 Rozalin:
@@ -8119,8 +8093,6 @@ Prueba
 [Evento 1484 | talk00.dat | registro 1741 | 0x3F995 | 1 ocurrencia]
 Interlocutor no identificado (rostro 480):
 Demo 1484
-
-Interlocutor no identificado:
 Evento posterior al combate.
 
 Rozalin:
@@ -8131,8 +8103,6 @@ Prueba
 [Evento 1485 | talk00.dat | registro 1743 | 0x3FA59 | 1 ocurrencia]
 Interlocutor no identificado (rostro 490):
 Demo 1485
-
-Interlocutor no identificado:
 Evento previo al combate.
 
 Rozalin:
@@ -8151,8 +8121,6 @@ Prueba
 [Evento 1486 | talk00.dat | registro 1745 | 0x3FB5D | 1 ocurrencia]
 Interlocutor no identificado (rostro 490):
 Demo 1486
-
-Interlocutor no identificado:
 Evento posterior al combate.
 
 Rozalin:
@@ -8180,7 +8148,7 @@ Interlocutor no identificado (rostro 2922): ......
 Interlocutor no identificado (rostro 2922): .........
 
 [Evento 2002083 | talk01_jp.dat | registro 41 | 0x7D4B | 13 ocurrencias]
-Interlocutor no identificado (rostro 2922): Esta es la estrecha puerta que solo los fuertes tienen permitido atravesar: la «Puerta alternativa del espacio-tiempo»... Joven temerario, ¿deseas superar mi prueba y conocer un mundo que aún no has visto?
+Interlocutor no identificado (rostro 2922): Esta es la puerta estrecha que solo los fuertes pueden atravesar: la «Puerta alternativa del espacio-tiempo»... Joven temerario, ¿deseas superar mi prueba y conocer un mundo que aún no has visto?
 Interlocutor no identificado:
 Por supuesto
 Mejor no
@@ -8188,7 +8156,7 @@ Mejor no
 [Evento 2002638 | talk01_jp.dat | registro 42 | 0x7E2A | 13 ocurrencias]
 Interlocutor no identificado (rostro 2922): Mi prueba no será tan fácil... ¿Aun así deseas afrontarla?
 Interlocutor no identificado:
-Es lo que deseo
+¡Eso es justo lo que quiero!
 Mejor no
 
 [Evento 2002084 | talk01_jp.dat | registro 43 | 0x7EBC | 13 ocurrencias]
@@ -8198,18 +8166,18 @@ Interlocutor no identificado (rostro 2922): Una decisión sensata... Conocerse a
 Interlocutor no identificado (rostro 2922): Joven temerario. Acabas de obtener el derecho de atravesar la «Puerta alternativa del espacio-tiempo». El mundo del otro lado te dará la bienvenida. Reconoce tu propia inexperiencia y esfuérzate por superarte...
 Adell: La Puerta alternativa del espacio-tiempo, ¿eh? ¿Qué habrá más allá...?
 Rozalin: Sí. Me intriga.
-Interlocutor no identificado (rostro 2922): Je, je, je. No hay remedio, os lo explicaré. Comprended que el mundo que creéis conocer no es sino una pequeña parte...
+Interlocutor no identificado (rostro 2922): Je, je, je. No hay remedio, os lo explicaré. Entiendan que el mundo en el que creen no es más que una pequeña parte...
 【Tutorial: mapas alternativos】
-Los mapas alternativos son mapas de dificultad extraordinariamente elevada. Los fuertes que busquen combates de alto nivel y recompensas harán bien en combatir en ellos. Sin embargo, joven temerario, por tu propio bien conviene evitarlos salvo que tengas muchísima confianza en tu destreza.
-Las condiciones de acceso son diversas. Al cumplir determinadas condiciones en los mapas normales, se abrirá el camino a los alternativos. Hay tantos mapas alternativos como normales. Si tenéis valor, quizá los encontréis...
-Una vez abierto un mapa alternativo, podréis visitarlo cuantas veces queráis hablando conmigo.
+Los mapas alternativos son mapas de dificultad extraordinariamente elevada. Los fuertes que busquen combates de alto nivel y recompensas pueden luchar en ellos. Sin embargo, joven temerario, por tu propio bien conviene evitarlos salvo que tengas muchísima confianza en tu destreza.
+Las condiciones de acceso son diversas. Al cumplir determinadas condiciones en los mapas normales, se abrirá el camino a los alternativos. Hay tantos mapas alternativos como normales. Si tienen valor, quizá los encuentren...
+Una vez abierto un mapa alternativo, podrán visitarlo cuantas veces quieran hablando conmigo.
 Y existe otro elemento importante al combatir en ellos. Se trata de...
 【Tutorial: Sol Oscuro】
 En algunos mapas alternativos aparece un magnífico incordio llamado «Sol Oscuro». Se encuentra en el cielo del mapa y, al transcurrir cierto número de turnos, produce diversos efectos... Destruir el panel base, impedir el uso de la orden de movimiento e incluso un efecto tan divertido como el fin de la partida...
-Para evitar sus efectos, exterminad a los enemigos y completad el mapa antes del turno en que se activen. También podéis utilizar la orden «Ascender al cielo» para lanzar a un aliado contra el Sol Oscuro y destruirlo.
-Mas debéis estar preparados: el aliado lanzado quedará incapacitado, tanto si logra destruirlo como si no...
-Aunque no podáis destruirlo con un solo lanzamiento, quizá podáis reducir sus HP y destruirlo sacrificando a varios aliados. Sopesad los efectos del Sol Oscuro y el sacrificio de vuestros compañeros, y tomad una decisión de la que no os arrepintáis.
-...Eso es todo, joven temerario. Si seguís vivos, volveremos a vernos... Je, je, je.
+Para evitar sus efectos, exterminen a los enemigos y completen el mapa antes del turno en que se activen. También pueden utilizar la orden «Ascender al cielo» para lanzar a un aliado contra el Sol Oscuro y destruirlo.
+Mas deben estar preparados: el aliado lanzado quedará incapacitado, tanto si logra destruirlo como si no...
+Aunque no puedan destruirlo con un solo lanzamiento, quizá puedan reducir sus HP y destruirlo sacrificando a varios aliados. Sopesen los efectos del Sol Oscuro y el sacrificio de sus compañeros, y tomen una decisión de la que no se arrepientan.
+...Eso es todo, joven temerario. Si siguen vivos, volveremos a vernos... Je, je, je.
 
 [Evento 2002081 | talk01_jp.dat | registro 45 | 0x865A | 13 ocurrencias]
 Interlocutor no identificado (rostro 2922): Elige el lugar al que deseas ir...
@@ -8225,16 +8193,16 @@ Hay una tumba.
 «Aquí yace Emeraldia».
 
 [Evento 2002022 | talk01_jp.dat | registro 57 | 0x881D | 17 ocurrencias]
-Interlocutor no identificado (rostro 1180): Bienvenido a la Asamblea Oscura. Los miembros de la asamblea van a votar, pero antes conviene hacer algunos preparativos. Estos consisten principalmente en «Ofrecer sobornos». Entrega a los miembros de la asamblea los sobornos que deseen para conseguir su apoyo. Los diputados azules se inclinan a favor y los rojos, en contra. Procura ganarte a los diputados de los partidos (razas) más influyentes para conseguir la aprobación de la propuesta. Si ofreces un soborno a un diputado, también puedes causar la misma impresión en los demás diputados de su partido (raza). No todos los que se inclinen a favor antes de la votación votarán necesariamente a favor. Tenlo presente... Una vez concluidos los preparativos, pulsa el botón △ y elige «Iniciar votación» o «Volver a la base». No recuperarás el maná consumido, pero si no tienes confianza, también es importante saber cuándo volver a la base. De nada sirve si acabas muerto. ¡Bien, que comience la Asamblea Oscura!
+Interlocutor no identificado (rostro 1180): Bienvenido a la Asamblea Oscura. Los miembros de la asamblea van a votar, pero antes conviene hacer algunos preparativos. Estos consisten principalmente en «Ofrecer sobornos». Entrega a los miembros de la asamblea los sobornos que deseen para conseguir su apoyo. Los diputados azules se inclinan a favor y los rojos, en contra. Procura ganarte a los diputados de los partidos (razas) más influyentes para conseguir la aprobación de la propuesta. Si ofreces un soborno a un diputado, también puedes influir del mismo modo en la actitud de los demás diputados de su partido (raza). Que un diputado se incline a favor antes de la votación no garantiza que vote a favor. Tenlo presente... Una vez concluidos los preparativos, pulsa el botón △ y elige «Iniciar votación» o «Volver a la base». No recuperarás el maná consumido, pero si no tienes confianza, también es importante saber cuándo volver a la base. De nada sirve si acabas muerto. ¡Bien, que comience la Asamblea Oscura!
 
 [Evento 2002655 | talk01_jp.dat | registro 58 | 0x8B61 | 17 ocurrencias]
-Interlocutor no identificado (rostro 2210): Bienvenido a la Asamblea de Objetos. Los miembros de la asamblea van a votar, pero antes conviene hacer algunos preparativos. Estos consisten principalmente en «Ofrecer sobornos». Entrega a los miembros de la asamblea los sobornos que deseen para conseguir su apoyo. Los diputados azules se inclinan a favor y los rojos, en contra. Procura ganarte a los diputados de los partidos (razas) más influyentes para conseguir la aprobación de la propuesta. Si ofreces un soborno a un diputado, también puedes causar la misma impresión en los demás diputados de su partido (raza). No todos los que se inclinen a favor antes de la votación votarán necesariamente a favor. Tenlo presente... Una vez concluidos los preparativos, pulsa el botón △ y elige «Iniciar votación» o «Volver a la base». No recuperarás el maná consumido, pero si no tienes confianza, también es importante saber cuándo volver a la base. De nada sirve si acabas muerto. ¡Bien, que comience la Asamblea de Objetos!
+Interlocutor no identificado (rostro 2210): Bienvenido a la Asamblea de Objetos. Los miembros de la asamblea van a votar, pero antes conviene hacer algunos preparativos. Estos consisten principalmente en «Ofrecer sobornos». Entrega a los miembros de la asamblea los sobornos que deseen para conseguir su apoyo. Los diputados azules se inclinan a favor y los rojos, en contra. Procura ganarte a los diputados de los partidos (razas) más influyentes para conseguir la aprobación de la propuesta. Si ofreces un soborno a un diputado, también puedes influir del mismo modo en la actitud de los demás diputados de su partido (raza). Que un diputado se incline a favor antes de la votación no garantiza que vote a favor. Tenlo presente... Una vez concluidos los preparativos, pulsa el botón △ y elige «Iniciar votación» o «Volver a la base». No recuperarás el maná consumido, pero si no tienes confianza, también es importante saber cuándo volver a la base. De nada sirve si acabas muerto. ¡Bien, que comience la Asamblea de Objetos!
 
 [Evento 2002656 | talk01_jp.dat | registro 59 | 0x8EAD | 13 ocurrencias]
 Prinny: Je, je, je... Haz cuanto te plazca, colega...
 
 [Evento 2002023 | talk01_jp.dat | registro 60 | 0x8F03 | 17 ocurrencias]
-Interlocutor no identificado (rostro 1180): ¿Tienes algún asunto en la Asamblea Oscura?
+Interlocutor no identificado (rostro 1180): ¿Quieres hacer alguna gestión en la Asamblea Oscura?
 Interlocutor no identificado:
 ・Entrar en la asamblea
 ・Escuchar la explicación
@@ -8254,7 +8222,7 @@ Interlocutor no identificado:
 
 [Evento 2002025 | talk01_jp.dat | registro 62 | 0x908D | 13 ocurrencias]
 Interlocutor no identificado (rostro 1180): 【Tutorial: ¿Qué es la Asamblea Oscura?】
-En la asamblea puedes presentar distintas propuestas, como crear personajes que se unirán a tu grupo. Las propuestas sencillas no requieren aprobación, pero las importantes sí. Si aprovechas bien este sistema de la Asamblea Oscura, podrás hacer que los acontecimientos se desarrollen a tu favor.
+En la asamblea puedes presentar distintas propuestas, como crear personajes que se unirán a tu grupo. Las propuestas sencillas no requieren aprobación, pero las importantes sí. Si aprovechas bien este sistema de la Asamblea Oscura, podrás favorecer tu avance en el juego.
 
 [Evento 2002026 | talk01_jp.dat | registro 63 | 0x91DD | 17 ocurrencias]
 Interlocutor no identificado (rostro 1180): 【Tutorial: el maná y cómo obtenerlo】
@@ -8262,7 +8230,7 @@ El «maná» es la energía necesaria para utilizar la asamblea. Se consigue der
 
 [Evento 2002027 | talk01_jp.dat | registro 64 | 0x9398 | 17 ocurrencias]
 Interlocutor no identificado (rostro 1180): 【Tutorial: crear personajes】
-En la asamblea puedes crear personajes (discípulos) que se unirán a tu grupo. El personaje que convoca la asamblea será el maestro y el personaje creado, su discípulo. Al principio el futuro maestro dispone de poco maná, así que solo podrá crear personajes de baja aptitud.
+En la asamblea puedes crear personajes (discípulos) que se unirán a tu grupo. El personaje que convoca la asamblea será el maestro y el personaje creado, su discípulo. Al principio el personaje que será maestro dispone de poco maná, así que solo podrá crear personajes de baja aptitud.
 Hay varias maneras de obtener discípulos de nuevas clases. Por ejemplo, al entrenar a un «Guerrero» hasta determinado nivel podrás crear guerreros superiores. Al entrenar a dos personajes de distintas clases hasta determinado nivel, también puede surgir una nueva clase que combine las capacidades de ambas. Existen además clases ocultas. Descubrirlas forma parte de la diversión. ¡Buena suerte!
 Los monstruos derrotados en combate también se irán añadiendo a los discípulos que puedes crear.
 
@@ -8278,14 +8246,14 @@ Rozalin: Diputados legendarios... ¿Será posible que yo me convierta en uno?
 [Evento 2002017 | talk01_jp.dat | registro 66 | 0x9B19 | 13 ocurrencias]
 Interlocutor no identificado (rostro 1180): 【Tutorial: reencarnación】
 Entre las propuestas figura la «Reencarnación». Consiste en adoptar una nueva clase y volver a empezar desde el nivel 1. Si reencarnas a un personaje entrenado, aun en el nivel 1 será más fuerte que antes y sus atributos aumentarán más al subir de nivel.
-Los hechizos y las técnicas exclusivas de armas que haya aprendido se heredan según el «grado de herencia de habilidades» de la aptitud elegida al reencarnar. Este grado indica la probabilidad de conservar el dominio de técnicas especiales como la magia. Cuanto mayor sea la aptitud, mayor será el grado de herencia, pero ni siquiera la máxima aptitud, «Genio», alcanza el 100 %.
+Los hechizos y las técnicas exclusivas de armas que haya aprendido se heredan según el «grado de herencia de habilidades» de la aptitud elegida al reencarnar. Este grado indica la probabilidad de conservar la destreza adquirida de técnicas especiales como la magia. Cuanto mayor sea la aptitud, mayor será el grado de herencia, pero ni siquiera la máxima aptitud, «Genio», alcanza el 100 %.
 Las técnicas especiales propias de cada personaje no se heredan, por muy alto que sea el grado de herencia (salvo si se reencarna en la misma clase).
-Teniendo en cuenta estos factores, podrás criar personajes más fuertes mediante reencarnaciones planificadas. ¡No es imposible crear al personaje definitivo que domine todos los hechizos y técnicas exclusivas de armas!
+Teniendo en cuenta estos factores, podrás desarrollar personajes más fuertes mediante reencarnaciones planificadas. ¡No es imposible crear al personaje definitivo que domine todos los hechizos y técnicas exclusivas de armas!
 Adell: El personaje definitivo, ¿eh? Eso me entusiasma.
 
 [Evento 2002029 | talk01_jp.dat | registro 67 | 0x9EB6 | 13 ocurrencias]
 Interlocutor no identificado (rostro 1180): 【Tutorial: presentar propuestas a la asamblea】
-A medida que cumplas condiciones, aumentarán las propuestas disponibles. Las que requieren aprobación se deciden por votación de los diputados. Los puntos de cada voto dependen de la influencia del diputado, así que no basta necesariamente con obtener una mayoría de votos a favor.
+A medida que cumplas condiciones, aumentarán las propuestas disponibles. Las que requieren aprobación se deciden por votación de los diputados. Los puntos de cada voto dependen de la influencia del diputado, así que obtener una mayoría de votos a favor no garantiza la aprobación.
 Para votar, abre el menú pulsando △. La propuesta se aprueba cuando los puntos a favor superan los puntos en contra. Es decir: «Puntos a favor > puntos en contra».
 Hay una gran variedad de propuestas, desde las útiles para avanzar hasta convertirse en diputado o añadir kanji al campo de introducción de nombres. Si quieres disfrutar de tu vida de demonio, no puedes desaprovechar la asamblea. Je, je.
 Adell: Pero si yo no soy un demonio...
@@ -8293,7 +8261,7 @@ Adell: Pero si yo no soy un demonio...
 [Evento 2002019 | talk01_jp.dat | registro 68 | 0xA1AC | 13 ocurrencias]
 Interlocutor no identificado (rostro 1180): 【Tutorial: técnicas de aprobación】
 Si eres un demonio, consigue que aprueben tus propuestas por cualquier medio, por deshonesto que sea. Primero consulta la información de los diputados antes de votar (sitúa el cursor sobre cada diputado durante la sesión para ver su estado).
-Si un diputado influyente es hostil, ofrécele un soborno. Quizá se vuelva más favorable. Sitúa el cursor sobre el diputado al que deseas sobornar y pulsa ○ para elegir un soborno de los objetos de tu inventario. Algunos objetos tienen efectos especiales como soborno, así que aprovéchalos.
+Si un diputado influyente es hostil, ofrécele un soborno. Quizá se vuelva más favorable. Sitúa el cursor sobre el diputado al que deseas sobornar y pulsa ○ para elegir un soborno entre los objetos de tu inventario. Algunos objetos tienen efectos especiales como soborno, así que aprovéchalos.
 Si consigues el apoyo de un diputado poderoso, obtendrás muchos puntos a favor. Sin embargo, ofrecerle algo que no desea puede tener el efecto contrario. Dale lo que quiere.
 Las impresiones favorables o desfavorables de cada diputado persisten en las sesiones siguientes, por lo que no será un esfuerzo inútil. Recuerda también que afectan a toda su raza (facción).
 Terminados los preparativos, elige «Iniciar votación» o «Volver a la base» en el menú △. Si no confías en la aprobación, retirar la propuesta es una opción, pero el maná consumido no se devuelve.
@@ -8335,7 +8303,7 @@ Je, je, je. ¿Pretendes provocarme, colega?
 
 [Evento 2002565 | talk01_jp.dat | registro 76 | 0xAD98 | 17 ocurrencias]
 Prinny: 【Tutorial: presentar propuestas a la asamblea】
-En la asamblea de los Shura no hacen falta artimañas, colega... ¡Haz gala de cómo te haces añicos, colega!
+En la asamblea de los Shura no hacen falta artimañas, colega... ¡Demuéstrame cómo saltas hecho pedazos, colega!
 
 [Evento 2002566 | talk01_jp.dat | registro 77 | 0xAE34 | 17 ocurrencias]
 Prinny: 【Tutorial: técnicas de aprobación】
@@ -8352,7 +8320,7 @@ Prinny: Tal como estás ahora, no eres digno de entrar en la Asamblea Oscura, co
 Interlocutor no identificado (rostro 1180): Hoy es el Día de los Prinnies. La asamblea descansa.
 
 [Evento 2002090 | talk01_jp.dat | registro 85 | 0xB069 | 34 ocurrencias]
-Interlocutor no identificado (rostro 1140): Bienvenido. Esta es la oficina de información del «Mundo de los Objetos», el mundo que existe dentro de los objetos. Esta vez tu objetivo es entrar en el Mundo de los Objetos de una «Acusación» y acudir al «Tribunal», ¿verdad?
+Interlocutor no identificado (rostro 1140): Bienvenido. Esta es la puesto de acceso al «Mundo de los Objetos», el mundo que existe dentro de los objetos. Esta vez tu objetivo es entrar en el Mundo de los Objetos de una «Acusación» y acudir al «Tribunal», ¿verdad?
 Adell: Sí, eso es.
 Interlocutor no identificado (rostro 1140): Entonces elige la acusación en «Ir al Mundo de los Objetos». Así podrás entrar en su Mundo de los Objetos.
 
@@ -8365,11 +8333,11 @@ Interlocutor no identificado (rostro 1140): ¿Quieres ir a recibir antecedentes 
 [Evento 2002091 | talk01_jp.dat | registro 89 | 0xB404 | 13 ocurrencias]
 Interlocutor no identificado (rostro 1140): Este es el Mundo de los Objetos de la «Acusación». Tanto una espada como un chicle tienen su propio Mundo de los Objetos. Consta de muchos pisos y cada piso que avanzas eleva el nivel del objeto en uno. Así que, básicamente, vienes aquí para fortalecer los objetos.
 Adell: Comprendo. Si quieres fortalecer un objeto, basta con avanzar cada vez a pisos más profundos.
-Interlocutor no identificado (rostro 1140): Pero esta vez tu objetivo es ir al «Tribunal» y recibir «antecedentes penales», ¿verdad? El tribunal está en el cuarto piso subterráneo de este Mundo de los Objetos. ¿Ves que las estadísticas del objeto indican «Especialista en juicios 4»? Eso significa que se encuentra en el cuarto piso. Entra por la puerta del tribunal que hay allí y te juzgarán y recibirás antecedentes penales. Esta acusación iba dirigida al señor Tink, pero será juzgado y recibirá los antecedentes quien atraviese la puerta del tribunal.
+Interlocutor no identificado (rostro 1140): Pero esta vez tu objetivo es ir al «Tribunal» y obtener «antecedentes penales», ¿verdad? El tribunal está en el cuarto piso subterráneo de este Mundo de los Objetos. ¿Ves que las estadísticas del objeto indican «Especialista en juicios 4»? Eso significa que se encuentra en el cuarto piso. Entra por la puerta del tribunal que hay allí y te juzgarán y recibirás antecedentes penales. Esta acusación iba dirigida al señor Tink, pero será juzgado y recibirá los antecedentes quien atraviese la puerta del tribunal.
 Tink: ¿Eh? ¿Entonces también puedo cargarle mis delitos al señor Adell?
-Interlocutor no identificado (rostro 1140): Eso es. Por cierto, aunque termine el juicio, no podrás volver a la aldea hasta avanzar diez pisos. Tenlo presente.
+Interlocutor no identificado (rostro 1140): Eso es. Por cierto, aunque termine el juicio, no podrás volver a la aldea hasta completar diez pisos. Tenlo presente.
 Rozalin: ¡¿Q-qué dices?! ¡Esas cosas se dicen antes!
-Interlocutor no identificado (rostro 1140): Si quieres regresar a la aldea a toda costa, usa este objeto, «Salida». Aunque escapes con él, podrás retomar la exploración en el piso donde la dejaste, así que no te preocupes. ¡Buena suerte!
+Interlocutor no identificado (rostro 1140): Si quieres regresar a la aldea a toda costa, usa este objeto, «Salida». Aunque escapes con él, podrás retomar la exploración desde el piso siguiente, así que no te preocupes. ¡Buena suerte!
 
 [Evento 2002092 | talk01_jp.dat | registro 90 | 0xB8F5 | 17 ocurrencias]
 Adell: Por fin, el cuarto piso subterráneo... Aquí está la puerta del tribunal, ¿verdad?
@@ -8377,17 +8345,17 @@ Rozalin: Parece que, sea quien sea el destinatario de la acusación, quien atrav
 
 [Evento 2002093 | talk01_jp.dat | registro 91 | 0xB9D1 | 17 ocurrencias]
 Tink: ¿Eh? Aquí también es el cuarto piso subterráneo. Parece que no podemos avanzar hasta que nos juzguen.
-Adell: Eso significa que tu sola existencia es así de pecaminosa...
+Adell: Eso significa que tu sola existencia ya es todo un pecado...
 
 [Evento 2002094 | talk01_jp.dat | registro 92 | 0xBA71 | 17 ocurrencias]
 Rozalin: ¿Así que ya hemos conseguido nuestros flamantes «antecedentes penales»?
 Adell: No creo que sea motivo de alegría...
-Tink: Ahora que hemos cumplido nuestro objetivo sin problemas... ¿Descendemos hasta el décimo piso para salir? ¿O escapamos con una «Salida»?
+Tink: Ahora que hemos cumplido nuestro objetivo sin problemas... ¿Bajamos hasta el décimo piso para salir? ¿O escapamos con una «Salida»?
 
 [Evento 2002095 | talk01_jp.dat | registro 93 | 0xBB65 | 17 ocurrencias]
 Adell: Aquí tienes, ya hemos recibido antecedentes penales. Ahora podemos ir al siguiente mapa, ¿verdad?
-Guía dimensional: Buen trabajo. En efecto, parece que tienes antecedentes penales en tu historial. Ahora puedes ir a «La hermosa tierra de la tragedia». Pero ten cuidado. Quien ha preparado un mecanismo tan elaborado no debe de ser un demonio corriente. Quizá sea un demonio de la categoría de una deidad demoníaca... Procura no perder la vida. [￥]
-Tink: ¡¿D-d-deidad demoníaca?! N-n-no será la deidad demoníaca Etna...
+Guía dimensional: Buen trabajo. En efecto, parece que tienes antecedentes penales en tu historial. Ahora puedes ir a «La hermosa tierra de la tragedia». Pero ten cuidado. Quien haya preparado un mecanismo tan elaborado no debe de ser un demonio corriente. Quizá sea un demonio de la categoría de una deidad demoníaca... Procura no perder la vida. [￥]
+Tink: ¡¿D-d-deidad demoníaca?! N-n-n-no será la deidad demoníaca Etna...
 
 [Evento 2002031 | talk01_jp.dat | registro 99 | 0xBD66 | 13 ocurrencias]
 Interlocutor no identificado (rostro 1140): Esta es la oficina de información del Mundo de los Objetos. Estamos haciendo los preparativos. Espera un poquito más.
@@ -8431,15 +8399,15 @@ Interlocutor no identificado:
 [Evento 2002035 | talk01_jp.dat | registro 108 | 0xC2C9 | 17 ocurrencias]
 Interlocutor no identificado (rostro 1140): 【Tutorial: ¿Qué es el Mundo de los Objetos?】
 El Mundo de los Objetos es una dimensión que existe dentro de cada objeto. Alberga numerosos habitantes, en su mayoría malvados, llamados «Notorios», así que puedes acabar con ellos. Eso sí, son muy fuertes. Si los desafías sin haber subido lo suficiente de nivel, te matarán en un abrir y cerrar de ojos.
-Por cierto, si quieres entrar en el Mundo de un objeto equipado, primero debes desequiparlo. Como vas a entrar dentro de ese mismo objeto, tampoco podrás llevarlo contigo. Prepara siempre un equipo de repuesto.
+Por cierto, si quieres entrar en el Mundo de los Objetos de un objeto equipado, primero debes desequiparlo. Como vas a entrar dentro de ese mismo objeto, tampoco podrás llevarlo contigo. Prepara siempre un equipo de repuesto.
 
 [Evento 2002016 | talk01_jp.dat | registro 109 | 0xC525 | 17 ocurrencias]
 Interlocutor no identificado (rostro 1140): 【Tutorial: estadísticas de objetos】
 Todos los objetos tienen estadísticas que indican sus capacidades. Voy a explicarte cómo interpretarlas.
 Al seleccionar un objeto se muestran sus estadísticas. Las explicaré de arriba abajo.
-RARITY (rareza) indica el valor de rareza del objeto. Cuanto menor es la cifra, más raro es y mayores son sus capacidades respecto a otro objeto igual.
+RARITY (rareza) indica el grado de rareza del objeto. Cuanto menor es la cifra, más raro es y mayores son sus capacidades respecto a otro objeto igual.
 LV indica el nivel del objeto. Cada piso que desciendes en el Mundo de los Objetos eleva su nivel en uno.
-POP. indica la capacidad de población de habitantes buenos (Inocentes) alojados en el objeto.
+POP. indica la cantidad máxima de habitantes buenos (Inocentes) que admite el objeto.
 HP, SP, MV, ATK, DEF, INT, RES, HIT y SPD indican los atributos que se suman a los del personaje al equiparlo.
 Ahora te explicaré cómo consultar los habitantes del objeto. Por ejemplo, «Especialista en SP 7» significa que existe un habitante que añade siete puntos de SP a las capacidades propias del objeto. No significa que haya siete habitantes que eleven los SP, así que no te confundas.
 Un «Especialista en veneno» añade la capacidad de envenenar al enemigo tras atacarlo; un «Especialista en resistencia al veneno» eleva la resistencia a dicho estado.
@@ -8450,14 +8418,14 @@ Cuando compres, consulta las estadísticas y elige los objetos con las capacidad
 Interlocutor no identificado (rostro 1140): 【Tutorial: subir el nivel de un objeto】
 Cada piso que avanzas dentro del Mundo de los Objetos eleva el nivel del objeto en uno. Cuanto más desciendes, mayor será su nivel, pero naturalmente los enemigos también se harán más fuertes.
 No es necesario derrotarlos a todos: cuando pienses «¡Esto pinta mal!», dirígete a la puerta del espacio-tiempo que lleva al siguiente piso.
-Además, no puedes volver a la aldea (base) hasta avanzar diez pisos. (Puedes escapar usando el objeto «Salida».)
+Además, no puedes volver a la aldea (base) hasta completar diez pisos. (Puedes escapar usando el objeto «Salida».)
 Si no te preparas bien antes de entrar, ¡podrías morir de verdad!
 Al regresar a la aldea y volver a entrar, podrás comenzar en el piso siguiente al último recorrido. No te excedas y procura alcanzar el fondo.
 
 [Evento 2002037 | talk01_jp.dat | registro 111 | 0xCC74 | 17 ocurrencias]
 Interlocutor no identificado (rostro 1140): 【Tutorial: ¡Busca a los Inocentes!】
 A diferencia de los habitantes malvados, los «Notorios», los buenos reciben el nombre de «Inocentes».
-¿Ves que las estadísticas de los objetos muestran apartados como «Especialista en ATK» y «Especialista en DEF»? Significa que en algún lugar del Mundo de ese objeto hay un Inocente que aumenta el ATK (ataque) o la DEF (defensa).
+¿Ves que las estadísticas de los objetos muestran apartados como «Especialista en ATK» y «Especialista en DEF»? Significa que en algún lugar del Mundo de los Objetos de ese objeto hay un Inocente que aumenta el ATK (ataque) o la DEF (defensa).
 Si aparece «Especialista en ATK 4», significa que hay un Inocente que añade cuatro puntos de ATK al objeto.
 Cuando te los encuentres, forman un tercer bando que no es ni aliado ni enemigo. Si los encuentras y derrotas, podrás someterlos.
 Al ser sometidos, se hacen más fuertes y muestran un poder superior al que tenían. ¡Y entonces podrás trasladarlos a otros objetos!
@@ -8474,7 +8442,7 @@ Interlocutor no identificado (rostro 1140): 【Tutorial: fusionar habitantes】
 Cuando alcances el límite de población, puedes organizar a tus Inocentes fusionándolos. Selecciona «Fusionar habitantes» en el menú del Mundo de los Objetos y elige el objeto cuyos habitantes quieras fusionar y organizar.
 Solo puedes fusionarlos cuando existan varios Inocentes de la misma profesión en un mismo objeto.
 El propósito de la fusión es organizar y fortalecer. Al fusionar Inocentes de la misma profesión liberas espacio, en el que puedes trasladar y fortalecer a otros Inocentes.
-Pero si fusionas un Inocente sometido con uno que no lo está, el resultado dejará de estar sometido. Para aprovechar sus capacidades tendrás que derrotarlo y someterlo otra vez.
+Pero si fusionas un Inocente sometido con uno que no lo está, el Inocente resultante dejará de estar sometido. Para aprovechar sus capacidades tendrás que derrotarlo y someterlo otra vez.
 Si fusionas dos Inocentes sometidos, seguirán estándolo, así que no te preocupes.
 Repitiendo las fusiones y mejoras podrás crear objetos muy poderosos.
 
@@ -8488,12 +8456,12 @@ Los objetos raros y legendarios tienen atributos superiores y mayor capacidad de
 [Evento 2002807 | talk01_jp.dat | registro 115 | 0xD731 | 17 ocurrencias]
 Interlocutor no identificado (rostro 1140): 【Tutorial: habitaciones misteriosas】
 En el Mundo de los Objetos hay otras puertas aparte de las que permiten bajar al siguiente piso. Son las puertas de las «Habitaciones misteriosas».
-Existen muchos tipos: habitaciones con hospitales, habitaciones donde puedes comprar la bonificación de puntuación de ese piso... Y muchas otras.
+Existen muchos tipos: habitaciones con hospitales, habitaciones donde puedes comprar las bonificaciones de puntuación de ese piso... Y muchas otras.
 No siempre encontrarás cosas buenas, pero bueno, estamos en el mundo demoníaco. ¡Qué le vamos a hacer!
 
 [Evento 2002808 | talk01_jp.dat | registro 116 | 0xD8CC | 17 ocurrencias]
 Interlocutor no identificado (rostro 1140): 【Tutorial: Ciudad de los Inocentes】
-En el Mundo de los Objetos hay ciudades donde viven los habitantes (Inocentes). En la ciudad existe una «Asamblea de Objetos» que puede concederte una sola propuesta para elevar el límite de las capacidades del objeto. Claro, siempre que se apruebe.
+En el Mundo de los Objetos hay ciudades donde viven los habitantes (Inocentes). En la ciudad hay una «Asamblea de Objetos» donde puedes presentar una sola propuesta para elevar el límite de las capacidades del objeto. Claro, siempre que se apruebe.
 Como solo puedes utilizarla una vez, piénsalo bien antes de escoger una propuesta.
 
 [Evento 2002813 | talk01_jp.dat | registro 117 | 0xDA26 | 17 ocurrencias]
@@ -8538,7 +8506,7 @@ No lo sé, no te lo enseñaré y no te servirá de nada, colega... Así es la Ti
 
 [Evento 2002535 | talk01_jp.dat | registro 125 | 0xDEB1 | 17 ocurrencias]
 Prinny: 【Tutorial: estadísticas de objetos】
-Tales desvaríos no tienen cabida conmigo, colega...
+Conmigo no cuelan tales desvaríos, colega...
 
 [Evento 2002536 | talk01_jp.dat | registro 126 | 0xDF2D | 17 ocurrencias]
 Prinny: 【Tutorial: subir el nivel de un objeto】
@@ -8546,7 +8514,7 @@ Prinny: 【Tutorial: subir el nivel de un objeto】
 
 [Evento 2002537 | talk01_jp.dat | registro 127 | 0xDFD3 | 17 ocurrencias]
 Prinny: 【Tutorial: ¡Busca a los Inocentes!】
-Si aspiras a ser siquiera un Shura de poca monta, camina con tus propios pies, colega...
+Si aspiras a ser siquiera un Shura de poca monta, abre tu propio camino, colega...
 
 [Evento 2002538 | talk01_jp.dat | registro 128 | 0xE06F | 17 ocurrencias]
 Prinny: 【Tutorial: trasladar habitantes】
@@ -8566,7 +8534,7 @@ Reza. Y después muere tú también, colega...
 
 [Evento 2002542 | talk01_jp.dat | registro 132 | 0xE273 | 17 ocurrencias]
 Prinny: 【Tutorial: Ciudad de los Inocentes】
-Un guerrero no necesita un lugar donde descansar, colega... Recuerda que la complacencia lleva directamente a la muerte, colega.
+Un guerrero no necesita un lugar donde descansar, colega... Recuerda que la dependencia de los demás lleva directamente a la muerte, colega.
 
 [Evento 2002543 | talk01_jp.dat | registro 133 | 0xE311 | 17 ocurrencias]
 Prinny: 【Tutorial: piratas dimensionales】
@@ -8637,7 +8605,7 @@ Vete a casa a tomar el pecho de tu mamá, mocoso, colega...
 
 [Evento 2002062 | talk01_jp.dat | registro 169 | 0xEE77 | 17 ocurrencias]
 【Tutorial: conceptos básicos de las compras】
-Lo fundamental al comprar es elegir los objetos de mayor precio. Mayor precio significa objetos de mejores capacidades.
+Lo fundamental al comprar es elegir los objetos de mayor precio. Un precio más alto equivale a mejores atributos.
 Si equipas objetos de precio (rango) elevado, tus personajes se fortalecerán.
 La armería vende principalmente objetos que elevan el ataque (ATK); cada personaje puede equipar uno solo. Allí también se venden los «bastones», apropiados para las clases de magos.
 La tienda de armaduras vende principalmente objetos que elevan la defensa (DEF); cada personaje puede equipar hasta tres. Cuando aumente el surtido, también aparecerán objetos de tipo «calzado», que elevan el movimiento (MV), y «gafas», que aumentan la precisión (HIT).
@@ -8650,7 +8618,7 @@ Si vas a comprar un objeto, querrás conseguir el mejor posible, ¿verdad? En es
 Por ejemplo, dos «Guantes de poca monta» pueden mostrar «Especialista en ATK 2» o «Especialista en DEF 2». Respecto al guante normal, significa:
 Especialista en ATK 2 = añade dos puntos de ataque.
 Especialista en DEF 2 = añade dos puntos de defensa.
-Cuantos más efectos de este tipo tenga un objeto, más podrá potenciar tus capacidades y más rentable será.
+Cuantos más efectos de este tipo tenga un objeto, más podrás potenciar sus atributos y más rentable será.
 Si no encuentras un producto de tu agrado, sal de la tienda. La próxima vez que entres habrá un surtido nuevo.
 Ya que vas a gastar dinero, consigue un producto que te satisfaga.
 
@@ -8681,7 +8649,7 @@ Interlocutor no identificado:
 
 [Evento 2002522 | talk01_jp.dat | registro 174 | 0xFA47 | 17 ocurrencias]
 Prinny: 【Tutorial: conceptos básicos de las compras】
-¿Ni siquiera conoces lo básico, colega...? Lávate la cara y vuelve cuando estés preparado, colega.
+¿Ni siquiera conoces lo básico, colega...? Vuelve cuando hayas aprendido lo básico, colega.
 
 [Evento 2002523 | talk01_jp.dat | registro 175 | 0xFAC5 | 17 ocurrencias]
 Prinny: 【Tutorial: consejos para comprar】
@@ -8706,7 +8674,7 @@ Interlocutor no identificado:
 
 [Evento 2002641 | talk01_jp.dat | registro 179 | 0xFCED | 17 ocurrencias]
 Prinny: 【Tutorial: conceptos básicos de las compras】
-Lo fundamental al comprar es elegir los objetos más caros, colega. Mayor precio significa mejores capacidades, colega. Si equipas objetos de precio (rango) elevado, fortalecerás a tus personajes, colega.
+Lo fundamental al comprar es elegir los objetos más caros, colega. Un precio más alto equivale a mejores atributos, colega. Si equipas objetos de precio (rango) elevado, fortalecerás a tus personajes, colega.
 La armería vende principalmente objetos que elevan el ataque (ATK); cada personaje puede equipar uno solo, colega. Allí también se venden los «bastones», apropiados para las clases de magos, colega.
 La tienda de armaduras vende principalmente objetos que elevan la defensa (DEF); cada personaje puede equipar hasta tres, colega. Cuando aumente el surtido, aparecerán objetos de tipo «calzado», que elevan el movimiento (MV), y «gafas», que aumentan la precisión (HIT), colega.
 La tienda de suministros vende objetos para recuperar la salud (HP) y el poder mágico (SP) durante el combate, pero no se pueden equipar, colega. Aquí puedes comprar objetos de tipo «Mano» para robar los objetos de los enemigos, colega.
@@ -8717,7 +8685,7 @@ Si vas a comprar un objeto, querrás conseguir el mejor posible, ¿verdad, coleg
 Por ejemplo, dos «Guantes de poca monta» pueden mostrar «Especialista en ATK 2» o «Especialista en DEF 2», colega. Respecto al guante normal, significa:
 Especialista en ATK 2 = añade dos puntos de ataque.
 Especialista en DEF 2 = añade dos puntos de defensa.
-Cuantos más efectos de este tipo tenga un objeto, más potenciará tus capacidades y más rentable será, colega.
+Cuantos más efectos de este tipo tenga un objeto, más podrás potenciar sus atributos y más rentable será, colega.
 Si no encuentras un producto de tu agrado, prueba a salir de la tienda, colega. La próxima vez que entres habrá un surtido nuevo, colega.
 Ya que vas a gastar dinero, consigue un producto que te satisfaga, colega.
 
@@ -8744,8 +8712,7 @@ Hay una tumba.
 Interlocutor no identificado (rostro 1150): 【Tutorial: Hospital Demoníaco】
 Je, je, je... Bienvenido al Hospital Demoníaco.
 En este hospital curamos de una sola vez todos los daños que hayas sufrido. Te cobraremos según la cantidad de HP y SP que hayas perdido.
-Según el total de HP y SP que hayamos recuperado hasta entonces, podrás conseguir premios estupendos, así que...
-Interlocutor no identificado: ¡Ven después de que te hayan dado una soberana paliza! [￥]
+Según el total de HP y SP que hayamos recuperado hasta entonces, podrás conseguir premios estupendos, así que... ¡Ven después de que te hayan dado una soberana paliza! [￥]
 
 [Evento 2002057 | talk01_jp.dat | registro 188 | 0x109F8 | 13 ocurrencias]
 Interlocutor no identificado (rostro 1150): Je, je, je... Bienvenido al Hospital Demoníaco.
@@ -8758,7 +8725,7 @@ Hay una tumba.
 «Aquí yace Sean».
 
 [Evento 2002071 | talk01_jp.dat | registro 197 | 0x10B35 | 13 ocurrencias]
-Interlocutor no identificado (rostro 1030): Parece que no ha llegado ninguna «Acusación». Un demonio solo llega a serlo de pleno derecho cuando tiene antecedentes penales. Todavía os queda mucho por aprender.
+Interlocutor no identificado (rostro 1030): Parece que no ha llegado ninguna «Acusación». Un demonio solo llega a serlo de pleno derecho cuando tiene antecedentes penales. Todavía les queda mucho por aprender.
 
 [Evento 2002651 | talk01_jp.dat | registro 200 | 0x10BD3 | 17 ocurrencias]
 Interlocutor no identificado (rostro 1030): ¿Has venido a recoger una acusación? Pero parece que ya no puedes llevar más objetos. Vende alguno en una tienda o equípalo para hacer sitio a la acusación.
@@ -8766,7 +8733,7 @@ Interlocutor no identificado (rostro 1030): ¿Has venido a recoger una acusació
 [Evento 2002072 | talk01_jp.dat | registro 201 | 0x10C8A | 17 ocurrencias]
 Interlocutor no identificado (rostro 1030): Hola. Ha llegado una «Acusación» a nombre del señor Tink.
 Tink: ¡¿Eh?! ¡¿Y-yo?!
-Interlocutor no identificado (rostro 1030): El delito es... «Su sola existencia constituye un delito».
+Interlocutor no identificado (rostro 1030): La acusación dice... «Su sola existencia constituye un delito».
 Tink: ¡Perdón por haber nacido! Pero ¡¿qué demonios es eso?!
 Adell: ¿Con esto ya tiene antecedentes penales?
 Interlocutor no identificado (rostro 1030): Todavía no. Ahora quiero que vayas al encargado del Mundo de los Objetos. Llévale la acusación que recibiste y entra en su «Mundo de los Objetos». Allí hay un «Tribunal», donde recibirás los antecedentes.
@@ -8798,7 +8765,7 @@ Una «Acusación» es un registro delictivo que te notifica el Tribunal Demonía
 
 [Evento 2002086 | talk01_jp.dat | registro 207 | 0x1118D | 13 ocurrencias]
 Interlocutor no identificado (rostro 1030): 【Tutorial: cómo ser juzgado】
-Cuando recibas una acusación, ve al encargado del Mundo de los Objetos. En la acusación vive un habitante llamado «Especialista en juicios». Por ejemplo, si sus estadísticas indican «Especialista en juicios 7», significa que el tribunal está en el séptimo piso subterráneo. Allí encontrarás la puerta del tribunal: entra, recibe el juicio y obtén tus «antecedentes penales».
+Cuando recibas una acusación, ve al encargado del Mundo de los Objetos. En la acusación vive un habitante llamado «Especialista en juicios». Por ejemplo, si sus estadísticas indican «Especialista en juicios 7», significa que el tribunal está en el séptimo piso subterráneo. Allí encontrarás la puerta del tribunal: entra, sométete a juicio y obtén tus «antecedentes penales».
 Por cierto, aunque la acusación vaya dirigida al señor Adell, si quien atraviesa la puerta del tribunal es la señorita Rozalin, el delito se le atribuirá a ella.
 Rozalin: ¿A-así es? Cargarle los delitos a otra persona es inadmisible.
 Interlocutor no identificado (rostro 1030): No tanto. Tener antecedentes penales tiene sus ventajas.
@@ -8808,7 +8775,7 @@ Interlocutor no identificado (rostro 1030): 【Tutorial: ventajas de los anteced
 Las ventajas de los antecedentes penales son las dos siguientes:
 1. Comprar más barato en las tiendas.
 2. Conseguir que se aprueben las propuestas con mayor facilidad.
-Creo que también habrá otras ventajas nada desdeñables a medida que os hagáis más fuertes. Bueno, si también quieres ser un demonio respetable, aspira al menos a tener unos veinte antecedentes penales.
+Creo que también habrá otras ventajas nada desdeñables a medida que se hagan más fuertes. Bueno, si también quieres ser un demonio respetable, aspira al menos a tener unos veinte antecedentes penales.
 
 [Evento 2002088 | talk01_jp.dat | registro 209 | 0x11534 | 17 ocurrencias]
 Interlocutor no identificado (rostro 1030): 【Tutorial: borrar antecedentes penales】
@@ -8882,7 +8849,7 @@ Rozalin: ¿Puerta del espacio-tiempo?
 Adell: Un dispositivo de teletransporte que te permite desplazarte al instante a diversos lugares del mundo.
 Rozalin: Vaya. Qué artefacto tan práctico.
 Adell: Puedes trasladarte a cualquier lugar que conozcas. Aunque sea la fortaleza del rey demonio... Vamos, llévame cuanto antes ante el rey demonio Zenon.
-Rozalin: ...L-lo sé.
+Rozalin: ...S-sí, ya lo sé.
 
 [Evento 2002664 | talk01_jp.dat | registro 235 | 0x11E9D | 13 ocurrencias]
 Rozalin: ¿Hm? ¿Qué es esto?
@@ -8896,34 +8863,34 @@ Para trasladarte a otro lugar, habla con la «Guía dimensional».
 Hay una puerta del espacio-tiempo.
 
 [Evento 2002671 | talk01_jp.dat | registro 246 | 0x12072 | 17 ocurrencias]
-Interlocutor no identificado (rostro 2930): Soy un viajero que recorre el mundo para conocer el propósito de la existencia de los demonios. ¿Oh? ¿Tendríais la bondad de mostrarme ese fragmento de mapa que lleváis? Vaya, esto es... Mmm. Parece ser un mapa que señala el camino a una tierra legendaria, de la que los guerreros hablan desde tiempos remotos. Cuando hayáis reunido todos los fragmentos, emprenderéis un viaje hacia un mundo nuevo. Je, je, je...
+Interlocutor no identificado (rostro 2930): Soy un viajero que recorre el mundo para conocer el propósito de la existencia de los demonios. ¿Oh? ¿Tendría la bondad de mostrarme ese fragmento de mapa que lleva? Vaya, esto es... Mmm. Parece ser un mapa que señala el camino a una tierra legendaria, de la que los guerreros hablan desde tiempos remotos. Cuando haya reunido todos los fragmentos, emprenderá un viaje hacia un mundo nuevo. Je, je, je...
 
 [Evento 2002672 | talk01_jp.dat | registro 247 | 0x121FB | 17 ocurrencias]
-Interlocutor no identificado (rostro 2930): Cuando hayáis reunido todos los fragmentos, emprenderéis un viaje hacia un mundo nuevo. Je, je, je...
+Interlocutor no identificado (rostro 2930): Cuando haya reunido todos los fragmentos, emprenderá un viaje hacia un mundo nuevo. Je, je, je...
 
 [Evento 2002673 | talk01_jp.dat | registro 248 | 0x12267 | 17 ocurrencias]
-Interlocutor no identificado (rostro 2930): Eso es, se me ha ocurrido una buena idea. ¿Por qué no entráis en el Mundo de los Objetos llevando los fragmentos del mapa? Quizá acuda una tripulación pirata en busca del mapa... Je, je, je.
+Interlocutor no identificado (rostro 2930): Eso es, se me ha ocurrido una buena idea. ¿Por qué no entra en el Mundo de los Objetos llevando los fragmentos del mapa? Quizá acuda una tripulación pirata en busca del mapa... Je, je, je.
 
 [Evento 2002674 | talk01_jp.dat | registro 249 | 0x1231F | 17 ocurrencias]
-Interlocutor no identificado (rostro 2930): Según mi red de informadores, al parecer existen más de diez fragmentos del mapa. Será arduo, pero os deseo mucha suerte.
+Interlocutor no identificado (rostro 2930): Según mi red de informadores, al parecer existen más de diez fragmentos del mapa. Será arduo, pero le deseo mucha suerte.
 
 [Evento 2002680 | talk01_jp.dat | registro 250 | 0x123AC | 17 ocurrencias]
-Interlocutor no identificado (rostro 2930): Je, je, je, os estaba esperando. Parece que habéis reunido todos los fragmentos del mapa. Aunque quizá sea una intromisión por mi parte, he preparado personalmente un navío para que podáis viajar a la tierra legendaria. No tengáis reparo alguno. Me he tomado esa libertad porque creo que sois la persona que ha de continuar mi propósito... Je, je, je.
+Interlocutor no identificado (rostro 2930): Je, je, je, le estaba esperando. Parece que ha reunido todos los fragmentos del mapa. Aunque quizá sea una intromisión por mi parte, he preparado personalmente un navío para que pueda viajar a la tierra legendaria. No tenga reparo alguno. Me he tomado esa libertad porque creo que es la persona que ha de continuar mi propósito... Je, je, je.
 
 [Evento 2002681 | talk01_jp.dat | registro 251 | 0x124B9 | 17 ocurrencias]
-Interlocutor no identificado (rostro 2930): Vamos, vamos, con la cabeza bien alta. Zarpad rumbo a la tierra legendaria.
+Interlocutor no identificado (rostro 2930): Vamos, vamos, con la cabeza bien alta. Zarpe rumbo a la tierra legendaria.
 
 [Evento 2002682 | talk01_jp.dat | registro 252 | 0x12505 | 17 ocurrencias]
-Interlocutor no identificado (rostro 2930): ¿Qué os ha parecido la tierra legendaria? ¿No habéis vislumbrado una parte del propósito de la existencia de los demonios...? Je, je, je.
+Interlocutor no identificado (rostro 2930): ¿Qué le ha parecido la tierra legendaria? ¿No ha vislumbrado una parte del propósito de la existencia de los demonios...? Je, je, je.
 
 [Evento 2002683 | talk01_jp.dat | registro 253 | 0x12576 | 17 ocurrencias]
-Interlocutor no identificado (rostro 2930): El navío dimensional está en mantenimiento. Os ruego que me disculpéis...
+Interlocutor no identificado (rostro 2930): El navío dimensional está en mantenimiento. Le ruego que me disculpe...
 
 [Evento 2002684 | talk01_jp.dat | registro 254 | 0x125AA | 17 ocurrencias]
-Interlocutor no identificado (rostro 2930): El navío dimensional está en mantenimiento. Os ruego que me disculpéis...
+Interlocutor no identificado (rostro 2930): El navío dimensional está en mantenimiento. Le ruego que me disculpe...
 
 [Evento 2002685 | talk01_jp.dat | registro 255 | 0x125DE | 17 ocurrencias]
-Interlocutor no identificado (rostro 2930): El navío dimensional está en mantenimiento. Os ruego que me disculpéis...
+Interlocutor no identificado (rostro 2930): El navío dimensional está en mantenimiento. Le ruego que me disculpe...
 
 [Evento 2002690 | talk01_jp.dat | registro 256 | 0x12612 | 17 ocurrencias]
 Hay un botón sospechoso.
@@ -8960,17 +8927,16 @@ Hay una tumba.
 «Aquí yace Tenpei».
 
 [Evento 2002698 | talk01_jp.dat | registro 262 | 0x127DD | 13 ocurrencias]
-Interlocutor no identificado (rostro 2932): ¡Esta es la tienda de música! ♪ ¡Escucha mis mejores canciones hasta quedar satisfecho, camarada!
+Interlocutor no identificado (rostro 2932): ¡Esta es la tienda de música! ♪ ¡Escucha mis mejores canciones a tu antojo, camarada!
 
 [Evento 2002686 | talk01_jp.dat | registro 263 | 0x12841 | 13 ocurrencias]
 Interlocutor no identificado (rostro 2932): 【Tutorial: tienda de música】
 ¿Te gusta alguna canción? Si ya la has comprado, la interpretaré cuantas veces quieras. Cuando quieras comprar una canción, búscame en una habitación del Mundo de los Objetos.
 También puedes establecer las canciones compradas como música de fondo (BGM) del Mundo de los Objetos. Espero que disfrutes explorando el juego a fondo.
-Por cierto, solo puedes comprarme canciones que ya hayas escuchado. Recorre el mundo demoníaco y escucha muchas canciones distintas.
-Interlocutor no identificado: Para celebrar el comienzo de tu aventura y desearte un buen viaje, te regalo esta canción.
+Por cierto, solo puedes comprarme canciones que ya hayas escuchado. Recorre el mundo demoníaco y escucha muchas canciones distintas.Para celebrar el comienzo de tu aventura y desearte un buen viaje, te regalo esta canción.
 
 [Evento 2002688 | talk01_jp.dat | registro 265 | 0x12A28 | 17 ocurrencias]
-Prinny: ¡Esta es la tienda de música, colega! ♪ ¡Escucha mis mejores canciones hasta quedar satisfecho, camarada, colega!
+Prinny: ¡Esta es la tienda de música, colega! ♪ ¡Escucha mis mejores canciones a tu antojo, camarada, colega!
 
 [Evento 2002689 | talk01_jp.dat | registro 266 | 0x12A92 | 17 ocurrencias]
 Prinny: 【Tutorial: tienda de música】
@@ -8983,13 +8949,13 @@ Hay una tumba.
 «Aquí yace Scribe».
 
 [Evento 2002752 | talk01_jp.dat | registro 272 | 0x12CA8 | 13 ocurrencias]
-Interlocutor no identificado (rostro 1120): ¡Encantado de conoceros! Soy del periódico de Veldime. ¡Confíadme la recopilación de información! Nuestra empresa recoge toda clase de información sobre Veldime y la conserva en sus registros. Por supuesto, también sobre vosotros. Si queréis consultar los archivos, preguntadme. Os los mostraré cuando queráis.
-Puedo mostraros tres tipos de archivos: «Registro de colección», «Registro demoníaco» y «Enciclopedia».
-En primer lugar, el «Registro de colección» contiene información sobre los objetos que habéis conseguido. Una vez obtenido un objeto, no se borrará del archivo aunque os deshagáis de él.
-A continuación, el «Registro demoníaco» recoge vuestras acciones en el mundo demoníaco. Creo que os servirá de referencia para dominar la senda del juego exhaustivo.
-Por último, la «Enciclopedia» contiene información sobre los personajes que ya podéis crear. Incluye también curiosidades exclusivas, así que echadle un vistazo si os apetece.
-No son más que registros, pero, si aspiráis a ser los más temibles del mundo demoníaco, aprovechad estos archivos.
-¿Qué archivo queréis consultar?
+Interlocutor no identificado (rostro 1120): ¡Encantado de conoceros! Soy del periódico de Veldime. ¡Déjenme a mí la recopilación de información! Nuestra empresa recoge toda clase de información sobre Veldime y la conserva en sus registros. Por supuesto, también sobre ustedes. Si quieren consultar los archivos, pregúntenme. Se los mostraré cuando quieran.
+Puedo mostrarles tres tipos de archivos: «Registro de colección», «Registro demoníaco» y «Enciclopedia».
+En primer lugar, el «Registro de colección» contiene información sobre los objetos que han conseguido. Una vez obtenido un objeto, no se borrará del archivo aunque se deshagan de él.
+A continuación, el «Registro demoníaco» recoge sus acciones en el mundo demoníaco. Creo que les servirá de referencia para dominar la senda del juego exhaustivo.
+Por último, la «Enciclopedia» contiene información sobre los personajes que ya pueden crear. Incluye también curiosidades exclusivas, así que échenle un vistazo si les apetece.
+No son más que registros, pero, si aspiran a ser los más temibles del mundo demoníaco, aprovechen estos archivos.
+¿Qué archivo quieren consultar?
 Interlocutor no identificado:
 ・Registro de colección
 ・Registro demoníaco
@@ -8998,7 +8964,7 @@ Interlocutor no identificado:
 ・Volver
 
 [Evento 2002750 | talk01_jp.dat | registro 273 | 0x130B1 | 13 ocurrencias]
-Interlocutor no identificado (rostro 1120): Hola, soy del periódico de Veldime. ¿Qué archivo queréis consultar?
+Interlocutor no identificado (rostro 1120): Hola, soy del periódico de Veldime. ¿Qué archivo quieren consultar?
 Interlocutor no identificado:
 ・Registro de colección
 ・Registro demoníaco
@@ -9008,13 +8974,13 @@ Interlocutor no identificado:
 
 [Evento 2002751 | talk01_jp.dat | registro 274 | 0x1316D | 13 ocurrencias]
 Interlocutor no identificado (rostro 1120): 【Tutorial: oficina de registros】
-Me presento de nuevo. Soy del periódico de Veldime. ¡Confíadme la recopilación de información! Nuestra empresa recoge toda clase de información sobre Veldime y la conserva en sus registros. Por supuesto, también sobre vosotros. Si queréis consultar los archivos, preguntadme. Os los mostraré cuando queráis.
-Os explicaré ahora el contenido de los archivos que puedo mostraros.
-En primer lugar, el «Registro de colección» contiene información sobre los objetos que habéis conseguido. Una vez obtenido un objeto, no se borrará del archivo aunque os deshagáis de él.
-A continuación, el «Registro demoníaco» recoge vuestras acciones en el mundo demoníaco. Creo que os servirá de referencia para dominar la senda del juego exhaustivo.
-Por último, la «Enciclopedia» contiene información sobre los personajes que ya podéis crear. Incluye también curiosidades exclusivas, así que echadle un vistazo si os apetece.
-No son más que registros, pero, si aspiráis a ser los más temibles del mundo demoníaco, aprovechad estos archivos.
-Si puedo ayudaros, habrá merecido la pena mi trabajo.
+Me presento de nuevo. Soy del periódico de Veldime. ¡Déjenme a mí la recopilación de información! Nuestra empresa recoge toda clase de información sobre Veldime y la conserva en sus registros. Por supuesto, también sobre ustedes. Si quieren consultar los archivos, pregúntenme. Se los mostraré cuando quieran.
+Les explicaré ahora el contenido de los archivos que puedo mostrarles.
+En primer lugar, el «Registro de colección» contiene información sobre los objetos que han conseguido. Una vez obtenido un objeto, no se borrará del archivo aunque se deshagan de él.
+A continuación, el «Registro demoníaco» recoge sus acciones en el mundo demoníaco. Creo que les servirá de referencia para dominar la senda del juego exhaustivo.
+Por último, la «Enciclopedia» contiene información sobre los personajes que ya pueden crear. Incluye también curiosidades exclusivas, así que échenle un vistazo si les apetece.
+No son más que registros, pero, si aspiran a ser los más temibles del mundo demoníaco, aprovechen estos archivos.
+Si puedo ayudarlos, habrá merecido la pena mi trabajo.
 
 [Evento 2002556 | talk01_jp.dat | registro 275 | 0x13531 | 17 ocurrencias]
 Prinny: ¿También tú recorres la senda de los Shura, colega...?
@@ -9027,7 +8993,7 @@ Interlocutor no identificado:
 
 [Evento 2002557 | talk01_jp.dat | registro 276 | 0x135C5 | 17 ocurrencias]
 Prinny: 【Tutorial: oficina de registros】
-Je, je, je... Comparados con los de nosotros, los Shura, tus registros no son más que motivo de risa, colega.
+Je, je, je... Comparados con los nuestros, los de los Shura, tus registros dan risa, colega.
 
 [Evento 2002800 | talk01_jp.dat | registro 277 | 0x1363D | 17 ocurrencias]
 Hay una tumba.
@@ -9076,35 +9042,35 @@ Interlocutor no identificado (rostro 6300): ...Adell. Cuando termine la lucha, h
 [Evento 2002113 | talk01_jp.dat | registro 321 | 0x14AA9 | 13 ocurrencias]
 Interlocutor no identificado (rostro 6300): Me desespera no poder hacer nada, pero quisiera serte de alguna ayuda... Quiero que utilices esto.
 Adell: Esto es...
-Interlocutor no identificado (rostro 6300): Volved todos con vida sin falta.
+Interlocutor no identificado (rostro 6300): Regresen todos con vida, sin falta.
 Adell: Sí... Te lo prometo.
 
 [Evento 2002113 | talk01_jp.dat | registro 322 | 0x14B95 | 13 ocurrencias]
-Interlocutor no identificado (rostro 6300): Volved todos con vida sin falta.
+Interlocutor no identificado (rostro 6300): Regresen todos con vida, sin falta.
 
 [Evento 2002126 | talk01_jp.dat | registro 348 | 0x152C1 | 13 ocurrencias]
-Mamá: Je, je, je. Parece que las cosas van muy bien con Rozy, cariño. [￥]
+Mamá: Je, je, je. Parece que te está yendo muy bien con Rozy, cariño. [￥]
 Adell: ¡¿Q-qué quieres decir con eso?!
 Rozalin: ¡A-así es! ¡Adell y yo somos enemigos!
 
 [Evento 2002126 | talk01_jp.dat | registro 349 | 0x15372 | 13 ocurrencias]
-Mamá: Je, je, je. Parece que las cosas van muy bien con Rozy, cariño. [￥]
+Mamá: Je, je, je. Parece que te está yendo muy bien con Rozy, cariño. [￥]
 
 [Evento 2002133 | talk01_jp.dat | registro 360 | 0x15A11 | 13 ocurrencias]
-Mamá: Adell, cariño. Habíamos olvidado algo importante. Pero todavía no te lo contaré. Antes tienes algo que llevar a término...
+Mamá: Adell, cariño. Habíamos olvidado algo importante. Pero todavía no te lo contaré. Antes tienes algo que debes llevar a término...
 Hanako: ¡Ya está otra vez poniéndose seria! Eso no es propio de mamá.
 Taro: ¿No será que está presumiendo porque es el último episodio?
 Mamá: ¡Cállense! ¡No se burlen! Hasta mamá tiene momentos en los que se pone seria.
 
 [Evento 2002133 | talk01_jp.dat | registro 361 | 0x15B96 | 13 ocurrencias]
-Mamá: Adell, cariño. Habíamos olvidado algo importante. Pero todavía no te lo contaré. Antes tienes algo que llevar a término...
+Mamá: Adell, cariño. Habíamos olvidado algo importante. Pero todavía no te lo contaré. Antes tienes algo que debes llevar a término...
 
 [Evento 2002133 | talk01_jp.dat | registro 362 | 0x15C47 | 13 ocurrencias]
-Mamá: Es la última vez que salís a luchar, ¡así que hacedlo bien! ...Toma esto y úsalo como amuleto. Buen viaje. Os esperaré con una comida deliciosa.
+Mamá: Es la última vez que salen a luchar, ¡así que peleen bien! ...Toma esto y úsalo como amuleto. Buen viaje. Los esperaré con una comida deliciosa.
 Adell: ...Gracias. Volveré sin falta.
 
 [Evento 2002133 | talk01_jp.dat | registro 363 | 0x15D4D | 13 ocurrencias]
-Mamá: Buen viaje. Os esperaré con una comida deliciosa.
+Mamá: Buen viaje. Los esperaré con una comida deliciosa.
 
 [Evento 2002508 | talk01_jp.dat | registro 404 | 0x1681A | 13 ocurrencias]
 Hay una tumba.
@@ -9114,22 +9080,22 @@ Hay una tumba.
 Interlocutor no identificado (rostro 2906): Qué raro, colega. Ya no consigo ponerme en contacto con los demás Prinnies, colega. ¿Dónde están todos, colega?
 
 [Evento 2002173 | talk01_jp.dat | registro 419 | 0x1740D | 13 ocurrencias]
-Interlocutor no identificado (rostro 2906): Las luchas no sirven más que para dejarte vacío, colega. La paz es lo mejor, colega.
+Interlocutor no identificado (rostro 2906): Luchar solo deja una sensación de vacío, colega. La paz es lo mejor, colega.
 Etna: Pero si tú solo estás muerto de miedo. ¿A qué viene hacerte el iluminado?
 
 [Evento 2002173 | talk01_jp.dat | registro 420 | 0x174A9 | 13 ocurrencias]
-Interlocutor no identificado (rostro 2906): Las luchas no sirven más que para dejarte vacío, colega. La paz es lo mejor, colega.
+Interlocutor no identificado (rostro 2906): Luchar solo deja una sensación de vacío, colega. La paz es lo mejor, colega.
 
 [Evento 2002509 | talk01_jp.dat | registro 436 | 0x17580 | 13 ocurrencias]
 Hay una tumba.
 «Aquí yace Mariomaru».
 
 [Evento 2002186 | talk01_jp.dat | registro 445 | 0x17ADA | 13 ocurrencias]
-Interlocutor no identificado (rostro 2901): Hola, Adell. Si te toca enfrentarte a nosotros, contén un poco tus golpes.
-Adell: Eso no puedo prometértelo. Contenerme en un combate serio va en contra de mi manera de actuar.
+Interlocutor no identificado (rostro 2901): Hola, Adell. Si te toca enfrentarte a nosotros, no seas tan duro con nosotros.
+Adell: Eso no puedo prometértelo. Contenerme en un combate serio va en contra de mi manera de luchar.
 
 [Evento 2002186 | talk01_jp.dat | registro 446 | 0x17B7E | 13 ocurrencias]
-Interlocutor no identificado (rostro 2901): Hola, Adell. Si te toca enfrentarte a nosotros, contén un poco tus golpes.
+Interlocutor no identificado (rostro 2901): Hola, Adell. Si te toca enfrentarte a nosotros, no seas tan duro con nosotros.
 
 [Evento 2002187 | talk01_jp.dat | registro 447 | 0x17BD4 | 13 ocurrencias]
 Interlocutor no identificado (rostro 2901): Adell, has conseguido llegar muy lejos. No cabe duda de que eres un demonio extraordinario.
@@ -9151,14 +9117,14 @@ Hay una tumba.
 «Aquí yace Mucho».
 
 [Evento 2002206 | talk01_jp.dat | registro 485 | 0x18CBA | 13 ocurrencias]
-Interlocutor no identificado (rostro 2902): Oye, oye, escucha. Hoy es el glorioso combate de debut de nuestro «Cuerpo de Guerreros de Holt». ¡Ya que participamos, iremos a por el campeonato! ¡No hay otra!
+Interlocutor no identificado (rostro 2902): Oye, oye, escucha. Hoy es el glorioso combate de debut de nuestro «Cuerpo de Guerreros de Holt». ¡Ya que participamos, vamos por el campeonato! ¡No hay otra!
 
 [Evento 2002207 | talk01_jp.dat | registro 486 | 0x18D57 | 13 ocurrencias]
-Interlocutor no identificado (rostro 2902): ¡Oye, oye, escucha! ¡Axel me ha dado un autógrafo! ¡Ese Axel que tiene el récord demoníaco de tocar timbres y salir corriendo! ¡Será el tesoro de toda mi vida!
+Interlocutor no identificado (rostro 2902): ¡Oye, oye, escucha! ¡Axel me ha dado un autógrafo! ¡Ese Axel que tiene el récord del mundo demoníaco de tocar timbres y salir corriendo! ¡Será el tesoro de toda mi vida!
 Rozalin: Quién habría imaginado que de verdad existieran admiradores de ese individuo. El mundo es imprevisible.
 
 [Evento 2002207 | talk01_jp.dat | registro 487 | 0x18E4E | 13 ocurrencias]
-Interlocutor no identificado (rostro 2902): ¡Oye, oye, escucha! ¡Axel me ha dado un autógrafo! ¡Ese Axel que tiene el récord demoníaco de tocar timbres y salir corriendo! ¡Será el tesoro de toda mi vida!
+Interlocutor no identificado (rostro 2902): ¡Oye, oye, escucha! ¡Axel me ha dado un autógrafo! ¡Ese Axel que tiene el récord del mundo demoníaco de tocar timbres y salir corriendo! ¡Será el tesoro de toda mi vida!
 
 [Evento 2002213 | talk01_jp.dat | registro 496 | 0x19603 | 13 ocurrencias]
 Interlocutor no identificado (rostro 2902): ¡Oye, oye, escucha!
@@ -9177,7 +9143,7 @@ Interlocutor no identificado (rostro 2903): Dicen que el rey demonio Zenon va a 
 
 [Evento 2002233 | talk01_jp.dat | registro 531 | 0x1A254 | 13 ocurrencias]
 Interlocutor no identificado (rostro 2903): Si derrotan al rey demonio Zenon, ¿recuperaremos nuestro cuerpo original en ese mismo instante? Si es así, tienen que avisarme antes. No quiero acabar desnuda de repente.
-Tink: ¡¿C-cómo?! ¡Una información que no puedo dejar pasar!
+Tink: ¡¿C-cómo?! ¡Acabo de conseguir una información que no puedo dejar pasar!
 
 [Evento 2002233 | talk01_jp.dat | registro 532 | 0x1A32F | 13 ocurrencias]
 Interlocutor no identificado (rostro 2903): Si derrotan al rey demonio Zenon, ¿recuperaremos nuestro cuerpo original en ese mismo instante? Si es así, tienen que avisarme antes. No quiero acabar desnuda de repente.
@@ -9187,22 +9153,22 @@ Hay una tumba.
 «Aquí yace Eurínome».
 
 [Evento 2002246 | talk01_jp.dat | registro 560 | 0x1AC88 | 13 ocurrencias]
-Interlocutor no identificado (rostro 2900): ¡Ay, no! ¿Adellcito y sus compañeros también participan? Si os toca enfrentaros a nosotros, tratadnos con delicadeza, ¿eh? Je, je. [￥]
+Interlocutor no identificado (rostro 2900): ¡Ay, no! ¿Adellcito y sus compañeros también participan? Si les toca enfrentarse a nosotros, trátennos con delicadeza, ¿eh? Je, je. [￥]
 
 [Evento 2002247 | talk01_jp.dat | registro 561 | 0x1AD18 | 13 ocurrencias]
 Interlocutor no identificado (rostro 2900): Aunque hayamos adquirido el aspecto de demonios, nuestro buen corazón no ha cambiado...
-Hanako: ...Vamos, que habéis perdido.
+Hanako: ...Vamos, que han perdido.
 
 [Evento 2002247 | talk01_jp.dat | registro 562 | 0x1ADAA | 13 ocurrencias]
 Interlocutor no identificado (rostro 2900): Aunque hayamos adquirido el aspecto de demonios, nuestro buen corazón no ha cambiado...
 
 [Evento 2002253 | talk01_jp.dat | registro 570 | 0x1B170 | 13 ocurrencias]
-Interlocutor no identificado (rostro 2900): ¡Mucho ánimo! ¡La paz del mundo depende de vosotros!
-Yukimaru: ¡Entendido! ¡Dejadlo en nuestras manos, gozaru!
+Interlocutor no identificado (rostro 2900): ¡Mucho ánimo! ¡La paz del mundo depende de ustedes!
+Yukimaru: ¡Entendido! ¡Déjenlo en nuestras manos, gozaru!
 Interlocutor no identificado (rostro 2900): Ay, no, era broma. Si el mundo viviera en paz, sería aburrido.
 
 [Evento 2002253 | talk01_jp.dat | registro 571 | 0x1B241 | 13 ocurrencias]
-Interlocutor no identificado (rostro 2900): ¡Mucho ánimo! ¡La paz del mundo depende de vosotros!
+Interlocutor no identificado (rostro 2900): ¡Mucho ánimo! ¡La paz del mundo depende de ustedes!
 
 [Evento 2002513 | talk01_jp.dat | registro 587 | 0x1B322 | 13 ocurrencias]
 Hay una tumba.
@@ -9212,7 +9178,7 @@ Hay una tumba.
 Interlocutor no identificado (rostro 2904): Se rumorea que se celebrará un torneo de artes marciales en las ruinas cercanas a la aldea. ¿Será verdad?
 
 [Evento 2002266 | talk01_jp.dat | registro 596 | 0x1B950 | 13 ocurrencias]
-Interlocutor no identificado (rostro 2904): Parece que si participáis en el torneo, no podréis regresar a la aldea durante una temporada. Procurad no dejar nada pendiente. [￥]
+Interlocutor no identificado (rostro 2904): Parece que si participan en el torneo, no podrán regresar a la aldea durante una temporada. Procuren no dejar nada pendiente. [￥]
 
 [Evento 2002273 | talk01_jp.dat | registro 604 | 0x1BDC7 | 13 ocurrencias]
 Interlocutor no identificado (rostro 2904): Algún día quisiera embarcarme en un navío pirata dimensional y partir de viaje.
@@ -9252,12 +9218,12 @@ Taro: ¿Qué más da?
 Interlocutor no identificado (rostro 2920): Al parecer, en realidad no existe una manera exacta de distinguir las mariposas de las polillas. ¿Cuál de las dos seré yo?
 
 [Evento 2002313 | talk01_jp.dat | registro 678 | 0x1DAAF | 13 ocurrencias]
-Interlocutor no identificado (rostro 2920): Tiene usted mala cara. ¿Le preocupa algo, señorita Rozy?
+Interlocutor no identificado (rostro 2920): La veo un poco abatida. ¿Le preocupa algo, señorita Rozy?
 Rozalin: ...No, no es nada. Yo... he de seguir mi propio camino.
 Adell: ...
 
 [Evento 2002313 | talk01_jp.dat | registro 679 | 0x1DB56 | 13 ocurrencias]
-Interlocutor no identificado (rostro 2920): Tiene usted mala cara. ¿Le preocupa algo, señorita Rozy?
+Interlocutor no identificado (rostro 2920): La veo un poco abatida. ¿Le preocupa algo, señorita Rozy?
 
 [Evento 2002516 | talk01_jp.dat | registro 695 | 0x1DC2B | 13 ocurrencias]
 Hay una tumba.
@@ -9291,7 +9257,7 @@ Hay una tumba.
 
 [Evento 2002622 | talk01_jp.dat | registro 724 | 0x1EDD0 | 13 ocurrencias]
 Interlocutor no identificado (rostro 2924): Hola, Negro. Todavía no hemos resuelto nuestro duelo, ¿eh? Tenlo presente.
-Adell: ...Esto ya es acoso del malo.
+Adell: ...Esto ya es acoso en toda regla.
 
 [Evento 2002622 | talk01_jp.dat | registro 725 | 0x1EE6C | 13 ocurrencias]
 Interlocutor no identificado (rostro 2924): Hola, Negro. Todavía no hemos resuelto nuestro duelo, ¿eh? Tenlo presente.
@@ -9313,7 +9279,7 @@ Hay una tumba.
 
 [Evento 2002626 | talk01_jp.dat | registro 734 | 0x1F060 | 13 ocurrencias]
 Interlocutor no identificado (rostro 2926): H-hola, Negro. Es que Rojo quiere preservar a toda costa su amistad contigo, y bueno...
-Rozalin: Qué bien que hayas hecho tan divertidos amigos, Adell.
+Rozalin: Qué bien que hayas hecho amigos tan divertidos, Adell.
 Tink: Aunque diga eso, ¿no les tendrá envidia en el fondo, princesa?
 
 [Evento 2002626 | talk01_jp.dat | registro 735 | 0x1F161 | 13 ocurrencias]
@@ -9335,23 +9301,23 @@ Hay una tumba.
 «¡No te cederé el puesto de Púrpura!».
 
 [Evento 2002401 | talk01_jp.dat | registro 821 | 0x20BA0 | 13 ocurrencias]
-Interlocutor no identificado (rostro 2964): Seguro que me consideráis un enclenque, ¿verdad? Pues sí, tenéis razón. Perdí enseguida, en la primera ronda...
+Interlocutor no identificado (rostro 2964): Seguro que me consideran un don nadie, ¿verdad? Pues sí, tienen razón. Perdí enseguida, en la primera ronda...
 
 [Evento 2002402 | talk01_jp.dat | registro 822 | 0x20C23 | 13 ocurrencias]
 Interlocutor no identificado (rostro 2964): Si quieres ver a Zenon, ¿no sería más fácil buscarlo por el coliseo que ganar el torneo?
 Adell: Vaya. No se me había ocurrido.
-Rozalin: ¡Necio! ¡No tomes atajos! ¿No es precisamente ganar el torneo y así ver a mi padre lo que hará emocionante el encuentro?
+Rozalin: ¡Necio! ¡No tomes atajos! ¿No será más emotivo encontrarme con mi padre precisamente después de ganar el torneo?
 
 [Evento 2002402 | talk01_jp.dat | registro 823 | 0x20D30 | 13 ocurrencias]
 Interlocutor no identificado (rostro 2964): Si quieres ver a Zenon, ¿no sería más fácil buscarlo por el coliseo que ganar el torneo?
 
 [Evento 2002406 | talk01_jp.dat | registro 827 | 0x20DCF | 13 ocurrencias]
-Interlocutor no identificado (rostro 2966): Nosotros, los «Pistoleros», somos expertos en armas de fuego. Nos caracterizan nuestra elevada precisión y velocidad. Acabamos con los enemigos antes de que se acerquen. No va conmigo algo tan sofocante como la lucha cuerpo a cuerpo.
+Interlocutor no identificado (rostro 2966): Nosotros, los «Pistoleros», somos expertos en armas de fuego. Nos caracterizan nuestra elevada precisión y velocidad. Acabamos con los enemigos antes de que se acerquen. No es lo mío eso de andar sudando en peleas cuerpo a cuerpo.
 Rozalin: Comparto tu opinión. Hoy en día, luchar cuerpo a cuerpo es cosa de necios.
 Adell: ¡¿Q-qué has dicho?! ¡Un hombre de verdad lucha cuerpo a cuerpo y sin reparos!
 
 [Evento 2002406 | talk01_jp.dat | registro 828 | 0x20EEF | 13 ocurrencias]
-Interlocutor no identificado (rostro 2966): Nosotros, los «Pistoleros», somos expertos en armas de fuego. Nos caracterizan nuestra elevada precisión y velocidad. Acabamos con los enemigos antes de que se acerquen. No va conmigo algo tan sofocante como la lucha cuerpo a cuerpo.
+Interlocutor no identificado (rostro 2966): Nosotros, los «Pistoleros», somos expertos en armas de fuego. Nos caracterizan nuestra elevada precisión y velocidad. Acabamos con los enemigos antes de que se acerquen. No es lo mío eso de andar sudando en peleas cuerpo a cuerpo.
 
 [Evento 2002407 | talk01_jp.dat | registro 829 | 0x20F92 | 13 ocurrencias]
 Interlocutor no identificado (rostro 2966): La ventaja de atacar a distancia es que no sufres contraataques enemigos. Si atacas desde lejos y por la espalda, podrás infligir daño con mayor eficacia sin sufrir contraataques.
@@ -9364,7 +9330,7 @@ Interlocutor no identificado (rostro 2966): La ventaja de atacar a distancia es 
 [Evento 2002411 | talk01_jp.dat | registro 834 | 0x211A6 | 13 ocurrencias]
 Interlocutor no identificado (rostro 2961): Nosotros, los samuráis, somos guerreros orgullosos que aspiran a dominar la senda de la espada. Además de nuestro poder de ataque, incluso en momentos de peligro conservamos la serenidad para asestar un golpe decisivo.
 Tink: Si va presumiendo de esa manera ante los demás, todavía no se le puede llamar un verdadero samurái.
-Interlocutor no identificado (rostro 2961): ...¡Te cortaré!
+Interlocutor no identificado (rostro 2961): ...¡Te rebanaré!
 Tink: ¡¿Aaaah?! V-venga, que era una broma, buen señor.
 
 [Evento 2002411 | talk01_jp.dat | registro 835 | 0x2130B | 13 ocurrencias]
@@ -9390,7 +9356,7 @@ Interlocutor no identificado (rostro 3004): ¿También tú eres uno de los Shura
 
 [Evento 2002422 | talk01_jp.dat | registro 842 | 0x2158D | 17 ocurrencias]
 Interlocutor no identificado (rostro 3002): Llamamos «Shura» a los fuertes que han sobrevivido a cientos o miles de combates a muerte en esta tierra, colega. ¿Serás tú digno de llamarte Shura, colega?
-Rozalin: ¡Q-qué insolencia, tratándose de un simple Prinny!
+Rozalin: ¡Q-qué insolencia la de un simple Prinny!
 
 [Evento 2002423 | talk01_jp.dat | registro 843 | 0x21655 | 17 ocurrencias]
 Interlocutor no identificado (rostro 3003): En algún lugar de esta nación debe de haber alguien que gobierna a los Shura, colega...
@@ -9400,7 +9366,7 @@ Interlocutor no identificado (rostro 3001): Veamos... ¿Quieres poner a prueba t
 Adell: Estos tipos me sacan de quicio.
 
 [Evento 2002425 | talk01_jp.dat | registro 845 | 0x2174F | 17 ocurrencias]
-Interlocutor no identificado (rostro 3000): Parece que ha nacido un nuevo Shura, colega... Bien, será interesante ver si consigues alcanzar nuestras alturas, colega.
+Interlocutor no identificado (rostro 3000): Parece que ha nacido un nuevo Shura, colega... Bien, será interesante ver si consigues llegar a nuestro nivel, colega.
 Rozalin: Cuánta presunción para un mero Prinny...
 
 [Evento 2002426 | talk01_jp.dat | registro 846 | 0x217E8 | 17 ocurrencias]
@@ -9409,13 +9375,13 @@ Interlocutor no identificado (rostro 3006): Al fin y al cabo, yo tampoco soy má
 [Evento 2002433 | talk01_jp.dat | registro 849 | 0x2183C | 13 ocurrencias]
 Axel: ...
 Adell: ¿A-Axel?
-Axel: ¡Je, je, je! ¡No estaréis pensando en divertiros vosotros solos dejando de lado a este héroe oscuro!
+Axel: ¡Je, je, je! ¡No estarán pensando en divertirse solos dejando de lado a este héroe oscuro!
 Adell: Hay que ver que hayas conseguido venir aquí tú solo...
 Axel: ¡Naturalmente! ¡Soy el héroe oscuro! ¡Entrar por la puerta de atrás es pan comido!
 Adell: No lo entiendo muy bien... ¿A qué has venido?
-Axel: ¡Naturalmente, para convertirme también en un Shura! ¡No aceptaré un no por respuesta! ¡Dejadme ir con vosotros!
+Axel: ¡Naturalmente, para convertirme también en un Shura! ¡No aceptaré un no por respuesta! ¡Déjenme ir con ustedes!
 Adell: ...No. Solo serías un estorbo.
-Axel: ¡N-no digas eso! ¡Ya que he conseguido venir, iré con vosotros sin falta! Es más, ¡no quiero quedarme solo otra vez! ¡Es que los de aquí dan miedo!
+Axel: ¡N-no digas eso! ¡Ya que conseguí llegar, iré con ustedes sí o sí! Es más, ¡no quiero quedarme solo otra vez! ¡Es que los de aquí dan miedo!
 Interlocutor no identificado [texto de sistema inferido]: ¡Como «Axel» se ha puesto a suplicar entre lágrimas, no ha quedado más remedio que admitirlo en el grupo!
 
 [Evento 2002432 | talk01_jp.dat | registro 850 | 0x21AFA | 13 ocurrencias]
@@ -9425,7 +9391,7 @@ Axel: ¡Como si el gran Axel, el héroe oscuro, fuera a acobardarse ante unos si
 Kurtis: Los de esta nación son adversarios de cuidado. ¿Qué te parece? Es ideal para forjar el carácter de un hombre, ¿verdad?
 
 [Evento 2002441 | talk01_jp.dat | registro 854 | 0x21BF1 | 17 ocurrencias]
-Kurtis: Parece que ya tienes el semblante de un hombre hecho y derecho. Muy bien. Este Kurtis, héroe de la Tierra, se unirá a vosotros. Pero con una condición: solo en la Tierra de los Shura. ¿Entendido?
+Kurtis: Parece que ya tienes el semblante de un hombre hecho y derecho. Muy bien. Yo, Kurtis, héroe de la Tierra, me uniré a ustedes. Pero con una condición: solo en la Tierra de los Shura. ¿Entendido?
 Interlocutor no identificado [texto de sistema inferido]: ¡El «Héroe de la Tierra Kurtis» se ha unido al grupo con la condición de permanecer exclusivamente en la Tierra de los Shura!
 
 [Evento 2002447 | talk01_jp.dat | registro 857 | 0x21D10 | 13 ocurrencias]
@@ -9433,12 +9399,12 @@ Fubuki: El entrenamiento no tiene fin, mas no olvidéis vuestra misión. Sabed q
 
 [Evento 2002446 | talk01_jp.dat | registro 858 | 0x21D97 | 13 ocurrencias]
 Fubuki: ...Habéis venido, después de todo. Imaginé que vendríais aquí a entrenaros para la última batalla.
-Yukimaru: ¡¿Hermano?! ¡¿Por qué estáis en este lugar?! ¿Están bien vuestras heridas, gozaru?
+Yukimaru: ¡¿Hermano?! ¡¿Por qué estáis en este lugar?! ¿Ya os habéis recuperado de las heridas, gozaru?
 Fubuki: ...Si mi hermana ha crecido de modo tan admirable, su hermano no puede quedarse en cama. Te cedo la misión de derrotar al rey demonio Zenon, pero permíteme ayudarte en tu entrenamiento.
 Yukimaru: Hermano...
 Interlocutor no identificado [texto de sistema inferido]: ¡«Fubuki» se ha unido al grupo con la condición de permanecer exclusivamente en la Tierra de los Shura!
 Adell: Je... En realidad habrá venido a ver cómo estaba su hermana, preocupado por ella.
-Rozalin: Hermanos... Qué envidiable.
+Rozalin: El vínculo entre hermanos... Qué envidia.
 
 [Evento 2002850 | talk01_jp.dat | registro 859 | 0x21FB3 | 26 ocurrencias]
 Papá: Hola, Adell. ¿Necesitas algo?
@@ -9456,7 +9422,7 @@ Interlocutor no identificado:
 ・Volver
 
 [Evento 2002890 | talk01_jp.dat | registro 863 | 0x2228D | 26 ocurrencias]
-Papá: ¿De qué arma quieres saber?
+Papá: ¿Sobre qué arma quieres saber?
 Interlocutor no identificado:
 ・Arma: puño
 ・Arma: espada
@@ -9469,10 +9435,10 @@ Interlocutor no identificado:
 
 [Evento 2002881 | talk01_jp.dat | registro 865 | 0x22481 | 13 ocurrencias]
 【Tutorial: arma de puño】
-El puño es un arma apropiada para personajes diestros en el combate cuerpo a cuerpo, como Adell. En los ataques normales eleva ligeramente la probabilidad de iniciar un ataque en equipo y añade dos contraataques.
+El puño es un arma apropiada para personajes diestros en el combate cuerpo a cuerpo, como Adell. En los ataques normales eleva ligeramente la probabilidad de iniciar un ataque en equipo y aumenta en dos el número de contraataques.
 Otra peculiaridad de las armas de puño es que el daño se calcula en función del ataque (ATK) y la velocidad (SPD). Esto significa que incluso quien tiene poca fuerza puede compensarla con velocidad. Es una ventaja importante.
 Por mucho que eleves el ataque, si la velocidad es baja no infligirás el daño que esperas. Tenlo presente.
-Recuerda también que muchas de las técnicas especiales aprendidas mediante el dominio del puño desplazan al adversario.
+Recuerda también que muchas de las técnicas especiales aprendidas mediante el dominio del puño cambian la posición del adversario.
 El puño es el arma predilecta de Adell. Lo más eficaz es entrenarse con el arma que mejor domina, sin distraerse con otras.
 Adell: Sí, ya lo sé. Yo soy fiel a mis puños. No pienso serles infiel.
 
@@ -9483,12 +9449,12 @@ Si un personaje es hábil con la espada, equípasela sin dudar y sigue entrenán
 
 [Evento 2002883 | talk01_jp.dat | registro 867 | 0x228F0 | 13 ocurrencias]
 【Tutorial: lanza】
-La lanza es, después de la espada, un arma popular. Su mayor ventaja es que permite atacar a un enemigo situado a dos casillas de distancia.
+La lanza es la segunda arma más popular, después de la espada. Su mayor ventaja es que permite atacar a un enemigo situado a dos casillas de distancia.
 Al permitir atacar desde lejos, también resulta excelente para efectuar ataques en equipo y combos simultáneamente.
 Otra gran peculiaridad es que permite defenderse al recibir un ataque frontal. (La defensa solo se activa ante ataques frontales.)
 Equipar una lanza también eleva la defensa (DEF).
 Recuerda que muchas de las técnicas especiales aprendidas mediante el dominio de la lanza cambian tu propia posición después de ejecutarlas.
-Es un arma que enriquece mucho la variedad de estrategias.
+Es un arma que amplía mucho tus posibilidades tácticas.
 
 [Evento 2002884 | talk01_jp.dat | registro 868 | 0x22B6D | 13 ocurrencias]
 【Tutorial: hacha】
@@ -9498,7 +9464,7 @@ Si primero reduces su defensa con un hachazo y después encadenas un combo, te r
 Otro atractivo del hacha es que su probabilidad de golpe crítico es superior a la de otras armas.
 Las técnicas especiales que se aprenden mediante el dominio del hacha tienen límites sencillos de distancia y alcance, por lo que es fácil combinarlas con ataques normales y combos.
 Además, cuanto más potente es la técnica especial, mayor es la proporción en que reduce la defensa (DEF) de su objetivo, un elemento importante de la estrategia.
-Es ideal para buscar grandes daños combinándola con ataques en equipo y combos.
+Combinada con ataques en equipo y combos, es ideal para infligir grandes cantidades de daño.
 
 [Evento 2002885 | talk01_jp.dat | registro 869 | 0x22E61 | 13 ocurrencias]
 【Tutorial: arco】
@@ -9507,7 +9473,7 @@ El arco tiene un amplio alcance de ataque y es muy práctico. Equiparlo eleva la
 Las técnicas especiales que se aprenden mediante el dominio del arco tienen gran alcance y una amplia variedad de áreas de efecto, sobre uno o varios objetivos. También infligen daño en función del ataque (ATK) y la precisión (HIT).
 Otra peculiaridad es que muchas de ellas provocan estados alterados.
 Es un arma ideal para que personajes de defensa baja participen en ataques desde lejos o para aumentar el número de golpes de un combo.
-Otra ventaja agradable es que, si asestas el golpe de gracia con un arco, puede aparecer un cofre.
+Otra ventaja es que, si asestas el golpe de gracia con un arco, puede aparecer un cofre.
 
 [Evento 2002886 | talk01_jp.dat | registro 870 | 0x231A6 | 13 ocurrencias]
 【Tutorial: arma de fuego】
@@ -9525,18 +9491,18 @@ Rozalin: Vaya, unas gafas... ¿Me sentarán bien?
 El bastón es un arma destinada a potenciar el poder mágico. Apenas tiene utilidad como arma física y, por desgracia, tampoco se aprenden técnicas especiales mediante su dominio.
 ¡Sin embargo! Al usar magia aumenta el dominio del bastón. ¡¿Y qué ocurre entonces?!
 ¡Al elevar el dominio del bastón, aumentan cada vez más el área de efecto y el alcance de los hechizos!
-Así podrás atacar a varios enemigos desde lejos, curar a tus aliados y llevar el combate de forma muy ventajosa.
+Así podrás atacar a varios enemigos desde lejos, curar a tus aliados y conseguir una gran ventaja en combate.
 Equipar un bastón a un personaje que combate principalmente con magia es la elección acertada. Si lo entrenas mucho, llegará incluso a exterminar a todos los enemigos sin acercarse a ellos.
 
 [Evento 2002888 | talk01_jp.dat | registro 872 | 0x2381A | 13 ocurrencias]
 Los personajes que pueden unirse a tu grupo se clasifican en humanoides y monstruos. Los humanoides pueden equipar siete tipos de armas: puño, espada, lanza, hacha, arco, arma de fuego y bastón.
 Los monstruos pueden equipar armas exclusivas de monstruos. Estas no tienen dominio de armas ni técnicas especiales que se aprendan mediante él.
-Sin embargo, al no tener esas restricciones, puedes equiparlas libremente a tus monstruos. Es decir, puedes combinar a tu gusto los efectos de las armas para personalizar a tus monstruos.
+Sin embargo, al no tener esas limitaciones, puedes equiparlas libremente a tus monstruos. Es decir, puedes combinar a tu gusto los efectos de las armas para personalizar a tus monstruos.
 
 [Evento 2002889 | talk01_jp.dat | registro 873 | 0x23A1E | 13 ocurrencias]
 Los humanoides pueden equipar siete tipos de armas y cada personaje posee un «Dominio de armas» para cada tipo.
 El dominio de armas indica la aptitud y la destreza con un arma. Al combatir con ella equipada, aumenta el nivel de dominio; al alcanzar cierto valor, se aprenden técnicas especiales propias de ese tipo de arma.
-La aptitud se clasifica de S a E, siendo S el rango del arma que mejor se domina. Con un arma predilecta, el dominio aumenta más deprisa y resulta más fácil subir su nivel.
+La aptitud se clasifica de S a E, siendo S el rango de mayor aptitud. Con un arma predilecta, el dominio aumenta más deprisa y resulta más fácil subir su nivel.
 Además, al equipar un arma con la que se tiene gran destreza, sus atributos reciben una bonificación en función del nivel de dominio.
 En vez de obligar al personaje a equipar armas que se le dan mal, lo más eficaz es centrar su entrenamiento en un arma que domine.
 
@@ -9686,13 +9652,13 @@ Interlocutor no identificado:
 Adell: 【Tutorial: movimiento y acciones】
 ¿Recuerdas cómo funcionan el movimiento y las acciones? Primero, sitúa el cursor sobre el panel base, pulsa ○ y elige el personaje que vas a desplegar.
 Con la orden «Mover» desplazas al personaje, y con órdenes como «Atacar» o «Especial» puedes atacar al enemigo.
-Después de registrar una acción, como un ataque, abre el menú con △ y elige «Iniciar ataque» o «Terminar turno».
-Recuerda bien esta secuencia: registrar acción → botón △ → iniciar ataque.
+Después de dejar una acción preparada, como un ataque, abre el menú con △ y elige «Iniciar ataque» o «Terminar turno».
+Recuerda bien esta secuencia: preparar acción → botón △ → iniciar ataque.
 Cada personaje puede efectuar en su turno un movimiento y una acción, como «Atacar» o «Especial».
-Puedes utilizar «Equipo» y «Estadísticas» cuantas veces quieras, pero no puedes cambiar de equipo después de registrar una acción. Tenlo presente.
+Puedes utilizar «Equipo» y «Estadísticas» cuantas veces quieras, pero no puedes cambiar de equipo después de preparar una acción. Tenlo presente.
 Una vez terminadas todas las acciones, «Terminar turno» da paso a las acciones enemigas. El combate transcurre repitiendo esta secuencia.
 Por cierto, si derrotas a todos los enemigos, completas el mapa; si todos los personajes desplegados (un máximo de diez) quedan incapacitados, se acaba la partida.
-Rozalin: Mmm. Qué explicación tan detallada. De verdad que te gusta combatir.
+Rozalin: Mmm. Qué explicación tan detallada. Sí que te gusta combatir.
 
 [Evento 2002722 | talk01_jp.dat | registro 898 | 0x24D90 | 13 ocurrencias]
 Adell: 【Tutorial: dirección de ataque】
