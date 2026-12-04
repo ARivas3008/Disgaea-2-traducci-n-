@@ -1,0 +1,42 @@
+{
+  "version": "V92-P06",
+  "scope": "local static reinsertion, simple one-group NPC in game base and Axel",
+  "master_blob": "95feb2905f2f15e8c5ab4dd67d56ef2b9c945a45",
+  "source_sequence_fnv1a": "9a1179cf",
+  "source_pack_sha256": "9fdf5b66163047b999d84519a8e26d4c1405a4471d3bed3b1c1b9183f1d68812",
+  "output_pack_sha256": "c176574b226dfe92747687b14e6a9e59233d0b53279215618ad2ad1ba6583fe2",
+  "source_bytes": 3362798,
+  "output_bytes": 3400331,
+  "plain_native_records_detected": 1999,
+  "plain_native_unique_event_text_pairs": 159,
+  "editorial_plain_shape_candidates": 159,
+  "editorial_entries_reinserted": 117,
+  "editorial_candidates_excluded": 42,
+  "native_records_modified": 1514,
+  "talk_files_modified": 17,
+  "other_records_unchanged_in_modified_talks": 12634,
+  "other_pack_resources_unchanged": 17,
+  "unique_pages": 149,
+  "unique_single_page": 85,
+  "unique_two_page": 32,
+  "extra_pages_all_native_copies": 416,
+  "visual_blockers": {
+    "missing_glyph_colon": 2,
+    "native_copies_affected": 26
+  },
+  "layout": {
+    "width_candidate": 272,
+    "rows_candidate": 3,
+    "advance_hypothesis": "14-(ftd_u16>>8)"
+  },
+  "inventory_status_counts": {
+    "p05_event101_static_independent": 1,
+    "native_alignment_pending": 782,
+    "p06_static_reinserted": 117,
+    "plain_native_shape_editorial_review": 42,
+    "start_or_dlc_mapping_pending": 762
+  },
+  "execution": "Local Python batch executed on recovered original ISO resources; JP text fingerprints and full ES input sequence verified against master. Reconstructed records and pack verified by reread. Published CLI not executed end-to-end in this session.",
+  "runtime_certified": false,
+  "release_ready": false
+}
