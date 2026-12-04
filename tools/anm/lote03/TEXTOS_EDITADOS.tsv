@@ -1,0 +1,51 @@
+atlas_id	linea	japones	es	x	y	w	h
+223	1	力が欲しいか……？	¿Deseas poder…?	0	2	512	21
+223	2	力が欲しいなら我を求めよ……	Si deseas poder, búscame…	0	26	512	21
+223	3	答えよ……、力が欲しいか？	Responde… ¿Deseas poder?	0	50	512	21
+388	1	魔界……。	El mundo demoníaco…	128	2	256	27
+388	2	それは宇宙に蔓延る邪悪な世界。	Un mundo maligno que se extiende por el universo.	0	32	512	26
+388	3	禍々しき者どもが本能のままに生きる	Una tierra donde seres siniestros viven	0	67	512	26
+388	4	無秩序なる魔の大地……。	a merced de sus instintos, sin orden ni ley…	0	102	512	26
+388	5	魔王と呼ばれる権力者たちの手で	En manos de poderosos llamados reyes demonio,	0	129	512	27
+388	6	支配、滅亡、復興、分裂を繰り返し、	se suceden el dominio, la ruina, el renacer y la división.	0	165	512	26
+388	7	幾千幾万国にも膨れ上がった魔界は	El mundo demoníaco, con miles y miles de reinos,	0	200	512	26
+388	8	宇宙に終わり無き混沌をもたらしていた。	sumía al universo en un caos sin fin.	0	235	512	26
+388	9	そして、新たにまたひとつ、	Y ahora, una vez más,	0	273	512	24
+388	10	魔界の闇に飲み込まれようとしている	otro mundo estaba a punto de ser engullido	0	308	512	25
+388	11	世界が在った……。	por las tinieblas del mundo demoníaco…	0	342	512	26
+535	1	タローちゃんへ	Para Taro	0	3	512	20
+535	2	お元気ですか？ あたしは元気です。	¿Cómo estás? Yo estoy bien.	0	27	512	20
+535	3	このまえ、ゆきまるとふぶきから	El otro día, Yukimaru y Fubuki	0	51	512	20
+535	4	おかしがとどきました。	me mandaron unos dulces.	0	75	512	20
+535	5	さとおこしするんだって。	Dicen que van a revitalizar la aldea.	0	98	512	21
+535	6	はりきってるみたい。	Parece que tienen muchas ganas.	0	123	512	20
+535	7	ところで……。	Por cierto…	0	147	512	19
+535	8	パパとママは、まだおこってるかな？	¿Papá y mamá seguirán enfadados?	0	170	512	21
+535	9	せっかく人げんになれたっていうのに、	Con lo que nos costó volver a ser humanos,	0	194	512	21
+535	10	こんなことして、そりゃおこるよね。	es normal que se enfaden por lo que hice.	0	219	512	20
+536	1	でも、あたしはもうきめたんです。	Pero ya he tomado una decisión.	0	3	512	20
+536	2	タローちゃんがロザリンのけらいになるって	Creo que es como cuando decidiste	0	27	512	20
+536	3	きめたのと同じだと思います。	convertirte en sirviente de Rozalin.	0	50	512	21
+536	4	それじゃ、タローちゃんもそろそろ	Bueno, Taro, ya va siendo hora	0	75	512	20
+536	5	がんばってかのじょでも作ってください。	de que te esfuerces por conseguir novia.	0	98	512	21
+536	6	アデル兄ちゃんとロザリンにも、	A Adell y a Rozalin también	0	123	512	20
+536	7	なかよくするようにつたえてね。	diles que se lleven bien.	0	147	512	20
+536	8	ハナコ　ついしん	Hanako / P. D.	0	171	512	19
+536	9	タローちゃん。	Taro:	0	195	512	20
+536	10	あたし、ぜったい、ま人になるからね！	¡Te prometo que me convertiré en una deidad demoníaca!	0	218	512	21
+88	1	有	CUL	0	0	72	88
+88	2	罪	PABLE	72	0	64	88
+238	1	終	F	0	0	72	64
+238	2	劇	IN	72	0	64	64
+584	1	ホルルト村	Aldea de Holt	0	64	256	32
+584	2	ダロスの大河	Gran río Daros	0	96	256	32
+584	3	魔の大空洞	Gran caverna demoníaca	0	128	256	32
+584	4	コロシアム	Coliseo	0	160	256	32
+584	5	コロシアム集会場	Sala de reuniones del coliseo	0	192	256	32
+584	6	コロシアム地下祭壇	Altar subterráneo del coliseo	0	224	256	32
+584	7	アルケシティ	Ciudad de Alche	0	256	256	32
+584	8	神螺の塔	Torre de la Espiral Divina	0	288	256	32
+584	9	ゼノン城への道	Camino al castillo de Zenon	0	320	256	32
+584	10	ゼノン城城門	Puerta del castillo de Zenon	0	352	256	32
+584	11	ゼノン城	Castillo de Zenon	0	384	256	32
+584	12	謎の城	Castillo misterioso	0	416	256	32

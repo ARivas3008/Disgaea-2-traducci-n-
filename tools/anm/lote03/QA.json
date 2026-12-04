@@ -1,0 +1,30 @@
+{
+  "iso_original_sha256": "afe3475c3754cf1fc4170798ee36213b4434d5c4c2e585b91e3917962a6ddc55",
+  "iso_ANM03_sha256": "a5a067ebabcacd449afac48f61ad7be9cde39b161a7a9f82a87a018fd7e755e7",
+  "atlas_unique_screened": 849,
+  "plane_occurrences": 3416,
+  "candidate_atlases": 61,
+  "states": {
+    "SIN_TEXTO_EVIDENTE_EN_MINIATURA_NO_CERTIFICADO": 788,
+    "CANDIDATO_REVISION_DETALLE": 31,
+    "EDITADO_NATIVO_PROVISIONAL_COMPOSICION": 2,
+    "EDITADO_NATIVO_ISO_AISLADA": 5,
+    "HEREDADO_VERIFICAR_DUPLICADOS": 22,
+    "PARCIAL_REFERENCIAS02_NO_ACUMULADO": 1
+  },
+  "candidate_occurrences": 142,
+  "unique_planes_edited": 7,
+  "plane_occurrences_edited": 10,
+  "members_edited": 9,
+  "text_rows": 50,
+  "text_rows_occurrences": 58,
+  "iso_ranges": 10,
+  "changed_decoded_bytes": 156911,
+  "changed_indices": 287845,
+  "changed_iso_bytes": 157595,
+  "iso_apply_reverse_verified": true,
+  "lz_exact_length_verified": true,
+  "beta_testing": false,
+  "visual_05_dlc02_recovered": false,
+  "palette_frame_links_certified": false
+}

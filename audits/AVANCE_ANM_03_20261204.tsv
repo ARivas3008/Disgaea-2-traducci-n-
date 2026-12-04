@@ -1,0 +1,13 @@
+componente	avance acreditado	estado
+Animaciones	565/565 recursos externos; 1396 bloques con referencias acotadas; 3416 planos round-trip; 849/849 planos únicos cribados	Criba completa; inspección de 4679 combinaciones y referencias restantes pendientes
+Animaciones edición	ANM03: 50 filas en 7 planos únicos, 10 ocurrencias, 9 miembros en ISO aislada; 4 piezas provisionales; START69 2 rótulos previos no consolidados	31 candidatos de detalle; 22 créditos verificar duplicados; LevelUp pendiente
+Mapas	287 inventariados; 12 rótulos geográficos de ANM03, no texturas de MAPPACK	Pendiente extracción e inspección de mapas
+Gráficos e inscripciones	Visual 05 heredado; 7/16 candidatos resueltos antes	Recuperar acumulado; 3 subtítulos y 6 lecturas pendientes
+Audiovisual	9 PMF inventariadas	Pendiente
+FontB	42 glifos heredados	Métricas y códigos privados pendientes
+Narrativa	1704/1704 editorial V90-P09; V92-C02 reporta 364 completos y 1 parcial, 2722 TALK, 140 START base y 18 EDAT reconstruidos	Reinserción restante; integración y certificación estática final
+Sistema	6108/6108 editorial; ensayos V92	Reinserción integral pendiente
+Consolidación	ANM03 D2-XOR-1 aplicado y revertido con hashes exactos en copia original	Visual 05/DLC02 faltantes; consolidación global pendiente
+QA	10 rangos ISO, 157595 bytes distintos; 9 miembros releídos, tabla NISPACK intacta	Sin certificación de motor ni QA integral
+Publicación	Generador ANM03, receta, QA, candidatos y avance	3 archivos grandes locales; parches acumulados previos no recuperados
+Betatesting	No realizado	Excluido
