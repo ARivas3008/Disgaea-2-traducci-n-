@@ -1,0 +1,19 @@
+categoria	japones	es_catalogo	clave_evento	citas_es	estado	resolucion_v80
+CLASES_Y_RANGOS	ファイター	Luchador	115|talk01_jp.dat|956|0x2FF64	«Guía dimensional» | «Guerrero» | «Mago calavera rojo» | «Sanadora» | «Guardar»	REVISAR_CONTEXTO_O_VARIANTE	CORREGIDO: rango Luchador distinto de clase Guerrero.
+CLASES_Y_RANGOS	赤ドクロ	Calavera roja	115|talk01_jp.dat|956|0x2FF64	«Guía dimensional» | «Guerrero» | «Mago calavera rojo» | «Sanadora» | «Guardar»	REVISAR_CONTEXTO_O_VARIANTE	CORREGIDO: rango Calavera roja.
+CLASES_Y_RANGOS	ヒーラー	Curandera	115|talk01_jp.dat|956|0x2FF64	«Guía dimensional» | «Guerrero» | «Mago calavera rojo» | «Sanadora» | «Guardar»	REVISAR_CONTEXTO_O_VARIANTE	CORREGIDO: rango Curandera, no clase Sanadora; plural curanderas en explicación.
+PERSONAJES_Y_UNIDADES	魔物使い	Domadora de monstruos	2002386|talk01_jp.dat|803|0x20654	«Domadoras de monstruos»	REVISAR_CONTEXTO_O_VARIANTE	VARIANTE_GRAMATICAL: Domadoras de monstruos es plural femenino.
+CLASES_Y_RANGOS	魔物使い	Domadora de monstruos	2002386|talk01_jp.dat|803|0x20654	«Domadoras de monstruos»	REVISAR_CONTEXTO_O_VARIANTE	VARIANTE_GRAMATICAL: Domadoras de monstruos es plural femenino.
+CENTRAL	魔物使い	Domadora de monstruos	2002386|talk01_jp.dat|803|0x20654	«Domadoras de monstruos»	REVISAR_CONTEXTO_O_VARIANTE	VARIANTE_GRAMATICAL: Domadoras de monstruos es plural femenino.
+CLASES_Y_RANGOS	宇宙最強魔王	Rey demonio más fuerte del universo	1406|talk00.dat|1588|0x31ED8	«Rey demonio más poderoso del universo»	REVISAR_CONTEXTO_O_VARIANTE	CORREGIDO: título exacto más fuerte del universo.
+PERSONAJES_Y_UNIDADES	勇者その１	Héroe n.º 1	1703|talk17_jp.dat|451|0x1B53C	«Héroe número 1» | «Los Pillos» | «¡Kupooo!» | «Héroe número 2» | «Héroe número 2» | «Héroe número 2»	REVISAR_CONTEXTO_O_VARIANTE	CORREGIDO: Héroe n.º 1; Héroe n.º 2 con mismo estilo.
+CLASES_Y_RANGOS	ファイター	Luchador	2002027|talk01_jp.dat|64|0x9398	«Guerrero»	REVISAR_CONTEXTO_O_VARIANTE	CORREGIDO: rango Luchador distinto de clase Guerrero.
+MAPAS	不思議な小部屋	Sala misteriosa	2002807|talk01_jp.dat|115|0xD731	«Salas misteriosas»	REVISAR_CONTEXTO_O_VARIANTE	VARIANTE_GRAMATICAL: plural Salas misteriosas.
+CENTRAL	不思議な小部屋	sala misteriosa	2002807|talk01_jp.dat|115|0xD731	«Salas misteriosas»	REVISAR_CONTEXTO_O_VARIANTE	VARIANTE_GRAMATICAL: plural Salas misteriosas.
+CLASES_Y_RANGOS	よろず屋	Comerciante general	2002051|talk01_jp.dat|161|0xEB8B	«tienda de suministros»	REVISAR_CONTEXTO_O_VARIANTE	VARIANTE_CONTEXTUAL: Comerciante general designa NPC; tienda de suministros establecimiento.
+CLASES_Y_RANGOS	アイテム界屋	Guía del Mundo de los Objetos	2002072|talk01_jp.dat|201|0x10C8A	«Acusación» | «Su sola existencia constituye un delito» | «Mundo de los Objetos» | «Tribunal»	REVISAR_CONTEXTO_O_VARIANTE	CORREGIDO: Guía del Mundo de los Objetos.
+CLASES_Y_RANGOS	次元船	Nave dimensional	2002079|talk01_jp.dat|224|0x11B5D	«Navío dimensional»	REVISAR_CONTEXTO_O_VARIANTE	CORREGIDO: Nave dimensional.
+CLASES_Y_RANGOS	ヒーラー	Curandera	2002733|talk01_jp.dat|910|0x2740B	«Fuego» | «Extra Gain»	REVISAR_CONTEXTO_O_VARIANTE	CORREGIDO: rango Curandera, no clase Sanadora; plural curanderas en explicación.
+CLASES_Y_RANGOS	よろず屋	Comerciante general	2003552|talk17_jp.dat|306|0xF3B8	«tienda de suministros»	REVISAR_CONTEXTO_O_VARIANTE	VARIANTE_CONTEXTUAL: Comerciante general designa NPC; tienda de suministros establecimiento.
+CLASES_Y_RANGOS	ヒーラー	Curandera	2003733|talk17_jp.dat|422|0x16025	«Fuego» | «Extra Gain»	REVISAR_CONTEXTO_O_VARIANTE	CORREGIDO: rango Curandera, no clase Sanadora; plural curanderas en explicación.
+MAPAS	この世で一番強いやつ	El más fuerte de este mundo	1459|talk00.dat|1697|0x455D3	«el tipo más fuerte que existe» | «Amazombi, televenta demoníaca» | «un tipo tan fuerte que podría destruir el mundo»	REVISAR_CONTEXTO_O_VARIANTE	CORREGIDO: título citado igual al mapa.
