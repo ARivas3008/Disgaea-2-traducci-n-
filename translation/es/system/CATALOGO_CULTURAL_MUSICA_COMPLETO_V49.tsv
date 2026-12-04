@@ -1,0 +1,173 @@
+recurso	registro	campo	offset	japones	es_v3	es_propuesto	categoria	decision	justificacion	fuente	lote
+base/music.dat	0	0	0x18	ランダム再生	Reproducción aleatoria	Reproducción aleatoria	función	CONSERVAR	Reproducción aleatoria por cada piso, no composición.		V49
+base/music.dat	0	1	0x30	１階層ごとに曲をランダム再生します。	Reproduce una pista al azar en cada piso.	Reproduce una pista al azar en cada piso.	función	CONSERVAR	Reproducción aleatoria por cada piso, no composición.		V49
+base/music.dat	1	0	0x80	ＢＧＭ０１	BGM01	BGM01	identificador	CONSERVAR	Etiqueta de catálogo BGM; preservar numeración y relación con título.		V49
+base/music.dat	1	1	0x98	罪深き薔薇の薫り	Aroma de una rosa pecadora	Fragancia de una rosa pecadora	motivo narrativo	PROPUESTA	Rosa y pecado; vínculo nominal con 罪な薔薇 (66), no certificar arreglo por título solo.	https://musicbrainz.org/release/0910b6a2-fefd-44fc-a2f0-8f4f47525153	V49
+base/music.dat	2	0	0xE8	ＢＧＭ０２	BGM02	BGM02	identificador	CONSERVAR	Etiqueta de catálogo BGM; preservar numeración y relación con título.		V49
+base/music.dat	2	1	0x100	華麗なる闇族　’０５	El esplendor de la estirpe oscura '05	El esplendor de la estirpe oscura '05	título y año	CONSERVAR	闇族 estirpe de las tinieblas, '05 es parte del título del álbum, no fecha de lanzamiento.	https://musicbrainz.org/release/0910b6a2-fefd-44fc-a2f0-8f4f47525153	V49
+base/music.dat	3	0	0x150	ＢＧＭ０３	BGM03	BGM03	identificador	CONSERVAR	Etiqueta de catálogo BGM; preservar numeración y relación con título.		V49
+base/music.dat	3	1	0x168	Ｗｏｎｄｅｒ　Ｃａｓｔｌｅ	Wonder Castle	Wonder Castle	título inglés	CONSERVAR	Nombre de álbum coincidente; conservar grafía original.	https://musicbrainz.org/release/0910b6a2-fefd-44fc-a2f0-8f4f47525153	V49
+base/music.dat	4	0	0x1B8	ＢＧＭ０４	BGM04	BGM04	identificador	CONSERVAR	Etiqueta de catálogo BGM; preservar numeración y relación con título.		V49
+base/music.dat	4	1	0x1D0	冬原哀歌	Elegía del campo invernal	Elegía del campo invernal	registro lírico	CONSERVAR	哀歌 es elegía; paisaje invernal, conservar.	https://musicbrainz.org/release/0910b6a2-fefd-44fc-a2f0-8f4f47525153	V49
+base/music.dat	5	0	0x220	ＢＧＭ０５	BGM05	BGM05	identificador	CONSERVAR	Etiqueta de catálogo BGM; preservar numeración y relación con título.		V49
+base/music.dat	5	1	0x238	Ｄａｗｎ　Ｗｈｉｓｐｅｒ	Dawn Whisper	Dawn Whisper	título inglés	CONSERVAR	Coincide con álbum; allí se acredita voz de ERIKA, clasificación BGM no implica ausencia de voz.	https://musicbrainz.org/release/0910b6a2-fefd-44fc-a2f0-8f4f47525153	V49
+base/music.dat	6	0	0x288	ＢＧＭ０６	BGM06	BGM06	identificador	CONSERVAR	Etiqueta de catálogo BGM; preservar numeración y relación con título.		V49
+base/music.dat	6	1	0x2A0	ロザリンド	Rozalin	Rozalin	nombre propio	CONSERVAR	ロザリンド es Rozalin, nombre completo frente a ロザリー; conservar.	https://musicbrainz.org/release/0910b6a2-fefd-44fc-a2f0-8f4f47525153	V49
+base/music.dat	7	0	0x2F0	ＢＧＭ０７	BGM07	BGM07	identificador	CONSERVAR	Etiqueta de catálogo BGM; preservar numeración y relación con título.		V49
+base/music.dat	7	1	0x308	Ｌｏｎｅｌｙ　Ｒｏｓａｒｙ	Lonely Rosary	Lonely Rosary	juego nominal posible	CONSERVAR	Rosary evoca rosario y nombres de Rozalin/Rozary; álbum registra Lonely Rosely. Conservar Rosary del juego, no corregir con título externo.	https://musicbrainz.org/release/0910b6a2-fefd-44fc-a2f0-8f4f47525153	V49
+base/music.dat	8	0	0x358	ＢＧＭ０８	BGM08	BGM08	identificador	CONSERVAR	Etiqueta de catálogo BGM; preservar numeración y relación con título.		V49
+base/music.dat	8	1	0x370	Ｏｖｅｒ　Ｄｒｉｖｅｒ	Over Driver	Over Driver	título inglés	CONSERVAR	Coincide con álbum; no convertir en Overdrive.	https://musicbrainz.org/release/0910b6a2-fefd-44fc-a2f0-8f4f47525153	V49
+base/music.dat	9	0	0x3C0	ＢＧＭ０９	BGM09	BGM09	identificador	CONSERVAR	Etiqueta de catálogo BGM; preservar numeración y relación con título.		V49
+base/music.dat	9	1	0x3D8	Ｂｒｏｔｈｅｒ　＆　Ｓｉｓｔｅｒ	Brother & Sister	Brother & Sister	motivo familiar	CONSERVAR	Hermano y hermana; título inglés y publicación oficial destacan pieza instrumental.	https://store.kadokawa.co.jp/shop/g/g4562420230062/	V49
+base/music.dat	10	0	0x428	ＢＧＭ１０	BGM10	BGM10	identificador	CONSERVAR	Etiqueta de catálogo BGM; preservar numeración y relación con título.		V49
+base/music.dat	10	1	0x440	ＭＡＫＡＩ　ＢＡＮＤ	MAKAI BAND	MAKAI BAND	híbrido lingüístico	CONSERVAR	MAKAI (mundo demoníaco) + BAND; conservar código mixto del título.	https://musicbrainz.org/release/0910b6a2-fefd-44fc-a2f0-8f4f47525153	V49
+base/music.dat	11	0	0x490	ＢＧＭ１１	BGM11	BGM11	identificador	CONSERVAR	Etiqueta de catálogo BGM; preservar numeración y relación con título.		V49
+base/music.dat	11	1	0x4A8	この胸のぬくもり	El calor de mi pecho	El calor de mi corazón	registro lírico	PROPUESTA	胸 alude al pecho y sentimientos; versión más natural sin perder imagen.	https://musicbrainz.org/release/0910b6a2-fefd-44fc-a2f0-8f4f47525153	V49
+base/music.dat	12	0	0x4F8	ＢＧＭ１２	BGM12	BGM12	identificador	CONSERVAR	Etiqueta de catálogo BGM; preservar numeración y relación con título.		V49
+base/music.dat	12	1	0x510	Ｈｅｒｏｉｃ　Ｂｌｕｅｓ	Heroic Blues	Heroic Blues	género musical	CONSERVAR	Blues heroico, contraste entre género y heroísmo; título inglés.	https://musicbrainz.org/release/0910b6a2-fefd-44fc-a2f0-8f4f47525153	V49
+base/music.dat	13	0	0x560	ＢＧＭ１３	BGM13	BGM13	identificador	CONSERVAR	Etiqueta de catálogo BGM; preservar numeración y relación con título.		V49
+base/music.dat	13	1	0x578	Ｄａｒｋ　Ｚｏｎｅ	Dark Zone	Dark Zone	título inglés	CONSERVAR	Zona oscura; coincide con álbum.	https://musicbrainz.org/release/0910b6a2-fefd-44fc-a2f0-8f4f47525153	V49
+base/music.dat	14	0	0x5C8	ＢＧＭ１４	BGM14	BGM14	identificador	CONSERVAR	Etiqueta de catálogo BGM; preservar numeración y relación con título.		V49
+base/music.dat	14	1	0x5E0	子羊の群れ	Rebaño de corderos	Rebaño de corderos	motivo religioso posible	CONSERVAR	Rebaño de corderos puede evocar simbolismo religioso; no afirmar referencia bíblica concreta.	https://musicbrainz.org/release/0910b6a2-fefd-44fc-a2f0-8f4f47525153	V49
+base/music.dat	15	0	0x630	ＢＧＭ１５	BGM15	BGM15	identificador	CONSERVAR	Etiqueta de catálogo BGM; preservar numeración y relación con título.		V49
+base/music.dat	15	1	0x648	聖なる館	Mansión sagrada	Mansión sagrada	motivo religioso	CONSERVAR	Mansión sagrada; conservar.	https://musicbrainz.org/release/0910b6a2-fefd-44fc-a2f0-8f4f47525153	V49
+base/music.dat	16	0	0x698	ＢＧＭ１６	BGM16	BGM16	identificador	CONSERVAR	Etiqueta de catálogo BGM; preservar numeración y relación con título.		V49
+base/music.dat	16	1	0x6B0	Ｓｏ　Ｌｏｎｇ．．．	So Long...	So Long...	título inglés	CONSERVAR	Despedida con elipsis; conservar.	https://musicbrainz.org/release/0910b6a2-fefd-44fc-a2f0-8f4f47525153	V49
+base/music.dat	17	0	0x700	ＢＧＭ１７	BGM17	BGM17	identificador	CONSERVAR	Etiqueta de catálogo BGM; preservar numeración y relación con título.		V49
+base/music.dat	17	1	0x718	ＭＡＫＡＩ　Ｓｔａｔｉｏｎ	MAKAI Station	MAKAI Station	híbrido lingüístico	CONSERVAR	MAKAI Station mezcla japonés e inglés, posible estilo de nombre mediático; no atribuir a emisora específica.	https://musicbrainz.org/release/0910b6a2-fefd-44fc-a2f0-8f4f47525153	V49
+base/music.dat	18	0	0x768	ＢＧＭ１８	BGM18	BGM18	identificador	CONSERVAR	Etiqueta de catálogo BGM; preservar numeración y relación con título.		V49
+base/music.dat	18	1	0x780	ロザリンドの宮殿	Palacio de Rozalin	Palacio de Rozalin	motivo narrativo	CONSERVAR	Palacio de Rozalin, nombre completo conservado.	https://musicbrainz.org/release/0910b6a2-fefd-44fc-a2f0-8f4f47525153	V49
+base/music.dat	19	0	0x7D0	ＢＧＭ１９	BGM19	BGM19	identificador	CONSERVAR	Etiqueta de catálogo BGM; preservar numeración y relación con título.		V49
+base/music.dat	19	1	0x7E8	ハラール様の賛美か？	¿Alabanza al señor Hararl?	¿Himno al señor Halarl?	parodia intratextual	PROPUESTA	ハラール invierte las dos primeras moras de ラハール; 賛美か？ suena igual a 賛美歌 (himno) con pregunta. Reproducir inversión y duda, enlazar con título 44.	https://musicbrainz.org/release/0910b6a2-fefd-44fc-a2f0-8f4f47525153 ; https://store.kadokawa.co.jp/shop/g/g4562420230031/	V49
+base/music.dat	20	0	0x838	ＢＧＭ２０	BGM20	BGM20	identificador	CONSERVAR	Etiqueta de catálogo BGM; preservar numeración y relación con título.		V49
+base/music.dat	20	1	0x850	Ａｋｕｍａ　Ｄｒｏｐｓ　ＨＧ	Akuma Drops HG	Akuma Drops HG	variante musical	CONSERVAR	Akuma Drops HG frente a Akuma Drops (37); HG puede tener varios sentidos, no expandir sin evidencia.	https://musicbrainz.org/release/0910b6a2-fefd-44fc-a2f0-8f4f47525153	V49
+base/music.dat	21	0	0x8A0	ＢＧＭ２１	BGM21	BGM21	identificador	CONSERVAR	Etiqueta de catálogo BGM; preservar numeración y relación con título.		V49
+base/music.dat	21	1	0x8B8	Ｓｅｃｒｅｔ　Ｃｉｒｃｌｅ	Secret Circle	Secret Circle	título inglés	CONSERVAR	Coincide con álbum; no atribuir a obra homónima posterior.	https://musicbrainz.org/release/0910b6a2-fefd-44fc-a2f0-8f4f47525153	V49
+base/music.dat	22	0	0x908	ＢＧＭ２２	BGM22	BGM22	identificador	CONSERVAR	Etiqueta de catálogo BGM; preservar numeración y relación con título.		V49
+base/music.dat	22	1	0x920	Ｎｉｇｈｔ　Ｈｅａｄ	Night Head	Night Head	título inglés	CONSERVAR	Coincide con álbum; no afirmar referencia a serie NIGHT HEAD sin prueba.	https://musicbrainz.org/release/0910b6a2-fefd-44fc-a2f0-8f4f47525153	V49
+base/music.dat	23	0	0x970	ＢＧＭ２３	BGM23	BGM23	identificador	CONSERVAR	Etiqueta de catálogo BGM; preservar numeración y relación con título.		V49
+base/music.dat	23	1	0x988	忍びの舞	Danza ninja	Danza ninja	tradición ninja	CONSERVAR	忍び puede ser ninja o sigilo; danza ninja adecuada.	https://musicbrainz.org/release/0910b6a2-fefd-44fc-a2f0-8f4f47525153	V49
+base/music.dat	24	0	0x9D8	ＢＧＭ２４	BGM24	BGM24	identificador	CONSERVAR	Etiqueta de catálogo BGM; preservar numeración y relación con título.		V49
+base/music.dat	24	1	0x9F0	１ｓｔ　ＳＡＭＵＲＡＩ	1st SAMURAI	1st SAMURAI	tradición samurái	CONSERVAR	Título híbrido inglés/japonés; no atribuir al videojuego homónimo por coincidencia.	https://musicbrainz.org/release/0910b6a2-fefd-44fc-a2f0-8f4f47525153	V49
+base/music.dat	25	0	0xA40	ＢＧＭ２５	BGM25	BGM25	identificador	CONSERVAR	Etiqueta de catálogo BGM; preservar numeración y relación con título.		V49
+base/music.dat	25	1	0xA58	Ｃｙｂｅｒ　Ｄａｎｃｅ	Cyber Dance	Cyber Dance	género musical	CONSERVAR	Cyber Dance, léxico electrónico; conservar.	https://musicbrainz.org/release/0910b6a2-fefd-44fc-a2f0-8f4f47525153	V49
+base/music.dat	26	0	0xAA8	ＢＧＭ２６	BGM26	BGM26	identificador	CONSERVAR	Etiqueta de catálogo BGM; preservar numeración y relación con título.		V49
+base/music.dat	26	1	0xAC0	Ｔｒａｎｃｅ　ＮＯ．４！	Trance NO.4!	Trance NO.4!	género musical	CONSERVAR	Trance y número 4, título exacto, no deducir género solo del nombre.	https://musicbrainz.org/release/0910b6a2-fefd-44fc-a2f0-8f4f47525153	V49
+base/music.dat	27	0	0xB10	ＢＧＭ２７	BGM27	BGM27	identificador	CONSERVAR	Etiqueta de catálogo BGM; preservar numeración y relación con título.		V49
+base/music.dat	27	1	0xB28	Ｒ．Ｐ．Ｇ	R.P.G	R.P.G	juego metanarrativo	CONSERVAR	R.P.G. siglas del género del juego, título preservado sin desarrollo no confirmado.	https://musicbrainz.org/release/0910b6a2-fefd-44fc-a2f0-8f4f47525153	V49
+base/music.dat	28	0	0xB78	ＢＧＭ２８	BGM28	BGM28	identificador	CONSERVAR	Etiqueta de catálogo BGM; preservar numeración y relación con título.		V49
+base/music.dat	28	1	0xB90	プリニー　Ｍｙ　Ｌｏｖｅ	Prinny My Love	Prinny My Love	referencia interna	CONSERVAR	Prinny y fórmula de canción romántica; conservar mezcla de lenguas.	https://musicbrainz.org/release/0910b6a2-fefd-44fc-a2f0-8f4f47525153	V49
+base/music.dat	29	0	0xBE0	ＢＧＭ２９	BGM29	BGM29	identificador	CONSERVAR	Etiqueta de catálogo BGM; preservar numeración y relación con título.		V49
+base/music.dat	29	1	0xBF8	Ｈｅａｖｙ　Ｒｏｔａｔｉｏｎ	Heavy Rotation	Heavy Rotation	léxico musical	CONSERVAR	Heavy Rotation, término de programación musical; álbum 2006 anterior al sencillo AKB48 de 2010, no atribuir a este.	https://musicbrainz.org/release/0910b6a2-fefd-44fc-a2f0-8f4f47525153	V49
+base/music.dat	30	0	0xC48	ＢＧＭ３０	BGM30	BGM30	identificador	CONSERVAR	Etiqueta de catálogo BGM; preservar numeración y relación con título.		V49
+base/music.dat	30	1	0xC60	Ｖｉｓｕａｌ　Ｓｅｎｓａｔｉｏｎ	Visual Sensation	Visual Sensation	título inglés	CONSERVAR	Visual Sensation, conservar.	https://musicbrainz.org/release/0910b6a2-fefd-44fc-a2f0-8f4f47525153	V49
+base/music.dat	31	0	0xCB0	ＢＧＭ３１	BGM31	BGM31	identificador	CONSERVAR	Etiqueta de catálogo BGM; preservar numeración y relación con título.		V49
+base/music.dat	31	1	0xCC8	Ｄａｙｂｒｅａｋ　Ｃｒｙｉｎｇ	Daybreak Crying	Daybreak Crying	registro lírico	CONSERVAR	Daybreak Crying, conservar título inglés.	https://musicbrainz.org/release/0910b6a2-fefd-44fc-a2f0-8f4f47525153	V49
+base/music.dat	32	0	0xD18	ＢＧＭ３２	BGM32	BGM32	identificador	CONSERVAR	Etiqueta de catálogo BGM; preservar numeración y relación con título.		V49
+base/music.dat	32	1	0xD30	神々の歌	Canto de los dioses	Canto de los dioses	motivo religioso	CONSERVAR	Canto de los dioses; publicación oficial destaca coro.	https://store.kadokawa.co.jp/shop/g/g4562420230062/	V49
+base/music.dat	33	0	0xD80	ＢＧＭ３３	BGM33	BGM33	identificador	CONSERVAR	Etiqueta de catálogo BGM; preservar numeración y relación con título.		V49
+base/music.dat	33	1	0xD98	ディスガイア　ラプソディ	Rapsodia de Disgaea	Rapsodia de Disgaea	género musical	CONSERVAR	Rapsodia y nombre de saga; no afirmar alusión directa a Rhapsody por género solo.	https://musicbrainz.org/release/0910b6a2-fefd-44fc-a2f0-8f4f47525153	V49
+base/music.dat	34	0	0xDE8	ＢＧＭ３４	BGM34	BGM34	identificador	CONSERVAR	Etiqueta de catálogo BGM; preservar numeración y relación con título.		V49
+base/music.dat	34	1	0xE00	Ｓｐｒｅａｄ　ｙｏｕｒ　ｗｉｎｇｓ	Spread your wings	Spread your wings	título inglés	CONSERVAR	Spread your wings, título confirmado por NIS y álbum.	https://musicbrainz.org/release/0910b6a2-fefd-44fc-a2f0-8f4f47525153	V49
+base/music.dat	35	0	0xE50	ＢＧＭ３５	BGM35	BGM35	identificador	CONSERVAR	Etiqueta de catálogo BGM; preservar numeración y relación con título.		V49
+base/music.dat	35	1	0xE68	悪魔のトリル	Trino del demonio	El trino del diablo	alusión nominal probable	PROPUESTA	悪魔のトリル coincide con nombre japonés de sonata de Tartini, El trino del diablo; no hay análisis melódico que confirme cita.	https://musicbrainz.org/release/0910b6a2-fefd-44fc-a2f0-8f4f47525153 ; https://www.laphil.com/works/sonata-in-g-minor-for-violin-devils-trill	V49
+base/music.dat	36	0	0xEB8	ＢＧＭ３６	BGM36	BGM36	identificador	CONSERVAR	Etiqueta de catálogo BGM; preservar numeración y relación con título.		V49
+base/music.dat	36	1	0xED0	アクターレ・ブルース	Blues de Axel	Blues de Axel	referencia interna	CONSERVAR	Tema de Axel y blues, conservar nombre localizado coherente con personajes.	https://w.atwiki.jp/dhisg/pages/34.html	V49
+base/music.dat	37	0	0xF20	ＢＧＭ３７	BGM37	BGM37	identificador	CONSERVAR	Etiqueta de catálogo BGM; preservar numeración y relación con título.		V49
+base/music.dat	37	1	0xF38	Ａｋｕｍａ　Ｄｒｏｐｓ	Akuma Drops	Akuma Drops	variante musical	CONSERVAR	Akuma Drops, contraparte sin HG; preservar grafía y no inferir equivalencia de arreglo.	https://w.atwiki.jp/dhisg/pages/34.html	V49
+base/music.dat	38	0	0xF88	ＢＧＭ３８	BGM38	BGM38	identificador	CONSERVAR	Etiqueta de catálogo BGM; preservar numeración y relación con título.		V49
+base/music.dat	38	1	0xFA0	Ｗｉｔｃｈ　Ｈｕｎｔｉｎｇ	Witch Hunting	Witch Hunting	título inglés	CONSERVAR	Witch Hunting, caza de brujas; mantener título inglés original del juego.	https://w.atwiki.jp/dhisg/pages/34.html	V49
+base/music.dat	39	0	0xFF0	ＢＧＭ３９	BGM39	BGM39	identificador	CONSERVAR	Etiqueta de catálogo BGM; preservar numeración y relación con título.		V49
+base/music.dat	39	1	0x1008	麗しの輪舞	Hermoso rondó	Hermosa danza en ronda	cruce Disgaea 1	PROPUESTA	麗しの輪舞 figura en álbum del primer Disgaea; 輪舞 es ronda o danza en círculo, rondó también puede ser forma musical no acreditada.	https://www.suruga-ya.jp/product/detail/340022179	V49
+base/music.dat	40	0	0x1058	ＢＧＭ４０	BGM40	BGM40	identificador	CONSERVAR	Etiqueta de catálogo BGM; preservar numeración y relación con título.		V49
+base/music.dat	40	1	0x1070	Ｕｎｄｅｒｗｏｒｌｄ	Underworld	Underworld	título inglés	CONSERVAR	Underworld; nombre genérico de mundo subterráneo, no identificar una obra.	https://w.atwiki.jp/dhisg/pages/34.html	V49
+base/music.dat	41	0	0x10C0	ＢＧＭ４１	BGM41	BGM41	identificador	CONSERVAR	Etiqueta de catálogo BGM; preservar numeración y relación con título.		V49
+base/music.dat	41	1	0x10D8	グレートワイルダー	Great Wilder	Great Wilder	título propio	CONSERVAR	Great Wilder, vinculado a arreglo PK (57); no modificar título inglés.	https://w.atwiki.jp/dhisg/pages/34.html	V49
+base/music.dat	42	0	0x1128	ＢＧＭ４２	BGM42	BGM42	identificador	CONSERVAR	Etiqueta de catálogo BGM; preservar numeración y relación con título.		V49
+base/music.dat	42	1	0x1140	Ｈｙｓｔｅｒｉｃ　Ｋｉｎｇｄｏｍ	Hysteric Kingdom	Hysteric Kingdom	título inglés	CONSERVAR	Hysteric Kingdom; preservar, no corregir al inglés idiomático.	https://w.atwiki.jp/dhisg/pages/34.html	V49
+base/music.dat	43	0	0x1190	ＢＧＭ４３	BGM43	BGM43	identificador	CONSERVAR	Etiqueta de catálogo BGM; preservar numeración y relación con título.		V49
+base/music.dat	43	1	0x11A8	ディスガイア	Disgaea	Disgaea	cruce Disgaea 1	CONSERVAR	Tema homónimo del primer Disgaea, listado en álbum de 2003.	https://www.suruga-ya.jp/product/detail/340022179	V49
+base/music.dat	44	0	0x11F8	ＢＧＭ４４	BGM44	BGM44	identificador	CONSERVAR	Etiqueta de catálogo BGM; preservar numeración y relación con título.		V49
+base/music.dat	44	1	0x1210	ラハール様の賛美歌	Himno al señor Laharl	Himno al señor Laharl	cruce Disgaea 1	CONSERVAR	ラハール様の賛美歌, himno de Laharl documentado; título base del juego de palabras 19.	https://store.kadokawa.co.jp/shop/g/g4562420230031/	V49
+base/music.dat	45	0	0x1260	ＢＧＭ４５	BGM45	BGM45	identificador	CONSERVAR	Etiqueta de catálogo BGM; preservar numeración y relación con título.		V49
+base/music.dat	45	1	0x1278	Ｔｈｅ　Ａｎｔｈｅｍ　Ｏｆ　Ｂｒａｖｅｓ	The Anthem Of Braves	The Anthem Of Braves	título inglés	CONSERVAR	The Anthem Of Braves, fórmula de himno heroico; preservar grafía original.	https://w.atwiki.jp/dhisg/pages/34.html	V49
+base/music.dat	46	0	0x12C8	ＢＧＭ４６	BGM46	BGM46	identificador	CONSERVAR	Etiqueta de catálogo BGM; preservar numeración y relación con título.		V49
+base/music.dat	46	1	0x12E0	がんばれ女の子	¡Ánimo, chicas!	¡Ánimo, chicas!	registro	CONSERVAR	Frase de ánimo dirigida a chicas; conservar.	https://w.atwiki.jp/dhisg/pages/34.html	V49
+base/music.dat	47	0	0x1330	ＢＧＭ４７	BGM47	BGM47	identificador	CONSERVAR	Etiqueta de catálogo BGM; preservar numeración y relación con título.		V49
+base/music.dat	47	1	0x1348	赤い月	Luna roja	Luna roja	cruce Disgaea 1	CONSERVAR	赤い月, título documentado en álbum del primer juego y motivo Prinny.	https://store.kadokawa.co.jp/shop/g/g4562420230031/	V49
+base/music.dat	48	0	0x1398	ＢＧＭ４８	BGM48	BGM48	identificador	CONSERVAR	Etiqueta de catálogo BGM; preservar numeración y relación con título.		V49
+base/music.dat	48	1	0x13B0	ローゼンクイーン商会魔界支店	Compañía Rosen Queen, sucursal demoníaca	Compañía Rosen Queen, sucursal demoníaca	referencia interna	CONSERVAR	Rosen Queen y sucursal del mundo demoníaco; no cambiar denominación comercial provisional.	https://w.atwiki.jp/dhisg/pages/34.html	V49
+base/music.dat	49	0	0x1400	ＢＧＭ４９	BGM49	BGM49	identificador	CONSERVAR	Etiqueta de catálogo BGM; preservar numeración y relación con título.		V49
+base/music.dat	49	1	0x1418	Ｍａｒｃｈ　Ｏｆ　Ｔｈｅ　Ｐｌａｎｅｔ　Ｅａｒｔｈ	March Of The Planet Earth	March Of The Planet Earth	referencia interna	CONSERVAR	Marcha del planeta Tierra, título inglés y conexión temática con héroes terrestres, no inferir escena exacta.	https://w.atwiki.jp/dhisg/pages/34.html	V49
+base/music.dat	50	0	0x1468	ＢＧＭ５０	BGM50	BGM50	identificador	CONSERVAR	Etiqueta de catálogo BGM; preservar numeración y relación con título.		V49
+base/music.dat	50	1	0x1480	魔界の囁き　オルゴールバージョン	Susurros del mundo demoníaco (versión de caja musical)	Susurros del mundo demoníaco (versión de caja musical)	cruce Disgaea 1	CONSERVAR	魔界の囁き figura en álbum 2003; esta variante explicita caja de música, conservar especificación.	https://www.suruga-ya.jp/product/detail/340022179	V49
+base/music.dat	51	0	0x14D0	ＢＧＭ５１	BGM51	BGM51	identificador	CONSERVAR	Etiqueta de catálogo BGM; preservar numeración y relación con título.		V49
+base/music.dat	51	1	0x14E8	酔いどれＳｔｒｅｅｔ	Calle de borrachos	Calle de borrachos	cruce Disgaea 3	CONSERVAR	酔いどれStreet está en álbum de Raspberyl. Conservar mezcla de inglés y japonés mediante título híbrido opcional; propuesta natural previa válida.	https://www.team-e.co.jp/kdsd-00279/	V49
+base/music.dat	52	0	0x1538	ＢＧＭ５２	BGM52	BGM52	identificador	CONSERVAR	Etiqueta de catálogo BGM; preservar numeración y relación con título.		V49
+base/music.dat	52	1	0x1550	Ｗｉｎｄｉｎ’Ｒｉｎｄｉｎｇ	Windin’Rinding	Windin’Rinding	cruce Disgaea 3	CONSERVAR	Windin’Rinding figura con esa grafía en sello discográfico; no corregir a R/riding.	https://www.team-e.co.jp/kdsd-00279/	V49
+base/music.dat	53	0	0x15A0	ＢＧＭ５３	BGM53	BGM53	identificador	CONSERVAR	Etiqueta de catálogo BGM; preservar numeración y relación con título.		V49
+base/music.dat	53	1	0x15B8	小さなダイアリー	Pequeño diario	Pequeño diario	cruce Disgaea 3	CONSERVAR	Pequeño diario, título registrado en álbum de Raspberyl.	https://www.team-e.co.jp/kdsd-00279/	V49
+base/music.dat	54	0	0x1608	ＢＧＭ５４	BGM54	BGM54	identificador	CONSERVAR	Etiqueta de catálogo BGM; preservar numeración y relación con título.		V49
+base/music.dat	54	1	0x1620	Ｂｒｉｌｌｉａｎｔ　Ｂｌｕｅ	Brilliant Blue	Brilliant Blue	cruce Disgaea 3	CONSERVAR	Brilliant Blue, título registrado en mismo álbum.	https://www.team-e.co.jp/kdsd-00279/	V49
+base/music.dat	55	0	0x1670	ＢＧＭ５５	BGM55	BGM55	identificador	CONSERVAR	Etiqueta de catálogo BGM; preservar numeración y relación con título.		V49
+base/music.dat	55	1	0x1688	Ｍｒ．チャンプル	Mr. Champloo	Mr. Champloo	cruce Disgaea 3	CONSERVAR	Mr. Champloo figura en álbum de Raspberyl; nombre coherente con personaje.	https://www.team-e.co.jp/kdsd-00279/	V49
+base/music.dat	56	0	0x16D8	ＢＧＭ５６	BGM56	BGM56	identificador	CONSERVAR	Etiqueta de catálogo BGM; preservar numeración y relación con título.		V49
+base/music.dat	56	1	0x16F0	チャイニーズソード	Espada china	Espada china	cruce Disgaea 3	CONSERVAR	Chinese Sword figura en álbum arreglado de Disgaea 3; título del recurso está en katakana, traducción española válida.	https://www.team-e.co.jp/kdsd-00192/	V49
+base/music.dat	57	0	0x1740	ＢＧＭ５７	BGM57	BGM57	identificador	CONSERVAR	Etiqueta de catálogo BGM; preservar numeración y relación con título.		V49
+base/music.dat	57	1	0x1758	グレートワイルダー～ＰＫアレンジバージョン～	Great Wilder (arreglo PK)	Great Wilder (versión PK)	cruce Phantom Kingdom	PROPUESTA	PK corresponde a Phantom Kingdom, nombre japonés de Makai Kingdom; arreglo de Great Wilder documentado por catálogo secundario. Mantener abreviatura en título.	https://makaikingdom.fandom.com/wiki/Makai_Kingdom_Original_Soundtrack	V49
+base/music.dat	58	0	0x17A8	ＳＯＮＧ０１	SONG01	SONG01	identificador	CONSERVAR	Etiqueta de catálogo SONG; preservar numeración y relación con título.		V49
+base/music.dat	58	1	0x17C0	戦友よ	Camarada de armas	¡Camarada de armas!	cruce Disgaea 1	PROPUESTA	戦友よ está documentada en álbum anterior; よ es vocativo, lectura tomo en edición de álbum. Recuperar llamada directa.	https://store.kadokawa.co.jp/shop/g/g4562420230031/	V49
+base/music.dat	59	0	0x1810	ＳＯＮＧ０２	SONG02	SONG02	identificador	CONSERVAR	Etiqueta de catálogo SONG; preservar numeración y relación con título.		V49
+base/music.dat	59	1	0x1828	おお　我が素晴らしき人生よ	Oh, mi maravillosa vida	Oh, mi maravillosa vida	cruce Disgaea 1	CONSERVAR	Tema vocal en álbum arreglado de 2003; posible eco genérico de oda a la vida, no afirmar My Way.	https://www.suruga-ya.jp/product/detail/340022179	V49
+base/music.dat	60	0	0x1878	ＳＯＮＧ０３	SONG03	SONG03	identificador	CONSERVAR	Etiqueta de catálogo SONG; preservar numeración y relación con título.		V49
+base/music.dat	60	1	0x1890	エトナ・ブギ	Boogie de Etna	Boogie de Etna	cruce Disgaea 1	CONSERVAR	Boogie de Etna, género y nombre, figura en álbum 2003.	https://www.suruga-ya.jp/product/detail/340022179	V49
+base/music.dat	61	0	0x18E0	ＳＯＮＧ０４	SONG04	SONG04	identificador	CONSERVAR	Etiqueta de catálogo SONG; preservar numeración y relación con título.		V49
+base/music.dat	61	1	0x18F8	エトナ　Ｒｏｃｋ	Etna Rock	Etna Rock	género musical	CONSERVAR	Etna Rock, nombre y género, título del álbum; conservar.	https://musicbrainz.org/release/0910b6a2-fefd-44fc-a2f0-8f4f47525153	V49
+base/music.dat	62	0	0x1948	ＳＯＮＧ０５	SONG05	SONG05	identificador	CONSERVAR	Etiqueta de catálogo SONG; preservar numeración y relación con título.		V49
+base/music.dat	62	1	0x1960	Ｗｈｉｔｅ　Ｔｉｇｅｒ	White Tiger	White Tiger	motivo simbólico	CONSERVAR	White Tiger, título inglés y posible asociación con tigre blanco asiático; sin evidencia de referencia mitológica deliberada.	https://musicbrainz.org/release/0910b6a2-fefd-44fc-a2f0-8f4f47525153	V49
+base/music.dat	63	0	0x19B0	ＳＯＮＧ０６	SONG06	SONG06	identificador	CONSERVAR	Etiqueta de catálogo SONG; preservar numeración y relación con título.		V49
+base/music.dat	63	1	0x19C8	ラストバトルを踊ろうぜ！	¡Bailemos el combate final!	¡Bailemos en la batalla final!	metanarrativa	PROPUESTA	Invitación a bailar la batalla final; traducir como baile en batalla, no confundir con combate figurado.	https://w.atwiki.jp/dhisg/pages/34.html	V49
+base/music.dat	64	0	0x1A18	ＳＯＮＧ０７	SONG07	SONG07	identificador	CONSERVAR	Etiqueta de catálogo SONG; preservar numeración y relación con título.		V49
+base/music.dat	64	1	0x1A30	君が教えてくれたもの	Lo que me enseñaste	Lo que me enseñaste	registro lírico	CONSERVAR	Lo que me enseñaste, título del álbum; conservar.	https://musicbrainz.org/release/0910b6a2-fefd-44fc-a2f0-8f4f47525153	V49
+base/music.dat	65	0	0x1A80	ＳＯＮＧ０８	SONG08	SONG08	identificador	CONSERVAR	Etiqueta de catálogo SONG; preservar numeración y relación con título.		V49
+base/music.dat	65	1	0x1A98	罪な薔薇～インストバージョン～	Rosa pecadora (versión instrumental)	Rosa pecadora (versión instrumental)	variante instrumental	CONSERVAR	Mismo nombre de 66 más indicación instrumental; conservar relación exacta.	https://w.atwiki.jp/dhisg/pages/34.html	V49
+base/music.dat	66	0	0x1AE8	ＳＯＮＧ０９	SONG09	SONG09	identificador	CONSERVAR	Etiqueta de catálogo SONG; preservar numeración y relación con título.		V49
+base/music.dat	66	1	0x1B00	罪な薔薇	Rosa pecadora	Rosa pecadora	motivo narrativo	CONSERVAR	罪な薔薇, canción documentada del juego, rosa y pecado; no sustituir por Evil Rose '17, arreglo posterior.	https://musicbrainz.org/release/0910b6a2-fefd-44fc-a2f0-8f4f47525153 ; https://store.kadokawa.co.jp/shop/g/g4562420230062/	V49
+base/music.dat	67	0	0x1B50	ＳＯＮＧ１０	SONG10	SONG10	identificador	CONSERVAR	Etiqueta de catálogo SONG; preservar numeración y relación con título.		V49
+base/music.dat	67	1	0x1B68	キラリ☆星になる	Brillaré☆como una estrella	Brillaré☆y seré una estrella	registro lírico	PROPUESTA	キラリ onomatopeya de destello; 星になる convertirse en estrella, no solo parecerse a una; mantener símbolo ☆.	https://musicbrainz.org/release/0910b6a2-fefd-44fc-a2f0-8f4f47525153	V49
+base/music.dat	68	0	0x1BB8	配信ＢＧＭ０１	DLC BGM01	DLC BGM01	identificador	CONSERVAR	Etiqueta de catálogo BGM de distribución DLC; preservar numeración y relación con título.		V49
+base/music.dat	68	1	0x1BD0	アルもゆく？	¿Al también va?	¿Al también va?	cruce Disgaea 3	CONSERVAR	アルもゆく？ figura en álbum Raspberyl. アル puede abreviar アルマース, conexión probable; conservar Al como abreviatura y pregunta.	https://www.team-e.co.jp/kdsd-00279/	V49
+base/music.dat	69	0	0x1C20	配信ＢＧＭ０２	DLC BGM02	DLC BGM02	identificador	CONSERVAR	Etiqueta de catálogo BGM de distribución DLC; preservar numeración y relación con título.		V49
+base/music.dat	69	1	0x1C38	ＤＥＡＤ　ＥＮＤ	DEAD END	DEAD END	cruce Disgaea 3	CONSERVAR	DEAD END figura en álbum Raspberyl.	https://www.team-e.co.jp/kdsd-00279/	V49
+base/music.dat	70	0	0x1C88	配信ＢＧＭ０３	DLC BGM03	DLC BGM03	identificador	CONSERVAR	Etiqueta de catálogo BGM de distribución DLC; preservar numeración y relación con título.		V49
+base/music.dat	70	1	0x1CA0	Ｍｏｄｅｒｎ　Ｔｉｍｅｓ	Modern Times	Modern Times	cruce Disgaea 3	CONSERVAR	Modern Times figura en álbum Raspberyl; no atribuir a película de Chaplin por título solo.	https://www.team-e.co.jp/kdsd-00279/	V49
+base/music.dat	71	0	0x1CF0	配信ＢＧＭ０４	DLC BGM04	DLC BGM04	identificador	CONSERVAR	Etiqueta de catálogo BGM de distribución DLC; preservar numeración y relación con título.		V49
+base/music.dat	71	1	0x1D08	Ｃｏｓｍｉｃ　Ｒａｙｓ	Cosmic Rays	Cosmic Rays	cruce Disgaea 3	CONSERVAR	Cosmic Rays consta en catálogo de música de D3, fuente secundaria; conservar.	https://akurasu.net/wiki/Makai_Senki_Disgaea_3/Music	V49
+base/music.dat	72	0	0x1D58	配信ＢＧＭ０５	DLC BGM05	DLC BGM05	identificador	CONSERVAR	Etiqueta de catálogo BGM de distribución DLC; preservar numeración y relación con título.		V49
+base/music.dat	72	1	0x1D70	グランド　パプリカ	Grand Paprika	Grand Paprika	cruce La Pucelle	CONSERVAR	Grand Paprika, título de banda sonora de La Pucelle, referencia al reino de Paprika.	https://w.atwiki.jp/gamemusicbest100/pages/4663.html	V49
+base/music.dat	73	0	0x1DC0	配信ＢＧＭ０６	DLC BGM06	DLC BGM06	identificador	CONSERVAR	Etiqueta de catálogo BGM de distribución DLC; preservar numeración y relación con título.		V49
+base/music.dat	73	1	0x1DD8	Ｃｒａｚｙ　Ｐｉａｎｉｓｔ	Crazy Pianist	Crazy Pianist	cruce La Pucelle	CONSERVAR	Crazy Pianist figura en banda sonora, mantener inglés.	https://w.atwiki.jp/gamemusicbest100/pages/4663.html	V49
+base/music.dat	74	0	0x1E28	配信ＢＧＭ０７	DLC BGM07	DLC BGM07	identificador	CONSERVAR	Etiqueta de catálogo BGM de distribución DLC; preservar numeración y relación con título.		V49
+base/music.dat	74	1	0x1E40	デスペラード	Desperado	Desperado	cruce Soul Nomad	CONSERVAR	Desperado figura en álbum de Soul Nomad, mantener título registrado, no traducir como rango de pistolero.	https://downloads.khinsider.com/game-soundtracks/album/soul-nomad-the-world-eaters-original-soundtrack	V49
+base/music.dat	75	0	0x1E90	配信ＢＧＭ０８	DLC BGM08	DLC BGM08	identificador	CONSERVAR	Etiqueta de catálogo BGM de distribución DLC; preservar numeración y relación con título.		V49
+base/music.dat	75	1	0x1EA8	Ｒｏｃｋ’ｎ　Ｒｏｃｋｓ	Rock’n Rocks	Rock’n Rocks	cruce Soul Nomad	CONSERVAR	Rock’n Rocks figura en álbum de Soul Nomad, conservar juego rock/rocas.	https://downloads.khinsider.com/game-soundtracks/album/soul-nomad-the-world-eaters-original-soundtrack	V49
+base/music.dat	76	0	0x1EF8	配信ＢＧＭ０９	DLC BGM09	DLC BGM09	identificador	CONSERVAR	Etiqueta de catálogo BGM de distribución DLC; preservar numeración y relación con título.		V49
+base/music.dat	76	1	0x1F10	Ｍｙ　Ｌｉｔｔｌｅ　Ｇａｒｄｅｎ	My Little Garden	My Little Garden	cruce Phantom Brave	CONSERVAR	My Little Garden figura en álbum de Phantom Brave.	https://www.rpgfan.com/music-review/phantom-brave-original-soundtrack/	V49
+base/music.dat	77	0	0x1F60	配信ＢＧＭ１０	DLC BGM10	DLC BGM10	identificador	CONSERVAR	Etiqueta de catálogo BGM de distribución DLC; preservar numeración y relación con título.		V49
+base/music.dat	77	1	0x1F78	Ｇａｍｅ　Ｂｒｅａｋｅｒ～アレンジバージョン～	Game Breaker (versión arreglada)	Game Breaker (versión arreglada)	cruce Phantom Brave	CONSERVAR	Game Breaker figura en álbum; juego indica arreglo, no sustituir por título base.	https://www.rpgfan.com/music-review/phantom-brave-original-soundtrack/	V49
+base/music.dat	78	0	0x1FC8	配信ＢＧＭ１１	DLC BGM11	DLC BGM11	identificador	CONSERVAR	Etiqueta de catálogo BGM de distribución DLC; preservar numeración y relación con título.		V49
+base/music.dat	78	1	0x1FE0	Ｄｅｍｏｎｓ　Ｐａｒｔｙ	Demons Party	Demons Party	cruce Phantom Kingdom	CONSERVAR	Demons Party aparece en listado de NIS; sin apóstrofo en juego, no normalizar con edición posterior.	https://nippon1.jp/consumer/phantom-kingdom/ps2/topnews.html	V49
+base/music.dat	79	0	0x2030	配信ＢＧＭ１２	DLC BGM12	DLC BGM12	identificador	CONSERVAR	Etiqueta de catálogo BGM de distribución DLC; preservar numeración y relación con título.		V49
+base/music.dat	79	1	0x2048	Ｂｕｒｎｉｎｇ　Ｆｉｇｈｔｉｎｇ　Ｓｐｉｒｉｔ	Burning Fighting Spirit	Burning Fighting Spirit	cruce Phantom Kingdom	CONSERVAR	Burning Fighting Spirit figura en banda sonora publicada por editor en Steam.	https://store.steampowered.com/app/1959151/Makai_Kingdom_Reclaimed_and_Rebound__Digital_Soundtrack/	V49
+base/music.dat	80	0	0x2098	配信ＢＧＭ１３	DLC BGM13	DLC BGM13	identificador	CONSERVAR	Etiqueta de catálogo BGM de distribución DLC; preservar numeración y relación con título.		V49
+base/music.dat	80	1	0x20B0	魔立邪悪学園入学希望者募集ＣＭソング	Canción del anuncio de admisión de la Academia Maligna	Canción publicitaria para reclutar alumnos de la Academia Maligna	cruce Disgaea 3	PROPUESTA	魔立邪悪学園 juega con denominaciones institucionales japonesas (私立/市立 y 魔立); anuncio de captación de alumnos, título documentado por sello. Mantener Academia Maligna de V48 y explicitar reclutamiento.	https://www.team-e.co.jp/kdsd-00192/	V49
+base/music.dat	81	0	0x2100	配信ＢＧＭ１４	DLC BGM14	DLC BGM14	identificador	CONSERVAR	Etiqueta de catálogo BGM de distribución DLC; preservar numeración y relación con título.		V49
+base/music.dat	81	1	0x2118	Ｗｏｏｄ　Ｓｔｉｃｋ	Wood Stick	Wood Stick	cruce Phantom Brave	CONSERVAR	Wood Stick figura en álbum de Phantom Brave.	https://www.rpgfan.com/music-review/phantom-brave-original-soundtrack/	V49
+base/music.dat	82	0	0x2168	配信ＢＧＭ１５	DLC BGM15	DLC BGM15	identificador	CONSERVAR	Etiqueta de catálogo BGM de distribución DLC; preservar numeración y relación con título.		V49
+base/music.dat	82	1	0x2180	この熱き思いの果て	Hasta el final de este ardiente sentimiento	Hasta el final de este ardiente sentimiento	cruce Phantom Brave	CONSERVAR	この熱き思いの果て, tema de álbum identificado en reseña como To the End of This Passionate Feeling; conservar traducción previa.	https://www.rpgfan.com/music-review/phantom-brave-original-soundtrack/	V49
+base/music.dat	83	0	0x21D0	配信ＢＧＭ１６	DLC BGM16	DLC BGM16	identificador	CONSERVAR	Etiqueta de catálogo BGM de distribución DLC; preservar numeración y relación con título.		V49
+base/music.dat	83	1	0x21E8	ニュースＮＯ．３（『まいにちいっしょ』より）	Noticias n.º 3 (de «Todos los días juntos»)	Noticias n.º 3 (de Mainichi Issho)	colaboración PlayStation	PROPUESTA	El título cita explícitamente まいにちいっしょ, juego de Toro y Kuro. Mantener título japonés romanizado como nombre propio con glosa en catálogo.	https://game.watch.impress.co.jp/docs/news/169888.html	V49
+base/music.dat	84	0	0x2238	配信ＢＧＭ１７	DLC BGM17	DLC BGM17	identificador	CONSERVAR	Etiqueta de catálogo BGM de distribución DLC; preservar numeración y relación con título.		V49
+base/music.dat	84	1	0x2250	ミアベルその１	Miabel 1	Miabel 1	origen pendiente	CONSERVAR_ORIGEN_PENDIENTE	Miabel 1, designación de personaje y ordinal; no se certifica obra musical fuente ni nombre discográfico.	https://w.atwiki.jp/dhisg/pages/34.html	V49
+base/music.dat	85	0	0x22A0	配信ＢＧＭ１８	DLC BGM18	DLC BGM18	identificador	CONSERVAR	Etiqueta de catálogo BGM de distribución DLC; preservar numeración y relación con título.		V49
+base/music.dat	85	1	0x22B8	ミアベルその２	Miabel 2	Miabel 2	origen pendiente	CONSERVAR_ORIGEN_PENDIENTE	Miabel 2, misma familia; conservar número y grafía provisional.	https://w.atwiki.jp/dhisg/pages/34.html	V49
