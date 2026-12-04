@@ -1,0 +1,20 @@
+atlas	pack	index	member	block	plane	bank	table	x	y	w	h	original	es
+846	START_JP.LZS	2	anm0000.dat	69	0	0	0	0	0	16	32	L	N
+846	START_JP.LZS	2	anm0000.dat	69	0	0	0	16	0	16	32	e	I
+846	START_JP.LZS	2	anm0000.dat	69	0	0	0	32	0	16	32	v	V
+846	START_JP.LZS	2	anm0000.dat	69	0	0	0	48	0	16	32	e	E
+846	START_JP.LZS	2	anm0000.dat	69	0	0	0	64	0	16	32	l	L
+846	START_JP.LZS	2	anm0000.dat	69	0	0	0	80	0	16	32	U	 
+846	START_JP.LZS	2	anm0000.dat	69	0	0	0	96	0	16	32	p	↑
+518	ANMPACK.DAT	264	anm9003.lzs	0	0	2	0	192	96	64	32	賛成	A FAVOR
+518	ANMPACK.DAT	264	anm9003.lzs	0	0	2	0	192	128	64	32	反対	EN CONTRA
+518	ANMPACK.DAT	264	anm9003.lzs	0	0	2	0	192	160	64	32	賛成	A FAVOR
+518	ANMPACK.DAT	264	anm9003.lzs	0	0	2	0	192	192	64	32	反対	EN CONTRA
+213	ANMPACK.DAT	58	anm9007.lzs	0	0	0	0	0	0	64	64	難	DIFI
+213	ANMPACK.DAT	58	anm9007.lzs	0	0	0	0	64	0	64	64	易	CUL
+213	ANMPACK.DAT	58	anm9007.lzs	0	0	0	0	0	64	64	64	度	TAD
+213	ANMPACK.DAT	309	anm9007.dat	0	0	0	0	0	0	64	64	難	DIFI
+213	ANMPACK.DAT	309	anm9007.dat	0	0	0	0	64	0	64	64	易	CUL
+213	ANMPACK.DAT	309	anm9007.dat	0	0	0	0	0	64	64	64	度	TAD
+470	ANMPACK.DAT	205	anm7311.dat	0	2	0	2	188	13	270	23	ヴェルダイムが、いま一番熱い！！	¡Veldime está de moda!
+239	ANMPACK.DAT	68	anm8609.dat	3	3	0	3	181	15	450	27	興行収入記録歴代No.1「魔界ウォーズ エピソード2」	Récord histórico de taquilla: Guerras del mundo demoníaco, episodio 2

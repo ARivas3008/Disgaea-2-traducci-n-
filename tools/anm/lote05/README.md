@@ -1,0 +1,15 @@
+# ANM05 — revisión de parciales
+Fuente ISO ULJS00183 v1.02 completa en entorno anterior, SHA-256 exacto. El ZIP adjunto está truncado (810021327 bytes descomprimibles de 854360064), pero no se usó como fuente final. Visual 05 y DLC02 no recuperados.
+## Auditoría
+55166 rectángulos; 53556 no vacíos. La hipótesis de los dos últimos campos como índices de textura y CLUT y byte bajo del primer campo como banco 4bpp es compatible en 50748 casos, incompatible en 2808. Sin resolver semántica del motor: 9296 candidatos únicos por límites y banco, 43296 ambiguos, 964 sin candidato bajo las hipótesis ensayadas. El catálogo conserva los campos y combinaciones candidatas (lista omitida si supera 32). Reproducción exacta del TSV mediante audit() en entorno local.
+## Ediciones
+Cinco atlas únicos, seis apariciones, 19 filas de receta (incluidas repeticiones y celdas). START69 conserva los deltas previos CHECK/HELP y añade NIVEL ↑ distribuido en siete celdas; tipografía serif aproximada, altura fija y espacio en una celda. No se recompresó START: delta acumulado sobre el miembro original exacto, no sobre un miembro ya parcheado. Dificultad: DIFI/CUL/TAD, dos copias, composición provisional. Asamblea: cuatro rótulos de voto; quedan decisiones grandes y placa. Titulares 239 y 470 editados; encabezado japonés aún pendiente. La división del titular 239 usa un espacio virtual de 640 px (continuación 56 filas abajo). Se mantienen las zonas ajenas, CLUT, dimensiones y referencias. No se certifica render del motor.
+Se recomprimieron anm9003.lzs y anm9007.lzs a longitud exacta (17158 y 7559 bytes). Los cinco rangos nuevos se combinan con los 45 de ANM03-04, sin solapamientos y verificando hashes de cada rango; se aplicó y revirtió la ISO acumulada completa en copia temporal con SHA-256 exacto. 44349 bytes ISO nuevos distintos. El aplicador START se ejecutó en memoria en ambos sentidos con hashes de miembro completos. No se incluyen ROM, arte original ni fuentes.
+## Créditos
+66/66 planos originales comprobados (22 por miembro anm8312.dat, anm8608.dat, anm8429.dat), raw y tablas CLUT idénticas para cada atlas. Sin propagación del parche heredado hasta recuperar delta exacto. 7 candidatos de detalle no editados, tres propuestas de conservación (marca, glifos, símbolos), cinco atlas con nueva edición parcial/provisional, dos composiciones provisionales de ANM03 aún abiertas. No se certifica el cierre de los 788 planos sin texto evidente ni de las 4679 combinaciones.
+## Uso
+Desde raíz del repositorio:
+python tools/anm/lote05/auditar_rectangulos.py original.iso REFERENCIAS_RECTANGULOS.tsv
+python tools/aplicar_parche_visual.py original.iso salida.iso --patch parche_ANM03_05_acumulado.json
+python tools/anm/lote05/aplicar_start69.py anm0000_original.dat DELTA_START69_ACUMULADO.json anm0000_es.dat
+El ZIP contiene los deltas y catálogos. El aplicador ISO existente es compatible con D2-XOR-1; se probó un aplicador equivalente local, no el CLI del repositorio. Los deltas se aplican exclusivamente a la fuente original. No incluye Visual05, FontB, DLC02, reinserción narrativa ni START recompreso. No betatesting.

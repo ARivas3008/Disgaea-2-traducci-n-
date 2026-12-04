@@ -1,0 +1,14 @@
+componente	avance acreditado	estado
+Animaciones	565 externas; 1396 bloques; 3416 planos round-trip; 849 atlas cribados	4679 combinaciones no certificadas
+Referencias	53556 no vacíos; 50748 compatibles; 2808 excepciones	Hipótesis parcial, no motor certificado
+ANM03-05	50 rangos ISO acumulados; 5 nuevos; 5 atlas únicos con edición nueva; START separado	7 candidatos de detalle, 3 propuestas de conservación, 5 parciales nuevos y 2 composiciones previas
+Créditos	66/66 planos originales y CLUT coincidentes	Delta heredado necesario para propagar
+Mapas	287 inventariados	Texturas pendientes
+Gráficos	Visual05 heredado; 7/16 inscripciones resueltas previamente	Recuperar parche, subtítulos contextuales
+Audiovisual	9 PMF inventariadas	Pendiente
+Fuente	42 glifos V91-P02 heredados	Métricas y códigos privados pendientes
+Narrativa	1704/1704 editorial; V92-C03 informa 528 completos y 1 parcial	Reinserción restante
+Sistema	6108/6108 editorial	Reinserción integral pendiente
+Consolidación	ANM03-05 50 rangos reversibles; START69 delta miembro separado	Visual05/DLC02 no recuperados
+QA	Aplicación/reversión exacta de ISO acumulada y miembro START; dos LZS recompresos	Sin QA integral ni certificación motor
+Betatesting	No realizado	Excluido
