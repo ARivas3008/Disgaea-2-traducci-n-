@@ -1,0 +1,32 @@
+{
+  "version": "V92-P01",
+  "scope": "base START only; partial native probe",
+  "source_start_sha256": "16ee1a4d54e714a4583db53b88574573f3a11074506fb31f77ee822840860b18",
+  "source_decoded_sha256": "0b56c023a10daab416adcc0e09f7a9ef65f82aab751df1c4d119cc590d1d3d4a",
+  "font_decoded_sha256": "118986675c6d5a3e5d75e408a88beea449915d5b5fafb647352596cf64db722b",
+  "habit_original_sha256": "a896ec837bdf69ea42556f20c8d7ee0d9bb407d13c8b71dabf3611fb0822a1dd",
+  "habit_patched_sha256": "b10dbc22429f8f133c06e2c6eef3894f648cc318cfdb4828e9acf4ca4fd6aea4",
+  "native_records_verified": 125,
+  "native_records_written": 124,
+  "blocked": [
+    {
+      "record": 121,
+      "bytes": 35,
+      "capacity_without_nul": 31,
+      "text_es": "Fan de Arma de producción en serie"
+    }
+  ],
+  "changed_assets": [
+    "fontB.fnt",
+    "fontB.ftd",
+    "FontB0001.txp",
+    "HABIT.dat"
+  ],
+  "unchanged_assets": 17,
+  "output_decoded_sha256": "ca6ce3c4d76ccd156c2ab2f3a672b79a31f2f839206839bac5b7cbc372a24ea0",
+  "output_compressed_sha256": "7027bdefdd02395a3663c36922d18b36e332be3ab867a1d109b6adf688ea57a1",
+  "output_compressed_bytes": 5022980,
+  "lzs_roundtrip": true,
+  "runtime_certified": false,
+  "source_comparison": "Local JP/ES sequences match FNV-1a over Unicode codepoints with master (dde46378/e93d1b96); Python probe also checks each JP field when run with full master."
+}
