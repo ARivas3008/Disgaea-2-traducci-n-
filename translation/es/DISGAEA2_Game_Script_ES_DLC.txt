@@ -9665,12 +9665,12 @@ Rozalin: Mmm. Qué explicación tan detallada. Sí que te gusta combatir.
 Adell: 【Tutorial: dirección de ataque】
 En combate, la orientación al atacar es muy importante. Los ataques laterales infligen más daño que los frontales, y los ataques por la espalda son aún más eficaces. Lo mismo ocurre cuando el enemigo te ataca: recibirás más daño por los lados o por detrás.
 También es más fácil acertar desde un lateral que de frente, y desde atrás que desde un lateral.
-Por eso, antes de terminar el turno, comprueba la posición de tus aliados y oriéntalos de la manera más favorable. (Botón □ + botones de dirección para cambiar la orientación.)
+Por eso, antes de terminar el turno, comprueba la posición de tus aliados y oriéntalos de la manera más favorable. (Pulsa □ y los botones de dirección para cambiar la orientación.)
 Si tienes en cuenta la dirección de tus ataques, podrás infligir daño con mayor eficacia.
 
 [Evento 2002723 | talk01_jp.dat | registro 899 | 0x24FF9 | 13 ocurrencias]
 Adell: 【Tutorial: contraataques】
-Al recibir un ataque normal, puedes contraatacar. Un personaje con un valor de COUNTER de 1 puede contraatacar una vez como máximo; uno con un valor de 2, hasta dos veces.
+Al recibir un ataque normal, existe la posibilidad de contraatacar. Un personaje con un valor de COUNTER de 1 puede contraatacar una vez como máximo; uno con un valor de 2, hasta dos veces.
 La orden «Defender» aumenta la defensa a cambio de reducir en dos el número de contraataques. Las órdenes distintas de «Atacar», «Especial» y «Defender» no reducen ese número.
 Naturalmente, los enemigos también pueden contraatacar, así que comprueba de antemano cuántos contraataques pueden realizar antes de actuar.
 Rozalin: No lo entiendo muy bien, mas ¿se trata de devolver cada golpe recibido? ¿«Ojo por ojo, diente por diente»?
@@ -9681,7 +9681,7 @@ Adell: 【Tutorial: interpretar los parámetros】
 Voy a explicarte los parámetros (atributos) del personaje que aparecen en sus estadísticas.
 «LV» indica el nivel. Aumenta al acumular experiencia derrotando enemigos, y con él aumentan los atributos.
 «COUNTER» indica cuántas veces puede contraatacar al recibir ataques normales. Si es 0, no puede contraatacar.
-«MV» indica el movimiento, es decir, cuántas casillas puede recorrer. Equipar calzado lo aumenta.
+«MV» indica el movimiento, es decir, cuántas casillas puede recorrer. Equipar calzado aumenta el movimiento.
 «JM» indica la capacidad de salto. Influye en el desplazamiento a lugares elevados y aumenta al equipar calzado.
 «TW» indica la distancia máxima de lanzamiento.
 «HP» indica la salud. Si llega a 0, el personaje queda incapacitado. Puede recuperarse mediante magia, objetos o en el hospital.
@@ -9691,7 +9691,7 @@ Voy a explicarte los parámetros (atributos) del personaje que aparecen en sus e
 «DEF» indica la defensa. Influye al recibir ataques físicos: cuanto mayor sea, menor será el daño.
 «SPD» indica la velocidad. Influye en la evasión de ataques físicos y en el daño de las armas de puño. Además, al atacar a un personaje con SPD elevado, a veces aparecerá «Golpe de refilón», lo que significa que el ataque no ha acertado de lleno.
 «HIT» indica la precisión. Influye tanto en la precisión de los ataques físicos como, en gran medida, en los ataques con arcos y armas de fuego.
-«RES» indica la defensa mágica. Influye al recibir ataques mágicos: cuanto mayor sea, menor será el daño. También influye en la cantidad que recuperan hechizos curativos como «Curación».
+«RES» indica la defensa mágica. Influye al recibir ataques mágicos: cuanto mayor sea, menor será el daño. También influye en la cantidad de HP que restauran hechizos curativos como «Curación».
 «EXP» indica la experiencia actual. Se acumula derrotando enemigos, ¡así que consigue toda la que puedas!
 «NEXT» indica la experiencia necesaria para subir al siguiente nivel.
 El «maná» es la energía necesaria para utilizar la asamblea y se obtiene derrotando enemigos.
@@ -9701,18 +9701,18 @@ Adell: ...Lo tuyo no tiene remedio.
 
 [Evento 2002725 | talk01_jp.dat | registro 901 | 0x259A7 | 13 ocurrencias]
 Adell: 【Tutorial: estados alterados】
-Los efectos de las técnicas especiales pueden provocar estados alterados en los personajes. Pueden curarse con el objeto «Polvo de hada», el hechizo «Espoir» o en el hospital.
+Las técnicas especiales y otros efectos pueden provocar estados alterados en los personajes. Pueden curarse con el objeto «Polvo de hada», el hechizo «Espoir» o en el hospital.
 Hay cinco tipos: «Venenoω», «Sueñoξ», «Parálisis〃», «OlvidoД» y «Depravaciónж».
 El venenoω reduce los HP cada turno hasta que se cura.
 El sueñoξ impide actuar durante un tiempo. (Se cura después de cierto número de turnos.)
 La parálisis〃 impide moverse hasta que se cura; el olvidoД impide utilizar técnicas especiales hasta que se cura.
-La depravaciónж impide obtener experiencia y, además, reduce todos los atributos en un 20 %.
+La depravaciónж impide obtener experiencia y, además, reduce los atributos de forma generalizada en un 20 %.
 Cuanto mayor sea el atributo RES, menos probable será sufrir estos estados alterados. Aparte de eso, puedes aumentar la resistencia a ellos mediante las capacidades de los objetos. (Especialista en resistencia al sueño, al veneno, etc.)
 Si subestimas los estados alterados, puedes llevarte un buen disgusto. Ten cuidado.
 
 [Evento 2002726 | talk01_jp.dat | registro 902 | 0x25CFC | 13 ocurrencias]
 Adell: 【Tutorial: aptitud de equipo】
-No todas las armas y armaduras manifiestan el cien por ciento de sus capacidades. Puedes consultar la «Aptitud de equipo» en el apartado de dominio de armas de las estadísticas.
+No todos los personajes aprovechan al cien por ciento los atributos de las armas y armaduras. Puedes consultar la «Aptitud de equipo» en el apartado de dominio de armas de las estadísticas.
 La aptitud expresa en porcentajes la capacidad de aprovechar un objeto. Por ejemplo, si un objeto aumenta los HP en 10, con una aptitud de HP del 100 % sumarás 10 HP al equiparlo. Pero si la aptitud es del 70 %, solo sumarás 7 HP. Si, por el contrario, es del 120 %, sumarás 12 HP.
 Rozalin: Mmm. ¿Hasta de eso he de preocuparme? Qué fastidio.
 Adell: Parece un detalle insignificante, pero ya que vas a equiparte, conviene utilizar aquello para lo que tienes aptitud. En combate, cualquier detalle puede costarte la vida.
@@ -9720,14 +9720,14 @@ Por cierto, la aptitud de equipo está fijada para cada clase y no cambia.
 
 [Evento 2002727 | talk01_jp.dat | registro 903 | 0x2605D | 13 ocurrencias]
 Adell: 【Tutorial: robar objetos】
-Esto va en contra de mis principios, pero es una técnica útil en combate.
+Esto va en contra de mi manera de luchar, pero es una técnica útil en combate.
 Para robar los objetos equipados por un enemigo necesitas los objetos de tipo «Mano» que venden en las tiendas. Son exclusivos para robar y hay varios tipos. Cuanto más cara sea la Mano, mayor será la probabilidad de éxito y su alcance.
 Al utilizar una Mano mediante la orden «Objeto», podrás elegir a quién robar y qué objeto llevarte.
 En el robo influyen el nivel del personaje y la precisión (HIT) de la Mano. Cuanto mayor sea tu nivel respecto al del adversario, mayor será la probabilidad de éxito. Lo mismo ocurre si la Mano tiene un HIT elevado.
-Si por casualidad fracasas, la Mano que utilizaste no se consume, así que inténtalo sin miedo.
-Lo mejor será que robes con un personaje de una clase de ladrón. Se rumorea que esos expertos en el robo son capaces de robar hasta cosas que no son objetos...
-Rozalin: ...Afirmas que va en contra de tus principios, pero estás sorprendentemente bien informado. ¿No será que en realidad te dedicas a robar a escondidas? ¿Eh?
-Adell: ¡I-idiota! ¡Como si yo fuera a robar! ¡Mi manera de actuar es de frente y limpiamente!
+Si el robo falla, la Mano que utilizaste no se consume, así que inténtalo sin miedo.
+Lo mejor será que robes con un personaje de la clase Ladrón. Se rumorea que esos expertos en el robo son capaces de robar hasta cosas que no son objetos...
+Rozalin: ...Afirmas que va en contra de tu manera de luchar, pero estás sorprendentemente bien informado. ¿No será que en realidad te dedicas a robar a escondidas? ¿Eh?
+Adell: ¡I-idiota! ¡Como si yo fuera a robar! ¡Mi manera de luchar es de frente y limpiamente!
 
 [Evento 2002712 | talk01_jp.dat | registro 904 | 0x264BB | 13 ocurrencias]
 Adell: 【Tutorial: ataques en equipo】
@@ -9736,7 +9736,7 @@ Las condiciones son las siguientes:
 ・El atacante debe estar junto al enemigo.
 ・Los aliados deben estar junto al atacante.
 Mientras estén en casillas adyacentes, incluso los personajes que ya hayan actuado pueden participar.
-Sin embargo, si el atacante utiliza una técnica especial o ataca desde una posición separada por una o más casillas con una lanza, arco o arma de fuego, no se activará.
+Sin embargo, si el atacante utiliza una técnica especial o ataca desde una posición con una o más casillas de separación con una lanza, arco o arma de fuego, no se activará.
 La probabilidad de activar un ataque en equipo también depende de la afinidad entre aliados. Por ejemplo, es mayor entre maestro y discípulo. La afinidad entre personajes tiene mucho que ver con ello.
 Rozalin: Entonces nuestra afinidad será pésima.
 Adell: Bueno, así es. No me gustan ni los demonios ni las mujeres.
@@ -9744,9 +9744,9 @@ Los ataques en equipo son un elemento táctico importante: según cómo coloques
 
 [Evento 2002713 | talk01_jp.dat | registro 905 | 0x2688D | 13 ocurrencias]
 Adell: 【Tutorial: combos】
-Atacar consecutivamente al mismo enemigo se llama «combo». Cuando lo haces, aparece en la parte inferior izquierda de la pantalla el número de golpes: «COMBO...».
+Atacar consecutivamente al mismo enemigo se llama «combo». Cuando lo haces, aparece en la parte inferior izquierda de la pantalla el contador de combos: «COMBO...».
 Cuanto mayor sea ese número, más rápidamente aumentará el daño infligido.
-Si activas a la vez ataques en equipo y combos, no es imposible derrotar a un enemigo poderoso en un solo turno.
+Si activas a la vez ataques en equipo y combos, hasta puedes derrotar a un enemigo poderoso en un solo turno.
 Para realizar un combo, registra las órdenes «Atacar» o «Especial» de manera que ataques consecutivamente al mismo enemigo. Si atacas a otro por el camino, el combo se interrumpirá.
 Los combos también hacen aumentar más fácilmente que los ataques normales el indicador BONUS de la parte superior derecha de la pantalla.
 BONUS se refiere a las recompensas (objetos y dinero) que recibes al completar cada mapa. Puedes consultar cuáles recibirás en la «Tabla de bonificaciones» del menú △.
@@ -9760,7 +9760,7 @@ Las técnicas especiales son hechizos o habilidades que consumen SP (poder mági
 Hay tres tipos: «Técnicas exclusivas de armas», «Técnicas exclusivas de personajes» y «Magia».
 
 [Evento 2002730 | talk01_jp.dat | registro 907 | 0x26D76 | 13 ocurrencias]
-Adell: ¿De qué técnicas especiales quieres saber?
+Adell: ¿Sobre qué técnicas especiales quieres saber?
 Interlocutor no identificado:
 ・Técnicas exclusivas de armas
 ・Técnicas exclusivas de personajes
@@ -9774,10 +9774,10 @@ Cuanto mayor sea esa destreza, mayor será la bonificación de atributos al equi
 Esta destreza con las armas se llama «Dominio de armas». Puedes consultarla en el apartado correspondiente de las estadísticas del personaje. El número a la izquierda de la barra indica su nivel.
 Incluso los personajes poco hábiles con la espada pueden aprender sus técnicas exclusivas si aumentan su destreza, pero tardarán más y resultará poco eficiente.
 Además, sea o no su arma predilecta, si se desequipan la espada no podrán utilizar sus técnicas exclusivas. (Podrán volver a utilizarlas si equipan otra espada.)
-Para empezar, recomiendo combatir con el arma que mejor domine cada personaje. Puedes comprobarlo mediante la letra a la derecha de la barra de dominio de armas.
+Para empezar, recomiendo combatir con el arma para la que cada personaje tenga mayor aptitud. Puedes comprobar esa aptitud mediante la letra a la derecha de la barra de dominio de armas.
 Hay seis rangos: S, A, B, C, D y E. S es el máximo y E, el mínimo.
 Las técnicas exclusivas tienen características propias según el arma. Para más detalles, pregunta a Papá en Holt.
-Rozalin: Papá... A su edad, ya no estará para que le llamen papá.
+Rozalin: Papá... A tu edad, ¿todavía lo llamas Papá?
 Adell: Qué le vamos a hacer. Papá es su nombre de verdad.
 Rozalin: ¿E-en serio?
 Adell: En serio.
@@ -9799,7 +9799,7 @@ Por ejemplo, un hechizo de viento inflige más daño de lo normal a un personaje
 Las resistencias elementales pueden aumentarse mediante las capacidades de los objetos. (Especialistas en resistencia al fuego, agua y viento.)
 Estos elementos influyen mucho no solo en la defensa mágica, sino también en el ataque mágico. Un hechizo de Fuego usado por un personaje con fuego +50 % es claramente más potente que el usado por uno con fuego −50 %.
 Por eso, al entrenar a un mago, presta mucha atención a sus afinidades elementales.
-Solo los hechizos de estrella infligen un daño constante sin verse afectados por las resistencias elementales del atacante ni del defensor.
+Solo los hechizos de estrella infligen daño sin verse afectados por las resistencias elementales del atacante ni del defensor.
 Recuerda también que hay técnicas especiales elementales que no son magia. Al atacar con ellas, la afinidad elemental del atacante no influye, pero sí la del defensor. Tenlo presente.
 ¡Aprovechemos bien este sistema elemental para infligir daño con eficacia!
 
@@ -9834,7 +9834,7 @@ Interlocutor no identificado:
 
 [Evento 2002741 | talk01_jp.dat | registro 914 | 0x2835E | 13 ocurrencias]
 Adell: 【Lección de eliminación total】
-Lo importante es eliminar los geosímbolos㍉ uno por uno y sin equivocarse.
+Lo importante es ir eliminando los geosímbolos㍉ uno por uno, de manera segura.
 〈Paso 1〉
 Comprueba los geosímbolos㍉ que hay en el mapa. Supongamos que existen geosímbolos㍉ de «Cambio a rojo», «Cambio a azul», «Cambio a verde» y «Eliminación».
 〈Paso 2〉
@@ -9856,7 +9856,7 @@ Adell: ¡I-idiota! ¡No tengo nada escondido! ¡Esto es de lo más básico!
 Adell: 【Tutorial: Extra Gain】
 Por ejemplo, si creas un personaje en la Asamblea Oscura, te conviertes en su maestro.
 Rozalin: Vaya, ¿yo, maestra?
-Adell: Si creas un Luchador, él será tu «Discípulo» y tú, su «Maestro». A medida que el discípulo crece, el maestro recibe puntos adicionales en sus atributos.
+Adell: Si creas un Guerrero, él será tu «Discípulo» y tú, su «Maestro». A medida que el discípulo se fortalece, el maestro recibe puntos adicionales en sus atributos.
 También tienen buena afinidad al realizar ataques en equipo, por lo que aumenta la probabilidad de activarlos.
 Además, en un mapa de combate, mientras el maestro permanezca junto al discípulo, puede utilizar los hechizos que este haya aprendido. Si los utiliza hasta alcanzar una destreza de nivel 1 o superior, aprenderá ese hechizo.
 Esta relación entre maestro y discípulo se llama «Extra Gain» y puedes consultarla en las estadísticas.
@@ -9877,7 +9877,7 @@ También puedes usar la orden «Ascender al cielo» para lanzar a un aliado cont
 Pero debes estar preparado: tanto si consigues destruirlo como si no, el aliado lanzado quedará incapacitado.
 Aunque no puedas destruirlo con un solo lanzamiento, quizá puedas reducir sus HP y destruirlo sacrificando a varios aliados.
 Sopesa los efectos del Sol Oscuro y el sacrificio de tus aliados, y toma una decisión de la que no te arrepientas.
-...Eso es todo. Cuida mucho tu vida.
+...Eso es todo. Ante todo, cuida tu vida.
 
 [Evento 2002719 | talk01_jp.dat | registro 917 | 0x291D4 | 13 ocurrencias]
 Adell: 【Tutorial: Magichange】
@@ -9885,7 +9885,7 @@ Magichange es un arma secreta que permite a un monstruo transformarse en arma y 
 En combate, selecciona la orden «Magichange» de un monstruo para transformarlo y fusionarlo. El arma en la que se transforma depende de su raza, así que compruébalo en las estadísticas.
 Si quieres usar técnicas especiales propias de Magichange, entrena al monstruo para que aprenda sus técnicas exclusivas.
 Magichange ofrece tres ventajas:
-・Absorber temporalmente las características del monstruo.
+・Absorber temporalmente los rasgos del monstruo.
 ・Usar técnicas especiales exclusivas de Magichange.
 ・Ambos personajes obtienen experiencia.
 Las capacidades del arma resultante dependen de los atributos del monstruo, así que cuanto más fuerte sea, más potente será el arma.
@@ -9898,20 +9898,20 @@ Adell: ¿Te ha gustado? Cuanto más los entrenes, más ventajas obtendrás, así
 
 [Evento 2002729 | talk01_jp.dat | registro 918 | 0x29792 | 13 ocurrencias]
 Adell: 【Tutorial: Magichange 2】
-Magichange 2 consiste en efectuar otro Magichange sobre un personaje que ya ha realizado uno.
-Permite absorber además las características del monstruo que realiza Magichange 2 y, sorprendentemente, usar sus técnicas especiales en vez de las técnicas de Magichange. Naturalmente, los tres personajes reciben experiencia.
-Pero el aumento de poder trae consigo mayores desventajas. Primero, se reduce en uno el límite de turnos de Magichange; al agotarse, ninguno de los dos monstruos podrá volver a participar en ese combate. Además, si el personaje queda incapacitado durante Magichange 2, los tres quedarán incapacitados.
+Magichange 2 consiste en efectuar otro Magichange sobre un personaje que ya está usando Magichange.
+Permite absorber además los rasgos del monstruo que realiza Magichange 2 y, sorprendentemente, usar sus técnicas especiales en vez de las técnicas de Magichange. Naturalmente, los tres personajes reciben experiencia.
+Pero el aumento de poder trae consigo mayores desventajas. Primero, se reduce en un turno el límite de Magichange; al agotarse, ninguno de los dos monstruos podrá volver a participar en ese combate. Además, si el personaje queda incapacitado durante Magichange 2, los tres quedarán incapacitados.
 Para utilizarlo, pide a Mao, el encargado de las modificaciones que está en una habitación del Mundo de los Objetos, que modifique a un monstruo. Recuérdalo.
 Un gran poder a veces exige sacrificios. Si vas a usarlo, ¡haz que valga la pena!
 
 [Evento 2002720 | talk01_jp.dat | registro 919 | 0x29A6C | 13 ocurrencias]
 Adell: 【Tutorial: recepción de lanzamiento】
 Los monstruos no pueden usar «Levantar» y «Lanzar», pero sí «Recepción de lanzamiento».
-Es una técnica práctica: si lanzas algo hacia un monstruo aliado, este no lo atrapa, sino que lo repele y lo hace volar aún más lejos.
+Es una técnica práctica: si lanzas a un personaje hacia un monstruo aliado, este no lo atrapa, sino que lo hace rebotar aún más lejos.
 La recepción no cuenta como acción, por lo que puede utilizarse cuantas veces quieras.
 Si colocas bien a tus monstruos, con un único lanzamiento puedes llegar de un extremo del mapa al otro.
-Además, el personaje que ha sido recibido obtiene una bonificación de ataque según el número de recepciones.
-Tanto en humanoides como en monstruos, puedes consultar la distancia en el atributo «TW». Un TW de 5 significa que puedes lanzar hasta cinco casillas.
+Además, el personaje que ha rebotado obtiene una bonificación de ataque según el número de rebotes.
+Tanto en humanoides como en monstruos, puedes consultar el alcance del lanzamiento o del rebote en el atributo «TW». Un TW de 5 equivale a un alcance de hasta cinco casillas.
 
 [Evento 1216 | talk12_jp.dat | registro 950 | 0x2DB80 | 1 ocurrencia]
 Interlocutor no identificado (rostro 6330):
@@ -9923,7 +9923,7 @@ Hay una tumba.
 «Aquí yace Pripon».
 
 [Evento 2003001 | talk17_jp.dat | registro 6 | 0x3BE6 | 4 ocurrencias]
-Interlocutor no identificado (rostro 2988): Francamente, no hay derecho a que haya un solo Prinny en toda esta miserable casa de vecinos, colega. ¡Contrata más personal, colega!
+Interlocutor no identificado (rostro 2988): Francamente, no hay derecho a que haya un solo Prinny en toda esta miserable casa de vecinos, colega. ¡Necesitamos refuerzos, colega!
 
 [Evento 2003002 | talk17_jp.dat | registro 7 | 0x3C73 | 4 ocurrencias]
 Axel: Eh, eh, no te confundas. Esto no es una casa de vecinos... ¡Es la mansión Axel!
@@ -9937,7 +9937,7 @@ Axel: Deja lo del sueldo en manos del gran Axel. ¡Mañana te pagaré sin falta!
 Interlocutor no identificado (rostro 2988): Eso dijiste ayer, anteayer y hace un año, colega.
 
 [Evento 2003005 | talk17_jp.dat | registro 10 | 0x3E30 | 4 ocurrencias]
-Interlocutor no identificado (rostro 2988): ¿No estarán acosando a tu hermano, colega? Tenía la misma mirada que yo, la de quien sufre malos tratos, colega.
+Interlocutor no identificado (rostro 2988): ¿No habrán estado acosando a tu hermano, colega? Tenía la misma mirada que yo, la de quien sufre malos tratos, colega.
 
 [Evento 2003006 | talk17_jp.dat | registro 11 | 0x3EAD | 4 ocurrencias]
 Axel: Ja, ja, qué tonto. ¿Cómo van a acosar a Aktareon? Cuando se pone así, solo está siendo testarudo.
@@ -9956,11 +9956,11 @@ Hay una tumba.
 «Aquí yace el vecino».
 
 [Evento 2003011 | talk17_jp.dat | registro 20 | 0x4173 | 4 ocurrencias]
-Interlocutor no identificado (rostro 2989): Hola, vecino de un solo éxito. ¿Qué pasa? ¿Tienes trabajo, para variar? Qué duro debe de ser tener la popularidad por los suelos.
+Interlocutor no identificado (rostro 2989): Hola, vecino que solo tuvo un éxito. ¿Qué pasa? ¿Tienes trabajo, para variar? Qué duro debe de ser tener la popularidad por los suelos.
 
 [Evento 2003012 | talk17_jp.dat | registro 21 | 0x41EE | 4 ocurrencias]
 Axel: Sin prisas, sin prisas. Un descansito, un descansito. Después de escalar una montaña enorme, hay que descansar en terreno llano antes de acometer la siguiente.
-Interlocutor no identificado (rostro 2989): Menudo descanso tan largo. Además, ahora no estás en terreno llano, sino en el fondo de un barranco, ¿no?
+Interlocutor no identificado (rostro 2989): Menudo descanso tan largo. Además, ahora no estás en terreno llano: estás en el fondo del valle, ¿no?
 
 [Evento 2003013 | talk17_jp.dat | registro 22 | 0x42D8 | 4 ocurrencias]
 Interlocutor no identificado (rostro 2989): «Guerras del mundo demoníaco», ¿eh? Es la ambiciosa obra del director Gurosawa, de fama mundial, pero esa película de acción es famosa por no terminarse nunca, ¿no?
@@ -9975,10 +9975,10 @@ Interlocutor no identificado (rostro 2989): Dicen que han vuelto a cancelar Guer
 
 [Evento 2003016 | talk17_jp.dat | registro 25 | 0x44C3 | 4 ocurrencias]
 Axel: Maldición. Con la oportunidad tan buena que era...
-Interlocutor no identificado (rostro 3023): Un simple papel protagonista no supone pérdida alguna para una gran actriz como yo. Si lo desea, le cederé mi próximo papel protagonista, aunque sea el de una dueña de bar de Ginza.
+Interlocutor no identificado (rostro 3023): Un simple papel protagonista no supone pérdida alguna para una gran actriz como yo. Si lo desea, le cederé mi próximo papel protagonista, aunque sea el de la madama de un bar de Ginza.
 
 [Evento 2003017 | talk17_jp.dat | registro 26 | 0x45B9 | 4 ocurrencias]
-Interlocutor no identificado (rostro 2989): Noticias inventadas, falsas, tendenciosas... La televisión demoníaca está que arde. Me entran escalofríos de emoción.
+Interlocutor no identificado (rostro 2989): Noticias fabricadas, errores informativos, cobertura tendenciosa... La televisión demoníaca está que arde. Me entran escalofríos de emoción.
 
 [Evento 2003018 | talk17_jp.dat | registro 27 | 0x4634 | 4 ocurrencias]
 Interlocutor no identificado (rostro 3024): Son emociones que no existen en el mundo celestial. [￥] Oye, Axel, ¿qué se siente cuando la prensa te maltrata? ¿Es agradable?
@@ -9988,7 +9988,7 @@ Hay una tumba.
 «Aquí yace Milly».
 
 [Evento 2003021 | talk17_jp.dat | registro 34 | 0x473C | 4 ocurrencias]
-Interlocutor no identificado (rostro 2990): Oye, ¿lo viste? ¡Acabo de salir como vecina tuya en «¿Qué fue de aquel demonio?»! Me preguntaron por Axel y les conté cosas ciertas e inventadas.
+Interlocutor no identificado (rostro 2990): Oye, ¿lo viste? ¡Acabo de salir como vecina tuya en «¿Qué fue de aquel demonio?»! Me preguntaron por ti, Axel, y les conté de todo, fuera verdad o mentira.
 
 [Evento 2003022 | talk17_jp.dat | registro 35 | 0x4800 | 4 ocurrencias]
 Axel: Maldición, no se puede bajar la guardia ni un instante con esa cadena. ¡Hacer entrevistas a escondidas...! (¡Y yo quería salir en pantalla!)
@@ -9998,7 +9998,7 @@ Interlocutor no identificado (rostro 2990): Oye, ¿te has enterado? ¡Se ha reun
 
 [Evento 2003024 | talk17_jp.dat | registro 37 | 0x4909 | 4 ocurrencias]
 Axel: ¡¿Qué?! ...Por cierto, ¿de verdad se llama así?
-Interlocutor no identificado (rostro 2990): ¡Sí, dicen que se cambió el nombre por consejo de un adivino! Le predijo que volvería a debutar sin tropiezos. ¡Qué eficaz! ¿Por qué no te cambias tú también de nombre?
+Interlocutor no identificado (rostro 2990): ¡Sí, dicen que se cambió el nombre por consejo de un adivino! Le predijo que volvería a los escenarios sin ningún tropiezo. ¡Qué eficaz! ¿Por qué no te cambias tú también de nombre?
 Interlocutor no identificado (rostro 3020): ¿Qué tal «Axel-torpe», miau? «Axel-mocos» tampoco está mal, miau. [￥]
 
 [Evento 2003025 | talk17_jp.dat | registro 38 | 0x4A3C | 4 ocurrencias]
@@ -10028,7 +10028,7 @@ Interlocutor no identificado (rostro 2991): ¿Eh? ¿Dónde está la mansión Axe
 Axel: ¡Eso! ¡Sigue así!
 
 [Evento 2003033 | talk17_jp.dat | registro 50 | 0x4E4F | 4 ocurrencias]
-Interlocutor no identificado (rostro 2991): ¿Por qué no pruebas a convertirte en zombi? Las escenas de acción peligrosas no supondrán ningún problema. Si se te arranca una mano, la pegas con saliva.
+Interlocutor no identificado (rostro 2991): ¿Por qué no pruebas a convertirte en zombi? Las escenas de acción peligrosas no supondrán ningún problema. Si pierdes una mano, la pegas con saliva.
 
 [Evento 2003035 | talk17_jp.dat | registro 51 | 0x4EE2 | 4 ocurrencias]
 Interlocutor no identificado (rostro 2991): El espectáculo con cena del Hotel Oriental es exclusivo para socios. Allí dentro, je, je, je... Comí cosas deliciosas hasta hartarme.
@@ -10038,7 +10038,7 @@ Axel: Vaya. Resulta que eres un gourmet.
 Interlocutor no identificado (rostro 2991): Antes de acabar en esta casa de vecinos, tenía un carné de socio de aquel sitio. Je, je... Mmm...
 
 [Evento 2003037 | talk17_jp.dat | registro 53 | 0x5038 | 4 ocurrencias]
-Interlocutor no identificado (rostro 2991): No sé adónde habrá ido tu hermano, pero no regresará en diez o veinte años. Yo también estoy huyendo de casa a escondidas, así que comprendo bien que no quiera volver.
+Interlocutor no identificado (rostro 2991): No sé adónde habrá ido tu hermano, pero no regresará en diez o veinte años. Yo también me he fugado de casa en plena noche, así que comprendo bien que no quiera volver.
 
 [Evento 2003049 | talk17_jp.dat | registro 59 | 0x5119 | 4 ocurrencias]
 Hay una tumba.
@@ -10048,11 +10048,11 @@ Hay una tumba.
 Interlocutor no identificado (rostro 2992): ¿No te vas a marchar de una vez? Como casero, me fastidia muchísimo que lleves tres años instalado aquí sin pagar el alquiler.
 
 [Evento 2003042 | talk17_jp.dat | registro 61 | 0x51F5 | 4 ocurrencias]
-Axel: ¿Qué? ¿No te bastan cien tarjetas con el autógrafo del gran Axel? ¡Son autógrafos de muchísimo valor!
+Axel: ¿Qué? ¿No te bastan cien cartulinas con el autógrafo del gran Axel? ¡Son autógrafos de muchísimo valor!
 Interlocutor no identificado (rostro 2992): Esa basura la rechazaron hasta los que recogen papel para reciclar. Dicen que desprende un aura negativa.
 
 [Evento 2003043 | talk17_jp.dat | registro 62 | 0x52E4 | 4 ocurrencias]
-Interlocutor no identificado (rostro 2992): Tu hermano está muy animado, pero ¿no le has contado por qué os mudasteis aquí?
+Interlocutor no identificado (rostro 2992): Tu hermano está muy animado, pero ¿no le has contado por qué se mudaron aquí?
 
 [Evento 2003044 | talk17_jp.dat | registro 63 | 0x5359 | 4 ocurrencias]
 Axel: Je, je, je... ¡Esta vida no tiene otro propósito que ampliar mi repertorio interpretativo!
@@ -10063,7 +10063,7 @@ Interlocutor no identificado (rostro 2992): ¿Qué pasó en aquella emisión en 
 
 [Evento 2003046 | talk17_jp.dat | registro 65 | 0x5491 | 4 ocurrencias]
 Axel: ...¡No tergiverses los hechos a tu antojo!
-Interlocutor no identificado (rostro 2992): Por cierto, parece que tu madre ha aumentado el trabajo que hace en casa. A mí me basta con que me paguéis el alquiler, pero parece que ya va siendo hora de que resuelvas lo de hace cuatro años.
+Interlocutor no identificado (rostro 2992): Por cierto, parece que tu madre ha aceptado más encargos remunerados a domicilio. A mí me basta con que me paguen el alquiler, pero parece que ya va siendo hora de que resuelvas lo de hace cuatro años.
 
 [Evento 2003047 | talk17_jp.dat | registro 66 | 0x5583 | 4 ocurrencias]
 Interlocutor no identificado (rostro 2992): Los especuladores inmobiliarios tienen el ojo puesto en todos los terrenos de la zona. ¿Construirán un castillo para algún rey demonio?
@@ -10088,11 +10088,11 @@ Axel: ...Tú también tienes unas ganas sorprendentes de llamar la atención, ma
 Interlocutor no identificado (rostro 2980): Axel, no hagas cosas peligrosas, por favor. Dependemos de ti.
 
 [Evento 2003054 | talk17_jp.dat | registro 76 | 0x590B | 4 ocurrencias]
-Axel: Qué tonta eres, mamá. Para las situaciones peligrosas están los especialistas, ¿no?
+Axel: Qué tonta eres, mamá. Para las escenas peligrosas están los dobles de acción, ¿no?
 Interlocutor no identificado (rostro 2980): Me basta con que lo sepas. No tenemos dinero para contratar un seguro. Si te haces daño, no sacaremos nada bueno de ello, ¿verdad?
 
 [Evento 2003055 | talk17_jp.dat | registro 77 | 0x59F6 | 4 ocurrencias]
-Interlocutor no identificado (rostro 2980): ¿Adónde habrá ido Aktareon? Pero supongo que así es como los muchachos se van independizando de sus padres. Uf... Qué soledad.
+Interlocutor no identificado (rostro 2980): ¿Adónde habrá ido Aktareon? Pero supongo que así es como los muchachos se van independizando de sus padres. Uf... Qué triste es.
 
 [Evento 2003056 | talk17_jp.dat | registro 78 | 0x5A9A | 4 ocurrencias]
 Axel: Tranquila, mamá. Yo no me iré lejos.
@@ -10108,7 +10108,7 @@ Interlocutor no identificado (rostro 2981): Esa directora siempre te trae trabaj
 
 [Evento 2003062 | talk17_jp.dat | registro 84 | 0x5C3F | 4 ocurrencias]
 Axel: Sí. Reconoce el talento de tu hermano.
-Interlocutor no identificado (rostro 2981): ¡Qué genial eres, hermano! ¡Yo también quiero ser un héroe oscuro! ¡Así podré colarme en el tren sin pagar y sin esconderme!
+Interlocutor no identificado (rostro 2981): ¡Qué genial eres, hermano! ¡Yo también quiero ser un héroe oscuro! ¡Así podré viajar en tren sin pagar y con toda la cara!
 
 [Evento 2003063 | talk17_jp.dat | registro 85 | 0x5D00 | 4 ocurrencias]
 Interlocutor no identificado (rostro 2981): ¡Hermano, enséñame el guion!
@@ -10122,7 +10122,7 @@ Hay una tumba.
 «Aquí yace Aktaremi».
 
 [Evento 2003071 | talk17_jp.dat | registro 93 | 0x5E58 | 4 ocurrencias]
-Interlocutor no identificado (rostro 2982): El hermano Tareo tenía muchísimas ganas de que nos devolvieran la televisión. Decía que iba a imitarte.
+Interlocutor no identificado (rostro 2982): Mi hermano Tareo tenía muchísimas ganas de que nos devolvieran la televisión. Decía que iba a imitarte.
 
 [Evento 2003072 | talk17_jp.dat | registro 94 | 0x5EE9 | 4 ocurrencias]
 Interlocutor no identificado (rostro 2982): Yo no veo la televisión porque es un desperdicio de electricidad.
@@ -10136,7 +10136,7 @@ Axel: ¿Tú también quieres ver mis hazañas, Taremi?
 Interlocutor no identificado (rostro 2982): No. ¿No crees que podría venderlas a buen precio?
 
 [Evento 2003075 | talk17_jp.dat | registro 97 | 0x60A9 | 4 ocurrencias]
-Interlocutor no identificado (rostro 2982): Últimamente los amigos del hermano Tareo no han venido a jugar en absoluto.
+Interlocutor no identificado (rostro 2982): Últimamente los amigos de mi hermano Tareo no han venido a jugar en absoluto.
 
 [Evento 2003076 | talk17_jp.dat | registro 98 | 0x6112 | 4 ocurrencias]
 Axel: ¿Qué pasa, te gustaba algún chico?
@@ -10147,7 +10147,7 @@ Axel: Tu hermano habría preferido escuchar una respuesta con un poco más de il
 Interlocutor no identificado (rostro 2982): El recuerdo que me trajiste el otro día lo vendí por diez HL. Los Akuranger sí que son populares.
 
 [Evento 2003078 | talk17_jp.dat | registro 100 | 0x6267 | 4 ocurrencias]
-Axel: ¡Oh, vendiste el pañuelo usado de los Akuranger! ¡Bien, esta noche comeremos de maravilla!
+Axel: ¡Oh, vendiste el pañuelo de papel usado de los Akuranger! ¡Bien, esta noche comeremos de maravilla!
 Interlocutor no identificado (rostro 2982): No. Lo guardaré en mis ahorros. Y algún día me despediré para siempre de esta vida de pobreza.
 
 [Evento 2003089 | talk17_jp.dat | registro 106 | 0x6379 | 4 ocurrencias]
@@ -10155,7 +10155,7 @@ Hay una tumba.
 «Aquí yace Aktaren».
 
 [Evento 2003081 | talk17_jp.dat | registro 107 | 0x63C8 | 4 ocurrencias]
-Interlocutor no identificado (rostro 2983): En cuanto a Veldime, de la que oí hablar hace un momento, dicen que es un lugar remotísimo y provinciano. ¿No será que ni siquiera llega la señal de televisión?
+Interlocutor no identificado (rostro 2983): En cuanto a Veldime, de la que oí hablar hace un momento, dicen que es un lugar perdido en medio de la nada. ¿No será que ni siquiera llega la señal de televisión?
 
 [Evento 2003082 | talk17_jp.dat | registro 108 | 0x645F | 4 ocurrencias]
 Axel: ...¿No deberías comportarte un poco más como un bebé?
@@ -10178,7 +10178,7 @@ Axel: ¡Esta vez pone «Protagonista», sin lugar a dudas! ¡No hay letra peque�
 Interlocutor no identificado (rostro 2983): Tengo nueva información sobre Veldime. Al parecer está dominada por el Dios de los Reyes Demonio Zenon. Es peligroso.
 
 [Evento 2003088 | talk17_jp.dat | registro 114 | 0x676C | 4 ocurrencias]
-Axel: ¿Que podría correr peligro en un pueblo lejano? Si llegara a morir en semejante sitio, ¿qué sería de mi familia?
+Axel: ¿Que podría correr peligro en un lugar remoto? Si llegara a morir en semejante sitio, ¿qué sería de mi familia?
 Interlocutor no identificado (rostro 3024): ¡Eh, eso es estupendo! [￥] ¿No te emociona con solo escuchar la palabra «peligro»?
 
 [Evento 2003099 | talk17_jp.dat | registro 120 | 0x687E | 4 ocurrencias]
@@ -10201,13 +10201,13 @@ Axel: Eh, eh, no te hagas pis encima de mi mejor traje.
 Interlocutor no identificado (rostro 2984): Eeh, eeh... ¡BUAAAA!
 
 [Evento 2003096 | talk17_jp.dat | registro 126 | 0x6A56 | 4 ocurrencias]
-Axel: ¡Ea, ea! ¿Tienes hambre? ¡Te traeré en un recipiente las sobras del espectáculo con cena!
+Axel: ¡Ea, ea! ¿Tienes hambre? ¡Te traeré empaquetada la comida que sobre del espectáculo con cena!
 
 [Evento 2003097 | talk17_jp.dat | registro 127 | 0x6AD6 | 4 ocurrencias]
 Interlocutor no identificado (rostro 2984): Aguu... ...Ah, qué cansancio. No es nada fácil fingir que eres un bebé.
 
 [Evento 2003098 | talk17_jp.dat | registro 128 | 0x6B46 | 4 ocurrencias]
-Axel: Je, je, je. Una interpretación bastante buena. Has aguantado muy bien hasta el último episodio.
+Axel: Je, je, je. Una interpretación bastante buena. Has sabido mantener el papel hasta el último episodio.
 
 [Evento 2003109 | talk17_jp.dat | registro 134 | 0x6BDD | 4 ocurrencias]
 Hay una tumba.
@@ -10217,21 +10217,21 @@ Hay una tumba.
 Interlocutor no identificado (rostro 6430): Miau, miau, miau.
 
 [Evento 2003102 | talk17_jp.dat | registro 136 | 0x6C71 | 4 ocurrencias]
-Axel: ¡Oh! Has cazado tu propia comida. ¡Eso es! Eres un modelo de mascota.
+Axel: ¡Oh! Has cazado tu propia comida. ¡Eso es! ¡Eres una mascota ejemplar!
 
 [Evento 2003103 | talk17_jp.dat | registro 137 | 0x6CD5 | 4 ocurrencias]
 Interlocutor no identificado (rostro 6430): Miau, miau, miau.
 
 [Evento 2003104 | talk17_jp.dat | registro 138 | 0x6D14 | 4 ocurrencias]
 Interlocutor no identificado (rostro 3020): Miau, miau, miau.
-Interlocutor no identificado (rostro 6430): ...¿Quieres dejar de imitarme? Estoy interpretando el papel de mascota adorable para conseguir salir en un anuncio. ¿No habrá algún especulador inmobiliario que quiera convertirme en su mascota publicitaria?
+Interlocutor no identificado (rostro 6430): ...¿Quieres dejar de imitarme? Estoy haciéndome pasar por una mascota adorable para conseguir un papel en un anuncio. ¿No habrá algún especulador inmobiliario que quiera convertirme en su mascota publicitaria?
 
 [Evento 2003105 | talk17_jp.dat | registro 139 | 0x6DF0 | 4 ocurrencias]
 Interlocutor no identificado (rostro 6430): Ya me he cansado de maullar. Quizá sea hora de arrimar el hombro... o mejor dicho, de quitarme la ropa y publicar un álbum de desnudos.
 
 [Evento 2003106 | talk17_jp.dat | registro 140 | 0x6E79 | 4 ocurrencias]
 Axel: ¡No! ¡Un álbum de la deslumbrante belleza del físico del gran Axel se venderá mucho mejor!
-Interlocutor no identificado (rostro 3020): Me conmueve el bajo nivel del señor Axel, que compite en serio con su mascota, miau. [￥]
+Interlocutor no identificado (rostro 3020): Me impresiona lo bajo que ha caído el señor Axel, compitiendo en serio con su mascota, miau. [￥]
 
 [Evento 2003107 | talk17_jp.dat | registro 141 | 0x6F24 | 4 ocurrencias]
 Interlocutor no identificado (rostro 6430): Mamá ha salido a buscar a Aktareon.
@@ -10245,7 +10245,7 @@ Hay una tumba.
 «Aquí yace Tenpei».
 
 [Evento 2003201 | talk17_jp.dat | registro 146 | 0x70AD | 4 ocurrencias]
-Interlocutor no identificado (rostro 3061): ¡Esta es la tienda de música! ♪ ¡Escucha mis mejores canciones hasta quedar satisfecho, camarada!
+Interlocutor no identificado (rostro 3061): ¡Esta es la tienda de música! ♪ ¡Escucha mis mejores canciones a tu antojo, camarada!
 
 [Evento 2003202 | talk17_jp.dat | registro 147 | 0x712A | 4 ocurrencias]
 Interlocutor no identificado (rostro 3061): 【Tutorial: tienda de música】
@@ -10259,13 +10259,13 @@ Hay una tumba.
 «Aquí yace Coles».
 
 [Evento 2003213 | talk17_jp.dat | registro 157 | 0x759B | 4 ocurrencias]
-Interlocutor no identificado (rostro 3062): ¡Encantado de conoceros! Soy del periódico demoníaco. ¡Confíadme la recopilación de información! Por orden de mi superior, soy el periodista encargado de seguir al señor Axel. Observo vuestras acciones y registro toda clase de información. Si queréis consultar los archivos, preguntadme. Os los mostraré cuando queráis.
-Puedo mostraros tres tipos de archivos: «Registro de colección», «Registro demoníaco» y «Enciclopedia».
-En primer lugar, el «Registro de colección» contiene información sobre los objetos que habéis conseguido. Una vez obtenido un objeto, no se borrará del archivo aunque os deshagáis de él.
-A continuación, el «Registro demoníaco» recoge vuestras acciones en el mundo demoníaco. Utilizadlo como referencia para dominar la senda del juego exhaustivo.
-Por último, la «Enciclopedia» contiene información sobre los personajes que ya podéis crear. Incluye también curiosidades exclusivas, así que no dejéis de consultarla.
-No son más que registros, pero, si aspiráis a ser los más temibles del mundo demoníaco, aprovechad estos archivos.
-¿Qué archivo queréis consultar?
+Interlocutor no identificado (rostro 3062): ¡Encantado de conoceros! Soy del periódico demoníaco. ¡Déjenme a mí la recopilación de información! Por orden de mi superior, soy el periodista encargado de seguir al señor Axel. Observo sus acciones y registro toda clase de información. Si quieren consultar los archivos, pregúntenme. Se los mostraré cuando quieran.
+Puedo mostrarles tres tipos de archivos: «Registro de colección», «Registro demoníaco» y «Enciclopedia».
+En primer lugar, el «Registro de colección» contiene información sobre los objetos que han conseguido. Una vez obtenido un objeto, no se borrará del archivo aunque se deshagan de él.
+A continuación, el «Registro demoníaco» recoge sus acciones en el mundo demoníaco. Utilícenlo como referencia para dominar la senda del juego exhaustivo.
+Por último, la «Enciclopedia» contiene información sobre los personajes que ya pueden crear. Incluye también curiosidades exclusivas, así que no dejen de consultarla.
+No son más que registros, pero, si aspiran a ser los más temibles del mundo demoníaco, aprovechen estos archivos.
+¿Qué archivo quieren consultar?
 Interlocutor no identificado:
 ・Registro de colección
 ・Registro demoníaco
@@ -10274,7 +10274,7 @@ Interlocutor no identificado:
 ・Volver
 
 [Evento 2003211 | talk17_jp.dat | registro 158 | 0x79B9 | 4 ocurrencias]
-Interlocutor no identificado (rostro 3062): Hola, soy el periodista encargado de seguir al señor Axel. ¿Qué archivo queréis consultar?
+Interlocutor no identificado (rostro 3062): Hola, soy el periodista encargado de seguir al señor Axel. ¿Qué archivo quieren consultar?
 Interlocutor no identificado:
 ・Registro de colección
 ・Registro demoníaco
@@ -10284,12 +10284,12 @@ Interlocutor no identificado:
 
 [Evento 2003212 | talk17_jp.dat | registro 159 | 0x7A8E | 4 ocurrencias]
 Interlocutor no identificado (rostro 3062): 【Tutorial: oficina de registros】
-Me presento de nuevo. Soy del periódico demoníaco. ¡Confíadme la recopilación de información! Por orden de mi superior, soy el periodista encargado de seguir al señor Axel. Observo vuestras acciones y registro toda clase de información. Si queréis consultar los archivos, preguntadme. Os los mostraré cuando queráis.
-Os explicaré el contenido de los archivos que puedo mostraros.
-En primer lugar, el «Registro de colección» contiene información sobre los objetos que habéis conseguido. Una vez obtenido un objeto, no se borrará del archivo aunque os deshagáis de él.
-A continuación, el «Registro demoníaco» recoge vuestras acciones en el mundo demoníaco. Utilizadlo como referencia para dominar la senda del juego exhaustivo.
-Por último, la «Enciclopedia» contiene información sobre los personajes que ya podéis crear. Incluye también curiosidades exclusivas, así que no dejéis de consultarla.
-No son más que registros, pero, si aspiráis a ser los más temibles del mundo demoníaco, aprovechad estos archivos.
+Me presento de nuevo. Soy del periódico demoníaco. ¡Déjenme a mí la recopilación de información! Por orden de mi superior, soy el periodista encargado de seguir al señor Axel. Observo sus acciones y registro toda clase de información. Si quieren consultar los archivos, pregúntenme. Se los mostraré cuando quieran.
+Les explicaré el contenido de los archivos que puedo mostrarles.
+En primer lugar, el «Registro de colección» contiene información sobre los objetos que han conseguido. Una vez obtenido un objeto, no se borrará del archivo aunque se deshagan de él.
+A continuación, el «Registro demoníaco» recoge sus acciones en el mundo demoníaco. Utilícenlo como referencia para dominar la senda del juego exhaustivo.
+Por último, la «Enciclopedia» contiene información sobre los personajes que ya pueden crear. Incluye también curiosidades exclusivas, así que no dejen de consultarla.
+No son más que registros, pero, si aspiran a ser los más temibles del mundo demoníaco, aprovechen estos archivos.
 Si puedo serle útil al señor Axel, disfrutaré más de mi trabajo. [￥]
 
 [Evento 2003509 | talk17_jp.dat | registro 173 | 0x82B2 | 4 ocurrencias]
@@ -10297,19 +10297,19 @@ Hay una tumba.
 «Aquí yace la directora».
 
 [Evento 2003501 | talk17_jp.dat | registro 174 | 0x8300 | 4 ocurrencias]
-Interlocutor no identificado (rostro 3050): Toca el espectáculo de héroes, Axel. Elige el lugar al que quieras ir.
+Interlocutor no identificado (rostro 3050): Toca el espectáculo de héroes, Axel, cariño. Elige el lugar al que quieras ir.
 
 [Evento 2003502 | talk17_jp.dat | registro 175 | 0x836C | 4 ocurrencias]
-Interlocutor no identificado (rostro 3050): Toca el rodaje de la película, Axel. Elige el lugar al que quieras ir.
+Interlocutor no identificado (rostro 3050): Toca el rodaje de la película, Axel, cariño. Elige el lugar al que quieras ir.
 
 [Evento 2003503 | talk17_jp.dat | registro 176 | 0x83D4 | 4 ocurrencias]
-Interlocutor no identificado (rostro 3050): Toca el espectáculo con cena, Axel. Elige el lugar al que quieras ir.
+Interlocutor no identificado (rostro 3050): Toca el espectáculo con cena, Axel, cariño. Elige el lugar al que quieras ir.
 
 [Evento 2003504 | talk17_jp.dat | registro 177 | 0x8440 | 4 ocurrencias]
-Interlocutor no identificado (rostro 3050): Toca visitar el hogar infantil, Axel. Elige el lugar al que quieras ir.
+Interlocutor no identificado (rostro 3050): Toca visitar el hogar infantil, Axel, cariño. Elige el lugar al que quieras ir.
 
 [Evento 2003505 | talk17_jp.dat | registro 178 | 0x84B2 | 4 ocurrencias]
-Interlocutor no identificado (rostro 3050): Axel... ¡Faltan «indicadores» del progreso del guion! Bueno, elige el lugar al que quieras ir. [￥]
+Interlocutor no identificado (rostro 3050): Axel, cariño... ¡Faltan «indicadores» del progreso del guion! Bueno, elige el lugar al que quieras ir. [￥]
 
 [Evento 2003601 | talk17_jp.dat | registro 190 | 0x861D | 4 ocurrencias]
 Interlocutor no identificado (rostro 3058): ...
@@ -10321,7 +10321,7 @@ Interlocutor no identificado (rostro 3058): ......
 Interlocutor no identificado (rostro 3058): .........
 
 [Evento 2003604 | talk17_jp.dat | registro 193 | 0x86BC | 4 ocurrencias]
-Interlocutor no identificado (rostro 3058): Esta es la estrecha puerta que solo los fuertes tienen permitido atravesar: la «Puerta alternativa del espacio-tiempo»... Joven temerario, ¿deseas superar mi prueba y conocer un mundo que aún no has visto?
+Interlocutor no identificado (rostro 3058): Esta es la puerta estrecha que solo los fuertes pueden atravesar: la «Puerta alternativa del espacio-tiempo»... Joven temerario, ¿deseas superar mi prueba y conocer un mundo que aún no has visto?
 Interlocutor no identificado:
 Por supuesto
 Mejor no
@@ -10329,7 +10329,7 @@ Mejor no
 [Evento 2003605 | talk17_jp.dat | registro 194 | 0x879B | 4 ocurrencias]
 Interlocutor no identificado (rostro 3058): Mi prueba no será tan fácil... ¿Aun así deseas afrontarla?
 Interlocutor no identificado:
-Es lo que deseo
+¡Eso es justo lo que quiero!
 Mejor no
 
 [Evento 2003606 | talk17_jp.dat | registro 195 | 0x882D | 4 ocurrencias]
@@ -10338,19 +10338,19 @@ Interlocutor no identificado (rostro 3058): Una decisión sensata... Conocerse a
 [Evento 2002805 | talk17_jp.dat | registro 196 | 0x8887 | 4 ocurrencias]
 Interlocutor no identificado (rostro 3058): Joven temerario. Acabas de obtener el derecho de atravesar la «Puerta alternativa del espacio-tiempo». El mundo del otro lado te dará la bienvenida. Reconoce tu propia inexperiencia y esfuérzate por superarte...
 Axel: La Puerta alternativa del espacio-tiempo, ¿eh? ¿Qué habrá más allá...?
-Interlocutor no identificado (rostro 3050): Tengo un presentimiento bastante inquietante, Axel.
-Interlocutor no identificado (rostro 3058): Je, je, je. No hay remedio, os lo explicaré. Comprended que el mundo que creéis conocer no es sino una pequeña parte...
+Interlocutor no identificado (rostro 3050): Tengo un presentimiento bastante inquietante, Axel, cariño.
+Interlocutor no identificado (rostro 3058): Je, je, je. No hay remedio, se lo explicaré. Entiendan que el mundo en el que creen no es más que una pequeña parte...
 【Tutorial: mapas alternativos】
-Los mapas alternativos son mapas de dificultad extraordinariamente elevada. Los fuertes que busquen combates de alto nivel y recompensas harán bien en combatir en ellos. Sin embargo, joven temerario, por tu propio bien conviene evitarlos salvo que tengas muchísima confianza en tu destreza.
-Las condiciones de acceso son diversas. Al cumplir determinadas condiciones en los mapas normales, se abrirá el camino a los alternativos. Hay tantos mapas alternativos como normales. Si tenéis valor, quizá los encontréis...
-Una vez abierto un mapa alternativo, podréis visitarlo cuantas veces queráis hablando conmigo.
+Los mapas alternativos son mapas de dificultad extraordinariamente elevada. Los fuertes que busquen combates de alto nivel y recompensas pueden luchar en ellos. Sin embargo, joven temerario, por tu propio bien conviene evitarlos salvo que tengas muchísima confianza en tu destreza.
+Las condiciones de acceso son diversas. Al cumplir determinadas condiciones en los mapas normales, se abrirá el camino a los alternativos. Hay tantos mapas alternativos como normales. Si tienen valor, quizá los encuentren...
+Una vez abierto un mapa alternativo, podrán visitarlo cuantas veces quieran hablando conmigo.
 Y existe otro elemento importante al combatir en ellos. Se trata de...
 【Tutorial: Sol Oscuro】
 En algunos mapas alternativos aparece un magnífico incordio llamado «Sol Oscuro». Se encuentra en el cielo del mapa y, al transcurrir cierto número de turnos, produce diversos efectos... Destruir el panel base, impedir el uso de la orden de movimiento e incluso un efecto tan divertido como el fin de la partida...
-Para evitar sus efectos, exterminad a los enemigos y completad el mapa antes del turno en que se activen. También podéis utilizar la orden «Ascender al cielo» para lanzar a un aliado contra el Sol Oscuro y destruirlo.
-Mas debéis estar preparados: el aliado lanzado quedará incapacitado, tanto si logra destruirlo como si no...
-Aunque no podáis destruirlo con un solo lanzamiento, quizá podáis reducir sus HP y destruirlo sacrificando a varios aliados. Sopesad los efectos del Sol Oscuro y el sacrificio de vuestros compañeros, y tomad una decisión de la que no os arrepintáis.
-...Eso es todo, joven temerario. Si seguís vivos, volveremos a vernos... Je, je, je.
+Para evitar sus efectos, exterminen a los enemigos y completen el mapa antes del turno en que se activen. También pueden utilizar la orden «Ascender al cielo» para lanzar a un aliado contra el Sol Oscuro y destruirlo.
+Mas deben estar preparados: el aliado lanzado quedará incapacitado, tanto si logra destruirlo como si no...
+Aunque no puedan destruirlo con un solo lanzamiento, quizá puedan reducir sus HP y destruirlo sacrificando a varios aliados. Sopesen los efectos del Sol Oscuro y el sacrificio de sus compañeros, y tomen una decisión de la que no se arrepientan.
+...Eso es todo, joven temerario. Si siguen vivos, volveremos a vernos... Je, je, je.
 
 [Evento 2003607 | talk17_jp.dat | registro 197 | 0x8FEF | 4 ocurrencias]
 Interlocutor no identificado (rostro 3058): Elige el lugar al que deseas ir...
@@ -10367,7 +10367,7 @@ Interlocutor no identificado (rostro 3056): Hoy es el Día de los Prinnies. La a
 
 [Evento 2002025 | talk17_jp.dat | registro 210 | 0x99BB | 4 ocurrencias]
 Interlocutor no identificado (rostro 3056): 【Tutorial: ¿Qué es la Asamblea Oscura?】
-En la asamblea puedes presentar distintas propuestas, como crear personajes que se unirán a tu grupo. Las propuestas sencillas no requieren aprobación, pero las importantes sí. Si aprovechas bien este sistema de la Asamblea Oscura, podrás hacer que los acontecimientos se desarrollen a tu favor.
+En la asamblea puedes presentar distintas propuestas, como crear personajes que se unirán a tu grupo. Las propuestas sencillas no requieren aprobación, pero las importantes sí. Si aprovechas bien este sistema de la Asamblea Oscura, podrás favorecer tu avance en el juego.
 
 [Evento 2002028 | talk17_jp.dat | registro 213 | 0x9FB3 | 4 ocurrencias]
 Interlocutor no identificado (rostro 3056): 【Tutorial: características de los diputados】
@@ -10381,15 +10381,15 @@ Interlocutor no identificado (rostro 3050): ¡Qué impresionantes son los diputa
 [Evento 2002017 | talk17_jp.dat | registro 214 | 0xA471 | 4 ocurrencias]
 Interlocutor no identificado (rostro 3056): 【Tutorial: reencarnación】
 Entre las propuestas figura la «Reencarnación». Consiste en adoptar una nueva clase y volver a empezar desde el nivel 1. Si reencarnas a un personaje entrenado, aun en el nivel 1 será más fuerte que antes y sus atributos aumentarán más al subir de nivel.
-Los hechizos y las técnicas exclusivas de armas que haya aprendido se heredan según el «grado de herencia de habilidades» de la aptitud elegida al reencarnar. Este grado indica la probabilidad de conservar el dominio de técnicas especiales como la magia. Cuanto mayor sea la aptitud, mayor será el grado de herencia, pero ni siquiera la máxima aptitud, «Genio», alcanza el 100 %.
+Los hechizos y las técnicas exclusivas de armas que haya aprendido se heredan según el «grado de herencia de habilidades» de la aptitud elegida al reencarnar. Este grado indica la probabilidad de conservar la destreza adquirida de técnicas especiales como la magia. Cuanto mayor sea la aptitud, mayor será el grado de herencia, pero ni siquiera la máxima aptitud, «Genio», alcanza el 100 %.
 Las técnicas especiales propias de cada personaje no se heredan, por muy alto que sea el grado de herencia (salvo si se reencarna en la misma clase).
-Teniendo en cuenta estos factores, podrás criar personajes más fuertes mediante reencarnaciones planificadas. ¡No es imposible crear al personaje definitivo que domine todos los hechizos y técnicas exclusivas de armas!
+Teniendo en cuenta estos factores, podrás desarrollar personajes más fuertes mediante reencarnaciones planificadas. ¡No es imposible crear al personaje definitivo que domine todos los hechizos y técnicas exclusivas de armas!
 Axel: El personaje definitivo... Parece que costará mucho entrenarlo.
 Interlocutor no identificado (rostro 3050): Pero en todo es importante perseverar poco a poco, Axel.
 
 [Evento 2002029 | talk17_jp.dat | registro 215 | 0xA863 | 4 ocurrencias]
 Interlocutor no identificado (rostro 3056): 【Tutorial: presentar propuestas a la asamblea】
-A medida que cumplas condiciones, aumentarán las propuestas disponibles. Las que requieren aprobación se deciden por votación de los diputados. Los puntos de cada voto dependen de la influencia del diputado, así que no basta necesariamente con obtener una mayoría de votos a favor.
+A medida que cumplas condiciones, aumentarán las propuestas disponibles. Las que requieren aprobación se deciden por votación de los diputados. Los puntos de cada voto dependen de la influencia del diputado, así que obtener una mayoría de votos a favor no garantiza la aprobación.
 Para votar, abre el menú pulsando △. La propuesta se aprueba cuando los puntos a favor superan los puntos en contra. Es decir: «Puntos a favor > puntos en contra».
 Hay una gran variedad de propuestas, desde las útiles para avanzar hasta convertirse en diputado o añadir kanji al campo de introducción de nombres. Si quieres disfrutar de tu vida de demonio, no puedes desaprovechar la asamblea. Je, je.
 Axel: Presentaré toda clase de propuestas y someteré por la fuerza a quienes se opongan. ¡Así estará todo resuelto!
@@ -10397,7 +10397,7 @@ Axel: Presentaré toda clase de propuestas y someteré por la fuerza a quienes s
 [Evento 2002019 | talk17_jp.dat | registro 216 | 0xAB7B | 4 ocurrencias]
 Interlocutor no identificado (rostro 3056): 【Tutorial: técnicas de aprobación】
 Si eres un demonio, consigue que aprueben tus propuestas por cualquier medio, por deshonesto que sea. Primero consulta la información de los diputados antes de votar (sitúa el cursor sobre cada diputado durante la sesión para ver su estado).
-Si un diputado influyente es hostil, ofrécele un soborno. Quizá se vuelva más favorable. Sitúa el cursor sobre el diputado al que deseas sobornar y pulsa ○ para elegir un soborno de los objetos de tu inventario. Algunos objetos tienen efectos especiales como soborno, así que aprovéchalos.
+Si un diputado influyente es hostil, ofrécele un soborno. Quizá se vuelva más favorable. Sitúa el cursor sobre el diputado al que deseas sobornar y pulsa ○ para elegir un soborno entre los objetos de tu inventario. Algunos objetos tienen efectos especiales como soborno, así que aprovéchalos.
 Si consigues el apoyo de un diputado poderoso, obtendrás muchos puntos a favor. Sin embargo, ofrecerle algo que no desea puede tener el efecto contrario. Dale lo que quiere.
 Las impresiones favorables o desfavorables de cada diputado persisten en las sesiones siguientes, por lo que no será un esfuerzo inútil. Recuerda también que afectan a toda su raza (facción).
 Terminados los preparativos, elige «Iniciar votación» o «Volver a la base» en el menú △. Si no confías en la aprobación, retirar la propuesta es una opción, pero el maná consumido no se devuelve.
@@ -10412,15 +10412,15 @@ Interlocutor no identificado (rostro 3050): Si antes les das sobornos y te ganas
 [Evento 2002091 | talk17_jp.dat | registro 242 | 0xBE2B | 4 ocurrencias]
 Interlocutor no identificado (rostro 3051): Este es el Mundo de los Objetos de la «Acusación». Tanto una espada como un chicle tienen su propio Mundo de los Objetos. Consta de muchos pisos y cada piso que avanzas eleva el nivel del objeto en uno. Así que, básicamente, vienes aquí para fortalecer los objetos.
 Axel: Comprendo. Si quieres fortalecer un objeto, basta con avanzar cada vez a pisos más profundos.
-Interlocutor no identificado (rostro 3051): Pero esta vez tu objetivo es ir al «Tribunal» y recibir «antecedentes penales», ¿verdad? El tribunal está en el cuarto piso subterráneo de este Mundo de los Objetos. ¿Ves que las estadísticas del objeto indican «Especialista en juicios 4»? Eso significa que se encuentra en el cuarto piso. Entra por la puerta del tribunal que hay allí y te juzgarán y recibirás antecedentes penales. Esta acusación iba dirigida al señor Tink, pero será juzgado y recibirá los antecedentes quien atraviese la puerta del tribunal.
+Interlocutor no identificado (rostro 3051): Pero esta vez tu objetivo es ir al «Tribunal» y obtener «antecedentes penales», ¿verdad? El tribunal está en el cuarto piso subterráneo de este Mundo de los Objetos. ¿Ves que las estadísticas del objeto indican «Especialista en juicios 4»? Eso significa que se encuentra en el cuarto piso. Entra por la puerta del tribunal que hay allí y te juzgarán y recibirás antecedentes penales. Esta acusación iba dirigida al señor Tink, pero será juzgado y recibirá los antecedentes quien atraviese la puerta del tribunal.
 Tink: ¿Eh? ¿Entonces también puedo cargarle mis delitos al señor Axel?
-Interlocutor no identificado (rostro 3051): Eso es. Por cierto, aunque termine el juicio, no podrás volver a la aldea hasta avanzar diez pisos. Tenlo presente.
+Interlocutor no identificado (rostro 3051): Eso es. Por cierto, aunque termine el juicio, no podrás volver a la aldea hasta completar diez pisos. Tenlo presente.
 Rozalin: ¡¿Q-qué dices?! ¡Esas cosas se dicen antes!
-Interlocutor no identificado (rostro 3051): Si quieres regresar a la aldea a toda costa, usa este objeto, «Salida». Aunque escapes con él, podrás retomar la exploración en el piso donde la dejaste, así que no te preocupes. ¡Buena suerte!
+Interlocutor no identificado (rostro 3051): Si quieres regresar a la aldea a toda costa, usa este objeto, «Salida». Aunque escapes con él, podrás retomar la exploración desde el piso siguiente, así que no te preocupes. ¡Buena suerte!
 
 [Evento 2003529 | talk17_jp.dat | registro 247 | 0xC764 | 4 ocurrencias]
 Hay una tumba.
-«Aquí yace ¡Aiworld!».
+«¡Aquí yace Aiworld!».
 
 [Evento 2003521 | talk17_jp.dat | registro 248 | 0xC7B2 | 4 ocurrencias]
 Interlocutor no identificado (rostro 3051): ¡Nunca sabes qué puede pasar! ¡Bienvenido al Mundo de los Objetos, una mazmorra aleatoria!
@@ -10437,7 +10437,7 @@ Interlocutor no identificado (rostro 3052): 【Armería】
 Bienvenido a la Compañía Rosen Queen.
 
 [Evento 2003532 | talk17_jp.dat | registro 290 | 0xEDCE | 4 ocurrencias]
-Interlocutor no identificado (rostro 3052): Al equipar armas, le recomendamos elegir aquellas que mejor domine cada personaje. Por ejemplo, si un personaje hábil con la espada combate con una equipada, aumenta su destreza y aprende técnicas especiales exclusivas de la espada. (Dominio de armas.) Los personajes poco hábiles con la espada también pueden aprender sus técnicas exclusivas, pero tardarán más. Además, sea o no su arma predilecta, si se desequipan la espada no podrán utilizar sus técnicas exclusivas. (Podrán volver a utilizarlas si equipan una espada.) Al principio, lo mejor es equipar su arma predilecta y concentrar el entrenamiento en ella.
+Interlocutor no identificado (rostro 3052): Al equipar armas, le recomendamos elegir aquellas para las que cada personaje tenga mayor aptitud. Por ejemplo, si un personaje hábil con la espada combate con una equipada, aumenta su destreza y aprende técnicas especiales exclusivas de la espada. (Dominio de armas.) Los personajes poco hábiles con la espada también pueden aprender sus técnicas exclusivas, pero tardarán más. Además, sea o no su arma predilecta, si se desequipan la espada no podrán utilizar sus técnicas exclusivas. (Podrán volver a utilizarlas si equipan una espada.) Al principio, lo mejor es equipar su arma predilecta y concentrar el entrenamiento en ella.
 
 [Evento 2003549 | talk17_jp.dat | registro 295 | 0xF078 | 4 ocurrencias]
 Hay una tumba.
@@ -10463,11 +10463,11 @@ Interlocutor no identificado (rostro 3054): Cuando pensamos en objetos, tendemos
 
 [Evento 2003569 | talk17_jp.dat | registro 331 | 0x10FC4 | 4 ocurrencias]
 Hay una tumba.
-«Aquí yace el cámara».
+«Aquí yace el camarógrafo».
 
 [Evento 2003561 | talk17_jp.dat | registro 332 | 0x11010 | 4 ocurrencias]
 Interlocutor no identificado (rostro 3055): 【Tutorial: Hospital Demoníaco】
-Buen trabajo, señor Axel. Soy cámara, pero también sé prestar primeros auxilios. Curaré de una sola vez todos los daños que hayáis sufrido. Os cobraré según la cantidad de HP y SP perdidos. Según el total de HP y SP que haya recuperado hasta entonces, os regalaré premios estupendos. ¡Venid después de que os hayan dado una soberana paliza!
+Buen trabajo, señor Axel. Soy camarógrafo, pero también sé prestar primeros auxilios. Curaré de una sola vez todos los daños que hayan sufrido. Les cobraré según la cantidad de HP y SP perdidos. Según el total de HP y SP que haya recuperado hasta entonces, les regalaré premios estupendos. ¡Vengan después de que les hayan dado una soberana paliza!
 
 [Evento 2003562 | talk17_jp.dat | registro 333 | 0x1118E | 4 ocurrencias]
 Interlocutor no identificado (rostro 3055): Buen trabajo, señor Axel.
@@ -10478,7 +10478,7 @@ Hay una tumba.
 
 [Evento 2002086 | talk17_jp.dat | registro 348 | 0x11868 | 4 ocurrencias]
 Interlocutor no identificado (rostro 3057): 【Tutorial: cómo ser juzgado】
-Cuando recibas una acusación, ve al encargado del Mundo de los Objetos. En la acusación vive un habitante llamado «Especialista en juicios». Por ejemplo, si sus estadísticas indican «Especialista en juicios 7», significa que el tribunal está en el séptimo piso subterráneo. Allí encontrarás la puerta del tribunal: entra, recibe el juicio y obtén tus «antecedentes penales». Por cierto, aunque la acusación vaya dirigida al señor Axel, si quien atraviesa la puerta del tribunal es otra persona, el delito se le atribuirá a ella.
+Cuando recibas una acusación, ve al encargado del Mundo de los Objetos. En la acusación vive un habitante llamado «Especialista en juicios». Por ejemplo, si sus estadísticas indican «Especialista en juicios 7», significa que el tribunal está en el séptimo piso subterráneo. Allí encontrarás la puerta del tribunal: entra, sométete a juicio y obtén tus «antecedentes penales». Por cierto, aunque la acusación vaya dirigida al señor Axel, si quien atraviesa la puerta del tribunal es otra persona, el delito se le atribuirá a ella.
 Interlocutor no identificado (rostro 3050): ¿A-así es? Cargarle los delitos a otra persona es terrible.
 Interlocutor no identificado (rostro 3057): No tanto. Tener antecedentes penales tiene sus ventajas.
 
@@ -10581,12 +10581,12 @@ Axel: ¡¿Ah, directora?! ¡¿De dónde has salido?!
 Axel: 【Tutorial: dirección de ataque】
 En combate, la orientación al atacar es muy importante. Los ataques laterales infligen más daño que los frontales, y los ataques por la espalda son aún más eficaces. Lo mismo ocurre cuando el enemigo te ataca: recibirás más daño por los lados o por detrás.
 También es más fácil acertar desde un lateral que de frente, y desde atrás que desde un lateral.
-Por eso, antes de terminar el turno, comprueba la posición de tus aliados y oriéntalos de la manera más favorable. (Botón □ + botones de dirección para cambiar la orientación.)
+Por eso, antes de terminar el turno, comprueba la posición de tus aliados y oriéntalos de la manera más favorable. (Pulsa □ y los botones de dirección para cambiar la orientación.)
 Si tienes en cuenta la dirección de tus ataques, podrás infligir daño con mayor eficacia.
 
 [Evento 2003723 | talk17_jp.dat | registro 411 | 0x13D3C | 4 ocurrencias]
 Axel: 【Tutorial: contraataques】
-Al recibir un ataque normal, puedes contraatacar. Un personaje con un valor de COUNTER de 1 puede contraatacar una vez como máximo; uno con un valor de 2, hasta dos veces.
+Al recibir un ataque normal, existe la posibilidad de contraatacar. Un personaje con un valor de COUNTER de 1 puede contraatacar una vez como máximo; uno con un valor de 2, hasta dos veces.
 La orden «Defender» aumenta la defensa a cambio de reducir en dos el número de contraataques. Las órdenes distintas de «Atacar», «Especial» y «Defender» no reducen ese número.
 Naturalmente, los enemigos también pueden contraatacar, así que comprueba de antemano cuántos contraataques pueden realizar antes de actuar.
 Interlocutor no identificado (rostro 3050): Equipar un arma de puño aumenta en dos el número de contraataques. Pero el contraataque es un arma de doble filo, así que ten cuidado, Axel.
@@ -10597,7 +10597,7 @@ Axel: 【Tutorial: interpretar los parámetros】
 Voy a explicarte los parámetros (atributos) del personaje que aparecen en sus estadísticas.
 «LV» indica el nivel. Aumenta al acumular experiencia derrotando enemigos, y con él aumentan los atributos.
 «COUNTER» indica cuántas veces puede contraatacar al recibir ataques normales. Si es 0, no puede contraatacar.
-«MV» indica el movimiento, es decir, cuántas casillas puede recorrer. Equipar calzado lo aumenta.
+«MV» indica el movimiento, es decir, cuántas casillas puede recorrer. Equipar calzado aumenta el movimiento.
 «JM» indica la capacidad de salto. Influye en el desplazamiento a lugares elevados y aumenta al equipar calzado.
 «TW» indica la distancia máxima de lanzamiento.
 «HP» indica la salud. Si llega a 0, el personaje queda incapacitado. Puede recuperarse mediante magia, objetos o en el hospital.
@@ -10607,7 +10607,7 @@ Voy a explicarte los parámetros (atributos) del personaje que aparecen en sus e
 «DEF» indica la defensa. Influye al recibir ataques físicos: cuanto mayor sea, menor será el daño.
 «SPD» indica la velocidad. Influye en la evasión de ataques físicos y en el daño de las armas de puño. Además, al atacar a un personaje con SPD elevado, a veces aparecerá «Golpe de refilón», lo que significa que el ataque no ha acertado de lleno.
 «HIT» indica la precisión. Influye tanto en la precisión de los ataques físicos como, en gran medida, en los ataques con arcos y armas de fuego.
-«RES» indica la defensa mágica. Influye al recibir ataques mágicos: cuanto mayor sea, menor será el daño. También influye en la cantidad que recuperan hechizos curativos como «Curación».
+«RES» indica la defensa mágica. Influye al recibir ataques mágicos: cuanto mayor sea, menor será el daño. También influye en la cantidad de HP que restauran hechizos curativos como «Curación».
 «EXP» indica la experiencia actual. Se acumula derrotando enemigos, ¡así que consigue toda la que puedas!
 «NEXT» indica la experiencia necesaria para subir al siguiente nivel.
 El «maná» es la energía necesaria para utilizar la asamblea y se obtiene derrotando enemigos.
@@ -10617,18 +10617,18 @@ Axel: Por supuesto, directora. Puedes consultar los atributos y el equipo enemig
 
 [Evento 2003725 | talk17_jp.dat | registro 413 | 0x1478C | 4 ocurrencias]
 Axel: 【Tutorial: estados alterados】
-Los efectos de las técnicas especiales pueden provocar estados alterados en los personajes. Pueden curarse con el objeto «Polvo de hada», el hechizo «Espoir» o en el hospital.
+Las técnicas especiales y otros efectos pueden provocar estados alterados en los personajes. Pueden curarse con el objeto «Polvo de hada», el hechizo «Espoir» o en el hospital.
 Hay cinco tipos: «Venenoω», «Sueñoξ», «Parálisis〃», «OlvidoД» y «Depravaciónж».
 El venenoω reduce los HP cada turno hasta que se cura.
 El sueñoξ impide actuar durante un tiempo. (Se cura después de cierto número de turnos.)
 La parálisis〃 impide moverse hasta que se cura; el olvidoД impide utilizar técnicas especiales hasta que se cura.
-La depravaciónж impide obtener experiencia y, además, reduce todos los atributos en un 20 %.
+La depravaciónж impide obtener experiencia y, además, reduce los atributos de forma generalizada en un 20 %.
 Cuanto mayor sea el atributo RES, menos probable será sufrir estos estados alterados. Aparte de eso, puedes aumentar la resistencia a ellos mediante las capacidades de los objetos. (Especialista en resistencia al sueño, al veneno, etc.)
 Si subestimas los estados alterados, puedes llevarte un buen disgusto, así que ten cuidado.
 
 [Evento 2003726 | talk17_jp.dat | registro 414 | 0x14AE7 | 4 ocurrencias]
 Axel: 【Tutorial: aptitud de equipo】
-No todas las armas y armaduras manifiestan el cien por ciento de sus capacidades. Puedes consultar la «Aptitud de equipo» en el apartado de dominio de armas de las estadísticas.
+No todos los personajes aprovechan al cien por ciento los atributos de las armas y armaduras. Puedes consultar la «Aptitud de equipo» en el apartado de dominio de armas de las estadísticas.
 La aptitud expresa en porcentajes la capacidad de aprovechar un objeto. Por ejemplo, si un objeto aumenta los HP en 10, con una aptitud de HP del 100 % sumarás 10 HP al equiparlo. Pero si la aptitud es del 70 %, solo sumarás 7 HP. Si, por el contrario, es del 120 %, sumarás 12 HP.
 Interlocutor no identificado (rostro 3050): Ya que vamos a equiparnos, conviene llevar objetos para los que tengamos una aptitud elevada.
 Axel: Así es. En combate, cualquier detalle puede costarte la vida, así que ten cuidado. Por cierto, la aptitud de equipo está fijada para cada clase y no cambia.
@@ -10639,8 +10639,8 @@ Es una técnica útil en combate.
 Para robar los objetos equipados por un enemigo necesitas los objetos de tipo «Mano» que venden en las tiendas. Son exclusivos para robar y hay varios tipos. Cuanto más cara sea la Mano, mayor será la probabilidad de éxito y su alcance.
 Al utilizar una Mano mediante la orden «Objeto», podrás elegir a quién robar y qué objeto llevarte.
 En el robo influyen el nivel del personaje y la precisión (HIT) de la Mano. Cuanto mayor sea tu nivel respecto al del adversario, mayor será la probabilidad de éxito. Lo mismo ocurre si la Mano tiene un HIT elevado.
-Si por casualidad fracasas, la Mano que utilizaste no se consume, así que inténtalo sin miedo.
-Lo mejor será que robes con un personaje de una clase de ladrón. Se rumorea que esos expertos en el robo son capaces de robar hasta cosas que no son objetos...
+Si el robo falla, la Mano que utilizaste no se consume, así que inténtalo sin miedo.
+Lo mejor será que robes con un personaje de la clase Ladrón. Se rumorea que esos expertos en el robo son capaces de robar hasta cosas que no son objetos...
 Interlocutor no identificado (rostro 3050): Andar robando a escondidas no es propio de ti, Axel.
 Axel: Así es. ¡El gran Axel robará de frente, con toda honradez!
 
@@ -10651,15 +10651,15 @@ Las condiciones son las siguientes:
 ・El atacante debe estar junto al enemigo.
 ・Los aliados deben estar junto al atacante.
 Mientras estén en casillas adyacentes, incluso los personajes que ya hayan actuado pueden participar.
-Sin embargo, si el atacante utiliza una técnica especial o ataca desde una posición separada por una o más casillas con una lanza, arco o arma de fuego, no se activará.
+Sin embargo, si el atacante utiliza una técnica especial o ataca desde una posición con una o más casillas de separación con una lanza, arco o arma de fuego, no se activará.
 La probabilidad de activar un ataque en equipo también depende de la afinidad entre aliados. Por ejemplo, es mayor entre maestro y discípulo. La afinidad entre personajes tiene mucho que ver con ello.
 Interlocutor no identificado (rostro 3050): La coordinación es importante en combate. Según cómo coloques a tus personajes, será un elemento táctico fundamental para ganar ventaja. Los enemigos también utilizarán ataques en equipo constantemente, así que hay que tener cuidado.
 
 [Evento 2003713 | talk17_jp.dat | registro 417 | 0x15578 | 4 ocurrencias]
 Axel: 【Tutorial: combos】
-Atacar consecutivamente al mismo enemigo se llama «combo». Cuando lo haces, aparece en la parte inferior izquierda de la pantalla el número de golpes: «COMBO...».
+Atacar consecutivamente al mismo enemigo se llama «combo». Cuando lo haces, aparece en la parte inferior izquierda de la pantalla el contador de combos: «COMBO...».
 Cuanto mayor sea ese número, más rápidamente aumentará el daño infligido.
-Si activas a la vez ataques en equipo y combos, no es imposible derrotar a un enemigo poderoso en un solo turno.
+Si activas a la vez ataques en equipo y combos, hasta puedes derrotar a un enemigo poderoso en un solo turno.
 Para realizar un combo, registra las órdenes «Atacar» o «Especial» de manera que ataques consecutivamente al mismo enemigo. Si atacas a otro por el camino, el combo se interrumpirá.
 Los combos también hacen aumentar más fácilmente que los ataques normales el indicador BONUS de la parte superior derecha de la pantalla.
 BONUS se refiere a las recompensas (objetos y dinero) que recibes al completar cada mapa. Puedes consultar cuáles recibirás en la «Tabla de bonificaciones» del menú △.
@@ -10673,7 +10673,7 @@ Las técnicas especiales son hechizos o habilidades que consumen SP (poder mági
 Hay tres tipos: «Técnicas exclusivas de armas», «Técnicas exclusivas de personajes» y «Magia».
 
 [Evento 2003730 | talk17_jp.dat | registro 419 | 0x15A5E | 4 ocurrencias]
-Axel: ¿De qué técnicas especiales quieres saber?
+Axel: ¿Sobre qué técnicas especiales quieres saber?
 Interlocutor no identificado:
 ・Técnicas exclusivas de armas
 ・Técnicas exclusivas de personajes
@@ -10687,7 +10687,7 @@ Cuanto mayor sea esa destreza, mayor será la bonificación de atributos al equi
 Esta destreza con las armas se llama «Dominio de armas». Puedes consultarla en el apartado correspondiente de las estadísticas del personaje. El número a la izquierda de la barra indica su nivel.
 Incluso los personajes poco hábiles con la espada pueden aprender sus técnicas exclusivas si aumentan su destreza, pero tardarán más y resultará poco eficiente.
 Además, sea o no su arma predilecta, si se desequipan la espada no podrán utilizar sus técnicas exclusivas. (Podrán volver a utilizarlas si equipan otra espada.)
-Para empezar, recomiendo combatir con el arma que mejor domine cada personaje. Puedes comprobarlo mediante la letra a la derecha de la barra de dominio de armas.
+Para empezar, recomiendo combatir con el arma para la que cada personaje tenga mayor aptitud. Puedes comprobar esa aptitud mediante la letra a la derecha de la barra de dominio de armas.
 Hay seis rangos: S, A, B, C, D y E. S es el máximo y E, el mínimo.
 Las técnicas exclusivas tienen características propias según el arma. Para más detalles, pregunta al aficionado a las armas que está detrás de la casa.
 
@@ -10707,7 +10707,7 @@ Por ejemplo, un hechizo de viento inflige más daño de lo normal a un personaje
 Las resistencias elementales pueden aumentarse mediante las capacidades de los objetos. (Especialistas en resistencia al fuego, agua y viento.)
 Estos elementos influyen mucho no solo en la defensa mágica, sino también en el ataque mágico. Un hechizo de Fuego usado por un personaje con fuego +50 % es claramente más potente que el usado por uno con fuego −50 %.
 Por eso, al entrenar a un mago, presta mucha atención a sus afinidades elementales.
-Solo los hechizos de estrella infligen un daño constante sin verse afectados por las resistencias elementales del atacante ni del defensor.
+Solo los hechizos de estrella infligen daño sin verse afectados por las resistencias elementales del atacante ni del defensor.
 Recuerda también que hay técnicas especiales elementales que no son magia. Al atacar con ellas, la afinidad elemental del atacante no influye, pero sí la del defensor. Tenlo presente.
 ¡Aprovechemos bien este sistema elemental para infligir daño con eficacia!
 
@@ -10737,12 +10737,12 @@ Por cierto, puedes activar o desactivar la visualización de geopaneles con el b
 [Evento 2003740 | talk17_jp.dat | registro 425 | 0x16F12 | 4 ocurrencias]
 Axel: ¿Quieres escuchar la «Lección de eliminación total»?
 Interlocutor no identificado:
-・Enséñame, Axel
+・Enséñame, Axel, cariño
 ・Ya domino la eliminación total
 
 [Evento 2003741 | talk17_jp.dat | registro 426 | 0x16F8E | 4 ocurrencias]
 Axel: 【Lección de eliminación total】
-Lo importante es eliminar los geosímbolos㍉ uno por uno y sin equivocarse.
+Lo importante es ir eliminando los geosímbolos㍉ uno por uno, de manera segura.
 〈Paso 1〉
 Comprueba los geosímbolos㍉ que hay en el mapa. Supongamos que existen geosímbolos㍉ de «Cambio a rojo», «Cambio a azul», «Cambio a verde» y «Eliminación».
 〈Paso 2〉
@@ -10764,7 +10764,7 @@ Axel: Si aparece un objeto raro en la lista de bonificaciones, intenta conseguir
 Axel: 【Tutorial: Extra Gain】
 Cuando el gran Axel crea un personaje en la Asamblea Oscura...
 Interlocutor no identificado (rostro 3050): Tú te conviertes en su «Maestro», ¿verdad, Axel?
-Axel: Así es. Por ejemplo, si creo un Luchador, él será mi «Discípulo» y yo, su «Maestro». A medida que el discípulo crece, el maestro recibe puntos adicionales en sus atributos.
+Axel: Así es. Por ejemplo, si creo un Guerrero, él será mi «Discípulo» y yo, su «Maestro». A medida que el discípulo se fortalece, el maestro recibe puntos adicionales en sus atributos.
 También tienen buena afinidad al realizar ataques en equipo, por lo que aumenta la probabilidad de activarlos.
 Además, en un mapa de combate, mientras el maestro permanezca junto al discípulo, puede utilizar los hechizos que este haya aprendido. Si los utiliza hasta alcanzar una destreza de nivel 1 o superior, aprenderá ese hechizo.
 Esta relación entre maestro y discípulo se llama «Extra Gain» y puedes consultarla en las estadísticas.
@@ -10785,7 +10785,7 @@ También puedes usar la orden «Ascender al cielo» para lanzar a un aliado cont
 Pero debes estar preparado: tanto si consigues destruirlo como si no, el aliado lanzado quedará incapacitado.
 Aunque no puedas destruirlo con un solo lanzamiento, quizá puedas reducir sus HP y destruirlo sacrificando a varios aliados.
 Sopesa los efectos del Sol Oscuro y el sacrificio de tus aliados, y toma una decisión de la que no te arrepientas.
-...Eso es todo. Cuida mucho tu vida.
+...Eso es todo. Ante todo, cuida tu vida.
 
 [Evento 2003719 | talk17_jp.dat | registro 429 | 0x17E8C | 4 ocurrencias]
 Axel: 【Tutorial: Magichange】
@@ -10793,7 +10793,7 @@ Magichange es un arma secreta que permite a un monstruo transformarse en arma y 
 En combate, selecciona la orden «Magichange» de un monstruo para transformarlo y fusionarlo. El arma en la que se transforma depende de su raza, así que compruébalo en las estadísticas.
 Si quieres usar técnicas especiales propias de Magichange, entrena al monstruo para que aprenda sus técnicas exclusivas.
 Magichange ofrece tres ventajas:
-・Absorber temporalmente las características del monstruo.
+・Absorber temporalmente los rasgos del monstruo.
 ・Usar técnicas especiales exclusivas de Magichange.
 ・Ambos personajes obtienen experiencia.
 Las capacidades del arma resultante dependen de los atributos del monstruo, así que cuanto más fuerte sea, más potente será el arma.
@@ -10806,9 +10806,9 @@ Axel: Parece que también hay muchas transformaciones de aspecto divertido. Un h
 
 [Evento 2003729 | talk17_jp.dat | registro 430 | 0x184B0 | 4 ocurrencias]
 Axel: 【Tutorial: Magichange 2】
-Magichange 2 consiste en efectuar otro Magichange sobre un personaje que ya ha realizado uno.
-Permite absorber además las características del monstruo que realiza Magichange 2 y, sorprendentemente, usar sus técnicas especiales en vez de las técnicas de Magichange. Naturalmente, los tres personajes reciben experiencia.
-Pero el aumento de poder trae consigo mayores desventajas. Primero, se reduce en uno el límite de turnos de Magichange; al agotarse, ninguno de los dos monstruos podrá volver a participar en ese combate. Además, si el personaje queda incapacitado durante Magichange 2, los tres quedarán incapacitados.
+Magichange 2 consiste en efectuar otro Magichange sobre un personaje que ya está usando Magichange.
+Permite absorber además los rasgos del monstruo que realiza Magichange 2 y, sorprendentemente, usar sus técnicas especiales en vez de las técnicas de Magichange. Naturalmente, los tres personajes reciben experiencia.
+Pero el aumento de poder trae consigo mayores desventajas. Primero, se reduce en un turno el límite de Magichange; al agotarse, ninguno de los dos monstruos podrá volver a participar en ese combate. Además, si el personaje queda incapacitado durante Magichange 2, los tres quedarán incapacitados.
 Un gran poder a veces exige sacrificios. Ya que vas a usarlo, ¡hazlo con estilo!
 ...He quedado bastante bien diciendo eso, ¿verdad?
 Ah, olvidaba decirte que, para utilizarlo, debes pedir a Mao, el encargado de las modificaciones que está en una habitación del Mundo de los Objetos, que modifique a un monstruo.
@@ -10816,11 +10816,11 @@ Ah, olvidaba decirte que, para utilizarlo, debes pedir a Mao, el encargado de la
 [Evento 2003720 | talk17_jp.dat | registro 431 | 0x187D0 | 4 ocurrencias]
 Axel: 【Tutorial: recepción de lanzamiento】
 Los monstruos no pueden usar «Levantar» y «Lanzar», pero sí «Recepción de lanzamiento».
-Es una técnica práctica: si lanzas algo hacia un monstruo aliado, este no lo atrapa, sino que lo repele y lo hace volar aún más lejos.
+Es una técnica práctica: si lanzas a un personaje hacia un monstruo aliado, este no lo atrapa, sino que lo hace rebotar aún más lejos.
 La recepción no cuenta como acción, por lo que puede utilizarse cuantas veces quieras.
 Si colocas bien a tus monstruos, con un único lanzamiento puedes llegar de un extremo del mapa al otro.
-Además, el personaje que ha sido recibido obtiene una bonificación de ataque según el número de recepciones.
-Tanto en humanoides como en monstruos, puedes consultar la distancia en el atributo «TW». Un TW de 5 significa que puedes lanzar hasta cinco casillas.
+Además, el personaje que ha rebotado obtiene una bonificación de ataque según el número de rebotes.
+Tanto en humanoides como en monstruos, puedes consultar el alcance del lanzamiento o del rebote en el atributo «TW». Un TW de 5 equivale a un alcance de hasta cinco casillas.
 
 [Evento 2003879 | talk17_jp.dat | registro 434 | 0x18A7B | 4 ocurrencias]
 Hay una tumba.
@@ -10841,7 +10841,7 @@ Interlocutor no identificado:
 ・Volver
 
 [Evento 2003880 | talk17_jp.dat | registro 437 | 0x18C2E | 4 ocurrencias]
-Interlocutor no identificado (rostro 3063): ¿De qué arma quieres saber?
+Interlocutor no identificado (rostro 3063): ¿Sobre qué arma quieres saber?
 Interlocutor no identificado:
 ・Arma: puño
 ・Arma: espada
@@ -10854,10 +10854,10 @@ Interlocutor no identificado:
 
 [Evento 2003881 | talk17_jp.dat | registro 438 | 0x18D28 | 4 ocurrencias]
 Interlocutor no identificado (rostro 3063): 【Tutorial: arma de puño】
-El puño es un arma apropiada para personajes diestros en el combate cuerpo a cuerpo, como Axel. En los ataques normales eleva ligeramente la probabilidad de iniciar un ataque en equipo y añade dos contraataques.
+El puño es un arma apropiada para personajes diestros en el combate cuerpo a cuerpo, como Axel. En los ataques normales eleva ligeramente la probabilidad de iniciar un ataque en equipo y aumenta en dos el número de contraataques.
 Otra peculiaridad de las armas de puño es que el daño se calcula en función del ataque (ATK) y la velocidad (SPD). Esto significa que incluso quien tiene poca fuerza puede compensarla con velocidad. Es una ventaja importante.
 Por mucho que eleves el ataque, si la velocidad es baja no infligirás el daño que esperas. Tenlo presente.
-Recuerda también que muchas de las técnicas especiales aprendidas mediante el dominio del puño desplazan al adversario.
+Recuerda también que muchas de las técnicas especiales aprendidas mediante el dominio del puño cambian la posición del adversario.
 El puño es el arma predilecta de Axel. Lo más eficaz es entrenarse con el arma que mejor domina, sin distraerse con otras.
 Axel: ¡El gran Axel no necesita armas! ¡Un hombre habla con los puños, no con palabras!
 
@@ -10868,12 +10868,12 @@ Si un personaje es hábil con la espada, equípasela sin dudar y sigue entrenán
 
 [Evento 2003883 | talk17_jp.dat | registro 440 | 0x19199 | 4 ocurrencias]
 Interlocutor no identificado (rostro 3063): 【Tutorial: lanza】
-La lanza es, después de la espada, un arma popular. Su mayor ventaja es que permite atacar a un enemigo situado a dos casillas de distancia.
+La lanza es la segunda arma más popular, después de la espada. Su mayor ventaja es que permite atacar a un enemigo situado a dos casillas de distancia.
 Al permitir atacar desde lejos, también resulta excelente para efectuar ataques en equipo y combos simultáneamente.
 Otra gran peculiaridad es que permite defenderse al recibir un ataque frontal. (La defensa solo se activa ante ataques frontales.)
 Equipar una lanza también eleva la defensa (DEF).
 Recuerda que muchas de las técnicas especiales aprendidas mediante el dominio de la lanza cambian tu propia posición después de ejecutarlas.
-Es un arma que enriquece mucho la variedad de estrategias.
+Es un arma que amplía mucho tus posibilidades tácticas.
 
 [Evento 2003884 | talk17_jp.dat | registro 441 | 0x19419 | 4 ocurrencias]
 Interlocutor no identificado (rostro 3063): 【Tutorial: hacha】
@@ -10883,7 +10883,7 @@ Si primero reduces su defensa con un hachazo y después encadenas un combo, te r
 Otro atractivo del hacha es que su probabilidad de golpe crítico es superior a la de otras armas.
 Las técnicas especiales que se aprenden mediante el dominio del hacha tienen límites sencillos de distancia y alcance, por lo que es fácil combinarlas con ataques normales y combos.
 Además, cuanto más potente es la técnica especial, mayor es la proporción en que reduce la defensa (DEF) de su objetivo, un elemento importante de la estrategia.
-Es ideal para buscar grandes daños combinándola con ataques en equipo y combos.
+Combinada con ataques en equipo y combos, es ideal para infligir grandes cantidades de daño.
 
 [Evento 2003885 | talk17_jp.dat | registro 442 | 0x19710 | 4 ocurrencias]
 Interlocutor no identificado (rostro 3063): 【Tutorial: arco】
@@ -10892,7 +10892,7 @@ El arco tiene un amplio alcance de ataque y es muy práctico. Equiparlo eleva la
 Las técnicas especiales que se aprenden mediante el dominio del arco tienen gran alcance y una amplia variedad de áreas de efecto, sobre uno o varios objetivos. También infligen daño en función del ataque (ATK) y la precisión (HIT).
 Otra peculiaridad es que muchas de ellas provocan estados alterados.
 Es un arma ideal para que personajes de defensa baja participen en ataques desde lejos o para aumentar el número de golpes de un combo.
-Otra ventaja agradable es que, si asestas el golpe de gracia con un arco, puede aparecer un cofre.
+Otra ventaja es que, si asestas el golpe de gracia con un arco, puede aparecer un cofre.
 
 [Evento 2003886 | talk17_jp.dat | registro 443 | 0x19A58 | 4 ocurrencias]
 Interlocutor no identificado (rostro 3063): 【Tutorial: arma de fuego】
@@ -10910,18 +10910,18 @@ Interlocutor no identificado (rostro 3063): 【Tutorial: bastón】
 El bastón es un arma destinada a potenciar el poder mágico. Apenas tiene utilidad como arma física y, por desgracia, tampoco se aprenden técnicas especiales mediante su dominio.
 ¡Sin embargo! Al usar magia aumenta el dominio del bastón. ¡¿Y qué ocurre entonces?!
 ¡Al elevar el dominio del bastón, aumentan cada vez más el área de efecto y el alcance de los hechizos!
-Así podrás atacar a varios enemigos desde lejos, curar a tus aliados y llevar el combate de forma muy ventajosa.
+Así podrás atacar a varios enemigos desde lejos, curar a tus aliados y conseguir una gran ventaja en combate.
 Equipar un bastón a un personaje que combate principalmente con magia es la elección acertada. Si lo entrenas mucho, llegará incluso a exterminar a todos los enemigos sin acercarse a ellos.
 
 [Evento 2003888 | talk17_jp.dat | registro 445 | 0x1A0EC | 4 ocurrencias]
 Interlocutor no identificado (rostro 3063): Los personajes que pueden unirse a tu grupo se clasifican en humanoides y monstruos. Los humanoides pueden equipar siete tipos de armas: puño, espada, lanza, hacha, arco, arma de fuego y bastón.
 Los monstruos pueden equipar armas exclusivas de monstruos. Estas no tienen dominio de armas ni técnicas especiales que se aprendan mediante él.
-Sin embargo, al no tener esas restricciones, puedes equiparlas libremente a tus monstruos. Es decir, puedes combinar a tu gusto los efectos de las armas para personalizar a tus monstruos.
+Sin embargo, al no tener esas limitaciones, puedes equiparlas libremente a tus monstruos. Es decir, puedes combinar a tu gusto los efectos de las armas para personalizar a tus monstruos.
 
 [Evento 2003889 | talk17_jp.dat | registro 446 | 0x1A2F3 | 4 ocurrencias]
 Interlocutor no identificado (rostro 3063): Los humanoides pueden equipar siete tipos de armas y cada personaje posee un «Dominio de armas» para cada tipo.
 El dominio de armas indica la aptitud y la destreza con un arma. Al combatir con ella equipada, aumenta el nivel de dominio; al alcanzar cierto valor, se aprenden técnicas especiales propias de ese tipo de arma.
-La aptitud se clasifica de S a E, siendo S el rango del arma que mejor se domina. Con un arma predilecta, el dominio aumenta más deprisa y resulta más fácil subir su nivel.
+La aptitud se clasifica de S a E, siendo S el rango de mayor aptitud. Con un arma predilecta, el dominio aumenta más deprisa y resulta más fácil subir su nivel.
 Además, al equipar un arma con la que se tiene gran destreza, sus atributos reciben una bonificación en función del nivel de dominio.
 En vez de obligar al personaje a equipar armas que se le dan mal, lo más eficaz es centrar su entrenamiento en un arma que domine.
 
@@ -10940,13 +10940,13 @@ Rozalin: Los demonios mienten. Parece que en el futuro Hanako será una demonio 
 Adell: ...Precisamente eso es lo que me preocupa. ¿Y bien, Hanako? ¿Para qué me necesitas?
 Hanako: ¡Me alegra que preguntes! ¡Traigo información de lo más interesante para mi hermano, el gran loco de las peleas, el apasionado maniático del combate!
 Adell: Loco de las peleas... Mira cómo me llamas, y eso que me juego la vida luchando por mi familia.
-Hanako: Hanako ha estado estudiando a escondidas las técnicas de invocación con los libros de mamá. ¡Y ahora que por fin ha alcanzado la maestría (según su propio criterio), va a invocar sin parar a adversarios fuertes que puedan satisfacer a su hermano! ¡Hanako quiere serle aún más útil a su hermano! ¿Qué tal? Estás contento, ¿verdad?
+Hanako: Hanako ha estado estudiando a escondidas las técnicas de invocación con los libros de mamá. ¡Y ahora que por fin ha alcanzado la maestría (según ella misma), va a invocar sin parar a adversarios fuertes que puedan satisfacer a su hermano! ¡Hanako quiere serle aún más útil a su hermano! ¿Qué tal? Estás contento, ¿verdad?
 Rozalin: Mmm. Qué hermana tan admirable y tan preocupada por su hermano. Muy bien, Hanako.
 Adell: Dices que quieres serme útil, pero ¿por qué esta sección se llama «Experimentos de invocación»...?
 Hanako: Ja, ja, ja... Qué perspicaz eres, hermano. ¡Hermano! ¡Si te preocupas por esas pequeñeces, nunca llegarás a ser un gran hombre! ¿No consiste la grandeza de un hombre en no fijarse en los detalles y dejarse engañar de buena gana?
 Adell: ...O sea, que al final me estás engañando.
 Rozalin: Dejarse engañar por las mujeres es el destino de los hombres. Resígnate.
-Hanako: ¡Eso mismo! ¡Pues van a comenzar los experimentos de invocación de Hanako! ♪
+Hanako: ¡Eso mismo! ¡Pues que comiencen los experimentos de invocación de Hanako! ♪
 
 ========================================================================
 [DLC02] Pleinair
@@ -10961,14 +10961,14 @@ Adell: ¿D-detrás de este humo está el más fuerte de la historia...? ¿S-señ
 Hanako: ¡Ah, Hanako también la ha visto! ¡Es la que siempre sale en las noticias!
 Rozalin: Vaya. ¿Es tan famosa?
 Hanako: ¡Sí, es famosísima! ¡Dicen que consigue una audiencia enorme sin pronunciar una sola palabra en las noticias! ¡Según cuentan, tiene tanto poder entre bastidores que un patrocinador que la hizo enfadar acabó misteriosamente convertido en comida para tiburones al día siguiente!
-Rozalin: Atentar contra un patrocinador... Es bastante osada.
+Rozalin: Deshacerse de un patrocinador... Es bastante osada.
 Adell: Mmm... ¿Quieres que luche contra la señorita Pleinair?
 Hanako: Hermano, ten cuidado. Si se te ocurre golpearla, podrían acabar contigo socialmente a través del programa, ¿sabes?
-Adell: En cierto sentido, sí que es el personaje más fuerte de la historia. Mmm, ¿qué debo hacer...? ¡Bah! ¡Mi manera de actuar es enfrentarme a las cosas de frente y limpiamente! ¡Lo haré!
+Adell: En cierto sentido, sí que es el personaje más fuerte de la historia. Mmm, ¿qué debo hacer...? ¡Bah! ¡Mi manera de luchar es enfrentarme a todo de frente y limpiamente! ¡Lo haré!
 Rozalin: ¡Oh, te has decidido!
 Hanako: ¡Eso es, hermano! ¡Tu título de gran loco de las peleas no es en vano!
 Adell: Bueno, ese título me lo has puesto tú por tu cuenta. ¡S-soy admirador suyo, señorita Pleinair! ¡Fírmeme un autógrafo, por favor!
-Rozalin: ¿Esa es tu manera de actuar?
+Rozalin: ¿Esa es tu manera de luchar?
 Adell: ¡Es que...! ¡Es que soy admirador suyo! ¡BUAAAAA!
 Hanako: Me parece que algo se ha roto dentro de mi hermano.
 Pleinair: ................................
@@ -10992,8 +10992,8 @@ Adell: Muy bien, eres un adversario a mi altura. ¡Vamos, atácame por donde qui
 Almaz: ¡U-un momento! ¡¿El espadachín más fuerte del mundo?! ¡Aquí parece haber un enorme malentendido!
 Adell: ¿Malentendido? ¿Dices que no eres el espadachín más fuerte del mundo?
 Hanako: ¡E-eso no puede ser! ¡La técnica de invocación de Hanako es perfecta!
-Almaz: ¡M-mírame bien! ¡Esta mirada asustadiza! ¡Estos movimientos nerviosos! ¡Esta postura encogida y llena de puntos débiles! ¡Esta aura de cobardía que desprendo de pies a cabeza! ¡¿Por dónde me mires, cómo puedo parecer el espadachín más fuerte del mundo?!
-Rozalin: Mmm. Qué capacidad de persuasión. Parece que la invocación de Hanako ha acabado en fracaso.
+Almaz: ¡M-mírame bien! ¡Esta mirada asustadiza! ¡Estos movimientos nerviosos! ¡Esta postura acobardada que me deja completamente expuesto! ¡Esta aura de cobardía que desprendo de pies a cabeza! ¡¿Por dónde se supone que parezco el espadachín más fuerte del mundo?!
+Rozalin: Mmm. Qué argumento tan convincente. Parece que la invocación de Hanako ha acabado en fracaso.
 Hanako: ¡T-todavía no lo sabemos! ¡Quizá solo esté fingiendo ser un debilucho! ¡Tú! ¿Quién eres y de dónde vienes?
 Almaz: ¿Y-yo? Soy Almaz, de la Academia Demoníaca del Mal.
 Adell: ¡¿Demoníaca?! ¡¿Academia del Mal?! ¡¿No será una escuela de demonios?!
@@ -11001,7 +11001,7 @@ Almaz: ¡S-sííí! (¡Maldición! ¡He hablado de más!)
 Adell: ¡Entonces tú también eres un demonio! ¡Pareces tan cobarde que por poco te dejo escapar! Aunque no seas el espadachín más fuerte del mundo, si eres un demonio, tengo motivos de sobra para derrotarte. ¡Adell, el exterminador de demonios, va a devolverte al mundo demoníaco!
 Almaz: ¡N-n-n-no! ¡No soy un demonio, soy humano!
 Adell: ¡¿Y siendo humano te has puesto de parte de los demonios?! ¡Traidor!
-Almaz: No es eso... Aunque no lo parezca, ¡soy una especie de héroe!
+Almaz: No es eso... Aunque no lo parezca, ¡en teoría soy un héroe!
 Adell: ¡¿Un héroe?! ¡¿Y siendo héroe vas a una escuela de demonios?! ¡Eso es todavía más imperdonable!
 Almaz: ¡Uuuh! ¡Que alguien explique por mí mi complicada situación, por favooor!
 
@@ -11019,15 +11019,15 @@ Adell: Muy bien, eres un adversario a mi altura. ¡Vamos, atácame por donde qui
 Almaz: ¡U-un momento! ¡¿El espadachín más fuerte del mundo?! ¡Aquí parece haber un enorme malentendido!
 Adell: ¿Malentendido? ¿Dices que no eres el espadachín más fuerte del mundo?
 Hanako: ¡E-eso no puede ser! ¡La técnica de invocación de Hanako es perfecta!
-Almaz: ¡M-mírame bien! ¡Esta mirada asustadiza! ¡Estos movimientos nerviosos! ¡Esta postura encogida y llena de puntos débiles! ¡Esta aura de cobardía que desprendo de pies a cabeza! ¡¿Por dónde me mires, cómo puedo parecer el espadachín más fuerte del mundo?!
-Rozalin: Mmm. Qué capacidad de persuasión. Parece que la invocación de Hanako ha acabado en fracaso.
+Almaz: ¡M-mírame bien! ¡Esta mirada asustadiza! ¡Estos movimientos nerviosos! ¡Esta postura acobardada que me deja completamente expuesto! ¡Esta aura de cobardía que desprendo de pies a cabeza! ¡¿Por dónde se supone que parezco el espadachín más fuerte del mundo?!
+Rozalin: Mmm. Qué argumento tan convincente. Parece que la invocación de Hanako ha acabado en fracaso.
 Hanako: ¡T-todavía no lo sabemos! ¡Quizá solo esté fingiendo ser un debilucho! ¡Tú! ¿Quién eres y de dónde vienes?
 Almaz: ¿Y-yo? Soy...
 Sapphire: ¡Almaz! ¿También te han invocado a ti?
 Almaz: ¡A-a-alteza! ¡¿Qué hace aquí, princesa?!
 Sapphire: Perdona por haberte preocupado. Por diversas circunstancias no pude regresar...
 Almaz: Por favor, no se preocupe. Me alegra mucho que esté a salvo. ¡Ah! Y además, gracias a todos los viajes que hice para encontrarla, ¡me he hecho más fuerte!
-Sapphire: ¿Ah, sí? Qué alentador. [￥] ¡Gracias a que desaparecí, entonces! [￥]
+Sapphire: ¿Ah, sí? Qué alentador. [￥] ¡Entonces todo gracias a que desaparecí! [￥]
 Almaz: La protegeré como es debido para que nunca vuelva a desaparecer. [￥]
 Hanako: Hay una pareja de tórtolos idiotas...
 Adell: Ejem. Perdón por interrumpiros, pero ¿os conocíais?
@@ -11036,14 +11036,14 @@ Adell: ¡¿Cómo?! ¡¿Casados siendo tan jóvenes?!
 Rozalin: ¿Ya son esposos teniendo mi edad...? Qué matrimonio tan precoz.
 
 [Evento 1471 | talk00.dat | registro 1651 | 0x40CEE | DL_JP_00.EDAT]
-Hanako: ¿Por qué no os casáis también tú y Rozalin, hermano? Creo que haríais una pareja estupenda.
+Hanako: ¿Por qué no se casan también tú y Rozalin, hermano? Creo que harían una pareja estupenda.
 Rozalin: ¡N-necia! ¡No digas semejantes cosas a la ligera!
 Adell: Eso, Hanako. Ya te he dicho que a tu hermano no se le dan bien las mujeres, ¿verdad?
 Rozalin: Ante todo, entre Adell y yo existe una diferencia de condición social insalvable.
 Hanako: Sí, sí, pareja de tórtolos idiotas.
 
 [Evento 1472 | talk00.dat | registro 1653 | 0x40EA8 | DL_JP_00.EDAT]
-Adell: En fin... ¿Dijiste que te llamabas Almaz? Te han invocado como el «espadachín más fuerte del mundo». Solo finges ser débil, pero en realidad eres fuerte, ¿verdad?
+Adell: En fin... ¿Dijiste que te llamabas Almaz? Te han invocado como el «espadachín más fuerte del mundo». Finges ser débil, pero en realidad eres fuerte, ¿verdad?
 Sapphire: Vaya, ¿te han invocado como el «espadachín más fuerte del mundo»? No esperaba menos del héroe Almaz, que ha superado tantas aventuras en el mundo demoníaco.
 Adell: ¡¿Un héroe?! Y si has vivido aventuras en el mundo demoníaco, naturalmente también habrás derrotado a un rey demonio, ¿no? ¡Entonces no puedes ser débil!
 Almaz: ¡U-u-un momento, por favor! No solo no he derrotado a ningún rey demonio, sino que...
@@ -11056,7 +11056,7 @@ Sapphire: Almaz, ¡muéstrale tu poder!
 Rozalin: ...Mmm. También yo habría querido un sirviente tan dócil y leal como Almaz...
 
 [Evento 1454 | talk00.dat | registro 1655 | 0x412DD | DL_JP_00.EDAT]
-Adell: Uf, uf... No se te da nada mal. Esa mirada franca, esa forma de luchar tan limpia y sin sombra de engaño... ¿No será que no eres un demonio?
+Adell: Uf, uf... Eres bastante bueno. Esa mirada franca, esa forma de luchar tan limpia y sin sombra de engaño... ¿No será que no eres un demonio?
 Almaz: ¡Por eso te lo he dicho tantas veces!
 Adell: Vaya, perdona, perdona. Es que, cuando me meto algo en la cabeza, soy incapaz de cambiar de parecer.
 Rozalin: Qué carácter tan insoportable para los demás.
@@ -11070,7 +11070,7 @@ Almaz: ¡BUAAAA! ¡¿Por qué he tenido que nacer bajo una estrella tan desgraci
 Texto de sistema [inferido]: ¡Almaz, incapaz de volver a casa, se ha unido al grupo casi llorando!
 
 [Evento 1454 | talk00.dat | registro 1657 | 0x41741 | DL_JP_00.EDAT]
-Adell: Uf, uf... No se te da nada mal. Esa mirada franca, esa forma de luchar tan limpia y sin sombra de engaño... ¡Digno del héroe que protege a una princesa!
+Adell: Uf, uf... Eres bastante bueno. Esa mirada franca, esa forma de luchar tan limpia y sin sombra de engaño... ¡Digno del héroe que protege a una princesa!
 Sapphire: Bien hecho, Almaz. No has conseguido vencer al señor Adell, pero ¡has combatido admirablemente!
 Rozalin: Sí, también yo he cambiado de opinión sobre ti. Has perdido, mas parece que no ostentas en vano el nombre de héroe Almaz.
 Almaz: ¡Muchas gracias, princesa! Bueno, ¿regresamos ya?
@@ -11096,7 +11096,7 @@ Hanako: Sí, sí, qué tsundere, qué tsundere.
 [Evento 1455 | talk00.dat | registro 1663 | 0x41D6F | DL_JP_00.EDAT]
 Hanako: ¡Hermano!
 Adell: ¡S-sí!
-Hanako: ¿Sabes que hoy Hanako va en serio? ¿Qué clase de adversario fuerte dejaría satisfecho a mi hermano? ¡Llevo toda una semana pensando sin dormir, mientras dormía, y por fin he llegado a una respuesta! ¡Y esta es la respuesta!
+Hanako: ¿Sabes que hoy Hanako va en serio? ¿Qué clase de adversario fuerte dejaría satisfecho a mi hermano? ¡Después de una semana entera pensando en vela mientras dormía, por fin he llegado a una respuesta! ¡Y esta es la respuesta!
 Adell: ¿A qué clase de tipo increíble habrás invocado?
 Rozalin: ¿Esta mujer es una adversaria poderosa?
 Hanako: ¡Sí! ¡He invocado para mi hermano a la princesa más fuerte del universo!
@@ -11108,7 +11108,7 @@ Adell: ¡No, no! ¡Yo nunca he dicho eso!
 [Evento 1455 | talk00.dat | registro 1665 | 0x420ED | DL_JP_00.EDAT]
 Hanako: ¡Hermano!
 Adell: ¡S-sí!
-Hanako: ¿Sabes que hoy Hanako va en serio? ¿Qué clase de adversario fuerte dejaría satisfecho a mi hermano? ¡Llevo toda una semana pensando sin dormir, mientras dormía, y por fin he llegado a una respuesta! ¡Y esta es la respuesta!
+Hanako: ¿Sabes que hoy Hanako va en serio? ¿Qué clase de adversario fuerte dejaría satisfecho a mi hermano? ¡Después de una semana entera pensando en vela mientras dormía, por fin he llegado a una respuesta! ¡Y esta es la respuesta!
 Adell: ¿A qué clase de tipo increíble habrás invocado?
 Rozalin: ¿Esta mujer es una adversaria poderosa?
 Hanako: ¡Sí! ¡He invocado para mi hermano a la princesa más fuerte del universo!
@@ -11121,9 +11121,9 @@ Rozalin: Vaya. ¿Así que era eso? Que te gusten tanto las princesas revela unos
 Adell: ¡No, no! ¡Yo nunca he dicho eso!
 
 [Evento 1474 | talk00.dat | registro 1667 | 0x42544 | DL_JP_00.EDAT]
-Adell: ...A-además, no es que me gusten las princesas, sino que tú...
+Adell: ...A-además, no es que me gusten las princesas, es que tú me...
 Rozalin: ¡N-necio! ¡¿A qué viene decir eso tan de repente?!
-Hanako: Sí, sí, ya sabemos que sois una pareja de tórtolos idiotas. ¿Podrías ocuparte de esta princesa?
+Hanako: Sí, sí, ya sabemos que son una pareja de tórtolos idiotas. ¿Podrías ocuparte de esta princesa?
 
 [Evento 1474 | talk00.dat | registro 1669 | 0x4269B | DL_JP_00.EDAT]
 Adell: No es que me gusten las princesas. Intentábamos invocar al rey demonio Zenon y, por casualidad, apareció esta...
@@ -11143,15 +11143,15 @@ Hanako: ¡Sí!
 Adell: ¡¡NO DIGAS QUE SÍ!! ¡¡Yo no tengo esos gustos!!
 
 [Evento 1475 | talk00.dat | registro 1673 | 0x42BE8 | DL_JP_00.EDAT]
-Sapphire: ...Oíd, ¿hasta cuándo vais a dejarme aquí de lado después de invocarme a vuestro antojo? No sé dónde estoy ni quiénes sois, mas mi credo es asestar el golpe decisivo primero. ¡Acabaré con vosotros sin discusión antes de que acabéis conmigo! ¡Preparaos!
+Sapphire: ...Oíd, ¿hasta cuándo vais a dejarme aquí de lado después de invocarme a vuestro antojo? No sé dónde estoy ni quiénes sois, mas mi credo es atacar primero y acabar de un golpe. ¡Acabaré con vosotros sin discusión antes de que acabéis conmigo! ¡Preparaos!
 
 [Evento 1475 | talk00.dat | registro 1675 | 0x42D34 | DL_JP_00.EDAT]
 Sapphire: ...Oye, ¿hasta cuándo vas a dejarme de lado después de invocarme a vuestro antojo, Almaz?
 Almaz: ¿Eh, alteza? Percibo una fuerza extraña en su voz, o más bien una presión tremenda...
 Sapphire: Habías desaparecido sin que me diera cuenta y llevo muchísimo tiempo buscándote. Y resulta que estás aquí divirtiéndote...
-Almaz: ¡P-perdón! Alteza, hay un motivo muy serio para esto...
-Sapphire: Hay que tener valor para abandonar a tu esposa siendo recién casados...
-Adell: ¿Qué? ¿Recién casados? Eso significa que... ¡¿estáis casados?!
+Almaz: ¡P-perdón! Alteza, hay una explicación muy complicada para esto...
+Sapphire: Hay que tener valor para dejar plantada a tu esposa cuando acabamos de casarnos...
+Adell: ¿Qué? ¿Recién casados? Eso significa que... ¡¿están casados?!
 Rozalin: Vaya. Casarse con una princesa... Almaz es bastante hábil, pese a las apariencias.
 Sapphire: He recorrido todo el mundo demoníaco para encontrarte. Me he hecho considerablemente más fuerte que antes, ¿sabes?
 Almaz: ¡¿A-alteza?! Esa postura es... ¡¡el Golpe Infernal!!
@@ -11163,7 +11163,7 @@ Adell: ¿D-de armas tomar?
 Sapphire: Soy una princesa. Y lo habitual es que un rey demonio rapte a las princesas. Mas quedarse sentada esperando a que me rapten no va con mi carácter. Por ello he decidido buscar yo misma a los reyes demonio e ir derrotándolos.
 Rozalin: Qué princesa tan combativa. Tendré que seguir su ejemplo.
 Adell: No, no hace falta que sigas su ejemplo.
-Hanako: Oye, hermano, ¿por qué no dejas que esta princesa se una al grupo? Si quiere derrotar a los reyes demonio, ¡vuestro objetivo es el mismo!
+Hanako: Oye, hermano, ¿por qué no dejas que esta princesa se una al grupo? Si quiere derrotar a los reyes demonio, ¡tienen el mismo objetivo!
 Adell: S-supongo que puede ser verdad...
 Hanako: ¡Mira! ¡La invocación de Hanako sí que es increíble! ¡Ha dejado satisfecho a su hermano!
 Adell: Bueno, satisfecho, lo que se dice satisfecho... ¿verdad?
@@ -11211,11 +11211,11 @@ Adell: ¡¡ES UN MALENTENDIDOOOO!!
 
 [Evento 1457 | talk00.dat | registro 1682 | 0x43F0F | DL_JP_00.EDAT]
 Adell: Oye, ¿por qué se te ha ocurrido que quieres invocar a la princesa de otro país?
-Rozalin: Existen incontables mundos demoníacos, con naciones y culturas muy diversas. Me ha entrado curiosidad por saber qué otras princesas y damas de sangre real existen aparte de mí.
+Rozalin: Existen incontables mundos demoníacos, con naciones y culturas muy diversas. Me ha entrado curiosidad por saber qué otras princesas y herederas reales existen aparte de mí.
 
 [Evento 1476 | talk00.dat | registro 1684 | 0x4403B | DL_JP_00.EDAT]
 Adell: Sapphire, a quien invocamos el otro día, también es una princesa. ¿Todavía quieres ver a otras?
-Rozalin: Las guerreras como esa se apartan de la verdadera senda. Una princesa es alguien que, como yo, posee delicadeza, modales impecables y una belleza que todos envidian. Para restaurar el honor de las princesas del mundo, esta vez hemos de invocar a una princesa como es debido.
+Rozalin: Las princesas guerreras como esa son una aberración. Una princesa es alguien que, como yo, posee delicadeza, modales impecables y una belleza que todos envidian. Para restaurar el honor de las princesas del mundo, esta vez hemos de invocar a una princesa como es debido.
 Adell: Una princesa como es debido, ¿eh...?
 
 [Evento 1476 | talk00.dat | registro 1686 | 0x44222 | DL_JP_00.EDAT]
@@ -11232,12 +11232,12 @@ Adell: Oye, oye... ¿Qué has echado?
 Rozalin: He echado algo parecido a una estatua que había al lado...
 Hanako: Sí. Era un objeto maldito.
 Adell: ...Ya tiene delito quien lo echa, pero ¿por qué te molestas tú en poner algo así entre los ingredientes?
-Dark Eclair: ...¿Quiénes sois vosotros? Nunca os había visto...
+Dark Eclair: ...¿Quiénes son? Nunca los había visto...
 Rozalin: H-hemos invocado a una princesa que muestra muchísima piel.
 Adell: ¿Es una princesa del mundo demoníaco?
 Hanako: ¿No es demasiado negra su ropa? ¿No se supone que las princesas llevan vestidos de colores más alegres?
 Rozalin: ¿De qué país eres princesa?
-Dark Eclair: Princesa... Alteza... ¡¡¡CALLAOOOOS!!!
+Dark Eclair: Princesa... Alteza... ¡¡¡CÁLLENSEEEE!!!
 
 [Evento 1458 | talk00.dat | registro 1690 | 0x447EC | DL_JP_00.EDAT]
 Hanako: Parece que el último ingrediente que añadimos la inclinó un poco hacia el lado oscuro.
@@ -11245,7 +11245,7 @@ Rozalin: Perdona. Le pedí a Hanako que realizara una invocación porque quería
 Dark Eclair: No, perdóname tú. Al oír que hasta unos desconocidos me llamaban princesa, no pude contenerme...
 Rozalin: Mas tú no eres una princesa, ¿verdad?
 Dark Eclair: No, soy Eclair, princesa del reino de Paprika. Pero yo no soy la verdadera Eclair. Soy otra personalidad que Eclair creó al no poder soportar la presión de las expectativas depositadas en ella como futura reina, entre otras cosas.
-Rozalin: Parece que tienes una personalidad distinta, mas eras una princesa de verdad.
+Rozalin: Parece que tienes una personalidad distinta, mas en efecto eres una princesa.
 Hanako: Por culpa del último ingrediente, invocamos a su otra personalidad.
 Adell: Hasta entre las princesas hay gente que pasa por dificultades, ¿eh?
 Rozalin: ¿Es eso una indirecta hacia mí?
@@ -11270,7 +11270,7 @@ Reina demonio Priere: ¡Pues decidido! Justo estaba pensando en ir a entrenar. �
 Dark Eclair: ¿Eh? ¡S-sí!
 Texto de sistema [inferido]: ¡La reina demonio Priere ha obligado a Dark Eclair a unirse al grupo!
 Hanako: ¡Ah, espera! ¡Hanako también va a entrenar!
-Rozalin: ¿Habrá sido mejor que ocurriera así?
+Rozalin: ¿Habrá estado bien que acabara así?
 Adell: ¿De verdad lo crees? Yo ya estoy empezando a cansarme de la vida...
 
 [Evento 1478 | talk00.dat | registro 1694 | 0x45263 | DL_JP_00.EDAT]
@@ -11278,7 +11278,7 @@ Hanako: Esto... Perdón. Hanako todavía está estudiando, así que solo sabe in
 Dark Eclair: ¡No puede ser...!
 Rozalin: Perdona, Eclair. Durante un tiempo permaneceré a tu lado y cuidaré de ti. Así que no llores.
 Dark Eclair: ¿Seguro que podré volver a mi mundo? ¿Podré ver a mi hermana?
-Rozalin: Por supuesto. Te devolveré a tu mundo sin falta y haré que vuelvas a ver a esa hermana tuya. Es una promesa entre tú y yo.
+Rozalin: Por supuesto. Te devolveré a tu mundo sin falta y haré que vuelvas a ver a tu hermana. Es una promesa entre tú y yo.
 Dark Eclair: ¡Sí!
 Rozalin: Bien, es la primera vez que vienes a este mundo. ¿Qué tal si empezamos haciendo turismo por distintos lugares? Tendrás recuerdos que contarle a tu hermana.
 Texto de sistema [inferido]: ¡Dark Eclair se ha unido al grupo!
@@ -11292,7 +11292,7 @@ Adell: Sí, ánimo, Hanako. Procura no concentrarte tanto que se te estropee la 
 [Evento 1459 | talk00.dat | registro 1697 | 0x455D3 | DL_JP_00.EDAT]
 Adell: ¡¿Uah?! ¿Qué es este olor?
 Rozalin: Un hedor que no parece de este mundo. Se me va a torcer la nariz... Hanako, ¿qué pretendes invocar?
-Hanako: Seguro que os vais a llevar una sorpresa. Lo que Hanako intenta invocar es... ¡«el tipo más fuerte que existe»! ¡Tan fuerte que podría destruir el mundo!
+Hanako: Seguro que se van a llevar una sorpresa. Lo que Hanako intenta invocar es... ¡«el tipo más fuerte que existe»! ¡Tan fuerte que podría destruir el mundo!
 Rozalin: Hanako, ¿qué dices? El ser más fuerte que existe no puede ser sino mi padre.
 Hanako: Puede que sea así en Veldime, pero hay muchos mundos distintos. ¿No habrá alguien más fuerte que el rey demonio Zenon?
 Rozalin: Puede que tengas razón... Mas no acaba de convencerme.
@@ -11305,14 +11305,14 @@ Adell: Por cierto, Hanako, ¿qué hiciste para conseguir los ingredientes? Debi�
 Hanako: ¡Qué anticuado eres, hermano! ¡Hoy en día puedes conseguir cualquier cosa en «Amazombi, televenta demoníaca»! Estatuas de dioses malignos, sangre fresca de deidades demoníacas, una docena de barritas de chocolate con carne cruda... ¡Venden de todo! Es un programa de televenta: si quieres algo, basta una llamada telefónica para conseguirlo. Práctico, ¿verdad?
 Rozalin: ¿Se puede conseguir cuanto uno desea? Qué maravillas hay hoy en día.
 Hanako: Ahora solo falta echar esto. ♪ ¡Bien! Por una vez voy a recitar el conjuro. En virtud del pacto de los espíritus de la luz, las tinieblas y la tierra... ¡Invoco a «un tipo tan fuerte que podría destruir el mundo»!
-Gig: ¡JI, JA, JA, JA, JA! ¡¿Quién demonios me ha invocado?! ¡Ya que habéis invocado al incomparable e invencible gran Gig, supongo que estaréis preparados para las consecuencias! ¡Eh! ¿Quién ha sido? ¡Que salga de una maldita vez!
+Gig: ¡JI, JA, JA, JA, JA! ¡¿Quién demonios me ha invocado?! ¡Ya que han invocado al incomparable e invencible gran Gig, supongo que estarán preparados para las consecuencias! ¡Eh! ¿Quién ha sido? ¡Que salga de una maldita vez!
 Hanako: ¡H-hermano!
 Adell: Hanako, déjalo en manos de tu hermano. Yo soy quien te ha invocado.
-Gig: ¿Ah? Pensaba que aparecería alguien impresionante y no eres más que un insecto miserable. Qué aburrimiento. No sé para qué me habéis invocado, pero quieres luchar contra mí, ¿no? ¡Atácame de una maldita vez! ¡A un pringado como tú lo mato con una sola mano!
+Gig: ¿Ah? Pensaba que aparecería alguien impresionante y no eres más que un insecto miserable. Qué aburrimiento. No sé para qué me han invocado, pero quieres luchar contra mí, ¿no? ¡Atácame de una maldita vez! ¡A un pringado como tú lo mato con una sola mano!
 Adell: ¡Eso es justamente lo que quiero!
 
 [Evento 1460 | talk00.dat | registro 1699 | 0x45EDB | DL_JP_00.EDAT]
-Gig: ¿Ah? ¿Qué pasa con estos insectos miserables? ¡Qué aburrimiento! ¡¿Resulta que solo podéis vencerme si me contengo hasta el extremo?! ¡Miserables enclenques! ¡Me invocan de repente, me tomo la molestia de luchar y no dais para más! ¡No merece la pena quedarse en un mundo así! ¡Me divertía mucho más destruyendo mundos con mi compañero! ¿Qué tal si mato también a los humanos de este mundo y lo convierto entero en un mar de sangre? ¿Eh?
+Gig: ¿Ah? ¿Qué pasa con estos insectos miserables? ¡Qué aburrimiento! ¡¿Resulta que solo pueden vencerme si me contengo hasta el extremo?! ¡Miserables enclenques! ¡Me invocan de repente, me tomo la molestia de luchar y no dan para más! ¡No merece la pena quedarse en un mundo así! ¡Me divertía mucho más destruyendo mundos con mi compañero! ¿Qué tal si mato también a los humanos de este mundo y lo convierto entero en un mar de sangre? ¿Eh?
 Rozalin: Qué individuo tan malhablado... Si dejamos que siga diciendo cuanto le plazca, aumentará la clasificación por edades del juego.
 Adell: ¡Maldición! ¡Eso tenemos que impedirlo a toda costa! ¡Oye, tú! ¡Ni un insulto más...!
 Gig: ¿Eh?
@@ -11322,9 +11322,9 @@ Rozalin: Adell, lo tuyo no tiene remedio... No sirves para nada.
 Adell: P-pero es que...
 Gig: Ya me he hartado de este sitio tan aburrido. Oye, tú. Ya va siendo hora de que devuelvas al gran Gig a su mundo.
 Adell: B-bueno, respecto a eso... Soy un aprendiz de invocador. Puedo invocar, pero no devolver a nadie.
-Hanako: ¡Buena cobertura, hermano! [￥] Gracias.
-Gig: ¡¡¡¿CÓMO DEMONIOS QUE ME INVOCÁIS Y NO PODÉIS DEVOLVERME?!!! Je, je, je... ¡JI, JA, JA, JA, JA! ¡Voy a hacer pedazos este mundo! ¡¡Os mataré a todos!!
-Adell: ...¿Estáis todos bien?
+Hanako: ¡Gracias por cubrirme, hermano! [￥] Te lo agradezco.
+Gig: ¡¡¡¿CÓMO DEMONIOS QUE ME INVOCAN Y NO PUEDEN DEVOLVERME?!!! Je, je, je... ¡JI, JA, JA, JA, JA! ¡Voy a hacer pedazos este mundo! ¡¡Los mataré a todos!!
+Adell: ...¿Están todos bien?
 Gig: ¿Q-qué demonios? Mi ataque no ha surtido efecto...
 Rozalin: ¿Qué ha sido ese poder...?
 Hanako: ¡Rozalin, qué pasada! ¡Eres increíble!
@@ -11336,7 +11336,7 @@ Adell: Es verdad... No perdemos nada por preguntar. Oye, ¿dijiste que te llamab
 Gig: ¿Ah? ¿Y ese tal rey demonio Zenon es fuerte?
 Adell: S-sí. Es el más fuerte de este mundo. ¿Qué dices? Creo que al menos te servirá para matar el aburrimiento.
 Gig: ......................
-Je, je, je... ¡Parece interesante! ¡Bien, me uniré a vosotros! ¡También mataré al rey demonio Zenon con mis propias manos!
+Je, je, je... ¡Parece interesante! ¡Bien, me uniré a ustedes! ¡También mataré al rey demonio Zenon con mis propias manos!
 Texto de sistema [inferido]: ¡Gig se ha unido al grupo!
 Gig: ¿Mmm? ¿No faltan unas cuantas palabras?
 Texto de sistema [inferido]: ¡El incomparable e invencible gran Gig ha tenido la bondad de unirse al grupo de Adell para matar el aburrimiento!
