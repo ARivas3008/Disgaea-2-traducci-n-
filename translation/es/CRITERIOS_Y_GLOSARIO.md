@@ -227,3 +227,10 @@ Mantener los motivos 約束 = promesa, 契約 = contrato, 血のつながり = l
 
 ## Vigencia editorial V26
 En el desenlace y sus variantes, conservar repeticiones y contraste de conciencia moral/conocimiento. 内職 = encargos remunerados a domicilio; スタントマン = doble de acción; 妄想力 = capacidad de delirar frente a 想像力 = imaginación; 漢 = hombre de verdad (elogio de carácter). Axel usa ustedes; la gran actriz usa usted con Axel; mantener miau y demás muletillas. En tutoriales PSP conservar Magichange y Recepción de lanzamiento de la versión preliminar; TW es alcance del rebote en su explicación, pendiente de cotejo de interfaz. No fijar nombres de ataques o condiciones de finales sin prueba.
+
+## V27 — Cuarto lote de revisión contextual
+- Líneas japonesas 17706–22705; 478 bloques. Acumulado de revisión editorial 968/1704 (56,81 %). Véase [informe](revision/REVISION_007_V27.md) y [cambios](revision/CAMBIOS_V27.tsv).
+- Tribunal: 前科§犯 expresa la cantidad de antecedentes penales; respetar la diferencia entre ＃ (acusado singular) y ＃ら (colectivo). あなた様 exige cortesía reverencial; el séquito no elimina el elogio explícito al acusado. Preservar los códigos y las voces colega/miau.
+- Magichange 2: transformación adicional sobre personaje ya transformado, rasgos y técnicas del monstruo adicional, experiencia para tres participantes, límite reducido en un turno y riesgo compartido. Terminología de sistema provisional.
+- Mantener referencias culturales y paródicas como pendientes de verificación y no deducir interlocutores únicamente por el rostro. No se ha probado en PPSSPP ni comparado con el parche español existente.
+- Próximo punto: línea 22706, evento 4800002, talk00.dat, registro 1463, 0x2E154; objetivo 27705 ajustado al cierre de bloque.
