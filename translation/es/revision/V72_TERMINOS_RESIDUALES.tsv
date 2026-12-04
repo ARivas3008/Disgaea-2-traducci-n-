@@ -1,0 +1,9 @@
+recurso	registro	campo	offset	japones	es_v3	es_propuesto	decision	justificacion
+base/char.dat	285	1	0x111FD	議会書記官	Secretaria de la Asamblea	Secretaria de la Asamblea	PROPUESTA_NEUTRA_ETIQUETA_O_CONSERVAR_NPC	Conservar género de NPC donde sea conocido; etiqueta genérica neutra propuesta, pendiente de contexto/ancho.
+base/char.dat	324	1	0x13777	議会書記官	Secretaria de la Asamblea	Secretaria de la Asamblea	PROPUESTA_NEUTRA_ETIQUETA_O_CONSERVAR_NPC	Conservar género de NPC donde sea conocido; etiqueta genérica neutra propuesta, pendiente de contexto/ancho.
+base/char.dat	351	1	0x15169	議会書記官	Secretaria de la Asamblea	Secretaria de la Asamblea	PROPUESTA_NEUTRA_ETIQUETA_O_CONSERVAR_NPC	Conservar género de NPC donde sea conocido; etiqueta genérica neutra propuesta, pendiente de contexto/ancho.
+base/char.dat	391	1	0x177D9	議会書記官	Secretaria de la Asamblea	Secretaria de la Asamblea	PROPUESTA_NEUTRA_ETIQUETA_O_CONSERVAR_NPC	Conservar género de NPC donde sea conocido; etiqueta genérica neutra propuesta, pendiente de contexto/ancho.
+base/char.dat	482	1	0x1CF4B	議会書記官	Secretaria de la Asamblea	Secretaria de la Asamblea	PROPUESTA_NEUTRA_ETIQUETA_O_CONSERVAR_NPC	Conservar género de NPC donde sea conocido; etiqueta genérica neutra propuesta, pendiente de contexto/ancho.
+base/mitem.dat	551	0	0x10250	デール	Salida de emergencia	Salida de emergencia	CONSERVAR_VARIANTE_FUNCIONAL	Objeto de escape y etiqueta breve; el juego fonético con 出る sigue como hipótesis.
+base/InProgramTxtDB.dat	541	0	0x23EE	議会書記官	Secretario de la Asamblea	Secretaría de la Asamblea	PROPUESTA_NEUTRA_ETIQUETA_O_CONSERVAR_NPC	Conservar género de NPC donde sea conocido; etiqueta genérica neutra propuesta, pendiente de contexto/ancho.
+base/InProgramTxtDB.dat	741	0	0x31FB	デール	Salida	Salida	CONSERVAR_VARIANTE_FUNCIONAL	Objeto de escape y etiqueta breve; el juego fonético con 出る sigue como hipótesis.
