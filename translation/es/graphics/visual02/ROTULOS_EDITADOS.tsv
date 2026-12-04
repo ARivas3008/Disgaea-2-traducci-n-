@@ -1,0 +1,18 @@
+textura	original	espanol	x0	y0	x1_exclusivo	y1_exclusivo
+sys2.txp	スキップ	OMITIR	77	112	128	127
+sys5.txp	ATTACKS	ATAQUES	61	18	238	35
+sys5.txp	TOTAL COMBO	COMBO TOTAL	1	36	254	54
+sys5.txp	DAMAGE	DAÑO	1	54	157	72
+sys5.txp	turn	turno	1	72	78	95
+number.txp	前科	ANT.	125	17	175	41
+number.txp	犯	DEL.	196	17	222	41
+number.txp	賛成	A / FAVOR	33	42	77	66
+number.txp	反対	EN / CONTRA	87	52	131	77
+number.txp	NEXT	SIG.	1	180	49	192
+number.txp	RARITY	RAREZA	1	192	76	204
+number.txp	POP.	POB.	1	204	44	216
+number.txp	POW	POD.	1	216	42	228
+state2.txp	RARITY	RAREZA	6	21	63	30
+state2.txp	POP.	POB.	103	30	137	38
+state2.txp	COUNTER	CONTRA	63	152	131	161
+bg001.txp	PRESENTS	PRESENTA	428	78	444	90

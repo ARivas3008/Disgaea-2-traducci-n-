@@ -1,0 +1,5 @@
+recurso	sha256	recorte_xyxy	rangos_rgba	copias_exactas_en_nispack_incluido_original	observacion	estado
+bg312.txp	b9bda7348a06cb3d8d9d9758a91e8a165b9105ce577c8cd407567aac0dd3f8c2	285,0,480,36	2-254,2-253,1-228,255-255	1	Carteles escolares: caracteres parciales; lectura completa no certificada.	PENDIENTE
+bg314.txp	369df7fcd1dab5c9013d3db74d336f784025b51c97b2ac12cde6066a5d93adae	15,24,74,76	30-254,25-253,14-240,255-255	1	Lectura カ、カメラだ compatible con el recorte y con CM330 en inglés; no concluyente por los trazos y la resolución.	PROVISIONAL
+bg315.txp	cf3ac0d44da095a01e5208a3495f4554d51d01fc8c5525486613cec328304379	170,96,370,170	24-249,23-250,21-236,255-255	1	Marcas de podios de muy pocos píxeles; no se puede confirmar si constituyen texto.	PENDIENTE
+tcg0003.txp	0f2201e0acfafb39d7a7e4e7d285fa87044cb83e83f0daea4e375803b72c6fbe	40,17,145,116	0-255,0-251,0-229,0-255	1	Patrones de trazos en pergamino sin caracteres inequívocos; posible decoración.	PENDIENTE
