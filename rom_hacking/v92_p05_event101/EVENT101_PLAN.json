@@ -1,0 +1,358 @@
+{
+  "version": "V92-P05",
+  "master_blob": "95feb2905f2f15e8c5ab4dd67d56ef2b9c945a45",
+  "font_manifest_blob": "ac362f9d87776a396232e7e620308655dc6277c1",
+  "section": "CMP02",
+  "event": 101,
+  "resource": "talk01_jp.dat",
+  "record": 920,
+  "offset": "0x29CEB",
+  "groups": [
+    {
+      "turn": 0,
+      "offset": 85,
+      "terminal": 2,
+      "jp": [
+        "───なぁ、本気でやるのかよ？"
+      ],
+      "es": "—Oye, ¿de verdad vas a hacerlo?"
+    },
+    {
+      "turn": 0,
+      "offset": 140,
+      "terminal": 3,
+      "jp": [
+        "こんなことしなくてもオレが魔王ゼノンを",
+        "探し出せば済むことじゃねぇか。"
+      ],
+      "es": "No hace falta todo esto. Con que yo encuentre al rey demonio Zenon, basta."
+    },
+    {
+      "turn": 1,
+      "offset": 248,
+      "terminal": 2,
+      "jp": [
+        "ダーメ。",
+        "あれだけ探し続けて見つからないんだから、",
+        "もうこれしか方法はないわよ。"
+      ],
+      "es": "¡De eso nada! Por más que lo hemos buscado, no hemos dado con él. Ya no nos queda otro remedio."
+    },
+    {
+      "turn": 1,
+      "offset": 341,
+      "terminal": 2,
+      "jp": [
+        "それに、やっと魔王ゼノンを召喚する",
+        "準備が整ったのよ？"
+      ],
+      "es": "Además, ¡por fin está todo listo para invocar al rey demonio Zenon!"
+    },
+    {
+      "turn": 1,
+      "offset": 408,
+      "terminal": 2,
+      "jp": [
+        "ドラゴンの黒焼き、妖精の油、シュラの剣に、",
+        "魔竜の骨……、その他諸々、全部そろったわ。"
+      ],
+      "es": "Dragón carbonizado, aceite de hada, espada Shura, huesos de dragón demoníaco... Tenemos eso y todo lo demás."
+    },
+    {
+      "turn": 1,
+      "offset": 507,
+      "terminal": 2,
+      "jp": [
+        "あとはイケニエの寿命をちょこっと捧げれば、",
+        "魔王ゼノンを召喚できる……はずよ。"
+      ],
+      "es": "Ahora solo falta ofrecer un poquito de la vida de los sacrificios y podremos invocar al rey demonio Zenon... En teoría."
+    },
+    {
+      "turn": 1,
+      "offset": 608,
+      "terminal": 3,
+      "jp": [
+        "だから、あんたは召喚された魔王ゼノンを",
+        "倒すことだけ考えてなさい。ね？"
+      ],
+      "es": "Así que tú preocúpate únicamente de derrotarlo cuando aparezca. ¿De acuerdo?"
+    },
+    {
+      "turn": 2,
+      "offset": 727,
+      "terminal": 2,
+      "jp": [
+        "ぶはぁっ！"
+      ],
+      "es": "¡Puf!"
+    },
+    {
+      "turn": 2,
+      "offset": 750,
+      "terminal": 3,
+      "jp": [
+        "ママー。こんなところに詰め込まれたら、",
+        "寿命をちょこっとどころか死んでしまうよー。"
+      ],
+      "es": "¡Mamá! Si nos metes aquí a presión, no vamos a perder unos añitos de vida: ¡nos vamos a morir!"
+    },
+    {
+      "turn": 3,
+      "offset": 851,
+      "terminal": 3,
+      "jp": [
+        "そうだよー。",
+        "なんでボクらの寿命がいるのさー。"
+      ],
+      "es": "¡Eso! ¿Por qué tiene que ser nuestra vida?"
+    },
+    {
+      "turn": 4,
+      "offset": 916,
+      "terminal": 2,
+      "jp": [
+        "はいはい、文句言わない。",
+        "魔王ゼノンを召喚するには、",
+        "どうしても寿命が必要なのよ。"
+      ],
+      "es": "Ya, ya. Basta de quejas. Para invocar al rey demonio Zenon hace falta sacrificar años de vida, sí o sí."
+    },
+    {
+      "turn": 4,
+      "offset": 1011,
+      "terminal": 2,
+      "jp": [
+        "あんたたち、悪魔なんだから、",
+        "寿命の１年や２年、どってことないでしょ。"
+      ],
+      "es": "Son demonios. ¿Qué más les da un año o dos?"
+    },
+    {
+      "turn": 4,
+      "offset": 1094,
+      "terminal": 3,
+      "jp": [
+        "それとも、なに？",
+        "あんたたち人間に戻りたくないの？",
+        "ママの１５年間の苦労を無駄にするつもり？"
+      ],
+      "es": "¿O es que no quieren volver a ser humanos? ¿Van a echar por tierra los quince años de esfuerzos de su madre?"
+    },
+    {
+      "turn": 5,
+      "offset": 1205,
+      "terminal": 3,
+      "jp": [
+        "あたしとタローちゃんは生まれたときから",
+        "悪魔だから、別に人間に戻れなくてもいいもん。"
+      ],
+      "es": "Taro y yo somos demonios desde que nacimos. A mí me da igual si no podemos volvernos humanos."
+    },
+    {
+      "turn": 6,
+      "offset": 1308,
+      "terminal": 3,
+      "jp": [
+        "ほほほ……。おだまり、小娘！",
+        "あたしゃ、人間に戻りたいのよ！",
+        "おとなしくイケニエにおなりっ！！"
+      ],
+      "es": "¡Jo, jo, jo...! ¡Cállate, mocosa! ¡Yo sí quiero volver a ser humana! ¡Sé buena y déjate sacrificar!"
+    },
+    {
+      "turn": 7,
+      "offset": 1421,
+      "terminal": 3,
+      "jp": [
+        "それが母親のすることか……？"
+      ],
+      "es": "¿Así se comporta una madre...?"
+    },
+    {
+      "turn": 7,
+      "offset": 1468,
+      "terminal": 3,
+      "jp": [
+        "どうしても寿命が必要だっていうなら、",
+        "オレの寿命を使えばいいだろ？"
+      ],
+      "es": "Si tanto necesitas años de vida, ¿por qué no usas los míos?"
+    },
+    {
+      "turn": 8,
+      "offset": 1553,
+      "terminal": 2,
+      "jp": [
+        "ダーメ。",
+        "あんたは、この世界で悪魔になっていない",
+        "唯一の人間かもしれないんだから。"
+      ],
+      "es": "¡De eso nada! Puede que seas el único humano de este mundo que no se ha convertido en demonio."
+    },
+    {
+      "turn": 8,
+      "offset": 1648,
+      "terminal": 3,
+      "jp": [
+        "そんな、あんたの寿命をおいそれと",
+        "使うわけにはいかないでしょ？"
+      ],
+      "es": "No podemos disponer de tu vida así como así, ¿no crees?"
+    },
+    {
+      "turn": 9,
+      "offset": 1729,
+      "terminal": 2,
+      "jp": [
+        "こんなやり方、オレは反対だ。",
+        "イケニエなんて悪魔と同じじゃねぇか。"
+      ],
+      "es": "No estoy de acuerdo con esto. Si usamos a otros como sacrificio, ¿en qué nos diferenciamos de los demonios?"
+    },
+    {
+      "turn": 9,
+      "offset": 1808,
+      "terminal": 3,
+      "jp": [
+        "正々堂々、どこまでも人間として戦い抜く。",
+        "そいつがオレの流儀だ。"
+      ],
+      "es": "Lucharé de frente, limpiamente y como un ser humano hasta el final. Esa es mi manera de luchar."
+    },
+    {
+      "turn": 10,
+      "offset": 1887,
+      "terminal": 11,
+      "jp": [
+        "はいはい、あんたの意見は置いといて、"
+      ],
+      "es": "Sí, sí. Dejemos a un lado tu opinión."
+    },
+    {
+      "turn": 11,
+      "offset": 1929,
+      "terminal": 3,
+      "jp": [
+        "とっとと召喚の儀式を始めましょ。"
+      ],
+      "es": "Vamos a empezar de una vez el ritual de invocación."
+    },
+    {
+      "turn": 12,
+      "offset": 1980,
+      "terminal": 3,
+      "jp": [
+        "人の話を聞けよ……。悪魔め。"
+      ],
+      "es": "Escúchame cuando te hablo... ¡Demonio!"
+    },
+    {
+      "turn": 13,
+      "offset": 2027,
+      "terminal": 3,
+      "jp": [
+        "ほほほ！　そうよ、あたしは悪魔！",
+        "こちとら魔王ゼノンの呪いのおかげで、",
+        "良心ってもんがないんだから！"
+      ],
+      "es": "¡Jo, jo, jo! ¡Claro que soy un demonio! Gracias a la maldición del rey demonio Zenon, ¡no tengo conciencia!"
+    },
+    {
+      "turn": 13,
+      "offset": 2146,
+      "terminal": 3,
+      "jp": [
+        "光と闇と大地の精霊の契約に基づき……",
+        "アデルの名において『魔王ゼノン』を召喚する！"
+      ],
+      "es": "En virtud del pacto de los espíritus de la luz, las tinieblas y la tierra... ¡En nombre de Adell, invoco al «rey demonio Zenon»!"
+    },
+    {
+      "turn": 13,
+      "offset": 2247,
+      "terminal": 3,
+      "jp": [
+        "あらやだ、失敗？"
+      ],
+      "es": "Ay, no. ¿Habrá salido mal?"
+    },
+    {
+      "turn": 14,
+      "offset": 2282,
+      "terminal": 3,
+      "jp": [
+        "……ん？　これは、どうしたことじゃ？",
+        "ここは、どこじゃ？"
+      ],
+      "es": "...¿Hm? ¿Qué ha sucedido? ¿Dónde me hallo?"
+    },
+    {
+      "turn": 15,
+      "offset": 2357,
+      "terminal": 3,
+      "jp": [
+        "お、女……！！？"
+      ],
+      "es": "¡¿U-una mujer...?!"
+    },
+    {
+      "turn": 16,
+      "offset": 2392,
+      "terminal": 3,
+      "jp": [
+        "あらあら。可愛らしい魔王ねぇ。"
+      ],
+      "es": "Vaya, vaya. Qué rey demonio tan adorable."
+    },
+    {
+      "turn": 17,
+      "offset": 2441,
+      "terminal": 3,
+      "jp": [
+        "……って、冗談じゃねぇよ！",
+        "コイツが魔王ゼノンだってのか！？"
+      ],
+      "es": "...¡No me fastidies! ¡¿Me estás diciendo que esta es el rey demonio Zenon?!"
+    },
+    {
+      "turn": 18,
+      "offset": 2520,
+      "terminal": 3,
+      "jp": [
+        "魔王ゼノン？",
+        "貴様ら、父上を見知っておるのか？"
+      ],
+      "es": "¿El rey demonio Zenon? ¿Conocéis acaso a mi padre?"
+    },
+    {
+      "turn": 19,
+      "offset": 2585,
+      "terminal": 3,
+      "jp": [
+        "ち、父上！？",
+        "お前、まさか、ゼノンの……！？"
+      ],
+      "es": "¡¿T-tu padre?! ¡¿Eres... la hija de Zenon...?!"
+    },
+    {
+      "turn": 20,
+      "offset": 2648,
+      "terminal": 3,
+      "jp": [
+        "いかにも！",
+        "余は魔王ゼノンの一人娘、ロザリンドなり！"
+      ],
+      "es": "¡Así es! ¡Soy Rozalin, hija única del rey demonio Zenon!"
+    },
+    {
+      "turn": 21,
+      "offset": 2719,
+      "terminal": 3,
+      "jp": [
+        "…………マジかよ。"
+      ],
+      "es": "...No puede ser."
+    }
+  ]
+}
