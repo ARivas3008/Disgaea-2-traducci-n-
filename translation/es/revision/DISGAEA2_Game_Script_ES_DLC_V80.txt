@@ -372,17 +372,17 @@ No sé cómo funciona, pero te llevará adonde quieras ir.
 Papá:
 Fuera del pueblo pululan demonios feroces.
 Como dos solos no estarían muy seguros, he contratado a unos compañeros.
-El «Guerrero» sobresale en el combate cuerpo a cuerpo.
+El «Luchador» sobresale en el combate cuerpo a cuerpo.
 Tiene un buen equilibrio entre ataque y defensa y es fácil de manejar.
 Al principio será tu principal fuerza de ataque.
-El «Mago calavera rojo» es un hechicero.
+El «Calavera roja» es un hechicero.
 El rojo indica que utiliza magia de fuego.
 Procura que ataque con magia a distancia.
-La «Sanadora» es muy importante para recuperar a los heridos.
+La «Curandera» es muy importante para recuperar a los heridos.
 No se le da bien el combate cuerpo a cuerpo, así que conviene equiparla con un arco y hacer que ataque a distancia.
 
 Sistema [atribución contextual]:
-¡Se han unido al grupo tres aliados: el Guerrero, el Mago calavera rojo y la Sanadora!
+¡Se han unido al grupo tres aliados: el Luchador, la Calavera roja y la Curandera!
 
 Papá:
 Por último...
@@ -4804,10 +4804,10 @@ Rozalin: Un rey demonio a la altura de Tink... Verdaderamente lamentable.
 Zetta: ¡Grr...! Pero caer derrotado por unos insignificantes como vosotros deshonra mi nombre de rey demonio... ¡He de restaurar mi mundo demoníaco cuanto antes y recuperar mi cuerpo!
 Rozalin: Parece que también él tiene sus propios motivos...
 Adell: Ese tipo ha dejado caer algo.
-Interlocutor no identificado [texto de sistema inferido]: ¡Adell ha obtenido el objeto perdido por el rey demonio más poderoso del universo!
-¡El título de Adell ha cambiado a «Rey demonio más poderoso del universo»!
+Interlocutor no identificado [texto de sistema inferido]: ¡Adell ha obtenido el objeto perdido por el rey demonio más fuerte del universo!
+¡El título de Adell ha cambiado a «Rey demonio más fuerte del universo»!
 Adell: ¡¿QUÉ?!
-Rozalin: El rey demonio más poderoso del universo, siendo humano... ¿No será que en realidad no eres humano?
+Rozalin: El rey demonio más fuerte del universo, siendo humano... ¿No será que en realidad no eres humano?
 Adell: ¡No! ¡Soy humano de pleno derecho! ¡No quiero semejante título!
 
 ========================================================================
@@ -5113,15 +5113,15 @@ Directora: ...Entendido, Axel, cariño. Dejaré la oferta pendiente de respuesta
 Axel: Je, je, je... ¡A quién le importa la televisión! ¡Soy el héroe oscuro! ¡El papel de héroe de un escuadrón maligno me va como anillo al dedo! ¡Seguro que Aktareon se sorprende cuando se entere de que su hermano forma parte de los Akuranger! Ya sé, me llevaré alguna pieza del decorado como recuerdo para él. ¡Sí, qué gran idea!
 Interlocutor no identificado (rostro 3021): Toma, aquí tienes tu guion...
 Axel: Vaya, qué problema, hasta aquí han venido mis admiradores. Si quieres un autógrafo, déjalo para más tarde.
-Interlocutor no identificado (rostro 3021): Pero si soy uno de los actores... Soy el «Héroe número 1».
+Interlocutor no identificado (rostro 3021): Pero si soy uno de los actores... Soy el «Héroe n.º 1».
 Axel: Ah, un enemigo de poca monta que se opone a los Akuranger. Entonces eres un aspirante a actor que me admira, ¿no? Lo comprendo. Quieres que el gran Axel te enseñe interpretación. No tengas vergüenza. Eeeh, la mensualidad...
 Interlocutor no identificado (rostro 3021): ...Tú eres Axel, ¿verdad?
 Axel: ¿Hm? Ahora que te miro bien, ¡¿no eras miembro de la antigua banda popular de ídolos «Los Pillos»?! Hacía diez años que no te veía. ¡Cómo has caído en desgracia! Lo sé: los héroes de poca monta que se enfrentan a los Akuranger solo tienen que decir «¡Kupooo!», ¿verdad?
-Interlocutor no identificado (rostro 3021): Pero tu papel también es el de «Héroe número 2».
-Axel: ¡¡¡¿E-el gran Axel es el «Héroe número 2»?!!!
+Interlocutor no identificado (rostro 3021): Pero tu papel también es el de «Héroe n.º 2».
+Axel: ¡¡¡¿E-el gran Axel es el «Héroe n.º 2»?!!!
 Interlocutor no identificado (rostro 3021): Je, je, je. Cómo has caído. Bueno, era de esperar que te vetaran después de lo que hiciste en aquella emisión en directo.
 Axel: Grr...
-Interlocutor no identificado (rostro 3021): Los patrocinadores, que vendían una imagen de maldad, se pusieron furiosos, los anuncios se redujeron drásticamente y la cadena recibió un golpe durísimo. Después de ese fracaso histórico, te viene como anillo al dedo el papel de «Héroe número 2».
+Interlocutor no identificado (rostro 3021): Los patrocinadores, que vendían una imagen de maldad, se pusieron furiosos, los anuncios se redujeron drásticamente y la cadena recibió un golpe durísimo. Después de ese fracaso histórico, te viene como anillo al dedo el papel de «Héroe n.º 2».
 Axel: ...¡No es verdad, no...! ¡Tiene que haber algún error! ¡Seguramente es una conspiración de algún país que pretende tenderme una trampa!
 Interlocutor no identificado (rostro 3022): ¿Todo listo? Vamos a ensayar.
 Axel: ¡Hm, ahí están, malditos espías! ¡Les faltan cien millones de años luz para tenderle una trampa al gran Axel!
@@ -8231,7 +8231,7 @@ El «maná» es la energía necesaria para utilizar la asamblea. Se consigue der
 [Evento 2002027 | talk01_jp.dat | registro 64 | 0x9398 | 17 ocurrencias]
 Interlocutor no identificado (rostro 1180): 【Tutorial: crear personajes】
 En la asamblea puedes crear personajes (discípulos) que se unirán a tu grupo. El personaje que convoca la asamblea será el maestro y el personaje creado, su discípulo. Al principio el personaje que será maestro dispone de poco maná, así que solo podrá crear personajes de baja aptitud.
-Hay varias maneras de obtener discípulos de nuevas clases. Por ejemplo, al entrenar a un «Guerrero» hasta determinado nivel podrás crear guerreros superiores. Al entrenar a dos personajes de distintas clases hasta determinado nivel, también puede surgir una nueva clase que combine las capacidades de ambas. Existen además clases ocultas. Descubrirlas forma parte de la diversión. ¡Buena suerte!
+Hay varias maneras de obtener discípulos de nuevas clases. Por ejemplo, al entrenar a un «Luchador» hasta determinado nivel podrás crear guerreros superiores. Al entrenar a dos personajes de distintas clases hasta determinado nivel, también puede surgir una nueva clase que combine las capacidades de ambas. Existen además clases ocultas. Descubrirlas forma parte de la diversión. ¡Buena suerte!
 Los monstruos derrotados en combate también se irán añadiendo a los discípulos que puedes crear.
 
 [Evento 2002028 | talk01_jp.dat | registro 65 | 0x9689 | 13 ocurrencias]
@@ -8736,7 +8736,7 @@ Tink: ¡¿Eh?! ¡¿Y-yo?!
 Interlocutor no identificado (rostro 1030): La acusación dice... «Su sola existencia constituye un delito».
 Tink: ¡Perdón por haber nacido! Pero ¡¿qué demonios es eso?!
 Adell: ¿Con esto ya tiene antecedentes penales?
-Interlocutor no identificado (rostro 1030): Todavía no. Ahora quiero que vayas al encargado del Mundo de los Objetos. Llévale la acusación que recibiste y entra en su «Mundo de los Objetos». Allí hay un «Tribunal», donde recibirás los antecedentes.
+Interlocutor no identificado (rostro 1030): Todavía no. Ahora quiero que vayas a la Guía del Mundo de los Objetos. Llévale la acusación que recibiste y entra en su «Mundo de los Objetos». Allí hay un «Tribunal», donde recibirás los antecedentes.
 Adell: ¿Soy el único que siente que nos mandan de una oficina a otra...?
 Rozalin: Así es la burocracia...
 
@@ -8831,7 +8831,7 @@ Parece que el navío dimensional todavía no está listo para zarpar...
 
 [Evento 2002079 | talk01_jp.dat | registro 224 | 0x11B5D | 17 ocurrencias]
 ¡Has reunido todos los fragmentos del mapa y descubierto la ubicación de la Tierra de los Shura!
-Has obtenido el «Navío dimensional» que conduce a la Tierra de los Shura.
+Has obtenido el «Nave dimensional» que conduce a la Tierra de los Shura.
 
 [Evento 2002665 | talk01_jp.dat | registro 225 | 0x11BF3 | 17 ocurrencias]
 Hay un navío magnífico. ¡Impresionante!
@@ -9790,7 +9790,7 @@ Rozalin: Mmm. Qué ilusión. Tratándose de mis técnicas exclusivas, habrán de
 
 [Evento 2002733 | talk01_jp.dat | registro 910 | 0x2740B | 13 ocurrencias]
 Adell: 【Tutorial: magia】
-Por lo general, solo aprenden magia los personajes de clases especializadas, como magos y sanadores. Al alcanzar determinados niveles, aprenden los hechizos propios de su clase. (Ejemplo: mago rojo → hechizo «Fuego».)
+Por lo general, solo aprenden magia los personajes de clases especializadas, como magos y curanderas. Al alcanzar determinados niveles, aprenden los hechizos propios de su clase. (Ejemplo: mago rojo → hechizo «Fuego».)
 También pueden aprender magia los personajes de otras clases. Consulta «Extra Gain» para conocer el método.
 El área de efecto y el alcance de un hechizo aumentan al elevar el dominio del bastón y la destreza con ese hechizo.
 Una de las decisiones importantes será equipar un bastón u otra arma a los magos. Por si te sirve, yo les equiparía un bastón.
@@ -10698,7 +10698,7 @@ Interlocutor no identificado (rostro 3050): Estoy deseando contemplar tus hazañ
 
 [Evento 2003733 | talk17_jp.dat | registro 422 | 0x16025 | 4 ocurrencias]
 Axel: 【Tutorial: magia】
-Por lo general, solo aprenden magia los personajes de clases especializadas, como magos y sanadores. Al alcanzar determinados niveles, aprenden los hechizos propios de su clase. (Ejemplo: mago rojo → hechizo «Fuego».)
+Por lo general, solo aprenden magia los personajes de clases especializadas, como magos y curanderas. Al alcanzar determinados niveles, aprenden los hechizos propios de su clase. (Ejemplo: mago rojo → hechizo «Fuego».)
 También pueden aprender magia los personajes de otras clases. Consulta «Extra Gain» para conocer el método.
 El área de efecto y el alcance de un hechizo aumentan al elevar el dominio del bastón y la destreza con ese hechizo.
 Una de las decisiones importantes será equipar un bastón u otra arma a los magos. Por si te sirve, el gran Axel les equiparía un bastón.
@@ -11292,7 +11292,7 @@ Adell: Sí, ánimo, Hanako. Procura no concentrarte tanto que se te estropee la 
 [Evento 1459 | talk00.dat | registro 1697 | 0x455D3 | DL_JP_00.EDAT]
 Adell: ¡¿Uah?! ¿Qué es este olor?
 Rozalin: Un hedor que no parece de este mundo. Se me va a torcer la nariz... Hanako, ¿qué pretendes invocar?
-Hanako: Seguro que se van a llevar una sorpresa. Lo que Hanako intenta invocar es... ¡«el tipo más fuerte que existe»! ¡Tan fuerte que podría destruir el mundo!
+Hanako: Seguro que se van a llevar una sorpresa. Lo que Hanako intenta invocar es... ¡«el más fuerte de este mundo»! ¡Tan fuerte que podría destruir el mundo!
 Rozalin: Hanako, ¿qué dices? El ser más fuerte que existe no puede ser sino mi padre.
 Hanako: Puede que sea así en Veldime, pero hay muchos mundos distintos. ¿No habrá alguien más fuerte que el rey demonio Zenon?
 Rozalin: Puede que tengas razón... Mas no acaba de convencerme.
