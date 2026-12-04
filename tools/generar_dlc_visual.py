@@ -15,9 +15,14 @@ def xor(a,b):
     if len(a)!=len(b):raise ValueError("Length mismatch")
     return bytes(x^y for x,y in zip(a,b))
 def make(source,base,font):
-    j=json.loads(base.read_text())
-    r=next(x for x in j["records"] if x["name"].upper()=="START_JP.LZS")
-    delta=zlib.decompress(base64.b64decode(r["xor_zlib_base64"]))[4724393:4727380]
+    if base is None:
+        packed=base64.b64decode(Path(__file__).with_name("dlc_visual_delta.b64").read_text().strip(),validate=True)
+        if sha(packed)!="c46ccd63039484e194db420bc733fa597d8e74931d70434a9edb9924ee5bc491":raise ValueError("DLC delta mismatch")
+        delta=zlib.decompress(packed)
+    else:
+        j=json.loads(base.read_text())
+        r=next(x for x in j["records"] if x["name"].upper()=="START_JP.LZS")
+        delta=zlib.decompress(base64.b64decode(r["xor_zlib_base64"]))[4724393:4727380]
     if len(delta)!=2987 or sum(x!=0 for x in delta)!=2215:raise ValueError("Base patch mismatch")
     records=[]
     for first,last,size,off,orig,target in GROUPS:
@@ -49,7 +54,7 @@ def make(source,base,font):
     if sha(b2)!="61a06c67d5dbab591a78269972e60e940a173566fa580b99dbd06a63088efce1":raise ValueError("PBP output mismatch")
     return dict(format="D2-DLC-XOR-1",game="ULJS00183",delta_zlib_base64=enc(delta),records=records,pbp=dict(name="PARAM.PBP",size=len(b),sha256_original=sha(b),sha256_modified=sha(b2),delta_zlib_base64=enc(xor(b,b2))))
 def main():
-    p=argparse.ArgumentParser();p.add_argument("source",type=Path);p.add_argument("base_patch",type=Path);p.add_argument("output",type=Path)
+    p=argparse.ArgumentParser();p.add_argument("source",type=Path);p.add_argument("base_patch",type=Path,nargs="?");p.add_argument("output",type=Path)
     p.add_argument("--font",type=Path,default=Path("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"));a=p.parse_args()
     result=make(a.source,a.base_patch,a.font)
     with a.output.open("x",encoding="utf-8") as f:json.dump(result,f,ensure_ascii=False,indent=2);f.write("\n")
