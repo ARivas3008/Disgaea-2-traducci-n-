@@ -1,0 +1,35 @@
+tipo	clave	japones	anterior	nuevo
+NARRATIVA	499|[Evento 2604001 | talk00.dat | registro 817 | 0x12757 | 1 ocurrencia]	話者未確定： / 魔王ゼノンに立ち向かうんだって？ / なかなか、いい度胸してるじゃないか。 / どうだ？　オレが友達になってやろう。	¿Dicen que vas a enfrentarte al rey demonio Zenon? Tienes bastante valor, ¿eh? ¿Qué te parece? Seré tu amigo.	¿Así que vas a enfrentarte al rey demonio Zenon? Tienes bastante valor, ¿eh? ¿Qué te parece? Seré tu amigo.
+NARRATIVA	796|[Evento 3006010 | talk00.dat | registro 1274 | 0x27CF2 | 1 ocurrencia]	話者未確定（顔ID 1110）： / むむむ……。 / このアイテムの運勢は…… / 大吉じゃ！！ / また来るがよいぞ。	Interlocutor no identificado (rostro 1110): Mmm... La fortuna de este objeto es... ¡Gran fortuna! Vuelve cuando quieras.	Interlocutor no identificado (rostro 1110): Mmm... La fortuna de este objeto es... ¡Gran suerte! Vuelve cuando quieras.
+NARRATIVA	801|[Evento 3007010 | talk00.dat | registro 1279 | 0x27F6F | 1 ocurrencia]	話者未確定（顔ID 1110）： / むむむ……。 / このアイテムの運勢は…… / 小吉じゃ！！ / また来るがよいぞ。	Interlocutor no identificado (rostro 1110): Mmm... La fortuna de este objeto es... ¡Pequeña fortuna! Vuelve cuando quieras.	Interlocutor no identificado (rostro 1110): Mmm... La fortuna de este objeto es... ¡Poca suerte! Vuelve cuando quieras.
+NARRATIVA	804|[Evento 3008010 | talk00.dat | registro 1282 | 0x28124 | 1 ocurrencia]	話者未確定（顔ID 1110）： / むむむ……。 / このアイテムの運勢は…… / 凶じゃ！！ / また来るがよいぞ。	Interlocutor no identificado (rostro 1110): Mmm... La fortuna de este objeto es... ¡Infortunio! Vuelve cuando quieras.	Interlocutor no identificado (rostro 1110): Mmm... La fortuna de este objeto es... ¡Mala suerte! Vuelve cuando quieras.
+NARRATIVA	807|[Evento 3009010 | talk00.dat | registro 1285 | 0x282D7 | 1 ocurrencia]	話者未確定（顔ID 1110）： / むむむ……。 / このアイテムの運勢は…… / 大凶じゃ！！ / また来るがよいぞ。	Interlocutor no identificado (rostro 1110): Mmm... La fortuna de este objeto es... ¡Gran infortunio! Vuelve cuando quieras.	Interlocutor no identificado (rostro 1110): Mmm... La fortuna de este objeto es... ¡Gran desgracia! Vuelve cuando quieras.
+NARRATIVA	865|[Evento 3033113 | talk00.dat | registro 1343 | 0x2A53F | 1 ocurrencia]	話者未確定（顔ID 3531）： / ブヒンブヒン！ / 以前、親分から聞いた話なんだが…… / ゲート界賊団は / 槍に潜ると出現しやすいらしいぜ！ / 奴等の持ってるゲートはすごいらしいぜ。	Interlocutor no identificado (rostro 3531): ¡Oinc, oinc! Hace tiempo me contó el jefe que los Piratas de la Puerta aparecen más fácilmente si os adentráis en una lanza. ¡Dicen que la puerta que poseen es impresionante!	Interlocutor no identificado (rostro 3531): ¡Oinc, oinc! Hace tiempo me contó el jefe que los Piratas del Portal aparecen más fácilmente si os adentráis en una lanza. ¡Dicen que el portal que poseen es impresionante!
+NARRATIVA	872|[Evento 3035001 | talk00.dat | registro 1350 | 0x2A95E | 1 ocurrencia]	話者未確定（顔ID 3533）： / いらっしゃいませー。 / 宇宙銀河デパートへようこそっ！	Interlocutor no identificado (rostro 3533): ¡Bienvenido! ¡Bienvenido a los Grandes Almacenes Galácticos!	Interlocutor no identificado (rostro 3533): ¡Bienvenido! ¡Bienvenido a los Grandes Almacenes de la Galaxia!
+NARRATIVA	893|[Evento 4500001 | talk00.dat | registro 1387 | 0x2BA52 | 1 ocurrencia]	話者未確定： / 一度に１００万以上のダメージを与えるのも / 夢じゃないらしいけど…… / キミは、そんな野蛮なことしないよね？	Dicen que no es ningún sueño infligir más de un millón de puntos de daño de un solo golpe... Pero tú no harías semejante barbaridad, ¿verdad?	Dicen que no es ningún sueño infligir un millón de puntos de daño o más de una sola vez... Pero tú no harías semejante barbaridad, ¿verdad?
+NARRATIVA	958|[Evento 4604020 | talk00.dat | registro 1452 | 0x2DC23 | 1 ocurrencia]	話者未確定（顔ID 700）： / い、いきなり、『キミはニジぐんじょうだ！』 / なんて言われても、意味わかんないすよ……。	Interlocutor no identificado (rostro 700): A-aunque me digan de repente «¡Tú eres Niji Ultramar!», no entiendo qué significa...	Interlocutor no identificado (rostro 700): A-aunque me digan de repente «¡Tú eres Nijiranger añil!», no entiendo qué significa...
+SISTEMA	base/darksun1.dat|16|0|0x288	前科	Antecedentes penales	Con antecedentes penales
+SISTEMA	base/darksun1.dat|22|0|0x378	前科	Antecedentes penales	Con antecedentes penales
+SISTEMA	base/dungeon.dat|6|0|0x1E8	アクターレの実家（戦	Casa familiar de Axel (combate	Casa familiar de Axel (combate)
+SISTEMA	base/dungeon.dat|204|0|0x3FC8	不思議な小部屋	Sala misteriosa	Sala misteriosa pequeña
+SISTEMA	base/char.dat|9|1|0x8C5	アデルの弟	Hermano de Adell	Hermano menor de Adell
+SISTEMA	base/char.dat|10|1|0x9BB	アデルの妹	Hermana de Adell	Hermana menor de Adell
+SISTEMA	base/char.dat|147|1|0x8D61	ビーストテイマー	Domador de bestias	Domadora de bestias
+SISTEMA	base/char.dat|148|1|0x8E57	ビーストチーフ	Jefe de bestias	Jefa de bestias
+SISTEMA	base/char.dat|149|1|0x8F4D	ビーストロード	Señor de bestias	Señora de bestias
+SISTEMA	base/char.dat|151|1|0x9139	ビーストマスター	Maestro de bestias	Maestra de bestias
+SISTEMA	base/char.dat|152|1|0x922F	ビーストセイバー	Salvador de bestias	Salvadora de bestias
+SISTEMA	base/char.dat|153|1|0x9325	マジックナイト	Caballero mágico	Caballera mágica
+SISTEMA	base/char.dat|154|1|0x941B	ダークナイト	Caballero oscuro	Caballera oscura
+SISTEMA	base/char.dat|155|1|0x9511	ルーンナイト	Caballero rúnico	Caballera rúnica
+SISTEMA	base/char.dat|156|1|0x9607	エルダーナイト	Caballero ancestral	Caballera ancestral
+SISTEMA	base/char.dat|157|1|0x96FD	フォースナイト	Caballero de la fuerza	Caballera de la fuerza
+SISTEMA	base/char.dat|158|1|0x97F3	スペースナイト	Caballero espacial	Caballera espacial
+SISTEMA	base/char.dat|179|1|0xAC21	ワーキャット	Gato licántropo	Gato cambiaformas
+SISTEMA	base/char.dat|289|1|0x115D5	アデルの弟	Hermano de Adell	Hermano menor de Adell
+SISTEMA	base/char.dat|290|1|0x116CB	アデルの妹	Hermana de Adell	Hermana menor de Adell
+SISTEMA	base/char.dat|327|1|0x13A59	ビーストテイマー	Domador de bestias	Domadora de bestias
+SISTEMA	base/char.dat|444|1|0x1AAC7	アクターレの弟	Hermano de Axel	Hermano menor de Axel
+SISTEMA	base/char.dat|445|1|0x1ABBD	アクターレの妹	Hermana de Axel	Hermana menor de Axel
+SISTEMA	base/char.dat|446|1|0x1ACB3	アクターレの弟	Hermano de Axel	Hermano menor de Axel
+SISTEMA	base/char.dat|447|1|0x1ADA9	アクターレの弟	Hermano de Axel	Hermano menor de Axel
