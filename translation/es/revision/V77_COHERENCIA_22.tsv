@@ -1,0 +1,23 @@
+japones	campos	variantes_v77	estado	regla
+デール	2	Salida de emergencia | Salida	VARIANTE_CONTEXTUAL_O_ANCHO	Salida de emergencia para objeto; Salida para etiqueta funcional.
+アデルの弟	3	Hermano de Adell | Hermano menor de Adell	VARIANTE_CONTEXTUAL_O_ANCHO	Hermano menor explicita 弟; etiquetas cortas pueden abreviar. Revisar ancho en apartado 6.
+無敵	2	Invencible | Invencibilidad	VARIANTE_CONTEXTUAL_O_ANCHO	Nombre propio Invencible y estado Invencibilidad.
+浪人	2	Rōnin	UNIFICADO	Rōnin en ambos rangos; aplicar a char 326:1 en futura reinserción.
+デスペラード	2	Desperado	UNIFICADO	Rango localizado frente a título de composición conservado.
+魔物使い	7	Domadora de monstruos	UNIFICADO	La enciclopedia confirma clase femenina; revisar género global de nombres, no cambiar identificadores.
+魔法剣士	7	Espadachina mágica	UNIFICADO	La enciclopedia confirma clase femenina; revisar género global.
+クーシー	3	Cù Sìth	UNIFICADO	Cù Sìth en todas las apariciones de rango; char 330:1 debe concordar.
+宝箱	3	Cofre del tesoro | Cofre	VARIANTE_CONTEXTUAL_O_ANCHO	Nombre completo de unidad y etiqueta breve de cofre.
+議会書記官	6	Secretaria de la Asamblea | Secretaría de la Asamblea	VARIANTE_CONTEXTUAL_O_ANCHO	Secretaría para servicio; Secretaria para NPC, pendiente de activación.
+音楽屋	5	Tienda de música | Vendedor de música	VARIANTE_CONTEXTUAL_O_ANCHO	Sufijo 屋 designa persona o establecimiento según contexto.
+パネル上のキャラを	3	Al derrotar a los personajes sobre el panel	UNIFICADO	Fragmentos seguidos por derrotar o levantar, traducciones distintas necesarias.
+ゲームオーバー	2	Fin de la partida	UNIFICADO	Preferir Fin de la partida en ambas etiquetas.
+男	3	Hombres | Hombre	VARIANTE_CONTEXTUAL_O_ANCHO	Plural de grupo objetivo y singular de categoría.
+女	3	Mujeres | Mujer	VARIANTE_CONTEXTUAL_O_ANCHO	Plural de grupo objetivo y singular de categoría.
+銃	4	Arma de fuego	UNIFICADO	Arma de fuego es término más amplio; evaluar ancho antes de sustituir Pistola.
+連続攻撃	2	Ataque consecutivo | Ataques consecutivos	VARIANTE_CONTEXTUAL_O_ANCHO	Etiqueta de tipo de ataque y categoría de múltiples ataques.
+移住させることができません	2	por lo que no puedes trasladarlo | no pueden trasladarse	VARIANTE_CONTEXTUAL_O_ANCHO	Sujeto y pronombres dependen del fragmento anterior.
+合体させることはできません	2	así que no puedes fusionarlos | no pueden fusionarse	VARIANTE_CONTEXTUAL_O_ANCHO	Sujeto y pronombres dependen del fragmento anterior.
+好感度が下がった！！	3	¡ha disminuido! | ¡La simpatía ha disminuido!	VARIANTE_CONTEXTUAL_O_ANCHO	Sujeto aparece en línea anterior o debe explicitarse.
+好感度が上がった！！	2	¡La simpatía ha aumentado! | ¡ha aumentado!	VARIANTE_CONTEXTUAL_O_ANCHO	Sujeto aparece en línea anterior o debe explicitarse.
+防具	2	Armadura | Armaduras	VARIANTE_CONTEXTUAL_O_ANCHO	Categoría de armadura en singular/plural según pantalla.
