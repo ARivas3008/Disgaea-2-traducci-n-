@@ -1,0 +1,330 @@
+{
+  "version": "V92-P03",
+  "master_blob": "95feb2905f2f15e8c5ab4dd67d56ef2b9c945a45",
+  "font_manifest_blob": "ac362f9d87776a396232e7e620308655dc6277c1",
+  "section": "CMP02",
+  "event": 101,
+  "resource": "talk01_jp.dat",
+  "record": 920,
+  "offset": "0x29CEB",
+  "groups": [
+    {
+      "group": 1,
+      "jp": [
+        "───なぁ、本気でやるのかよ？"
+      ],
+      "es": "—Oye, ¿de verdad vas a hacerlo?",
+      "pages": [
+        [
+          "—Oye, ¿de verdad vas a hacerlo?"
+        ]
+      ],
+      "widths": [
+        [
+          249
+        ]
+      ]
+    },
+    {
+      "group": 2,
+      "jp": [
+        "こんなことしなくてもオレが魔王ゼノンを",
+        "探し出せば済むことじゃねぇか。"
+      ],
+      "es": "No hace falta todo esto. Con que yo encuentre al rey demonio Zenon, basta.",
+      "pages": [
+        [
+          "No hace falta todo esto. Con ",
+          "que yo encuentre al rey demonio ",
+          "Zenon, basta."
+        ]
+      ],
+      "widths": [
+        [
+          239,
+          259,
+          90
+        ]
+      ]
+    },
+    {
+      "group": 3,
+      "jp": [
+        "ダーメ。",
+        "あれだけ探し続けて見つからないんだから、",
+        "もうこれしか方法はないわよ。"
+      ],
+      "es": "¡De eso nada! Por más que lo hemos buscado, no hemos dado con él. Ya no nos queda otro remedio.",
+      "pages": [
+        [
+          "¡De eso nada! Por más que lo ",
+          "hemos buscado, no hemos dado con ",
+          "él. Ya no nos queda otro remedio."
+        ]
+      ],
+      "widths": [
+        [
+          245,
+          269,
+          258
+        ]
+      ]
+    },
+    {
+      "group": 4,
+      "jp": [
+        "それに、やっと魔王ゼノンを召喚する",
+        "準備が整ったのよ？"
+      ],
+      "es": "Además, ¡por fin está todo listo para invocar al rey demonio Zenon!",
+      "pages": [
+        [
+          "Además, ¡por fin está todo listo ",
+          "para invocar al rey demonio Zenon!"
+        ]
+      ],
+      "widths": [
+        [
+          258,
+          260
+        ]
+      ]
+    },
+    {
+      "group": 5,
+      "jp": [
+        "ドラゴンの黒焼き、妖精の油、シュラの剣に、",
+        "魔竜の骨……、その他諸々、全部そろったわ。"
+      ],
+      "es": "Dragón carbonizado, aceite de hada, espada Shura, huesos de dragón demoníaco... Tenemos eso y todo lo demás.",
+      "pages": [
+        [
+          "Dragón carbonizado, aceite de hada, ",
+          "espada Shura, huesos de dragón ",
+          "demoníaco... Tenemos eso y todo lo "
+        ],
+        [
+          "demás."
+        ]
+      ],
+      "widths": [
+        [
+          271,
+          246,
+          270
+        ],
+        [
+          38
+        ]
+      ]
+    },
+    {
+      "group": 6,
+      "jp": [
+        "あとはイケニエの寿命をちょこっと捧げれば、",
+        "魔王ゼノンを召喚できる……はずよ。"
+      ],
+      "es": "Ahora solo falta ofrecer un poquito de la vida de los sacrificios y podremos invocar al rey demonio Zenon... En teoría.",
+      "pages": [
+        [
+          "Ahora solo falta ofrecer un ",
+          "poquito de la vida de los ",
+          "sacrificios y podremos invocar al "
+        ],
+        [
+          "rey demonio Zenon... En teoría."
+        ]
+      ],
+      "widths": [
+        [
+          224,
+          214,
+          256
+        ],
+        [
+          221
+        ]
+      ]
+    },
+    {
+      "group": 7,
+      "jp": [
+        "だから、あんたは召喚された魔王ゼノンを",
+        "倒すことだけ考えてなさい。ね？"
+      ],
+      "es": "Así que tú preocúpate únicamente de derrotarlo cuando aparezca. ¿De acuerdo?",
+      "pages": [
+        [
+          "Así que tú preocúpate únicamente ",
+          "de derrotarlo cuando aparezca. ¿De ",
+          "acuerdo?"
+        ]
+      ],
+      "widths": [
+        [
+          259,
+          270,
+          55
+        ]
+      ]
+    }
+  ],
+  "layout": {
+    "mode": "provisional_native_font_metrics",
+    "advance_hypothesis": "14-(ftd_u16>>8)",
+    "width_candidate": 272,
+    "max_rows": 3,
+    "metrics": {
+      " ": 0,
+      "!": 2306,
+      ",": 2817,
+      ".": 2817,
+      "?": 1792,
+      "A": 1792,
+      "C": 1792,
+      "D": 1792,
+      "E": 1792,
+      "N": 1792,
+      "O": 1792,
+      "P": 1792,
+      "S": 1792,
+      "T": 1792,
+      "Y": 1792,
+      "Z": 1792,
+      "a": 1792,
+      "b": 1792,
+      "c": 1792,
+      "d": 1792,
+      "e": 1792,
+      "f": 1792,
+      "g": 1792,
+      "h": 1792,
+      "i": 2562,
+      "l": 2306,
+      "m": 1792,
+      "n": 1792,
+      "o": 1792,
+      "p": 1792,
+      "q": 1792,
+      "r": 2049,
+      "s": 1792,
+      "t": 1792,
+      "u": 1792,
+      "v": 1792,
+      "y": 1792,
+      "z": 1792,
+      "¡": 2306,
+      "¿": 1792,
+      "á": 1792,
+      "é": 1792,
+      "í": 2562,
+      "ó": 1792,
+      "ú": 1792,
+      "—": 514,
+      "…": 257,
+      "─": 0,
+      "、": 2304,
+      "。": 2304,
+      "々": 256,
+      "ぁ": 258,
+      "あ": 1,
+      "い": 1,
+      "う": 257,
+      "ぇ": 257,
+      "え": 0,
+      "か": 1,
+      "が": 1,
+      "き": 257,
+      "く": 514,
+      "け": 1,
+      "げ": 1,
+      "こ": 257,
+      "さ": 257,
+      "し": 258,
+      "じ": 258,
+      "す": 0,
+      "ず": 0,
+      "せ": 0,
+      "そ": 0,
+      "た": 1,
+      "だ": 1,
+      "ち": 257,
+      "っ": 513,
+      "つ": 0,
+      "て": 256,
+      "で": 0,
+      "と": 513,
+      "な": 1,
+      "に": 257,
+      "ね": 0,
+      "の": 0,
+      "は": 1,
+      "ば": 1,
+      "む": 1,
+      "も": 257,
+      "ゃ": 257,
+      "や": 0,
+      "ょ": 514,
+      "よ": 257,
+      "ら": 257,
+      "る": 256,
+      "れ": 0,
+      "ろ": 256,
+      "わ": 0,
+      "を": 0,
+      "ん": 0,
+      "イ": 256,
+      "エ": 257,
+      "オ": 0,
+      "ケ": 0,
+      "ゴ": 1,
+      "シ": 1,
+      "ゼ": 0,
+      "ダ": 0,
+      "ド": 259,
+      "ニ": 257,
+      "ノ": 513,
+      "メ": 257,
+      "ュ": 513,
+      "ラ": 257,
+      "レ": 2,
+      "ン": 1,
+      "ー": 257,
+      "他": 0,
+      "倒": 0,
+      "備": 0,
+      "全": 0,
+      "出": 257,
+      "剣": 0,
+      "召": 256,
+      "命": 0,
+      "喚": 0,
+      "妖": 0,
+      "寿": 0,
+      "捧": 0,
+      "探": 0,
+      "整": 0,
+      "方": 0,
+      "本": 0,
+      "気": 0,
+      "油": 0,
+      "法": 0,
+      "済": 0,
+      "準": 0,
+      "焼": 0,
+      "王": 0,
+      "竜": 0,
+      "精": 0,
+      "続": 0,
+      "考": 0,
+      "見": 0,
+      "諸": 0,
+      "部": 0,
+      "骨": 0,
+      "魔": 0,
+      "黒": 0,
+      "？": 257
+    },
+    "not_runtime_certified": true
+  }
+}
