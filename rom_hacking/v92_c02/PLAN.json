@@ -1,0 +1,2135 @@
+{
+  "version": "V92-C02",
+  "master_blob": "95feb2905f2f15e8c5ab4dd67d56ef2b9c945a45",
+  "sequence_fnv1a": [
+    "60a58895",
+    "caf73e41",
+    "1c9bb2da"
+  ],
+  "base": [
+    {
+      "section": "CM110",
+      "resource": "talk01_jp.dat",
+      "record": 297,
+      "event": 2002101,
+      "offset": "0x13AF8",
+      "jp_fnv": "45648430",
+      "es_fnv": "393105ef",
+      "status": "applied"
+    },
+    {
+      "section": "CM110",
+      "resource": "talk01_jp.dat",
+      "record": 697,
+      "event": 2002321,
+      "offset": "0x1DDEC",
+      "jp_fnv": "7d148360",
+      "es_fnv": "e038325c",
+      "status": "applied"
+    },
+    {
+      "section": "CM110",
+      "resource": "talk01_jp.dat",
+      "record": 476,
+      "event": 2002201,
+      "offset": "0x18514",
+      "jp_fnv": "b2b2869c",
+      "es_fnv": "01eee734",
+      "status": "applied"
+    },
+    {
+      "section": "CM110",
+      "resource": "talk01_jp.dat",
+      "record": 589,
+      "event": 2002261,
+      "offset": "0x1B489",
+      "jp_fnv": "f3868ac6",
+      "es_fnv": "cf91fe71",
+      "status": "applied"
+    },
+    {
+      "section": "CM210",
+      "resource": "talk01_jp.dat",
+      "record": 478,
+      "event": 2002202,
+      "offset": "0x186C8",
+      "jp_fnv": "637b71ec",
+      "es_fnv": "afbe2ebd",
+      "status": "applied"
+    },
+    {
+      "section": "CM210",
+      "resource": "talk01_jp.dat",
+      "record": 590,
+      "event": 2002262,
+      "offset": "0x1B558",
+      "jp_fnv": "9ebc1685",
+      "es_fnv": "427ece04",
+      "status": "blocked_original_page_count"
+    },
+    {
+      "section": "CM210",
+      "resource": "talk01_jp.dat",
+      "record": 439,
+      "event": 2002182,
+      "offset": "0x176EA",
+      "jp_fnv": "611c795d",
+      "es_fnv": "34d9273b",
+      "status": "applied"
+    },
+    {
+      "section": "CM210",
+      "resource": "talk01_jp.dat",
+      "record": 406,
+      "event": 2002162,
+      "offset": "0x168C0",
+      "jp_fnv": "9cb8cf69",
+      "es_fnv": "14a04f30",
+      "status": "applied"
+    },
+    {
+      "section": "CM310",
+      "resource": "talk01_jp.dat",
+      "record": 518,
+      "event": 2002223,
+      "offset": "0x19B00",
+      "jp_fnv": "68af8ded",
+      "es_fnv": "eda44a67",
+      "status": "applied"
+    },
+    {
+      "section": "CM310",
+      "resource": "talk01_jp.dat",
+      "record": 480,
+      "event": 2002203,
+      "offset": "0x18919",
+      "jp_fnv": "2e88e2f8",
+      "es_fnv": "601e3213",
+      "status": "applied"
+    },
+    {
+      "section": "CM310",
+      "resource": "talk01_jp.dat",
+      "record": 591,
+      "event": 2002263,
+      "offset": "0x1B628",
+      "jp_fnv": "5d3a4dba",
+      "es_fnv": "db661e04",
+      "status": "applied"
+    },
+    {
+      "section": "CM310",
+      "resource": "talk01_jp.dat",
+      "record": 663,
+      "event": 2002303,
+      "offset": "0x1D02C",
+      "jp_fnv": "82f32823",
+      "es_fnv": "8348892a",
+      "status": "applied"
+    },
+    {
+      "section": "CM310",
+      "resource": "talk01_jp.dat",
+      "record": 407,
+      "event": 2002163,
+      "offset": "0x169A1",
+      "jp_fnv": "8b5ba853",
+      "es_fnv": "8c092811",
+      "status": "applied"
+    },
+    {
+      "section": "CM410",
+      "resource": "talk01_jp.dat",
+      "record": 375,
+      "event": 2002144,
+      "offset": "0x16209",
+      "jp_fnv": "a3ecfa94",
+      "es_fnv": "5a5b2c6e",
+      "status": "applied"
+    },
+    {
+      "section": "CM410",
+      "resource": "talk01_jp.dat",
+      "record": 703,
+      "event": 2002324,
+      "offset": "0x1E1E6",
+      "jp_fnv": "57aef5de",
+      "es_fnv": "0656b457",
+      "status": "applied"
+    },
+    {
+      "section": "CM410",
+      "resource": "talk01_jp.dat",
+      "record": 519,
+      "event": 2002224,
+      "offset": "0x19BC1",
+      "jp_fnv": "db2cf4b1",
+      "es_fnv": "a3cdadfe",
+      "status": "applied"
+    },
+    {
+      "section": "CM410",
+      "resource": "talk01_jp.dat",
+      "record": 592,
+      "event": 2002264,
+      "offset": "0x1B6FD",
+      "jp_fnv": "ad063367",
+      "es_fnv": "14eea1ef",
+      "status": "applied"
+    },
+    {
+      "section": "CM410",
+      "resource": "talk01_jp.dat",
+      "record": 665,
+      "event": 2002304,
+      "offset": "0x1D264",
+      "jp_fnv": "0244051c",
+      "es_fnv": "a3e5a1e5",
+      "status": "applied"
+    },
+    {
+      "section": "CM410",
+      "resource": "talk01_jp.dat",
+      "record": 442,
+      "event": 2002184,
+      "offset": "0x178ED",
+      "jp_fnv": "2d3538ac",
+      "es_fnv": "ea54f042",
+      "status": "applied"
+    },
+    {
+      "section": "CM410",
+      "resource": "talk01_jp.dat",
+      "record": 628,
+      "event": 2002284,
+      "offset": "0x1C2FB",
+      "jp_fnv": "bfd7b9c2",
+      "es_fnv": "80c5a6df",
+      "status": "applied"
+    },
+    {
+      "section": "CM410",
+      "resource": "talk01_jp.dat",
+      "record": 409,
+      "event": 2002164,
+      "offset": "0x16B31",
+      "jp_fnv": "4ffb14de",
+      "es_fnv": "9b6411e1",
+      "status": "applied"
+    },
+    {
+      "section": "CM510",
+      "resource": "talk01_jp.dat",
+      "record": 347,
+      "event": 2002125,
+      "offset": "0x15254",
+      "jp_fnv": "d4b14e62",
+      "es_fnv": "0dc6f7fb",
+      "status": "blocked_original_page_count"
+    },
+    {
+      "section": "CM510",
+      "resource": "talk01_jp.dat",
+      "record": 484,
+      "event": 2002205,
+      "offset": "0x18C0B",
+      "jp_fnv": "e5f8fe8d",
+      "es_fnv": "29461885",
+      "status": "applied"
+    },
+    {
+      "section": "CM510",
+      "resource": "talk01_jp.dat",
+      "record": 444,
+      "event": 2002185,
+      "offset": "0x17A41",
+      "jp_fnv": "65a46575",
+      "es_fnv": "0172582a",
+      "status": "applied"
+    },
+    {
+      "section": "CM62B",
+      "resource": "talk01_jp.dat",
+      "record": 748,
+      "event": 2002342,
+      "offset": "0x1F4F7",
+      "jp_fnv": "1135c8e2",
+      "es_fnv": "79a5e195",
+      "status": "blocked_original_page_count"
+    },
+    {
+      "section": "CM710",
+      "resource": "talk01_jp.dat",
+      "record": 755,
+      "event": 2002347,
+      "offset": "0x1F809",
+      "jp_fnv": "bb98191e",
+      "es_fnv": "1fa8347f",
+      "status": "applied"
+    },
+    {
+      "section": "CM710",
+      "resource": "talk01_jp.dat",
+      "record": 769,
+      "event": 2002357,
+      "offset": "0x1FD1A",
+      "jp_fnv": "9d98d4ea",
+      "es_fnv": "55f64e4e",
+      "status": "applied"
+    },
+    {
+      "section": "CM710",
+      "resource": "talk01_jp.dat",
+      "record": 782,
+      "event": 2002367,
+      "offset": "0x200F5",
+      "jp_fnv": "8afc8e68",
+      "es_fnv": "339a8fd6",
+      "status": "applied"
+    },
+    {
+      "section": "CM710",
+      "resource": "talk01_jp.dat",
+      "record": 793,
+      "event": 2002377,
+      "offset": "0x203F0",
+      "jp_fnv": "04b8a5e9",
+      "es_fnv": "7afd5c95",
+      "status": "applied"
+    },
+    {
+      "section": "CM710",
+      "resource": "talk01_jp.dat",
+      "record": 803,
+      "event": 2002386,
+      "offset": "0x20654",
+      "jp_fnv": "08704651",
+      "es_fnv": "2e900f4e",
+      "status": "applied"
+    },
+    {
+      "section": "CM710",
+      "resource": "talk01_jp.dat",
+      "record": 815,
+      "event": 2002396,
+      "offset": "0x2095E",
+      "jp_fnv": "b2fea501",
+      "es_fnv": "69a9bd06",
+      "status": "applied"
+    },
+    {
+      "section": "CM710",
+      "resource": "talk01_jp.dat",
+      "record": 817,
+      "event": 2002397,
+      "offset": "0x20B02",
+      "jp_fnv": "202c8c3b",
+      "es_fnv": "85184f59",
+      "status": "applied"
+    },
+    {
+      "section": "CM910",
+      "resource": "talk01_jp.dat",
+      "record": 310,
+      "event": 2002109,
+      "offset": "0x1430C",
+      "jp_fnv": "95a62d49",
+      "es_fnv": "720f0178",
+      "status": "applied"
+    },
+    {
+      "section": "CM910",
+      "resource": "talk01_jp.dat",
+      "record": 351,
+      "event": 2002129,
+      "offset": "0x1553E",
+      "jp_fnv": "ccd58579",
+      "es_fnv": "c707c802",
+      "status": "applied"
+    },
+    {
+      "section": "CM910",
+      "resource": "talk01_jp.dat",
+      "record": 489,
+      "event": 2002209,
+      "offset": "0x1901B",
+      "jp_fnv": "c55e2bcb",
+      "es_fnv": "0141ebea",
+      "status": "applied"
+    },
+    {
+      "section": "CM910",
+      "resource": "talk01_jp.dat",
+      "record": 597,
+      "event": 2002269,
+      "offset": "0x1B9D4",
+      "jp_fnv": "2de1fded",
+      "es_fnv": "5e22f129",
+      "status": "applied"
+    },
+    {
+      "section": "CM910",
+      "resource": "talk01_jp.dat",
+      "record": 671,
+      "event": 2002309,
+      "offset": "0x1D653",
+      "jp_fnv": "8d932536",
+      "es_fnv": "45474110",
+      "status": "applied"
+    },
+    {
+      "section": "CM910",
+      "resource": "talk01_jp.dat",
+      "record": 450,
+      "event": 2002189,
+      "offset": "0x17DB3",
+      "jp_fnv": "d50a13b6",
+      "es_fnv": "afc6d945",
+      "status": "blocked_original_page_count"
+    },
+    {
+      "section": "CM910",
+      "resource": "talk01_jp.dat",
+      "record": 634,
+      "event": 2002289,
+      "offset": "0x1C7C8",
+      "jp_fnv": "4ecc04ea",
+      "es_fnv": "b7b594ff",
+      "status": "applied"
+    },
+    {
+      "section": "CM910",
+      "resource": "talk01_jp.dat",
+      "record": 414,
+      "event": 2002169,
+      "offset": "0x16F64",
+      "jp_fnv": "50e315f1",
+      "es_fnv": "1d04f6f0",
+      "status": "applied"
+    },
+    {
+      "section": "CM1010",
+      "resource": "talk01_jp.dat",
+      "record": 710,
+      "event": 2002330,
+      "offset": "0x1E692",
+      "jp_fnv": "e731bfe7",
+      "es_fnv": "0a195d9f",
+      "status": "applied"
+    },
+    {
+      "section": "CM1010",
+      "resource": "talk01_jp.dat",
+      "record": 491,
+      "event": 2002210,
+      "offset": "0x191CD",
+      "jp_fnv": "d545362c",
+      "es_fnv": "7966486a",
+      "status": "applied"
+    },
+    {
+      "section": "CM1010",
+      "resource": "talk01_jp.dat",
+      "record": 452,
+      "event": 2002190,
+      "offset": "0x17F38",
+      "jp_fnv": "ea0d7f96",
+      "es_fnv": "adab76a1",
+      "status": "applied"
+    },
+    {
+      "section": "CM1110",
+      "resource": "talk01_jp.dat",
+      "record": 567,
+      "event": 2002251,
+      "offset": "0x1B01F",
+      "jp_fnv": "fb291f36",
+      "es_fnv": "b400486a",
+      "status": "applied"
+    },
+    {
+      "section": "CM1110",
+      "resource": "talk01_jp.dat",
+      "record": 493,
+      "event": 2002211,
+      "offset": "0x193C6",
+      "jp_fnv": "6e81fcb7",
+      "es_fnv": "1102883f",
+      "status": "applied"
+    },
+    {
+      "section": "CM1110",
+      "resource": "talk01_jp.dat",
+      "record": 675,
+      "event": 2002311,
+      "offset": "0x1D8F1",
+      "jp_fnv": "da7c4cdf",
+      "es_fnv": "2a20e827",
+      "status": "applied"
+    },
+    {
+      "section": "CM1110",
+      "resource": "talk01_jp.dat",
+      "record": 454,
+      "event": 2002191,
+      "offset": "0x180C0",
+      "jp_fnv": "eb75ff1d",
+      "es_fnv": "aaa9644f",
+      "status": "applied"
+    },
+    {
+      "section": "CM1110",
+      "resource": "talk01_jp.dat",
+      "record": 416,
+      "event": 2002171,
+      "offset": "0x170B7",
+      "jp_fnv": "6878bbca",
+      "es_fnv": "17fba66f",
+      "status": "applied"
+    },
+    {
+      "section": "CM1210",
+      "resource": "talk01_jp.dat",
+      "record": 714,
+      "event": 2002332,
+      "offset": "0x1E9C0",
+      "jp_fnv": "aba9b311",
+      "es_fnv": "3b741b65",
+      "status": "applied"
+    },
+    {
+      "section": "CM1210",
+      "resource": "talk01_jp.dat",
+      "record": 495,
+      "event": 2002212,
+      "offset": "0x1957A",
+      "jp_fnv": "51c635f2",
+      "es_fnv": "cb0a66a8",
+      "status": "blocked_original_page_count"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk01_jp.dat",
+      "record": 23,
+      "event": 2002814,
+      "offset": "0x7B29",
+      "jp_fnv": "09b31595",
+      "es_fnv": "1c09cbcb",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk01_jp.dat",
+      "record": 88,
+      "event": 2002098,
+      "offset": "0xB33D",
+      "jp_fnv": "07100078",
+      "es_fnv": "f8ac4be6",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk01_jp.dat",
+      "record": 200,
+      "event": 2002651,
+      "offset": "0x10BD3",
+      "jp_fnv": "8e9156b9",
+      "es_fnv": "d45647db",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk01_jp.dat",
+      "record": 361,
+      "event": 2002133,
+      "offset": "0x15B96",
+      "jp_fnv": "b38d627c",
+      "es_fnv": "9c65bfce",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk01_jp.dat",
+      "record": 485,
+      "event": 2002206,
+      "offset": "0x18CBA",
+      "jp_fnv": "8223826b",
+      "es_fnv": "a583a695",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk01_jp.dat",
+      "record": 487,
+      "event": 2002207,
+      "offset": "0x18E4E",
+      "jp_fnv": "b3bda7bc",
+      "es_fnv": "65d1a231",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk01_jp.dat",
+      "record": 532,
+      "event": 2002233,
+      "offset": "0x1A32F",
+      "jp_fnv": "73026989",
+      "es_fnv": "e93eb821",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk01_jp.dat",
+      "record": 632,
+      "event": 2002286,
+      "offset": "0x1C59B",
+      "jp_fnv": "fcef7fa5",
+      "es_fnv": "d0e192fb",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk01_jp.dat",
+      "record": 669,
+      "event": 2002306,
+      "offset": "0x1D4E5",
+      "jp_fnv": "fa27f4c1",
+      "es_fnv": "e727d57a",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk01_jp.dat",
+      "record": 716,
+      "event": 2002333,
+      "offset": "0x1EB5D",
+      "jp_fnv": "438c7e79",
+      "es_fnv": "e3ebfc32",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk01_jp.dat",
+      "record": 720,
+      "event": 2002620,
+      "offset": "0x1ECCB",
+      "jp_fnv": "340c4581",
+      "es_fnv": "c126b2c4",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk01_jp.dat",
+      "record": 821,
+      "event": 2002401,
+      "offset": "0x20BA0",
+      "jp_fnv": "0f2718a6",
+      "es_fnv": "c054c057",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk01_jp.dat",
+      "record": 828,
+      "event": 2002406,
+      "offset": "0x20EEF",
+      "jp_fnv": "9ae40f23",
+      "es_fnv": "01bb027a",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk01_jp.dat",
+      "record": 830,
+      "event": 2002407,
+      "offset": "0x210CE",
+      "jp_fnv": "5bd51c48",
+      "es_fnv": "acbf6450",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk01_jp.dat",
+      "record": 835,
+      "event": 2002411,
+      "offset": "0x2130B",
+      "jp_fnv": "d3bb10ed",
+      "es_fnv": "635c6269",
+      "status": "applied"
+    }
+  ],
+  "start": [
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 998,
+      "event": 2002900,
+      "offset": "0x196AA",
+      "jp_fnv": "8fa738f4",
+      "es_fnv": "b2f390d8",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 999,
+      "event": 2002901,
+      "offset": "0x196E2",
+      "jp_fnv": "fe7e22bc",
+      "es_fnv": "cf61fd29",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1001,
+      "event": 2002903,
+      "offset": "0x197EA",
+      "jp_fnv": "6434b528",
+      "es_fnv": "9de57549",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1003,
+      "event": 2002910,
+      "offset": "0x198DC",
+      "jp_fnv": "4f2aeec6",
+      "es_fnv": "a3b2fa77",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1004,
+      "event": 2002911,
+      "offset": "0x1993C",
+      "jp_fnv": "aa8960ce",
+      "es_fnv": "04a6534c",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1005,
+      "event": 2002912,
+      "offset": "0x199B8",
+      "jp_fnv": "4576c4d3",
+      "es_fnv": "4636903c",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1006,
+      "event": 2002913,
+      "offset": "0x19A3E",
+      "jp_fnv": "585f4a14",
+      "es_fnv": "51556ee3",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1007,
+      "event": 2002914,
+      "offset": "0x19AB4",
+      "jp_fnv": "68c527b8",
+      "es_fnv": "628d6269",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1260,
+      "event": 3004002,
+      "offset": "0x27699",
+      "jp_fnv": "3630eb8a",
+      "es_fnv": "0b055ddd",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1262,
+      "event": 3010002,
+      "offset": "0x277B2",
+      "jp_fnv": "497f2ac1",
+      "es_fnv": "0b055ddd",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1275,
+      "event": 3006011,
+      "offset": "0x27D67",
+      "jp_fnv": "4a0e42a8",
+      "es_fnv": "868f7bca",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1280,
+      "event": 3007011,
+      "offset": "0x27FE4",
+      "jp_fnv": "4a0e42a8",
+      "es_fnv": "868f7bca",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1283,
+      "event": 3008011,
+      "offset": "0x28197",
+      "jp_fnv": "4a0e42a8",
+      "es_fnv": "868f7bca",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1286,
+      "event": 3009011,
+      "offset": "0x2834C",
+      "jp_fnv": "4a0e42a8",
+      "es_fnv": "868f7bca",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1292,
+      "event": 3014103,
+      "offset": "0x28631",
+      "jp_fnv": "ce9ac870",
+      "es_fnv": "a0a3fa9a",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1328,
+      "event": 3032002,
+      "offset": "0x29B5B",
+      "jp_fnv": "b8ec8b96",
+      "es_fnv": "d2b2d251",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1329,
+      "event": 3033000,
+      "offset": "0x29BBD",
+      "jp_fnv": "702dba33",
+      "es_fnv": "501801f4",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1330,
+      "event": 3033100,
+      "offset": "0x29C4E",
+      "jp_fnv": "bd7773f3",
+      "es_fnv": "651f8f64",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1331,
+      "event": 3033101,
+      "offset": "0x29D0D",
+      "jp_fnv": "7fa5f2d8",
+      "es_fnv": "c4c441da",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1332,
+      "event": 3033102,
+      "offset": "0x29DCA",
+      "jp_fnv": "de8574a1",
+      "es_fnv": "cb44f92b",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1333,
+      "event": 3033103,
+      "offset": "0x29E87",
+      "jp_fnv": "ccf8c1a8",
+      "es_fnv": "4fd1dc7b",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1334,
+      "event": 3033104,
+      "offset": "0x29F34",
+      "jp_fnv": "7817b2c1",
+      "es_fnv": "822a2760",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1335,
+      "event": 3033105,
+      "offset": "0x29FE9",
+      "jp_fnv": "0b132b79",
+      "es_fnv": "03f2341a",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1336,
+      "event": 3033106,
+      "offset": "0x2A08E",
+      "jp_fnv": "b90b9c14",
+      "es_fnv": "b51391ca",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1337,
+      "event": 3033107,
+      "offset": "0x2A133",
+      "jp_fnv": "fd55a504",
+      "es_fnv": "a999495d",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1338,
+      "event": 3033108,
+      "offset": "0x2A1EC",
+      "jp_fnv": "f7dcc0bb",
+      "es_fnv": "65f64236",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1339,
+      "event": 3033109,
+      "offset": "0x2A29B",
+      "jp_fnv": "81222cb8",
+      "es_fnv": "db8d4090",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1340,
+      "event": 3033110,
+      "offset": "0x2A34A",
+      "jp_fnv": "7c4c648d",
+      "es_fnv": "c0eeaaea",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1341,
+      "event": 3033111,
+      "offset": "0x2A3FD",
+      "jp_fnv": "50aeba84",
+      "es_fnv": "9a56763b",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1342,
+      "event": 3033112,
+      "offset": "0x2A498",
+      "jp_fnv": "7debce92",
+      "es_fnv": "4b01e49d",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1343,
+      "event": 3033113,
+      "offset": "0x2A53F",
+      "jp_fnv": "3a7aef24",
+      "es_fnv": "adf8b8f8",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1344,
+      "event": 3033114,
+      "offset": "0x2A5F0",
+      "jp_fnv": "6b3fbb79",
+      "es_fnv": "d57f36c7",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1345,
+      "event": 3033115,
+      "offset": "0x2A691",
+      "jp_fnv": "31824100",
+      "es_fnv": "5db6931b",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1346,
+      "event": 3033200,
+      "offset": "0x2A73A",
+      "jp_fnv": "ca652526",
+      "es_fnv": "f7777ee0",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1347,
+      "event": 3033300,
+      "offset": "0x2A7B4",
+      "jp_fnv": "f25762bd",
+      "es_fnv": "6e6c269a",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1348,
+      "event": 3033400,
+      "offset": "0x2A855",
+      "jp_fnv": "2c2cbd0f",
+      "es_fnv": "64a5cfca",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1349,
+      "event": 3034000,
+      "offset": "0x2A8C5",
+      "jp_fnv": "189dd151",
+      "es_fnv": "91728c03",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1353,
+      "event": 3036002,
+      "offset": "0x2AB0A",
+      "jp_fnv": "a2c83c30",
+      "es_fnv": "d041536e",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1355,
+      "event": 3036011,
+      "offset": "0x2ABB1",
+      "jp_fnv": "4f18a74b",
+      "es_fnv": "aad45243",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1358,
+      "event": 3037002,
+      "offset": "0x2B009",
+      "jp_fnv": "ba935364",
+      "es_fnv": "a150d114",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1362,
+      "event": 3038002,
+      "offset": "0x2B454",
+      "jp_fnv": "3c0298b1",
+      "es_fnv": "9e3f077e",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1385,
+      "event": 4000002,
+      "offset": "0x2B95C",
+      "jp_fnv": "ca2a0c44",
+      "es_fnv": "ff702d0f",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1388,
+      "event": 4500002,
+      "offset": "0x2BAFB",
+      "jp_fnv": "4134593f",
+      "es_fnv": "ba6e0d17",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1393,
+      "event": 4500007,
+      "offset": "0x2BE04",
+      "jp_fnv": "0021a2cf",
+      "es_fnv": "60b85274",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1394,
+      "event": 4500008,
+      "offset": "0x2BE46",
+      "jp_fnv": "6e478e52",
+      "es_fnv": "d012ddfa",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1395,
+      "event": 4500009,
+      "offset": "0x2BE90",
+      "jp_fnv": "f0a55c20",
+      "es_fnv": "508837ce",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1396,
+      "event": 4500010,
+      "offset": "0x2BF02",
+      "jp_fnv": "2a678dca",
+      "es_fnv": "fc41df48",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1398,
+      "event": 4500012,
+      "offset": "0x2C009",
+      "jp_fnv": "184b4e46",
+      "es_fnv": "11b934be",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1399,
+      "event": 4500013,
+      "offset": "0x2C075",
+      "jp_fnv": "e41f274a",
+      "es_fnv": "b886a101",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1401,
+      "event": 4500015,
+      "offset": "0x2C121",
+      "jp_fnv": "a73a8772",
+      "es_fnv": "2fccf322",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1402,
+      "event": 4500016,
+      "offset": "0x2C181",
+      "jp_fnv": "f8d5af2a",
+      "es_fnv": "bdaf5c53",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1403,
+      "event": 4500017,
+      "offset": "0x2C1F1",
+      "jp_fnv": "4e3f74a6",
+      "es_fnv": "9337c920",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1404,
+      "event": 4500018,
+      "offset": "0x2C26D",
+      "jp_fnv": "ff4e70c1",
+      "es_fnv": "806e1680",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1405,
+      "event": 4500019,
+      "offset": "0x2C2CB",
+      "jp_fnv": "76416762",
+      "es_fnv": "fe1ce738",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1406,
+      "event": 4500020,
+      "offset": "0x2C32D",
+      "jp_fnv": "73c130b3",
+      "es_fnv": "95fbac07",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1407,
+      "event": 4500021,
+      "offset": "0x2C36D",
+      "jp_fnv": "a9c4ba49",
+      "es_fnv": "ae61739a",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1408,
+      "event": 4500022,
+      "offset": "0x2C3CD",
+      "jp_fnv": "f1d652e9",
+      "es_fnv": "29c22190",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1409,
+      "event": 4500023,
+      "offset": "0x2C439",
+      "jp_fnv": "00699089",
+      "es_fnv": "d3875876",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1411,
+      "event": 4500025,
+      "offset": "0x2C4D5",
+      "jp_fnv": "5fa51c05",
+      "es_fnv": "44acc2cd",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1412,
+      "event": 4500026,
+      "offset": "0x2C50B",
+      "jp_fnv": "405d7221",
+      "es_fnv": "9e0cd65b",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1413,
+      "event": 4500027,
+      "offset": "0x2C575",
+      "jp_fnv": "e731f892",
+      "es_fnv": "57dd8b52",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1414,
+      "event": 4500028,
+      "offset": "0x2C5D1",
+      "jp_fnv": "a8aa396a",
+      "es_fnv": "440c505a",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1416,
+      "event": 4500030,
+      "offset": "0x2C6C4",
+      "jp_fnv": "7bc9282a",
+      "es_fnv": "23b802e9",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1425,
+      "event": 4601020,
+      "offset": "0x2D0E7",
+      "jp_fnv": "a66c6d00",
+      "es_fnv": "b63cf9dc",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1426,
+      "event": 4601030,
+      "offset": "0x2D149",
+      "jp_fnv": "aa36e941",
+      "es_fnv": "c5625847",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1427,
+      "event": 4601040,
+      "offset": "0x2D1AB",
+      "jp_fnv": "8a485f8a",
+      "es_fnv": "8d5a9c02",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1428,
+      "event": 4601050,
+      "offset": "0x2D20D",
+      "jp_fnv": "630806d3",
+      "es_fnv": "b5af89dd",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1429,
+      "event": 4601060,
+      "offset": "0x2D26F",
+      "jp_fnv": "f521ddd4",
+      "es_fnv": "312d71a0",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1430,
+      "event": 4601070,
+      "offset": "0x2D2D1",
+      "jp_fnv": "a40937e5",
+      "es_fnv": "d2b0118b",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1431,
+      "event": 4601080,
+      "offset": "0x2D333",
+      "jp_fnv": "556f728e",
+      "es_fnv": "e1dac6d6",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1432,
+      "event": 4601090,
+      "offset": "0x2D395",
+      "jp_fnv": "611b78e7",
+      "es_fnv": "6142d821",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1433,
+      "event": 4601100,
+      "offset": "0x2D3F7",
+      "jp_fnv": "2c313e8f",
+      "es_fnv": "b41a58aa",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1435,
+      "event": 4601112,
+      "offset": "0x2D601",
+      "jp_fnv": "2e05457c",
+      "es_fnv": "8119cdcf",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1436,
+      "event": 4602010,
+      "offset": "0x2D67D",
+      "jp_fnv": "573ca41c",
+      "es_fnv": "f1dd27c5",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1437,
+      "event": 4602020,
+      "offset": "0x2D6D9",
+      "jp_fnv": "c589923d",
+      "es_fnv": "e5d021dd",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1438,
+      "event": 4602030,
+      "offset": "0x2D72F",
+      "jp_fnv": "624d3571",
+      "es_fnv": "1bf8a1cc",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1439,
+      "event": 4602040,
+      "offset": "0x2D789",
+      "jp_fnv": "8698abb4",
+      "es_fnv": "dcc16a72",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1440,
+      "event": 4602050,
+      "offset": "0x2D7CD",
+      "jp_fnv": "266f2130",
+      "es_fnv": "58bcf46b",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1441,
+      "event": 4602060,
+      "offset": "0x2D811",
+      "jp_fnv": "42a4d633",
+      "es_fnv": "5d7c2559",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1442,
+      "event": 4602070,
+      "offset": "0x2D875",
+      "jp_fnv": "47d74033",
+      "es_fnv": "73317324",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1443,
+      "event": 4602080,
+      "offset": "0x2D8B5",
+      "jp_fnv": "c72a5245",
+      "es_fnv": "88151250",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1444,
+      "event": 4602090,
+      "offset": "0x2D931",
+      "jp_fnv": "53d80a14",
+      "es_fnv": "c3754ed5",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1445,
+      "event": 4602100,
+      "offset": "0x2D995",
+      "jp_fnv": "6497b584",
+      "es_fnv": "6f645892",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1446,
+      "event": 4603010,
+      "offset": "0x2D9FB",
+      "jp_fnv": "1da8c8a3",
+      "es_fnv": "4c4c7383",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1447,
+      "event": 4603020,
+      "offset": "0x2DA61",
+      "jp_fnv": "5e156e6f",
+      "es_fnv": "4bec3d82",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1448,
+      "event": 4603030,
+      "offset": "0x2DAB9",
+      "jp_fnv": "b1af716d",
+      "es_fnv": "5925c723",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1449,
+      "event": 4603040,
+      "offset": "0x2DB1B",
+      "jp_fnv": "2191ec72",
+      "es_fnv": "de3574cc",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1450,
+      "event": 4603050,
+      "offset": "0x2DB61",
+      "jp_fnv": "ab8eb12b",
+      "es_fnv": "4caf553d",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1451,
+      "event": 4604010,
+      "offset": "0x2DBB9",
+      "jp_fnv": "fb7c46c2",
+      "es_fnv": "2b6a836e",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1452,
+      "event": 4604020,
+      "offset": "0x2DC23",
+      "jp_fnv": "85e8dbcd",
+      "es_fnv": "d8c06f4b",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1453,
+      "event": 4604030,
+      "offset": "0x2DC9D",
+      "jp_fnv": "c5f215f7",
+      "es_fnv": "e19c6b5f",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1454,
+      "event": 4604040,
+      "offset": "0x2DD03",
+      "jp_fnv": "66e18609",
+      "es_fnv": "b251fd6e",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1455,
+      "event": 4604050,
+      "offset": "0x2DD6D",
+      "jp_fnv": "b76b7698",
+      "es_fnv": "43c69c86",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1456,
+      "event": 4605010,
+      "offset": "0x2DDCF",
+      "jp_fnv": "1e243a58",
+      "es_fnv": "66373edc",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1460,
+      "event": 4605050,
+      "offset": "0x2DF9D",
+      "jp_fnv": "8f158c10",
+      "es_fnv": "ad1353d5",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1461,
+      "event": 4700001,
+      "offset": "0x2DFFB",
+      "jp_fnv": "238b828e",
+      "es_fnv": "11fb8a3b",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1473,
+      "event": 4802002,
+      "offset": "0x2EA73",
+      "jp_fnv": "eb12af8c",
+      "es_fnv": "e7e04ceb",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1474,
+      "event": 4802003,
+      "offset": "0x2EAAD",
+      "jp_fnv": "0de60f43",
+      "es_fnv": "d39fb1b7",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1475,
+      "event": 4802004,
+      "offset": "0x2EAEB",
+      "jp_fnv": "54ac816b",
+      "es_fnv": "99aa8834",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1476,
+      "event": 4802005,
+      "offset": "0x2EB2D",
+      "jp_fnv": "6dcf337a",
+      "es_fnv": "6141a978",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1477,
+      "event": 4802006,
+      "offset": "0x2EB5F",
+      "jp_fnv": "78536527",
+      "es_fnv": "33b0e7c5",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1478,
+      "event": 4802007,
+      "offset": "0x2EB97",
+      "jp_fnv": "5143849a",
+      "es_fnv": "6f116ef5",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1479,
+      "event": 4802008,
+      "offset": "0x2EC01",
+      "jp_fnv": "71c86334",
+      "es_fnv": "5a1733fd",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1480,
+      "event": 4802009,
+      "offset": "0x2EC45",
+      "jp_fnv": "afa5c2ee",
+      "es_fnv": "abb21bcc",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1481,
+      "event": 4802010,
+      "offset": "0x2EC8F",
+      "jp_fnv": "3dab111c",
+      "es_fnv": "28feba86",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1483,
+      "event": 4804002,
+      "offset": "0x2ED13",
+      "jp_fnv": "103ad3bd",
+      "es_fnv": "52cf2619",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1484,
+      "event": 4804003,
+      "offset": "0x2ED57",
+      "jp_fnv": "59d1b015",
+      "es_fnv": "2ac0b62e",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1486,
+      "event": 4804005,
+      "offset": "0x2EDC5",
+      "jp_fnv": "fe143e8e",
+      "es_fnv": "edc084bc",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1487,
+      "event": 4804006,
+      "offset": "0x2EDF5",
+      "jp_fnv": "a9e3f272",
+      "es_fnv": "4c1941f1",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1488,
+      "event": 4804007,
+      "offset": "0x2EE3F",
+      "jp_fnv": "3803720e",
+      "es_fnv": "c210fee9",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1489,
+      "event": 4804008,
+      "offset": "0x2EE77",
+      "jp_fnv": "6175fadd",
+      "es_fnv": "294f6d82",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1491,
+      "event": 4804010,
+      "offset": "0x2EEF1",
+      "jp_fnv": "76d02f4b",
+      "es_fnv": "60ce7a38",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1502,
+      "event": 4902001,
+      "offset": "0x2F363",
+      "jp_fnv": "d7afa099",
+      "es_fnv": "b66986eb",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1504,
+      "event": 4902003,
+      "offset": "0x2F3FB",
+      "jp_fnv": "087102a6",
+      "es_fnv": "a2ac0e56",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1505,
+      "event": 4902004,
+      "offset": "0x2F459",
+      "jp_fnv": "a2b027ba",
+      "es_fnv": "6aebda02",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1506,
+      "event": 4902005,
+      "offset": "0x2F4B1",
+      "jp_fnv": "2bbec871",
+      "es_fnv": "388bb1d6",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1507,
+      "event": 4902006,
+      "offset": "0x2F4F7",
+      "jp_fnv": "626b4d7c",
+      "es_fnv": "a7b3c186",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1508,
+      "event": 4902007,
+      "offset": "0x2F52F",
+      "jp_fnv": "1d779e75",
+      "es_fnv": "c8f970b0",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1509,
+      "event": 4902008,
+      "offset": "0x2F58F",
+      "jp_fnv": "d642a819",
+      "es_fnv": "212ad83d",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1511,
+      "event": 4902010,
+      "offset": "0x2F627",
+      "jp_fnv": "8885cbfd",
+      "es_fnv": "39fbc165",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1513,
+      "event": 4606020,
+      "offset": "0x2F78D",
+      "jp_fnv": "ab3a337a",
+      "es_fnv": "604f97a7",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1514,
+      "event": 4606030,
+      "offset": "0x2F7E9",
+      "jp_fnv": "899fe1e5",
+      "es_fnv": "5afcc532",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1515,
+      "event": 4606040,
+      "offset": "0x2F845",
+      "jp_fnv": "18627908",
+      "es_fnv": "b90057f5",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1516,
+      "event": 4606050,
+      "offset": "0x2F8A1",
+      "jp_fnv": "63ce667b",
+      "es_fnv": "88204130",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1517,
+      "event": 4606060,
+      "offset": "0x2F8FD",
+      "jp_fnv": "b69e9146",
+      "es_fnv": "1f34fa13",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1518,
+      "event": 4606070,
+      "offset": "0x2F959",
+      "jp_fnv": "18e064c1",
+      "es_fnv": "1766917e",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1519,
+      "event": 4606080,
+      "offset": "0x2F9B5",
+      "jp_fnv": "d560b024",
+      "es_fnv": "d127f601",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1520,
+      "event": 4606090,
+      "offset": "0x2FA11",
+      "jp_fnv": "41041177",
+      "es_fnv": "045de15c",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1521,
+      "event": 4606100,
+      "offset": "0x2FA6D",
+      "jp_fnv": "7f9d1e42",
+      "es_fnv": "b0c7d3c0",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1523,
+      "event": 4606112,
+      "offset": "0x2FC4F",
+      "jp_fnv": "882d0547",
+      "es_fnv": "ec2ddf52",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1525,
+      "event": 4607020,
+      "offset": "0x2FDF5",
+      "jp_fnv": "18b50aae",
+      "es_fnv": "713a4bb1",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1526,
+      "event": 4607030,
+      "offset": "0x2FE53",
+      "jp_fnv": "4f5f3bdf",
+      "es_fnv": "6fea518c",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1527,
+      "event": 4607040,
+      "offset": "0x2FEB1",
+      "jp_fnv": "6d75921c",
+      "es_fnv": "e506b58b",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1528,
+      "event": 4607050,
+      "offset": "0x2FF0F",
+      "jp_fnv": "a3897e4d",
+      "es_fnv": "3c3502b6",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1529,
+      "event": 4607060,
+      "offset": "0x2FF6D",
+      "jp_fnv": "26ec7042",
+      "es_fnv": "1c325e6d",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1530,
+      "event": 4607070,
+      "offset": "0x2FFCB",
+      "jp_fnv": "0406b463",
+      "es_fnv": "77ad3848",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1531,
+      "event": 4607080,
+      "offset": "0x30029",
+      "jp_fnv": "f567ea90",
+      "es_fnv": "978cbc17",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1532,
+      "event": 4607090,
+      "offset": "0x30087",
+      "jp_fnv": "15731921",
+      "es_fnv": "ad849e62",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1533,
+      "event": 4607100,
+      "offset": "0x300E5",
+      "jp_fnv": "af716669",
+      "es_fnv": "a29c30bc",
+      "status": "applied"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": 1535,
+      "event": 4607112,
+      "offset": "0x30313",
+      "jp_fnv": "58eb694c",
+      "es_fnv": "fe307a40",
+      "status": "applied"
+    }
+  ],
+  "dlc": [
+    {
+      "section": "DLC12",
+      "resource": "talk00.dat",
+      "record": 954,
+      "event": 2002900,
+      "offset": "0x1997B",
+      "jp_fnv": "c81ff446",
+      "es_fnv": "f72a1ff2",
+      "status": "applied"
+    },
+    {
+      "section": "DLC12",
+      "resource": "talk00.dat",
+      "record": 955,
+      "event": 2002901,
+      "offset": "0x199E9",
+      "jp_fnv": "e28e7bfd",
+      "es_fnv": "72c85f1d",
+      "status": "applied"
+    },
+    {
+      "section": "DLC12",
+      "resource": "talk00.dat",
+      "record": 957,
+      "event": 2002903,
+      "offset": "0x19B0B",
+      "jp_fnv": "d5c52da7",
+      "es_fnv": "0c09729a",
+      "status": "applied"
+    },
+    {
+      "section": "DLC12",
+      "resource": "talk00.dat",
+      "record": 959,
+      "event": 2002910,
+      "offset": "0x19C15",
+      "jp_fnv": "4e205819",
+      "es_fnv": "6d3e2de0",
+      "status": "applied"
+    },
+    {
+      "section": "DLC12",
+      "resource": "talk00.dat",
+      "record": 960,
+      "event": 2002911,
+      "offset": "0x19C95",
+      "jp_fnv": "de81cc8a",
+      "es_fnv": "bd92c25f",
+      "status": "applied"
+    },
+    {
+      "section": "DLC12",
+      "resource": "talk00.dat",
+      "record": 961,
+      "event": 2002912,
+      "offset": "0x19D11",
+      "jp_fnv": "3fe514ba",
+      "es_fnv": "b2d3b0bd",
+      "status": "applied"
+    },
+    {
+      "section": "DLC12",
+      "resource": "talk00.dat",
+      "record": 963,
+      "event": 2002914,
+      "offset": "0x19E09",
+      "jp_fnv": "6710000d",
+      "es_fnv": "c4ea9d4a",
+      "status": "applied"
+    }
+  ]
+}
