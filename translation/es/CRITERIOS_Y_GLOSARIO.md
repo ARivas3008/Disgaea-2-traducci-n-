@@ -219,3 +219,7 @@ Estas reglas prevalecen sobre las propuestas históricas de lotes anteriores: �
 
 ## Vigencia editorial V24
 Mantener los motivos 約束 = promesa, 契約 = contrato, 血のつながり = lazos de sangre, 心のつながり = lazos del corazón. 不戦勝 = victoria sin combatir (no inferir incomparecencia); 南無 = Namu en la recitación cómica de Tink (provisional, revisar alusión budista); 心眼 = ojo interior; ケジメをつける = asumir responsabilidad en el episodio 5; ダーク太陽 = Sol Oscuro. Etna y Axel: ustedes, Rozalin: vosotros cuando se dirige al plural; preservar variantes de habla y apodos. No fijar definitivamente nombres de objetos ni gozaru sin cotejo ulterior.
+
+
+## Vigencia editorial V25
+良心 = conciencia moral (diferente de 意識 = conciencia en sentido de conocimiento). なりそこないの人間 = humano malogrado (adaptación provisional; comprobar coherencia global); 昏睡状態 = coma; 邪悪なる波動 = emanación maligna; 何周目 = vuelta del juego. Reforzar los ecos del episodio 3 en el episodio final, el contraste entre promesa y contrato y el tema de no perderse a uno mismo. Etna conserva usted con Laharl cuando habla respetuosamente; Axel utiliza ustedes. La fórmula gozaru y los nombres de ataques requieren cotejo cultural/técnico posterior.

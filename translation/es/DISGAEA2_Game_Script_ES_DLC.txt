@@ -2716,7 +2716,7 @@ Adell: No, no es precisamente eso lo que quería decir...
 Nijiranger (azul): ¡Rojo! ¡Hay niños entre los demonios!
 Nijiranger (rojo): ¡No debemos dejarnos engañar por su aspecto infantil! ¡Son demonios! ¿Has olvidado el combate anterior? ¡No debemos bajar la guardia ni ante mujeres ni ante niños!
 Rozalin: Oíd, vosotros. ¿Cómo es que os hacéis llamar Nijiranger y solo sois cinco...?
-Adell: O-oye. Mejor no te acerques sin cuidado.
+Adell: O-oye. Mejor no te acerques así como así.
 Nijiranger (verde): ¡¿Ih?! ¡¡N-no te acerques!!
 Rozalin: ¿Hm? ¿Qué pretendéis con esto?
 Nijiranger (verde): ¡R-Rojo! ¡¡El poder de la justicia no funciona!!
@@ -2729,27 +2729,27 @@ Nijiranger (rojo): ¡E-el Escuadrón Arcoíris Nijiranger no puede perder contra
 Nijiranger (rojo): U-ugh... ¿Seguimos vivos...?
 Hanako: Decías que mostrar compasión no era tu manera de luchar, pero bien que les has dejado con vida.
 Taro: ¡Qué bueno eres, hermano!
-Adell: Matar sin necesidad tampoco es mi manera de actuar. ...Eso es todo.
+Adell: Matar sin necesidad tampoco es mi manera de luchar. ...Eso es todo.
 Nijiranger (rojo): Grr... ¡Recibir clemencia de un demonio es la mayor humillación para un defensor de la justicia!
 Adell: Entonces no te preocupes. Soy humano.
 Nijiranger (rojo): ¡No mientas! ¡El radar de demonios que llevo incorporado en el pecho dice que eres un demonio!
 Hanako: ¿No estará estropeado? ¡Mi hermano no puede ser un demonio!
-Taro: ¡Eso! La maldición del rey demonio Zenon no tiene efecto sobre Adell. ¡No puede haberse convertido en demonio!
+Taro: ¡Eso! La maldición del rey demonio Zenon no tiene efecto sobre mi hermano Adell. ¡No puede haberse convertido en demonio!
 Adell: Así es. Si ya lo has entendido, desaparece de una vez.
 Nijiranger (rojo): ¡Maldición! ¡Esto no acaba aquí! ¡Hay que reclutar nuevos miembros urgentemente! ¡Conseguiremos a dos integrantes más y completaremos el verdadero Escuadrón Nijiranger!
-Rozalin: Necios. Eso les ocurre por llamarse Nijiranger sin reunir los siete colores.
+Rozalin: Necios. Eso os ocurre por llamaros Nijiranger sin reunir los siete colores.
 Tink: Cuánto insiste en eso, alteza. ¿No será usted en secreto una aficionada a las series de superhéroes?
 Mujer enmascarada: ...
-Adell: Usted...
+Adell: Tú...
 Mujer enmascarada: ...Volvemos a encontrarnos. ¿Os ha sido útil la flauta mágica que os entregué...?
-Adell: B-bueno, sí... ¿Qué hace usted aquí?
+Adell: B-bueno, sí... ¿Qué haces aquí?
 Mujer enmascarada: ...Soy subordinada del rey demonio Zenon. No debería resultar extraño que me encuentre aquí...
 Rozalin: Mi padre... ¡¿Ha venido mi padre?!
 Mujer enmascarada: ...Vuestra alteza lo sabrá si gana el torneo... Con todo, quién habría imaginado que vuestra alteza participaría. El señor Zenon se sorprenderá sobremanera...
 Rozalin: E-espera. ¿Podrías mantener en secreto mi participación? Si mi padre supiera que estoy aquí, quizá decidiera ocultarse... Por eso...
 Mujer enmascarada: ...Entendido. Acataré los deseos de vuestra alteza...
 Adell: Qué raro... Para ser subordinada de Zenon, parece buena persona.
-Tink: Entre los subordinados del señor Zenon hay demonios de pura cepa como yo y humanos a medio hacer cuyo aspecto ha sido transformado en el de un demonio. Si ella es una de estos últimos, no sería extraño que aún conservara su conciencia. Después de todo, el señor Zenon todavía no ha arrebatado por completo la conciencia a todos los humanos.
+Tink: Entre los subordinados del señor Zenon hay demonios de pura cepa como yo y humanos malogrados a quienes se les ha dado aspecto de demonio. Si ella es una de estos últimos, no sería extraño que aún conservara su conciencia moral. Después de todo, el señor Zenon todavía no ha arrebatado por completo la conciencia moral a todos los humanos.
 Adell: Ya veo... Quizá ella también sea una víctima.
 
 ========================================================================
@@ -2757,26 +2757,26 @@ Adell: Ya veo... Quizá ella también sea una víctima.
 ========================================================================
 
 [Evento 706 | talk07_jp.dat | registro 930 | 0x2C4CF | 1 ocurrencia]
-Adell: (Por fin las semifinales. Solo dos victorias más para ganar el torneo...) (Con dos victorias más llegaré hasta el rey demonio Zenon... Falta poco...) (Con solo derrotar a Zenon podré devolver a mi familia... a todos su condición humana.) (Recuperarán su aspecto, sus recuerdos, su conciencia... ¡Todo!) (Para eso he seguido luchando. Desde niño, durante todos estos años...) (...) (Pero ¿por qué...? ¿Qué necesidad tengo de dudar a estas alturas?)
+Adell: (Por fin las semifinales. Solo dos victorias más para ganar el torneo...) (Con dos victorias más llegaré hasta el rey demonio Zenon... Falta poco...) (Con solo derrotar a Zenon podré devolver a mi familia... a todos su condición humana.) (Recuperarán su aspecto, sus recuerdos, su conciencia moral... ¡Todo!) (Para eso he seguido luchando. Desde niño, durante todos estos años...) (...) (Pero ¿por qué...? ¿Qué necesidad tengo de dudar a estas alturas?)
 Rozalin: (Dos victorias más...) (El encuentro con mi padre, con el que llevo soñando desde mi niñez, por fin se hará realidad...) (...) (Y, sin embargo, ¿qué es esta incertidumbre que albergo en mi corazón? Voy a conocer a mi padre, a quien tanto he deseado ver...) (Después de todo, ¿temo acaso el encuentro entre mi padre y Adell y sus compañeros...?)
-Axel: ¡Habéis hecho bien en llegar hasta la semifinal! ¡No esperaba menos de mi eterno rival!
+Axel: ¡Han conseguido llegar hasta la semifinal! ¡No esperaba menos de mi eterno rival!
 Adell: ¿Quién se ha convertido en tu rival? ¿Y cuándo?
 Axel: ¡Peeero esto se acaba aquí! ¡Tu próximo adversario no es cualquiera! ¡La superasesina de la aldea de Yukishirabe! ¡¡La kunoichi de la aniquilación, Yukimaru!!
 Yukimaru: No deseaba combatir contra vosotros, gozaru, mas si este es nuestro destino, no cabe evitarlo. Al menos, conforme al espíritu del bushidō, os solicito un combate en buena lid, gozaru.
 Adell: Hum. Menuda cara tienes para hablar de buena lid. ¿Pretendes que haga como si el ataque a traición de anoche no hubiera ocurrido?
 Yukimaru: ¿Ataque a traición? ¿De qué habláis, gozaru?
 Rozalin: No te hagas la desentendida, cobarde. ¿No atentaste contra mi vida?
-Yukimaru: ¡D-de ningún modo, gozaru! ¡Servidora no tiene recuerdo alguno de haber atacado a nadie a traición! ¡Os ruego que no me acuséis sin fundamento!
+Yukimaru: ¡D-de ningún modo, gozaru! ¡Servidora no recuerda haber atacado a nadie a traición, gozaru! ¡Os ruego que no me acuséis sin fundamento!
 Adell: ...¿De verdad no sabe nada? ¿Qué está pasando?
 Rozalin: ¿Acaso existe otra Yukimaru que atenta contra mi vida? ¿O posee dos personalidades, como Tink...?
-Yukimaru: ¡Ya lo he comprendido! ¡Pretendéis confundirme con vuestras acusaciones, gozaru! ¡Por poco caigo en la trampa, gozaru! ¡Así que el combate ya había comenzado! ¡En tal caso, preparaos una vez más! ¡Para cumplir mi misión, servidora se alzará con la victoria, gozaru!
+Yukimaru: ¡Ya lo he comprendido! ¡Pretendéis confundirme con vuestras acusaciones, gozaru! ¡Por poco caigo en la trampa, gozaru! ¡Así que el combate ya había comenzado, gozaru! ¡En tal caso, preparaos una vez más! ¡Para cumplir mi misión, servidora se alzará con la victoria, gozaru!
 
 [Evento 707 | talk07_jp.dat | registro 932 | 0x2CEA5 | 1 ocurrencia]
 Yukimaru: H-he perdido, gozaru... No habiendo podido cumplir mi misión, no puedo seguir viviendo de manera tan indigna... Ah, ahora que lo pienso, qué breve ha sido mi vida, gozaru...
 Adell: ¡O-oye! ¿Qué estás haciendo?
 Yukimaru: ¡N-no me detengáis, gozaru! ¿Qué clase de ninja sería si no cumpliera mi misión? ¡Ya no me queda más camino que quitarme la vida...!
 Rozalin: No tienes por qué morir. Habrá otros medios de cumplir tu misión.
-Yukimaru: ¡No! ¡Si no gano este torneo, cumplir mi misión será extremadamente difícil, gozaru! ¡Ahora que he perdido la posibilidad de vencer, quitarme la vida con entereza es lo que dicta el bushidō!
+Yukimaru: ¡No! ¡Si no gano este torneo, cumplir mi misión será extremadamente difícil, gozaru! ¡Ahora que he perdido la posibilidad de vencer, quitarme la vida con entereza es lo que dicta el bushidō, gozaru!
 Hanako: Pues para decir eso, estás tardando bastante. ¿No será que en realidad quieres que te detengamos?
 Taro: ¡Te tiemblan las manos! Ja, ja.
 Adell: Qué remedio... ¿Por qué te rindes tan fácilmente? ¿Tan poco significa tu misión? Si tienes una misión importante, no te rindas. Aférrate a la vida con uñas y dientes y cúmplela.
@@ -2786,7 +2786,7 @@ Yukimaru: ¡¿C-cómo...?!
 Adell: Es un ejemplo, solo un ejemplo.
 Yukimaru: O-os estoy profundamente agradecida. Vuestra noble y generosa compasión ha conmovido sobremanera a esta Yukimaru, gozaru. Siendo así, me convertiré en vuestra espada y lucharé con todo mi cuerpo y mi alma, gozaru.
 Interlocutor no identificado [texto de sistema inferido]: ¡Profundamente conmovida por la nobleza de Adell, «Yukimaru» se ha unido al grupo!
-Adell: Pero no te acerques demasiado a mí, ¿eh? No se me dan bien las mujeres.
+Adell: Pero no te acerques demasiado a mí, ¿eh? Las mujeres me incomodan.
 Tink: ¿Le parece bien, señor Adell? Aún no se han disipado las sospechas sobre ella, ¿verdad? ¿Y si probamos a torturarla primero?
 Taro: ¡Eso! ¡Esa persona atentó contra la vida de la princesa! ¿Lo entiendes, hermano?
 Rozalin: Bueno, dejadlo estar. Condenad el pecado, no al pecador. Además, esta mujer no es la misma que atentó contra mí... Probablemente.
@@ -2805,20 +2805,20 @@ Axel: ¡Je, je, je! ¡Así es! ¡Este es el adversario digno de poner el broche 
 Adell: ¡¿Quién es?! ¡¿No será... el propio rey demonio Zenon?!
 Axel: ¡¡El adversario de la final no es otro que el gran Axel!!
 Adell: ¿P-por qué eres tú nuestro adversario en la final?
-Axel: ¡Os dije que en este torneo yo soy el dios! ¡He descalificado a los verdaderos finalistas por decisión arbitraria y personal!
+Axel: ¡Les dije que en este torneo yo soy el dios! ¡He descalificado a los verdaderos finalistas por decisión arbitraria y personal!
 Adell: B-bueno, eso da igual, pero... ¿Confías en poder vencernos?
 Axel: ¡Idiota! ¡¡Claro que no!! Como por más que espero no viene ninguna televisión a retransmitir el torneo, ¡no he tenido más remedio que decidir grabarlo nosotros mismos! ¡Directora! ¡Señores figurantes!
-Directora: ¡Todo está perfectamente preparado, Axel!
+Directora: ¡Todo está perfectamente preparado, Axel, cariño!
 Axel: ¡Ahora solo queda procurar que no me hagan daño! ¡No se ensañen conmigo!
 Rozalin: Resulta hasta refrescante que haya perdido todo el pudor de esa manera.
 Adell: Tanto esfuerzo para llegar a una final como esta. Esto empieza a parecerme ridículo...
 Axel: ¡La victoria o la derrota han dejado de tener significado para mí! ¡Lucharé únicamente para llamar la atención! ¡Técnica mortal! ¡¡MODO SUPREMO INVENCIBLE!! (Mentira.) ¡Haaa! ¡¡CAÑÓN DE PARTÍCULAS MEGACERDO DE CALIBRE TITÁNICO!! (Mentira.)
 Interlocutor no identificado [probablemente Axel]: ¡Técnica secreta! ¡¡PATADA DE AGONÍA ABSOLUTA!! (Mentira.)
-Directora: (Ánimo, Axel. Ahora mismo estás brillando como nunca. Sí, como en aquellos tiempos...) (¡Es el regreso de Axel, el héroe oscuro que me conquistó...!)
+Directora: (Ánimo, Axel, cariño. Ahora mismo estás brillando como nunca. Sí, como en aquellos tiempos...) (¡Es el regreso de Axel, el héroe oscuro que tanto admiraba...!)
 
 [Evento 709 | talk07_jp.dat | registro 936 | 0x2DDBC | 1 ocurrencia]
 Axel: Je, je, je... Aunque he perdido por poco, ahora mi resplandor llegará a todo el mundo demoníaco. Aunque me duela un poquito, no me arrepiento de nada...
-Directora: E-esto, Axel... Me cuesta mucho decírtelo, pero parece que... la cinta no estaba grabando. Y encima, desde el principio...
+Directora: E-esto, Axel, cariño... Me cuesta mucho decírtelo, pero parece que... la cinta no estaba grabando. Y encima, desde el principio...
 Axel: ¡¿E-en serio?! ¿Para qué demonios he hecho todo esto...?
 Adell: Empieza a darme pena... Oye, no te desanimes tanto. Hasta yo me estoy sintiendo miserable.
 Axel: P-pero aunque me digas eso...
@@ -2831,23 +2831,23 @@ Axel: ...¡Hum! ¡No pienso darte las gracias! ¡Has caído de lleno en mi estra
 Interlocutor no identificado [texto de sistema inferido]: ¡«Axel y sus compañeros» han decidido seguirlos a escondidas!
 Rozalin: Hasta muestras compasión por un necio como Axel. Qué buenazo eres.
 Adell: No es eso. Solo le he devuelto un favor.
-Tink: Alteza, enhorabuena por vuestra victoria. Por fin podréis ver a vuestro padre.
+Tink: Alteza, enhorabuena por su victoria. Por fin podrá ver a su padre.
 Rozalin: En efecto. Si se lo pido a mi padre, quizá pueda devolverte también tu aspecto original.
-Tink: Je, je, je... ¿Es momento de preocuparos por los demás?
+Tink: Je, je, je... ¿Es momento de preocuparse por los demás?
 Rozalin: ¿T-Tink...?
 Tink: Ya no tienes necesidad de preocuparte por nada. ¡Porque vas a morir aquí mismo...!
-Yukimaru: ¡Hm! ¡¿Intenciones homicidas?! ¡Señorita Rozy, atrás!
+Yukimaru: ¡Hm! ¡¿Una intención asesina?! ¡Señorita Rozy, atrás!
 Rozalin: ¡¿Q-qué sucede?!
 Hanako: Ah, se ha muerto. Las ranas se pueden comer, ¿verdad?
 Adell: Adiós, Tink. Ahora que lo pienso, hemos perdido a un tipo de lo más divertido.
 Taro: Déjame a mí el cuidado de la princesa. Descansa en paz, Tink.
 Yukimaru: Todo cuanto existe es transitorio; todo esplendor acaba decayendo. Cuán fugaz es la vida, gozaru.
-Tink: Qué crueldad, después de la muerte de un compañero. ¿De qué color es la sangre que corre por vuestras venas?
+Tink: Qué crueldad, después de la muerte de un compañero. ¿De qué color es la sangre que corre por sus venas?
 Adell: ¡...!
 Mujer enmascarada: ...No reconocer a un impostor que ha adoptado el aspecto de un compañero... Parece que aún os falta entrenamiento...
 Yukimaru [identificación del extractor; impostor]: ¡Grr...! ¡Ugh...! ¡¿E-esto es...?!
 Rozalin: ¡D-dos Yukimaru! ¡En efecto, existía otra!
-Tink: Esa es la falsa Yukimaru que atacó a vuestra alteza. Si esta persona enmascarada no os hubiera salvado, ahora mismo estaríais muerta, alteza.
+Tink: Esa es la falsa Yukimaru que la atacó, alteza. Si esta persona enmascarada no la hubiera salvado, ahora mismo estaría muerta.
 Yukimaru [identificación del extractor; impostor]: ¡Estaba a un solo paso...! ¡Maldita intromisión!
 Mujer enmascarada: ...Márchate. No me agrada matar sin necesidad...
 Yukimaru: ¡Grr...! ¡Lo que acabo de ver es sin duda el arte de la transformación! ¡Lo que significa...! No, mas ¿por qué atentar contra la señorita Rozy? ¿Qué estará pensando...?
@@ -2886,7 +2886,7 @@ Taro: Qué tonta eres, Hanako. Vamos a conocer al padre de la princesa, así que
 Hanako: ...Me parece que el tonto eres tú, Taro.
 Yukimaru: Ja, ja, ja. Ante el legendario y más poderoso rey demonio, sois unos pequeños que inspiran confianza, gozaru. Gracias a vosotros, también servidora ha dejado de estar tan nerviosa, gozaru.
 Axel: Directora, ¿todo preparado? No podemos permitirnos más meteduras de pata.
-Directora: Sí, Axel. Esta vez déjalo en mis manos.
+Directora: Sí, Axel, cariño. Esta vez déjalo en mis manos.
 Adell: Parece que esta es la planta más profunda. No bajen la guardia.
 
 ========================================================================
@@ -2900,7 +2900,7 @@ Interlocutor no identificado [varias voces; atribuciones pendientes]: Aquí est�
 ¡¿E-el rey demonio Zenon?!
 ¡En efecto! ¡Yo soy Zenon, el Dios de los Reyes Demonio!
 (Esa voz llena de dignidad... Es precisamente el padre que había imaginado.)
-Rey demonio Zenon: ¡Ja, ja, ja! Bienvenidos, rebeldes. Sois como insectos estivales que vuelan directamente hacia el fuego.
+Rey demonio Zenon: ¡Ja, ja, ja! Bienvenidos, rebeldes. Sois como insectos que vuelan directos al fuego.
 Adell: ¡¿Qué?! ¡¿Es una trampa?!
 Rey demonio Zenon: ¡Bien! ¡¿Cuál de vosotros es la deidad demoníaca Etna?! ¡Que se presente ante mí!
 Adell: ¿La deidad demoníaca Etna...? ¡¿Ese era el objetivo del torneo?!
@@ -2915,8 +2915,8 @@ Rozalin: ¿Padre...? ¿Estáis enfadado? Yo solo deseaba veros. ¿Acaso hice mal
 Rey demonio Zenon: N-no, no es eso... Ha sido algo tan repentino que me ha sorprendido un poco.
 Adell: (Así que este es el rey demonio Zenon, el responsable de haber convertido nuestro mundo en un mundo demoníaco...) (Si consigo derrotarlo, podré devolver a mi familia su condición humana...) (¡Maldición! ¿Todavía sigo dudando, después de haber llegado hasta aquí?)
 Yukimaru: ¡Rey demonio Zenon! ¡Enemigo de mi clan! ¡Me cobraré vuestra vida, gozaru!
-Rey demonio Zenon: ¡¿Tú también eres una rebelde?! ¡Qué insolencia, no siendo más que una humana a medio hacer!
-Yukimaru: Señorita Rozy, perdonadme, gozaru. ¡Quién hubiera imaginado que vos, a quien consideraba de mi tierra, erais hija del rey demonio Zenon...! ¡Ah! ¡Qué cruel juego del destino, gozaru! ¡Mas servidora tiene una misión, gozaru! ¡Os ruego que me perdonéis!
+Rey demonio Zenon: ¡¿Tú también eres una rebelde?! ¡Qué insolencia, no siendo más que una humana malograda!
+Yukimaru: Señorita Rozy, perdonadme, gozaru. ¡Quién hubiera imaginado que vos, a quien consideraba una compatriota, erais hija del rey demonio Zenon...! ¡Ah! ¡Qué cruel juego del destino, gozaru! ¡Mas servidora tiene una misión, gozaru! ¡Os ruego que me perdonéis!
 Rozalin: ¡Yukimaru! ¡¿Tu misión es...?!
 Yukimaru: ¡Rey demonio Zenon! ¡Ha llegado el momento de vengar a mi clan de la Nieve, al que destruiste, gozaru!
 Rey demonio Zenon: ¿El clan de la Nieve...? ¡¿Eres una superviviente de aquellos tiempos?! Creí haberlos exterminado a todos hace quince años... En tal caso, no puedo dejarte regresar con vida...
@@ -2944,7 +2944,7 @@ Rey demonio Zenon: Princesa... He comprendido perfectamente lo que alberga tu co
 Rozalin: ¡Padre! ¡Entonces...!
 Rey demonio Zenon: Parece que el mundo exterior te ha corrompido. ¡Exterminadlos a todos! Capturad a la princesa sin herirla y más tarde... ¡Borrad todos sus recuerdos del mundo exterior!
 Rozalin: ¡P-padre...!
-Interlocutor no identificado [probablemente Etna]: Aaah... Qué oportunidad tan perfecta que da hasta asco.
+Interlocutor no identificado [probablemente Etna]: Aaah... Qué momento tan oportuno, da hasta rabia.
 Etna: Ah, qué vergüenza. Así parezco una defensora de la justicia.
 Adell: ¡La deidad demoníaca Etna!
 Etna: He venido a liquidar al rey demonio Zenon, pero parece que aquí está pasando algo interesante, ¿eh?
@@ -2960,8 +2960,8 @@ Adell: ...Es verdad. Tienes razón, Taro.
 Hanako: Rozalín, ¿no te importa no quedarte con tu papá?
 Rozalin: ...No importa. Quisiera abandonar este lugar cuanto antes.
 Axel: ¡Nosotros nos quedamos a seguir grabando! ¡Filmaremos el gran combate del siglo entre el rey demonio Zenon y la deidad demoníaca Etna!
-Directora: ¡Entendido, Axel! ¡Después de haber llegado hasta aquí, estoy dispuesta a todo!
-Rey demonio Zenon: ¡Deidad demoníaca Etna...! ¡Resultas más competente de lo que pensaba! Mas ¡qué insensatez la de una simple deidad demoníaca que pretende derrotarme a mí, temido como el Dios de los Reyes Demonio! ¡Te inmolaré y haré saber al mundo cuán necio es rebelarse contra Zenon, el Dios de los Reyes Demonio!
+Directora: ¡Entendido, Axel, cariño! ¡Después de haber llegado hasta aquí, estoy dispuesta a todo!
+Rey demonio Zenon: ¡Deidad demoníaca Etna...! ¡Resultas más competente de lo que pensaba! Mas ¡qué insensatez la de una simple deidad demoníaca que pretende derrotarme a mí, temido como el Dios de los Reyes Demonio! ¡Haré de ti un escarmiento y daré a conocer al mundo cuán necio es rebelarse contra Zenon, el Dios de los Reyes Demonio!
 Etna: Je, je, je...
 Rey demonio Zenon: ¡¿D-de qué te ríes?!
 Etna: Con esto conseguiré el título de Dios de los Reyes Demonio... Te agradezco que nadie haya acabado contigo antes...
@@ -3014,7 +3014,7 @@ Interlocutor no identificado [texto de sistema inferido]: Los combates se sucede
 [Evento 805 | talk08_jp.dat | registro 932 | 0x2C272 | 1 ocurrencia]
 Yukimaru: Las medidas de vigilancia no eran tan rigurosas como imaginaba, gozaru. Gracias a ello nos hemos salvado, gozaru.
 Adell: N-ni siquiera te falta el aliento... Es admirable, Yukimaru.
-Yukimaru: A fin de cuentas, servidora es una ninja, gozaru. Mi entrenamiento es distinto.
+Yukimaru: A fin de cuentas, servidora es una ninja, gozaru. Mi entrenamiento es distinto, gozaru.
 Adell: ¿Y ustedes? ¿Están bien?
 Rozalin: E-es evidente... ¿Con quién crees que estás hablando?
 Hanako: Yo estoy empapada de sudor. ¡Quiero volver a casa y darme una ducha!
@@ -3045,7 +3045,7 @@ Señor Conejo: Interrumpimos la emisión para ofrecerles una noticia de última 
 Texto en pantalla [inferido]: [En blanco]
 Señor Conejo: Esta madrugada ha sido derrotado el rey demonio Zenon. Quien ha vencido al legendario Dios de los Reyes Demonio es, según parece, una deidad demoníaca que responde al nombre de Etna. Y resulta doblemente sorprendente que quien ha obtenido esta extraordinaria exclusiva haya sido nada menos que el señor Axel, a quien se daba por muerto. Por otra parte, ha sido detenido el productor de televisión que había ocultado deliberadamente la supervivencia del señor Axel. Ha confesado haber cometido el delito por temor a que se descubriera que había malversado una considerable cantidad del presupuesto del programa de viajes protagonizado por el señor Axel. También se ha puesto en entredicho la negligencia de la investigación de la policía demoníaca. Cabe esperar que la milagrosa reaparición del señor Axel siga teniendo repercusiones en numerosos ámbitos.
 Texto en pantalla [inferido]: [En blanco]
-Señor Conejo: El propio señor Axel ha declarado: «La verdad es siempre una sola. ¡Yo soy el verdadero héroe oscuro!», y se le ha subido la fama a la cabeza. Al parecer, el señor Axel está recibiendo una avalancha de ofertas de distintas cadenas y productoras. El héroe oscuro que llegó a tocar fondo ha resurgido como el ave fénix. Todo un sueño demoníaco hecho realidad.
+Señor Conejo: El propio señor Axel ha declarado: «La verdad es siempre una sola. ¡Yo soy el verdadero héroe oscuro!», y se ha venido arriba. Al parecer, el señor Axel está recibiendo una avalancha de ofertas de distintas cadenas y productoras. El héroe oscuro que llegó a tocar fondo ha resurgido como el ave fénix. Todo un sueño demoníaco hecho realidad.
 Interlocutor no identificado (rostro 6330): ...
 Señor Conejo: Después de la publicidad, les ofreceremos todos los detalles del estreno de la nueva canción que el señor Axel impuso durante la rueda de prensa...
 Interlocutor no identificado [Laharl por contexto]: ¡Maldita Etna...! Me preguntaba qué estaría haciendo después de largarse del castillo, y resulta que está en un lugar como ese... ¡Es mi vasalla y no hace más que actuar por su cuenta! ¡No se lo perdonaré! ¡No se lo perdonaré! ¡Le enseñaré cuál es su lugar! ¡Yo, el más terrible de los reyes demonio, el gran Laharl! ¡¡JA, JA, JA, JA, JA!!
@@ -3080,7 +3080,7 @@ Adell: Ni idea. ¿Qué vamos a hacer ahora...?
 Mamá: Pues invoquen al rey demonio Zenon y listo.
 Taro: ¡Ah, mamá!
 Adell: ¿Invocarlo? Ya fracasamos una vez. ¿Y vamos a pasarnos otros tantos años preparándolo?
-Tink: Por muy hábil invocadora que sea la señora, ¿no será imposible invocar tan fácilmente al verdadero rey demonio Zenon?
+Tink: Por muy hábil invocadora que sea la señora, ¿no será difícil invocar así como así al verdadero rey demonio Zenon?
 Mamá: Para invocar específicamente al «rey demonio Zenon», sí que necesitaríamos años de preparación. Pero si formulamos bien las condiciones de invocación, resulta sorprendentemente sencillo. Por ejemplo, no es tan difícil invocar a alguien con la condición de que sea «el ser más fuerte del mundo». Así podríamos invocar al rey demonio Zenon, ¿no?
 Rozalin: ¿E-es cierto? ¡Podrías habérnoslo dicho antes!
 Mamá: Pero para invocar al «ser más fuerte del mundo» hacen falta materiales a la altura.
@@ -3097,7 +3097,7 @@ Adell: ¡Bien! ¡Vayamos tras ella!
 ========================================================================
 
 [Evento 902 | talk09_jp.dat | registro 922 | 0x2A605 | 1 ocurrencia]
-Taro: ¡Alteza! He averiguado adónde ha ido Etna. Le pregunté a la Guía dimensional y, por lo visto, ha ido a «Ciudad de Alche», situada en la dirección de puerta «JK548».
+Taro: ¡Alteza! He averiguado adónde ha ido Etna. Le pregunté a la Guía dimensional y, por lo visto, ha ido a «Ciudad de Alche», situada en la puerta dimensional «JK548».
 Rozalin: Oh. Bien hecho, Taro.
 Adell: Ahora falta ver si, cuando encontremos a Etna, nos dará de buena gana una «Garra de deidad demoníaca»...
 
@@ -3112,7 +3112,7 @@ Papá: Me cuesta creer que el rey demonio Zenon haya sido derrotado. Si hubiera 
 [Evento 2002109 | talk01_jp.dat | registro 311 | 0x143A7 | 13 ocurrencias]
 Interlocutor no identificado (rostro 6300): ¡Salve, tetas!
 Adell: ¡¿Q-qué?! ¿Qué le pasa a eso?
-Papá: Este bulto ha empezado a hablar de repente y no sé qué hacer... No para de decir cosas inapropiadas... Así no puedo ir a visitar la clase de los niños.
+Papá: Este bulto ha empezado a hablar de repente y no sé qué hacer... No para de decir cosas inapropiadas... Así no puedo asistir a la clase abierta de los niños.
 
 [Evento 2002129 | talk01_jp.dat | registro 350 | 0x153CA | 13 ocurrencias]
 Mamá: Para invocar al «ser más fuerte del mundo» necesitamos materiales del mismo nivel que los necesarios para invocar a un demonio de la categoría de rey demonio. Cuando invocamos por primera vez al rey demonio Zenon, utilicé un «Hueso de dragón demoníaco» como material. Resulta que estaba guardado en el armario de casa, pero ¿cómo habrá llegado una cosa así allí? ¡Qué suerte!, ¿verdad?
@@ -3133,7 +3133,7 @@ Adell: ¿Qué está pasando...? ¿Se está haciendo más fuerte la maldición de
 Interlocutor no identificado (rostro 2921): ¡De repente me han entrado unas ganas irresistibles de armar destrozos! ¡¡Ya no aguanto más!!
 
 [Evento 2002249 | talk01_jp.dat | registro 563 | 0x1AE14 | 13 ocurrencias]
-Interlocutor no identificado (rostro 2900): Desde ayer se me olvidan las cosas de repente. Ay, qué horror. ¿Será la edad...?
+Interlocutor no identificado (rostro 2900): Desde ayer estoy mucho más olvidadiza. Ay, qué horror. ¿Será la edad...?
 
 [Evento 2002229 | talk01_jp.dat | registro 524 | 0x19E0A | 13 ocurrencias]
 Interlocutor no identificado (rostro 2903): Me he enterado, Adell. Dicen que has ganado el torneo. ¡Eso es impresionante!
@@ -3152,7 +3152,7 @@ Adell: ...En todo caso, parece que él también ha conseguido su objetivo. Ya es
 Interlocutor no identificado (rostro 2902): ¡Oye, oye, escucha! ¡El héroe oscuro Axel ha resurgido como el ave fénix! ¡Eso sí que es un héroe oscuro! ¡Es mi ídolo!
 
 [Evento 2002269 | talk01_jp.dat | registro 597 | 0x1B9D4 | 13 ocurrencias]
-Interlocutor no identificado (rostro 2904): Si lanzas a un enemigo contra otro, se fusionarán y subirán de nivel. Es peligroso, pero es una técnica útil cuando quieres combatir contra adversarios poderosos.
+Interlocutor no identificado (rostro 2904): Si lanzas a un enemigo contra otro, se fusionarán en un enemigo de mayor nivel. Es peligroso, pero es una técnica útil cuando quieres combatir contra adversarios poderosos.
 
 [Evento 2002309 | talk01_jp.dat | registro 670 | 0x1D568 | 13 ocurrencias]
 Interlocutor no identificado (rostro 2920): Dicen que el rey demonio Zenon ha sido derrotado y, sin embargo, sigo siendo un demonio. ¿Significa eso que me he convertido en demonio en cuerpo y alma? Curiosamente, por alguna razón no me desagrada.
@@ -3210,7 +3210,7 @@ Adell: Pero si están aquí, eso significa que también está la deidad demonía
 Hombre enmascarado: ...Mira. El señor Zenon está resucitando...
 Mujer enmascarada: ...Pese a haber sufrido daños tan graves...
 Hombre enmascarado: ...Mientras existan humanos, el señor Zenon jamás perecerá...
-Mujer enmascarada: ...Aumentará de nuevo el número de humanos que caen en las tinieblas... Sin embargo, si les arrebata aún más conciencia, ¿no será difícil mantenerlos bajo su dominio...?
+Mujer enmascarada: ...Aumentará de nuevo el número de humanos que caen en las tinieblas... Sin embargo, si sigue arrebatándoles la conciencia moral, ¿no será difícil mantenerlos bajo su dominio...?
 Hombre enmascarado: ...Eso no es algo que deba preocuparnos. Somos nosotros quienes estamos sometidos...
 Mujer enmascarada: ...Últimamente me pregunto si de verdad está bien seguir así... Si no habremos olvidado algo importante. Empecé a pensar así cuando conocí a aquel joven.
 Hombre enmascarado: ...¿Un joven...?
@@ -3219,7 +3219,7 @@ Papá: ¡Ah! ¡Ya lo recuerdo!
 Mamá: ¿Q-qué te pasa de repente? ¿Te has acordado... de lo desapercibido que pasas?
 Papá: Qué cruel eres, mamá. ¡No, no es eso! ¡He recordado a los padres de Adell!
 Mamá: ¡¿De verdad?! ¡A ver, a ver! ¿Cómo eran?
-Papá: ¿Eh...? ¿Qué era?
+Papá: ¿Eh...? ¿Qué era lo que recordaba?
 Mamá: ¡Cómo que qué era! ¿Cómo eran los padres de Adell?
 Interlocutor no identificado (rostro 6300): ¡¡Me encantan las tetas!!
 Mamá: ...¿P-papá?
@@ -3234,7 +3234,7 @@ Yukimaru: Señor Adell, parece que no os afecta la maldición de Zenon, ¿no es 
 Adell: Sí. La maldición de Zenon no tiene efecto sobre mí.
 Yukimaru: ¿Oh? ¿Es una facultad innata, gozaru? ¿Alguna clase de magia defensiva, gozaru?
 Adell: No, ni yo mismo lo sé. Parece que nací así...
-Yukimaru: Oh, es algo muy interesante, gozaru. Quizá seáis el héroe elegido para derrotar al rey demonio Zenon, señor Adell.
+Yukimaru: Oh, es algo muy interesante, gozaru. Quizá seáis el héroe elegido para derrotar al rey demonio Zenon, señor Adell, gozaru.
 
 ========================================================================
 [CM922] El cementerio de la alquimia
@@ -3251,9 +3251,9 @@ Rozalin: Hum. No albergo muchas esperanzas. También fracasaste cuando me invoca
 
 [Evento 906 | talk09_jp.dat | registro 930 | 0x2B9D9 | 1 ocurrencia]
 Axel: Hola. ¿Qué pasa, directora? ¿Por qué me has citado aquí? Lo siento, pero acaban de confirmarme un papel en una película y ahora estoy superocupado.
-Directora: ...Has cambiado, Axel.
+Directora: ...Has cambiado, Axel, cariño.
 Axel: ¿Que he cambiado? No he cambiado. Solo he vuelto a ser el héroe oscuro de antes.
-Directora: ¡¿Y qué tiene eso de héroe oscuro?! ¡No eres más que un héroe de buenos modales! ¡¿Has olvidado el espíritu del héroe oscuro?! ¡Un héroe oscuro es un apóstol del mal! ¡Un ejemplo de maldad para todos!
+Directora: ¡¿Y qué tiene eso de héroe oscuro?! ¡No eres más que un héroe de buenos modales! ¡¿Has olvidado el espíritu del héroe oscuro?! ¡Un héroe oscuro es un apóstol del mal! ¡Un modelo de maldad para todos!
 Axel: Es la política de mi nueva agencia. No puedo hacer nada. Dicen que ahora están de moda los personajes simpáticos y de imagen fresca.
 Directora: Ya veo... Parece que no sirve de nada hablar con el Axel de ahora... ...Perdona por haberte hecho perder el tiempo. Que te vaya bien... con la película.
 Axel: ...
@@ -3269,7 +3269,7 @@ Taro: Oye, Hanako. ¿No te pareció raro aquel Zenon impostor?
 Hanako: ¿Raro? ¿En qué sentido?
 Taro: Pues parecía conocer a la princesa y le hablaba como si fuera su verdadero papá.
 Hanako: Sí. Cuando Rozalín le dijo «¡Padre!», no respondió «¡Te equivocas!».
-Yukimaru: Eso es precisamente lo extraño, gozaru. Aunque mis recuerdos de infancia no son muy claros, su rostro me resultaba vagamente familiar, gozaru... Por eso tuve la certeza de que era el rey demonio Zenon, ¡y resultó ser un impostor, gozaru! No, mas parecía conocer a nuestro clan de la Nieve... ¡Aaah, empiezo a confundirme, gozaru! Psss...
+Yukimaru: Eso es precisamente lo extraño, gozaru. Aunque mis recuerdos de infancia no son muy claros, su rostro me resultaba vagamente familiar, gozaru... Por eso tuve la certeza de que era el rey demonio Zenon, ¡y resultó ser un impostor, gozaru! No, mas parecía conocer a nuestro clan de la Nieve, gozaru... ¡Aaah, empiezo a confundirme, gozaru! Psss...
 Tink: Yo también creía que aquel era el señor Zenon. Aunque, por supuesto, nunca lo había visto. Como los enmascarados también llamaban al impostor señor Zenon, estaba convencido de que era el auténtico... Aaah, también se me están haciendo un lío las ideas. Psss...
 
 [Evento 908 | talk09_jp.dat | registro 934 | 0x2C23B | 1 ocurrencia]
@@ -3317,16 +3317,16 @@ Prinny: ¿Qué será de nuestro destino, colega? ¿Al final sí nos va a liquida
 Etna: Toma. Una garra de deidad demoníaca.
 Interlocutor no identificado [texto de sistema inferido]: ¡Adell ha obtenido una «Garra de deidad demoníaca»!
 Adell: ¿Eh? ¿D-de verdad podemos quedárnosla?
-Etna: Era lo acordado, ¿no?
+Etna: Te lo prometí, ¿no?
 Adell: S-sí, es verdad. Era una promesa. Entonces me la llevo sin reparos. ...En el fondo eres bastante buena persona.
 Etna: Pff... Je, je... ¡Ja, ja, ja, ja!
 Prinny: ¿Q-qué le pasa, señorita Etna?
 Etna: ¡Se han dejado engañar y se han llevado una falsa!
 Prinny: ¿Eh?
-Etna: Eso no era una uña mía, sino una de las «Uñas postizas de diablilla» que compré el otro día en la teletienda demoníaca.
+Etna: Eso no era una uña mía, sino una de las «Uñas postizas de diablilla» que compré el otro día por teléfono en la teletienda demoníaca.
 Prinny: ¿P-pero por qué ha hecho eso...?
 Etna: Pues porque a mí también me endosaron un rey demonio Zenon falso. Si no le pasa algo parecido a otra persona, como que no me quedo a gusto, ¿sabes? No tiene gracia. Pero mira que se lo han tragado de maravilla. «En el fondo eres bastante buena persona», dice. Pff... ¡Ja, ja, ja, ja!
-Prinny: E-esto... Entonces, ¿teníamos necesidad de luchar, colega?
+Prinny: E-esto... Entonces, ¿hacía falta que lucháramos, colega?
 Etna: No. Solo pensé que así sería más emocionante.
 Prinny: ...A-algún día me voy a rebelar, colega.
 Mamá: Bien, ya están listos los preparativos. Voy a invocar al «ser más fuerte del mundo».
@@ -3337,7 +3337,7 @@ Tink: A mí me han entrado ganas de ir al baño. Es más, ya se me está escapan
 Mamá: Tritón a medio asar, aceite de sapo, caldo de setas y una garra de deidad demoníaca... Ya tenemos todo. ¿Listos? ¡Pues empezamos!
 Adell: Así que por fin va a aparecer el verdadero rey demonio Zenon...
 Rozalin: ...Padre.
-Mamá: En virtud del pacto de los espíritus de la luz, las tinieblas y la tierra... ¡En nombre de Adell, invoco al «ser más fuerte del mundo»!
+Mamá: En virtud del contrato de los espíritus de la luz, las tinieblas y la tierra... ¡En nombre de Adell, invoco al «ser más fuerte del mundo»!
 Etna: Ay, ay, ay... Uf...
 Adell: ¿P-por qué ha aparecido Etna...?
 Mamá: Ay, no. ¿Otro fracaso?
@@ -3397,14 +3397,14 @@ Etna: ¡¿C-cómo?! ¡¡Te voy a liquidar!!
 Papá: Ja, ja... Parece que se les ha unido otra compañera divertida.
 
 [Evento 2002130 | talk01_jp.dat | registro 353 | 0x1569C | 13 ocurrencias]
-Mamá: El ritual de invocación era perfecto. ¿Por qué se habrá producido un accidente como este?
+Mamá: El ritual de invocación era perfecto. ¿Por qué se habrá producido este accidente de invocación?
 Etna: ¡¿A qué viene esa mirada de sospecha?!
 
 [Evento 2002130 | talk01_jp.dat | registro 354 | 0x1572E | 13 ocurrencias]
-Mamá: El ritual de invocación era perfecto. ¿Por qué se habrá producido un accidente como este?
+Mamá: El ritual de invocación era perfecto. ¿Por qué se habrá producido este accidente de invocación?
 
 [Evento 2002330 | talk01_jp.dat | registro 710 | 0x1E692 | 13 ocurrencias]
-Interlocutor no identificado (rostro 2921): Los Geopaneles de «Paso prohibido» sí que estorban. Pero, si lo piensas al revés, tiene que haber un camino en algún lugar que no tenga el efecto «Paso prohibido». No puedes desplazarte por sitios donde no hay suelo, como ríos o pantanos, pero puedes saltarlos usando «Lanzar». No te dejes engañar por las apariencias.
+Interlocutor no identificado (rostro 2921): Los Geopaneles de «Paso prohibido» sí que estorban. Pero, si lo piensas al revés, tiene que haber un camino en algún lugar que no tenga el efecto «Paso prohibido». No puedes desplazarte por sitios donde no hay suelo, como ríos o pantanos, pero puedes salvarlos usando «Lanzar». No te dejes engañar por las apariencias.
 
 [Evento 2002250 | talk01_jp.dat | registro 564 | 0x1AE76 | 13 ocurrencias]
 Interlocutor no identificado (rostro 2900): El entrenamiento de los ninjas es durísimo, ¿verdad?
@@ -3480,7 +3480,7 @@ Prinny: ¿Ha caído en picado...? ...Muchísimas gracias por todos estos larguí
 Etna: ¡Un momento, un momento! ¡¿Qué dicen?!
 Prinny: A partir de ahora procuraremos que nos contrate un amo más amable y que pague mejor, colega.
 Etna: ¿Están seguros de que les conviene portarse así? Las consecuencias pueden ser terribles...
-Prinny: Una señorita Etna de nivel bajo ya no nos da miedo ni nada de nada, colega. ¡Bueno! ¡Nos despedimos con el corazón ligero!
+Prinny: Una señorita Etna de nivel bajo ya no nos da miedo ni nada de nada, colega. ¡Bueno! ¡Nos despedimos con el corazón ligero, colega!
 Adell: Eso dice mucho de cómo los tratabas antes...
 Rozalin: En verdad...
 Etna: ¡¿Por qué están tan tranquilos?! ¡Vamos tras ellos y les damos su merecido!
@@ -3502,7 +3502,7 @@ Tink: ¡¿Ih?! ¡N-no puede ser! ¡Si solo ha sido mi boquita traviesa la que ha
 Taro: Así que Tink será el número cuarenta y dos al que mates. ¿Y quién es el primero?
 Etna: Alguien a quien no me bastaría con matar una y otra vez. El rey demonio Zenon no es más que una etapa del camino. A quien de verdad tengo que derrotar es a...
 Yukimaru: Mmm... Parece que también vos tenéis vuestros motivos, gozaru.
-Hanako: ...Después de todo, Etna sí que es genial. Parece una mujer de éxito del mundo demoníaco.
+Hanako: ...Después de todo, Etna sí que es genial. Parece toda una profesional de éxito del mundo demoníaco.
 
 [Evento 1004 | talk10_jp.dat | registro 926 | 0x2AF97 | 1 ocurrencia]
 Hanako: Oye, oye, Etna. Cuéntame cómo sigue lo de antes. ¿A quién quieres derrotar de verdad?
@@ -3545,7 +3545,7 @@ Mamá: Pero si la maldición del rey demonio Zenon sigue intensificándose... Co
 Prinny: ¡Ha llegado la señorita Etna, colega! ¡Todos, preparados para repelerla!
 Yukimaru: Con todo, estos seres llamados Prinnies han cambiado de bando con sorprendente facilidad, gozaru.
 Etna: ...¿Qué? ¿Qué quieres decir?
-Yukimaru: No, pensaba que debíais darles un trato sumamente malo... pues se resisten con desesperación, gozaru. De otro modo, normalmente no mostrarían semejante falta de lealtad.
+Yukimaru: No, pensaba que debíais darles un trato sumamente malo... pues se resisten con desesperación, gozaru. De otro modo, normalmente no mostrarían semejante falta de lealtad, gozaru.
 Etna: Qué impertinente. ¡Si les doy unas condiciones de trabajo de lo más normales! Veinte horas de trabajo al día, servicio no remunerado todo el año sin días libres. Seguro demoníaco, prestaciones sociales y demás: nada en particular. Dos gratificaciones extraordinarias al año de una sardina cada una. ¿Ves? Lo normal, ¿no?
 Adell: Eres un monstruo...
 Rozalin: Estoy empezando a desear ponerme de parte de los Prinnies...
@@ -3593,7 +3593,7 @@ Fubuki: Fui yo. Pretendía ayudar a Yukimaru en secreto, pero, a decir verdad, m
 Adell: Por lo que he oído, puedo entender que tú y Yukimaru busquen al rey demonio Zenon para vengarse. Pero ¿por qué tienen que atentar también contra la vida de ella? ¡Si pretendes matarla por el mero hecho de ser su hija, no te lo voy a permitir jamás!
 Fubuki: Si la mato, Zenon habrá de aparecer. Por eso la mato. ¿Qué hay de malo en ello?
 Adell: ¡¿Que qué hay de malo?! Yo también quiero encontrar al rey demonio Zenon, ¡pero ni siquiera se me había pasado por la cabeza recurrir a un método tan ruin!
-Fubuki: Qué ingenuo eres... Un shinobi emplea cualquier medio con tal de cumplir su misión.
+Fubuki: Qué ingenuo eres... Un ninja emplea cualquier medio con tal de cumplir su misión.
 Yukimaru: ¡Deteneos, hermano! ¡Cierto es que la señorita Rozy es hija del rey demonio Zenon! Mas quizá sea alguien de nuestro mismo clan...!
 Fubuki: ¡No hay nada que discutir! ¡Para vengar a mi clan! ¡Hija del rey demonio! ¡Me cobraré tu vida!
 
@@ -3601,9 +3601,9 @@ Fubuki: ¡No hay nada que discutir! ¡Para vengar a mi clan! ¡Hija del rey demo
 Fubuki: ...¡Maldición! ¿Has mejorado tu pericia desde el otro día? Parece que no podré cumplir mi misión si sigo conteniéndome...
 Yukimaru: ¡Os lo ruego, deteneos, hermano! ¡La señorita Rozy no tiene culpa alguna, gozaru!
 Fubuki: ¡Apártate, Yukimaru! ¿Por qué te interpones?
-Yukimaru: ¡Cierto es que el rey demonio Zenon es el enemigo irreconciliable de nuestro clan de la Nieve! ¡¿Mas pretendéis involucrar hasta a su hija por ese rencor, gozaru?! ¡Entonces no seríais distinto de Zenon! ¡Servidora no aceptará semejante cosa, gozaru!
+Yukimaru: ¡Cierto es que el rey demonio Zenon es el enemigo irreconciliable de nuestro clan de la Nieve! ¡¿Mas pretendéis involucrar hasta a su hija por ese rencor, gozaru?! ¡Entonces no seríais distinto de Zenon, gozaru! ¡Servidora no aceptará semejante cosa, gozaru!
 Fubuki: ¡No digas ingenuidades!
-Interlocutor no identificado [probablemente Fubuki]: ¡Para un shinobi, la misión está por encima de todo! ¡Muere, hija del rey demonio!
+Interlocutor no identificado [probablemente Fubuki]: ¡Para un ninja, la misión está por encima de todo! ¡Muere, hija del rey demonio!
 Rozalin: ¡Grr...!
 Fubuki: ¡¿Aaaagh...?!
 Rey demonio Zenon: Je, je, je... Por poco, princesa...
@@ -3615,10 +3615,10 @@ Yukimaru: ¡¡¡H-HERMANOOOO!!!
 ========================================================================
 
 [Evento 1011 | talk10_jp.dat | registro 940 | 0x2D14F | 1 ocurrencia]
-Axel: ¡Gracias por esperar! Es la hora de las noticias. Disculpen que les hable de algo personal, pero últimamente me siento un poco raro. Es como si ya no fuera yo mismo... Salgo en televisión, tengo bastante popularidad y puedo llevar una vida acomodada, pero siento que algo no encaja... Cuando viví aquella gran aventura en Veldime, ¡la sangre me hervía de emoción! ¡Una batalla épica contra un ejército de cien mil héroes! ¡Un duelo singular contra un héroe legendario! Y un dulce romance con una princesa... [￥] ...Ay, disculpen. Me he puesto a recordar viejos tiempos. Les comparto a nuestros espectadores una pizca de la nostalgia de un héroe.
+Axel: ¡Gracias por esperar! Es la hora de las noticias. Disculpen que les hable de algo personal, pero últimamente me siento un poco raro. Es como si ya no fuera yo mismo... Salgo en televisión, tengo bastante popularidad y puedo llevar una vida acomodada, pero siento que algo no encaja... Cuando viví aquella gran aventura en Veldime, ¡la sangre me hervía de emoción! ¡Una batalla épica contra un ejército de cien mil héroes! ¡Un duelo singular contra un héroe legendario! Y un dulce romance con una princesa... [￥] ...Ay, disculpen. Me he puesto a recordar viejos tiempos. Quería compartir con todos ustedes un poquito de la nostalgia de un héroe.
 Interlocutor no identificado (rostro 6330): ...
 Axel: Bien, ¿pasamos a la siguiente noticia? Les ofreceré abundantes imágenes del concierto benéfico que he organizado.
-Directora: ¿Un concierto benéfico? ¿Qué hace un héroe oscuro haciendo buenas obras? Un Axel que ha perdido el espíritu del héroe oscuro no es el hombre que me conquistó... Parece que para hacerle recobrar el juicio ya solo me queda recurrir a aquello...
+Directora: ¿Un concierto benéfico? ¿Qué hace un héroe oscuro haciendo buenas obras? Un Axel que ha perdido el espíritu del héroe oscuro no es el hombre al que tanto admiraba... Parece que para hacer que Axel despierte de nuevo ya solo me queda recurrir a aquello...
 
 ========================================================================
 [CM1100] Episodio 11
@@ -3628,9 +3628,9 @@ Directora: ¿Un concierto benéfico? ¿Qué hace un héroe oscuro haciendo buena
 Yukimaru: ¡¡¡H-HERMANOOOO!!!
 Etna: ¡E-ese tipo...! ¡Se supone que lo había liquidado! ¿¡Cómo es posible!?
 Rey demonio Zenon: ¡Hum...! ¡Así que aún quedaban otros fantasmas de hace quince años!
-Fubuki: ¡E-esta presencia maligna...! ¡Tú...! ¡¿El de aquella vez...?!
+Fubuki: ¡E-esta emanación maligna...! ¡Tú...! ¡¿El de aquella vez...?!
 Rey demonio Zenon: ¡Ja, ja, ja, ja! ¡Así es! ¡Fui yo quien condujo a vuestro clan de la Nieve a la perdición!
-Fubuki: ¡Grr...! ¡Tanto mejor que hayas venido tú mismo...! ¡Aunque este cuerpo se consuma... acabaré contigo y con nadie más! ¡En guardia, enemigo de mi clan! ¡Técnica secreta! ¡¡¡DANZA DE LA VENTISCA FURIOSA!!!
+Fubuki: ¡Grr...! ¡Tanto mejor que hayas venido tú mismo...! ¡Aunque este cuerpo se consuma... al menos acabaré contigo! ¡En guardia, enemigo de mi clan! ¡Técnica secreta! ¡¡¡DANZA DE LA VENTISCA FURIOSA!!!
 
 [Evento 1102 | talk11_jp.dat | registro 922 | 0x29C2D | 1 ocurrencia]
 Yukimaru: ¡Resistid, hermano, gozaru!
@@ -3639,7 +3639,7 @@ Adell: No puede ser... ¿No podemos hacer nada?
 Rozalin: ... ...Tink. Ábrele la boca a Fubuki.
 Tink: Sí, alteza.
 Adell: O-oye, ¿qué vas a hacer?
-Rozalin: Emplearé el «Remedio universal» que conseguimos durante el torneo del coliseo. Lo guardé previendo una ocasión como esta, y he aquí que ha dado su fruto. Admirable mi propia previsión.
+Rozalin: Emplearé el «Remedio universal» que conseguimos durante el torneo del coliseo. Lo guardé por si ocurría algo así, y ha valido la pena. Admirable mi propia previsión.
 Yukimaru: ¡Señorita Rozy...! ¡Y eso que mi hermano atentó contra vuestra vida...!
 Rozalin: No digas nada, Yukimaru. Quizá seamos del mismo clan, ¿no es así?
 Yukimaru: Señorita Rozy...
@@ -3651,14 +3651,14 @@ Yukimaru: Señor Adell... Os estoy profundamente agradecida, gozaru.
 ========================================================================
 
 [Evento 2002111 | talk01_jp.dat | registro 314 | 0x145B2 | 13 ocurrencias]
-Papá: Aunque ha salvado la vida, Fubuki sigue inconsciente. Si continúa debilitándose de esta manera, tarde o temprano...
+Papá: Aunque ha salvado la vida, Fubuki sigue en coma. Si continúa debilitándose de esta manera, tarde o temprano...
 Interlocutor no identificado (rostro 6300): ¡¡Se va a moriiir!!
 Yukimaru: N-no puede ser... Hermano...
-Interlocutor no identificado [probablemente Adell]: Tranquila. Salvaremos a tu hermano, te lo prometo. Así que tú tampoco te rindas jamás.
+Interlocutor no identificado [probablemente Adell]: Tranquila. Te aseguro que salvaremos a tu hermano. Así que tú tampoco te rindas jamás.
 Yukimaru: ¡E-entendido, gozaru!
 
 [Evento 2002111 | talk01_jp.dat | registro 315 | 0x146E6 | 13 ocurrencias]
-Papá: Aunque ha salvado la vida, Fubuki sigue inconsciente. Si continúa debilitándose de esta manera, tarde o temprano...
+Papá: Aunque ha salvado la vida, Fubuki sigue en coma. Si continúa debilitándose de esta manera, tarde o temprano...
 Interlocutor no identificado (rostro 6300): ¡¡Se va a moriiir!!
 
 [Evento 2002111 | talk01_jp.dat | registro 316 | 0x14786 | 13 ocurrencias]
@@ -3696,7 +3696,7 @@ Interlocutor no identificado (rostro 2900): He oído que hay objetos que solo se
 
 [Evento 2002231 | talk01_jp.dat | registro 528 | 0x1A0A2 | 13 ocurrencias]
 Interlocutor no identificado (rostro 2903): ¿Sabes qué son los finales múltiples? Ayer hablaron de eso en las noticias, pero no presté mucha atención.
-Hanako: ...¿No estás siendo un poco descarada con esa pista?
+Hanako: ...¿No te parece un poco forzada esa pregunta?
 
 [Evento 2002231 | talk01_jp.dat | registro 529 | 0x1A156 | 13 ocurrencias]
 Interlocutor no identificado (rostro 2903): ¿Sabes qué son los finales múltiples? Ayer hablaron de eso en las noticias, pero no presté mucha atención.
@@ -3754,7 +3754,7 @@ Adell: Pero todavía no podemos bajar la guardia. Tenemos que hacer algo...
 Rozalin: ¿Y si fuéramos a ver al anciano que nos entregó el remedio universal? Recuerdo que dijo que en la torre donde vive guardaban celosamente un legendario remedio universal.
 Adell: Sí, ahora que lo dices, comentó algo así. ¿Era la «Torre de la Espiral Divina»?
 Etna: ¡¿Un remedio universal legendario?! ¿Y si al tomarlo recuperara también mi nivel?
-Taro: Por muy legendario que sea el remedio, no creo que resulte todo tan conveniente.
+Taro: Por muy legendario que sea el remedio, no creo que sirva para tanto.
 Adell: La Torre de la Espiral Divina... Parece que vale la pena ir.
 
 ========================================================================
@@ -3779,7 +3779,7 @@ Hanako: Ahora que lo pienso... ¿Por qué exterminaron a tu clan, Yukimaru?
 Taro: Ah, yo también tengo curiosidad. ¿Qué ocurrió?
 Adell: Oigan. No pregunten cosas así a la ligera.
 Yukimaru: ...No. A estas alturas sois como de mi familia. Es una buena ocasión, gozaru. Os lo contaré todo, gozaru.
-Mi hermano y yo vivíamos con los miembros de nuestro clan en una pequeña aldea al norte de Veldime llamada Yukishirabe, gozaru. Era una región de frío riguroso, pero todos eran de buen corazón y nuestros días transcurrían en paz...
+Mi hermano y yo vivíamos con los miembros de nuestro clan en una pequeña aldea al norte de Veldime llamada Yukishirabe, gozaru. Era una región de frío riguroso, pero todos eran de buen corazón y nuestros días transcurrían en paz, gozaru...
 Sin embargo, cuando servidora apenas tenía cinco años... Hace unos quince años, gozaru. Alguien asaltó la aldea y exterminó a nuestro clan. Mi hermano y yo escapamos con vida por poco, guiados por el anciano del clan, gozaru...
 Mi hermano perdió la vista a causa de las heridas que recibió entonces, gozaru...
 Para vengar a nuestro clan, nos consagramos al entrenamiento bajo la tutela del anciano y perfeccionamos nuestras artes de ninja, gozaru...
@@ -3802,7 +3802,7 @@ Rey demonio Zenon: ¡Jaa...! ¡Jaa...! ¡M-maldita sea...! ¡Que alguien de mi t
 Hombre enmascarado: ...Señor Zenon. Perdonad mi atrevimiento, pero creo que sería peligroso intensificar aún más la maldición...
 Rey demonio Zenon: Lo sé... Mas ¿qué otro medio tengo de recuperarme de estos daños sucesivos...?
 Mujer enmascarada: ...Si arrebatáis aún más conciencia a los humanos, se romperá el equilibrio que hemos conseguido mantener, y los humanos convertidos en verdaderos demonios se rebelarán...
-Rey demonio Zenon: También lo sé... Por eso mantengo la maldición en su grado mínimo. Si pretendiera recuperar mi poder original, hace tiempo que habría arrebatado a los humanos todos sus recuerdos y su conciencia... Volvamos a mi castillo... Hasta recuperar plenamente mi poder mágico, tendré que permanecer oculto un poco más...
+Rey demonio Zenon: También lo sé... Por eso mantengo la maldición en su grado mínimo. Si pretendiera recuperar mi poder original, hace tiempo que habría arrebatado a los humanos todos sus recuerdos y su conciencia moral... Volvamos a mi castillo... Hasta recuperar plenamente mi poder mágico, tendré que permanecer oculto un poco más...
 
 ========================================================================
 [CM1123] Muerte a quien se rinda
@@ -3860,13 +3860,13 @@ Hanako: ¿Este es el que dijiste antes que no te bastaría con matar una y otra 
 Etna: ¡Sí! ¡El rey demonio idiota al que servía antes, el príncipe Laharl...!
 Adell: Parece que ha aparecido otro tipo problemático...
 Laharl: ¡Etna! ¡Tú eres mi vasalla! ¡¿Qué significa eso de marcharte por tu cuenta?! ¡¿Quién limpiará, lavará la ropa y preparará la comida?! ¡Por haberte llevado hasta a los Prinnies, mi castillo está en un apuro tremendo! ¡Y, mientras tanto, te diviertes tan alegremente con estos tipos! ¡Es inadmisible! ¡No lo consentiré!
-Etna: Ya no soy vuestra vasalla, alteza. Me independizaré y también me convertiré en rey demonio.
+Etna: Ya no soy su vasalla, alteza. Me independizaré y también me convertiré en rey demonio.
 Laharl: ¡No toleraré semejante capricho! ¡Jamás lo reconoceré!
-Etna: Más importante, alteza: fuisteis vos quien robó el legendario remedio universal, ¿verdad? Devolvedlo de una vez.
+Etna: Más importante, alteza: fue usted quien robó el legendario remedio universal, ¿verdad? Devuélvalo de una vez.
 Laharl: ¿Qué? ¿Un legendario remedio universal...? Ah, aquello.
-Etna: ¿Lo tenéis? Pues devolvédmelo. Es mío.
+Etna: ¿Lo tiene? Pues devuélvamelo. Es mío.
 Laharl: Ya me lo comí. Tenía hambre.
-Etna: ¡¡¡¿QUE OS LO COMISTEIS?!!! ¡Con el legendario remedio universal quizá habría recuperado mi nivel...! ¡¿Cuánto más piensas arruinarme la vida hasta quedarte satisfecho, mocoso de mierda?!
+Etna: ¡¡¡¿QUE SE LO COMIÓ?!!! ¡Con el legendario remedio universal quizá habría recuperado mi nivel...! ¡¿Cuánto más piensas arruinarme la vida hasta quedarte satisfecho, mocoso de mierda?!
 Laharl: ¿Hm? Tienes mala cara, Etna. ¿Tú también tienes hambre?
 Etna: ¡Ya no te lo perdono! ¡Me da igual la diferencia de nivel! ¡Hoy sí que te voy a dar una buena paliza!
 Laharl: ¡Hum! ¡Te faltan un millón de años para atreverte a desafiar al gran Laharl!
@@ -3894,12 +3894,12 @@ Adell: ¡E-espera! ¡No lo hagas!
 Laharl: ¡Toma esto! ¡¡¡ESFERA DEL REY DEMONIO!!!
 Interlocutor no identificado (rostro 500): ¿También tú eres mi enemigo...?
 Laharl: ¡¿QUÉ?! ¡¿Mi Esfera del Rey Demonio no surte efecto?!
-Interlocutor no identificado (rostro 500): ¿Por qué me desafiáis a combatir...? Si yo no deseo lucha alguna... Soy el ser solitario... Quien se acerca a mí abre las puertas de los muertos...
+Interlocutor no identificado (rostro 500): ¿Por qué me desafiáis a combatir...? Si yo no deseo lucha alguna... Soy el ser solitario... Quien se acerca a mí verá abrirse las puertas de los muertos...
 
 [Evento 1112 | talk11_jp.dat | registro 938 | 0x2CBEB | 1 ocurrencia]
 Laharl: ¡¡¡I-i-imposible!!! ¡¿El gran Laharl derrotado?! ¡M-maldita sea! ¡Y pensar que existía alguien con semejante poder mágico! ¡Pero no lo olvides, Etna! ¡Digas lo que digas, eres mi vasalla! ¡Por hoy te dejaré en paz, pero la próxima vez te llevaré de vuelta a mi castillo sin falta! ¡Diviértete cuanto puedas hasta entonces! ¡¡JA, JA, JA, JA, JA!!
 Etna: ¡Rozalín! ¡Eres increíble! Por muy idiota que sea el rey demonio, ¿dónde tenías escondido tanto poder mágico como para derrotar al príncipe?
-Tink: Alteza, ¿no habrá despertado la sangre que heredó de vuestro padre?
+Tink: Alteza, ¿no habrá despertado la sangre que heredó de su padre?
 Interlocutor no identificado (rostro 500): ¿También vosotros sois mis enemigos...?
 Etna: ¡P-por poco...! ¡¿Qué haces?!
 Interlocutor no identificado (rostro 500): Soy el ser solitario... Mi destino es segar las almas de los necios...
@@ -3908,7 +3908,7 @@ Hanako: Oye... ¿Qué le ha pasado a Rozalín?
 Taro: H-hermano... Esta princesa me da miedo.
 Interlocutor no identificado (rostro 500): Soy el ser solitario... El que vaga por el vacío eterno...
 Yukimaru: ¡¿S-señor Adell?!
-Adell: No pierdas el control de ti misma. Reacciona.
+Adell: No te pierdas a ti misma. Reacciona.
 Interlocutor no identificado (rostro 500): ...
 Adell: Despierta... Rozy. Eres Rozalin, la hija única del rey demonio Zenon, ¿verdad?
 Rozalin: ...¿A-Adell...?
@@ -3935,7 +3935,7 @@ Hermano de Axel: ¡No! ¡El de ahora no es mi hermano! ¿Adónde se ha ido el h�
 Axel: ...
 Directora: Tu hermano tiene razón. Has perdido el brillo de antaño. Ya no tienes ese espíritu de héroe oscuro que ardía con negras llamas. Un Axel que se conforma con portarse bien no es más que un héroe cualquiera. El héroe oscuro es un apóstol del mal. Tiene que ser la pesadilla de todos.
 Axel: Directora... Je, je, je... Lo sabía... Sabía por qué no me sentía realizado pese a haber triunfado. Por qué aquel viento frío se colaba por los resquicios de mi corazón... Solo quería soñar durante un breve tiempo con ser un héroe normal...
-Directora: Axel...
+Directora: Axel, cariño...
 Axel: ¡Nos reuniremos en Veldime, directora! ¡Solo tú eres capaz de dirigir el glorioso regreso del gran Axel, el héroe oscuro!
 Directora: ¡Déjalo en mis manos! ¡Hasta que se consuma mi vida!
 Hermano de Axel: ¡Ánimo, hermano! ¡Mamá y los demás también te apoyan!
@@ -3946,7 +3946,7 @@ Axel: ¡Sí! ¡Voy a mostrar a todos los espectadores del mundo demoníaco lo qu
 ========================================================================
 
 [Evento 1201 | talk12_jp.dat | registro 920 | 0x29AAB | 1 ocurrencia]
-Tink: Después de Fubuki, hasta la princesa ha caído enferma. Menudo problema tenemos.
+Tink: Después de Fubuki, hasta la princesa se ha desplomado. Menudo problema tenemos.
 Taro: ¿Estará bien la princesa...?
 Etna: Si tiene fuerzas hasta para ahuyentar al príncipe, estará bien, ¿no creen?
 Hanako: Pero Rozalín, en aquel momento... parecía que no era Rozalín.
@@ -3963,7 +3963,7 @@ Adell: ...Basta. No sirve de nada discutir sobre eso. Ella sigue siendo ella. Na
 Mamá: ¡Tenemos un problema! Fubuki ha desaparecido.
 Yukimaru: ¡¿C-cómo?! ¡¿Es cierto, gozaru?!
 Hanako: ¿No sigue herido? ¿Adónde habrá ido?
-Adell: Está claro. A buscar a ese falso Zenon. Tú y tu hermano lo han buscado todos estos años para vengar a su clan, ¿no? Entonces no se me ocurre otra cosa.
+Adell: Está claro. A buscar a ese falso Zenon. Llevan todos estos años buscándolo, tú y tu hermano, para vengar a su clan, ¿no? Entonces no se me ocurre otra cosa.
 Yukimaru: Hm. Tenéis razón, señor Adell, gozaru. Mi hermano haría eso.
 Etna: ¿Así que esta vez sí pretende vengar a su clan? Qué empeñado está.
 Adell: Ese tipo... ¿Piensa cargar él solo con todo?
@@ -3980,13 +3980,13 @@ Yukimaru: ¡No dejaré morir a mi hermano, gozaru! ¡Esperadme, hermano!
 Interlocutor no identificado (rostro 6300): Marchar al combate en semejante estado... ¿Pretenderá morir Fubuki?
 
 [Evento 2002132 | talk01_jp.dat | registro 358 | 0x158E3 | 13 ocurrencias]
-Mamá: ¿Estás bien, Rozy? No tienes muy buena cara.
+Mamá: ¿Estás bien, Rozy, cariño? No tienes muy buena cara.
 Rozalin: N-naturalmente que estoy bien. ¿Por quién me tomas?
 Adell: ...
 Taro: Alteza, por favor, no se esfuerce demasiado.
 
 [Evento 2002132 | talk01_jp.dat | registro 359 | 0x159BD | 13 ocurrencias]
-Mamá: ¿Estás bien, Rozy? No tienes muy buena cara.
+Mamá: ¿Estás bien, Rozy, cariño? No tienes muy buena cara.
 
 [Evento 2002332 | talk01_jp.dat | registro 713 | 0x1E8BE | 13 ocurrencias]
 Interlocutor no identificado (rostro 2921): ¿Están haciendo ataques en equipo? La probabilidad de activarlos aumenta si los personajes son maestro y discípulo. A lo mejor también aumenta si son pareja. ¿Qué dicen, ustedes dos?
@@ -4014,11 +4014,11 @@ Tink: Mmm. Conseguir llamar la atención sin que lo veamos... Ese hombre tampoco
 Interlocutor no identificado (rostro 2902): ¡Oye, oye, escucha! ¡El héroe oscuro Axel ha regresado! ¡Los héroes oscuros sí que son inmortales!
 
 [Evento 2002272 | talk01_jp.dat | registro 602 | 0x1BD39 | 13 ocurrencias]
-Interlocutor no identificado (rostro 2904): ¿Por qué partida vas ya?
+Interlocutor no identificado (rostro 2904): ¿En qué vuelta del juego estás?
 Adell: ¿Eh...?
 
 [Evento 2002272 | talk01_jp.dat | registro 603 | 0x1BD8B | 13 ocurrencias]
-Interlocutor no identificado (rostro 2904): ¿Por qué partida vas ya?
+Interlocutor no identificado (rostro 2904): ¿En qué vuelta del juego estás?
 
 [Evento 2002312 | talk01_jp.dat | registro 676 | 0x1D96E | 13 ocurrencias]
 Interlocutor no identificado (rostro 2920): ¿Eh? Señorita Rozy. ¿Ha cambiado un poco su manera de ser?
@@ -4030,7 +4030,7 @@ Interlocutor no identificado (rostro 2920): ¿Eh? Señorita Rozy. ¿Ha cambiado 
 
 [Evento 2002192 | talk01_jp.dat | registro 455 | 0x1816D | 13 ocurrencias]
 Interlocutor no identificado (rostro 2901): Parece que el hombre y la mujer enmascarados que sirven directamente al rey demonio Zenon poseen facultades especiales: el hombre anula los ataques físicos y la mujer los mágicos.
-Hanako: ¡Gracias por ese consejo tan oportunamente sacado de la nada!
+Hanako: ¡Gracias por ese consejo metido con calzador!
 
 [Evento 2002192 | talk01_jp.dat | registro 456 | 0x1822D | 13 ocurrencias]
 Interlocutor no identificado (rostro 2901): Parece que el hombre y la mujer enmascarados que sirven directamente al rey demonio Zenon poseen facultades especiales: el hombre anula los ataques físicos y la mujer los mágicos.
@@ -4076,7 +4076,7 @@ Adell: No. Estaba pensando en algo. Quien destruyó el clan de Yukimaru y Fubuki
 Yukimaru: Así es. Parece que ese impostor es el verdadero enemigo de nuestro clan, gozaru.
 Adell: ...¿Y si también la maldición del rey demonio Zenon fuera obra de ese impostor?
 Rozalin: ¿Insinúas que no fue obra de mi padre?
-Adell: Solo es una posibilidad. ¿Cuándo atacaron a su clan, Yukimaru?
+Adell: Solo es una posibilidad. ¿Cuándo atacaron a tu clan, Yukimaru?
 Yukimaru: Hace quince años, gozaru.
 Adell: Y hace exactamente quince años empezó a propagarse la maldición del rey demonio Zenon. ¿No te parece demasiada coincidencia?
 Rozalin: Mmm. Ahora que lo dices, ciertamente...
@@ -4093,7 +4093,7 @@ Adell: (...) (Todo es obra de ese falso Zenon... Ojalá fuera verdad.) (Lo he di
 ========================================================================
 
 [Evento 1206 | talk12_jp.dat | registro 930 | 0x2B170 | 1 ocurrencia]
-Rozalin: (...) (...Mi cuerpo aún no se ha enfriado. Es como si albergara en el pecho una masa de calor negruzco.) (¿Qué está sucediendo en mi interior? Nadie quiere contarme en detalle lo ocurrido en la Torre de la Espiral Divina...) (¿Qué sucedió entonces...? Mientras iba perdiendo la conciencia, algo que habita en mi interior se desató...) (¿Qué era exactamente aquello?) (Por más que me muestre fuerte ante los demás, ¿estará bien que siga adelante de esta manera?) (Padre... Decídmelo. ¿Qué debo hacer?)
+Rozalin: (...) (...Mi cuerpo aún no se ha enfriado. Es como si albergara en el pecho un cúmulo de calor oscuro y siniestro.) (¿Qué está sucediendo en mi interior? Nadie quiere contarme en detalle lo ocurrido en la Torre de la Espiral Divina...) (¿Qué sucedió entonces...? Mientras iba perdiendo la conciencia, algo que habita en mi interior se desató...) (¿Qué era exactamente aquello?) (Por más que me muestre fuerte ante los demás, ¿estará bien que siga adelante de esta manera?) (Padre... Decídmelo. ¿Qué debo hacer?)
 
 [Evento 1207 | talk12_jp.dat | registro 932 | 0x2B403 | 1 ocurrencia]
 Tink: (...) (Si Fubuki muere, ¿qué será de mi cuerpo?) (¿Se deshará el hechizo cuando muera y recuperaré mi aspecto original?) (¿O, si muere, será imposible deshacer el hechizo y no podré recuperarlo jamás?) (Ah... Es un asunto de enorme importancia para mí.) (...Bueno, de momento vamos a salvarlo. Si descubro que el hechizo no se deshace hasta que muera Fubuki, todavía estaré a tiempo de matarlo...)
@@ -4106,7 +4106,7 @@ Tink: No, no, no hay de qué. Soy un demonio que parece haber nacido para ayudar
 ========================================================================
 
 [Evento 1208 | talk12_jp.dat | registro 934 | 0x2B740 | 1 ocurrencia]
-Yukimaru: (...) (Hermano... Os ruego que no cometáis ninguna imprudencia...) (Si os sucediera algo, yo...) (Pude soportar incluso aquel duro entrenamiento porque estabais conmigo, gozaru...) (Sin vos, servidora, tan débil de espíritu, no habría podido resistirlo y se habría quitado la vida, gozaru.) (Mi hermano, tan callado pero tan bondadoso... Mi querido y único hermano...) (¡Ahora le toca a servidora salvaros! ¡Se acabó la Yukimaru cobarde, gozaru!) (¡El espíritu que jamás se rinde que me enseñó el señor Adell! ¡Nunca volveré a rendirme, gozaru!) (¡Vengaremos juntos a nuestro clan y viviremos, gozaru! ¡Hermano...!)
+Yukimaru: (...) (Hermano... Os ruego que no cometáis ninguna imprudencia...) (Si os sucediera algo, yo...) (Pude soportar incluso aquel duro entrenamiento porque estabais conmigo, gozaru...) (Sin vos, servidora, tan débil de espíritu, no habría podido resistirlo y se habría quitado la vida, gozaru.) (Mi hermano, tan callado pero tan bondadoso... Mi querido y único hermano...) (¡Ahora le toca a servidora salvaros! ¡Se acabó la Yukimaru cobarde, gozaru!) (¡El espíritu de perseverancia que me enseñó el señor Adell! ¡Nunca volveré a rendirme, gozaru!) (¡Vengaremos juntos a nuestro clan y viviremos, gozaru! ¡Hermano...!)
 
 [Evento 1209 | talk12_jp.dat | registro 936 | 0x2BAAF | 1 ocurrencia]
 Mamá: ¿Estarán bien esos niños?
@@ -4151,8 +4151,8 @@ Interlocutor no identificado: ¡¡Siiií!!
 Rozalin: ...
 Adell: ...Oye, ¿estás bien? ¿No estarás pasando todavía por un mal rato?
 Rozalin: ...No necesito que te preocupes de más. Como puedes ver, estoy perfectamente.
-Adell: ...Ya veo. No te esfuerces demasiado.
-Rozalin: Adell... ¿No te inspiro temor?
+Adell: ...Ya veo. No te fuerces.
+Rozalin: Adell... ¿No me tienes miedo?
 Adell: ¿Eh? ¿Temor?
 Rozalin: Lo que ocurrió entonces... Lo recuerdo vagamente... Algo que habita en mi interior se desató... Si no hubiera oído tu voz, yo...
 Adell: ...
@@ -4171,7 +4171,7 @@ Adell: ¡Aquí está ese falso Zenon...!
 Yukimaru: ¡Y también mi hermano...!
 Adell: ¡...!
 Mujer enmascarada: ...Así que habéis llegado hasta aquí, después de todo. De ser posible, habría preferido no combatir contra vosotros, mas este también es nuestro destino...
-Adell: ¿De verdad tenemos que luchar? Yo tampoco quiero enfrentarme a usted...
+Adell: ¿De verdad tenemos que luchar? Yo tampoco quiero enfrentarme a ti...
 Hombre enmascarado: ...No hay necesidad de vacilar. Hemos ayudado al responsable del sufrimiento que habéis padecido... Derrotadnos. De lo contrario, seguiremos colaborando eternamente en las fechorías del señor Zenon...
 Adell: ¡¿Qué?! ¿Qué significa eso?
 Rozalin: Vosotros... ¿Estabais bajo su dominio, en contra de vuestra propia voluntad?
@@ -4192,7 +4192,7 @@ Hombre enmascarado: ¿Ha ocurrido un milagro a las puertas de la muerte? ¿Se no
 Adell: ¿Confesar sus pecados? ¿De qué habla?
 Mujer enmascarada: Parece que la nefasta maldición se ha deshecho y nuestros antiguos recuerdos han empezado a regresar vagamente...
 Hombre enmascarado: Quisiera que nos escucharais... Somos demonios de otro mundo demoníaco, refugiados en estas tierras para escapar de las luchas por el poder...
-Rozalin: Así que no erais humanos a medio hacer, sino demonios de pura sangre...
+Rozalin: Así que no erais humanos malogrados, sino demonios de sangre pura...
 Mujer enmascarada: Los habitantes de Veldime nos acogieron con cariño, pese a que éramos demonios... Por primera vez conocimos el calor humano y juramos en nuestro corazón que viviríamos como humanos en estas tierras...
 Hombre enmascarado: Sin embargo, hace quince años... El rey demonio Zenon apareció en Veldime. Comprendimos que nuestra misión era proteger a las personas que amábamos, confiamos lo que dejábamos atrás a nuestros mejores amigos, volvimos a ser demonios y desafiamos al rey demonio Zenon...
 Mujer enmascarada: El poder mágico del rey demonio Zenon era inmenso... Deberíamos haber muerto entonces, pero él selló nuestros recuerdos y nuestra voluntad...
@@ -4202,8 +4202,8 @@ Hombre enmascarado: Incrementa su propio poder mágico convirtiendo a las person
 Etna: Ah, claro. Por eso resucitó, aunque ya lo había liquidado una vez.
 Hanako: Qué bien que hayas resuelto el misterio, Etna.
 Taro: ¡No tiene nada de bueno! ¿No significa eso que es invencible?
-Mujer enmascarada: No... Su poder mágico también está a punto de agotarse. La fuente de su poder mágico es la conciencia de los humanos...
-Adell: Así que se alimenta de la conciencia de las personas. ¡Maldito desgraciado!
+Mujer enmascarada: No... Su poder mágico también está a punto de agotarse. La fuente de su poder mágico es la conciencia moral de los humanos...
+Adell: Así que se alimenta de la conciencia moral de las personas. ¡Maldito desgraciado!
 Yukimaru: Mas, si está a punto de agotarse, eso significa que los humanos se hallan a un paso de convertirse en verdaderos demonios, gozaru...
 Hombre enmascarado: ...Así es. Hay que impedirlo por todos los medios antes de que Veldime se convierta en un verdadero mundo demoníaco... Os lo ruego. Nosotros ya no podemos cumplir nuestra misión. Por favor, cumplidla en nuestro lugar...
 Adell: ...Entendido. Les prometo que lo derrotaré sin falta.
@@ -4240,7 +4240,7 @@ Etna: Supongo que lo habrán atacado los reyes demonio de otros mundos. Parece b
 Rozalin: ¡Impostor! ¡¿Cómo osas haber usurpado el nombre de mi padre?! ¡En su lugar, yo misma acabaré contigo!
 Rey demonio Zenon: ¿Impostor...? ¿En lugar de tu padre? Ya veo. Parece que aún no lo has comprendido... Princesa... Yo soy tu padre. El padre que ha velado por ti desde tu tierna infancia.
 Rozalin: ¿Aún insistes? ¡Desvergonzado...!
-Rey demonio Zenon: ¡No apartes los ojos de la realidad, princesa! ¿Has olvidado la profundidad de mi afecto? La hermosa mansión que construí únicamente para ti. Los innumerables muebles que mandé fabricar únicamente para ti. Los sirvientes que trabajan únicamente para ti. Y los ramos de flores y regalos que te enviaba cada día. ¿Acaso no son todas ellas muestras de mi amor hacia ti?
+Rey demonio Zenon: ¡No apartes los ojos de la realidad, princesa! ¿Has olvidado la profundidad de mi afecto? La hermosa mansión que hice construir exclusivamente para ti. Los innumerables muebles que hice fabricar exclusivamente para ti. Los sirvientes que trabajan exclusivamente para ti. Y los ramos de flores y regalos que te enviaba cada día. ¿Acaso no son todas ellas muestras de mi amor hacia ti?
 Rozalin: ¡¿P-por qué sabes hasta esas cosas?! ¡Se suponía que eras un impostor...!
 Rey demonio Zenon: ¡No! ¡Yo soy tu padre! ¡Yo soy el rey demonio Zenon!
 Adell: Hum... ¿A eso llamas amor? No me hagas reír.
@@ -4257,15 +4257,15 @@ Rozalin: Si tuviéramos la flauta mágica de aquella vez, quizá pudiéramos ahu
 Adell: Ese sonido de flauta... ¡¿No puede ser?!
 Taro: ¡A-allí!
 Adell: ¡¡Axel!!
-Axel: Je, je, je... ¡Un héroe aparece cuando ya todos se han olvidado de él! ¿Por qué, preguntáis? ¡Porque así resulta mucho más genial!
+Axel: Je, je, je... ¡Un héroe aparece cuando ya todos se han olvidado de él! ¿Por qué, se preguntan? ¡Porque así resulta mucho más genial!
 Adell: No, no es eso lo que te estoy preguntando... ¡¿Por qué estás aquí?!
 Axel: ¡Para seguir siendo el héroe oscuro que soy! ¡Y para poner un broche de oro a mi último episodio, he resurgido como el ave fénix!
 Adell: ...N-no entiendo muy bien, pero ¿qué quieres que hagamos?
-Axel: ¡Dejad esto en manos del gran Axel! ¡Vosotros seguid adelante!
+Axel: ¡Dejen esto en manos del gran Axel! ¡Sigan adelante!
 Adell: ¡Entendido! ¡Te lo dejo a ti!
 Hanako: ¡Hasta luego! [￥] ¡Suerte!
 Yukimaru: ¡Vuestra muerte no será en vano, gozaru!
-Axel: Q-qué obedientes son. Se han largado sin pensárselo dos veces... ¡Bueno, no importa! ¡Precisamente los apuros son la ocasión para que brille un héroe oscuro! ¡Os mostraré hasta qué punto puede ser temible un héroe oscuro cuando lucha en serio! ¡Preparaos!
+Axel: Q-qué obedientes son. Se han largado sin pensárselo dos veces... ¡Bueno, no importa! ¡Precisamente los apuros son la ocasión para que brille un héroe oscuro! ¡Les mostraré hasta qué punto puede ser temible un héroe oscuro cuando lucha en serio! ¡Prepárense!
 Hermano de Axel: ¡Así se hace, hermano! ¡Ánimo, ánimo, hermano! ¡Ánimo, ánimo, hermano!
 
 ========================================================================
