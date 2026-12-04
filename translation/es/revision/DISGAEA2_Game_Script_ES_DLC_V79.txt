@@ -8241,7 +8241,7 @@ Según la facción, algunos se quedan dormidos de repente durante la votación, 
 Aunque sean senadores, al fin y al cabo son demonios. Algunos duermen y otros están borrachos. Los senadores dormidos no aceptan sobornos y pueden abstenerse. Los borrachos pueden actuar al contrario de la actitud indicada (también al recibir sobornos).
 Conviene usar con ellos objetos especiales para senadores: objetos para dormirlos, despertarlos, emborracharlos o quitarles la borrachera.
 Por último, existen unos «senadores legendarios» que ejercen una enorme influencia en la votación. Son difíciles de tratar, pero si te los ganas, serán aliados muy valiosos.
-Rozalin: senadores legendarios... ¿Será posible que yo me convierta en uno?
+Rozalin: Senadores legendarios... ¿Será posible que yo me convierta en una?
 
 [Evento 2002017 | talk01_jp.dat | registro 66 | 0x9B19 | 13 ocurrencias]
 Interlocutor no identificado (rostro 1180): 【Tutorial: reencarnación】
@@ -8417,7 +8417,7 @@ Cuando compres, consulta las estadísticas y elige los objetos con las capacidad
 [Evento 2002036 | talk01_jp.dat | registro 110 | 0xCA07 | 17 ocurrencias]
 Interlocutor no identificado (rostro 1140): 【Tutorial: subir el nivel de un objeto】
 Cada piso que avanzas dentro del Mundo de los Objetos eleva el nivel del objeto en uno. Cuanto más desciendes, mayor será su nivel, pero naturalmente los enemigos también se harán más fuertes.
-No es necesario derrotarlos a todos: cuando pienses «¡Esto pinta mal!», dirígete a el portal dimensional que lleva al siguiente piso.
+No es necesario derrotarlos a todos: cuando pienses «¡Esto pinta mal!», dirígete al portal dimensional que lleva al siguiente piso.
 Además, no puedes volver a la aldea (base) hasta completar diez pisos. (Puedes escapar usando el objeto «Salida de emergencia».)
 Si no te preparas bien antes de entrar, ¡podrías morir de verdad!
 Al regresar a la aldea y volver a entrar, podrás comenzar en el piso siguiente al último recorrido. No te excedas y procura alcanzar el fondo.
