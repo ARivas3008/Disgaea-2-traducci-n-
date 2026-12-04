@@ -1,0 +1,41 @@
+{
+  "version": "V92-P03",
+  "scope": "experimental display-only pagination of a single native dialogue group",
+  "master_blob": "95feb2905f2f15e8c5ab4dd67d56ef2b9c945a45",
+  "font_manifest_blob": "ac362f9d87776a396232e7e620308655dc6277c1",
+  "section": "CMP02",
+  "event": 101,
+  "record": 920,
+  "resource": "talk01_jp.dat",
+  "offset": 172711,
+  "offset_hex": "0x2a2a7",
+  "pack_iso_offset": 508264448,
+  "pack_size": 3362798,
+  "talk_pack_offset": 3160064,
+  "talk_size": 202734,
+  "absolute_iso_offset": 511597223,
+  "old_hex": "0182c782a482b582c482e08ef596bd82aa954b977682be82c182c482a282a482c882e7814100018349838c82cc8ef596bd82f08e6782a682ce82a282a282be82eb81480003",
+  "new_hex": "0153692074616e746f206e65636573697461732061f04a6f7320646520766964612c20000201f055706f72207175f041206e6f2075736173206c6f73206df0426f733f0003",
+  "old_talk_sha256": "45950b132a7e1948c865867565120e0b02974bc81d130f41e9f52f43bee743af",
+  "new_talk_sha256": "3f29c0e43731dadc48e47485d99fb886c0921a7eaa52c60781cc506864c9cf52",
+  "old_pack_sha256": "9fdf5b66163047b999d84519a8e26d4c1405a4471d3bed3b1c1b9183f1d68812",
+  "new_pack_sha256": "02936469be68baea0712b6da8f3065140da495faf9a11848de2b8b68279c43c8",
+  "pages": [
+    [
+      "Si tanto necesitas años de vida, "
+    ],
+    [
+      "¿por qué no usas los míos?"
+    ]
+  ],
+  "old_page_count": 1,
+  "candidate_page_count": 2,
+  "span_bytes": 69,
+  "other_pack_resources_unchanged": 33,
+  "structural_validation": true,
+  "original_terminal_preserved": "03",
+  "candidate_inserted_separator": "02",
+  "runtime_certified": false,
+  "font_applied": false,
+  "notes": "Observed 01 text NUL; 02 and 03 delimit groups. Button mapping, wait behavior, renderer width and continuation state unproven. One trailing ASCII space keeps exact byte count. Actual local binary experiment verified; the published CLI itself has not been run."
+}
