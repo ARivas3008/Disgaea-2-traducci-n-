@@ -9,6 +9,8 @@ sys.path.insert(0,str(HERE.parent/"start_jp"))
 import paginate_native as pn
 import compile_master as cm
 import start_jp_tool as st
+sys.path.insert(0,str(HERE.parent/"v92_p04"))
+from apply_layout import layout
 
 PACK_SHA="9fdf5b66163047b999d84519a8e26d4c1405a4471d3bed3b1c1b9183f1d68812"
 START_SHA="16ee1a4d54e714a4583db53b88574573f3a11074506fb31f77ee822840860b18"
@@ -53,19 +55,11 @@ def metrics(start,manifest,codec):
     return advance
 
 def paginate(text,advance):
+    # Keep the NPC-specific rejection policy; delegate all wrapping to P04.
     req(not (set(text)&CONTROLS),"dynamic control/variable")
     words=text.split(" ")
     req(all(words) and all(not any(ord(c)<32 for c in w) for w in words),"special whitespace")
-    width=lambda s:sum(map(advance,s))
-    lines=[];line=""
-    for w in words:
-        req(width(w)<=WIDTH,"indivisible word wider than box")
-        candidate=line+" "+w if line else w
-        if width(candidate)<=WIDTH:line=candidate
-        else:lines.append(line);line=w
-    lines.append(line)
-    req(" ".join(lines)==text and all(width(s)<=WIDTH for s in lines),"layout loss")
-    return [lines[i:i+ROWS] for i in range(0,len(lines),ROWS)]
+    return layout(text,WIDTH,ROWS,advance)
 
 def rebuild_talk(b,changes):
     n=struct.unpack_from("<I",b)[0];base=8+32*n
