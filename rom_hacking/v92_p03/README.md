@@ -59,3 +59,15 @@ Se necesita el SCRIPTPACK original japonés con SHA-256 indicado en QA_PAGINATIO
 
 ## Límites
 No se ha ejecutado PPSSPP: el ZIP local de la ISO está truncado, aunque los recursos recuperados coinciden con sus hashes originales. Falta certificar que 02 espera el botón círculo, que la fuente V91 funciona, que se conserva la ventana y que el texto no rebasa sus límites en píxeles. Los 1.704 bloques necesitan una correspondencia verificada de cada grupo editorial con el comando nativo; no se aplica este patrón masivamente sin esa correspondencia. Los campos fijos de sistema requieren resolver almacenamiento o lectores, no solo paginación visual. No hay modificaciones de la ISO ni cambios editoriales.
+
+## Segunda prueba: paginación por métricas (preferida, aún experimental)
+
+La prueba de 22 caracteres solo sirve de diagnóstico y queda sustituida como criterio de maquetación por esta prueba. Se leen las métricas de fontB.ftd de V91-P01 (SHA-256 del START descomprimido fijado) y se estima el avance como 14 menos el byte alto de la métrica. Esta fórmula concuerda con los anchos de varios glifos inspeccionados, pero el lector del motor y el espacio siguen sin certificarse. El mayor ancho calculado de las líneas JP de los siete grupos es 272 unidades candidatas de píxel, con tres filas observadas en el original. Se usa ese límite provisional, no un ancho de ventana medido en el juego.
+
+Resultado estático real: 7 grupos -> 9 páginas, cinco grupos conservan una sola página, dos requieren una continuación. Se mantienen todos los bytes no textuales y los otros 969 registros TALK y 33 recursos NISPACK. Hashes de la segunda prueba: [QA_PIXEL.json](QA_PIXEL.json). El plan con las métricas y los anchos de cada línea está en [PIXEL_PLAN.json](PIXEL_PLAN.json).
+
+```sh
+python rom_hacking/v92_p03/paginate_pixels.py SCRIPTPACK.DAT START_JP_V91_P01.dec SCRIPTPACK_PIXEL_TEST.DAT
+```
+
+El CLI exige los archivos originales y los hashes correctos, y reconstruye la prueba. Solo se ejecutó la lógica equivalente localmente, no este CLI completo con los archivos de GitHub. Falta confirmar el ancho y altura reales, la fórmula de avance, el comportamiento de 02, voz/retrato y el botón de confirmación en PPSSPP. El resto del evento y del inventario narrativo no está adaptado. No se deben paginar nombres de menú ni recortar o reformular textos.
