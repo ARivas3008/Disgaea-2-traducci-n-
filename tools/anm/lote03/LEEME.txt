@@ -1,0 +1,13 @@
+Disgaea 2 Portable ULJS00183 — ANM lote 03
+Commit publicado: 746b1a6d0ed3662c3627391656d57fc124a95ac0
+https://github.com/ARivas3008/Disgaea-2-traducci-n-/tree/main/tools/anm/lote03
+
+parche_ANM03_aislado.json: D2-XOR-1, aplicado y revertido en copia de la ISO original.
+Usar desde el repositorio: python tools/aplicar_parche_visual.py original.iso ANM03.iso --patch ruta/parche_ANM03_aislado.json
+NO aplicar encima de Visual 05 u otros parches. Requiere ISO original exacta. No contiene avances anteriores ni ROM completa.
+
+Regeneración: copiar los archivos de receta y generar_anm03.py a tools/anm/lote03, ejecutar instrucciones del README en GitHub. El generador regeneró localmente exactamente el JSON mediante las funciones del auditor cargadas en memoria y el extractor publicado. No se certificó CLI en clon.
+Los 849 planos únicos fueron cribados con una paleta candidata cada uno. 31 candidatos pendientes de detalle, 22 atlas de créditos requieren verificar duplicados en el parche heredado. Los 788 sin texto evidente en miniaturas no son conservación certificada.
+50 filas de texto en 7 planos únicos, 10 ocurrencias, 9 miembros. CUL/PABLE y F/IN son piezas provisionales de composición animada. El atlas geográfico usa un banco de referencia; no certifica todas las paletas. No se ejecutó PPSSPP.
+Los tres archivos grandes CRIBADO_ATLAS.tsv, OCURRENCIAS.tsv y parche_ANM03_aislado.json no se transfirieron a GitHub; el generador, receta, candidatos y QA sí, con blobs idénticos.
+No contiene arte original completo ni archivos de fuentes tipográficas.
