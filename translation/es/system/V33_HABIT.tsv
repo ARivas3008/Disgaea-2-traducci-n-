@@ -1,0 +1,126 @@
+archivo	registro	campo	offset	japonés	español_propuesto	estado
+base/HABIT.dat	0	0	0x8	無職	Sin oficio	propuesta_editorial
+base/HABIT.dat	1	0	0x48	ＨＰ屋	Especialista en HP	propuesta_editorial
+base/HABIT.dat	2	0	0x88	ＳＰ屋	Especialista en SP	propuesta_editorial
+base/HABIT.dat	3	0	0xC8	ＡＴＫ屋	Especialista en ATK	propuesta_editorial
+base/HABIT.dat	4	0	0x108	ＤＥＦ屋	Especialista en DEF	propuesta_editorial
+base/HABIT.dat	5	0	0x148	ＩＮＴ屋	Especialista en INT	propuesta_editorial
+base/HABIT.dat	6	0	0x188	ＳＰＤ屋	Especialista en SPD	propuesta_editorial
+base/HABIT.dat	7	0	0x1C8	ＨＩＴ屋	Especialista en HIT	propuesta_editorial
+base/HABIT.dat	8	0	0x208	ＲＥＳ屋	Especialista en RES	propuesta_editorial
+base/HABIT.dat	9	0	0x248	たくましい屋	Fortachón	requiere_cotejo_contextual
+base/HABIT.dat	10	0	0x288	すばしっこい屋	Ágil	requiere_cotejo_contextual
+base/HABIT.dat	11	0	0x2C8	あたまいい屋	Inteligente	requiere_cotejo_contextual
+base/HABIT.dat	12	0	0x308	がんばり屋	Esforzado	requiere_cotejo_contextual
+base/HABIT.dat	13	0	0x348	がまんづよい屋	Resistente	requiere_cotejo_contextual
+base/HABIT.dat	14	0	0x388	ねらいうち屋	Tirador certero	requiere_cotejo_contextual
+base/HABIT.dat	15	0	0x3C8	毒屋	Especialista en veneno	propuesta_editorial
+base/HABIT.dat	16	0	0x408	眠り屋	Especialista en sueño	propuesta_editorial
+base/HABIT.dat	17	0	0x448	マヒ屋	Especialista en parálisis	propuesta_editorial
+base/HABIT.dat	18	0	0x488	ド忘れ屋	Especialista en olvido	propuesta_editorial
+base/HABIT.dat	19	0	0x4C8	堕落屋	Especialista en depravación	propuesta_editorial
+base/HABIT.dat	20	0	0x508	クリティカル屋	Especialista en críticos	propuesta_editorial
+base/HABIT.dat	21	0	0x548	レアリティ屋	Especialista en rareza	propuesta_editorial
+base/HABIT.dat	22	0	0x588	レアリティ屋	Especialista en rareza	propuesta_editorial
+base/HABIT.dat	23	0	0x5C8	レアリティ屋	Especialista en rareza	propuesta_editorial
+base/HABIT.dat	24	0	0x608	レアリティ屋	Especialista en rareza	propuesta_editorial
+base/HABIT.dat	25	0	0x648	耐毒屋	Resistencia al veneno	propuesta_editorial
+base/HABIT.dat	26	0	0x688	耐眠り屋	Resistencia al sueño	propuesta_editorial
+base/HABIT.dat	27	0	0x6C8	耐マヒ屋	Resistencia a la parálisis	propuesta_editorial
+base/HABIT.dat	28	0	0x708	耐ド忘れ屋	Resistencia al olvido	propuesta_editorial
+base/HABIT.dat	29	0	0x748	耐堕落屋	Resistencia a la depravación	propuesta_editorial
+base/HABIT.dat	30	0	0x788	耐炎屋	Resistencia al fuego	propuesta_editorial
+base/HABIT.dat	31	0	0x7C8	耐風屋	Resistencia al viento	propuesta_editorial
+base/HABIT.dat	32	0	0x808	耐水屋	Resistencia al agua	propuesta_editorial
+base/HABIT.dat	33	0	0x848	ヘル増加屋	Aumento de HL	propuesta_editorial
+base/HABIT.dat	34	0	0x888	ＥＸＰ増加屋	Aumento de EXP	propuesta_editorial
+base/HABIT.dat	35	0	0x8C8	マナ増加屋	Aumento de maná	propuesta_editorial
+base/HABIT.dat	36	0	0x908	武器上達屋	Especialista en dominio de armas	propuesta_editorial
+base/HABIT.dat	37	0	0x948	技上達屋	Especialista en dominio de habilidades	propuesta_editorial
+base/HABIT.dat	38	0	0x988	限界上昇屋	Aumento del límite	requiere_cotejo_contextual
+base/HABIT.dat	39	0	0x9C8	ＳＴ屋ブースト屋	Potenciador de especialistas de estadísticas	requiere_cotejo_contextual
+base/HABIT.dat	40	0	0xA08	仲人屋	Casamentero	requiere_cotejo_contextual
+base/HABIT.dat	41	0	0xA48	イノセント教師屋	Maestro de Inocentes	requiere_cotejo_contextual
+base/HABIT.dat	42	0	0xA88	界賊屋	Especialista en piratas	requiere_cotejo_contextual
+base/HABIT.dat	43	0	0xAC8	アイテム将軍	General de objetos	propuesta_editorial
+base/HABIT.dat	44	0	0xB08	アイテム大王	Gran rey de objetos	propuesta_editorial
+base/HABIT.dat	45	0	0xB48	アイテム神	Dios de objetos	propuesta_editorial
+base/HABIT.dat	46	0	0xB88	アイテム神２	Dios de objetos 2	propuesta_editorial
+base/HABIT.dat	47	0	0xBC8	裁判屋	Especialista en juicios	propuesta_editorial
+base/HABIT.dat	48	0	0xC08	魔チェンジ屋	Especialista en Magichange	propuesta_editorial
+base/HABIT.dat	49	0	0xC48	アデル大好き屋	Admirador de Adell	propuesta_editorial
+base/HABIT.dat	50	0	0xC88	ロザリー大好き屋	Admirador de Rozalin	propuesta_editorial
+base/HABIT.dat	51	0	0xCC8	アクターレ大好き屋	Admirador de Axel	propuesta_editorial
+base/HABIT.dat	52	0	0xD08	エトナ大好き屋	Admirador de Etna	propuesta_editorial
+base/HABIT.dat	53	0	0xD48	雪丸大好き屋	Admirador de Yukimaru	propuesta_editorial
+base/HABIT.dat	54	0	0xD88	斧雪大好き屋	Admirador de Fubuki	requiere_cotejo_contextual
+base/HABIT.dat	55	0	0xDC8	ラハール大好き屋	Admirador de Laharl	propuesta_editorial
+base/HABIT.dat	56	0	0xE08	フロン大好き屋	Admirador de Flonne	propuesta_editorial
+base/HABIT.dat	57	0	0xE48	タロー大好き屋	Admirador de Taro	propuesta_editorial
+base/HABIT.dat	58	0	0xE88	ハナコ大好き屋	Admirador de Hanako	propuesta_editorial
+base/HABIT.dat	59	0	0xEC8	ティンク大好き屋	Admirador de Tink	propuesta_editorial
+base/HABIT.dat	60	0	0xF08	チビアサギ大好き屋	Admirador de Asagi pequeña	requiere_cotejo_contextual
+base/HABIT.dat	61	0	0xF48	ゼタ大好き屋	Admirador de Zetta	propuesta_editorial
+base/HABIT.dat	62	0	0xF88	マージョリ大好き屋	Admirador de Marjoly	requiere_cotejo_contextual
+base/HABIT.dat	63	0	0xFC8	プリエ大好き屋	Admirador de Priere	propuesta_editorial
+base/HABIT.dat	64	0	0x1008	バール大好き屋	Admirador de Baal	propuesta_editorial
+base/HABIT.dat	65	0	0x1048	ニジレッド大好き屋	Admirador de Nijiranger rojo	requiere_cotejo_contextual
+base/HABIT.dat	66	0	0x1088	カーチス大好き屋	Admirador de Curtis	propuesta_editorial
+base/HABIT.dat	67	0	0x10C8	バイアス大好き屋	Admirador de Vyers	requiere_cotejo_contextual
+base/HABIT.dat	68	0	0x1108	ゴードン大好き屋	Admirador de Gordon	propuesta_editorial
+base/HABIT.dat	69	0	0x1148	マオ大好き屋	Admirador de Mao	propuesta_editorial
+base/HABIT.dat	70	0	0x1188	ラズベリル大好き屋	Admirador de Raspberyl	propuesta_editorial
+base/HABIT.dat	71	0	0x11C8	チャンプル大好き屋	Admirador de Champloo	propuesta_editorial
+base/HABIT.dat	72	0	0x1208	アルマース大好き屋	Admirador de Almaz	propuesta_editorial
+base/HABIT.dat	73	0	0x1248	サファイア大好き屋	Admirador de Sapphire	propuesta_editorial
+base/HABIT.dat	74	0	0x1288	エクレール大好き屋	Admirador de Eclair	requiere_cotejo_contextual
+base/HABIT.dat	75	0	0x12C8	ギグ大好き屋	Admirador de Gig	propuesta_editorial
+base/HABIT.dat	76	0	0x1308	アッシュ大好き屋	Admirador de Ash	propuesta_editorial
+base/HABIT.dat	77	0	0x1348	プラム大好き屋	Admirador de Pram	propuesta_editorial
+base/HABIT.dat	78	0	0x1388	ミアベル大好き屋	Admirador de Miabel	propuesta_editorial
+base/HABIT.dat	79	0	0x13C8	魔神ハナコ大好き屋	Admirador de Deidad demoníaca Hanako	propuesta_editorial
+base/HABIT.dat	80	0	0x1408	プレネール大好き屋	Admirador de Pleinair	propuesta_editorial
+base/HABIT.dat	81	0	0x1448	マローネ大好き屋	Admirador de Marona	propuesta_editorial
+base/HABIT.dat	82	0	0x1488	アサギ大好き屋	Admirador de Asagi	requiere_cotejo_contextual
+base/HABIT.dat	83	0	0x14C8	男戦士大好き屋	Admirador de Guerrero	propuesta_editorial
+base/HABIT.dat	84	0	0x1508	女戦士大好き屋	Admirador de Guerrera	propuesta_editorial
+base/HABIT.dat	85	0	0x1548	ドクロ大好き屋	Admirador de Mago calavera	requiere_cotejo_contextual
+base/HABIT.dat	86	0	0x1588	女魔法使い大好き屋	Admirador de Maga	propuesta_editorial
+base/HABIT.dat	87	0	0x15C8	男忍者大好き屋	Admirador de Ninja	propuesta_editorial
+base/HABIT.dat	88	0	0x1608	女忍者大好き屋	Admirador de Kunoichi	propuesta_editorial
+base/HABIT.dat	89	0	0x1648	魔人大好き屋	Admirador de Demonio	requiere_cotejo_contextual
+base/HABIT.dat	90	0	0x1688	重騎士大好き屋	Admirador de Caballero pesado	propuesta_editorial
+base/HABIT.dat	91	0	0x16C8	咎人大好き屋	Admirador de Pecador	requiere_cotejo_contextual
+base/HABIT.dat	92	0	0x1708	賢者大好き屋	Admirador de Sabio	requiere_cotejo_contextual
+base/HABIT.dat	93	0	0x1748	男侍大好き屋	Admirador de Samurái	propuesta_editorial
+base/HABIT.dat	94	0	0x1788	ガンナー大好き屋	Admirador de Pistolero	propuesta_editorial
+base/HABIT.dat	95	0	0x17C8	盗賊大好き屋	Admirador de Ladrón	propuesta_editorial
+base/HABIT.dat	96	0	0x1808	僧侶大好き屋	Admirador de Clérigo	propuesta_editorial
+base/HABIT.dat	97	0	0x1848	アーチャー大好き屋	Admirador de Arquera	propuesta_editorial
+base/HABIT.dat	98	0	0x1888	魔物使い大好き屋	Admirador de Domador de monstruos	propuesta_editorial
+base/HABIT.dat	99	0	0x18C8	魔法剣士大好き屋	Admirador de Espadachín mágico	propuesta_editorial
+base/HABIT.dat	100	0	0x1908	女侍大好き屋	Admirador de Samurái femenina	requiere_cotejo_contextual
+base/HABIT.dat	101	0	0x1948	天使兵大好き屋	Admirador de Soldado angelical	requiere_cotejo_contextual
+base/HABIT.dat	102	0	0x1988	妖霊族大好き屋	Admirador de Fantasma	requiere_cotejo_contextual
+base/HABIT.dat	103	0	0x19C8	屍族大好き屋	Admirador de Zombi	propuesta_editorial
+base/HABIT.dat	104	0	0x1A08	夜魔族大好き屋	Admirador de Súcubo	propuesta_editorial
+base/HABIT.dat	105	0	0x1A48	猫娘族大好き屋	Admirador de Chica gato	requiere_cotejo_contextual
+base/HABIT.dat	106	0	0x1A88	邪竜族大好き屋	Admirador de Dragón maligno	requiere_cotejo_contextual
+base/HABIT.dat	107	0	0x1AC8	プリニー族大好き屋	Admirador de Prinny	propuesta_editorial
+base/HABIT.dat	108	0	0x1B08	猪人族大好き屋	Admirador de Hombre jabalí	requiere_cotejo_contextual
+base/HABIT.dat	109	0	0x1B48	魔翔族大好き屋	Admirador de Demonio alado	requiere_cotejo_contextual
+base/HABIT.dat	110	0	0x1B88	水魔族大好き屋	Admirador de Demonio acuático	requiere_cotejo_contextual
+base/HABIT.dat	111	0	0x1BC8	妖花族大好き屋	Admirador de Flor demoníaca	requiere_cotejo_contextual
+base/HABIT.dat	112	0	0x1C08	幻獣族大好き屋	Admirador de Bestia fantástica	requiere_cotejo_contextual
+base/HABIT.dat	113	0	0x1C48	傀儡族大好き屋	Admirador de Marioneta	propuesta_editorial
+base/HABIT.dat	114	0	0x1C88	聖龍族大好き屋	Admirador de Dragón sagrado	requiere_cotejo_contextual
+base/HABIT.dat	115	0	0x1CC8	樹巨人族大好き屋	Admirador de Gigante arbóreo	propuesta_editorial
+base/HABIT.dat	116	0	0x1D08	銃魔神族大好き屋	Admirador de Demonio artillero	requiere_cotejo_contextual
+base/HABIT.dat	117	0	0x1D48	死竜族大好き屋	Admirador de Dragón muerto	requiere_cotejo_contextual
+base/HABIT.dat	118	0	0x1D88	怪鳥族大好き屋	Admirador de Ave monstruosa	requiere_cotejo_contextual
+base/HABIT.dat	119	0	0x1DC8	邪猫族大好き屋	Admirador de Gato maligno	requiere_cotejo_contextual
+base/HABIT.dat	120	0	0x1E08	炎帝族大好き屋	Admirador de Emperador de las llamas	requiere_cotejo_contextual
+base/HABIT.dat	121	0	0x1E48	量産型兵器大好き屋	Admirador de Arma de producción en masa	requiere_cotejo_contextual
+base/HABIT.dat	122	0	0x1E88	ピンク大好き屋	Admirador de Pink	requiere_cotejo_contextual
+base/HABIT.dat	123	0	0x1EC8	大女優大好き屋	Admirador de Gran actriz	propuesta_editorial
+base/HABIT.dat	124	0	0x1F08	主役Ｂ大好き屋	Admirador de Protagonista B	requiere_cotejo_contextual
