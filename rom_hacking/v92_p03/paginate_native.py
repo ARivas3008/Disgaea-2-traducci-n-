@@ -81,7 +81,7 @@ def rebuild_pack(b,name,new):
     for t,nm,o,l,aux in rr:
         require(out[t:t+32]==b[t:t+32] and struct.unpack_from("<I",out,t+40)[0]==aux,"Directory metadata changed")
     return out
-def build(pack,master,manifest,plan,qa):
+def build(pack,master,manifest,plan,qa,pager=paginate):
     require(sha(pack)==qa["source_pack_sha256"],"Wrong original pack")
     require(plan["master_blob"]==cm.MASTER_SHA and plan["font_manifest_blob"]==cm.FONT_SHA,"Plan source mismatch")
     require((plan["section"],plan["event"],plan["resource"],plan["record"],plan["offset"])==("CMP02",101,"talk01_jp.dat",920,"0x29CEB"),"Probe key")
@@ -102,7 +102,7 @@ def build(pack,master,manifest,plan,qa):
         require(old.count(oldpage)==1,"Ambiguous original page")
         start=old.index(oldpage);end=start+len(oldpage)
         require(start>=cursor and end<len(old) and old[end] in (2,3),"Unexpected page boundaries")
-        pages=paginate(g["es"])
+        pages=pager(g["es"])
         require(pages==g["pages"] and "".join(x for page in pages for x in page)==g["es"],"Pagination text loss")
         require(all(codec.decode(codec.encode(x))==x for page in pages for x in page),"Encoding loss")
         new=es_pages(pages,codec);pieces.extend([old[cursor:start],new]);patches.append((oldpage,new));cursor=end;page_count+=len(pages)
@@ -111,7 +111,7 @@ def build(pack,master,manifest,plan,qa):
     for src,dst in patches:
         require(restored.count(dst)==1,"Ambiguous reverse patch")
         restored=restored.replace(dst,src,1)
-    require(restored==old and page_count==14 and sha(record)==qa["patched_record_sha256"],"Record QA")
+    require(restored==old and page_count==qa["generated_pages"] and sha(record)==qa["patched_record_sha256"],"Record QA")
     newtalk,n=rebuild_talk(b,plan["record"],record)
     require(n==970 and sha(newtalk)==qa["patched_talk_sha256"],"TALK QA")
     result=rebuild_pack(pack,plan["resource"],newtalk)
