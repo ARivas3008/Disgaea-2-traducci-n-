@@ -63,3 +63,5 @@ base/mitem.dat	360	0	0xA8C8	覇王の石版	Lápida del conquistador	Tablilla de
 base/mitem.dat	361	0	0xA940	愚者の石版	Lápida del necio	Tablilla del necio	V71–V74	EDITORIAL; ancho y fuente pendientes
 base/mitem.dat	52	0	0x1868	ベカトワ	Beccatois	Bekatwa	V77	Grafía inglesa documentada por rango 13; posible bakatwa shona; no certificar origen
 base/magic.dat	200	0	0x5792	ヴァサアエグルン	Vasaa Egrun	Vasa Aergun	V77	Grafía documentada para Mao en Disgaea 2 y 3
+base/charhelp.dat	100	0	0x3B68	パネル上のキャラを	Al derrotar a los personajes sobre el panel	Los personajes sobre el panel	V77	Contexto concatenado: restricción de levantar; no de derrotar
+base/charhelp.dat	100	1	0x3B9A	持ち上げることができなくなります。	No se puede levantar.	no se pueden levantar.	V77	Contexto concatenado: restricción de levantar; no de derrotar
