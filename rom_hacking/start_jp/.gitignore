@@ -1,0 +1,10 @@
+*.EDAT
+*.edat
+*.LZS
+*.lzs
+*.iso
+*.ISO
+__pycache__/
+DLC_PRUEBA/
+DLC_ES/
+extraido/

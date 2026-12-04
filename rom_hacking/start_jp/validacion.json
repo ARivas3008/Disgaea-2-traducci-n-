@@ -1,0 +1,793 @@
+{
+  "base_start_sha256": "16ee1a4d54e714a4583db53b88574573f3a11074506fb31f77ee822840860b18",
+  "variants": [
+    {
+      "files": [
+        "DL_JP_00.EDAT",
+        "DL_JP_01.EDAT",
+        "DL_JP_02.EDAT",
+        "DL_JP_03.EDAT",
+        "DL_JP_04.EDAT"
+      ],
+      "original_start_sha256": "1eefba5adb682ec0b4422884c06130441e466bda4b3630739f666dddb1a15f51",
+      "compressed": 5205434,
+      "decompressed": 10113040,
+      "assets": {
+        "effect0.psp3d": {
+          "size": 3578544,
+          "same_as_base": true,
+          "sha256": "ee03d8da73d26e6c01e4360aa394d8ea1c7d76933467f6d108306f9165d480ae"
+        },
+        "waku.txp": {
+          "size": 33808,
+          "same_as_base": true,
+          "sha256": "55cb7f6577e8e67cd99eaa00bd61d71c6ceda8753242e58fe257ba5a96bbe759"
+        },
+        "anm0000.dat": {
+          "size": 2724048,
+          "same_as_base": false,
+          "sha256": "1b81abd27199e0f8a1f895f279b12abd03908c491141dd362411811a1834a2d2"
+        },
+        "script00.dat": {
+          "size": 2559936,
+          "same_as_base": false,
+          "sha256": "7bb45f8d037e612fce49cf05a720e25c03612f3bf8640563bd7d0bc04ca04f27"
+        },
+        "InProgramTxtDB.dat": {
+          "size": 18992,
+          "same_as_base": true,
+          "sha256": "e6789528c9ac5d54f36c5fb2dde44ef435771c58833fd8123bbcbc9e7d00a9fd"
+        },
+        "talk00.dat": {
+          "size": 314320,
+          "same_as_base": false,
+          "sha256": "48fec2952356e9ca47b1a6e834c426b72083ae541dca5915c1bb4b6f3e002327"
+        },
+        "fontB.fnt": {
+          "size": 23232,
+          "same_as_base": true,
+          "sha256": "54b383e9d12a26699e73b7391a9f336792acd82a428e5d842742e131b6295bb0"
+        },
+        "fontB.ftd": {
+          "size": 23232,
+          "same_as_base": true,
+          "sha256": "f1b15ed72bb5baff8f3f492e97e54b24b77f12e0e019739b5d9a61ad195d1b00"
+        },
+        "FontB0000.txp": {
+          "size": 132112,
+          "same_as_base": true,
+          "sha256": "ac47b974c353b9125d14051fe02f57f0a4ed5aa36e1cf2de310349bd05fea150"
+        },
+        "FontB0001.txp": {
+          "size": 132112,
+          "same_as_base": true,
+          "sha256": "41e98e345c63b4d2ebbc52549a3653a847bdd35be3ff3394e9a4d218580dc85f"
+        },
+        "sys2.txp": {
+          "size": 17424,
+          "same_as_base": true,
+          "sha256": "0b0d1d59e28b384c21680466cb6692b518bd11e4c1f268a1578046e49ca2a2e3"
+        },
+        "char.dat": {
+          "size": 123008,
+          "same_as_base": false,
+          "sha256": "08971fc4233ddaddece75951bd254540eb9dd80ca10a11edd7a1eddb72bd41ee"
+        },
+        "magic.dat": {
+          "size": 41680,
+          "same_as_base": false,
+          "sha256": "e711b4fee285eb6028e5f9d926a7594d38ca200ede1166bdeef77f1dce7f3df7"
+        },
+        "charhelp.dat": {
+          "size": 24784,
+          "same_as_base": false,
+          "sha256": "14e2b9fe9aa4c83642c153ad38c12bdc636e706a2040d0ae094982b3e6dc7371"
+        },
+        "dungeon.dat": {
+          "size": 17456,
+          "same_as_base": false,
+          "sha256": "d2742f9b0da5058c25dc9b7e8d1bc03790ca5a261005c22b83ae1638f653861b"
+        },
+        "HABIT.dat": {
+          "size": 8016,
+          "same_as_base": true,
+          "sha256": "a896ec837bdf69ea42556f20c8d7ee0d9bb407d13c8b71dabf3611fb0822a1dd"
+        },
+        "mitem.dat": {
+          "size": 72976,
+          "same_as_base": false,
+          "sha256": "2706f8b524288eff12d4275a6958688519d35a8dc5023dd8371803d4c978a38f"
+        },
+        "music.dat": {
+          "size": 8960,
+          "same_as_base": true,
+          "sha256": "9f3881491b47c5281f8facff71f53b7f0b07dd39f68eece2cb87e19c74c6025d"
+        },
+        "WISH2.dat": {
+          "size": 8688,
+          "same_as_base": true,
+          "sha256": "51373cd59e12b840d6477abfb7b3e7be4abf0baf806e3932e2d1f844fd9b79fe"
+        },
+        "comb.dat": {
+          "size": 16656,
+          "same_as_base": true,
+          "sha256": "a094f0576eb6551196a1f1c693b620cdee4472f5f81bd51259085f5f26c19489"
+        },
+        "face.dat": {
+          "size": 232368,
+          "same_as_base": false,
+          "sha256": "c6c5ff1c89e5411e30095cca1c3a320fa174cda10eb78e3db8aa3d36b979fefa"
+        }
+      }
+    },
+    {
+      "files": [
+        "DL_JP_05.EDAT",
+        "DL_JP_06.EDAT",
+        "DL_JP_07.EDAT",
+        "DL_JP_08.EDAT"
+      ],
+      "original_start_sha256": "d74b94213784ff2b8bbf4732cba2eb99900d4b5dd3e1b86de2d1b1c813217bf8",
+      "compressed": 5277480,
+      "decompressed": 10240944,
+      "assets": {
+        "effect0.psp3d": {
+          "size": 3578544,
+          "same_as_base": true,
+          "sha256": "ee03d8da73d26e6c01e4360aa394d8ea1c7d76933467f6d108306f9165d480ae"
+        },
+        "waku.txp": {
+          "size": 33808,
+          "same_as_base": true,
+          "sha256": "55cb7f6577e8e67cd99eaa00bd61d71c6ceda8753242e58fe257ba5a96bbe759"
+        },
+        "anm0000.dat": {
+          "size": 2725552,
+          "same_as_base": false,
+          "sha256": "a21fd5629d02726ed54974cfddaad51c669f1e61e6c04cd7f19513acefd1f5a9"
+        },
+        "script00.dat": {
+          "size": 2686336,
+          "same_as_base": false,
+          "sha256": "8e3b3180bb3209cc05a4fd17526f2fad7b4f650c9e1230a21d08c2846ecee382"
+        },
+        "InProgramTxtDB.dat": {
+          "size": 18992,
+          "same_as_base": true,
+          "sha256": "e6789528c9ac5d54f36c5fb2dde44ef435771c58833fd8123bbcbc9e7d00a9fd"
+        },
+        "talk00.dat": {
+          "size": 314320,
+          "same_as_base": false,
+          "sha256": "48fec2952356e9ca47b1a6e834c426b72083ae541dca5915c1bb4b6f3e002327"
+        },
+        "fontB.fnt": {
+          "size": 23232,
+          "same_as_base": true,
+          "sha256": "54b383e9d12a26699e73b7391a9f336792acd82a428e5d842742e131b6295bb0"
+        },
+        "fontB.ftd": {
+          "size": 23232,
+          "same_as_base": true,
+          "sha256": "f1b15ed72bb5baff8f3f492e97e54b24b77f12e0e019739b5d9a61ad195d1b00"
+        },
+        "FontB0000.txp": {
+          "size": 132112,
+          "same_as_base": true,
+          "sha256": "ac47b974c353b9125d14051fe02f57f0a4ed5aa36e1cf2de310349bd05fea150"
+        },
+        "FontB0001.txp": {
+          "size": 132112,
+          "same_as_base": true,
+          "sha256": "41e98e345c63b4d2ebbc52549a3653a847bdd35be3ff3394e9a4d218580dc85f"
+        },
+        "sys2.txp": {
+          "size": 17424,
+          "same_as_base": true,
+          "sha256": "0b0d1d59e28b384c21680466cb6692b518bd11e4c1f268a1578046e49ca2a2e3"
+        },
+        "char.dat": {
+          "size": 123008,
+          "same_as_base": false,
+          "sha256": "ff3025c4fcc6f4bdd7e47636be3dcb7947cef0ee3845524deb51f4b7567ba0d3"
+        },
+        "magic.dat": {
+          "size": 41680,
+          "same_as_base": false,
+          "sha256": "789a26e236e24479f19da9a3811bcd76854eb6762db61bb8fcd3b3fc13f26991"
+        },
+        "charhelp.dat": {
+          "size": 24784,
+          "same_as_base": false,
+          "sha256": "a28c85e9812f911dd7995f76f1b59e117175056db128064e6d098a6641134a3a"
+        },
+        "dungeon.dat": {
+          "size": 17456,
+          "same_as_base": false,
+          "sha256": "d2742f9b0da5058c25dc9b7e8d1bc03790ca5a261005c22b83ae1638f653861b"
+        },
+        "HABIT.dat": {
+          "size": 8016,
+          "same_as_base": true,
+          "sha256": "a896ec837bdf69ea42556f20c8d7ee0d9bb407d13c8b71dabf3611fb0822a1dd"
+        },
+        "mitem.dat": {
+          "size": 72976,
+          "same_as_base": false,
+          "sha256": "662e42cb857414cc36b8e8909d3ce6aacf6eb213a9df6f6b9c80ffd674aff3db"
+        },
+        "music.dat": {
+          "size": 8960,
+          "same_as_base": true,
+          "sha256": "9f3881491b47c5281f8facff71f53b7f0b07dd39f68eece2cb87e19c74c6025d"
+        },
+        "WISH2.dat": {
+          "size": 8688,
+          "same_as_base": true,
+          "sha256": "51373cd59e12b840d6477abfb7b3e7be4abf0baf806e3932e2d1f844fd9b79fe"
+        },
+        "comb.dat": {
+          "size": 16656,
+          "same_as_base": true,
+          "sha256": "a094f0576eb6551196a1f1c693b620cdee4472f5f81bd51259085f5f26c19489"
+        },
+        "face.dat": {
+          "size": 232368,
+          "same_as_base": false,
+          "sha256": "e4720daa81688868f307f1fa5219b1c9196050cb782e9f291ab7547852138fb3"
+        }
+      }
+    },
+    {
+      "files": [
+        "DL_JP_09.EDAT",
+        "DL_JP_10.EDAT",
+        "DL_JP_11.EDAT",
+        "DL_JP_12.EDAT"
+      ],
+      "original_start_sha256": "517e472da19dd4a097582ca08975b13a07835dbbc874139a8b3e9fe80dfbb76e",
+      "compressed": 5315497,
+      "decompressed": 10312112,
+      "assets": {
+        "effect0.psp3d": {
+          "size": 3578544,
+          "same_as_base": true,
+          "sha256": "ee03d8da73d26e6c01e4360aa394d8ea1c7d76933467f6d108306f9165d480ae"
+        },
+        "waku.txp": {
+          "size": 33808,
+          "same_as_base": true,
+          "sha256": "55cb7f6577e8e67cd99eaa00bd61d71c6ceda8753242e58fe257ba5a96bbe759"
+        },
+        "anm0000.dat": {
+          "size": 2731408,
+          "same_as_base": false,
+          "sha256": "27e0ef83ec104b91bcec7fc9a8e1a6feba92da068cafeccc3dcb78437c74b5e4"
+        },
+        "script00.dat": {
+          "size": 2752928,
+          "same_as_base": false,
+          "sha256": "5a25c4d8a1a276ef2f3355df8e0bb2a37342056369aa23a3cac1742333f6403f"
+        },
+        "InProgramTxtDB.dat": {
+          "size": 18992,
+          "same_as_base": true,
+          "sha256": "e6789528c9ac5d54f36c5fb2dde44ef435771c58833fd8123bbcbc9e7d00a9fd"
+        },
+        "talk00.dat": {
+          "size": 314320,
+          "same_as_base": false,
+          "sha256": "9deacc6346094a3b328b33b67a5bf07128f660f8e89b3cb42100626b708ef422"
+        },
+        "fontB.fnt": {
+          "size": 23232,
+          "same_as_base": true,
+          "sha256": "54b383e9d12a26699e73b7391a9f336792acd82a428e5d842742e131b6295bb0"
+        },
+        "fontB.ftd": {
+          "size": 23232,
+          "same_as_base": true,
+          "sha256": "f1b15ed72bb5baff8f3f492e97e54b24b77f12e0e019739b5d9a61ad195d1b00"
+        },
+        "FontB0000.txp": {
+          "size": 132112,
+          "same_as_base": true,
+          "sha256": "ac47b974c353b9125d14051fe02f57f0a4ed5aa36e1cf2de310349bd05fea150"
+        },
+        "FontB0001.txp": {
+          "size": 132112,
+          "same_as_base": true,
+          "sha256": "41e98e345c63b4d2ebbc52549a3653a847bdd35be3ff3394e9a4d218580dc85f"
+        },
+        "sys2.txp": {
+          "size": 17424,
+          "same_as_base": true,
+          "sha256": "0b0d1d59e28b384c21680466cb6692b518bd11e4c1f268a1578046e49ca2a2e3"
+        },
+        "char.dat": {
+          "size": 123008,
+          "same_as_base": false,
+          "sha256": "98c878e0c9ae4dc10a455abd5404bffc48a4514d001f269fb7f7b88c888bd98c"
+        },
+        "magic.dat": {
+          "size": 41680,
+          "same_as_base": false,
+          "sha256": "ac89b689e054d5bc37d544c83d43dd12f6f006910202912610c0a2422e59d2c4"
+        },
+        "charhelp.dat": {
+          "size": 24784,
+          "same_as_base": false,
+          "sha256": "a16800090ae026ebfa4c49a2f59f83da4ba8f3928feec5f57f06643a8f9da7a2"
+        },
+        "dungeon.dat": {
+          "size": 17456,
+          "same_as_base": false,
+          "sha256": "7155747f76f5a058e8b00bedae83e55bdd555263d7de6951d9b2448c1ff27d64"
+        },
+        "HABIT.dat": {
+          "size": 8016,
+          "same_as_base": true,
+          "sha256": "a896ec837bdf69ea42556f20c8d7ee0d9bb407d13c8b71dabf3611fb0822a1dd"
+        },
+        "mitem.dat": {
+          "size": 72976,
+          "same_as_base": false,
+          "sha256": "54f421f877298c051292f30835337036f71921053f25d12c545e092b93233855"
+        },
+        "music.dat": {
+          "size": 8960,
+          "same_as_base": true,
+          "sha256": "9f3881491b47c5281f8facff71f53b7f0b07dd39f68eece2cb87e19c74c6025d"
+        },
+        "WISH2.dat": {
+          "size": 8688,
+          "same_as_base": true,
+          "sha256": "51373cd59e12b840d6477abfb7b3e7be4abf0baf806e3932e2d1f844fd9b79fe"
+        },
+        "comb.dat": {
+          "size": 16656,
+          "same_as_base": true,
+          "sha256": "a094f0576eb6551196a1f1c693b620cdee4472f5f81bd51259085f5f26c19489"
+        },
+        "face.dat": {
+          "size": 231088,
+          "same_as_base": false,
+          "sha256": "3a315640f9b37db2d540dd957314e3daf58253ea933aab463a6a313612d9922a"
+        }
+      }
+    },
+    {
+      "files": [
+        "DL_JP_13.EDAT",
+        "DL_JP_14.EDAT",
+        "DL_JP_15.EDAT",
+        "DL_JP_16.EDAT"
+      ],
+      "original_start_sha256": "14bdbd554182cf7253993ba64699f26cad234c8c597426d8fbc8f3eafe1fb1d5",
+      "compressed": 5355763,
+      "decompressed": 10381760,
+      "assets": {
+        "effect0.psp3d": {
+          "size": 3578544,
+          "same_as_base": true,
+          "sha256": "ee03d8da73d26e6c01e4360aa394d8ea1c7d76933467f6d108306f9165d480ae"
+        },
+        "waku.txp": {
+          "size": 33808,
+          "same_as_base": true,
+          "sha256": "55cb7f6577e8e67cd99eaa00bd61d71c6ceda8753242e58fe257ba5a96bbe759"
+        },
+        "anm0000.dat": {
+          "size": 2734256,
+          "same_as_base": false,
+          "sha256": "67ab2851df2011325967dfaccbd6f3a44410ca2efe27d9875c76368f9346a419"
+        },
+        "script00.dat": {
+          "size": 2819728,
+          "same_as_base": false,
+          "sha256": "09902f900c807eea597bd835e7d7f4ae624e1424ad7e4d5e09e677225bda3cd7"
+        },
+        "InProgramTxtDB.dat": {
+          "size": 18992,
+          "same_as_base": true,
+          "sha256": "e6789528c9ac5d54f36c5fb2dde44ef435771c58833fd8123bbcbc9e7d00a9fd"
+        },
+        "talk00.dat": {
+          "size": 314320,
+          "same_as_base": false,
+          "sha256": "9deacc6346094a3b328b33b67a5bf07128f660f8e89b3cb42100626b708ef422"
+        },
+        "fontB.fnt": {
+          "size": 23232,
+          "same_as_base": true,
+          "sha256": "54b383e9d12a26699e73b7391a9f336792acd82a428e5d842742e131b6295bb0"
+        },
+        "fontB.ftd": {
+          "size": 23232,
+          "same_as_base": true,
+          "sha256": "f1b15ed72bb5baff8f3f492e97e54b24b77f12e0e019739b5d9a61ad195d1b00"
+        },
+        "FontB0000.txp": {
+          "size": 132112,
+          "same_as_base": true,
+          "sha256": "ac47b974c353b9125d14051fe02f57f0a4ed5aa36e1cf2de310349bd05fea150"
+        },
+        "FontB0001.txp": {
+          "size": 132112,
+          "same_as_base": true,
+          "sha256": "41e98e345c63b4d2ebbc52549a3653a847bdd35be3ff3394e9a4d218580dc85f"
+        },
+        "sys2.txp": {
+          "size": 17424,
+          "same_as_base": true,
+          "sha256": "0b0d1d59e28b384c21680466cb6692b518bd11e4c1f268a1578046e49ca2a2e3"
+        },
+        "char.dat": {
+          "size": 123008,
+          "same_as_base": false,
+          "sha256": "6828f1a0a86104b2c84e691c488cfe31bae1035df7c0474e4ad94964eaae51d0"
+        },
+        "magic.dat": {
+          "size": 41680,
+          "same_as_base": false,
+          "sha256": "391db3b077fbcf7a33e45c9b3bda81dc569a629ff04eea765626483ef36fadd2"
+        },
+        "charhelp.dat": {
+          "size": 24784,
+          "same_as_base": false,
+          "sha256": "395958c0758f8e75a08af07ec5dc9eda6a657c9b216b50e9e4dd1168c8431544"
+        },
+        "dungeon.dat": {
+          "size": 17456,
+          "same_as_base": false,
+          "sha256": "7155747f76f5a058e8b00bedae83e55bdd555263d7de6951d9b2448c1ff27d64"
+        },
+        "HABIT.dat": {
+          "size": 8016,
+          "same_as_base": true,
+          "sha256": "a896ec837bdf69ea42556f20c8d7ee0d9bb407d13c8b71dabf3611fb0822a1dd"
+        },
+        "mitem.dat": {
+          "size": 72976,
+          "same_as_base": false,
+          "sha256": "1351cf2dc9befe605a14adc9cc55bf9461e0b9e90d1c323227687dc4f136c4f8"
+        },
+        "music.dat": {
+          "size": 8960,
+          "same_as_base": true,
+          "sha256": "9f3881491b47c5281f8facff71f53b7f0b07dd39f68eece2cb87e19c74c6025d"
+        },
+        "WISH2.dat": {
+          "size": 8688,
+          "same_as_base": true,
+          "sha256": "51373cd59e12b840d6477abfb7b3e7be4abf0baf806e3932e2d1f844fd9b79fe"
+        },
+        "comb.dat": {
+          "size": 16656,
+          "same_as_base": true,
+          "sha256": "a094f0576eb6551196a1f1c693b620cdee4472f5f81bd51259085f5f26c19489"
+        },
+        "face.dat": {
+          "size": 231088,
+          "same_as_base": false,
+          "sha256": "3a315640f9b37db2d540dd957314e3daf58253ea933aab463a6a313612d9922a"
+        }
+      }
+    },
+    {
+      "files": [
+        "DL_JP_17.EDAT"
+      ],
+      "original_start_sha256": "58979ccdfad35705ae9069de7b370286c47be018a095c7c8a0341be470666803",
+      "compressed": 5393244,
+      "decompressed": 10448288,
+      "assets": {
+        "effect0.psp3d": {
+          "size": 3578544,
+          "same_as_base": true,
+          "sha256": "ee03d8da73d26e6c01e4360aa394d8ea1c7d76933467f6d108306f9165d480ae"
+        },
+        "waku.txp": {
+          "size": 33808,
+          "same_as_base": true,
+          "sha256": "55cb7f6577e8e67cd99eaa00bd61d71c6ceda8753242e58fe257ba5a96bbe759"
+        },
+        "anm0000.dat": {
+          "size": 2734256,
+          "same_as_base": false,
+          "sha256": "67ab2851df2011325967dfaccbd6f3a44410ca2efe27d9875c76368f9346a419"
+        },
+        "script00.dat": {
+          "size": 2886256,
+          "same_as_base": false,
+          "sha256": "b45ae485638c45b39cba9c4353b6ed324c26e8951512a29da5ffae44d2ec1ac4"
+        },
+        "InProgramTxtDB.dat": {
+          "size": 18992,
+          "same_as_base": true,
+          "sha256": "e6789528c9ac5d54f36c5fb2dde44ef435771c58833fd8123bbcbc9e7d00a9fd"
+        },
+        "talk00.dat": {
+          "size": 314320,
+          "same_as_base": false,
+          "sha256": "9deacc6346094a3b328b33b67a5bf07128f660f8e89b3cb42100626b708ef422"
+        },
+        "fontB.fnt": {
+          "size": 23232,
+          "same_as_base": true,
+          "sha256": "54b383e9d12a26699e73b7391a9f336792acd82a428e5d842742e131b6295bb0"
+        },
+        "fontB.ftd": {
+          "size": 23232,
+          "same_as_base": true,
+          "sha256": "f1b15ed72bb5baff8f3f492e97e54b24b77f12e0e019739b5d9a61ad195d1b00"
+        },
+        "FontB0000.txp": {
+          "size": 132112,
+          "same_as_base": true,
+          "sha256": "ac47b974c353b9125d14051fe02f57f0a4ed5aa36e1cf2de310349bd05fea150"
+        },
+        "FontB0001.txp": {
+          "size": 132112,
+          "same_as_base": true,
+          "sha256": "41e98e345c63b4d2ebbc52549a3653a847bdd35be3ff3394e9a4d218580dc85f"
+        },
+        "sys2.txp": {
+          "size": 17424,
+          "same_as_base": true,
+          "sha256": "0b0d1d59e28b384c21680466cb6692b518bd11e4c1f268a1578046e49ca2a2e3"
+        },
+        "char.dat": {
+          "size": 123008,
+          "same_as_base": false,
+          "sha256": "a16f121779c0264d399dcd120305ca4afd785cd2b908abd2fefd6f0371ee3a45"
+        },
+        "magic.dat": {
+          "size": 41680,
+          "same_as_base": false,
+          "sha256": "0023fef9b7bcde0bcfab294268a83c06a7614409676aee9f5dbc1226b89a8d65"
+        },
+        "charhelp.dat": {
+          "size": 24784,
+          "same_as_base": true,
+          "sha256": "1840c213304905e0da1d93374c66d4b4e433eced8cf0f4b41a30688bfb69f05a"
+        },
+        "dungeon.dat": {
+          "size": 17456,
+          "same_as_base": false,
+          "sha256": "7eaefff49f4a85059c37a013dc0693479710bce8a2bdde9f657d74b20448da9f"
+        },
+        "HABIT.dat": {
+          "size": 8016,
+          "same_as_base": true,
+          "sha256": "a896ec837bdf69ea42556f20c8d7ee0d9bb407d13c8b71dabf3611fb0822a1dd"
+        },
+        "mitem.dat": {
+          "size": 72976,
+          "same_as_base": false,
+          "sha256": "1351cf2dc9befe605a14adc9cc55bf9461e0b9e90d1c323227687dc4f136c4f8"
+        },
+        "music.dat": {
+          "size": 8960,
+          "same_as_base": true,
+          "sha256": "9f3881491b47c5281f8facff71f53b7f0b07dd39f68eece2cb87e19c74c6025d"
+        },
+        "WISH2.dat": {
+          "size": 8688,
+          "same_as_base": true,
+          "sha256": "51373cd59e12b840d6477abfb7b3e7be4abf0baf806e3932e2d1f844fd9b79fe"
+        },
+        "comb.dat": {
+          "size": 16656,
+          "same_as_base": true,
+          "sha256": "a094f0576eb6551196a1f1c693b620cdee4472f5f81bd51259085f5f26c19489"
+        },
+        "face.dat": {
+          "size": 231088,
+          "same_as_base": false,
+          "sha256": "3a315640f9b37db2d540dd957314e3daf58253ea933aab463a6a313612d9922a"
+        }
+      }
+    }
+  ],
+  "probe_results": {
+    "DL_JP_00.EDAT": {
+      "original_sha256": "fe96431e2881a3a3166163be46fc3977a78731814e441d775e07d7c2f7ed3aed",
+      "output_sha256": "3414852489c51a37470ed39df1843769abee2465ab6ff3fd570365eadd22f0c8",
+      "start_sha256": "118fe05fe613e1a252e96aa3d60ce827805ef75274f9282e0d3d9bd381324ff3",
+      "changed": [
+        "HABIT.dat"
+      ],
+      "other_assets_identical": true,
+      "start_original_size": 5205434,
+      "start_patched_size": 5205476
+    },
+    "DL_JP_01.EDAT": {
+      "original_sha256": "fe96431e2881a3a3166163be46fc3977a78731814e441d775e07d7c2f7ed3aed",
+      "output_sha256": "3414852489c51a37470ed39df1843769abee2465ab6ff3fd570365eadd22f0c8",
+      "start_sha256": "118fe05fe613e1a252e96aa3d60ce827805ef75274f9282e0d3d9bd381324ff3",
+      "changed": [
+        "HABIT.dat"
+      ],
+      "other_assets_identical": true,
+      "start_original_size": 5205434,
+      "start_patched_size": 5205476
+    },
+    "DL_JP_02.EDAT": {
+      "original_sha256": "fe96431e2881a3a3166163be46fc3977a78731814e441d775e07d7c2f7ed3aed",
+      "output_sha256": "3414852489c51a37470ed39df1843769abee2465ab6ff3fd570365eadd22f0c8",
+      "start_sha256": "118fe05fe613e1a252e96aa3d60ce827805ef75274f9282e0d3d9bd381324ff3",
+      "changed": [
+        "HABIT.dat"
+      ],
+      "other_assets_identical": true,
+      "start_original_size": 5205434,
+      "start_patched_size": 5205476
+    },
+    "DL_JP_03.EDAT": {
+      "original_sha256": "fe96431e2881a3a3166163be46fc3977a78731814e441d775e07d7c2f7ed3aed",
+      "output_sha256": "3414852489c51a37470ed39df1843769abee2465ab6ff3fd570365eadd22f0c8",
+      "start_sha256": "118fe05fe613e1a252e96aa3d60ce827805ef75274f9282e0d3d9bd381324ff3",
+      "changed": [
+        "HABIT.dat"
+      ],
+      "other_assets_identical": true,
+      "start_original_size": 5205434,
+      "start_patched_size": 5205476
+    },
+    "DL_JP_04.EDAT": {
+      "original_sha256": "fe96431e2881a3a3166163be46fc3977a78731814e441d775e07d7c2f7ed3aed",
+      "output_sha256": "3414852489c51a37470ed39df1843769abee2465ab6ff3fd570365eadd22f0c8",
+      "start_sha256": "118fe05fe613e1a252e96aa3d60ce827805ef75274f9282e0d3d9bd381324ff3",
+      "changed": [
+        "HABIT.dat"
+      ],
+      "other_assets_identical": true,
+      "start_original_size": 5205434,
+      "start_patched_size": 5205476
+    },
+    "DL_JP_05.EDAT": {
+      "original_sha256": "3a43d79e4cc5d2db32f1282eb7c072a39bfd2f8c603b1f8b3a1fa7cd23b26c3d",
+      "output_sha256": "4f9d61244900c03f858d2487625b95690ca5400340fdd867fbcf64253f1c7afb",
+      "start_sha256": "de43d6e88c3fe30a49a09683052bede2c684353a5b360cc34dfa9815877a6698",
+      "changed": [
+        "HABIT.dat"
+      ],
+      "other_assets_identical": true,
+      "start_original_size": 5277480,
+      "start_patched_size": 5277522
+    },
+    "DL_JP_06.EDAT": {
+      "original_sha256": "3a43d79e4cc5d2db32f1282eb7c072a39bfd2f8c603b1f8b3a1fa7cd23b26c3d",
+      "output_sha256": "4f9d61244900c03f858d2487625b95690ca5400340fdd867fbcf64253f1c7afb",
+      "start_sha256": "de43d6e88c3fe30a49a09683052bede2c684353a5b360cc34dfa9815877a6698",
+      "changed": [
+        "HABIT.dat"
+      ],
+      "other_assets_identical": true,
+      "start_original_size": 5277480,
+      "start_patched_size": 5277522
+    },
+    "DL_JP_07.EDAT": {
+      "original_sha256": "3a43d79e4cc5d2db32f1282eb7c072a39bfd2f8c603b1f8b3a1fa7cd23b26c3d",
+      "output_sha256": "4f9d61244900c03f858d2487625b95690ca5400340fdd867fbcf64253f1c7afb",
+      "start_sha256": "de43d6e88c3fe30a49a09683052bede2c684353a5b360cc34dfa9815877a6698",
+      "changed": [
+        "HABIT.dat"
+      ],
+      "other_assets_identical": true,
+      "start_original_size": 5277480,
+      "start_patched_size": 5277522
+    },
+    "DL_JP_08.EDAT": {
+      "original_sha256": "3a43d79e4cc5d2db32f1282eb7c072a39bfd2f8c603b1f8b3a1fa7cd23b26c3d",
+      "output_sha256": "4f9d61244900c03f858d2487625b95690ca5400340fdd867fbcf64253f1c7afb",
+      "start_sha256": "de43d6e88c3fe30a49a09683052bede2c684353a5b360cc34dfa9815877a6698",
+      "changed": [
+        "HABIT.dat"
+      ],
+      "other_assets_identical": true,
+      "start_original_size": 5277480,
+      "start_patched_size": 5277522
+    },
+    "DL_JP_09.EDAT": {
+      "original_sha256": "605abe5f19d02744ef2f17582e2e9009cc490afa513cb0bb9379de643e205fb8",
+      "output_sha256": "0fd4d3c95b3a532795580bd146a2ca3ca4bd0be5108c0455745845eb8cdd5d1f",
+      "start_sha256": "cd6c86985a6baa9d30bdc169b6456a64f771586d0f6ce0dfbffd9598626fd375",
+      "changed": [
+        "HABIT.dat"
+      ],
+      "other_assets_identical": true,
+      "start_original_size": 5315497,
+      "start_patched_size": 5315539
+    },
+    "DL_JP_10.EDAT": {
+      "original_sha256": "605abe5f19d02744ef2f17582e2e9009cc490afa513cb0bb9379de643e205fb8",
+      "output_sha256": "0fd4d3c95b3a532795580bd146a2ca3ca4bd0be5108c0455745845eb8cdd5d1f",
+      "start_sha256": "cd6c86985a6baa9d30bdc169b6456a64f771586d0f6ce0dfbffd9598626fd375",
+      "changed": [
+        "HABIT.dat"
+      ],
+      "other_assets_identical": true,
+      "start_original_size": 5315497,
+      "start_patched_size": 5315539
+    },
+    "DL_JP_11.EDAT": {
+      "original_sha256": "605abe5f19d02744ef2f17582e2e9009cc490afa513cb0bb9379de643e205fb8",
+      "output_sha256": "0fd4d3c95b3a532795580bd146a2ca3ca4bd0be5108c0455745845eb8cdd5d1f",
+      "start_sha256": "cd6c86985a6baa9d30bdc169b6456a64f771586d0f6ce0dfbffd9598626fd375",
+      "changed": [
+        "HABIT.dat"
+      ],
+      "other_assets_identical": true,
+      "start_original_size": 5315497,
+      "start_patched_size": 5315539
+    },
+    "DL_JP_12.EDAT": {
+      "original_sha256": "605abe5f19d02744ef2f17582e2e9009cc490afa513cb0bb9379de643e205fb8",
+      "output_sha256": "0fd4d3c95b3a532795580bd146a2ca3ca4bd0be5108c0455745845eb8cdd5d1f",
+      "start_sha256": "cd6c86985a6baa9d30bdc169b6456a64f771586d0f6ce0dfbffd9598626fd375",
+      "changed": [
+        "HABIT.dat"
+      ],
+      "other_assets_identical": true,
+      "start_original_size": 5315497,
+      "start_patched_size": 5315539
+    },
+    "DL_JP_13.EDAT": {
+      "original_sha256": "c93c1b70f8615afccf51e83ea17d99ba4c9a2952986f75d21aae1b22e181e52f",
+      "output_sha256": "7eed6b826e1e2028be6de8207eba2e0ac3f1f9d009ee632948ff8237230b3fc9",
+      "start_sha256": "df8d930a2c678978740d6b1ed4ea741a0e06a978bd9e35d06e411917f2108311",
+      "changed": [
+        "HABIT.dat"
+      ],
+      "other_assets_identical": true,
+      "start_original_size": 5355763,
+      "start_patched_size": 5355805
+    },
+    "DL_JP_14.EDAT": {
+      "original_sha256": "c93c1b70f8615afccf51e83ea17d99ba4c9a2952986f75d21aae1b22e181e52f",
+      "output_sha256": "7eed6b826e1e2028be6de8207eba2e0ac3f1f9d009ee632948ff8237230b3fc9",
+      "start_sha256": "df8d930a2c678978740d6b1ed4ea741a0e06a978bd9e35d06e411917f2108311",
+      "changed": [
+        "HABIT.dat"
+      ],
+      "other_assets_identical": true,
+      "start_original_size": 5355763,
+      "start_patched_size": 5355805
+    },
+    "DL_JP_15.EDAT": {
+      "original_sha256": "c93c1b70f8615afccf51e83ea17d99ba4c9a2952986f75d21aae1b22e181e52f",
+      "output_sha256": "7eed6b826e1e2028be6de8207eba2e0ac3f1f9d009ee632948ff8237230b3fc9",
+      "start_sha256": "df8d930a2c678978740d6b1ed4ea741a0e06a978bd9e35d06e411917f2108311",
+      "changed": [
+        "HABIT.dat"
+      ],
+      "other_assets_identical": true,
+      "start_original_size": 5355763,
+      "start_patched_size": 5355805
+    },
+    "DL_JP_16.EDAT": {
+      "original_sha256": "c93c1b70f8615afccf51e83ea17d99ba4c9a2952986f75d21aae1b22e181e52f",
+      "output_sha256": "7eed6b826e1e2028be6de8207eba2e0ac3f1f9d009ee632948ff8237230b3fc9",
+      "start_sha256": "df8d930a2c678978740d6b1ed4ea741a0e06a978bd9e35d06e411917f2108311",
+      "changed": [
+        "HABIT.dat"
+      ],
+      "other_assets_identical": true,
+      "start_original_size": 5355763,
+      "start_patched_size": 5355805
+    },
+    "DL_JP_17.EDAT": {
+      "original_sha256": "c0fc7185c43fc1d7d307e4afe2f1b518ae95a2f4b5e21cd458b5950c6ec232b0",
+      "output_sha256": "1acfae999d887c296c309656b08c6c6f31d4eedaa876d3b8e865f26433f070ef",
+      "start_sha256": "a44fade7eee083cb4fe7e3e575db46a2b328ead412b146fb1eab46405234f1a6",
+      "changed": [
+        "HABIT.dat"
+      ],
+      "other_assets_identical": true,
+      "start_original_size": 5393244,
+      "start_patched_size": 5393286
+    }
+  }
+}
