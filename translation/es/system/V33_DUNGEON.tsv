@@ -1,0 +1,229 @@
+archivo	registro	campo	offset	japonés	español_propuesto	sección_guion	estado
+base/dungeon.dat	0	0	0x8	ホルルト村	Aldea de Holt		propuesta_editorial
+base/dungeon.dat	1	0	0x58	コロシアム控え室	Sala de espera del coliseo		propuesta_editorial
+base/dungeon.dat	2	0	0xA8	プリニー駐屯地	Guarnición de los Prinnies		propuesta_editorial
+base/dungeon.dat	3	0	0xF8	地下闘技場小部屋	Sala pequeña de la arena subterránea		propuesta_editorial
+base/dungeon.dat	4	0	0x148	アクターレの実家	Casa familiar de Axel		propuesta_editorial
+base/dungeon.dat	5	0	0x198	ホルルト村（戦闘）	Aldea de Holt (combate)		propuesta_editorial
+base/dungeon.dat	6	0	0x1E8	アクターレの実家（戦	Casa familiar de Axel (combate)		fuente_truncada_propuesta
+base/dungeon.dat	7	0	0x238	チュートリアル１	Tutorial 1	CM121	alineado_encabezado
+base/dungeon.dat	8	0	0x288	チュートリアル２	Tutorial 2	CM122	alineado_encabezado
+base/dungeon.dat	9	0	0x2D8	チュートリアル３	Tutorial 3	CM123	alineado_encabezado
+base/dungeon.dat	10	0	0x328	チュートリアル４	Tutorial 4		propuesta_editorial
+base/dungeon.dat	11	0	0x378	初心者ヶ原	Llanura de principiantes		propuesta_editorial
+base/dungeon.dat	12	0	0x3C8	水鏡の泉	La fuente del espejo de agua	CM131	alineado_encabezado
+base/dungeon.dat	13	0	0x418	偏屈者の隠れ家	El refugio del huraño	CM132	alineado_encabezado
+base/dungeon.dat	14	0	0x468	枯れ木ヶ原	La llanura de los árboles secos	CM133	alineado_encabezado
+base/dungeon.dat	15	0	0x4B8	初心者ヶ原	Llanura de principiantes		propuesta_editorial
+base/dungeon.dat	16	0	0x508	水鏡の泉	La fuente del espejo de agua	CM131	alineado_encabezado
+base/dungeon.dat	17	0	0x558	偏屈者の隠れ家	El refugio del huraño	CM132	alineado_encabezado
+base/dungeon.dat	18	0	0x5A8	枯れ木ヶ原	La llanura de los árboles secos	CM133	alineado_encabezado
+base/dungeon.dat	19	0	0x5F8	酒池肉林の間	El salón de los festines	CM221	alineado_encabezado
+base/dungeon.dat	20	0	0x648	鉄拳制裁の間	El salón del castigo a puñetazos	CM222	alineado_encabezado
+base/dungeon.dat	21	0	0x698	絶体絶命の間	El salón de la situación desesperada	CM223	alineado_encabezado
+base/dungeon.dat	22	0	0x6E8	完全無欠の間	El salón de la perfección	CM224	alineado_encabezado
+base/dungeon.dat	23	0	0x738	酒池肉林の間	El salón de los festines	CM221	alineado_encabezado
+base/dungeon.dat	24	0	0x788	鉄拳制裁の間	El salón del castigo a puñetazos	CM222	alineado_encabezado
+base/dungeon.dat	25	0	0x7D8	絶体絶命の間	El salón de la situación desesperada	CM223	alineado_encabezado
+base/dungeon.dat	26	0	0x828	完全無欠の間	El salón de la perfección	CM224	alineado_encabezado
+base/dungeon.dat	27	0	0x878	蟲毒の沼地	El pantano de los insectos venenosos	CM321	alineado_encabezado
+base/dungeon.dat	28	0	0x8C8	狂気の安全地帯	La zona segura de la locura	CM322	alineado_encabezado
+base/dungeon.dat	29	0	0x918	亡き骸の園	El jardín de los cadáveres	CM323	alineado_encabezado
+base/dungeon.dat	30	0	0x968	麗しの惨劇郷	La hermosa tierra de la tragedia	CM324	alineado_encabezado
+base/dungeon.dat	31	0	0x9B8	蟲毒の沼地	El pantano de los insectos venenosos	CM321	alineado_encabezado
+base/dungeon.dat	32	0	0xA08	狂気の安全地帯	La zona segura de la locura	CM322	alineado_encabezado
+base/dungeon.dat	33	0	0xA58	亡き骸の園	El jardín de los cadáveres	CM323	alineado_encabezado
+base/dungeon.dat	34	0	0xAA8	麗しの惨劇郷	La hermosa tierra de la tragedia	CM324	alineado_encabezado
+base/dungeon.dat	35	0	0xAF8	血染めの渓谷	El desfiladero teñido de sangre	CM421	alineado_encabezado
+base/dungeon.dat	36	0	0xB48	生命の交換場	El lugar del intercambio de vidas	CM422	alineado_encabezado
+base/dungeon.dat	37	0	0xB98	深紅の滝つぼ	La poza de la cascada carmesí	CM423	alineado_encabezado
+base/dungeon.dat	38	0	0xBE8	魔竜の大口	Las fauces del dragón demoníaco	CM424	alineado_encabezado
+base/dungeon.dat	39	0	0xC38	血染めの渓谷	El desfiladero teñido de sangre	CM421	alineado_encabezado
+base/dungeon.dat	40	0	0xC88	生命の交換場	El lugar del intercambio de vidas	CM422	alineado_encabezado
+base/dungeon.dat	41	0	0xCD8	深紅の滝つぼ	La poza de la cascada carmesí	CM423	alineado_encabezado
+base/dungeon.dat	42	0	0xD28	魔竜の大口	Las fauces del dragón demoníaco	CM424	alineado_encabezado
+base/dungeon.dat	43	0	0xD78	飽食者のアギト	Las fauces del glotón	CM521	alineado_encabezado
+base/dungeon.dat	44	0	0xDC8	永久なる暗黒	Tinieblas eternas	CM522	alineado_encabezado
+base/dungeon.dat	45	0	0xE18	亡者の断末魔	La agonía de los difuntos	CM523	alineado_encabezado
+base/dungeon.dat	46	0	0xE68	闇の歴史跡	Vestigios de la historia oscura	CM524	alineado_encabezado
+base/dungeon.dat	47	0	0xEB8	飽食者のアギト	Las fauces del glotón	CM521	alineado_encabezado
+base/dungeon.dat	48	0	0xF08	永久なる暗黒	Tinieblas eternas	CM522	alineado_encabezado
+base/dungeon.dat	49	0	0xF58	亡者の断末魔	La agonía de los difuntos	CM523	alineado_encabezado
+base/dungeon.dat	50	0	0xFA8	闇の歴史跡	Vestigios de la historia oscura	CM524	alineado_encabezado
+base/dungeon.dat	51	0	0xFF8	第１回戦	Primera ronda	CM621	alineado_encabezado
+base/dungeon.dat	52	0	0x1048	第２回戦	Segunda ronda	CM622	alineado_encabezado
+base/dungeon.dat	53	0	0x1098	第３回戦	Tercera ronda	CM623	alineado_encabezado
+base/dungeon.dat	54	0	0x10E8	第４回戦	Cuarta ronda	CM624	alineado_encabezado
+base/dungeon.dat	55	0	0x1138	第５回戦	Quinta ronda	CM721	alineado_encabezado
+base/dungeon.dat	56	0	0x1188	準決勝戦	Semifinal	CM722	alineado_encabezado
+base/dungeon.dat	57	0	0x11D8	決勝戦	Final	CM723	alineado_encabezado
+base/dungeon.dat	58	0	0x1228	イベント戦闘	Combate de evento		propuesta_editorial
+base/dungeon.dat	59	0	0x1278	第１回戦	Primera ronda	CM621	alineado_encabezado
+base/dungeon.dat	60	0	0x12C8	第２回戦	Segunda ronda	CM622	alineado_encabezado
+base/dungeon.dat	61	0	0x1318	第３回戦	Tercera ronda	CM623	alineado_encabezado
+base/dungeon.dat	62	0	0x1368	第４回戦	Cuarta ronda	CM624	alineado_encabezado
+base/dungeon.dat	63	0	0x13B8	第５回戦	Quinta ronda	CM721	alineado_encabezado
+base/dungeon.dat	64	0	0x1408	準決勝戦	Semifinal	CM722	alineado_encabezado
+base/dungeon.dat	65	0	0x1458	決勝戦	Final	CM723	alineado_encabezado
+base/dungeon.dat	66	0	0x14A8	イベント戦闘	Combate de evento		propuesta_editorial
+base/dungeon.dat	67	0	0x14F8	黄泉送り回廊	Corredor hacia el inframundo		propuesta_editorial
+base/dungeon.dat	68	0	0x1548	敗者断罪場	Lugar de condena de los vencidos	CM821	alineado_encabezado
+base/dungeon.dat	69	0	0x1598	後悔の語り部	El narrador del arrepentimiento	CM822	alineado_encabezado
+base/dungeon.dat	70	0	0x15E8	勝者暗殺場	Lugar de asesinato de los vencedores	CM823	alineado_encabezado
+base/dungeon.dat	71	0	0x1638	腐敗する審判室	Sala del juicio corrompido	CM824	alineado_encabezado
+base/dungeon.dat	72	0	0x1688	闘技場地下祭壇	Altar subterráneo del coliseo	CM810	alineado_encabezado
+base/dungeon.dat	73	0	0x16D8	黄泉送り回廊	Corredor hacia el inframundo		propuesta_editorial
+base/dungeon.dat	74	0	0x1728	敗者断罪場	Lugar de condena de los vencidos	CM821	alineado_encabezado
+base/dungeon.dat	75	0	0x1778	後悔の語り部	El narrador del arrepentimiento	CM822	alineado_encabezado
+base/dungeon.dat	76	0	0x17C8	勝者暗殺場	Lugar de asesinato de los vencedores	CM823	alineado_encabezado
+base/dungeon.dat	77	0	0x1818	腐敗する審判室	Sala del juicio corrompido	CM824	alineado_encabezado
+base/dungeon.dat	78	0	0x1868	闘技場地下祭壇	Altar subterráneo del coliseo	CM810	alineado_encabezado
+base/dungeon.dat	79	0	0x18B8	堕ちた栄都	La ciudad caída	CM921	alineado_encabezado
+base/dungeon.dat	80	0	0x1908	錬金術の墓場	El cementerio de la alquimia	CM922	alineado_encabezado
+base/dungeon.dat	81	0	0x1958	改ざんされし街	La ciudad adulterada	CM923	alineado_encabezado
+base/dungeon.dat	82	0	0x19A8	牙をむく魔都	La capital demoníaca muestra los colmillos	CM924	alineado_encabezado
+base/dungeon.dat	83	0	0x19F8	堕ちた栄都	La ciudad caída	CM921	alineado_encabezado
+base/dungeon.dat	84	0	0x1A48	錬金術の墓場	El cementerio de la alquimia	CM922	alineado_encabezado
+base/dungeon.dat	85	0	0x1A98	改ざんされし街	La ciudad adulterada	CM923	alineado_encabezado
+base/dungeon.dat	86	0	0x1AE8	牙をむく魔都	La capital demoníaca muestra los colmillos	CM924	alineado_encabezado
+base/dungeon.dat	87	0	0x1B38	朽ち果てた大地	La tierra devastada	CM1021	alineado_encabezado
+base/dungeon.dat	88	0	0x1B88	悪夢への誘い	Invitación a la pesadilla	CM1022	alineado_encabezado
+base/dungeon.dat	89	0	0x1BD8	反逆する精霊	Espíritus rebeldes	CM1023	alineado_encabezado
+base/dungeon.dat	90	0	0x1C28	死者どもの息吹	El aliento de los muertos	CM1024	alineado_encabezado
+base/dungeon.dat	91	0	0x1C78	朽ち果てた大地	La tierra devastada	CM1021	alineado_encabezado
+base/dungeon.dat	92	0	0x1CC8	悪夢への誘い	Invitación a la pesadilla	CM1022	alineado_encabezado
+base/dungeon.dat	93	0	0x1D18	反逆する精霊	Espíritus rebeldes	CM1023	alineado_encabezado
+base/dungeon.dat	94	0	0x1D68	死者どもの息吹	El aliento de los muertos	CM1024	alineado_encabezado
+base/dungeon.dat	95	0	0x1DB8	賢者の挑戦状	El desafío del sabio	CM1121	alineado_encabezado
+base/dungeon.dat	96	0	0x1E08	知恵くらべ	Duelo de ingenio	CM1122	alineado_encabezado
+base/dungeon.dat	97	0	0x1E58	諦めには死を	Muerte a quien se rinda	CM1123	alineado_encabezado
+base/dungeon.dat	98	0	0x1EA8	冒涜者の野心	La ambición del profanador	CM1124	alineado_encabezado
+base/dungeon.dat	99	0	0x1EF8	邪なる誘惑	Tentación maligna	CM1125	alineado_encabezado
+base/dungeon.dat	100	0	0x1F48	ゆがんだ知識渦	Vórtice de conocimiento deforme	CM1126	alineado_encabezado
+base/dungeon.dat	101	0	0x1F98	神の交信塔	Torre de comunión divina	CM1127	alineado_encabezado
+base/dungeon.dat	102	0	0x1FE8	神の交信塔	Torre de comunión divina	CM1127	alineado_encabezado
+base/dungeon.dat	103	0	0x2038	賢者の挑戦状	El desafío del sabio	CM1121	alineado_encabezado
+base/dungeon.dat	104	0	0x2088	知恵くらべ	Duelo de ingenio	CM1122	alineado_encabezado
+base/dungeon.dat	105	0	0x20D8	諦めには死を	Muerte a quien se rinda	CM1123	alineado_encabezado
+base/dungeon.dat	106	0	0x2128	冒涜者の野心	La ambición del profanador	CM1124	alineado_encabezado
+base/dungeon.dat	107	0	0x2178	邪なる誘惑	Tentación maligna	CM1125	alineado_encabezado
+base/dungeon.dat	108	0	0x21C8	ゆがんだ知識渦	Vórtice de conocimiento deforme	CM1126	alineado_encabezado
+base/dungeon.dat	109	0	0x2218	神の交信塔	Torre de comunión divina	CM1127	alineado_encabezado
+base/dungeon.dat	110	0	0x2268	魔王の気配	La presencia del rey demonio	CM1221	alineado_encabezado
+base/dungeon.dat	111	0	0x22B8	魔水晶の迷宮	Laberinto de cristales demoníacos	CM1222	alineado_encabezado
+base/dungeon.dat	112	0	0x2308	神秘の罠	Trampa misteriosa	CM1223	alineado_encabezado
+base/dungeon.dat	113	0	0x2358	踊る愚者たち	La danza de los necios	CM1224	alineado_encabezado
+base/dungeon.dat	114	0	0x23A8	死神のあぎと	Las fauces de la muerte	CM1225	alineado_encabezado
+base/dungeon.dat	115	0	0x23F8	ゼノン城城門	Puerta del castillo de Zenon	CM1226	alineado_encabezado
+base/dungeon.dat	116	0	0x2448	魔王の気配	La presencia del rey demonio	CM1221	alineado_encabezado
+base/dungeon.dat	117	0	0x2498	魔水晶の迷宮	Laberinto de cristales demoníacos	CM1222	alineado_encabezado
+base/dungeon.dat	118	0	0x24E8	神秘の罠	Trampa misteriosa	CM1223	alineado_encabezado
+base/dungeon.dat	119	0	0x2538	踊る愚者たち	La danza de los necios	CM1224	alineado_encabezado
+base/dungeon.dat	120	0	0x2588	死神のあぎと	Las fauces de la muerte	CM1225	alineado_encabezado
+base/dungeon.dat	121	0	0x25D8	ゼノン城城門	Puerta del castillo de Zenon	CM1226	alineado_encabezado
+base/dungeon.dat	122	0	0x2628	魔王神の狂宴	El festín demente del Dios de los Reyes Demonio	CM1301	alineado_encabezado
+base/dungeon.dat	123	0	0x2678	試練の刻	La hora de la prueba	CM1302	alineado_encabezado
+base/dungeon.dat	124	0	0x26C8	魔王殺しの回廊	El corredor del matarreyes demonio	CM1303	alineado_encabezado
+base/dungeon.dat	125	0	0x2718	最期の決意	La resolución final	CM1304	alineado_encabezado
+base/dungeon.dat	126	0	0x2768	最期の決意	La resolución final	CM1304	alineado_encabezado
+base/dungeon.dat	127	0	0x27B8	ゼノン城謁見の間	Sala de audiencias del castillo de Zenon	CM1305	alineado_encabezado
+base/dungeon.dat	128	0	0x2808	ラストバトル	Batalla final		propuesta_editorial
+base/dungeon.dat	129	0	0x2858	魔王神の狂宴	El festín demente del Dios de los Reyes Demonio	CM1301	alineado_encabezado
+base/dungeon.dat	130	0	0x28A8	試練の刻	La hora de la prueba	CM1302	alineado_encabezado
+base/dungeon.dat	131	0	0x28F8	魔王殺しの回廊	El corredor del matarreyes demonio	CM1303	alineado_encabezado
+base/dungeon.dat	132	0	0x2948	最期の決意	La resolución final	CM1304	alineado_encabezado
+base/dungeon.dat	133	0	0x2998	最期の決意	La resolución final	CM1304	alineado_encabezado
+base/dungeon.dat	134	0	0x29E8	ゼノン城謁見の間	Sala de audiencias del castillo de Zenon	CM1305	alineado_encabezado
+base/dungeon.dat	135	0	0x2A38	リハーサル	Ensayo		propuesta_editorial
+base/dungeon.dat	136	0	0x2A88	ファンとの触れ合い	Encuentro con los admiradores		propuesta_editorial
+base/dungeon.dat	137	0	0x2AD8	始まらないショー	El espectáculo que no empieza		propuesta_editorial
+base/dungeon.dat	138	0	0x2B28	招かれざる客	Invitados indeseados		propuesta_editorial
+base/dungeon.dat	139	0	0x2B78	チュートリアル	Tutorial		propuesta_editorial
+base/dungeon.dat	140	0	0x2BC8	チュートリアルデモ用	Para la demo del tutorial		propuesta_editorial
+base/dungeon.dat	141	0	0x2C18	リハーサル	Ensayo		propuesta_editorial
+base/dungeon.dat	142	0	0x2C68	ファンとの触れ合い	Encuentro con los admiradores		propuesta_editorial
+base/dungeon.dat	143	0	0x2CB8	始まらないショー	El espectáculo que no empieza		propuesta_editorial
+base/dungeon.dat	144	0	0x2D08	招かれざる客	Invitados indeseados		propuesta_editorial
+base/dungeon.dat	145	0	0x2D58	シーン１　荒野の戦歌	Escena 1: Canto de guerra del páramo		propuesta_editorial
+base/dungeon.dat	146	0	0x2DA8	シーン２　窮地の二人	Escena 2: Dos en apuros		propuesta_editorial
+base/dungeon.dat	147	0	0x2DF8	シーン３　殺陣剣舞	Escena 3: Danza de espadas		propuesta_editorial
+base/dungeon.dat	148	0	0x2E48	シーン４　主役登場？	Escena 4: ¿Entra el protagonista?		propuesta_editorial
+base/dungeon.dat	149	0	0x2E98	シーン１　荒野の戦歌	Escena 1: Canto de guerra del páramo		propuesta_editorial
+base/dungeon.dat	150	0	0x2EE8	シーン２　窮地の二人	Escena 2: Dos en apuros		propuesta_editorial
+base/dungeon.dat	151	0	0x2F38	シーン３　殺陣剣舞	Escena 3: Danza de espadas		propuesta_editorial
+base/dungeon.dat	152	0	0x2F88	シーン４　主役登場？	Escena 4: ¿Entra el protagonista?		propuesta_editorial
+base/dungeon.dat	153	0	0x2FD8	前菜『おどり食い』	Entrante: «Comer vivo»		propuesta_editorial
+base/dungeon.dat	154	0	0x3028	刺身『魔体盛り』	Sashimi: «Bandeja de cuerpo demoníaco»		propuesta_editorial
+base/dungeon.dat	155	0	0x3078	つまみ食い	Picar entre horas		propuesta_editorial
+base/dungeon.dat	156	0	0x30C8	メイン『解体ショー』	Plato principal: «Espectáculo de despiece»		propuesta_editorial
+base/dungeon.dat	157	0	0x3118	前菜『おどり食い』	Entrante: «Comer vivo»		propuesta_editorial
+base/dungeon.dat	158	0	0x3168	刺身『魔体盛り』	Sashimi: «Bandeja de cuerpo demoníaco»		propuesta_editorial
+base/dungeon.dat	159	0	0x31B8	つまみ食い	Picar entre horas		propuesta_editorial
+base/dungeon.dat	160	0	0x3208	メイン『解体ショー』	Plato principal: «Espectáculo de despiece»		propuesta_editorial
+base/dungeon.dat	161	0	0x3258	チビッコと遊ぼう	Juguemos con los pequeños		propuesta_editorial
+base/dungeon.dat	162	0	0x32A8	園長先生と遊ぼう	Juguemos con la directora de la guardería		propuesta_editorial
+base/dungeon.dat	163	0	0x32F8	地上げ屋来襲！	¡Ataque de los especuladores inmobiliarios!		propuesta_editorial
+base/dungeon.dat	164	0	0x3348	ダークヒーロー！	¡Héroe oscuro!		propuesta_editorial
+base/dungeon.dat	165	0	0x3398	チビッコと遊ぼう	Juguemos con los pequeños		propuesta_editorial
+base/dungeon.dat	166	0	0x33E8	園長先生と遊ぼう	Juguemos con la directora de la guardería		propuesta_editorial
+base/dungeon.dat	167	0	0x3438	地上げ屋来襲！	¡Ataque de los especuladores inmobiliarios!		propuesta_editorial
+base/dungeon.dat	168	0	0x3488	ダークヒーロー！	¡Héroe oscuro!		propuesta_editorial
+base/dungeon.dat	169	0	0x34D8	ニジレンジャー再び	Vuelven los Nijiranger		propuesta_editorial
+base/dungeon.dat	170	0	0x3528	ビューティー男爵	Barón de la belleza		propuesta_editorial
+base/dungeon.dat	171	0	0x3578	最凶の魔女現る	Aparece la bruja más terrible		propuesta_editorial
+base/dungeon.dat	172	0	0x35C8	ホルルト村にて…	En la aldea de Holt…		propuesta_editorial
+base/dungeon.dat	173	0	0x3618	ホルルト村にて…	En la aldea de Holt…		propuesta_editorial
+base/dungeon.dat	174	0	0x3668	ホルルト村にて…	En la aldea de Holt…		propuesta_editorial
+base/dungeon.dat	175	0	0x36B8	ホルルト村にて…	En la aldea de Holt…		propuesta_editorial
+base/dungeon.dat	176	0	0x3708	ホルルト村の惨劇	La tragedia de la aldea de Holt		propuesta_editorial
+base/dungeon.dat	177	0	0x3758	ホルルト村の惨劇	La tragedia de la aldea de Holt		propuesta_editorial
+base/dungeon.dat	178	0	0x37A8	宇宙最強の魔王！	¡El rey demonio más poderoso del universo!		propuesta_editorial
+base/dungeon.dat	179	0	0x37F8	堕ちた聖女！	¡La santa caída!		propuesta_editorial
+base/dungeon.dat	180	0	0x3848	悲劇のヒロイン	Heroína trágica		propuesta_editorial
+base/dungeon.dat	181	0	0x3898	男の戦場	Campo de batalla de un hombre		propuesta_editorial
+base/dungeon.dat	182	0	0x38E8	男たちの戦場	Campo de batalla de los hombres		propuesta_editorial
+base/dungeon.dat	183	0	0x3938	魔王ゼノンとの戦い！	¡Combate contra el rey demonio Zenon!		propuesta_editorial
+base/dungeon.dat	184	0	0x3988	漢、現る！	¡Aparece un hombre de verdad!		propuesta_editorial
+base/dungeon.dat	185	0	0x39D8	これぞ禁断の愛	Esto sí es amor prohibido		propuesta_editorial
+base/dungeon.dat	186	0	0x3A28	やり込みの終着駅	La última parada del juego exhaustivo		propuesta_editorial
+base/dungeon.dat	187	0	0x3A78	真・最終決戦	La verdadera batalla final		propuesta_editorial
+base/dungeon.dat	188	0	0x3AC8	プレネール	Pleinair	DLC02	alineado_encabezado
+base/dungeon.dat	189	0	0x3B18	アルマース	Almaz	DLC03	alineado_encabezado
+base/dungeon.dat	190	0	0x3B68	サファイア	Sapphire	DLC04	alineado_encabezado
+base/dungeon.dat	191	0	0x3BB8	ダークエクレール	Dark Eclair	DLC05	alineado_encabezado
+base/dungeon.dat	192	0	0x3C08	ギグ	Gig	DLC06	alineado_encabezado
+base/dungeon.dat	193	0	0x3C58	アッシュ	Ash	DLC07	alineado_encabezado
+base/dungeon.dat	194	0	0x3CA8	マローネ	Marona	DLC08	alineado_encabezado
+base/dungeon.dat	195	0	0x3CF8	ミアベル	Miabel	DLC09	alineado_encabezado
+base/dungeon.dat	196	0	0x3D48	プラム	Pram	DLC10	alineado_encabezado
+base/dungeon.dat	197	0	0x3D98	魔神ハナコ	Deidad demoníaca Hanako		propuesta_editorial
+base/dungeon.dat	198	0	0x3DE8	練武の洞窟１	Caverna de entrenamiento 1		propuesta_editorial
+base/dungeon.dat	199	0	0x3E38	練武の洞窟２	Caverna de entrenamiento 2		propuesta_editorial
+base/dungeon.dat	200	0	0x3E88	練武の洞窟３	Caverna de entrenamiento 3		propuesta_editorial
+base/dungeon.dat	201	0	0x3ED8	練武の洞窟４	Caverna de entrenamiento 4		propuesta_editorial
+base/dungeon.dat	202	0	0x3F28	練武の洞窟５	Caverna de entrenamiento 5		propuesta_editorial
+base/dungeon.dat	203	0	0x3F78	バール城謁見の間	Sala de audiencias del castillo de Baal		propuesta_editorial
+base/dungeon.dat	204	0	0x3FC8	不思議な小部屋	Sala pequeña misteriosa		propuesta_editorial
+base/dungeon.dat	205	0	0x4018	不思議な大部屋	Sala grande misteriosa		propuesta_editorial
+base/dungeon.dat	206	0	0x4068	不思議な界賊船	Barco pirata misterioso		propuesta_editorial
+base/dungeon.dat	207	0	0x40B8	不思議なバイキング	Bufé misterioso		propuesta_editorial
+base/dungeon.dat	208	0	0x4108	不思議なマオ部屋	Sala misteriosa de Mao		propuesta_editorial
+base/dungeon.dat	209	0	0x4158	不思議なマオ部屋	Sala misteriosa de Mao		propuesta_editorial
+base/dungeon.dat	210	0	0x41A8	不思議な戦闘	Combate misterioso		propuesta_editorial
+base/dungeon.dat	211	0	0x41F8	不思議な戦闘	Combate misterioso		propuesta_editorial
+base/dungeon.dat	212	0	0x4248	アイテム界裁判	Juicio del mundo de los objetos		propuesta_editorial
+base/dungeon.dat	213	0	0x4298	地方議会	Asamblea local		propuesta_editorial
+base/dungeon.dat	214	0	0x42E8	悪魔裁判	Juicio demoníaco		propuesta_editorial
+base/dungeon.dat	215	0	0x4338	アクターレデモ用	Para la demo de Axel		propuesta_editorial
+base/dungeon.dat	216	0	0x4388	アクターレの実家	Casa familiar de Axel		propuesta_editorial
+base/dungeon.dat	217	0	0x43D8	アクターレ編拠点仮	Base provisional de la campaña de Axel		propuesta_editorial
+00/dungeon.dat	188	0	0x3AC8	ある意味、史上最強	En cierto sentido, la más poderosa de la historia		propuesta_editorial
+00/dungeon.dat	189	0	0x3B18	世界最強の剣士	El espadachín más poderoso del mundo		propuesta_editorial
+00/dungeon.dat	190	0	0x3B68	宇宙最強の姫様	La princesa más poderosa del universo		propuesta_editorial
+00/dungeon.dat	191	0	0x3BB8	もうひとりの王女	La otra princesa		propuesta_editorial
+00/dungeon.dat	192	0	0x3C08	この世で一番強いやつ	El más poderoso de este mundo		propuesta_editorial
+09/dungeon.dat	193	0	0x3C58	水竜の力！	¡El poder del dragón de agua!		propuesta_editorial
+09/dungeon.dat	194	0	0x3CA8	奇跡の能力！	¡El poder milagroso!		propuesta_editorial
+09/dungeon.dat	195	0	0x3CF8	アンティフォナ	Antífona		propuesta_editorial
+09/dungeon.dat	196	0	0x3D48	すっごい魔王	Un rey demonio increíble		propuesta_editorial
+17/dungeon.dat	197	0	0x3D98	この世で最もセクシー	La más sexy de este mundo		propuesta_editorial
