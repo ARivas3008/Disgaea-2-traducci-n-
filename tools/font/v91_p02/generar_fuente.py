@@ -116,6 +116,7 @@ def make_dlc(src,base,recipe,encoder):
         if sha(b)!=r["sha256_original"]:raise ValueError("DLC original")
         for n in r["files"]:
             if (src/n).read_bytes()!=b:raise ValueError(n+" original")
+        # Previous DLC visual 01 delta first.
         o=r["offset"];v=b[:o]+xor(b[o:o+len(delta)],delta)+b[o+len(delta):]
         if sha(v)!=r["sha256_modified"]:raise ValueError("DLC visual01 mismatch")
         st=sz=None

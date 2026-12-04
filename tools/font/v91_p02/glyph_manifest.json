@@ -1,0 +1,422 @@
+[
+  {
+    "character": "á",
+    "source": "a",
+    "method": "acute",
+    "cp932_hex": "F040",
+    "glyph": 2490,
+    "table_index": 9120,
+    "metric": "0700",
+    "pixels": 52
+  },
+  {
+    "character": "é",
+    "source": "e",
+    "method": "acute",
+    "cp932_hex": "F041",
+    "glyph": 2491,
+    "table_index": 9121,
+    "metric": "0700",
+    "pixels": 54
+  },
+  {
+    "character": "í",
+    "source": "i",
+    "method": "acute",
+    "cp932_hex": "F042",
+    "glyph": 2492,
+    "table_index": 9122,
+    "metric": "0A02",
+    "pixels": 24
+  },
+  {
+    "character": "ó",
+    "source": "o",
+    "method": "acute",
+    "cp932_hex": "F043",
+    "glyph": 2493,
+    "table_index": 9123,
+    "metric": "0700",
+    "pixels": 45
+  },
+  {
+    "character": "ú",
+    "source": "u",
+    "method": "acute",
+    "cp932_hex": "F044",
+    "glyph": 2494,
+    "table_index": 9124,
+    "metric": "0700",
+    "pixels": 54
+  },
+  {
+    "character": "Á",
+    "source": "A",
+    "method": "acute",
+    "cp932_hex": "F045",
+    "glyph": 2495,
+    "table_index": 9125,
+    "metric": "0700",
+    "pixels": 45
+  },
+  {
+    "character": "É",
+    "source": "E",
+    "method": "acute",
+    "cp932_hex": "F046",
+    "glyph": 2496,
+    "table_index": 9126,
+    "metric": "0700",
+    "pixels": 48
+  },
+  {
+    "character": "Í",
+    "source": "I",
+    "method": "acute",
+    "cp932_hex": "F047",
+    "glyph": 2497,
+    "table_index": 9127,
+    "metric": "0902",
+    "pixels": 33
+  },
+  {
+    "character": "Ó",
+    "source": "O",
+    "method": "acute",
+    "cp932_hex": "F048",
+    "glyph": 2498,
+    "table_index": 9128,
+    "metric": "0700",
+    "pixels": 46
+  },
+  {
+    "character": "Ú",
+    "source": "U",
+    "method": "acute",
+    "cp932_hex": "F049",
+    "glyph": 2499,
+    "table_index": 9129,
+    "metric": "0700",
+    "pixels": 44
+  },
+  {
+    "character": "ñ",
+    "source": "n",
+    "method": "tilde",
+    "cp932_hex": "F04A",
+    "glyph": 2500,
+    "table_index": 9130,
+    "metric": "0700",
+    "pixels": 54
+  },
+  {
+    "character": "Ñ",
+    "source": "N",
+    "method": "tilde",
+    "cp932_hex": "F04B",
+    "glyph": 2501,
+    "table_index": 9131,
+    "metric": "0700",
+    "pixels": 63
+  },
+  {
+    "character": "ü",
+    "source": "u",
+    "method": "dia",
+    "cp932_hex": "F04C",
+    "glyph": 2502,
+    "table_index": 9132,
+    "metric": "0700",
+    "pixels": 56
+  },
+  {
+    "character": "Ü",
+    "source": "U",
+    "method": "dia",
+    "cp932_hex": "F04D",
+    "glyph": 2503,
+    "table_index": 9133,
+    "metric": "0700",
+    "pixels": 46
+  },
+  {
+    "character": "ä",
+    "source": "a",
+    "method": "dia",
+    "cp932_hex": "F04E",
+    "glyph": 2504,
+    "table_index": 9134,
+    "metric": "0700",
+    "pixels": 54
+  },
+  {
+    "character": "à",
+    "source": "a",
+    "method": "grave",
+    "cp932_hex": "F04F",
+    "glyph": 2505,
+    "table_index": 9135,
+    "metric": "0700",
+    "pixels": 52
+  },
+  {
+    "character": "ì",
+    "source": "i",
+    "method": "grave",
+    "cp932_hex": "F050",
+    "glyph": 2506,
+    "table_index": 9136,
+    "metric": "0A02",
+    "pixels": 24
+  },
+  {
+    "character": "ù",
+    "source": "u",
+    "method": "grave",
+    "cp932_hex": "F051",
+    "glyph": 2507,
+    "table_index": 9137,
+    "metric": "0700",
+    "pixels": 54
+  },
+  {
+    "character": "ā",
+    "source": "a",
+    "method": "macron",
+    "cp932_hex": "F052",
+    "glyph": 2508,
+    "table_index": 9138,
+    "metric": "0700",
+    "pixels": 56
+  },
+  {
+    "character": "ō",
+    "source": "o",
+    "method": "macron",
+    "cp932_hex": "F053",
+    "glyph": 2509,
+    "table_index": 9139,
+    "metric": "0700",
+    "pixels": 49
+  },
+  {
+    "character": "?",
+    "source": "？",
+    "method": "narrow native question",
+    "cp932_hex": "3F",
+    "glyph": 2510,
+    "table_index": 32,
+    "metric": "0700",
+    "pixels": 41
+  },
+  {
+    "character": "¡",
+    "source": "!",
+    "method": "vertical flip",
+    "cp932_hex": "F054",
+    "glyph": 2511,
+    "table_index": 9140,
+    "metric": "0902",
+    "pixels": 34
+  },
+  {
+    "character": "¿",
+    "source": "？",
+    "method": "vertical flip",
+    "cp932_hex": "F055",
+    "glyph": 2512,
+    "table_index": 9141,
+    "metric": "0700",
+    "pixels": 41
+  },
+  {
+    "character": "«",
+    "source": "＜",
+    "method": "two native chevrons",
+    "cp932_hex": "F056",
+    "glyph": 2513,
+    "table_index": 9142,
+    "metric": "0600",
+    "pixels": 20
+  },
+  {
+    "character": "»",
+    "source": "＞",
+    "method": "two native chevrons",
+    "cp932_hex": "F057",
+    "glyph": 2514,
+    "table_index": 9143,
+    "metric": "0600",
+    "pixels": 20
+  },
+  {
+    "character": "º",
+    "source": "o",
+    "method": "native o superscript",
+    "cp932_hex": "F058",
+    "glyph": 2515,
+    "table_index": 9144,
+    "metric": "0700",
+    "pixels": 17
+  },
+  {
+    "character": "—",
+    "source": "－",
+    "method": "native long dash",
+    "cp932_hex": "F059",
+    "glyph": 2516,
+    "table_index": 9145,
+    "metric": "0202",
+    "pixels": 20
+  },
+  {
+    "character": "·",
+    "source": ".",
+    "method": "native dot raised",
+    "cp932_hex": "F05A",
+    "glyph": 2517,
+    "table_index": 9146,
+    "metric": "0902",
+    "pixels": 4
+  },
+  {
+    "character": "q",
+    "source": "ｑ",
+    "method": "narrow native fullwidth",
+    "cp932_hex": "71",
+    "glyph": 2518,
+    "table_index": 82,
+    "metric": "0700",
+    "pixels": 45
+  },
+  {
+    "character": "v",
+    "source": "ｖ",
+    "method": "narrow native fullwidth",
+    "cp932_hex": "76",
+    "glyph": 2519,
+    "table_index": 87,
+    "metric": "0700",
+    "pixels": 35
+  },
+  {
+    "character": "z",
+    "source": "ｚ",
+    "method": "narrow native fullwidth",
+    "cp932_hex": "7A",
+    "glyph": 2520,
+    "table_index": 91,
+    "metric": "0700",
+    "pixels": 47
+  },
+  {
+    "character": ":",
+    "source": "：",
+    "method": "narrow native symbol",
+    "cp932_hex": "3A",
+    "glyph": 2521,
+    "table_index": 27,
+    "metric": "0B00",
+    "pixels": 15
+  },
+  {
+    "character": "&",
+    "source": "＆",
+    "method": "narrow native symbol",
+    "cp932_hex": "26",
+    "glyph": 2522,
+    "table_index": 7,
+    "metric": "0700",
+    "pixels": 55
+  },
+  {
+    "character": "'",
+    "source": "’",
+    "method": "narrow native symbol",
+    "cp932_hex": "27",
+    "glyph": 2523,
+    "table_index": 8,
+    "metric": "0B00",
+    "pixels": 15
+  },
+  {
+    "character": "$",
+    "source": "＄",
+    "method": "narrow native symbol",
+    "cp932_hex": "24",
+    "glyph": 2524,
+    "table_index": 5,
+    "metric": "0700",
+    "pixels": 57
+  },
+  {
+    "character": "<",
+    "source": "＜",
+    "method": "narrow native symbol",
+    "cp932_hex": "3C",
+    "glyph": 2525,
+    "table_index": 29,
+    "metric": "0700",
+    "pixels": 31
+  },
+  {
+    "character": ">",
+    "source": "＞",
+    "method": "narrow native symbol",
+    "cp932_hex": "3E",
+    "glyph": 2526,
+    "table_index": 31,
+    "metric": "0700",
+    "pixels": 32
+  },
+  {
+    "character": "@",
+    "source": "manual",
+    "method": "manual pixel symbol",
+    "cp932_hex": "40",
+    "glyph": 2527,
+    "table_index": 33,
+    "metric": "0700",
+    "pixels": 33
+  },
+  {
+    "character": "*",
+    "source": "manual",
+    "method": "manual pixel symbol",
+    "cp932_hex": "2A",
+    "glyph": 2528,
+    "table_index": 11,
+    "metric": "0700",
+    "pixels": 21
+  },
+  {
+    "character": "“",
+    "source": "\"",
+    "method": "native double quote alias",
+    "cp932_hex": "8167",
+    "glyph": 2529,
+    "table_index": 135,
+    "metric": "0700",
+    "pixels": 21
+  },
+  {
+    "character": "”",
+    "source": "\"",
+    "method": "native double quote alias",
+    "cp932_hex": "8168",
+    "glyph": 2530,
+    "table_index": 136,
+    "metric": "0700",
+    "pixels": 21
+  },
+  {
+    "character": "–",
+    "source": "－",
+    "method": "native short dash",
+    "cp932_hex": "F05B",
+    "glyph": 2531,
+    "table_index": 9147,
+    "metric": "0700",
+    "pixels": 14
+  }
+]
