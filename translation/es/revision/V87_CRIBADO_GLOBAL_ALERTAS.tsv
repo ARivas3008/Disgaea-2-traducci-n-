@@ -1,0 +1,88 @@
+tipo	clave	japones	espanol	decision
+NUMERO	base/judgment.dat|56|0|0xE08	２周目の罪	Cargo por segunda partida	CONSERVAR: equivalencia numérica por expresión en palabras, ordinal, ausencia o escala
+NUMERO	base/dungeon.dat|51|0|0xFF8	第１回戦	Primera ronda	CONSERVAR: equivalencia numérica por expresión en palabras, ordinal, ausencia o escala
+NUMERO	base/dungeon.dat|52|0|0x1048	第２回戦	Segunda ronda	CONSERVAR: equivalencia numérica por expresión en palabras, ordinal, ausencia o escala
+NUMERO	base/dungeon.dat|53|0|0x1098	第３回戦	Tercera ronda	CONSERVAR: equivalencia numérica por expresión en palabras, ordinal, ausencia o escala
+NUMERO	base/dungeon.dat|54|0|0x10E8	第４回戦	Cuarta ronda	CONSERVAR: equivalencia numérica por expresión en palabras, ordinal, ausencia o escala
+NUMERO	base/dungeon.dat|55|0|0x1138	第５回戦	Quinta ronda	CONSERVAR: equivalencia numérica por expresión en palabras, ordinal, ausencia o escala
+NUMERO	base/dungeon.dat|59|0|0x1278	第１回戦	Primera ronda	CONSERVAR: equivalencia numérica por expresión en palabras, ordinal, ausencia o escala
+NUMERO	base/dungeon.dat|60|0|0x12C8	第２回戦	Segunda ronda	CONSERVAR: equivalencia numérica por expresión en palabras, ordinal, ausencia o escala
+NUMERO	base/dungeon.dat|61|0|0x1318	第３回戦	Tercera ronda	CONSERVAR: equivalencia numérica por expresión en palabras, ordinal, ausencia o escala
+NUMERO	base/dungeon.dat|62|0|0x1368	第４回戦	Cuarta ronda	CONSERVAR: equivalencia numérica por expresión en palabras, ordinal, ausencia o escala
+NUMERO	base/dungeon.dat|63|0|0x13B8	第５回戦	Quinta ronda	CONSERVAR: equivalencia numérica por expresión en palabras, ordinal, ausencia o escala
+NUMERO	base/WISH.dat|36|0|0xD02	経験値を３倍もらう	Obtener el triple de experiencia	CONSERVAR: equivalencia numérica por expresión en palabras, ordinal, ausencia o escala
+NUMERO	base/WISH.dat|36|1|0xD21	最初に倒した敵の経験値を３倍にします（１回だけ）	Triplica la experiencia del primer enemigo derrotado (una sola vez)	CONSERVAR: equivalencia numérica por expresión en palabras, ordinal, ausencia o escala
+NUMERO	base/WISH.dat|37|1|0xD7D	最初からボーナスゲージが溜まっています（１回だけ）	El medidor de bonificación empieza con carga (una sola vez)	CONSERVAR: equivalencia numérica por expresión en palabras, ordinal, ausencia o escala
+NUMERO	base/WISH.dat|38|1|0xDD9	次の１ＭＡＰだけプリニーしか出撃できません。でも…	Solo podrán salir Prinnies en el siguiente mapa. Pero…	CONSERVAR: equivalencia numérica por expresión en palabras, ordinal, ausencia o escala
+NUMERO	base/music.dat|0|1|0x30	１階層ごとに曲をランダム再生します。	Reproduce una pista al azar en cada piso.	CONSERVAR: equivalencia numérica por expresión en palabras, ordinal, ausencia o escala
+NUMERO	base/charhelp.dat|36|0|0x1568	ジオパネルに人生を捧げて１万年。	Lleva diez mil años dedicado a los Geopaneles.	CONSERVAR: equivalencia numérica por expresión en palabras, ordinal, ausencia o escala
+NUMERO	base/charhelp.dat|97|0|0x39A0	パネル上のキャラを１体コピーします。	Crea una copia de un personaje sobre el panel.	CONSERVAR: equivalencia numérica por expresión en palabras, ordinal, ausencia o escala
+NUMERO	base/charhelp.dat|124|0|0x49A8	邪悪指数１８０万を誇る魔界の優等生。	Alumno modelo del mundo demoníaco con un índice de maldad de 1,8 millones.	CONSERVAR: equivalencia numérica por expresión en palabras, ordinal, ausencia o escala
+NUMERO	base/charhelp.dat|131|2|0x4E34	魔チェンジの残りターンが１の時、攻撃力２倍。	Con un turno restante de Magichange, duplica el ataque.	CONSERVAR: equivalencia numérica por expresión en palabras, ordinal, ausencia o escala
+NUMERO	base/magic.dat|73|1|0x2019	対象のＡＴＫを上げます（最高２倍まで可能）	Aumenta el ATK del objetivo (hasta duplicarlo)	CONSERVAR: equivalencia numérica por expresión en palabras, ordinal, ausencia o escala
+NUMERO	base/magic.dat|74|1|0x2089	対象のＤＥＦを上げます（最高２倍まで可能）	Aumenta la DEF del objetivo (hasta duplicarla)	CONSERVAR: equivalencia numérica por expresión en palabras, ordinal, ausencia o escala
+NUMERO	base/magic.dat|75|1|0x20F9	対象のＩＮＴを上げます（最高２倍まで可能）	Aumenta la INT del objetivo (hasta duplicarla)	CONSERVAR: equivalencia numérica por expresión en palabras, ordinal, ausencia o escala
+NUMERO	base/magic.dat|76|1|0x2169	対象のＲＥＳを上げます（最高２倍まで可能）	Aumenta la RES del objetivo (hasta duplicarla)	CONSERVAR: equivalencia numérica por expresión en palabras, ordinal, ausencia o escala
+NUMERO	base/magic.dat|77|1|0x21D9	対象のＳＰＤを上げます（最高２倍まで可能）	Aumenta la SPD del objetivo (hasta duplicarla)	CONSERVAR: equivalencia numérica por expresión en palabras, ordinal, ausencia o escala
+NUMERO	base/magic.dat|78|1|0x2249	対象のＨＩＴを上げます（最高２倍まで可能）	Aumenta el HIT del objetivo (hasta duplicarlo)	CONSERVAR: equivalencia numérica por expresión en palabras, ordinal, ausencia o escala
+NUMERO	base/magic.dat|79|1|0x22B9	対象のＡＴＫを下げます（最高１／２まで可能）	Reduce el ATK del objetivo (hasta la mitad)	CONSERVAR: equivalencia numérica por expresión en palabras, ordinal, ausencia o escala
+NUMERO	base/magic.dat|80|1|0x2329	対象のＤＥＦを下げます（最高１／２まで可能）	Reduce la DEF del objetivo (hasta la mitad)	CONSERVAR: equivalencia numérica por expresión en palabras, ordinal, ausencia o escala
+NUMERO	base/magic.dat|81|1|0x2399	対象のＩＮＴを下げます（最高１／２まで可能）	Reduce la INT del objetivo (hasta la mitad)	CONSERVAR: equivalencia numérica por expresión en palabras, ordinal, ausencia o escala
+NUMERO	base/magic.dat|82|1|0x2409	対象のＲＥＳを下げます（最高１／２まで可能）	Reduce la RES del objetivo (hasta la mitad)	CONSERVAR: equivalencia numérica por expresión en palabras, ordinal, ausencia o escala
+NUMERO	base/magic.dat|83|1|0x2479	対象のＳＰＤを下げます（最高１／２まで可能）	Reduce la SPD del objetivo (hasta la mitad)	CONSERVAR: equivalencia numérica por expresión en palabras, ordinal, ausencia o escala
+NUMERO	base/magic.dat|84|1|0x24E9	対象のＨＩＴを下げます（最高１／２まで可能）	Reduce el HIT del objetivo (hasta la mitad)	CONSERVAR: equivalencia numérica por expresión en palabras, ordinal, ausencia o escala
+NUMERO	base/magic.dat|176|1|0x4D29	Э詳しくは『ラ・ピュセル　２周目はじめました。』で	ЭMás detalles en «La Pucelle: empezamos la segunda partida»	CONSERVAR: equivalencia numérica por expresión en palabras, ordinal, ausencia o escala
+NUMERO	base/magic.dat|190|1|0x5349	魔チェンジ技：ηロケットパンチを２発だとぉ！？	Técnica Magichange: η¿¡Dos puñetazos cohete!?	CONSERVAR: equivalencia numérica por expresión en palabras, ordinal, ausencia o escala
+NUMERO	base/magic.dat|248|1|0x6CA9	π猫娘族に伝わるマーシャルアーツ・１の型	πArtes marciales del linaje de chicas gato: primera forma	CONSERVAR: equivalencia numérica por expresión en palabras, ordinal, ausencia o escala
+NUMERO	base/magic.dat|249|1|0x6D19	π猫娘族に伝わるマーシャルアーツ・２の型	πArtes marciales del linaje de chicas gato: segunda forma	CONSERVAR: equivalencia numérica por expresión en palabras, ordinal, ausencia o escala
+NUMERO	base/magic.dat|250|1|0x6D89	π猫娘族に伝わるマーシャルアーツ・３の型	πArtes marciales del linaje de chicas gato: tercera forma	CONSERVAR: equivalencia numérica por expresión en palabras, ordinal, ausencia o escala
+NUMERO	base/magic.dat|279|1|0x7A39	電力エネルギーでＩＮＴを上昇（最高２倍まで可能）	Aumenta INT mediante energía eléctrica (hasta duplicarla)	CONSERVAR: equivalencia numérica por expresión en palabras, ordinal, ausencia o escala
+NUMERO	base/mitem.dat|99|1|0x2E85	武器・槍：何かが２倍お得な槍	Arma · Lanza: Una lanza que ofrece el doble de algo	CONSERVAR: equivalencia numérica por expresión en palabras, ordinal, ausencia o escala
+NUMERO	base/mitem.dat|168|1|0x4EDD	武器・銃：７しゅるいのひかりとおとがでるよ	Arma · Arma de fuego: Emite siete tipos de luces y sonidos	CONSERVAR: equivalencia numérica por expresión en palabras, ordinal, ausencia o escala
+NUMERO	base/mitem.dat|170|1|0x4FCD	武器・銃：穴は２つだけど弾は１つしか出ません	Arma · Arma de fuego: Tiene dos orificios, pero solo sale una bala	CONSERVAR: equivalencia numérica por expresión en palabras, ordinal, ausencia o escala
+NUMERO	base/mitem.dat|180|1|0x547D	武器・銃：５つ組み合わせるとバズーカに…なりません	Arma · Arma de fuego: Si juntas cinco, se convierten en una bazuca… Pues no	CONSERVAR: equivalencia numérica por expresión en palabras, ordinal, ausencia o escala
+NUMERO	base/mitem.dat|226|1|0x6A0D	武器・斧：樹齢１万年の大樹から作られた木槌	Arma · Hacha: Mazo hecho de un árbol de diez mil años	CONSERVAR: equivalencia numérica por expresión en palabras, ordinal, ausencia o escala
+NUMERO	base/mitem.dat|289|1|0x8795	武器・魔物専用：ご好評につき２本増量サービス中	Arma · Exclusiva de monstruos: Por su éxito, ahora incluye dos tentáculos extra	CONSERVAR: equivalencia numérica por expresión en palabras, ordinal, ausencia o escala
+NUMERO	base/mitem.dat|300|1|0x8CBD	武器・魔物専用：ホームラン１００本分のパンチ力	Arma · Exclusiva de monstruos: La potencia de cien jonrones en un puñetazo	CONSERVAR: equivalencia numérica por expresión en palabras, ordinal, ausencia o escala
+NUMERO	base/mitem.dat|406|1|0xBE6D	その他・ベルト：ゴリラ１００匹分のパワー	Otros · Cinturón: La potencia de cien gorilas	CONSERVAR: equivalencia numérica por expresión en palabras, ordinal, ausencia o escala
+NUMERO	base/InProgramTxtDB.dat|19|0|0x234	対象が１人もいません	No hay ningún objetivo	CONSERVAR: equivalencia numérica por expresión en palabras, ordinal, ausencia o escala
+NUMERO	base/InProgramTxtDB.dat|122|0|0x9E5	行動の登録が１つもされていません	No hay ninguna acción programada	CONSERVAR: equivalencia numérica por expresión en palabras, ordinal, ausencia o escala
+NUMERO	base/InProgramTxtDB.dat|123|0|0xA07	ＭＡＰ上に味方キャラが１人もいません	No hay aliados en el mapa	CONSERVAR: equivalencia numérica por expresión en palabras, ordinal, ausencia o escala
+NUMERO	base/InProgramTxtDB.dat|227|0|0x10AB	第一話	Episodio 1	CONSERVAR: equivalencia numérica por expresión en palabras, ordinal, ausencia o escala
+NUMERO	base/InProgramTxtDB.dat|228|0|0x10B3	第二話	Episodio 2	CONSERVAR: equivalencia numérica por expresión en palabras, ordinal, ausencia o escala
+NUMERO	base/InProgramTxtDB.dat|229|0|0x10BB	第三話	Episodio 3	CONSERVAR: equivalencia numérica por expresión en palabras, ordinal, ausencia o escala
+NUMERO	base/InProgramTxtDB.dat|230|0|0x10C3	第四話	Episodio 4	CONSERVAR: equivalencia numérica por expresión en palabras, ordinal, ausencia o escala
+NUMERO	base/InProgramTxtDB.dat|231|0|0x10CB	第五話	Episodio 5	CONSERVAR: equivalencia numérica por expresión en palabras, ordinal, ausencia o escala
+NUMERO	base/InProgramTxtDB.dat|232|0|0x10D3	第六話	Episodio 6	CONSERVAR: equivalencia numérica por expresión en palabras, ordinal, ausencia o escala
+NUMERO	base/InProgramTxtDB.dat|233|0|0x10DB	第七話	Episodio 7	CONSERVAR: equivalencia numérica por expresión en palabras, ordinal, ausencia o escala
+NUMERO	base/InProgramTxtDB.dat|234|0|0x10E3	第八話	Episodio 8	CONSERVAR: equivalencia numérica por expresión en palabras, ordinal, ausencia o escala
+NUMERO	base/InProgramTxtDB.dat|235|0|0x10EB	第九話	Episodio 9	CONSERVAR: equivalencia numérica por expresión en palabras, ordinal, ausencia o escala
+NUMERO	base/InProgramTxtDB.dat|236|0|0x10F3	第十話	Episodio 10	CONSERVAR: equivalencia numérica por expresión en palabras, ordinal, ausencia o escala
+NUMERO	base/InProgramTxtDB.dat|237|0|0x10FB	第十一話	Episodio 11	CONSERVAR: equivalencia numérica por expresión en palabras, ordinal, ausencia o escala
+NUMERO	base/InProgramTxtDB.dat|238|0|0x1105	第十二話	Episodio 12	CONSERVAR: equivalencia numérica por expresión en palabras, ordinal, ausencia o escala
+NUMERO	base/InProgramTxtDB.dat|253|0|0x11F5	第一話　オープニング	Episodio 1: Introducción	CONSERVAR: equivalencia numérica por expresión en palabras, ordinal, ausencia o escala
+NUMERO	base/InProgramTxtDB.dat|420|0|0x1C85	１つのアイテムの中の同じ職業の住人をすべて合体します	Fusiona todos los habitantes del mismo oficio de un objeto	CONSERVAR: equivalencia numérica por expresión en palabras, ordinal, ausencia o escala
+NUMERO	base/InProgramTxtDB.dat|433|0|0x1DB9	１アイテムにつき１人のみです	un especialista en juicios por objeto	CONSERVAR: equivalencia numérica por expresión en palabras, ordinal, ausencia o escala
+NUMERO	base/InProgramTxtDB.dat|446|0|0x1F43	合体させて１体に整理します	se fusionarán en uno solo	CONSERVAR: equivalencia numérica por expresión en palabras, ordinal, ausencia o escala
+NUMERO	base/InProgramTxtDB.dat|559|0|0x2520	まだ１度も議会を開いていません	Aún no has convocado ninguna Asamblea	CONSERVAR: equivalencia numérica por expresión en palabras, ordinal, ausencia o escala
+NUMERO	base/InProgramTxtDB.dat|563|0|0x25A4	出撃可能なプリニーが１匹もいません	No hay ningún Prinny disponible para desplegar	CONSERVAR: equivalencia numérica por expresión en palabras, ordinal, ausencia o escala
+DUPLICADO_SISTEMA	base/charhelp.dat|86|0|0x3318	パネル上のキャラを	Al derrotar a los personajes sobre el panel	CONSERVAR: fragmento dependiente de contexto o variante de etiqueta singular/plural
+DUPLICADO_SISTEMA	base/charhelp.dat|87|0|0x33B0	パネル上のキャラを	Al derrotar a los personajes sobre el panel	CONSERVAR: fragmento dependiente de contexto o variante de etiqueta singular/plural
+DUPLICADO_SISTEMA	base/charhelp.dat|100|0|0x3B68	パネル上のキャラを	Los personajes sobre el panel	CONSERVAR: fragmento dependiente de contexto o variante de etiqueta singular/plural
+DUPLICADO_SISTEMA	base/InProgramTxtDB.dat|288|0|0x157D	連続攻撃	Ataque consecutivo	CONSERVAR: fragmento dependiente de contexto o variante de etiqueta singular/plural
+DUPLICADO_SISTEMA	base/InProgramTxtDB.dat|780|0|0x33D5	連続攻撃	Ataques consecutivos	CONSERVAR: fragmento dependiente de contexto o variante de etiqueta singular/plural
+DUPLICADO_SISTEMA	base/InProgramTxtDB.dat|429|0|0x1D6B	移住させることができません	por lo que no puedes trasladarlo	CONSERVAR: fragmento dependiente de contexto o variante de etiqueta singular/plural
+DUPLICADO_SISTEMA	base/InProgramTxtDB.dat|435|0|0x1DF3	移住させることができません	no pueden trasladarse	CONSERVAR: fragmento dependiente de contexto o variante de etiqueta singular/plural
+DUPLICADO_SISTEMA	base/InProgramTxtDB.dat|432|0|0x1DAF	裁判屋は	Solo puede haber	CONSERVAR: fragmento dependiente de contexto o variante de etiqueta singular/plural
+DUPLICADO_SISTEMA	base/InProgramTxtDB.dat|441|0|0x1EBB	裁判屋は	Los especialistas en juicios	CONSERVAR: fragmento dependiente de contexto o variante de etiqueta singular/plural
+DUPLICADO_SISTEMA	base/InProgramTxtDB.dat|440|0|0x1E9F	合体させることはできません	así que no puedes fusionarlos	CONSERVAR: fragmento dependiente de contexto o variante de etiqueta singular/plural
+DUPLICADO_SISTEMA	base/InProgramTxtDB.dat|442|0|0x1EC5	合体させることはできません	no pueden fusionarse	CONSERVAR: fragmento dependiente de contexto o variante de etiqueta singular/plural
+DUPLICADO_SISTEMA	base/InProgramTxtDB.dat|651|0|0x2B7A	好感度が下がった！！	¡ha disminuido!	CONSERVAR: fragmento dependiente de contexto o variante de etiqueta singular/plural
+DUPLICADO_SISTEMA	base/InProgramTxtDB.dat|655|0|0x2BCE	好感度が下がった！！	¡ha disminuido!	CONSERVAR: fragmento dependiente de contexto o variante de etiqueta singular/plural
+DUPLICADO_SISTEMA	base/InProgramTxtDB.dat|671|0|0x2D48	好感度が下がった！！	¡La simpatía ha disminuido!	CONSERVAR: fragmento dependiente de contexto o variante de etiqueta singular/plural
+DUPLICADO_SISTEMA	base/InProgramTxtDB.dat|656|0|0x2BE4	好感度が上がった！！	¡La simpatía ha aumentado!	CONSERVAR: fragmento dependiente de contexto o variante de etiqueta singular/plural
+DUPLICADO_SISTEMA	base/InProgramTxtDB.dat|670|0|0x2D32	好感度が上がった！！	¡ha aumentado!	CONSERVAR: fragmento dependiente de contexto o variante de etiqueta singular/plural
+DUPLICADO_SISTEMA	base/InProgramTxtDB.dat|731|0|0x31A9	防具	Armadura	CONSERVAR: fragmento dependiente de contexto o variante de etiqueta singular/plural
+DUPLICADO_SISTEMA	base/InProgramTxtDB.dat|989|0|0x4293	防具	Armaduras	CONSERVAR: fragmento dependiente de contexto o variante de etiqueta singular/plural
+DUPLICADO_NARRATIVO	[Evento 2668011 | talk00.dat | registro 933 | 0x16B99 | 1 ocurrencia]	話者未確定：アデルさんたちに使ってもらえるなんて嬉しいのニャ～。どうぞお使いくださいだニャ！	¡QuéalegríaqueAdellysuscompañerosvayanausarlo,miau!¡Adelante,úsenlo,miau!	CONSERVAR: género del referente (puño/hacha)
+DUPLICADO_NARRATIVO	[Evento 2673011 | talk00.dat | registro 948 | 0x17202 | 1 ocurrencia]	話者未確定：アデルさんたちに使ってもらえるなんて嬉しいのニャ～。どうぞお使いくださいだニャ！	¡QuéalegríaqueAdellysuscompañerosvayanausarla,miau!¡Adelante,úsenla,miau!	CONSERVAR: género del referente (puño/hacha)
