@@ -1,5 +1,5 @@
 DISGAEA 2 PORTABLE
-GUION ESPAÑOL CONSOLIDADO — REVISIÓN EDITORIAL V32
+GUION ESPAÑOL CONSOLIDADO — REVISIÓN EDITORIAL V34
 
 Traducción directa del japonés. ISO ULJS00183 y DLC japoneses.
 Fuente: script/DISGAEA2_Game_Script_JP_DLC.txt (blob 432745937bc609b6cb23f56b2adc2e2eda58ac2f).
@@ -10309,7 +10309,7 @@ Interlocutor no identificado (rostro 3050): Toca el espectáculo con cena, Axel,
 Interlocutor no identificado (rostro 3050): Toca visitar el hogar infantil, Axel, cariño. Elige el lugar al que quieras ir.
 
 [Evento 2003505 | talk17_jp.dat | registro 178 | 0x84B2 | 4 ocurrencias]
-Interlocutor no identificado (rostro 3050): Axel, cariño... ¡Faltan «indicadores» del progreso del guion! Bueno, elige el lugar al que quieras ir. [￥]
+Interlocutor no identificado (rostro 3050): Axel, cariño... ¡Todavía faltan «flags» de la historia por activar! Bueno, elige el lugar al que quieras ir. [￥]
 
 [Evento 2003601 | talk17_jp.dat | registro 190 | 0x861D | 4 ocurrencias]
 Interlocutor no identificado (rostro 3058): ...
@@ -10966,8 +10966,8 @@ Adell: Mmm... ¿Quieres que luche contra la señorita Pleinair?
 Hanako: Hermano, ten cuidado. Si se te ocurre golpearla, podrían acabar contigo socialmente a través del programa, ¿sabes?
 Adell: En cierto sentido, sí que es el personaje más fuerte de la historia. Mmm, ¿qué debo hacer...? ¡Bah! ¡Mi manera de luchar es enfrentarme a todo de frente y limpiamente! ¡Lo haré!
 Rozalin: ¡Oh, te has decidido!
-Hanako: ¡Eso es, hermano! ¡Tu título de gran loco de las peleas no es en vano!
-Adell: Bueno, ese título me lo has puesto tú por tu cuenta. ¡S-soy admirador suyo, señorita Pleinair! ¡Fírmeme un autógrafo, por favor!
+Hanako: ¡Eso es, hermano! ¡No por nada eres el loco de las artes marciales de toda una vida!
+Adell: Bueno, eso de «loco de las artes marciales de toda una vida» te lo has inventado tú. ¡S-soy admirador suyo, señorita Pleinair! ¡Fírmeme un autógrafo, por favor!
 Rozalin: ¿Esa es tu manera de luchar?
 Adell: ¡Es que...! ¡Es que soy admirador suyo! ¡BUAAAAA!
 Hanako: Me parece que algo se ha roto dentro de mi hermano.
