@@ -234,3 +234,10 @@ En el desenlace y sus variantes, conservar repeticiones y contraste de concienci
 - Magichange 2: transformación adicional sobre personaje ya transformado, rasgos y técnicas del monstruo adicional, experiencia para tres participantes, límite reducido en un turno y riesgo compartido. Terminología de sistema provisional.
 - Mantener referencias culturales y paródicas como pendientes de verificación y no deducir interlocutores únicamente por el rostro. No se ha probado en PPSSPP ni comparado con el parche español existente.
 - Próximo punto: línea 22706, evento 4800002, talk00.dat, registro 1463, 0x2E154; objetivo 27705 ajustado al cierre de bloque.
+
+## V28 — Quinto lote de revisión contextual
+- Líneas JP 22706–27736 (5031); 412 bloques. Acumulado 1380/1704 (80,99 %). [Informe](revision/REVISION_008_V28.md) y [registro de cambios](revision/CAMBIOS_V28.tsv).
+- Mantener ataque en equipo, Sol Oscuro, Acusación, Especialista en juicios, Compañía Rosen Queen, Inocentes, dominio de armas. Aptitud (S–E) no equivale al nivel adquirido de dominio. La formulación de los tutoriales conserva las mecánicas de la fuente; nomenclatura todavía provisional.
+- Los textos de prueba de los eventos 1451–1486 se mantienen diferenciados de los diálogos de los DLC. Se conservan etiquetas originales y atribuciones inciertas. No se certifica su activación.
+- Mantener el registro de Champloo, Mao, Raspberyl y las variantes de la aldea. Referencias culturales, nombres y juegos de palabras pendientes de cotejo exhaustivo. Sin reinserción ni pruebas PPSSPP.
+- Próximo punto: línea 27737, evento 2002722, talk01_jp.dat, registro 898, 0x24D90; objetivo 32736 ajustado al final de bloque o fuente.
