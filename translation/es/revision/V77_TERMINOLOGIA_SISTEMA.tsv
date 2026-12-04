@@ -1,0 +1,65 @@
+recurso	registro	campo	offset	japones	anterior	nuevo	origen	criterio
+base/char.dat	117	1	0x708D	浪人	Ronin	Rōnin	V71–V74	EDITORIAL; ancho y fuente pendientes
+base/char.dat	147	0	0x8D4A	魔物使い	Domador de monstruos	Domadora de monstruos	V71–V74	EDITORIAL; ancho y fuente pendientes
+base/char.dat	148	0	0x8E40	魔物使い	Domador de monstruos	Domadora de monstruos	V71–V74	EDITORIAL; ancho y fuente pendientes
+base/char.dat	149	0	0x8F36	魔物使い	Domador de monstruos	Domadora de monstruos	V71–V74	EDITORIAL; ancho y fuente pendientes
+base/char.dat	150	0	0x902C	魔物使い	Domador de monstruos	Domadora de monstruos	V71–V74	EDITORIAL; ancho y fuente pendientes
+base/char.dat	151	0	0x9122	魔物使い	Domador de monstruos	Domadora de monstruos	V71–V74	EDITORIAL; ancho y fuente pendientes
+base/char.dat	152	0	0x9218	魔物使い	Domador de monstruos	Domadora de monstruos	V71–V74	EDITORIAL; ancho y fuente pendientes
+base/char.dat	153	0	0x930E	魔法剣士	Espadachín mágico	Espadachina mágica	V71–V74	EDITORIAL; ancho y fuente pendientes
+base/char.dat	154	0	0x9404	魔法剣士	Espadachín mágico	Espadachina mágica	V71–V74	EDITORIAL; ancho y fuente pendientes
+base/char.dat	155	0	0x94FA	魔法剣士	Espadachín mágico	Espadachina mágica	V71–V74	EDITORIAL; ancho y fuente pendientes
+base/char.dat	156	0	0x95F0	魔法剣士	Espadachín mágico	Espadachina mágica	V71–V74	EDITORIAL; ancho y fuente pendientes
+base/char.dat	157	0	0x96E6	魔法剣士	Espadachín mágico	Espadachina mágica	V71–V74	EDITORIAL; ancho y fuente pendientes
+base/char.dat	158	0	0x97DC	魔法剣士	Espadachín mágico	Espadachina mágica	V71–V74	EDITORIAL; ancho y fuente pendientes
+base/char.dat	219	1	0xD291	クーシー	Cu Sith	Cù Sìth	V71–V74	EDITORIAL; ancho y fuente pendientes
+base/char.dat	326	1	0x13963	浪人	Ronin	Rōnin	V71–V74	EDITORIAL; ancho y fuente pendientes
+base/char.dat	330	1	0x13D3B	クーシー	Cu Sith	Cù Sìth	V71–V74	EDITORIAL; ancho y fuente pendientes
+base/char.dat	379	1	0x16C51	クーシー	Cu Sith	Cù Sìth	V71–V74	EDITORIAL; ancho y fuente pendientes
+base/InProgramTxtDB.dat	311	0	0x1667	ゲームオーバー	Fin de partida	Fin de la partida	V71–V74	EDITORIAL; ancho y fuente pendientes
+base/InProgramTxtDB.dat	727	0	0x3193	銃	Pistola	Arma de fuego	V71–V74	EDITORIAL; ancho y fuente pendientes
+base/InProgramTxtDB.dat	974	0	0x421F	銃	Pistola	Arma de fuego	V71–V74	EDITORIAL; ancho y fuente pendientes
+base/mitem.dat	88	0	0x2948	ドゥ・サンガ	De sanga	Du Sanga	V71–V74	EDITORIAL; ancho y fuente pendientes
+base/InProgramTxtDB.dat	541	0	0x23EE	議会書記官	Secretario de la Asamblea	Secretaría de la Asamblea	V71–V74	EDITORIAL; ancho y fuente pendientes
+base/mitem.dat	322	0	0x96F8	弱者の石版	Lápida del débil	Tablilla del débil	V71–V74	EDITORIAL; ancho y fuente pendientes
+base/mitem.dat	323	0	0x9770	腐食の石版	Lápida de la corrosión	Tablilla de la corrosión	V71–V74	EDITORIAL; ancho y fuente pendientes
+base/mitem.dat	324	0	0x97E8	死者の石版	Lápida de los muertos	Tablilla de los muertos	V71–V74	EDITORIAL; ancho y fuente pendientes
+base/mitem.dat	325	0	0x9860	生贄の石版	Lápida del sacrificio	Tablilla del sacrificio	V71–V74	EDITORIAL; ancho y fuente pendientes
+base/mitem.dat	326	0	0x98D8	外道の石版	Lápida de la perversidad	Tablilla de la perversidad	V71–V74	EDITORIAL; ancho y fuente pendientes
+base/mitem.dat	327	0	0x9950	下僕の石版	Lápida del siervo	Tablilla del siervo	V71–V74	EDITORIAL; ancho y fuente pendientes
+base/mitem.dat	328	0	0x99C8	傀儡の石版	Lápida de la marioneta	Tablilla de la marioneta	V71–V74	EDITORIAL; ancho y fuente pendientes
+base/mitem.dat	329	0	0x9A40	妖魔の石版	Lápida del demonio	Tablilla del demonio	V71–V74	EDITORIAL; ancho y fuente pendientes
+base/mitem.dat	330	0	0x9AB8	幻影の石版	Lápida de la ilusión	Tablilla de la ilusión	V71–V74	EDITORIAL; ancho y fuente pendientes
+base/mitem.dat	331	0	0x9B30	邪眼の石版	Lápida del mal de ojo	Tablilla del mal de ojo	V71–V74	EDITORIAL; ancho y fuente pendientes
+base/mitem.dat	332	0	0x9BA8	悪夢の石版	Lápida de la pesadilla	Tablilla de la pesadilla	V71–V74	EDITORIAL; ancho y fuente pendientes
+base/mitem.dat	333	0	0x9C20	呪怨の石版	Lápida del rencor maldito	Tablilla del rencor maldito	V71–V74	EDITORIAL; ancho y fuente pendientes
+base/mitem.dat	334	0	0x9C98	夢幻の石版	Lápida de la fantasía	Tablilla de la fantasía	V71–V74	EDITORIAL; ancho y fuente pendientes
+base/mitem.dat	335	0	0x9D10	悲哀の石版	Lápida de la tristeza	Tablilla de la tristeza	V71–V74	EDITORIAL; ancho y fuente pendientes
+base/mitem.dat	336	0	0x9D88	魅了の石版	Lápida del encanto	Tablilla del encanto	V71–V74	EDITORIAL; ancho y fuente pendientes
+base/mitem.dat	337	0	0x9E00	恍惚の石版	Lápida del éxtasis	Tablilla del éxtasis	V71–V74	EDITORIAL; ancho y fuente pendientes
+base/mitem.dat	338	0	0x9E78	錯乱の石版	Lápida de la confusión	Tablilla de la confusión	V71–V74	EDITORIAL; ancho y fuente pendientes
+base/mitem.dat	339	0	0x9EF0	狂気の石版	Lápida de la locura	Tablilla de la locura	V71–V74	EDITORIAL; ancho y fuente pendientes
+base/mitem.dat	340	0	0x9F68	貪欲の石版	Lápida de la avaricia	Tablilla de la avaricia	V71–V74	EDITORIAL; ancho y fuente pendientes
+base/mitem.dat	341	0	0x9FE0	堕落の石版	Lápida de la depravación	Tablilla de la depravación	V71–V74	EDITORIAL; ancho y fuente pendientes
+base/mitem.dat	342	0	0xA058	魔性の石版	Lápida de la naturaleza demoníaca	Tablilla de la naturaleza demoníaca	V71–V74	EDITORIAL; ancho y fuente pendientes
+base/mitem.dat	343	0	0xA0D0	地獄の石版	Lápida del infierno	Tablilla del infierno	V71–V74	EDITORIAL; ancho y fuente pendientes
+base/mitem.dat	344	0	0xA148	魍魎の石版	Lápida de los espíritus malignos	Tablilla de los espíritus malignos	V71–V74	EDITORIAL; ancho y fuente pendientes
+base/mitem.dat	345	0	0xA1C0	災厄の石版	Lápida de la calamidad	Tablilla de la calamidad	V71–V74	EDITORIAL; ancho y fuente pendientes
+base/mitem.dat	346	0	0xA238	奈落の石版	Lápida del abismo	Tablilla del abismo	V71–V74	EDITORIAL; ancho y fuente pendientes
+base/mitem.dat	347	0	0xA2B0	暗黒の石版	Lápida de las tinieblas	Tablilla de las tinieblas	V71–V74	EDITORIAL; ancho y fuente pendientes
+base/mitem.dat	348	0	0xA328	断罪の石版	Lápida de la condena	Tablilla de la condena	V71–V74	EDITORIAL; ancho y fuente pendientes
+base/mitem.dat	349	0	0xA3A0	黄昏の石版	Lápida del crepúsculo	Tablilla del crepúsculo	V71–V74	EDITORIAL; ancho y fuente pendientes
+base/mitem.dat	350	0	0xA418	傲慢の石版	Lápida de la soberbia	Tablilla de la soberbia	V71–V74	EDITORIAL; ancho y fuente pendientes
+base/mitem.dat	351	0	0xA490	深遠の石版	Lápida de lo insondable	Tablilla de lo insondable	V71–V74	EDITORIAL; ancho y fuente pendientes
+base/mitem.dat	352	0	0xA508	悪徳の石版	Lápida del vicio	Tablilla del vicio	V71–V74	EDITORIAL; ancho y fuente pendientes
+base/mitem.dat	353	0	0xA580	異能の石版	Lápida del don extraordinario	Tablilla del don extraordinario	V71–V74	EDITORIAL; ancho y fuente pendientes
+base/mitem.dat	354	0	0xA5F8	覚醒の石版	Lápida del despertar	Tablilla del despertar	V71–V74	EDITORIAL; ancho y fuente pendientes
+base/mitem.dat	355	0	0xA670	滅亡の石版	Lápida de la destrucción	Tablilla de la destrucción	V71–V74	EDITORIAL; ancho y fuente pendientes
+base/mitem.dat	356	0	0xA6E8	憤怒の石版	Lápida de la ira	Tablilla de la ira	V71–V74	EDITORIAL; ancho y fuente pendientes
+base/mitem.dat	357	0	0xA760	運命の石版	Lápida del destino	Tablilla del destino	V71–V74	EDITORIAL; ancho y fuente pendientes
+base/mitem.dat	358	0	0xA7D8	激動の石版	Lápida de la convulsión	Tablilla de la convulsión	V71–V74	EDITORIAL; ancho y fuente pendientes
+base/mitem.dat	359	0	0xA850	冥府の石版	Lápida del inframundo	Tablilla del inframundo	V71–V74	EDITORIAL; ancho y fuente pendientes
+base/mitem.dat	360	0	0xA8C8	覇王の石版	Lápida del conquistador	Tablilla del conquistador	V71–V74	EDITORIAL; ancho y fuente pendientes
+base/mitem.dat	361	0	0xA940	愚者の石版	Lápida del necio	Tablilla del necio	V71–V74	EDITORIAL; ancho y fuente pendientes
+base/mitem.dat	52	0	0x1868	ベカトワ	Beccatois	Bekatwa	V77	Grafía inglesa documentada por rango 13; posible bakatwa shona; no certificar origen
+base/magic.dat	200	0	0x5792	ヴァサアエグルン	Vasaa Egrun	Vasa Aergun	V77	Grafía documentada para Mao en Disgaea 2 y 3
