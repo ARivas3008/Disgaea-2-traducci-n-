@@ -1,0 +1,60 @@
+{
+  "version": "V92-C03",
+  "prior": 364,
+  "new_base": 157,
+  "new_dlc": 7,
+  "complete": 528,
+  "inventory": 1704,
+  "coverage_percent": 30.985915492957744,
+  "partial": 1,
+  "scriptpack_records": 2722,
+  "scriptpack_sha256": "4039b1c76a239bf75b47def074da5f7e1ad6b452372ff058e0c8a91aa0bcc140",
+  "start_base": {
+    "records": 297,
+    "bytes": 4962944,
+    "sha256": "321324bc7380a9fe00e2450f43c0e044f85100982a1684f2a0b9d4a75ee85fc6"
+  },
+  "variants": [
+    {
+      "sha256": "3d0c84146c6c43067d259a6de49708d2f1c9204180fa960c73465dd9275f67db",
+      "records": 289
+    },
+    {
+      "sha256": "4cc172cdbd2f0bed6ef0086af0d2d31f58fb19ab0f2cd8eb039de08941033c06",
+      "records": 289
+    },
+    {
+      "sha256": "74cce958739cf99b83f3a0c91217910e34105d53a51fcb5ddd5cb9062a7c8adc",
+      "records": 289
+    },
+    {
+      "sha256": "7fbdab69f090fd04187e30c1ceffd839bfe05f562bf3d7a4490d688909975794",
+      "records": 289
+    },
+    {
+      "sha256": "37a3ef93b19afafda45b4255ee55622eac51d3af0fe02fe0a3f4b36e9a99fd99",
+      "records": 289
+    }
+  ],
+  "edats_verified": 18,
+  "zip_sha256": "4cd0e5c964d854dd3f65ce6fb29263e573cd31f445a7cacebbd1c3bd55bb5392",
+  "zip_bytes": 203824,
+  "local_cli_verified": true,
+  "missing_after_v91": [
+    ":"
+  ],
+  "font_applied": false,
+  "runtime_certified": false,
+  "iso_rebuilt": false,
+  "counts": {
+    "c01_static_complete": 157,
+    "c01_static_partial": 1,
+    "native_alignment_pending": 715,
+    "c02_static_complete": 207,
+    "c02_page_control_pending": 5,
+    "p08_marker_pending": 4,
+    "start_or_dlc_mapping_pending": 431,
+    "c03_static_complete": 164,
+    "c03_original_page_count_pending": 20
+  }
+}
