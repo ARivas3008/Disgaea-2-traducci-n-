@@ -1,0 +1,55 @@
+japones	canon_es	campos_sistema_con_raiz	bloques_jp_con_raiz	criterio	estado
+時空ゲート	Portal dimensional	6	12	Nombre del dispositivo; en diálogo también en minúscula.	NORMA_EDITORIAL
+裁判所ゲート	Portal judicial	2	5	Tribunal designa la institución.	NORMA_EDITORIAL
+裏面	mapa alternativo	3	8	Modo de mapa; no Tierra de los Shura.	NORMA_EDITORIAL
+裏時空の渡し人	Guía dimensional de mapas alternativos	3	2	Etiqueta larga, ancho pendiente.	NORMA_EDITORIAL
+ダーク太陽	Sol Oscuro	14	5	Entidad y efecto.	NORMA_EDITORIAL
+住人	habitante	19	13	Mundo de los Objetos; contexto general libre.	NORMA_EDITORIAL
+議員	senador	81	16	Género y número según contexto.	NORMA_EDITORIAL
+デール	Salida de emergencia	2	6	Salida como etiqueta corta.	NORMA_EDITORIAL
+お得意様ランク	rango de cliente	3	6	Coincide con etiqueta.	NORMA_EDITORIAL
+進入禁止	Acceso prohibido	2	2	Geoefecto.	NORMA_EDITORIAL
+神螺の塔	Torre de la Espiral Divina	2	5	Topónimo.	NORMA_EDITORIAL
+裁判屋	Especialista en juicios	4	4	Oficio.	NORMA_EDITORIAL
+アイテム界	Mundo de los Objetos	25	66	Dimensión.	NORMA_EDITORIAL
+暗黒議会	Asamblea Oscura	8	33	Institución.	NORMA_EDITORIAL
+魔界裁判所	Tribunal Demoníaco	2	124	Tribunal como abreviación contextual.	NORMA_EDITORIAL
+魔チェンジ	Magichange	87	15	Magichange 2 si corresponde.	NORMA_EDITORIAL
+ジオパネル	Geopanel	2	13	Plural Geopaneles.	NORMA_EDITORIAL
+ジオシンボル	Geosímbolo	12	11	Plural Geosímbolos.	NORMA_EDITORIAL
+ジオエフェクト	Geoefecto	0	12	Plural Geoefectos.	NORMA_EDITORIAL
+修羅の国	Tierra de los Shura	2	16	Región.	NORMA_EDITORIAL
+ウェポンマスタリー	Dominio de armas	3	28	No confundir oficio 武器上達屋.	NORMA_EDITORIAL
+連携	ataque en equipo	5	29	Cooperación cuando uso general.	NORMA_EDITORIAL
+前科	antecedentes penales	3	143	Mecánica judicial.	NORMA_EDITORIAL
+罪状	Acusación	9	18	Documento/objeto; no confundir delito.	NORMA_EDITORIAL
+イノセント	Inocente	6	19	Habitante benéfico.	NORMA_EDITORIAL
+魔王	rey demonio	80	208	Título; no sustituir compuestos.	NORMA_EDITORIAL
+超魔王	Superrey Demonio	5	27	Rango.	NORMA_EDITORIAL
+魔神	deidad demoníaca	37	46	Exceptuar compuestos con sentido propio.	NORMA_EDITORIAL
+魔王神	Dios de los Reyes Demonio	4	15	Título.	NORMA_EDITORIAL
+プリニー	Prinny	73	112	Plural Prinnies.	NORMA_EDITORIAL
+虹レンジャー	Nijiranger	4	0	Equipo.	NORMA_EDITORIAL
+ローゼンクイーン商会	Compañía Rosen Queen	8	11	Comercio.	NORMA_EDITORIAL
+魔界ウォーズ	Makai Wars	2	7	Título.	NORMA_EDITORIAL
+バイアス	Bias	1	0	Bia... si interrupción.	NORMA_EDITORIAL
+ラズベリル	Raspberyl	6	3	Nombre.	NORMA_EDITORIAL
+チャンプル	Champloo	6	3	Nombre.	NORMA_EDITORIAL
+プレネール	Pleinair	5	7	Nombre.	NORMA_EDITORIAL
+ダークエクレール	Dark Eclair	2	8	Nombre.	NORMA_EDITORIAL
+ミアベル	Miabel	11	5	Nombre.	NORMA_EDITORIAL
+雪しらべ	Yukishirabe	2	3	Lugar.	NORMA_EDITORIAL
+アルケシティ	Ciudad de Alche	1	3	Lugar.	NORMA_EDITORIAL
+ホルルト村	Aldea de Holt	10	11	Lugar.	NORMA_EDITORIAL
+不思議な小部屋	sala misteriosa	4	4	Estancia.	NORMA_EDITORIAL
+石版	Tablilla	44	0	Familia V77.	NORMA_EDITORIAL
+浪人	Rōnin	2	0	Fuente pendiente.	NORMA_EDITORIAL
+クーシー	Cù Sìth	5	0	Fuente pendiente.	NORMA_EDITORIAL
+魔物使い	Domadora de monstruos	10	1	Clase.	NORMA_EDITORIAL
+魔法剣士	Espadachina mágica	10	0	Clase.	NORMA_EDITORIAL
+ゲームオーバー	Fin de la partida	4	9	Estado.	NORMA_EDITORIAL
+銃	Arma de fuego	89	19	Categoría.	NORMA_EDITORIAL
+レアリティ屋	Especialista en rareza	4	1	Oficio.	NORMA_EDITORIAL
+ヴァサアエグルン	Vasa Aergun	1	0	Grafía V77.	NORMA_EDITORIAL
+ドゥ・サンガ	Du Sanga	1	0	Grafía V77; origen no certificado.	NORMA_EDITORIAL
+ベカトワ	Bekatwa	1	0	Grafía V77; origen no certificado.	NORMA_EDITORIAL
