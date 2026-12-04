@@ -1,0 +1,32 @@
+tipo	clave	antes	despues	ocurrencias
+NARRATIVA	182|[Evento 506 | talk05_jp.dat | registro 930 | 0x2BB31 | 1 ocurrencia]	¡¡¡N-no puedo tocar una cosa tan asquerosa!!!	¡¡¡N-no puedo tocar una flauta tan asquerosa!!!	1
+NARRATIVA	188|[Evento 602 | talk06_jp.dat | registro 922 | 0x2A0A4 | 1 ocurrencia]	Mmm, número de puerta GZ256.	Mmm, número de portal GZ256.	1
+NARRATIVA	218|[Evento 610 | talk06_jp.dat | registro 938 | 0x2EB3E | 1 ocurrencia]	¿Saben que no tenemos ni la más mínima intención de dejarnos ganar?	¿Saben que no tenemos ni la más mínima intención de dejarlos ganar?	1
+NARRATIVA	431|[Evento 1402 | talk00.dat | registro 1580 | 0x30BA1 | 1 ocurrencia]	¡Así que te dejamos el resto en tus manos!	¡Así que dejamos el resto en tus manos!	1
+NARRATIVA	470|[Evento 1802 | talk18_jp.dat | registro 449 | 0x1A7E5 | 1 ocurrencia]	¡¿E-el gran Axel es un especialista de acción?!	¡¿E-el gran Axel es un doble de acción?!	1
+NARRATIVA	473|[Evento 1805 | talk18_jp.dat | registro 455 | 0x1B419 | 1 ocurrencia]	Que una gran actriz se enamore de un especialista de acción...	Que una gran actriz se enamore de un doble de acción...	1
+NARRATIVA	476|[Evento 1808 | talk18_jp.dat | registro 461 | 0x1C596 | 1 ocurrencia]	Véansela sin tragarse todo lo que diga.	Véanla sin tragarse todo lo que diga.	1
+NARRATIVA	477|[Evento 1901 | talk19_jp.dat | registro 447 | 0x1A455 | 1 ocurrencia]	¡No quiero a un hermano que no sale en la televisión!	¡Odio al hermano que ya no sale en la televisión!	1
+NARRATIVA	483|[Evento 1907 | talk19_jp.dat | registro 459 | 0x1C188 | 1 ocurrencia]	¡El gran Axel de esta noche tiene un sabor diferente!	¡Esta noche, el gran Axel será diferente!	1
+NARRATIVA	485|[Evento 2001 | talk20_jp.dat | registro 447 | 0x1A475 | 1 ocurrencia]	Solo he respirado un poquito de polvo.	Solo he inhalado un poquito de polvo.	1
+NARRATIVA	487|[Evento 2003 | talk20_jp.dat | registro 451 | 0x1B1E9 | 1 ocurrencia]	Eeeh, ¿ustedes eran los Akuranger? Esperamos que se lo pasen bien con ellos.	Eeeh, ¿usted era de los Akuranger? Le agradecemos su visita.	1
+NARRATIVA	488|[Evento 2004 | talk20_jp.dat | registro 453 | 0x1B696 | 1 ocurrencia]	¿quién es este viejo al final?	¿quién es este tipo al final?	1
+NARRATIVA	491|[Evento 2007 | talk20_jp.dat | registro 459 | 0x1D646 | 1 ocurrencia]	¡Así demuestra el héroe oscuro de lo que es capaz!	¡Esto es lo que un héroe oscuro es capaz de hacer!	1
+NARRATIVA	1047|[Evento 1443 | talk00.dat | registro 1662 | 0x3BEBB | 1 ocurrencia]	alumnicidas	alumnos temibles	1
+NARRATIVA	1097|[Evento 2002805 | talk01_jp.dat | registro 44 | 0x7F12 | 13 ocurrencias]	Puerta alternativa del espacio-tiempo	Portal dimensional alternativo	2
+NARRATIVA	1102|[Evento 2002022 | talk01_jp.dat | registro 57 | 0x881D | 17 ocurrencias]	Volver a la base	Volver al mapa de la base	1
+NARRATIVA	1103|[Evento 2002655 | talk01_jp.dat | registro 58 | 0x8B61 | 17 ocurrencias]	Volver a la base	Volver al mapa de la base	1
+NARRATIVA	1110|[Evento 2002028 | talk01_jp.dat | registro 65 | 0x9689 | 13 ocurrencias]	¿Será posible que yo me convierta en una?	¿Será posible que yo me convierta en una senadora legendaria?	1
+NARRATIVA	1113|[Evento 2002019 | talk01_jp.dat | registro 68 | 0xA1AC | 13 ocurrencias]	Volver a la base	Volver al mapa de la base	1
+NARRATIVA	1127|[Evento 2002091 | talk01_jp.dat | registro 89 | 0xB404 | 13 ocurrencias]	podrás retomar la exploración desde el piso siguiente	podrás retomar la exploración desde donde la dejaste	1
+NARRATIVA	1514|[Evento 2002805 | talk17_jp.dat | registro 196 | 0x8887 | 4 ocurrencias]	Puerta alternativa del espacio-tiempo	Portal dimensional alternativo	2
+NARRATIVA	1523|[Evento 2002019 | talk17_jp.dat | registro 216 | 0xAB7B | 4 ocurrencias]	Volver a la base	Volver al mapa de la base	1
+NARRATIVA	1524|[Evento 2002091 | talk17_jp.dat | registro 242 | 0xBE2B | 4 ocurrencias]	podrás retomar la exploración desde el piso siguiente	podrás retomar la exploración desde donde la dejaste	1
+NARRATIVA	1585|[Evento 1450 | talk00.dat | registro 1631 | 0x3EB10 | DL_JP_00.EDAT]	una demonio ejemplar	un demonio ejemplar	1
+NARRATIVA	1612|[Evento 1461 | talk00.dat | registro 1702 | 0x469DE | DL_JP_00.EDAT]	destapador de inodoro	desatascador de inodoro	3
+NARRATIVA	1612|[Evento 1461 | talk00.dat | registro 1702 | 0x469DE | DL_JP_00.EDAT]	poseer un destapador para buscarla	poseer un desatascador para buscarla	1
+NARRATIVA	1614|[Evento 1462 | talk00.dat | registro 1706 | 0x47562 | DL_JP_00.EDAT]	destapador de inodoro	desatascador de inodoro	1
+NARRATIVA	1621|[Evento 1469 | talk00.dat | registro 1724 | 0x4A59C | DL_JP_00.EDAT]	una demonio ejemplar	un demonio ejemplar	1
+NARRATIVA	1694|[Evento 2925001 | talk00.dat | registro 1097 | 0x24155 | DL_JP_00.EDAT]	¡Ya eres el Demon of Demons, miau!	¡Ya eres un demonio entre demonios, el demonio de los demonios, miau!	1
+NARRATIVA	1695|[Evento 2926001 | talk00.dat | registro 1098 | 0x24460 | DL_JP_00.EDAT]	¡Ya eres el Demon of Demons, miau!	¡Ya eres un demonio entre demonios, el demonio de los demonios, miau!	1
+NARRATIVA	1696|[Evento 2927001 | talk00.dat | registro 1099 | 0x24751 | DL_JP_00.EDAT]	¡Ya eres el Demon of Demons, miau!	¡Ya eres un demonio entre demonios, el demonio de los demonios, miau!	1
