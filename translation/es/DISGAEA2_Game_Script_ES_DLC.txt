@@ -7266,7 +7266,7 @@ Novio y novia: «¡Ah, qué más dan los votos! ¡Ya no puedo aguantar más! ¡�
 
 [Evento 4800005 | talk00.dat | registro 1466 | 0x2E485 | 1 ocurrencia]
 Parece que se está celebrando una boda. En medio de un ambiente inquietante, resuenan las palabras de los votos...
-Novio y novia: «Juramos odiarnos tanto en la salud como en la enfermedad y matarnos el uno al otro durante toda nuestra vida, sin que cambie nuestro odio.»
+Novio y novia: «Juramos odiarnos tanto en la salud como en la enfermedad y matarnos el uno al otro toda la vida, sin faltar jamás a este juramento.»
 
 [Evento 4800006 | talk00.dat | registro 1467 | 0x2E594 | 1 ocurrencia]
 Parece que se está celebrando una boda. En medio de un ambiente de entusiasmo deportivo, resuenan las palabras de los votos...
@@ -7278,7 +7278,7 @@ Novio y novia: «¡Juramos ante el cielo! Aunque nosotros, los esposos, hayamos 
 
 [Evento 4800008 | talk00.dat | registro 1469 | 0x2E7AA | 1 ocurrencia]
 Parece que se está celebrando una boda. En medio de un ambiente entrañable, resuenan las palabras de los votos...
-Novio y novia: «Promesa de meñique: si mientes, mil agujas te haré tragar. ♪ ¡Meñique sellado! ♪»
+Novio y novia: «Promesa de meñique: si mientes, mil agujas te haré tragar. ♪ ¡Meñiques entrelazados! ♪»
 
 [Evento 4800009 | talk00.dat | registro 1470 | 0x2E89F | 1 ocurrencia]
 Parece que se está celebrando una boda. En medio de un ambiente fanático, resuenan las palabras de los votos...
@@ -7372,7 +7372,7 @@ Je, je, je. Tú, el de ahí. Voy a hacerte unas modificaciones estupendas...
 ¡Soy Inocencio, el mejor maestro de artes marciales del mundo! ¡El entrenamiento del estilo Inocente es muy riguroso!
 
 [Evento 4900009 | talk00.dat | registro 1500 | 0x2F2B7 | 1 ocurrencia]
-Ya no tengo nada que enseñarte... ¡Ya dominas todo lo que podía enseñarte!
+Ya no tengo nada que enseñarte... ¡Has alcanzado la plena maestría!
 
 [Evento 4900010 | talk00.dat | registro 1501 | 0x2F311 | 1 ocurrencia]
 Je, je. Es cuestión de tiempo que me superes.
@@ -7502,7 +7502,7 @@ Jefe intermedio: ¡Pues bien! ¡Elegante y exquisito! ¡Solemne y majestuoso! ¡
 
 [Evento 1440 | talk00.dat | registro 1652 | 0x3B309 | 1 ocurrencia]
 Mao: Je, je, je... Hay que ser muy raro para buscar la muerte por voluntad propia. Tendré que diseccionarlo para ver qué clase de cerebro tiene.
-Raspberyl: Ya lo creo. Hay muchos que se dedican tanto al juego que casi acaban reducidos a una ruina humana. Aquí les daré una lección con el puño de hierro del amor. Una hora de videojuegos al día, como máximo. Hay que cuidarse, ¿entendido?
+Raspberyl: Ya lo creo. Hay muchos que se dedican tanto al juego que casi acaban completamente consumidos. Aquí les daré una lección con el puño de hierro del amor. Una hora de videojuegos al día, como máximo. Hay que cuidarse, ¿entendido?
 Champloo [etiqueta original: Sakakibara]: ¡La juventud consiste en no mirar atrás! ¡Que hierva la sangre, que se estremezca la carne y que se juegue sin descanso! Convertir a semejantes jóvenes en un manjar es el deber de un maestro feroz... ¡y de un cocinero, a fe mía!
 Mao: ¡Deprisa! ¡No se queden atrás!
 
@@ -7542,7 +7542,7 @@ Adell: ¡Soy un apasionado, pero no un idiota!
 Raspberyl: ¡Eh, paren! ¡Hay que tener descaro para mantener relaciones indecorosas entre sexos a plena luz del día y delante de una profesora! ¿Son reincidentes?
 Adell: ¡¿C-c-cómo?! ¡¿Qué estás diciendo?!
 Rozalin: ¡N-necia! ¿Qué relaciones indecorosas ni qué nada? Adell y yo no hacíamos sino discutir...
-Raspberyl: ¡No! ¡A mí no me engañan! ¡Aunque el mismísimo sol los dejara pasar, la profesora Raspberyl no lo hará! ¡Esa cercanía! ¡Ese calor! ¡Y esas miradas ardientes que se dirigen! ¡Sin duda son una «pareja en carne y hueso», como la que vi en la enciclopedia!
+Raspberyl: ¡No! ¡A mí no me engañan! ¡Aunque el mismísimo sol hiciera la vista gorda, la profesora Raspberyl no pasará esto por alto! ¡Esa cercanía! ¡Ese calor! ¡Y esas miradas ardientes que se dirigen! ¡Sin duda son una «pareja en carne y hueso», como la que vi en la enciclopedia!
 Rozalin: ¡N-no, no es cierto! ¡¿Por qué habría de estar yo, de noble linaje demoníaco, con un humano...?!
 Raspberyl: ¿Un demonio y un humano? ¡Oh! ¡Eso sí que es lo más raro entre lo raro! ¡¿Un «amor prohibido en carne y hueso»?! ¡Increíble! ¡Denme un autógrafo cuando termine la clase!
 Rozalin: ¡Q-que te estoy diciendo que no es cierto!
@@ -8933,7 +8933,8 @@ Interlocutor no identificado (rostro 2932): ¡Esta es la tienda de música! ♪ 
 Interlocutor no identificado (rostro 2932): 【Tutorial: tienda de música】
 ¿Te gusta alguna canción? Si ya la has comprado, la interpretaré cuantas veces quieras. Cuando quieras comprar una canción, búscame en una habitación del Mundo de los Objetos.
 También puedes establecer las canciones compradas como música de fondo (BGM) del Mundo de los Objetos. Espero que disfrutes explorando el juego a fondo.
-Por cierto, solo puedes comprarme canciones que ya hayas escuchado. Recorre el mundo demoníaco y escucha muchas canciones distintas.Para celebrar el comienzo de tu aventura y desearte un buen viaje, te regalo esta canción.
+Por cierto, solo puedes comprarme canciones que ya hayas escuchado. Recorre el mundo demoníaco y escucha muchas canciones distintas.
+Para celebrar el comienzo de tu aventura y desearte un buen viaje, te regalo esta canción.
 
 [Evento 2002688 | talk01_jp.dat | registro 265 | 0x12A28 | 17 ocurrencias]
 Prinny: ¡Esta es la tienda de música, colega! ♪ ¡Escucha mis mejores canciones a tu antojo, camarada, colega!
@@ -9652,10 +9653,10 @@ Interlocutor no identificado:
 Adell: 【Tutorial: movimiento y acciones】
 ¿Recuerdas cómo funcionan el movimiento y las acciones? Primero, sitúa el cursor sobre el panel base, pulsa ○ y elige el personaje que vas a desplegar.
 Con la orden «Mover» desplazas al personaje, y con órdenes como «Atacar» o «Especial» puedes atacar al enemigo.
-Después de dejar una acción preparada, como un ataque, abre el menú con △ y elige «Iniciar ataque» o «Terminar turno».
-Recuerda bien esta secuencia: preparar acción → botón △ → iniciar ataque.
+Después de registrar una acción, como un ataque, abre el menú con △ y elige «Iniciar ataque» o «Terminar turno».
+Recuerda bien esta secuencia: registrar acción → botón △ → iniciar ataque.
 Cada personaje puede efectuar en su turno un movimiento y una acción, como «Atacar» o «Especial».
-Puedes utilizar «Equipo» y «Estadísticas» cuantas veces quieras, pero no puedes cambiar de equipo después de preparar una acción. Tenlo presente.
+Puedes utilizar «Equipo» y «Estadísticas» cuantas veces quieras, pero no puedes cambiar de equipo después de registrar una acción. Tenlo presente.
 Una vez terminadas todas las acciones, «Terminar turno» da paso a las acciones enemigas. El combate transcurre repitiendo esta secuencia.
 Por cierto, si derrotas a todos los enemigos, completas el mapa; si todos los personajes desplegados (un máximo de diez) quedan incapacitados, se acaba la partida.
 Rozalin: Mmm. Qué explicación tan detallada. Sí que te gusta combatir.
