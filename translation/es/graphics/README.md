@@ -1,12 +1,12 @@
 # Distribución y continuidad de los lotes visuales 01–02
 
-Los informes de auditoría y edición visual están en [audits](../../../../audits).
+Los informes de auditoría y edición visual están en [audits](../../../audits).
 El commit a1988ef97f5a4793aa51196543a32423b8e3c95d publica nueve archivos del trabajo previo y verifica sus SHA de blob contra los paquetes locales. No sustituye la revisión narrativa posterior.
 
 ## Herramientas publicadas
-- [Aplicación y reversión](../../../../tools/aplicar_parche_visual.py)
-- [Auditoría de ISO](../../../../tools/auditar_iso.py)
-- [Compresor LZS](../../../../tools/lzs_encoder.cpp)
+- [Aplicación y reversión](../../../tools/aplicar_parche_visual.py)
+- [Auditoría de ISO](../../../tools/auditar_iso.py)
+- [Compresor LZS](../../../tools/lzs_encoder.cpp)
 - [Rótulos editados](visual02/ROTULOS_EDITADOS.tsv)
 - [Noticias](visual02/NOTICIAS_CATALOGO.tsv)
 - [QA de texturas](visual02/TEXTURAS_QA.tsv)
