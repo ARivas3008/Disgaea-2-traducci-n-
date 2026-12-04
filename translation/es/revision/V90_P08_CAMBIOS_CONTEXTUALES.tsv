@@ -1,0 +1,10 @@
+tipo	clave	antes	despues	ocurrencias
+NARRATIVA	221|[Evento 701 | talk07_jp.dat | registro 920 | 0x2992B | 1 ocurrencia]	Todos estarán cansados.	Estarán todos cansados.	1
+NARRATIVA	253|[Evento 804 | talk08_jp.dat | registro 926 | 0x2BD21 | 1 ocurrencia]	Hay cinco plantas hasta la superficie.	Hay cinco pisos hasta la superficie.	1
+NARRATIVA	282|[Evento 903 | talk09_jp.dat | registro 924 | 0x2A83A | 1 ocurrencia]	experimentos malos	experimentos siniestros	1
+NARRATIVA	469|[Evento 1801 | talk18_jp.dat | registro 447 | 0x1A455 | 1 ocurrencia]	¡Yo estaré animándote!	¡Estaré animándote!	1
+NARRATIVA	1048|[Evento 1444 | talk00.dat | registro 1664 | 0x3C6CE | 1 ocurrencia]	maestra feroz y alumnicidas	maestra feroz y alumnos temibles	1
+NARRATIVA	1584|[Evento 2003889 | talk17_jp.dat | registro 446 | 0x1A2F3 | 4 ocurrencias]	centrar su entrenamiento en un arma que domine.	centrar su entrenamiento en un arma que se le dé bien.	1
+NARRATIVA	1600|[Evento 1475 | talk00.dat | registro 1675 | 0x42D34 | DL_JP_00.EDAT]	después de invocarme a vuestro antojo	después de invocarme a tu antojo	1
+NARRATIVA	1600|[Evento 1475 | talk00.dat | registro 1675 | 0x42D34 | DL_JP_00.EDAT]	¡¡el Estocada infernal!!	¡¡la Estocada infernal!!	1
+NARRATIVA	1613|[Evento 1462 | talk00.dat | registro 1704 | 0x471E1 | DL_JP_00.EDAT]	destapador de inodoro	desatascador de inodoro	2
