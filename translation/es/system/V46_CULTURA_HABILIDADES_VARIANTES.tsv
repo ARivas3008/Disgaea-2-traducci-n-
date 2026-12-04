@@ -1,0 +1,92 @@
+recurso	registro	campo	offset	japones	es_v3	es_propuesto	categoria	decision	justificacion	fuente	lote
+00/magic.dat	211	0	0x5C62	Ｐバーガンディ	P Burgundy	P Burgundy	cruce NIS	CONSERVAR	P Burgundy, técnica inspirada en héroe de otro mundo; DLC de 2009 y prensa identifican referencia a Phantom Brave.	https://www.inside-games.jp/article/2009/05/22/35380.html	V46
+00/magic.dat	211	1	0x5C79	π異世界の勇者の必殺技を参考にしました	πInspirado en la técnica definitiva de un héroe de otro mundo	πInspirado en la técnica definitiva de un héroe de otro mundo	cruce NIS	CONSERVAR	P Burgundy, técnica inspirada en héroe de otro mundo; DLC de 2009 y prensa identifican referencia a Phantom Brave.	https://www.inside-games.jp/article/2009/05/22/35380.html	V46
+00/magic.dat	214	0	0x5DB2	Ｓスプラッシュ	S Splash	S Splash	juego fonético	CONSERVAR	S Splash y Sapphire Splash; mantener grito inglés y no normalizar la grafía japonesa サファイアン sin confirmar nombre.		V46
+00/magic.dat	214	1	0x5DC9	πとどけ！わたしのサファイアンスプラッシュ！	π¡Alcanza tu objetivo, mi Sapphire Splash!	π¡Alcanza tu objetivo, mi Sapphire Splash!	juego fonético	CONSERVAR	S Splash y Sapphire Splash; mantener grito inglés y no normalizar la grafía japonesa サファイアン sin confirmar nombre.		V46
+00/magic.dat	215	0	0x5E22	？？？	？？？	？？？	marcador	MARCADOR_CONSERVADO	Marcador de variante conservado exactamente; no sustituir por contenido base ni inferir activación.		V46
+00/magic.dat	215	1	0x5E39	？？？	？？？	？？？	marcador	MARCADOR_CONSERVADO	Marcador de variante conservado exactamente; no sustituir por contenido base ni inferir activación.		V46
+00/magic.dat	216	0	0x5E92	？？？	？？？	？？？	marcador	MARCADOR_CONSERVADO	Marcador de variante conservado exactamente; no sustituir por contenido base ni inferir activación.		V46
+00/magic.dat	216	1	0x5EA9	？？？	？？？	？？？	marcador	MARCADOR_CONSERVADO	Marcador de variante conservado exactamente; no sustituir por contenido base ni inferir activación.		V46
+00/magic.dat	217	0	0x5F02	？？？	？？？	？？？	marcador	MARCADOR_CONSERVADO	Marcador de variante conservado exactamente; no sustituir por contenido base ni inferir activación.		V46
+00/magic.dat	217	1	0x5F19	？？？	？？？	？？？	marcador	MARCADOR_CONSERVADO	Marcador de variante conservado exactamente; no sustituir por contenido base ni inferir activación.		V46
+00/magic.dat	218	0	0x5F72	？？？	？？？	？？？	marcador	MARCADOR_CONSERVADO	Marcador de variante conservado exactamente; no sustituir por contenido base ni inferir activación.		V46
+00/magic.dat	218	1	0x5F89	？？？	？？？	？？？	marcador	MARCADOR_CONSERVADO	Marcador de variante conservado exactamente; no sustituir por contenido base ni inferir activación.		V46
+00/magic.dat	219	0	0x5FE2	？？？	？？？	？？？	marcador	MARCADOR_CONSERVADO	Marcador de variante conservado exactamente; no sustituir por contenido base ni inferir activación.		V46
+00/magic.dat	219	1	0x5FF9	？？？	？？？	？？？	marcador	MARCADOR_CONSERVADO	Marcador de variante conservado exactamente; no sustituir por contenido base ni inferir activación.		V46
+00/magic.dat	220	0	0x6052	？？？	？？？	？？？	marcador	MARCADOR_CONSERVADO	Marcador de variante conservado exactamente; no sustituir por contenido base ni inferir activación.		V46
+00/magic.dat	220	1	0x6069	？？？	？？？	？？？	marcador	MARCADOR_CONSERVADO	Marcador de variante conservado exactamente; no sustituir por contenido base ni inferir activación.		V46
+00/magic.dat	223	0	0x61A2	ウサギとサメ	El conejo y el tiburón	El conejo y el tiburón	folclore probable	CONSERVAR	Conejo y tiburón recuerda cuento del conejo blanco de Inaba; variante de Pleinair documentada en prensa de DLC. No sustituir tiburón por tortuga.	https://game.watch.impress.co.jp/docs/news/169888.html	V46
+00/magic.dat	223	1	0x61B9	η古くから魔界に伝わるありがたーいお話	ηUna edificante historia transmitida desde antiguo en el mundo demoníaco	ηUna edificante historia transmitida desde antiguo en el mundo demoníaco	folclore probable	CONSERVAR	Conejo y tiburón recuerda cuento del conejo blanco de Inaba; variante de Pleinair documentada en prensa de DLC. No sustituir tiburón por tortuga.	https://game.watch.impress.co.jp/docs/news/169888.html	V46
+00/magic.dat	352	0	0x9A12	？？？	？？？	？？？	marcador	MARCADOR_CONSERVADO	Marcador de variante conservado exactamente; no sustituir por contenido base ni inferir activación.		V46
+00/magic.dat	352	1	0x9A29	？？？	？？？	？？？	marcador	MARCADOR_CONSERVADO	Marcador de variante conservado exactamente; no sustituir por contenido base ni inferir activación.		V46
+00/magic.dat	353	0	0x9A82	？？？	？？？	？？？	marcador	MARCADOR_CONSERVADO	Marcador de variante conservado exactamente; no sustituir por contenido base ni inferir activación.		V46
+00/magic.dat	353	1	0x9A99	？？？	？？？	？？？	marcador	MARCADOR_CONSERVADO	Marcador de variante conservado exactamente; no sustituir por contenido base ni inferir activación.		V46
+00/magic.dat	354	0	0x9AF2	？？？	？？？	？？？	marcador	MARCADOR_CONSERVADO	Marcador de variante conservado exactamente; no sustituir por contenido base ni inferir activación.		V46
+00/magic.dat	354	1	0x9B09	？？？	？？？	？？？	marcador	MARCADOR_CONSERVADO	Marcador de variante conservado exactamente; no sustituir por contenido base ni inferir activación.		V46
+00/magic.dat	355	0	0x9B62	？？？	？？？	？？？	marcador	MARCADOR_CONSERVADO	Marcador de variante conservado exactamente; no sustituir por contenido base ni inferir activación.		V46
+00/magic.dat	355	1	0x9B79	？？？	？？？	？？？	marcador	MARCADOR_CONSERVADO	Marcador de variante conservado exactamente; no sustituir por contenido base ni inferir activación.		V46
+00/magic.dat	356	0	0x9BD2	？？？	？？？	？？？	marcador	MARCADOR_CONSERVADO	Marcador de variante conservado exactamente; no sustituir por contenido base ni inferir activación.		V46
+00/magic.dat	356	1	0x9BE9	？？？	？？？	？？？	marcador	MARCADOR_CONSERVADO	Marcador de variante conservado exactamente; no sustituir por contenido base ni inferir activación.		V46
+00/magic.dat	357	0	0x9C42	？？？	？？？	？？？	marcador	MARCADOR_CONSERVADO	Marcador de variante conservado exactamente; no sustituir por contenido base ni inferir activación.		V46
+00/magic.dat	357	1	0x9C59	？？？	？？？	？？？	marcador	MARCADOR_CONSERVADO	Marcador de variante conservado exactamente; no sustituir por contenido base ni inferir activación.		V46
+00/magic.dat	358	0	0x9CB2	？？？	？？？	？？？	marcador	MARCADOR_CONSERVADO	Marcador de variante conservado exactamente; no sustituir por contenido base ni inferir activación.		V46
+00/magic.dat	358	1	0x9CC9	？？？	？？？	？？？	marcador	MARCADOR_CONSERVADO	Marcador de variante conservado exactamente; no sustituir por contenido base ni inferir activación.		V46
+00/magic.dat	359	0	0x9D22	？？？	？？？	？？？	marcador	MARCADOR_CONSERVADO	Marcador de variante conservado exactamente; no sustituir por contenido base ni inferir activación.		V46
+00/magic.dat	359	1	0x9D39	？？？	？？？	？？？	marcador	MARCADOR_CONSERVADO	Marcador de variante conservado exactamente; no sustituir por contenido base ni inferir activación.		V46
+00/magic.dat	360	0	0x9D92	？？？	？？？	？？？	marcador	MARCADOR_CONSERVADO	Marcador de variante conservado exactamente; no sustituir por contenido base ni inferir activación.		V46
+00/magic.dat	360	1	0x9DA9	？？？	？？？	？？？	marcador	MARCADOR_CONSERVADO	Marcador de variante conservado exactamente; no sustituir por contenido base ni inferir activación.		V46
+00/magic.dat	361	0	0x9E02	？？？	？？？	？？？	marcador	MARCADOR_CONSERVADO	Marcador de variante conservado exactamente; no sustituir por contenido base ni inferir activación.		V46
+00/magic.dat	361	1	0x9E19	？？？	？？？	？？？	marcador	MARCADOR_CONSERVADO	Marcador de variante conservado exactamente; no sustituir por contenido base ni inferir activación.		V46
+00/magic.dat	362	0	0x9E72	？？？	？？？	？？？	marcador	MARCADOR_CONSERVADO	Marcador de variante conservado exactamente; no sustituir por contenido base ni inferir activación.		V46
+00/magic.dat	362	1	0x9E89	？？？	？？？	？？？	marcador	MARCADOR_CONSERVADO	Marcador de variante conservado exactamente; no sustituir por contenido base ni inferir activación.		V46
+00/magic.dat	363	0	0x9EE2	？？？	？？？	？？？	marcador	MARCADOR_CONSERVADO	Marcador de variante conservado exactamente; no sustituir por contenido base ni inferir activación.		V46
+00/magic.dat	363	1	0x9EF9	？？？	？？？	？？？	marcador	MARCADOR_CONSERVADO	Marcador de variante conservado exactamente; no sustituir por contenido base ni inferir activación.		V46
+00/magic.dat	364	0	0x9F52	？？？	？？？	？？？	marcador	MARCADOR_CONSERVADO	Marcador de variante conservado exactamente; no sustituir por contenido base ni inferir activación.		V46
+00/magic.dat	364	1	0x9F69	？？？	？？？	？？？	marcador	MARCADOR_CONSERVADO	Marcador de variante conservado exactamente; no sustituir por contenido base ni inferir activación.		V46
+00/magic.dat	365	0	0x9FC2	？？？	？？？	？？？	marcador	MARCADOR_CONSERVADO	Marcador de variante conservado exactamente; no sustituir por contenido base ni inferir activación.		V46
+00/magic.dat	365	1	0x9FD9	？？？	？？？	？？？	marcador	MARCADOR_CONSERVADO	Marcador de variante conservado exactamente; no sustituir por contenido base ni inferir activación.		V46
+00/magic.dat	366	0	0xA032	？？？	？？？	？？？	marcador	MARCADOR_CONSERVADO	Marcador de variante conservado exactamente; no sustituir por contenido base ni inferir activación.		V46
+00/magic.dat	366	1	0xA049	？？？	？？？	？？？	marcador	MARCADOR_CONSERVADO	Marcador de variante conservado exactamente; no sustituir por contenido base ni inferir activación.		V46
+00/magic.dat	367	0	0xA0A2	？？？	？？？	？？？	marcador	MARCADOR_CONSERVADO	Marcador de variante conservado exactamente; no sustituir por contenido base ni inferir activación.		V46
+00/magic.dat	367	1	0xA0B9	？？？	？？？	？？？	marcador	MARCADOR_CONSERVADO	Marcador de variante conservado exactamente; no sustituir por contenido base ni inferir activación.		V46
+00/magic.dat	368	0	0xA112	？？？	？？？	？？？	marcador	MARCADOR_CONSERVADO	Marcador de variante conservado exactamente; no sustituir por contenido base ni inferir activación.		V46
+00/magic.dat	368	1	0xA129	？？？	？？？	？？？	marcador	MARCADOR_CONSERVADO	Marcador de variante conservado exactamente; no sustituir por contenido base ni inferir activación.		V46
+05/magic.dat	215	0	0x5E22	オメガランス	Lanza omega	Lanza omega	fantasía	CONSERVAR	Lanza omega que atraviesa con espada de aura, conservar contradicción.		V46
+05/magic.dat	215	1	0x5E39	πオーラの剣で相手を貫く必殺技	πTécnica definitiva que atraviesa al rival con una espada de aura	πTécnica definitiva que atraviesa al rival con una espada de aura	fantasía	CONSERVAR	Lanza omega que atraviesa con espada de aura, conservar contradicción.		V46
+05/magic.dat	216	0	0x5E92	プラズマボール	Bola de plasma	Bola de plasma	humor	CONSERVAR	Plasma como solución universal, tópico de pseudociencia.		V46
+05/magic.dat	216	1	0x5EA9	πプラズマパワーで何でも解決	πEl poder del plasma lo resuelve todo	πEl poder del plasma lo resuelve todo	humor	CONSERVAR	Plasma como solución universal, tópico de pseudociencia.		V46
+05/magic.dat	217	0	0x5F02	闇影乱舞	Danza de sombras oscuras	Danza de sombras oscuras	referencia interna	CONSERVAR	Personalidad superficial/normal no aparece; oscuridad y personalidad alterna.		V46
+05/magic.dat	217	1	0x5F19	π残念ながら表の人格は出てきません	πPor desgracia, la personalidad habitual no aparece	πPor desgracia, la personalidad habitual no aparece	referencia interna	CONSERVAR	Personalidad superficial/normal no aparece; oscuridad y personalidad alterna.		V46
+05/magic.dat	352	0	0x9A12	バイビ～	¡Chao!	¡Chaaao!	registro	PROPUESTA	バイビ～ despedida coloquial anticuada y prolongada; recuperar vocal. 		V46
+05/magic.dat	352	1	0x9A29	π粉々にはじけとびな！	π¡Hazte pedazos!	π¡Hazte pedacitos!	registro	PROPUESTA	バイビ～ despedida coloquial anticuada y prolongada; recuperar vocal. 		V46
+05/magic.dat	353	0	0x9A82	俺様の力！	¡Mi poder supremo!	¡Mi poder supremo!	registro	CONSERVAR	俺様, pronombre arrogante; variante gráfica de オレ様, mismo sentido.		V46
+05/magic.dat	354	1	0x9B09	π三基の「世界を喰らう者」が一斉に…	πTres «Devoradores de mundos» a la vez…	πTres «Devoradores de mundos» a la vez…	cruce NIS	CONSERVAR	Devoradores de mundos de Soul Nomad, variante de puntuación, conservar.		V46
+05/magic.dat	355	0	0x9B62	天槌	Martillo celestial	Martillo celestial	registro épico	CONSERVAR	Martillo del cielo y condena; mantener.		V46
+05/magic.dat	355	1	0x9B79	魔チェンジ技：π降り注ぐ断罪の閃光	Técnica Magichange: πDestellos de condena que caen del cielo	Técnica Magichange: πDestellos de condena que caen del cielo	registro épico	CONSERVAR	Martillo del cielo y condena; mantener.		V46
+05/magic.dat	356	1	0x9BE9	魔チェンジ技：π闇の力を解放して連撃を叩き込む戦技	Técnica Magichange: πDesata el poder oscuro para asestar golpes sucesivos	Técnica Magichange: πDesata el poder oscuro para asestar golpes sucesivos	registro épico	CONSERVAR	Fuerza oscura y golpes sucesivos, variante de técnica base.		V46
+09/magic.dat	360	0	0x9D92	無限斬	Corte infinito	Corte infinito	cruce NIS	CONSERVAR	Ash de Phantom Brave, trayectoria infinita, conservar.		V46
+09/magic.dat	360	1	0x9DA9	π無限軌道を描いて繰り出す無数の斬撃	πInnumerables tajos que describen una trayectoria infinita	πInnumerables tajos que describen una trayectoria infinita	cruce NIS	CONSERVAR	Ash de Phantom Brave, trayectoria infinita, conservar.		V46
+09/magic.dat	361	0	0x9E02	水竜の能力！	¡Poder del dragón acuático!	¡Poder del dragón acuático!	cruce NIS	CONSERVAR	能力（ちから） lectura especial poder; agua y fuerza contra mal, Eccarlate de Ash.	https://dengekionline.com/elem/000/000/513/513426/	V46
+09/magic.dat	361	1	0x9E19	π邪悪なものを打ち倒す能力（ちから）	πPoder para derribar lo maligno	πPoder para derribar lo maligno	cruce NIS	CONSERVAR	能力（ちから） lectura especial poder; agua y fuerza contra mal, Eccarlate de Ash.	https://dengekionline.com/elem/000/000/513/513426/	V46
+09/magic.dat	362	0	0x9E72	昇竜斬	Corte del dragón ascendente	Corte del dragón ascendente	alusión posible	CONSERVAR	昇竜斬 recuerda nombres marciales de dragón ascendente; nombre modesto frente a espectáculo.		V46
+09/magic.dat	362	1	0x9E89	π控えめな名前ですが、やってることは大袈裟です	πEl nombre es modesto, pero lo que hace es espectacular	πEl nombre es modesto, pero lo que hace es espectacular	alusión posible	CONSERVAR	昇竜斬 recuerda nombres marciales de dragón ascendente; nombre modesto frente a espectáculo.		V46
+09/magic.dat	366	0	0xA032	コンファイン	Confine	Confine	cruce NIS	CONSERVAR	Confine, posesión de Phantom Brave, versión forzada sobre enemigo.	https://nippon1.jp/consumer/phantom_brave_portable/system/system06_01.html	V46
+09/magic.dat	366	1	0xA049	Э強制コンファインで敵の体を乗っ取ります	ЭSe apodera del cuerpo enemigo mediante Confine forzado	ЭSe apodera del cuerpo enemigo mediante Confine forzado	cruce NIS	CONSERVAR	Confine, posesión de Phantom Brave, versión forzada sobre enemigo.	https://nippon1.jp/consumer/phantom_brave_portable/system/system06_01.html	V46
+09/magic.dat	367	0	0xA0A2	奇跡の能力！	¡Capacidad milagrosa!	¡Capacidad milagrosa!	cruce NIS	CONSERVAR	Marona reúne fantasmas para colaborar, mecánica de Phantom Brave.	https://nippon1.jp/consumer/phantom_brave_portable/system/system06_01.html	V46
+09/magic.dat	367	1	0xA0B9	Э大気に漂うファントムを集めて協力してもらいます	ЭReúne a los fantasmas del aire para que colaboren	ЭReúne a los fantasmas del aire para que colaboren	cruce NIS	CONSERVAR	Marona reúne fantasmas para colaborar, mecánica de Phantom Brave.	https://nippon1.jp/consumer/phantom_brave_portable/system/system06_01.html	V46
+09/magic.dat	368	0	0xA112	シャルトルーズ	Chartreuse	Chartreuse	cruce NIS	CONSERVAR	Chartreuse, nombre de capacidad de Marona, conservar.		V46
+09/magic.dat	368	1	0xA129	Эゴーストの真の力を引き出します	ЭExtrae el verdadero poder del fantasma	ЭExtrae el verdadero poder del fantasma	cruce NIS	CONSERVAR	Chartreuse, nombre de capacidad de Marona, conservar.		V46
+13/magic.dat	219	0	0x5FE2	フロストチェーン	Cadena de escarcha	Cadena de escarcha	registro	CONSERVAR	Cadena no es adorno, réplica coloquial.		V46
+13/magic.dat	219	1	0x5FF9	Эこの鎖、飾りじゃないのよ（水属性）	ЭEsta cadena no es de adorno (elemento agua)	ЭEsta cadena no es de adorno (elemento agua)	registro	CONSERVAR	Cadena no es adorno, réplica coloquial.		V46
+13/magic.dat	357	0	0x9C42	突撃！	¡Carga!	¡Carga!	metanarrativa	CONSERVAR	妹キャラ, arquetipo de personaje hermanita, no simplemente familiar.		V46
+13/magic.dat	357	1	0x9C59	π妹キャラの魅力で仲間を寄せ集めます	πReúne aliados con el encanto de una hermanita	πReúne aliados con el encanto de un personaje de hermanita	metanarrativa	PROPUESTA	妹キャラ, arquetipo de personaje hermanita, no simplemente familiar.		V46
+13/magic.dat	358	0	0x9CB2	でっかいプリン	Flan gigante	Flan gigante	modismo	CONSERVAR	甘いものは別腹, los dulces tienen un estómago aparte, fórmula japonesa.		V46
+13/magic.dat	358	1	0x9CC9	π甘いものは別腹！	π¡Siempre hay sitio para el postre!	π¡Para el postre siempre hay otro estómago!	modismo	PROPUESTA	甘いものは別腹, los dulces tienen un estómago aparte, fórmula japonesa.		V46
+13/magic.dat	359	0	0x9D22	ラブスカイ	Cielo de amor	Cielo de amor	tópico romántico	CONSERVAR	Príncipe futuro, fantasía de doncella.		V46
+13/magic.dat	359	1	0x9D39	πいつか会える私の王子様	πMi príncipe, al que conoceré algún día	πMi príncipe, al que conoceré algún día	tópico romántico	CONSERVAR	Príncipe futuro, fantasía de doncella.		V46
+17/magic.dat	363	0	0x9EE2	ゲルリンロープ	Cuerda Gelrin	Cuerda Gelrin	registro	CONSERVAR	Invitación con sílabas duplicadas y musicalidad; posible canto o juego infantil, origen no confirmado.		V46
+17/magic.dat	363	1	0x9EF9	πおっじょうさんっ！おっはいんなさいっ！	π¡Señorita, pase, pase!	π¡Señoriiita! ¡Pase, paase!	registro	PROPUESTA	Invitación con sílabas duplicadas y musicalidad; posible canto o juego infantil, origen no confirmado.		V46
+17/magic.dat	364	0	0x9F52	つぼバキューム	Aspiración de vasija	Aspiración de vasija	humor	CONSERVAR	Secreto de la vasija, continuidad de Hanako.		V46
+17/magic.dat	364	1	0x9F69	πツボの中の秘密、見せてあげる	πTe mostraré el secreto que guarda la vasija	πTe mostraré el secreto que guarda la vasija	humor	CONSERVAR	Secreto de la vasija, continuidad de Hanako.		V46
+17/magic.dat	365	0	0x9FC2	せくしービーム	Rayo sensual	Rayo sensual	juego verbal	CONSERVAR	立派？ marca duda sobre lo bien desarrollada; conservar interrogación junto al adjetivo.		V46
+17/magic.dat	365	1	0x9FD9	π立派？に育ったその成果をご覧ください。	πContempla el resultado de haber crecido tan bien (¿?)	πContempla el resultado de haber crecido tan bien (¿?)	juego verbal	CONSERVAR	立派？ marca duda sobre lo bien desarrollada; conservar interrogación junto al adjetivo.		V46
