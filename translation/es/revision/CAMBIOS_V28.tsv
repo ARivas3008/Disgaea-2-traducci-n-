@@ -224,3 +224,12 @@ indice_lote	clave	anterior	nuevo	criterio
 411	2002721|talk01_jp.dat|897|0x249BB	registrar acción → botón △ → iniciar ataque.	preparar acción → botón △ → iniciar ataque.	Fidelidad y naturalidad contextual
 411	2002721|talk01_jp.dat|897|0x249BB	después de registrar una acción.	después de preparar una acción.	Fidelidad y naturalidad contextual
 411	2002721|talk01_jp.dat|897|0x249BB	De verdad que te gusta combatir.	Sí que te gusta combatir.	Fidelidad y naturalidad contextual
+3	4800005|talk00.dat|1466|0x2E485	matarnos el uno al otro durante toda nuestra vida, sin que cambie nuestro odio.	matarnos el uno al otro toda la vida, sin faltar jamás a este juramento.	Conservar parodia de votos sin trasladar el matiz de inmutabilidad únicamente al odio
+6	4800008|talk00.dat|1469|0x2E7AA	¡Meñique sellado!	¡Meñiques entrelazados!	Fórmula infantil, gesto de la promesa
+37	4900009|talk00.dat|1500|0x2F2B7	¡Ya dominas todo lo que podía enseñarte!	¡Has alcanzado la plena maestría!	免許皆伝: conservar la culminación formal del aprendizaje
+75	1440|talk00.dat|1652|0x3B309	que casi acaban reducidos a una ruina humana.	que casi acaban completamente consumidos.	Naturalidad; deterioro por dedicación excesiva
+78	1443|talk00.dat|1662|0x3BEBB	¡Aunque el mismísimo sol los dejara pasar, la profesora Raspberyl no lo hará!	¡Aunque el mismísimo sol hiciera la vista gorda, la profesora Raspberyl no pasará esto por alto!	Sentido de 見過ごす
+272	2002686|talk01_jp.dat|263|0x12841	canciones distintas.Para celebrar	canciones distintas.\nPara celebrar	Restituir salto de línea tras retirar etiqueta redundante
+411	2002721|talk01_jp.dat|897|0x249BB	Después de dejar una acción preparada, como un ataque	Después de registrar una acción, como un ataque	行動登録: conservar denominación de la secuencia
+411	2002721|talk01_jp.dat|897|0x249BB	preparar acción → botón △ → iniciar ataque.	registrar acción → botón △ → iniciar ataque.	Coherencia interna del tutorial
+411	2002721|talk01_jp.dat|897|0x249BB	después de preparar una acción.	después de registrar una acción.	Coherencia interna del tutorial
