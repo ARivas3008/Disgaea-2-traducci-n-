@@ -1,0 +1,71 @@
+{
+  "version": "V92-P02",
+  "master_blob": "95feb2905f2f15e8c5ab4dd67d56ef2b9c945a45",
+  "source_font_blob": "ac362f9d87776a396232e7e620308655dc6277c1",
+  "fixed_tables": [
+    {
+      "name": "HABIT.dat",
+      "total": 125,
+      "fit": 124,
+      "unchanged": 0,
+      "blocked": 1
+    },
+    {
+      "name": "char.dat",
+      "total": 1000,
+      "fit": 946,
+      "unchanged": 0,
+      "blocked": 54
+    },
+    {
+      "name": "magic.dat",
+      "total": 744,
+      "fit": 405,
+      "unchanged": 5,
+      "blocked": 334
+    },
+    {
+      "name": "charhelp.dat",
+      "total": 431,
+      "fit": 244,
+      "unchanged": 0,
+      "blocked": 187
+    },
+    {
+      "name": "dungeon.dat",
+      "total": 218,
+      "fit": 73,
+      "unchanged": 0,
+      "blocked": 145
+    },
+    {
+      "name": "mitem.dat",
+      "total": 1216,
+      "fit": 735,
+      "unchanged": 0,
+      "blocked": 481
+    },
+    {
+      "name": "music.dat",
+      "total": 172,
+      "fit": 170,
+      "unchanged": 0,
+      "blocked": 2
+    }
+  ],
+  "variable": {
+    "name": "InProgramTxtDB.dat",
+    "records": 1105,
+    "output_size": 25600,
+    "original_size": 18992,
+    "identical": 15
+  },
+  "source_fields_matched": 5011,
+  "fixed_fit": 2697,
+  "fixed_identical": 5,
+  "fixed_overflow": 1204,
+  "static_candidates": 3807,
+  "unprocessed_inventory": 2801,
+  "native_runtime_certified": false,
+  "notes": "All 5011 source fields matched by FNV-1a key/text against locally recovered original; field spans checked for NUL and zero padding. Full SHA-256 checks required for application. Fixed deltas are planned, not applied in current environment; variable DAT generated statically. No runtime certification."
+}
