@@ -1,0 +1,41 @@
+tipo	clave	japones	antes	despues	motivo
+NARRATIVA	1307|[Evento 2002313 | talk01_jp.dat | registro 678 | 0x1DAAF | 13 ocurrencias]	浮かない顔して	La veo un poco abatida.	La veo un poco preocupada.	Unifica con la variante revisada en P04.
+NARRATIVA	1265|[Evento 2002133 | talk01_jp.dat | registro 362 | 0x15C47 | 13 ocurrencias]	いってらっしゃい。	Buen viaje. Los esperaré con una comida deliciosa.	Que les vaya bien. Los esperaré con una comida deliciosa.	Unifica despedida familiar con P04.
+NARRATIVA	1272|[Evento 2002186 | talk01_jp.dat | registro 445 | 0x17ADA | 13 ocurrencias]	手加減しろよ	no seas tan duro con nosotros.	no te emplees a fondo contra nosotros.	Petición de contener la fuerza en el duelo.
+NARRATIVA	1126|[Evento 2002098 | talk01_jp.dat | registro 88 | 0xB33D | 17 ocurrencias]	まずは郵便屋に行って罪状を受け取ってきて。	Primero ve a correos y recógela.	Primero ve a ver al cartero y recógela.	El personaje del cartero es el destino indicado.
+NARRATIVA	1128|[Evento 2002092 | talk01_jp.dat | registro 90 | 0xB8F5 | 17 ocurrencias]	裁判所ゲートを	quien atraviese la puerta recibirá los antecedentes.	quien atraviese el portal judicial recibirá los antecedentes penales.	Conserva el nombre del portal y la mecánica.
+NARRATIVA	1228|[Evento 2002680 | talk01_jp.dat | registro 250 | 0x123AC | 17 ocurrencias]	あなたは私の意志を継ぐ人	la persona que ha de continuar mi propósito	la persona que ha de continuar mi legado	Naturaliza la transmisión de una voluntad.
+NARRATIVA	928|[Evento 4600051 | talk00.dat | registro 1422 | 0x2CC9A | 1 ocurrencia]	スピードギブス改	la «Yeso de velocidad mejorado»	el «Yeso de velocidad mejorado»	Concordancia de género con nombre del objeto.
+NARRATIVA	382|[Evento 1206 | talk12_jp.dat | registro 930 | 0x2B170 | 1 ocurrencia]	ドス黒い熱の塊	un cúmulo de calor oscuro y siniestro	una masa de calor negro y siniestro	Conserva la imagen física y el matiz de negrura.
+NARRATIVA	397|[Evento 1306 | talk13_jp.dat | registro 930 | 0x2B41A | 1 ocurrencia]	自分自身のための道を歩むのだ	un camino que no esté consagrado a vengar a nuestro clan, sino a ti misma	tu propio camino, no el de la venganza de nuestro clan	Recupera la oposición entre destino propio y venganza.
+NARRATIVA	465|[Evento 1706 | talk17_jp.dat | registro 467 | 0x1D9FF | 1 ocurrencia]	つい実力を出しすぎて	he mostrado demasiada fuerza	he usado demasiada fuerza	Expresa exceso de fuerza en el combate.
+NARRATIVA	1206|[Evento 2002088 | talk01_jp.dat | registro 209 | 0x11534 | 17 ocurrencias]	プリニー転生して罪を償う	«Reencarnarme en Prinny para expiar mis delitos»	«Reencarnar en Prinny para expiar delitos»	Coincide con el título del menú WISH.
+NARRATIVA	1681|[Evento 2904001 | talk00.dat | registro 1084 | 0x222B6 | DL_JP_00.EDAT]	栄えある「前科§犯」を授けるみャ！	antecedentes penales», miau!	antecedentes penales», ¡miau!	Corrige apertura de exclamación sin tocar variables.
+NARRATIVA	1682|[Evento 2904002 | talk00.dat | registro 1085 | 0x2247B | DL_JP_00.EDAT]	栄えある「前科§犯」を授けるみャ！	antecedentes penales», miau!	antecedentes penales», ¡miau!	Unifica variante duplicada.
+NARRATIVA	1657|[Evento 2900001 | talk00.dat | registro 1036 | 0x1DC93 | DL_JP_00.EDAT]	栄えある「前科§犯」を授けるニャ！	antecedentes penales», miau!	antecedentes penales», ¡miau!	Corrige apertura de exclamación.
+NARRATIVA	1658|[Evento 2900002 | talk00.dat | registro 1037 | 0x1DE8A | DL_JP_00.EDAT]	栄えある「前科§犯」を授けるニャ！	antecedentes penales», miau!	antecedentes penales», ¡miau!	Unifica variante duplicada.
+SISTEMA	base/mitem.dat|555|1|0x10445	アイテム：戦闘マップに出前を頼みます	Objeto: Pide comida a domicilio al mapa de combate	Objeto: Pide comida a domicilio en el mapa de combate	Naturaliza el lugar de entrega.
+SISTEMA	base/mitem.dat|563|1|0x10805	アイテム：何かが起こる不思議な電話	Objeto: Teléfono misterioso con el que ocurre algo	Objeto: Un teléfono misterioso con el que puede pasar algo	Naturaliza la descripción deliberadamente vaga.
+SISTEMA	base/mitem.dat|599|1|0x118E5	その他・ギブス：最高能力値を魔チェンジに反映	Otros · Yeso: Aplica el atributo más alto a Magichange	Otros · Yeso: Hace que Magichange tenga en cuenta el atributo más alto	Aclara la relación con el atributo sin inventar cálculo.
+SISTEMA	base/WISH.dat|8|0|0x2F2	お店にもっと高い物が欲しい	Quiero artículos más caros en las tiendas	Quiero objetos más caros en las tiendas	Unifica con los tutoriales de rango de cliente.
+SISTEMA	base/WISH.dat|9|0|0x34E	お店にもっと安い物が欲しい	Quiero artículos más baratos en las tiendas	Quiero objetos más baratos en las tiendas	Unifica el par de propuestas.
+SISTEMA	base/WISH.dat|21|0|0x79E	反撃回数を増やす	Aumentar los contraataques	Aumentar el número de contraataques	回数 especifica la cantidad de contraataques.
+SISTEMA	base/WISH.dat|30|0|0xADA	忍者を作りたいでござる	Deseo crear un ninja, por ventura	Deseo crear un ninja, gozaru	Conserva la muletilla sin introducir incertidumbre.
+SISTEMA	base/WISH.dat|31|0|0xB36	くの一を作りたいでござる	Deseo crear una kunoichi, por ventura	Deseo crear una kunoichi, gozaru	Mismo criterio de la propuesta ninja.
+SISTEMA	base/WISH.dat|38|0|0xDBA	プリニーデー	Día Prinny	Día de los Prinnies	Coincide con el diálogo de cierre de la Asamblea.
+SISTEMA	base/WISH.dat|38|1|0xDD9	次の１ＭＡＰだけプリニーしか出撃できません。でも…	Solo podrán salir Prinnies en el siguiente mapa. Pero…	Solo los Prinnies podrán desplegarse en el siguiente mapa. Pero…	出撃 significa desplegarse en combate.
+SISTEMA	base/WISH.dat|49|1|0x11CD	宇宙最強の魔王に謁見します	Te concede una audiencia con el rey demonio más fuerte del universo	Obtén una audiencia con el rey demonio más fuerte del universo	Naturaliza el sujeto implícito.
+SISTEMA	base/music.dat|11|1|0x4A8	この胸のぬくもり	El calor de mi pecho	El calor de este pecho	この胸 es este pecho, se mantiene la imagen poética.
+SISTEMA	base/music.dat|82|1|0x2180	この熱き思いの果て	Hasta el final de este ardiente sentimiento	Al final de este ardiente sentimiento	果て indica término o extremo, no duración hasta él.
+SISTEMA	base/InProgramTxtDB.dat|255|0|0x120F	周目	Vuelta	Ciclo	周目 indica número de ciclo de partida.
+SISTEMA	base/InProgramTxtDB.dat|301|0|0x15F3	隣接攻撃禁止	Prohibido atacar adyacentes	Prohibido atacar objetivos adyacentes	Aclara el alcance del efecto.
+SISTEMA	base/InProgramTxtDB.dat|303|0|0x1611	炎属性	Atributo fuego	Elemento fuego	Unifica con las descripciones de habilidades.
+SISTEMA	base/InProgramTxtDB.dat|304|0|0x1619	風属性	Atributo viento	Elemento viento	Unifica elemento viento.
+SISTEMA	base/InProgramTxtDB.dat|305|0|0x1621	水属性	Atributo agua	Elemento agua	Unifica elemento agua.
+SISTEMA	base/InProgramTxtDB.dat|307|0|0x1631	タワー攻撃禁止	Prohibido ataque en torre	Prohibido atacar en torre	Naturaliza el rótulo.
+SISTEMA	base/InProgramTxtDB.dat|309|0|0x1647	敵レベルアップ	Subida de nivel enemiga	Subida de nivel de enemigos	Aclara qué personajes suben de nivel.
+SISTEMA	base/InProgramTxtDB.dat|461|0|0x2033	人型優先	Prioridad humanoides	Prioridad a humanoides	Corrige sintaxis.
+SISTEMA	base/InProgramTxtDB.dat|462|0|0x203D	魔物型優先	Prioridad monstruos	Prioridad a monstruos	Corrige sintaxis.
+SISTEMA	base/InProgramTxtDB.dat|482|0|0x210D	味方戦闘演出	Animaciones de combate aliadas	Animaciones de combate de aliados	Aclara que son las animaciones de los aliados.
+SISTEMA	base/InProgramTxtDB.dat|483|0|0x211B	敵戦闘演出	Animaciones de combate enemigas	Animaciones de combate de enemigos	Paralelismo con aliados.
+SISTEMA	base/InProgramTxtDB.dat|541|0|0x23EE	議会書記官	Secretaría de la Asamblea	Secretario de la Asamblea	書記官 designa a la persona, no la oficina.
