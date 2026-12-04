@@ -1,0 +1,22 @@
+recurso	registro	campo	offset	japones	es_v3_actual	es_propuesto	estado	justificacion
+base/char.dat	117	1	0x708D	浪人	Ronin	Rōnin	PROPUESTA	Nombre de rango; macrón conforme a V54; comprobar fuente.
+base/char.dat	147	0	0x8D4A	魔物使い	Domador de monstruos	Domadora de monstruos	PROPUESTA	Concordar con enciclopedia zukan 16.
+base/char.dat	148	0	0x8E40	魔物使い	Domador de monstruos	Domadora de monstruos	PROPUESTA	Concordar con enciclopedia zukan 16.
+base/char.dat	149	0	0x8F36	魔物使い	Domador de monstruos	Domadora de monstruos	PROPUESTA	Concordar con enciclopedia zukan 16.
+base/char.dat	150	0	0x902C	魔物使い	Domador de monstruos	Domadora de monstruos	PROPUESTA	Concordar con enciclopedia zukan 16.
+base/char.dat	151	0	0x9122	魔物使い	Domador de monstruos	Domadora de monstruos	PROPUESTA	Concordar con enciclopedia zukan 16.
+base/char.dat	152	0	0x9218	魔物使い	Domador de monstruos	Domadora de monstruos	PROPUESTA	Concordar con enciclopedia zukan 16.
+base/char.dat	153	0	0x930E	魔法剣士	Espadachín mágico	Espadachina mágica	PROPUESTA	Concordar con enciclopedia zukan 17.
+base/char.dat	154	0	0x9404	魔法剣士	Espadachín mágico	Espadachina mágica	PROPUESTA	Concordar con enciclopedia zukan 17.
+base/char.dat	155	0	0x94FA	魔法剣士	Espadachín mágico	Espadachina mágica	PROPUESTA	Concordar con enciclopedia zukan 17.
+base/char.dat	156	0	0x95F0	魔法剣士	Espadachín mágico	Espadachina mágica	PROPUESTA	Concordar con enciclopedia zukan 17.
+base/char.dat	157	0	0x96E6	魔法剣士	Espadachín mágico	Espadachina mágica	PROPUESTA	Concordar con enciclopedia zukan 17.
+base/char.dat	158	0	0x97DC	魔法剣士	Espadachín mágico	Espadachina mágica	PROPUESTA	Concordar con enciclopedia zukan 17.
+base/char.dat	219	1	0xD291	クーシー	Cu Sith	Cù Sìth	PROPUESTA	Grafía gaélica de V54; comprobar fuente.
+base/char.dat	326	1	0x13963	浪人	Ronin	Rōnin	PROPUESTA	Nombre de rango; macrón conforme a V54; comprobar fuente.
+base/char.dat	330	1	0x13D3B	クーシー	Cu Sith	Cù Sìth	PROPUESTA	Grafía gaélica de V54; comprobar fuente.
+base/char.dat	379	1	0x16C51	クーシー	Cu Sith	Cù Sìth	PROPUESTA	Grafía gaélica de V54; comprobar fuente.
+base/InProgramTxtDB.dat	311	0	0x1667	ゲームオーバー	Fin de partida	Fin de la partida	PROPUESTA	Unificar etiquetas equivalentes.
+base/InProgramTxtDB.dat	727	0	0x3193	銃	Pistola	Arma de fuego	PROPUESTA_CON_ANCHO_PENDIENTE	Categoría amplia; probar ancho de interfaz.
+base/InProgramTxtDB.dat	974	0	0x421F	銃	Pistola	Arma de fuego	PROPUESTA_CON_ANCHO_PENDIENTE	Categoría amplia; probar ancho de interfaz.
+base/mitem.dat	88	0	0x2948	ドゥ・サンガ	De sanga	Du Sanga	PROPUESTA_CULTURAL	Transliteración de ドゥ・サンガ; probable alusión a arma de Kamen Rider Agito, fuente Toei.
