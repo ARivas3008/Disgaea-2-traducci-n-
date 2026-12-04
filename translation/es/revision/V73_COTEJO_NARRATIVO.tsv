@@ -1,0 +1,116 @@
+evento	archivo	registro	offset	linea_jp	marcador	decision	observacion	estado_previo
+411	talk04_jp.dat	940	0x2DEE6	4863	ＣＭ	CONSERVAR	Pausa publicitaria y parodia de retraso de programación por béisbol.	BLOQUE_YA_EN_COLA_V35_V36
+602	talk06_jp.dat	922	0x2A0A4	6059	テレビ	CONSERVAR	Llamamiento televisivo para localizar padre; conservar.	BLOQUE_YA_EN_COLA_V35_V36
+604	talk06_jp.dat	926	0x2BE07	6357	テレビ	CONSERVAR	Retransmisión del torneo y desesperación de Axel.	BLOQUE_YA_EN_COLA_V35_V36
+604	talk06_jp.dat	926	0x2BE07	6358	テレビ	CONSERVAR	Retransmisión del torneo y desesperación de Axel.	BLOQUE_YA_EN_COLA_V35_V36
+704	talk07_jp.dat	926	0x2B112	7663	テレビ	CONSERVAR	Expectativa de retransmisión del torneo.	BLOQUE_YA_EN_COLA_V35_V36
+705	talk07_jp.dat	928	0x2BA10	7813	特撮	CONSERVAR	特撮ヒーロー: género tokusatsu; conservar sentido de efectos especiales.	BLOQUE_YA_EN_COLA_V35_V36
+708	talk07_jp.dat	934	0x2D70B	8091	テレビ	CONSERVAR	Grabación propia del torneo; conservar.	BLOQUE_YA_EN_COLA_V35_V36
+1404	talk00.dat	1584	0x315F5	14249	主人公	CONSERVAR	Asagi y protagonismo en otro mundo; conservar.	BLOQUE_YA_EN_COLA_V35_V36
+2608001	talk00.dat	829	0x12C9D	15300	主人公	CONSERVAR	Etna pide cambio de protagonista.	BLOQUE_YA_EN_COLA_V35_V36
+2608001	talk00.dat	829	0x12C9D	15303	主人公	CONSERVAR	Etna pide cambio de protagonista.	BLOQUE_YA_EN_COLA_V35_V36
+2609001	talk00.dat	832	0x12E87	15327	主人公	CONSERVAR	Flonne pide cambio de protagonista.	BLOQUE_YA_EN_COLA_V35_V36
+2609001	talk00.dat	832	0x12E87	15329	主人公	CONSERVAR	Flonne pide cambio de protagonista.	BLOQUE_YA_EN_COLA_V35_V36
+2610011	talk00.dat	836	0x1314C	15364	主人公	CONSERVAR	Laharl anuncia Disgaea 3; alusión interna a continuación.	BLOQUE_YA_EN_COLA_V35_V36
+2610011	talk00.dat	836	0x1314C	15365	主人公	CONSERVAR	Laharl anuncia Disgaea 3; alusión interna a continuación.	BLOQUE_YA_EN_COLA_V35_V36
+1702	talk17_jp.dat	449	0x1AFCA	15499	テレビ	CONSERVAR	Akuranger, espectáculo tokusatsu y trabajo televisivo; conservar.	BLOQUE_YA_EN_COLA_V35_V36
+1702	talk17_jp.dat	449	0x1AFCA	15515	ヒーローショー	CONSERVAR	Akuranger, espectáculo tokusatsu y trabajo televisivo; conservar.	BLOQUE_YA_EN_COLA_V35_V36
+1702	talk17_jp.dat	449	0x1AFCA	15517	テレビ	CONSERVAR	Akuranger, espectáculo tokusatsu y trabajo televisivo; conservar.	BLOQUE_YA_EN_COLA_V35_V36
+1702	talk17_jp.dat	449	0x1AFCA	15522	ヒーローショー	CONSERVAR	Akuranger, espectáculo tokusatsu y trabajo televisivo; conservar.	BLOQUE_YA_EN_COLA_V35_V36
+1702	talk17_jp.dat	449	0x1AFCA	15526	テレビ	CONSERVAR	Akuranger, espectáculo tokusatsu y trabajo televisivo; conservar.	BLOQUE_YA_EN_COLA_V35_V36
+1702	talk17_jp.dat	449	0x1AFCA	15540	テレビ	CONSERVAR	Akuranger, espectáculo tokusatsu y trabajo televisivo; conservar.	BLOQUE_YA_EN_COLA_V35_V36
+1702	talk17_jp.dat	449	0x1AFCA	15541	テレビ	CONSERVAR	Akuranger, espectáculo tokusatsu y trabajo televisivo; conservar.	BLOQUE_YA_EN_COLA_V35_V36
+1703	talk17_jp.dat	451	0x1B53C	15547	テレビ	CONSERVAR	Guion, patrocinadores y veto televisivo; conservar.	BLOQUE_YA_EN_COLA_V35_V36
+1703	talk17_jp.dat	451	0x1B53C	15557	台本	CONSERVAR	Guion, patrocinadores y veto televisivo; conservar.	BLOQUE_YA_EN_COLA_V35_V36
+1703	talk17_jp.dat	451	0x1B53C	15612	スポンサー	CONSERVAR	Guion, patrocinadores y veto televisivo; conservar.	BLOQUE_YA_EN_COLA_V35_V36
+1703	talk17_jp.dat	451	0x1B53C	15613	ＣＭ、テレビ	CONSERVAR	Guion, patrocinadores y veto televisivo; conservar.	BLOQUE_YA_EN_COLA_V35_V36
+1801	talk18_jp.dat	447	0x1A455	16159	テレビ	CONSERVAR	Televisión, presión de amigos y trabajo cinematográfico de Axel.	PENDIENTE_COTEJO_CONTINUO
+1801	talk18_jp.dat	447	0x1A455	16160	テレビ	CONSERVAR	Televisión, presión de amigos y trabajo cinematográfico de Axel.	PENDIENTE_COTEJO_CONTINUO
+1801	talk18_jp.dat	447	0x1A455	16163	テレビ	CONSERVAR	Televisión, presión de amigos y trabajo cinematográfico de Axel.	PENDIENTE_COTEJO_CONTINUO
+1801	talk18_jp.dat	447	0x1A455	16164	映画	CONSERVAR	Televisión, presión de amigos y trabajo cinematográfico de Axel.	PENDIENTE_COTEJO_CONTINUO
+1801	talk18_jp.dat	447	0x1A455	16165	テレビ	CONSERVAR	Televisión, presión de amigos y trabajo cinematográfico de Axel.	PENDIENTE_COTEJO_CONTINUO
+1801	talk18_jp.dat	447	0x1A455	16168	テレビ	CONSERVAR	Televisión, presión de amigos y trabajo cinematográfico de Axel.	PENDIENTE_COTEJO_CONTINUO
+1801	talk18_jp.dat	447	0x1A455	16180	テレビ	CONSERVAR	Televisión, presión de amigos y trabajo cinematográfico de Axel.	PENDIENTE_COTEJO_CONTINUO
+1801	talk18_jp.dat	447	0x1A455	16183	映画	CONSERVAR	Televisión, presión de amigos y trabajo cinematográfico de Axel.	PENDIENTE_COTEJO_CONTINUO
+1801	talk18_jp.dat	447	0x1A455	16184	テレビ	CONSERVAR	Televisión, presión de amigos y trabajo cinematográfico de Axel.	PENDIENTE_COTEJO_CONTINUO
+1802	talk18_jp.dat	449	0x1A7E5	16205	映画	CONSERVAR	Gurosawa, doble de acción, parodia del rodaje.	PENDIENTE_COTEJO_CONTINUO
+1802	talk18_jp.dat	449	0x1A7E5	16229	監督	CONSERVAR	Gurosawa, doble de acción, parodia del rodaje.	PENDIENTE_COTEJO_CONTINUO
+1802	talk18_jp.dat	449	0x1A7E5	16235	監督	CONSERVAR	Gurosawa, doble de acción, parodia del rodaje.	PENDIENTE_COTEJO_CONTINUO
+1803	talk18_jp.dat	451	0x1AD2D	16290	映画	CONSERVAR	Superproducción y expectativa familiar.	PENDIENTE_COTEJO_CONTINUO
+1803	talk18_jp.dat	451	0x1AD2D	16291	テレビ	CONSERVAR	Superproducción y expectativa familiar.	PENDIENTE_COTEJO_CONTINUO
+1804	talk18_jp.dat	453	0x1B151	16337	監督、台本	CONSERVAR	Gurosawa de fama mundial; eco de Kurosawa, conservar.	PENDIENTE_COTEJO_CONTINUO
+1805	talk18_jp.dat	455	0x1B419	16344	映画	CONSERVAR	42 horas de televisión: parodia del programa benéfico 24時間テレビ; inversión de 24 a 42 y negación de su lema.	PENDIENTE_COTEJO_CONTINUO
+1805	talk18_jp.dat	455	0x1B419	16362	監督	CONSERVAR	42 horas de televisión: parodia del programa benéfico 24時間テレビ; inversión de 24 a 42 y negación de su lema.	PENDIENTE_COTEJO_CONTINUO
+1805	talk18_jp.dat	455	0x1B419	16385	テレビ	CONSERVAR	42 horas de televisión: parodia del programa benéfico 24時間テレビ; inversión de 24 a 42 y negación de su lema.	PENDIENTE_COTEJO_CONTINUO
+1805	talk18_jp.dat	455	0x1B419	16386	テレビ	CONSERVAR	42 horas de televisión: parodia del programa benéfico 24時間テレビ; inversión de 24 a 42 y negación de su lema.	PENDIENTE_COTEJO_CONTINUO
+1806	talk18_jp.dat	457	0x1BBC9	16484	監督	CONSERVAR	Unificar título Makai Wars; Gurosawa y Asagi como protagonista.	BLOQUE_YA_EN_COLA_V35_V36
+1806	talk18_jp.dat	457	0x1BBC9	16485	魔界ウォーズ	PROPUESTA_EN_BLOQUE	Unificar título Makai Wars; Gurosawa y Asagi como protagonista.	BLOQUE_YA_EN_COLA_V35_V36
+1806	talk18_jp.dat	457	0x1BBC9	16503	監督	CONSERVAR	Unificar título Makai Wars; Gurosawa y Asagi como protagonista.	BLOQUE_YA_EN_COLA_V35_V36
+1807	talk18_jp.dat	459	0x1C248	16538	スポンサー	CONSERVAR	Patrocinadores y expectativas de trabajo cinematográfico.	PENDIENTE_COTEJO_CONTINUO
+1807	talk18_jp.dat	459	0x1C248	16543	映画	CONSERVAR	Patrocinadores y expectativas de trabajo cinematográfico.	PENDIENTE_COTEJO_CONTINUO
+1808	talk18_jp.dat	461	0x1C596	16559	映画、魔界ウォーズ	PROPUESTA_EN_BLOQUE	Unificar título Makai Wars según V54; sátira de productores y cine/televisión.	PENDIENTE_COTEJO_CONTINUO
+1808	talk18_jp.dat	461	0x1C596	16564	映画	CONSERVAR	Unificar título Makai Wars según V54; sátira de productores y cine/televisión.	PENDIENTE_COTEJO_CONTINUO
+1808	talk18_jp.dat	461	0x1C596	16575	映画	CONSERVAR	Unificar título Makai Wars según V54; sátira de productores y cine/televisión.	PENDIENTE_COTEJO_CONTINUO
+1808	talk18_jp.dat	461	0x1C596	16577	テレビ	CONSERVAR	Unificar título Makai Wars según V54; sátira de productores y cine/televisión.	PENDIENTE_COTEJO_CONTINUO
+1808	talk18_jp.dat	461	0x1C596	16604	映画	CONSERVAR	Unificar título Makai Wars según V54; sátira de productores y cine/televisión.	PENDIENTE_COTEJO_CONTINUO
+1808	talk18_jp.dat	461	0x1C596	16605	テレビ	CONSERVAR	Unificar título Makai Wars según V54; sátira de productores y cine/televisión.	PENDIENTE_COTEJO_CONTINUO
+1901	talk19_jp.dat	447	0x1A455	16642	テレビ	CONSERVAR	Veto televisivo y conflicto familiar.	PENDIENTE_COTEJO_CONTINUO
+1901	talk19_jp.dat	447	0x1A455	16651	テレビ	CONSERVAR	Veto televisivo y conflicto familiar.	PENDIENTE_COTEJO_CONTINUO
+1901	talk19_jp.dat	447	0x1A455	16657	テレビ	CONSERVAR	Veto televisivo y conflicto familiar.	PENDIENTE_COTEJO_CONTINUO
+1901	talk19_jp.dat	447	0x1A455	16659	テレビ	CONSERVAR	Veto televisivo y conflicto familiar.	PENDIENTE_COTEJO_CONTINUO
+1901	talk19_jp.dat	447	0x1A455	16672	テレビ	CONSERVAR	Veto televisivo y conflicto familiar.	PENDIENTE_COTEJO_CONTINUO
+1908	talk19_jp.dat	461	0x1C5C2	17009	テレビ	CONSERVAR	Sátira de cobertura manipulada y trabajo constante.	PENDIENTE_COTEJO_CONTINUO
+1908	talk19_jp.dat	461	0x1C5C2	17049	テレビ	CONSERVAR	Sátira de cobertura manipulada y trabajo constante.	PENDIENTE_COTEJO_CONTINUO
+2005	talk20_jp.dat	455	0x1C04C	17488	テレビ	CONSERVAR	Televisión como medio de recuperación económica.	PENDIENTE_COTEJO_CONTINUO
+2007	talk20_jp.dat	459	0x1D646	17855	テレビ	CONSERVAR	Regreso televisivo de Axel; motivación familiar.	PENDIENTE_COTEJO_CONTINUO
+2007	talk20_jp.dat	459	0x1D646	17873	テレビ	CONSERVAR	Regreso televisivo de Axel; motivación familiar.	PENDIENTE_COTEJO_CONTINUO
+2605001	talk00.dat	820	0x1289A	17976	カレー	CONSERVAR	Curry, motivo recurrente del ranger amarillo; conservar.	PENDIENTE_COTEJO_CONTINUO
+2605001	talk00.dat	820	0x1289A	17977	カレー	CONSERVAR	Curry, motivo recurrente del ranger amarillo; conservar.	PENDIENTE_COTEJO_CONTINUO
+2605011	talk00.dat	821	0x12903	17982	カレー	CONSERVAR	Curry, motivo recurrente del ranger amarillo; conservar.	PENDIENTE_COTEJO_CONTINUO
+2605021	talk00.dat	822	0x1294F	17987	カレー	CONSERVAR	Curry, motivo recurrente del ranger amarillo; conservar.	PENDIENTE_COTEJO_CONTINUO
+2612021	talk00.dat	840	0x13379	18048	主人公	CONSERVAR	Metahumor sobre justicia y protagonistas.	PENDIENTE_COTEJO_CONTINUO
+2660001	talk00.dat	908	0x15CD9	18568	主人公	CONSERVAR	Mao reivindica protagonismo; conservar.	PENDIENTE_COTEJO_CONTINUO
+2660011	talk00.dat	909	0x15D6A	18574	主人公	CONSERVAR	Anuncio ficticio de programa de Mao; conservar.	PENDIENTE_COTEJO_CONTINUO
+2661011	talk00.dat	912	0x15F1F	18595	主人公	CONSERVAR	Título ３年死組 ベリル先生 evoca 3年B組金八先生; traducción mantiene estructura escolar y juego con muerte.	PENDIENTE_COTEJO_CONTINUO
+2661021	talk00.dat	913	0x15F93	18603	主人公	CONSERVAR	Juego 凶育 con 教育; feroz educación conserva inversión demoníaca.	PENDIENTE_COTEJO_CONTINUO
+2662001	talk00.dat	914	0x16021	18609	主人公	CONSERVAR	Metahumor sobre protagonista y corazón ardiente.	BLOQUE_YA_EN_COLA_V35_V36
+2674011	talk00.dat	951	0x17359	18876	主人公	CONSERVAR	Metahumor y habla felina de Kuro.	PENDIENTE_COTEJO_CONTINUO
+2678001	talk00.dat	956	0x17713	18923	主人公	CONSERVAR	Publicidad del juego Prinny y su dificultad; conservar.	PENDIENTE_COTEJO_CONTINUO
+2678011	talk00.dat	957	0x177B7	18935	主人公	CONSERVAR	Título de videojuego Prinny de Nippon Ichi (2008); conservar traducción y registrar título oficial.	PENDIENTE_COTEJO_CONTINUO
+2685001	talk00.dat	968	0x183F6	19067	主人公	CONSERVAR	Metahumor de ascenso desde papel secundario.	PENDIENTE_COTEJO_CONTINUO
+2685011	talk00.dat	969	0x1847F	19075	主人公	CONSERVAR	Aspiración a derrocar protagonista.	BLOQUE_YA_EN_COLA_V35_V36
+2002910	talk00.dat	1003	0x198DC	19344	主人公	CONSERVAR	Protagonismo y habla de Kuro; distinguir registros base y DLC.	PENDIENTE_COTEJO_CONTINUO
+1409	talk00.dat	1596	0x3329C	23207	エンディング	PROPUESTA_EN_BLOQUE	Metahumor de final sin vencer jefe; corregir Vya por Bia… (nombre Bias interrumpido).	PENDIENTE_COTEJO_CONTINUO
+1410	talk00.dat	1598	0x3352B	23232	エンディング	CONSERVAR	Final concedido por jefe intermedio; conservar.	PENDIENTE_COTEJO_CONTINUO
+1410	talk00.dat	1598	0x3352B	23242	エンディング	CONSERVAR	Final concedido por jefe intermedio; conservar.	PENDIENTE_COTEJO_CONTINUO
+1447	talk00.dat	1671	0x3D562	23708	お約束	CONSERVAR	Tópico de explosión de experimento; conservar «típico accidente».	BLOQUE_YA_EN_COLA_V35_V36
+2003003	talk17_jp.dat	8	0x3D26	28475	映画	CONSERVAR	Trabajo cinematográfico y sueldo de Prinny.	PENDIENTE_COTEJO_CONTINUO
+2003013	talk17_jp.dat	22	0x42D8	28556	魔界ウォーズ	PROPUESTA_EN_BLOQUE	Unificar título Makai Wars; Gurosawa y obra inconclusa.	PENDIENTE_COTEJO_CONTINUO
+2003013	talk17_jp.dat	22	0x42D8	28557	監督	CONSERVAR	Unificar título Makai Wars; Gurosawa y obra inconclusa.	PENDIENTE_COTEJO_CONTINUO
+2003013	talk17_jp.dat	22	0x42D8	28558	映画	CONSERVAR	Unificar título Makai Wars; Gurosawa y obra inconclusa.	PENDIENTE_COTEJO_CONTINUO
+2003015	talk17_jp.dat	24	0x4425	28576	魔界ウォーズ	PROPUESTA_EN_BLOQUE	Unificar título Makai Wars; broma de producción inconclusa.	PENDIENTE_COTEJO_CONTINUO
+2003017	talk17_jp.dat	26	0x45B9	28597	テレビ	CONSERVAR	Sátira de noticias fabricadas.	PENDIENTE_COTEJO_CONTINUO
+2003022	talk17_jp.dat	35	0x4800	28626	テレビ	CONSERVAR	Entrevistas y deseo de pantalla.	PENDIENTE_COTEJO_CONTINUO
+2003052	talk17_jp.dat	74	0x57A4	28846	テレビ	CONSERVAR	Tópico de personaje enfermo y atención televisiva.	PENDIENTE_COTEJO_CONTINUO
+2003063	talk17_jp.dat	85	0x5D00	28919	台本	CONSERVAR	Guion cinematográfico.	PENDIENTE_COTEJO_CONTINUO
+2003064	talk17_jp.dat	86	0x5D54	28929	テレビ	CONSERVAR	Expectativa de protagonismo televisivo.	PENDIENTE_COTEJO_CONTINUO
+2003071	talk17_jp.dat	93	0x5E58	28940	テレビ	CONSERVAR	Televisor y emulación de héroe.	PENDIENTE_COTEJO_CONTINUO
+2003072	talk17_jp.dat	94	0x5EE9	28948	テレビ	CONSERVAR	Ahorro de electricidad; conservar.	PENDIENTE_COTEJO_CONTINUO
+2003073	talk17_jp.dat	95	0x5F72	28956	魔界ウォーズ	PROPUESTA_EN_BLOQUE	Unificar título Makai Wars; actriz popular.	PENDIENTE_COTEJO_CONTINUO
+2003081	talk17_jp.dat	107	0x63C8	29019	テレビ	CONSERVAR	Señal televisiva en zona remota.	PENDIENTE_COTEJO_CONTINUO
+2003083	talk17_jp.dat	109	0x64FE	29034	映画	CONSERVAR	Rumor de humano en cine.	PENDIENTE_COTEJO_CONTINUO
+2003084	talk17_jp.dat	110	0x655F	29044	テレビ	CONSERVAR	Información como poder; regreso televisivo.	PENDIENTE_COTEJO_CONTINUO
+2003104	talk17_jp.dat	138	0x6D14	29163	ＣＭ	CONSERVAR	Mascota y anuncio publicitario.	PENDIENTE_COTEJO_CONTINUO
+2003501	talk17_jp.dat	174	0x8300	29330	ヒーローショー	CONSERVAR	Selección de mapa: espectáculo de héroes.	PENDIENTE_COTEJO_CONTINUO
+2003502	talk17_jp.dat	175	0x836C	29336	映画	CONSERVAR	Selección de mapa: rodaje.	PENDIENTE_COTEJO_CONTINUO
+1451	talk00.dat	1643	0x3F34C	31073	冷やし中華	CONSERVAR	Fideos chinos fríos y Pleinair: broma interna; no atribuir origen externo; sátira de audiencia/patrocinador.	PENDIENTE_COTEJO_CONTINUO
+1451	talk00.dat	1643	0x3F34C	31080	冷やし中華	CONSERVAR	Fideos chinos fríos y Pleinair: broma interna; no atribuir origen externo; sátira de audiencia/patrocinador.	PENDIENTE_COTEJO_CONTINUO
+1451	talk00.dat	1643	0x3F34C	31111	視聴率	CONSERVAR	Fideos chinos fríos y Pleinair: broma interna; no atribuir origen externo; sátira de audiencia/patrocinador.	PENDIENTE_COTEJO_CONTINUO
+1451	talk00.dat	1643	0x3F34C	31113	スポンサー	CONSERVAR	Fideos chinos fríos y Pleinair: broma interna; no atribuir origen externo; sátira de audiencia/patrocinador.	PENDIENTE_COTEJO_CONTINUO
+1451	talk00.dat	1643	0x3F34C	31117	スポンサー	CONSERVAR	Fideos chinos fríos y Pleinair: broma interna; no atribuir origen externo; sátira de audiencia/patrocinador.	PENDIENTE_COTEJO_CONTINUO
+1459	talk00.dat	1697	0x455D3	32556	テレビ	CONSERVAR	Programa de venta televisiva, contexto de invocación; conservar.	PENDIENTE_COTEJO_CONTINUO
+1465	talk00.dat	1716	0x48AD8	33221	アニメ	CONSERVAR	Convenciones de hermanitas en anime, manga y juegos; conservar.	BLOQUE_YA_EN_COLA_V35_V36
+2667001	talk00.dat	885	0x164BB	33932	主人公	CONSERVAR	Kuro de Toro Station y metahumor; conservar.	PENDIENTE_COTEJO_CONTINUO
+2002910	talk00.dat	959	0x19C15	33981	主人公	CONSERVAR	Protagonismo y habla de Kuro; distinguir registros base y DLC.	PENDIENTE_COTEJO_CONTINUO
+2002910	talk00.dat	959	0x19C15	33983	主人公	CONSERVAR	Protagonismo y habla de Kuro; distinguir registros base y DLC.	PENDIENTE_COTEJO_CONTINUO
+2674011	talk00.dat	907	0x175BF	34157	主人公	CONSERVAR	Metahumor y habla felina de Kuro.	PENDIENTE_COTEJO_CONTINUO
