@@ -1,0 +1,96 @@
+evento	archivo	registro	offset	línea_jp_inicio	línea_jp_fin	línea_es_inicio	marcador	decisión	observación
+1102	talk11_jp.dat	922	0x29C2D	10766	10812	3635	ゴザル	conservado	Resistid, hermano y agradecimiento honorífico con gozaru conservados.
+2002111	talk01_jp.dat	314	0x145B2	10816	10836	3653	ゴザル	conservado	Respuesta vacilante y muletilla conservadas.
+2002211	talk01_jp.dat	492	0x19288	10942	10958	3704	ニジレンジャー	conservado	Abandono del héroe oscuro por Nijiranger y admiración secreta de Rozalin.
+2002211	talk01_jp.dat	493	0x193C6	10958	10967	3709	ニジレンジャー	conservado	Variante breve sin respuesta de Rozalin, igual al JP.
+2002191	talk01_jp.dat	453	0x17FE1	11006	11017	3727	ゴザル	conservado	Mal agüero y rechazo arcaizante conservados.
+1103	talk11_jp.dat	924	0x2A147	11056	11090	3751	ゴザル	conservado	Agradecimiento por salvar al hermano conserva gozaru.
+1105	talk11_jp.dat	928	0x2AA78	11141	11216	3776	ゴザル	conservado	Relato del clan, servidora/mi hermano y gozaru conservados en pasajes.
+1105	talk11_jp.dat	928	0x2AA78	11141	11216	3776	拙者	conservado	Relato del clan, servidora/mi hermano y gozaru conservados en pasajes.
+1110	talk11_jp.dat	934	0x2BD01	11339	11428	3851	ゴザル	corregido	Restituir segundo gozaru, omitido en percepción del poder.
+1202	talk12_jp.dat	922	0x29F93	11729	11777	3962	ゴザル	conservado	Confirmación y tratamiento señor Adell conservados.
+2002112	talk01_jp.dat	317	0x14855	11777	11787	3975	ゴザル	conservado	Promesa de salvar al hermano conserva gozaru.
+2002172	talk01_jp.dat	417	0x1727B	11949	11965	4046	ゴザル	conservado	Urgencia por el hermano conserva gozaru.
+1204	talk12_jp.dat	926	0x2A8C4	12009	12065	4072	ゴザル	conservado	Quince años y enemigo del clan conservados.
+1207	talk12_jp.dat	932	0x2B403	12105	12131	4098	ゴザル	conservado	Agradecimiento formal a Tink conservado.
+1208	talk12_jp.dat	934	0x2B740	12135	12156	4108	ゴザル	conservado	Monólogo de perseverancia, servidora y muletillas conservados.
+1208	talk12_jp.dat	934	0x2B740	12135	12156	4108	拙者	conservado	Monólogo de perseverancia, servidora y muletillas conservados.
+1303	talk13_jp.dat	924	0x2A2D8	12618	12688	4252	ゴザル	conservado	Promesa de honrar al difunto conserva gozaru.
+1305	talk13_jp.dat	928	0x2AB4F	12718	12818	4283	ゴザル	corregido	Fubuki usa registro sobrio; restituir variante negativa de gozaru a Yukimaru.
+1305	talk13_jp.dat	928	0x2AB4F	12718	12818	4283	拙者	conservado	Fubuki usa registro sobrio; restituir variante negativa de gozaru a Yukimaru.
+1306	talk13_jp.dat	930	0x2B41A	12818	12849	4309	ゴザル	conservado	拙者 de Fubuki en primera persona sin gozaru; Yukimaru mantiene la muletilla.
+1306	talk13_jp.dat	930	0x2B41A	12818	12849	4309	拙者	conservado	拙者 de Fubuki en primera persona sin gozaru; Yukimaru mantiene la muletilla.
+1308	talk13_jp.dat	934	0x2BB9C	12885	12957	4331	ゴザル	conservado	Promesa de volver viva conserva servidora y gozaru.
+1308	talk13_jp.dat	934	0x2BB9C	12885	12957	4331	拙者	conservado	Promesa de volver viva conserva servidora y gozaru.
+1309	talk13_jp.dat	936	0x2C1DF	12957	13179	4349	ゴザル	conservado	Reproche a Rozy y gozaru conservados.
+1403	talk00.dat	1582	0x31032	14172	14243	4695	オタク	corregido	Asagi como personaje de otro juego; recuperar segundo fanático de los combates.
+1403	talk00.dat	1582	0x31032	14172	14243	4695	アサギ	conservado	Asagi como personaje de otro juego; recuperar segundo fanático de los combates.
+1404	talk00.dat	1584	0x315F5	14243	14293	4715	アサギ	conservado	Asagi, condición de protagonista y maldición conservadas.
+1414	talk00.dat	1608	0x34ADB	14365	14415	4756	マージョリー	conservado	Marjoly, bruja legendaria, nombre y sellado conservados.
+1401	talk00.dat	1578	0x305DA	14623	14693	4839	ニジレンジャー	conservado	Escuadrón Arcoíris, siete luces, saludo y HEAT UP conservados.
+1401	talk00.dat	1578	0x305DA	14623	14693	4839	戦隊	conservado	Escuadrón Arcoíris, siete luces, saludo y HEAT UP conservados.
+1402	talk00.dat	1580	0x30BA1	14693	14743	4858	ニジレンジャー	conservado	Chiste del octavo Nijiranger y siete colores conservado.
+2608001	talk00.dat	829	0x12C9D	15297	15307	5039	魔界戦記	conservado	Autoproclamación de Etna como protagonista de Disgaea 2 conservada.
+2609001	talk00.dat	832	0x12E87	15324	15333	5052	魔界戦記	conservado	Autoproclamación de Flonne y nuevo título conservados.
+2610011	talk00.dat	836	0x1314C	15360	15369	5068	魔界戦記	conservado	Anuncio ficticio de Disgaea 3 por Laharl conservado.
+1702	talk17_jp.dat	449	0x1AFCA	15489	15544	5102	戦隊	conservado	Akuranger y espectáculo de héroes conservados.
+1703	talk17_jp.dat	451	0x1B53C	15544	15634	5112	戦隊	conservado	Escuadrón maligno, Los Pillos y antiguos ídolos conservados; no atribuir banda real.
+1703	talk17_jp.dat	451	0x1B53C	15544	15634	5112	アイドル	conservado	Escuadrón maligno, Los Pillos y antiguos ídolos conservados; no atribuir banda real.
+1705	talk17_jp.dat	465	0x1D5F7	15902	15953	5210	アイドル	conservado	Aku Rosa como ídolo de todos conservado.
+1806	talk18_jp.dat	457	0x1BBC9	16431	16516	5329	アサギ	conservado	Asagi se autodenomina protagonista; no sustituir nombre ni cargo.
+2662001	talk00.dat	914	0x16021	18606	18616	5929	拙者	conservado	Servidor y hombre de corazón ardiente conservan habla de Champloo.
+2662021	talk00.dat	916	0x16158	18622	18629	5935	拙者	conservado	Primera persona y tono solemne en propuesta rechazada conservados.
+2672001	talk00.dat	944	0x16FEA	18825	18834	6022	ワサビニコフ	origen_no_confirmado	Wasabinikov conservado; origen fonético probable no confirmado.
+2685011	talk00.dat	969	0x1847F	19071	19080	6097	アサギ	conservado	Asagi se une con ambición de derrocar al protagonista.
+2685021	talk00.dat	970	0x1853E	19080	19086	6101	アサギ	conservado	Remate de la propuesta rechazada y gran Asagi conservados.
+2692001	talk00.dat	971	0x1859E	19086	19096	6104	アサギ	conservado	Asagi solicita forma humana adulta; mantener tercera persona.
+2692011	talk00.dat	972	0x1866B	19096	19103	6107	アサギ	conservado	Fórmula Pretty Cutie adaptada a preciosa y monísima; metamorfosis conservada.
+2694011	talk00.dat	975	0x187FC	19118	19127	6116	アサギ	conservado	Asagi vuelve a cambiar de aspecto; fórmula de transformación conservada.
+2687011	talk00.dat	981	0x18B69	19165	19176	6134	マージョリー	conservado	Marjoly se une al grupo y pide galanes; nombre conservado.
+2681001	talk00.dat	995	0x19434	19280	19289	6181	邪悪学園	conservado	Academia del Mal y producción de alumnos ejemplares conservadas.
+2681011	talk00.dat	996	0x194E6	19289	19302	6184	邪悪学園	conservado	Publicidad de Disgaea 3, alumnicidas y nombre breve de academia conservados.
+2681011	talk00.dat	996	0x194E6	19289	19302	6184	魔界戦記	conservado	Publicidad de Disgaea 3, alumnicidas y nombre breve de academia conservados.
+2002911	talk00.dat	1004	0x1993C	19346	19353	6208	ピンポンダッシュ	conservado	Rivalidad con Axel y travesura de timbres conservadas.
+2701001	talk00.dat	1171	0x2543F	20917	20931	6436	ニジレンジャー	conservado	Llamada al cuartel general y servicio inmediato del escuadrón conservados.
+2701001	talk00.dat	1171	0x2543F	20917	20931	6436	戦隊	conservado	Llamada al cuartel general y servicio inmediato del escuadrón conservados.
+3033102	talk00.dat	1332	0x29DCA	21801	21810	6862	ニジレンジャー	conservado	Piratas Ranger y nombre formal Escuadrón Arcoíris Nijiranger conservados.
+3033102	talk00.dat	1332	0x29DCA	21801	21810	6862	戦隊	conservado	Piratas Ranger y nombre formal Escuadrón Arcoíris Nijiranger conservados.
+4605020	talk00.dat	1457	0x2DE2B	22665	22672	7235	ニジレンジャー	conservado	Chiste de edad y matrimonio de integrante Nijiranger conservado.
+1440	talk00.dat	1652	0x3B309	23245	23272	7503	凶師	conservado	Raspberyl y maestro feroz en parodia de educación demoníaca conservados.
+1440	talk00.dat	1652	0x3B309	23245	23272	7503	ラズベリル	conservado	Raspberyl y maestro feroz en parodia de educación demoníaca conservados.
+1441	talk00.dat	1657	0x3B600	23272	23347	7509	拙者	conservado	Champloo, maestros feroces, academia; documentar homofonía 家諦科/家庭科, no forzar neologismo.
+1441	talk00.dat	1657	0x3B600	23272	23347	7509	凶師	conservado	Champloo, maestros feroces, academia; documentar homofonía 家諦科/家庭科, no forzar neologismo.
+1441	talk00.dat	1657	0x3B600	23272	23347	7509	邪悪学園	conservado	Champloo, maestros feroces, academia; documentar homofonía 家諦科/家庭科, no forzar neologismo.
+1442	talk00.dat	1659	0x3BBBE	23347	23382	7525	拙者	conservado	Primera persona y tono arcaico de Champloo conservados.
+1443	talk00.dat	1662	0x3BEBB	23382	23482	7533	凶師	conservado	Raspberyl, alumnicidas y maestra feroz conservan inversión escolar.
+1443	talk00.dat	1662	0x3BEBB	23382	23482	7533	邪悪学園	conservado	Raspberyl, alumnicidas y maestra feroz conservan inversión escolar.
+1443	talk00.dat	1662	0x3BEBB	23382	23482	7533	ラズベリル	conservado	Raspberyl, alumnicidas y maestra feroz conservan inversión escolar.
+1444	talk00.dat	1664	0x3C6CE	23482	23522	7552	凶師	conservado	Contraste maestra feroz/alumnicidas y nuevos compañeros conservado.
+1444	talk00.dat	1664	0x3C6CE	23482	23522	7552	ラズベリル	conservado	Contraste maestra feroz/alumnicidas y nuevos compañeros conservado.
+1445	talk00.dat	1667	0x3C9FE	23522	23620	7562	邪悪学園	conservado	Mao y nombre extenso de Academia Demoníaca del Mal conservados.
+1446	talk00.dat	1669	0x3D162	23620	23671	7581	邪悪学園	conservado	Mao vuelve al laboratorio; nombre breve de Academia del Mal conservado.
+1447	talk00.dat	1671	0x3D562	23671	23735	7591	至高のイワシ	origen_no_confirmado	Sardinas supremas, academia y Marjoly conservadas; origen culinario no confirmado. Oishinbo usa 至高のメニュー, similitud no prueba intención; https://shogakukan-comic.jp/book?isbn=9784091925107
+1447	talk00.dat	1671	0x3D562	23671	23735	7591	邪悪学園	conservado	Sardinas supremas, academia y Marjoly conservadas; origen culinario no confirmado.
+1447	talk00.dat	1671	0x3D562	23671	23735	7591	マージョリー	conservado	Sardinas supremas, academia y Marjoly conservadas; origen culinario no confirmado.
+1465	talk00.dat	1703	0x3E825	23959	23979	7817	ミアベル	conservado	Etiqueta Miabel en demo de prueba; no certificar activación.
+1466	talk00.dat	1705	0x3E939	23979	23991	7836	ミアベル	conservado	Etiqueta Miabel en demo posterior; no certificar activación.
+1467	talk00.dat	1707	0x3EA0D	23991	24011	7847	プラム	conservado	Etiqueta Pram en demo de prueba; no certificar activación.
+1468	talk00.dat	1709	0x3EB1F	24011	24023	7866	プラム	conservado	Etiqueta Pram en demo posterior; no certificar activación.
+2002207	talk01_jp.dat	486	0x18D57	26575	26587	9123	ピンポンダッシュ	conservado	Autógrafo del récord de Axel y tesoro vital conservados.
+2002207	talk01_jp.dat	487	0x18E4E	26587	26595	9127	ピンポンダッシュ	conservado	Variante del autógrafo mantiene la referencia.
+2002253	talk01_jp.dat	570	0x1B170	26672	26685	9166	ゴザル	corregido	Restituir imperativo arcaico plural coherente con Yukimaru.
+2002253	talk01_jp.dat	570	0x1B170	26672	26685	9166	拙者	conservado	Restituir imperativo arcaico plural coherente con Yukimaru.
+2002446	talk01_jp.dat	858	0x21D97	27239	27272	9401	ゴザル	conservado	Preocupación por heridas del hermano y gozaru conservados.
+2003031	talk17_jp.dat	48	0x4CD6	28693	28700	10022	戦隊	corregido	Unificar nombre del escuadrón Akuranger con evento 1702.
+1453	talk00.dat	1646	0x3FADB	31181	31310	10981	邪悪学園	conservado	Almaz menciona academia; conservar repetición de sorpresa de Adell.
+1463	talk00.dat	1709	0x479BA	32975	33088	11397	アイドル	conservado	Ídolo de la canción conserva ambición de Hanako.
+1465	talk00.dat	1716	0x48AD8	33209	33363	11449	ミアベル	conservado	Miabel, Antiphona y parodia de hermanitas de anime conservadas.
+1467	talk00.dat	1719	0x495BE	33368	33492	11484	ガラスのお面	origen_no_confirmado	Pram, máscara de cristal y Royal King Dark III; distinguir origen confirmado de hipótesis. Título publicado ガラスの仮面 no es idéntico; https://www.hakusensha.co.jp/glass/
+1467	talk00.dat	1719	0x495BE	33368	33492	11484	キングダーク	referencia_confirmada	Personaje de Phantom Kingdom confirmado en presentación de NIS de 2005: https://game.watch.impress.co.jp/docs/20050214/phan.htm; conservar Royal King Dark III.
+1467	talk00.dat	1719	0x495BE	33368	33492	11484	プラム	conservado	Pram, máscara de cristal y Royal King Dark III; distinguir origen confirmado de hipótesis.
+1468	talk00.dat	1721	0x49E78	33492	33582	11510	ガラスのお面	origen_no_confirmado	Pram y catalizadores repetidos; conservar nombre de máscara sin atribución. Título publicado ガラスの仮面 no es idéntico; https://www.hakusensha.co.jp/glass/
+1468	talk00.dat	1721	0x49E78	33492	33582	11510	キングダーク	referencia_confirmada	Personaje de Phantom Kingdom confirmado en presentación de NIS de 2005: https://game.watch.impress.co.jp/docs/20050214/phan.htm; conservar Royal King Dark III.
+1468	talk00.dat	1721	0x49E78	33492	33582	11510	プラム	conservado	Pram y catalizadores repetidos; conservar nombre de máscara sin atribución.
+1470	talk00.dat	1726	0x4AF93	33716	33892	11552	プラム	conservado	Pram reconoce aprendizaje tras humillación; nombre conservado.
+2002911	talk00.dat	960	0x19C95	33985	33992	11620	ピンポンダッシュ	conservado	Kuro rivaliza con Axel y conserva miau; no importar insulto de variante distinta.
+2672001	talk00.dat	900	0x17032	34098	34110	11657	ワサビニコフ	origen_no_confirmado	Wasabinikov conservado; origen fonético probable no confirmado.
