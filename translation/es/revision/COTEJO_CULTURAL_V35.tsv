@@ -1,0 +1,54 @@
+evento	archivo	registro	offset	línea_jp_inicio	línea_jp_fin	línea_es_inicio	marcador	decisión	observación
+2002202	talk01_jp.dat	477	0x185C1	1984	1997	985	ピンポンダッシュ	conservado	Récord 427 y travesura conservados; réplica de Adell intacta.
+2002202	talk01_jp.dat	478	0x186C8	1997	2007	989	ピンポンダッシュ	conservado	Variante breve: conserva récord y omite réplica tal como JP.
+407	talk04_jp.dat	932	0x2C0F2	4527	4663	1749	ピンポンダッシュ	conservado	Amenaza de Axel conserva timbres, huida y llamadas de broma.
+411	talk04_jp.dat	940	0x2DEE6	4823	4883	1820	プラム	conservado	Pram: profetisa y chiste de adivinación con cabezas conservados.
+503	talk05_jp.dat	924	0x2A696	5236	5271	1963	オタク	conservado	Paralelismo fanático de los combates/familia conservado.
+602	talk06_jp.dat	922	0x2A0A4	6052	6223	2190	ゴザル	conservado	Presentación arcaica, servidora, gozaru y explicación de la muletilla conservadas.
+602	talk06_jp.dat	922	0x2A0A4	6052	6223	2190	拙者	conservado	Presentación arcaica, servidora, gozaru y explicación de la muletilla conservadas.
+604	talk06_jp.dat	926	0x2BE07	6327	6447	2265	オタク	conservado	Dos usos de fanático de los combates conservados; contraste con estrategia.
+2002381	talk01_jp.dat	797	0x204AE	6645	6657	2371	アイドル	conservado	Estrella juvenil y rivalidad de Hanako conservadas.
+2002381	talk01_jp.dat	798	0x2056F	6657	6663	2376	アイドル	conservado	Variante breve de estrella juvenil conservada.
+607	talk06_jp.dat	932	0x2D363	6757	6897	2413	ゴザル	conservado	Gozaru contagia a Taro, Hanako y Tink; primera persona arcaica conservada.
+607	talk06_jp.dat	932	0x2D363	6757	6897	2413	拙者	conservado	Gozaru contagia a Taro, Hanako y Tink; primera persona arcaica conservada.
+611	talk06_jp.dat	940	0x2F09F	7079	7174	2503	ゴザル	conservado	Hanako imita gozaru al preguntar por resfriado.
+612	talk06_jp.dat	942	0x2FA42	7178	7221	2533	ゴザル	conservado	Repetición gozaru en resumen de Tink conservada.
+703	talk07_jp.dat	924	0x2AB95	7400	7460	2602	拙者	conservado	拙者 de supuesto Yukimaru se expresa con posesivo y registro solemne; no añadir gozaru ausente.
+704	talk07_jp.dat	926	0x2B112	7649	7759	2700	ニジレンジャー	conservado	Escuadrón Arcoíris, cinco miembros frente a siete colores y fórmula heroica conservados.
+704	talk07_jp.dat	926	0x2B112	7649	7759	2700	戦隊	conservado	Escuadrón Arcoíris, cinco miembros frente a siete colores y fórmula heroica conservados.
+705	talk07_jp.dat	928	0x2BA10	7759	7867	2728	ニジレンジャー	conservado	Reclutamiento de dos miembros y chiste de siete colores conservados.
+706	talk07_jp.dat	930	0x2C4CF	7871	7954	2759	武士道	conservado	Bushidō, negativa a traición y servidora/gozaru conservados.
+706	talk07_jp.dat	930	0x2C4CF	7871	7954	2759	ゴザル	conservado	Bushidō, negativa a traición y servidora/gozaru conservados.
+706	talk07_jp.dat	930	0x2C4CF	7871	7954	2759	拙者	conservado	Bushidō, negativa a traición y servidora/gozaru conservados.
+707	talk07_jp.dat	932	0x2CEA5	7954	8047	2774	武士道	conservado	Bushidō, honor y registro arcaico conservados sin añadir método.
+707	talk07_jp.dat	932	0x2CEA5	7954	8047	2774	ゴザル	conservado	Bushidō, honor y registro arcaico conservados sin añadir método.
+707	talk07_jp.dat	932	0x2CEA5	7954	8047	2774	拙者	conservado	Bushidō, honor y registro arcaico conservados sin añadir método.
+708	talk07_jp.dat	934	0x2D70B	8051	8125	2800	ゴザル	conservado	Mezcla de habla arcaica con suerte moderna conservada.
+709	talk07_jp.dat	936	0x2DDBC	8125	8297	2819	ゴザル	conservado	Gozaru y máxima solemne conservados; nueva referencia literaria anotada aparte.
+801	talk08_jp.dat	920	0x298AB	8334	8396	2876	ゴザル	conservado	Servidora y alivio de tensión conservados.
+801	talk08_jp.dat	920	0x298AB	8334	8396	2876	拙者	conservado	Servidora y alivio de tensión conservados.
+802	talk08_jp.dat	922	0x2A05D	8400	8557	2896	ゴザル	conservado	Registro arcaico, servidora, apelativos y venganza conservados.
+802	talk08_jp.dat	922	0x2A05D	8400	8557	2896	拙者	conservado	Registro arcaico, servidora, apelativos y venganza conservados.
+803	talk08_jp.dat	924	0x2AF4C	8557	8717	2935	ゴザル	conservado	Servidora y responsabilidad del clan conservados.
+803	talk08_jp.dat	924	0x2AF4C	8557	8717	2935	拙者	conservado	Servidora y responsabilidad del clan conservados.
+804	talk08_jp.dat	926	0x2BD21	8721	8759	2975	ゴザル	conservado	Advertencia con gozaru conservada.
+805	talk08_jp.dat	932	0x2C272	8789	8874	3014	ゴザル	conservado	Servidora y entrenamiento ninja conservados.
+805	talk08_jp.dat	932	0x2C272	8789	8874	3014	拙者	conservado	Servidora y entrenamiento ninja conservados.
+901	talk09_jp.dat	920	0x2996B	8937	9087	3057	ゴザル	conservado	Locución honorífica y error vital conservados.
+2002289	talk01_jp.dat	633	0x1C668	9302	9319	3172	ゴザル	conservado	Respuesta breve con gozaru conservada.
+2002169	talk01_jp.dat	413	0x16E7A	9328	9342	3180	ゴザル	conservado	Prinny imita gozaru y añade colega como equivalente de っス.
+903	talk09_jp.dat	924	0x2A83A	9357	9399	3198	ゴザル	conservado	Reconocimiento del saber de la niña con gozaru conservado.
+904	talk09_jp.dat	926	0x2ACA6	9399	9508	3209	ゴザル	conservado	Preguntas sobre facultad innata/magia con gozaru conservadas.
+907	talk09_jp.dat	932	0x2BE85	9594	9630	3267	ゴザル	conservado	Primera persona integrada en posesivo y muletilla; incertidumbre del recuerdo conservada.
+907	talk09_jp.dat	932	0x2BE85	9594	9630	3267	拙者	conservado	Primera persona integrada en posesivo y muletilla; incertidumbre del recuerdo conservada.
+910	talk09_jp.dat	938	0x2CC34	9755	9866	3314	ゴザル	conservado	Temblor de ardor guerrero y servidora conservados.
+910	talk09_jp.dat	938	0x2CC34	9755	9866	3314	拙者	conservado	Temblor de ardor guerrero y servidora conservados.
+2002250	talk01_jp.dat	564	0x1AE76	10065	10077	3409	ゴザル	conservado	Nin, nin y gozaru conservan caricatura ninja.
+1002	talk10_jp.dat	922	0x2A449	10214	10279	3471	ゴザル	conservado	Vasallos abnegados y gozaru conservados.
+1003	talk10_jp.dat	924	0x2AB74	10283	10328	3494	ゴザル	conservado	Vos y gozaru conservados.
+1006	talk10_jp.dat	930	0x2B6DD	10408	10443	3531	アイドル	corregido	Gravure idol: precisar el tipo de modelo de revistas sin añadir un atuendo.
+1007	talk10_jp.dat	932	0x2BAB4	10447	10481	3544	ゴザル	conservado	Cambio de bando, lealtad y gozaru conservados.
+1009	talk10_jp.dat	936	0x2C3DC	10550	10650	3574	ゴザル	conservado	Aniki/anja: hermano mayor/hermano mantiene contraste contextual; 拙者 se expresa mediante mi/fui yo; Fubuki no recibe gozaru.
+1009	talk10_jp.dat	936	0x2C3DC	10550	10650	3574	拙者	conservado	Aniki/anja: hermano mayor/hermano mantiene contraste contextual; 拙者 se expresa mediante mi/fui yo; Fubuki no recibe gozaru.
+1010	talk10_jp.dat	938	0x2CC2C	10650	10694	3600	ゴザル	conservado	Apelación al hermano, servidora y gozaru conservados.
+1010	talk10_jp.dat	938	0x2CC2C	10650	10694	3600	拙者	conservado	Apelación al hermano, servidora y gozaru conservados.
