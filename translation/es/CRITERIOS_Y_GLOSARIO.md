@@ -241,3 +241,9 @@ En el desenlace y sus variantes, conservar repeticiones y contraste de concienci
 - Los textos de prueba de los eventos 1451–1486 se mantienen diferenciados de los diálogos de los DLC. Se conservan etiquetas originales y atribuciones inciertas. No se certifica su activación.
 - Mantener el registro de Champloo, Mao, Raspberyl y las variantes de la aldea. Referencias culturales, nombres y juegos de palabras pendientes de cotejo exhaustivo. Sin reinserción ni pruebas PPSSPP.
 - Próximo punto: línea 27737, evento 2002722, talk01_jp.dat, registro 898, 0x24D90; objetivo 32736 ajustado al final de bloque o fuente.
+
+## V29 — Sexto lote de revisión contextual
+- Líneas JP 27737–32762 (5026); 231 bloques. Acumulado 1611/1704 (94,54 %). [Informe](revision/REVISION_009_V29.md) y [cambios](revision/CAMBIOS_V29.tsv).
+- ファイター = Guerrero; 特性 = rasgos; distinguir alcance TW de lanzamiento y rebote, aptitud y dominio de armas, y posibilidad de contraataque. Mantener variantes de tutoriales Adell/Axel y terminología de interfaz provisional.
+- 内職 = encargos remunerados a domicilio; スタントマン = doble de acción; 色紙 = cartulina de autógrafos. Conservar tratamientos, promesas y variantes de DLC. No se certifican condiciones de activación ni identidad de interlocutores inciertos.
+- Próximo punto: línea 32763, evento 1461, talk00.dat, registro 1702, 0x469DE, DL_JP_00.EDAT. Restan 93 bloques; terminar el guion en el siguiente lote. Sin reinserción ni pruebas PPSSPP.
