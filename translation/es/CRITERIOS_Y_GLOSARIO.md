@@ -258,3 +258,8 @@ En el desenlace y sus variantes, conservar repeticiones y contraste de concienci
 - [Informe](revision/REVISION_012_V32.md) y [cambios](revision/CAMBIOS_V32.tsv). 11 ajustes en 11 bloques; 1704 claves y 154 secciones preservadas.
 - 土下座 = postrarse; 特撮ヒーローマニア = fanática de series de héroes con efectos especiales; お約束 = tópico recurrente según contexto. Mantener Namu, gozaru, Nijiranger y Wasabinikov; Demon of Demons sin duplicación. Alusiones de Toro a Hokuto no Ken y de Kuro a Golgo 13 documentadas con grados de confianza; máscara de cristal y sardinas supremas conservadas sin inventar referencias explícitas.
 - V33: cotejo de nomenclatura de habilidades, objetos, clases e interfaz. Sin reinserción ni pruebas PPSSPP.
+
+
+## V33 — Nomenclatura de sistema, primer lote
+- [Informe](revision/REVISION_013_V33.md): [mapas](system/V33_DUNGEON.tsv), 228 registros; [especialistas e Inocentes](system/V33_HABIT.tsv), 125 registros. Propuestas vinculadas a campos nativos, no listas para reinserción. 353/6108 entradas recuperadas con propuesta explícita en estos TSV (5,78 %). Conservar duplicados, variantes y campos truncados señalados. El guion narrativo V32 no se modificó.
+- Próximo: clases, habilidades, objetos, interfaz y comprobación de nombres provisionales. No se valida codificación, anchura ni funcionamiento todavía.
