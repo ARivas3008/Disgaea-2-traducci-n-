@@ -1,0 +1,51 @@
+evento	archivo	registro	offset	linea_jp	marcador	decision	observacion
+510	talk05_jp.dat	938	0x2E15E	5970	テレビ	CONSERVAR	Sátira de exclusión mediática; cadena ignora equipo.
+710	talk07_jp.dat	938	0x2EC22	8326	ＣＭ	CONSERVAR	Televisión comercial: publicidad, premio grotesco y no cambiar de canal.
+710	talk07_jp.dat	938	0x2EC22	8329	チャンネル	CONSERVAR	Televisión comercial: publicidad, premio grotesco y no cambiar de canal.
+806	talk08_jp.dat	934	0x2CB1D	8895	テレビ	CONSERVAR	Sátira de noticiero, productor corrupto y rueda de prensa. Ver alusión Conan línea 8907.
+806	talk08_jp.dat	934	0x2CB1D	8910	テレビ	CONSERVAR	Sátira de noticiero, productor corrupto y rueda de prensa. Ver alusión Conan línea 8907.
+806	talk08_jp.dat	934	0x2CB1D	8920	ＣＭ	CONSERVAR	Sátira de noticiero, productor corrupto y rueda de prensa. Ver alusión Conan línea 8907.
+906	talk09_jp.dat	930	0x2B9D9	9554	映画	CONSERVAR	Éxito cinematográfico frente a identidad de héroe oscuro.
+906	talk09_jp.dat	930	0x2B9D9	9579	映画	CONSERVAR	Éxito cinematográfico frente a identidad de héroe oscuro.
+1001	talk10_jp.dat	920	0x2996B	9994	テレビ	CONSERVAR	Difusión televisiva de victoria de Etna, causalidad narrativa.
+1011	talk10_jp.dat	940	0x2D14F	10705	テレビ	CONSERVAR	Popularidad y pérdida de identidad; nostalgia hiperbólica.
+2002231	talk01_jp.dat	528	0x1A0A2	10928	エンディング	CONSERVAR	Metahumor de finales múltiples, dos variantes.
+2002231	talk01_jp.dat	529	0x1A156	10938	エンディング	CONSERVAR	Metahumor de finales múltiples, dos variantes.
+1113	talk11_jp.dat	940	0x2D2DC	11638	テレビ	CONSERVAR	Contraste fama televisiva y espíritu del héroe oscuro.
+1203	talk12_jp.dat	924	0x2A4F0	11991	テレビ	CONSERVAR	Noticia proporciona dirección AX666.
+1203	talk12_jp.dat	924	0x2A4F0	11996	テレビ	CONSERVAR	Noticia proporciona dirección AX666.
+1304	talk13_jp.dat	926	0x2A888	12698	テレビ	CONSERVAR	Poder de convocatoria de televisión y delegación de combate.
+1429	talk00.dat	1640	0x39A48	13232	主人公	CONSERVAR	Cambio de protagonista y anuncio del programa de Axel.
+1411	talk00.dat	1602	0x338B2	13677	エンディング	CONSERVAR	Metahumor sobre esfuerzo y finales.
+1411	talk00.dat	1602	0x338B2	13682	エンディング	CONSERVAR	Metahumor sobre esfuerzo y finales.
+1438	talk00.dat	1600	0x3381A	13695	エンディング	CONSERVAR	Comentario sobre final no deseado.
+1425	talk00.dat	1630	0x376AA	13793	主人公	CONSERVAR	Laharl atribuye victoria a condición de protagonistas y aspira a sustituirlos.
+1425	talk00.dat	1630	0x376AA	13794	主人公	CONSERVAR	Laharl atribuye victoria a condición de protagonistas y aspira a sustituirlos.
+1425	talk00.dat	1630	0x376AA	13803	主人公	CONSERVAR	Laharl atribuye victoria a condición de protagonistas y aspira a sustituirlos.
+1425	talk00.dat	1630	0x376AA	13815	主人公	CONSERVAR	Laharl atribuye victoria a condición de protagonistas y aspira a sustituirlos.
+1425	talk00.dat	1630	0x376AA	13823	主人公	CONSERVAR	Laharl atribuye victoria a condición de protagonistas y aspira a sustituirlos.
+1425	talk00.dat	1630	0x376AA	13850	主人公	CONSERVAR	Laharl atribuye victoria a condición de protagonistas y aspira a sustituirlos.
+1426	talk00.dat	1632	0x37E3A	13870	主人公	CONSERVAR	Anime como medio de recuperar protagonismo; vídeo no cotejado.
+1426	talk00.dat	1632	0x37E3A	13880	主人公	CONSERVAR	Anime como medio de recuperar protagonismo; vídeo no cotejado.
+1426	talk00.dat	1632	0x37E3A	13896	アニメ	CONSERVAR	Anime como medio de recuperar protagonismo; vídeo no cotejado.
+1426	talk00.dat	1632	0x37E3A	13899	アニメ	CONSERVAR	Anime como medio de recuperar protagonismo; vídeo no cotejado.
+1426	talk00.dat	1632	0x37E3A	13900	アニメ	CONSERVAR	Anime como medio de recuperar protagonismo; vídeo no cotejado.
+1426	talk00.dat	1632	0x37E3A	13901	主人公	CONSERVAR	Anime como medio de recuperar protagonismo; vídeo no cotejado.
+1426	talk00.dat	1632	0x37E3A	13909	アニメ	CONSERVAR	Anime como medio de recuperar protagonismo; vídeo no cotejado.
+1426	talk00.dat	1632	0x37E3A	13936	アニメ	CONSERVAR	Anime como medio de recuperar protagonismo; vídeo no cotejado.
+1434	talk00.dat	1634	0x3866D	13968	アニメ	CONSERVAR	Experiencia de anime y abandono del protagonismo; vídeo no cotejado.
+1434	talk00.dat	1634	0x3866D	13972	主人公	CONSERVAR	Experiencia de anime y abandono del protagonismo; vídeo no cotejado.
+1434	talk00.dat	1634	0x3866D	13980	主人公	CONSERVAR	Experiencia de anime y abandono del protagonismo; vídeo no cotejado.
+1434	talk00.dat	1634	0x3866D	13983	主人公	CONSERVAR	Experiencia de anime y abandono del protagonismo; vídeo no cotejado.
+2608011	talk00.dat	830	0x12D84	15310	主人公	CONSERVAR	Parodia de anuncio de serie de chica mágica; sin obra específica demostrada.
+2610001	talk00.dat	835	0x13065	15354	主人公	CONSERVAR	Petición de sustituir protagonista mediante Asamblea.
+2610001	talk00.dat	835	0x13065	15357	主人公	CONSERVAR	Petición de sustituir protagonista mediante Asamblea.
+1701	talk17_jp.dat	447	0x1A5D5	15388	テレビ	CONSERVAR	Reportaje sensacionalista, televisor empeñado y cadena 不死テレビ; posible juego fonético con Fuji TV no probado.
+1701	talk17_jp.dat	447	0x1A5D5	15390	テレビ	CONSERVAR	Reportaje sensacionalista, televisor empeñado y cadena 不死テレビ; posible juego fonético con Fuji TV no probado.
+1701	talk17_jp.dat	447	0x1A5D5	15418	テレビ	CONSERVAR	Reportaje sensacionalista, televisor empeñado y cadena 不死テレビ; posible juego fonético con Fuji TV no probado.
+1701	talk17_jp.dat	447	0x1A5D5	15430	テレビ	CONSERVAR	Reportaje sensacionalista, televisor empeñado y cadena 不死テレビ; posible juego fonético con Fuji TV no probado.
+1701	talk17_jp.dat	447	0x1A5D5	15432	テレビ	CONSERVAR	Reportaje sensacionalista, televisor empeñado y cadena 不死テレビ; posible juego fonético con Fuji TV no probado.
+1701	talk17_jp.dat	447	0x1A5D5	15441	テレビ	CONSERVAR	Reportaje sensacionalista, televisor empeñado y cadena 不死テレビ; posible juego fonético con Fuji TV no probado.
+1701	talk17_jp.dat	447	0x1A5D5	15466	テレビ	CONSERVAR	Reportaje sensacionalista, televisor empeñado y cadena 不死テレビ; posible juego fonético con Fuji TV no probado.
+1707	talk17_jp.dat	469	0x1DC41	16008	テレビ	CONSERVAR	Tópico de cámara oculta.
+1708	talk17_jp.dat	471	0x1DFEA	16032	ヒーローショー	CONSERVAR	Cancelación de espectáculo de héroes.
