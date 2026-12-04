@@ -223,3 +223,7 @@ Mantener los motivos 約束 = promesa, 契約 = contrato, 血のつながり = l
 
 ## Vigencia editorial V25
 良心 = conciencia moral (diferente de 意識 = conciencia en sentido de conocimiento). なりそこないの人間 = humano malogrado (adaptación provisional; comprobar coherencia global); 昏睡状態 = coma; 邪悪なる波動 = emanación maligna; 何周目 = vuelta del juego. Reforzar los ecos del episodio 3 en el episodio final, el contraste entre promesa y contrato y el tema de no perderse a uno mismo. Etna conserva usted con Laharl cuando habla respetuosamente; Axel utiliza ustedes. La fórmula gozaru y los nombres de ataques requieren cotejo cultural/técnico posterior.
+
+
+## Vigencia editorial V26
+En el desenlace y sus variantes, conservar repeticiones y contraste de conciencia moral/conocimiento. 内職 = encargos remunerados a domicilio; スタントマン = doble de acción; 妄想力 = capacidad de delirar frente a 想像力 = imaginación; 漢 = hombre de verdad (elogio de carácter). Axel usa ustedes; la gran actriz usa usted con Axel; mantener miau y demás muletillas. En tutoriales PSP conservar Magichange y Recepción de lanzamiento de la versión preliminar; TW es alcance del rebote en su explicación, pendiente de cotejo de interfaz. No fijar nombres de ataques o condiciones de finales sin prueba.
