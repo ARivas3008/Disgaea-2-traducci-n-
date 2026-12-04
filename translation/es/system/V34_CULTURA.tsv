@@ -1,0 +1,31 @@
+archivo	registro	campo	offset	japonés	español_propuesto	interpretación	estado
+base/char.dat	398	1	0x17E93	邪悪学園理事長	Director de la Academia del Mal	Academia de Disgaea 3; armonizar con denominación extensa del diálogo	cotejar
+base/char.dat	400	1	0x1807F	家諦科凶師	Profesor feroz de economía domés-tica	家諦科 parodia 家庭科, 凶師 parodia 教師; juego español provisional	cotejar
+base/charhelp.dat	125	1	0x4A72	無遅刻無欠席で邪悪学園の風紀を乱す。	Altera el orden de la Academia del Mal llegando siempre puntual y sin faltar a clase.	Inversión de la conducta escolar en Disgaea 3	propuesta
+base/charhelp.dat	130	1	0x4D6A	実はツンデレ。そしてホタポタが大好き。	En realidad es tsundere. Y le encantan los Hotapota.	Arquetipo y alimento ficticio; nombre pendiente	cotejar
+base/magic.dat	188	1	0x5269	π幻のスーパーロボ『プリニガーＸ』の必殺技（星属性）	πTécnica definitiva del legendario superrobot «Pringer X» (atributo estrella)	Convención superrobot	propuesta
+base/magic.dat	263	1	0x7339	π幻のスーパーロボ『プリニガーＸ』の必殺技（星属性）	πTécnica definitiva del legendario superrobot «Pringer X» (atributo estrella)	Variante idéntica	propuesta
+base/magic.dat	208	1	0x5B29	πこう見えても拙者は意外と熱血凶師ぞなもし！（炎属性）	π¡Aunque no lo parezca, soy un profesor feroz de sangre caliente, de veras! (atributo fuego)	Juego 凶師 y habla ぞなもし; registro provisional	cotejar
+base/magic.dat	253	1	0x6ED9	魔チェンジ技：π二人のこの手が真っ赤に萌える！	Técnica Magichange: π¡Nuestras manos arden de amor al rojo vivo!	Eco de G Gundam; 萌える por 燃える	propuesta
+base/mitem.dat	4	0	0x1E8	タコなぐり	Paliza de pulpo	タコ殴り paliza; imagen de pulpo	propuesta
+base/mitem.dat	4	1	0x1FD	武器・拳：野郎、今日こそボッコボコにしてやる	Arma de puño: ¡Maldito, hoy sí que te voy a moler a golpes!	Mantener tono bravucon	propuesta
+base/mitem.dat	8	0	0x3C8	おやじのげんこつ	Puñetazo de papá	Golpe paternal estereotípico	propuesta
+base/mitem.dat	8	1	0x3DD	武器・拳：若者たちよ、団塊世代の怒りを食らえ！	Arma de puño: ¡Jóvenes, sufran la ira de la generación del baby boom!	団塊世代 japonesa de posguerra	propuesta
+base/mitem.dat	10	0	0x4B8	しっぺ返し	Golpe de vuelta	しっぺ返し represalia; también golpe con dedos	cotejar
+base/mitem.dat	10	1	0x4CD	武器・拳：何か間違ってる気もするが…まあいいか	Arma de puño: Parece que algo no cuadra... En fin.	Chiste sobre arma de puño	propuesta
+base/mitem.dat	22	0	0xA58	どすこいつっぱり	Empujón de sumo	どすこい y 突っ張り	propuesta
+base/mitem.dat	22	1	0xA6D	武器・拳：チャンコエネルギーオーバードライブ！	Arma de puño: ¡Sobrecarga de energía de chanko!	Comida típica de luchadores de sumo; preservar nombre	propuesta
+base/mitem.dat	32	0	0xF08	七年殺し	Muerte en siete años	Exageración cómica de técnica de muerte retardada; origen específico pendiente	cotejar
+base/mitem.dat	32	1	0xF1D	武器・拳：もう少し即効性があるほうがうれしいな	Arma de puño: Preferiría que surtiera efecto un poco antes.	Remate temporal	propuesta
+base/mitem.dat	36	0	0x10E8	百烈拳	Puño de cien golpes	Posible eco de Hokuto no Ken; no atribuir con certeza	cotejar
+base/mitem.dat	36	1	0x10FD	武器・拳：７５…８７…９３…まだ増えるだと！？	Arma de puño: 75... 87... 93... ¡¿Todavía sigue subiendo?!	Chiste de conteo	propuesta
+base/mitem.dat	96	0	0x2D08	ダイミョースピア	Lanza de daimio	Señor feudal japonés	propuesta
+base/mitem.dat	96	1	0x2D1D	武器・槍：参勤交代のお供に…	Arma de lanza: Para acompañarte en la residencia alterna del daimio...	参勤交代, sankin-kōtai	propuesta
+base/mitem.dat	313	0	0x92C0	アシュラアーム	Brazo de Asura	Figura mitológica multibrazo	propuesta
+base/mitem.dat	313	1	0x92D5	武器・魔物専用：ネコの手も借りたいアナタに…	Arma exclusiva de monstruos: Para quienes necesitan hasta la pata de un gato para que les eche una mano...	猫の手も借りたい: necesitar ayuda urgentemente	propuesta
+base/mitem.dat	379	0	0xB1B0	武士道スーツ	Traje de bushidō	Código guerrero, aplicado absurdamente a vestimenta	propuesta
+base/mitem.dat	379	1	0xB1C5	その他・防具：具体的にどんなデザインなのか謎	Otra armadura: Su diseño concreto es todo un misterio.	Remate del nombre abstracto	propuesta
+base/mitem.dat	533	0	0xF9E0	冷やし中華	Fideos chinos fríos	Hiyashi chūka, conservar criterio diálogo	propuesta
+base/mitem.dat	533	1	0xF9F5	アイテム：「冷やし中華など食い物ではない！」	Objeto: «¡Los fideos chinos fríos no son comida!»	Posible referencia adicional no identificada	cotejar
+base/mitem.dat	537	0	0xFBC0	山吹色のお菓子	Dulces dorados	Eufemismo de soborno en dramas de época	propuesta
+base/mitem.dat	537	1	0xFBD5	アイテム：議会用アイテム。そちもワルよのー	Objeto para la Asamblea. Je, je, tú también eres un bribón.	Fórmula de funcionario corrupto en jidai-geki	propuesta
