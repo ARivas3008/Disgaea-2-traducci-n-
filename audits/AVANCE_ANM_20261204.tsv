@@ -1,0 +1,14 @@
+componente	evidencia_heredada	avance_nuevo	pendiente
+Animaciones externas	565/565 inventario, 1323 bloques	565/565 atlas extraídos; 3263 planos round-trip	Inspección exhaustiva, referencias, traducción y reinserción
+Animaciones START	Recursos comunes requeridos	73 bloques, 153 planos round-trip; 143 planos únicos cribados con banco candidato	Paletas y fotogramas; visibilidad, edición
+Mapas	287 inventariados	Sin cambios	Extracción y revisión visual
+Gráficos	Visual 05 heredado; V77 265/267 + 11 reportados	Sin cambios	Recuperar parche y catálogo, cerrar indicadores
+Inscripciones y subtítulos contextuales	3 editadas, 4 conservadas de 16 candidatos	Sin cambios	3 subtítulos y 6 lecturas/clasificaciones
+Audiovisual	9 PMF inventariadas, V89 88/104 reportado	Sin cambios	Transcripción y subtítulos nativos
+FontB	42 glifos V91-P02; 2490 celdas conservadas	Sin cambios	Métricas y códigos privados; recuperar Visual 05 y DLC 02
+Narrativa	1704/1704 cotejados; V92-P06-B informa 156/1704 con prueba completa	Sin cambios	Reinserción restante y acumulación
+Sistema	6108/6108 cotejados; ensayo V92-P02	Sin cambios	Reinserción integral incluida DLC
+Consolidación	Parches acumulativos locales reportados	Sin cambios	Recuperar bases y consolidar
+QA binaria	Auditorías heredadas	3416/3416 planos round-trip; no QA del juego completo	Referencias, integración, QA acumulativa
+Publicación	25 archivos pendientes de V91-P02	Extractor ANM y resumen QA publicados; catálogo completo local	Transferencia del catálogo y parches faltantes
+Betatesting	Excluido	No ejecutado	Fuera de alcance

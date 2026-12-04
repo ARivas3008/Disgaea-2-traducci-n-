@@ -1,0 +1,9 @@
+pack	member	block	plane	lectura_visual	estado
+START_JP.LZS	anm0000.dat	0	0	N O (marcador rojo)	Lectura parcial; visibilidad no certificada
+START_JP.LZS	anm0000.dat	9	0	NO DATA	Marcador técnico candidato; no editar sin referencias
+START_JP.LZS	anm0000.dat	10	0	NO DATA	Marcador técnico candidato; banco de duplicado externo
+START_JP.LZS	anm0000.dat	10	1	NO DATA	Marcador técnico candidato; banco de duplicado externo
+START_JP.LZS	anm0000.dat	68	0	Alfabeto latino parcial	Inventario de glifos; no implica texto visible
+START_JP.LZS	anm0000.dat	69	0	LevelUp; CHECK!; HELP?; NO DATA	Lecturas confirmadas con CLUT candidato de START; uso no certificado
+START_JP.LZS	anm0000.dat	70	0	Marcas en recuadro junto a cofres	Lectura incierta; sin traducción
+START_JP.LZS	anm0000.dat	72	1	PLASMA HEART; SCENE; TAKE; ROLL; DIRECTOR; CAMERAMAN	Claqueta; texto parcial confirmado con CLUT candidato de START; uso no certificado

@@ -1,0 +1,37 @@
+{
+  "packs": {
+    "ANMPACK.DAT": {
+      "resources": 337,
+      "blocks": 1095,
+      "clut_tables": 2028,
+      "planes": 2455,
+      "candidate_pairs": 9692
+    },
+    "SHORTANIMEPACK.DAT": {
+      "resources": 156,
+      "blocks": 156,
+      "clut_tables": 580,
+      "planes": 541,
+      "candidate_pairs": 2810
+    },
+    "CUTINPACK.DAT": {
+      "resources": 72,
+      "blocks": 72,
+      "clut_tables": 301,
+      "planes": 267,
+      "candidate_pairs": 1123
+    },
+    "START_JP.LZS": {
+      "resources": 1,
+      "blocks": 73,
+      "clut_tables": 269,
+      "planes": 153,
+      "candidate_pairs": 743
+    }
+  },
+  "unique_index_planes": 849,
+  "unique_clut_tables": 928,
+  "unique_candidate_pairs": 4679,
+  "frame_palette_links_certified": false,
+  "beta_testing": false
+}
