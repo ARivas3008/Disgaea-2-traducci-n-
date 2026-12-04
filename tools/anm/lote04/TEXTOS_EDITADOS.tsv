@@ -1,0 +1,37 @@
+atlas	orden	jp	es	x	y	w	h	modo	contorno
+23	0	ウサギ	Usagi	54	10	64	17	row_dark	0
+23	1	プレネール	Pleinair	504	10	101	17	wrap70_plaque	0
+24	0	武闘会、優勝者が決定！！	¡Ya hay campeón del torneo!	48	24	224	24	row	1
+24	1	ニュース速報	NOTICIAS	40	1	86	19	row	1
+37	0	LIVE	EN VIVO	20	2	63	15	row	0
+38	0	ウサギ	Usagi	54	10	64	17	row_dark	0
+38	1	プレネール	Pleinair	504	10	101	17	wrap70_plaque	0
+39	0	お手柄ヒーロー登場！	¡Aparece un héroe ejemplar!	65	30	187	26	row	1
+39	1	ニュース速報	NOTICIAS	42	7	85	20	row	1
+144	0	伝説の魔王ゼノンが実在	El legendario rey demonio Zenon existe	52	24	224	24	row	1
+144	1	ニュース速報	NOTICIAS	40	1	86	19	row	1
+144	2	今日の特集	TEMA DE HOY	15	64	105	22	row	1
+144	3	環境破壊	Destrucción ambiental	18	89	270	26	row	1
+171	0	話題の超大作、またしても頓挫	Otra vez fracasa la gran superproducción	40	30	254	26	row	1
+171	1	ニュース速報	NOTICIAS	42	7	85	20	row	1
+309	0	ダロス大河	Gran río Daros	1	1	101	23	row	1
+309	1	LIVE	EN VIVO	20	26	63	15	row	0
+360	0	魔王ゼノン倒される！！	¡Derrotado el rey demonio Zenon!	29	25	266	30	row	1
+360	1	緊急速報	URGENTE	28	1	77	21	row	1
+393	0	魔王ゼノン復活！	¡Resucita el rey demonio Zenon!	65	24	195	24	row	1
+393	1	ニュース速報	NOTICIAS	40	1	86	19	row	1
+394	0	アクターレ	Axel	48	9	86	18	row_dark	0
+394	1	プレネール	Pleinair	504	9	96	18	wrap70_plaque	0
+476	0	プレネール	Pleinair	504	10	101	17	wrap70_plaque	0
+477	0	裏マップ完全制覇！！	¡Conquistados todos los mapas alternativos!	55	24	221	24	row	1
+477	1	ニュース速報	NOTICIAS	40	1	86	19	row	1
+479	0	ヴェルダイムで武闘会開催！	¡Torneo de artes marciales en Veldime!	42	24	240	24	row	1
+479	1	ニュース速報	NOTICIAS	40	1	86	19	row	1
+507	0	食品偽装疑惑、明るみに	Sale a la luz un posible fraude alimentario	59	30	216	26	row	1
+507	1	ニュース速報	NOTICIAS	42	7	85	20	row	1
+510	0	アクターレ	Axel	48	9	86	18	row_dark	0
+510	1	プレネール	Pleinair	504	9	96	18	wrap70_plaque	0
+524	0	元・ダークヒーロー殺害される！	¡Asesinado el antiguo héroe oscuro!	23	24	277	24	row	1
+524	1	ニュース速報	NOTICIAS	40	1	86	19	row	1
+524	2	今日の特集	TEMA DE HOY	15	64	105	22	row	1
+524	3	最近の子供たちの一般常識	El sentido común de los niños de hoy	18	89	270	26	row	1

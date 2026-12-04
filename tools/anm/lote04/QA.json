@@ -1,0 +1,23 @@
+{
+  "base_iso_sha256": "afe3475c3754cf1fc4170798ee36213b4434d5c4c2e585b91e3917962a6ddc55",
+  "anm04_iso_sha256": "997eda0040263d93f40d5f65161282cc9b60cc3a8c5624a5b6e987548fd56ffd",
+  "anm03_04_iso_sha256": "6210635c8cdc9dc0416d4bd23585286de9c76d63c7b41317f8e6b7e0fa6471bc",
+  "unique_atlases_edited": 17,
+  "plane_occurrences": 35,
+  "members_edited": 18,
+  "text_rows": 36,
+  "text_row_occurrences": 69,
+  "indices_and_iso_bytes_changed": 130630,
+  "ranges_04": 35,
+  "ranges_03_04": 45,
+  "prior_ranges_preserved": 10,
+  "native_palettes_unchanged": true,
+  "external_pixels_unchanged": true,
+  "nispack_table_unchanged": true,
+  "accumulated_iso_apply_reverse_verified": true,
+  "beta_testing": false,
+  "visual05_DLC02_included": false,
+  "font_sha256": "21f02ebcea75529d3ed9d26e089cd1b9c59a4b784119ba3a96e9bc83cf755ec7",
+  "numpy": "2.3.5",
+  "pillow": "12.3.0"
+}

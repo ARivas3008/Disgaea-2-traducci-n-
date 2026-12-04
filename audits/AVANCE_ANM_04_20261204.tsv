@@ -1,0 +1,13 @@
+componente	avance acreditado	estado
+Animaciones extracción	565/565 externas; 1396 bloques incluyendo START; 3416 planos round-trip	Completado extracción
+Criba visual	849/849 planos únicos, 61 candidatos	4679 combinaciones no certificadas
+Ediciones ANM03-04	86 filas, 127 ocurrencias de filas; 24 atlas únicos; 45 rangos acumulados	2 atlas ANM03 provisionales; 14 candidatos de detalle y 22 créditos por cotejar; START69 aparte
+Mapas	287 inventariados	Inspección de texturas pendiente
+Otros gráficos	Visual 05 heredado	Recuperar parche; inscripciones y subtítulos pendientes
+Audiovisual	9 PMF inventariadas	Pendiente
+FontB	42 glifos heredados V91-P02	Métricas y códigos privados pendientes
+Narrativa	1704/1704 editorial; V92-C03 informa 528 completos y 1 parcial	Reinserción restante
+Sistema	6108/6108 editorial	Reinserción integral pendiente
+Consolidación	ANM03-04 aplicado y revertido, 45 rangos	Visual 05/DLC02 faltantes; no consolidación global
+QA	130630 bytes nuevos, 35 planos y 18 miembros	Estática; no certificación motor
+Betatesting	No realizado	Excluido
