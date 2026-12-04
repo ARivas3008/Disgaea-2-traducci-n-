@@ -1,0 +1,31 @@
+tipo	clave	antes	despues
+SISTEMA	base/InProgramTxtDB.dat|596|0|0x27B4	Distribuye los puntos de aptitud con la cruceta	Distribuye la bonificación entre los atributos de aptitud con la cruceta
+SISTEMA	base/InProgramTxtDB.dat|601|0|0x283E	Elige la propuesta a la que asistirás	Elige la propuesta a cuya votación asistirás
+SISTEMA	base/InProgramTxtDB.dat|629|0|0x29BA	Sitúa el cursor sobre un senador: ○Sobornar    △Votar	Sitúa el cursor sobre un senador: ○Elegir soborno    △Votar
+SISTEMA	base/InProgramTxtDB.dat|673|0|0x2D8A	Vas a sobornar en nombre del proponente. Selecciona un objeto	Vas a sobornar haciéndote pasar por el proponente. Selecciona un objeto
+SISTEMA	base/InProgramTxtDB.dat|675|0|0x2DD6	Quita la borrachera	Despeja la borrachera
+SISTEMA	base/InProgramTxtDB.dat|706|0|0x3049	¡Has sacado %d HL!	¡Has conseguido %d HL por extorsión!
+SISTEMA	base/InProgramTxtDB.dat|737|0|0x31D3	Yeso	Escayola
+SISTEMA	base/InProgramTxtDB.dat|751|0|0x3271	)    Datos completados    LV 	)    Partida completada    LV 
+SISTEMA	base/InProgramTxtDB.dat|752|0|0x3289	) Datos completados    LV 	) Partida completada    LV 
+SISTEMA	base/InProgramTxtDB.dat|771|0|0x3375	Ataque n.º %d	Vez n.º %d
+SISTEMA	base/InProgramTxtDB.dat|801|0|0x3527	Discípulo: (Ninguno)	Discípulos: (Ninguno)
+SISTEMA	base/InProgramTxtDB.dat|808|0|0x35AB	Acusación sin especialista en juicios	Acusación sin agente judicial
+SISTEMA	base/InProgramTxtDB.dat|826|0|0x36B9	Durante el tutorial se modificará el equipo aliado para facilitar las explicaciones	Durante el tutorial se modificará el equipo de tus aliados para facilitar las explicaciones
+SISTEMA	base/InProgramTxtDB.dat|827|0|0x36F3	Al terminar la escena, se restaurará automáticamente el equipo original	Al terminar la demostración, se restaurará automáticamente el equipo original
+SISTEMA	base/InProgramTxtDB.dat|836|0|0x37FF	Sirviente de Rozy	Vasallo de Rozy
+SISTEMA	base/InProgramTxtDB.dat|838|0|0x381D	Rey demonio más fuerte del universo	Rey demonio más poderoso del universo
+SISTEMA	base/InProgramTxtDB.dat|842|0|0x385D	¡estará lleno desde el principio!	¡estará cargado desde el principio!
+SISTEMA	base/InProgramTxtDB.dat|875|0|0x3B79	Compañía Rosen Queen, sucursal de casa de Axel	Compañía Rosen Queen, sucursal de la casa de Axel
+SISTEMA	base/InProgramTxtDB.dat|901|0|0x3D5F	Te damos premios según lo mal que lo hayas pasado hasta ahora	Te damos premios según todo el daño que hayas sufrido hasta ahora
+SISTEMA	base/InProgramTxtDB.dat|953|0|0x40FF	Kurtis de serie derrotado	Kurtis de producción en serie derrotado
+SISTEMA	base/InProgramTxtDB.dat|969|0|0x41F7	Pringer sin sello derrotado	Pringer con el sello liberado derrotado
+SISTEMA	base/InProgramTxtDB.dat|1033|0|0x44F9	¿Con quién quieres comenzar la siguiente vuelta?	¿Con quién quieres comenzar el siguiente ciclo?
+SISTEMA	base/InProgramTxtDB.dat|1079|0|0x47F6	»: se fortalecerá	»: se potenciará
+SISTEMA	base/InProgramTxtDB.dat|1080|0|0x4810	Como no puedes utilizar el contenido descargable,	Como no se puede utilizar el contenido descargable,
+SISTEMA	base/InProgramTxtDB.dat|1081|0|0x483A	se desactivará su funcionamiento	se desactivará su funcionamiento.
+SISTEMA	base/InProgramTxtDB.dat|1088|0|0x4926	sin acceso al contenido descargable en el juego	sin acceso al contenido descargable en el juego.
+NARRATIVA	384|[Evento 1208 | talk12_jp.dat | registro 934 | 0x2B740 | 1 ocurrencia]	¡El espíritu de perseverancia que me enseñó el señor Adell!	¡La voluntad de no rendirme que me enseñó el señor Adell!
+NARRATIVA	412|[Evento 1418 | talk00.dat | registro 1616 | 0x3562E | 1 ocurrencia]	Inmolaros quizá consiga distraerme un poco...	Una buena matanza quizá consiga distraerme un poco...
+NARRATIVA	1042|[Evento 1409 | talk00.dat | registro 1596 | 0x3329C | 1 ocurrencia]	el barón de la belleza Bia...	el barón de la belleza, Vyer...
+NARRATIVA	1598|[Evento 1474 | talk00.dat | registro 1671 | 0x4291E | DL_JP_00.EDAT]	No es que me gusten las princesas. Intentábamos invocar	No es que me gusten las princesas. Intentaba invocar
