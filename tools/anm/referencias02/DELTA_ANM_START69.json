@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "member": "START_JP.LZS/anm0000.dat",
+  "size": 2680176,
+  "source_sha256": "fab554856f168604b0e3cb587cec479b554ffd339052b267d31b651eff360d85",
+  "target_sha256": "7493bc33b35b1e73137a9df94c68fd65e2f1daeeb82cf79207b80af9b58c6b2d",
+  "plane_offset": 2502160,
+  "plane_size": 32768,
+  "plane_source_sha256": "cc2fa3eed60973ccb5b785591f92f3852221b221bdc9b7c17cbcb5cc9debc5b4",
+  "plane_target_sha256": "d75cc80fcb9f651bbffbc8edfd5379b219dddfd9c892905ae90ea375a5726615",
+  "xor_zlib_base64": "eNrt1V9MW2UYx/GnZf13CmmH80JZw9GBDcrOygUBXaavQUDcBtXEGZNhSJYRjUyaYKh0tjRTJ6sbdBe6bKG0CYs6oq5eoCFFWmHTqVOKiYsLWVhgzC3ZAA3DoBvHc7rydovRceWNv89N821P++bkvE9fIgAAAAAAAAAAAAAAAAAA+F/xB/pepIZPeS/MxnfT078tp/X0z5E2a9Xkcjt9/kOvssYp/nVyXdzp2sE7WNGgq4o0Tf3TcqLm5qs39sfx8OpA6FRWq1Htcvk7S9IwNDGo0Qtq13bULFbmff+Fjx4wqT1Cu0LfbM0peiTdw2Rr7vBud2t5n6s7vH/r3ux0r4TTdJCsRffQm6zvYSL2YNLujI9vaqT3FluvKy3NWWmh7v4dtDc8f0ztXyujuc+XKj16cjc5aqSpAf+6flLa4jtAbIt0JuQ/1JZqU+edVw/qaHotL11Hm9E62sO7cybHJBqmeR8YqLcSjfFuM+8rIfqR9zbz+DNEn2M/w22iDud9axIv8XlMmEThUuJlPs9JExV7LV7e59dRcW1rHZ//uVLaKP30euZzpZc2eDJdxbSSOdPRygadlzyTyjzauvfXBbKpND2/Ob3SNk/XeipMde1r9deM1p1d2+num/M/O3rYJgbDAcpNddOR68IrDs3q4+kepqvCgKNl41mKpvuGcM0YnL+sXe5ztrH8d4NX9XelWp3P8ln/aRufRyblzewZNTvSLVZLTT1vdRmXm23p+WCoY9ZVonT8pI/Y5iFxZF/zJbXDv3jI9dQP+ul3LD1Kvx3vLaNEZWfVo91dBrGCjlmUWzrDZp6QBpWeJ69FOFiQd+UNonr+HFoeuvIJNWTzHnFOnqKInvcJen9YE83i/RW7cCMrkekPxc/G9S4t7/oSwXXrH52lQGDmSBY2PNx+ylS4cn3kyZzXGn+Zj+7NnOfJE5t91HeRn/f9S+VKL/Af6Iuz9lt7V5lYTY0td1pXPY/n+o+4ZNOzBrV7aW077QmzfOFCahPrSPz4aHHI2p2+PhYzLC6ZQnRW608NhSybhifWhOh3/Vhqm7vdOlZtfY5aVkWMK7rxJiY/Lv0ZN4qBbzflT8i0ng0yaaFZJ8oTBY/FasjGJCb580ls14jtyvUvODakm1J9+SO147HCeMyu9pc56vWybJflIrWJ2Znd5XYXut1299+X1z8piLbkqswbXwtUFNSu/MGdz/739huxuQEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD+Y38BZPA4pw==",
+  "changed_bytes": 730,
+  "changed_indices": 1218,
+  "rectangles": [
+    {
+      "rect": 42,
+      "bank": 3,
+      "xywh": [
+        144,
+        56,
+        40,
+        24
+      ],
+      "original": "CHECK!",
+      "es": "¡MIRA!"
+    },
+    {
+      "rect": 46,
+      "bank": 5,
+      "xywh": [
+        192,
+        56,
+        48,
+        24
+      ],
+      "original": "HELP?",
+      "es": "¿AYUDA?"
+    }
+  ]
+}

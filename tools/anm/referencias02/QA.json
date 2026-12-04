@@ -1,0 +1,22 @@
+{
+  "blocks": 1396,
+  "section0": 20791,
+  "section1": 98156,
+  "composition": 212725,
+  "rectangles": 55166,
+  "transforms": 63231,
+  "reference_bounds_errors": 0,
+  "single_texture_single_clut_blocks": 380,
+  "single_blocks_all_candidate_rects_in_bounds": 364,
+  "single_nonempty_rects": 7879,
+  "single_nonempty_candidate_rects_in_bounds": 7515,
+  "edited_rects": 2,
+  "changed_bytes": 730,
+  "changed_indices": 1218,
+  "source_sha256": "fab554856f168604b0e3cb587cec479b554ffd339052b267d31b651eff360d85",
+  "target_sha256": "7493bc33b35b1e73137a9df94c68fd65e2f1daeeb82cf79207b80af9b58c6b2d",
+  "reversal_verified": true,
+  "outside_rectangles_unchanged": true,
+  "iso_repacked": false,
+  "beta_testing": false
+}
