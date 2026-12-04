@@ -1,0 +1,202 @@
+clave_evento_jp	categoria	japones	es_catalogo	estado_lexico_v83	decision_contextual
+［イベントID 2002206｜talk01_jp.dat｜レコード 485｜0x18CBA｜同一内容 13件］	CENTRAL	ホルルト村	Aldea de Holt	VARIANTE_CONTEXTUAL_CONSERVADA	Holt / aldea de Holt, denominación abreviada
+［イベントID 2002731｜talk01_jp.dat｜レコード 908｜0x26E0A｜同一内容 13件］	CENTRAL	ホルルト村	Aldea de Holt	VARIANTE_CONTEXTUAL_CONSERVADA	Holt / aldea de Holt, denominación abreviada
+［イベントID 2666001｜talk00.dat｜レコード 882｜0x162A2｜DL_JP_00.EDAT］	CENTRAL	ホルルト村	Aldea de Holt	VARIANTE_CONTEXTUAL_CONSERVADA	Holt / aldea de Holt, denominación abreviada
+［イベントID 2667001｜talk00.dat｜レコード 885｜0x164BB｜DL_JP_00.EDAT］	CENTRAL	ホルルト村	Aldea de Holt	VARIANTE_CONTEXTUAL_CONSERVADA	Holt / aldea de Holt, denominación abreviada
+［イベントID 2002901｜talk00.dat｜レコード 955｜0x199E9｜DL_JP_00.EDAT］	CENTRAL	ホルルト村	Aldea de Holt	VARIANTE_CONTEXTUAL_CONSERVADA	Holt / aldea de Holt, denominación abreviada
+［イベントID 1703｜talk17_jp.dat｜レコード 451｜0x1B53C｜同一内容 1件］	MAPAS	リハーサル	Ensayo	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 1705｜talk17_jp.dat｜レコード 465｜0x1D5F7｜同一内容 1件］	MAPAS	リハーサル	Ensayo	VARIANTE_CONTEXTUAL_CONSERVADA	verbo ensayar / ensayo en contexto de rodaje (455 verificar aparte)
+［イベントID 1902｜talk19_jp.dat｜レコード 449｜0x1AAC7｜同一内容 1件］	MAPAS	前菜『おどり食い』	Entrante: «Devorado vivo»	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 2002322｜talk01_jp.dat｜レコード 698｜0x1DEA9｜同一内容 13件］	MAPAS	つまみ食い	Picoteo	VARIANTE_CONTEXTUAL_CONSERVADA	picar algo a escondidas
+［イベントID 209｜talk02_jp.dat｜レコード 936｜0x2C58D｜同一内容 1件］	MAPAS	ダークヒーロー！	¡Héroe oscuro!	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 1703｜talk17_jp.dat｜レコード 451｜0x1B53C｜同一内容 1件］	MAPAS	ダークヒーロー！	¡Héroe oscuro!	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 1445｜talk00.dat｜レコード 1667｜0x3C9FE｜同一内容 1件］	MAPAS	やり込みの終着駅	Última parada del perfeccionista	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 2002491｜talk01_jp.dat｜レコード 107｜0xC233｜同一内容 17件］	MAPAS	不思議な小部屋	Sala misteriosa	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 2002807｜talk01_jp.dat｜レコード 115｜0xD731｜同一内容 17件］	MAPAS	不思議な小部屋	Sala misteriosa	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 2002533｜talk01_jp.dat｜レコード 123｜0xDD8B｜同一内容 17件］	MAPAS	不思議な小部屋	Sala misteriosa	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 2002541｜talk01_jp.dat｜レコード 131｜0xE1FD｜同一内容 17件］	MAPAS	不思議な小部屋	Sala misteriosa	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 2669011｜talk00.dat｜レコード 936｜0x16CDB｜同一内容 1件］	CLASES_Y_RANGOS	まいにちいっしょ	Todos los días juntos	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 2672011｜talk00.dat｜レコード 945｜0x170A9｜同一内容 1件］	CLASES_Y_RANGOS	まいにちいっしょ	Todos los días juntos	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 2669011｜talk00.dat｜レコード 892｜0x16A80｜DL_JP_00.EDAT］	CLASES_Y_RANGOS	まいにちいっしょ	Todos los días juntos	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 1451｜talk00.dat｜レコード 1643｜0x3F34C｜DL_JP_00.EDAT］	MAPAS	ある意味、史上最強	En cierto sentido, el más fuerte de la historia	VARIANTE_CONTEXTUAL_CONSERVADA	en cierto sentido, el personaje más fuerte de la historia
+［イベントID 1472｜talk00.dat｜レコード 1653｜0x40EA8｜DL_JP_00.EDAT］	MAPAS	世界最強の剣士	El espadachín más fuerte del mundo	VARIANTE_CONTEXTUAL_CONSERVADA	espadachín más fuerte del mundo, artículo externo
+［イベントID 1461｜talk00.dat｜レコード 1702｜0x469DE｜DL_JP_00.EDAT］	MAPAS	水竜の力！	¡Poder del dragón acuático!	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 1463｜talk00.dat｜レコード 1709｜0x479BA｜DL_JP_00.EDAT］	HABILIDADES	奇跡の能力！	¡Capacidad milagrosa!	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 1465｜talk00.dat｜レコード 1716｜0x48AD8｜DL_JP_00.EDAT］	MAPAS	アンティフォナ	Antífona	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 1469｜talk00.dat｜レコード 1724｜0x4A59C｜DL_JP_00.EDAT］	MAPAS	この世で最もセクシー	La más sensual del mundo	VARIANTE_CONTEXTUAL_CONSERVADA	la más sexy del mundo, variante de registro
+［イベントID 1453｜talk00.dat｜レコード 1646｜0x3FADB｜DL_JP_00.EDAT］	CLASES_Y_RANGOS	デビルバスター	Cazador de demonios	COINCIDENCIA_RESTABLECIDA	Coincidencia recuperada tras corrección editorial; no prueba todas las ocurrencias.
+［イベントID 2002302｜talk01_jp.dat｜レコード 661｜0x1CEAB｜同一内容 13件］	CLASES_Y_RANGOS	魔王の娘	Hija del rey demonio	VARIANTE_CONTEXTUAL_CONSERVADA	hija de un rey demonio, artículo indefinido
+［イベントID 301｜talk03_jp.dat｜レコード 920｜0x299EB｜同一内容 1件］	CLASES_Y_RANGOS	魔王の娘	Hija del rey demonio	VARIANTE_CONTEXTUAL_CONSERVADA	hija de un rey demonio, artículo indefinido
+［イベントID 1414｜talk00.dat｜レコード 1608｜0x34ADB｜同一内容 1件］	CLASES_Y_RANGOS	伝説の魔女	Bruja legendaria	VARIANTE_CONTEXTUAL_CONSERVADA	legendaria bruja, inversión
+［イベントID 704｜talk07_jp.dat｜レコード 926｜0x2B112｜同一内容 1件］	CLASES_Y_RANGOS	正義の味方	Aliado de la justicia	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 705｜talk07_jp.dat｜レコード 928｜0x2BA10｜同一内容 1件］	CLASES_Y_RANGOS	正義の味方	Aliado de la justicia	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 710｜talk07_jp.dat｜レコード 938｜0x2EC22｜同一内容 1件］	CLASES_Y_RANGOS	正義の味方	Aliado de la justicia	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 803｜talk08_jp.dat｜レコード 924｜0x2AF4C｜同一内容 1件］	CLASES_Y_RANGOS	正義の味方	Aliado de la justicia	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 1401｜talk00.dat｜レコード 1578｜0x305DA｜同一内容 1件］	CLASES_Y_RANGOS	正義の味方	Aliado de la justicia	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 1402｜talk00.dat｜レコード 1580｜0x30BA1｜同一内容 1件］	CLASES_Y_RANGOS	正義の味方	Aliado de la justicia	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 2603001｜talk00.dat｜レコード 814｜0x125BA｜同一内容 1件］	CLASES_Y_RANGOS	正義の味方	Aliado de la justicia	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 2701001｜talk00.dat｜レコード 1171｜0x2543F｜同一内容 1件］	CLASES_Y_RANGOS	正義の味方	Aliado de la justicia	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 606｜talk06_jp.dat｜レコード 930｜0x2CE4D｜同一内容 1件］	PERSONAJES_Y_UNIDADES	ジオじいさん	Anciano Geo	COINCIDENCIA_RESTABLECIDA	Coincidencia recuperada tras corrección editorial; no prueba todas las ocurrencias.
+［イベントID 2002733｜talk01_jp.dat｜レコード 910｜0x2740B｜同一内容 13件］	CLASES_Y_RANGOS	赤魔法使い	Maga roja	COINCIDENCIA_RESTABLECIDA	Coincidencia recuperada tras corrección editorial; no prueba todas las ocurrencias.
+［イベントID 2003733｜talk17_jp.dat｜レコード 422｜0x16025｜同一内容 4件］	CLASES_Y_RANGOS	赤魔法使い	Maga roja	COINCIDENCIA_RESTABLECIDA	Coincidencia recuperada tras corrección editorial; no prueba todas las ocurrencias.
+［イベントID 118｜talk01_jp.dat｜レコード 960｜0x306AB｜同一内容 1件］	CLASES_Y_RANGOS	緑魔法使い	Maga verde	VARIANTE_CONTEXTUAL_CONSERVADA	Maga azul o verde, coordinación elíptica
+［イベントID 3033107｜talk00.dat｜レコード 1337｜0x2A133｜同一内容 1件］	CLASES_Y_RANGOS	ハンター	Cazadora	VARIANTE_CONTEXTUAL_CONSERVADA	Piratas Cazadores, nombre de tripulación, no rango Cazadora
+［イベントID 2002386｜talk01_jp.dat｜レコード 803｜0x20654｜同一内容 13件］	CENTRAL	魔物使い	Domadora de monstruos	VARIANTE_CONTEXTUAL_CONSERVADA	plural femenino Domadoras de monstruos
+［イベントID 1461｜talk00.dat｜レコード 1702｜0x469DE｜DL_JP_00.EDAT］	CLASES_Y_RANGOS	ファントム	Fantasma errante	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 1464｜talk00.dat｜レコード 1713｜0x48578｜DL_JP_00.EDAT］	CLASES_Y_RANGOS	ファントム	Fantasma errante	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 2615001｜talk00.dat｜レコード 847｜0x136ED｜同一内容 1件］	CLASES_Y_RANGOS	プチオーク	Pequeño orco	VARIANTE_CONTEXTUAL_CONSERVADA	plural e inversión Orcos Pequeños
+［イベントID 2732001｜talk00.dat｜レコード 1181｜0x2633A｜同一内容 1件］	CLASES_Y_RANGOS	プチオーク	Pequeño orco	VARIANTE_CONTEXTUAL_CONSERVADA	plural e inversión Orcos Pequeños
+［イベントID 2617001｜talk00.dat｜レコード 853｜0x139E9｜同一内容 1件］	CLASES_Y_RANGOS	モスマン	Hombre polilla	VARIANTE_CONTEXTUAL_CONSERVADA	plural Hombres Polilla
+［イベントID 2734001｜talk00.dat｜レコード 1183｜0x266BD｜同一内容 1件］	CLASES_Y_RANGOS	モスマン	Hombre polilla	VARIANTE_CONTEXTUAL_CONSERVADA	plural Hombres Polilla
+［イベントID 2735001｜talk00.dat｜レコード 1184｜0x268E6｜同一内容 1件］	CLASES_Y_RANGOS	ウッドゴーレム	Gólem de madera	VARIANTE_CONTEXTUAL_CONSERVADA	plural Gólems de Madera, facción
+［イベントID 2736001｜talk00.dat｜レコード 1185｜0x26A70｜同一内容 1件］	CLASES_Y_RANGOS	ウッドゴーレム	Gólem de madera	VARIANTE_CONTEXTUAL_CONSERVADA	plural Gólems de Madera, facción
+［イベントID 2002028｜talk01_jp.dat｜レコード 65｜0x9689｜同一内容 13件］	CLASES_Y_RANGOS	ウッドゴーレム	Gólem de madera	VARIANTE_CONTEXTUAL_CONSERVADA	plural Gólems de Madera, facción
+［イベントID 2002028｜talk17_jp.dat｜レコード 213｜0x9FB3｜同一内容 4件］	CLASES_Y_RANGOS	ウッドゴーレム	Gólem de madera	VARIANTE_CONTEXTUAL_CONSERVADA	plural Gólems de Madera, facción
+［イベントID 4602020｜talk00.dat｜レコード 1437｜0x2D6D9｜同一内容 1件］	CLASES_Y_RANGOS	アイテム神	Dios de objeto	COINCIDENCIA_RESTABLECIDA	Coincidencia recuperada tras corrección editorial; no prueba todas las ocurrencias.
+［イベントID 2002514｜talk01_jp.dat｜レコード 621｜0x1BF0A｜同一内容 13件］	PERSONAJES_Y_UNIDADES	ゾンちゃん三世	Zom-chan III	COINCIDENCIA_RESTABLECIDA	Coincidencia recuperada tras corrección editorial; no prueba todas las ocurrencias.
+［イベントID 119｜talk01_jp.dat｜レコード 962｜0x30940｜同一内容 1件］	CLASES_Y_RANGOS	アイテム界屋	Guía del Mundo de los Objetos	VARIANTE_CONTEXTUAL_CONSERVADA	encargado del Mundo de los Objetos, referente conservado
+［イベントID 2002086｜talk01_jp.dat｜レコード 207｜0x1118D｜同一内容 13件］	CLASES_Y_RANGOS	アイテム界屋	Guía del Mundo de los Objetos	VARIANTE_CONTEXTUAL_CONSERVADA	encargado del Mundo de los Objetos, referente conservado
+［イベントID 2002086｜talk17_jp.dat｜レコード 348｜0x11868｜同一内容 4件］	CLASES_Y_RANGOS	アイテム界屋	Guía del Mundo de los Objetos	VARIANTE_CONTEXTUAL_CONSERVADA	encargado del Mundo de los Objetos, referente conservado
+［イベントID 2002503｜talk01_jp.dat｜レコード 140｜0xE40B｜同一内容 13件］	PERSONAJES_Y_UNIDADES	アルダス	Aldus	COINCIDENCIA_RESTABLECIDA	Coincidencia recuperada tras corrección editorial; no prueba todas las ocurrencias.
+［イベントID 117｜talk01_jp.dat｜レコード 958｜0x30379｜同一内容 1件］	CLASES_Y_RANGOS	よろず屋	Comerciante general	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 2002053｜talk01_jp.dat｜レコード 159｜0xEAE9｜同一内容 13件］	CLASES_Y_RANGOS	よろず屋	Comerciante general	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 2002051｜talk01_jp.dat｜レコード 161｜0xEB8B｜同一内容 13件］	CLASES_Y_RANGOS	よろず屋	Comerciante general	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 2002052｜talk01_jp.dat｜レコード 162｜0xECD5｜同一内容 13件］	CLASES_Y_RANGOS	よろず屋	Comerciante general	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 2002475｜talk01_jp.dat｜レコード 163｜0xED41｜同一内容 17件］	CLASES_Y_RANGOS	よろず屋	Comerciante general	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 2002062｜talk01_jp.dat｜レコード 169｜0xEE77｜同一内容 17件］	CLASES_Y_RANGOS	よろず屋	Comerciante general	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 2002065｜talk01_jp.dat｜レコード 172｜0xF681｜同一内容 17件］	CLASES_Y_RANGOS	よろず屋	Comerciante general	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 2002641｜talk01_jp.dat｜レコード 179｜0xFCED｜同一内容 17件］	CLASES_Y_RANGOS	よろず屋	Comerciante general	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 2002644｜talk01_jp.dat｜レコード 182｜0x10516｜同一内容 17件］	CLASES_Y_RANGOS	よろず屋	Comerciante general	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 2003551｜talk17_jp.dat｜レコード 304｜0xF343｜同一内容 4件］	CLASES_Y_RANGOS	よろず屋	Comerciante general	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 2003552｜talk17_jp.dat｜レコード 306｜0xF3B8｜同一内容 4件］	CLASES_Y_RANGOS	よろず屋	Comerciante general	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 2002506｜talk01_jp.dat｜レコード 186｜0x1083E｜同一内容 13件］	PERSONAJES_Y_UNIDADES	ティレイファ	Tileyfa	COINCIDENCIA_RESTABLECIDA	Coincidencia recuperada tras corrección editorial; no prueba todas las ocurrencias.
+［イベントID 2002516｜talk01_jp.dat｜レコード 695｜0x1DC2B｜同一内容 13件］	PERSONAJES_Y_UNIDADES	ピツゴロ	Piggolo	COINCIDENCIA_RESTABLECIDA	Coincidencia recuperada tras corrección editorial; no prueba todas las ocurrencias.
+［イベントID 2002083｜talk01_jp.dat｜レコード 41｜0x7D4B｜同一内容 13件］	CENTRAL	時空ゲート	Portal dimensional	VARIANTE_CONTEXTUAL_CONSERVADA	compuesto 裏時空ゲート, puerta alternativa del espacio-tiempo, no portal ordinario
+［イベントID 2002805｜talk01_jp.dat｜レコード 44｜0x7F12｜同一内容 13件］	CENTRAL	時空ゲート	Portal dimensional	VARIANTE_CONTEXTUAL_CONSERVADA	compuesto 裏時空ゲート, puerta alternativa del espacio-tiempo, no portal ordinario
+［イベントID 2003604｜talk17_jp.dat｜レコード 193｜0x86BC｜同一内容 4件］	CENTRAL	時空ゲート	Portal dimensional	VARIANTE_CONTEXTUAL_CONSERVADA	compuesto 裏時空ゲート, puerta alternativa del espacio-tiempo, no portal ordinario
+［イベントID 2002805｜talk17_jp.dat｜レコード 196｜0x8887｜同一内容 4件］	CENTRAL	時空ゲート	Portal dimensional	VARIANTE_CONTEXTUAL_CONSERVADA	compuesto 裏時空ゲート, puerta alternativa del espacio-tiempo, no portal ordinario
+［イベントID 2002698｜talk01_jp.dat｜レコード 261｜0x12793｜同一内容 13件］	PERSONAJES_Y_UNIDADES	テンペー	Tempei	COINCIDENCIA_RESTABLECIDA	Coincidencia recuperada tras corrección editorial; no prueba todas las ocurrencias.
+［イベントID 2003209｜talk17_jp.dat｜レコード 145｜0x7060｜同一内容 4件］	PERSONAJES_Y_UNIDADES	テンペー	Tempei	COINCIDENCIA_RESTABLECIDA	Coincidencia recuperada tras corrección editorial; no prueba todas las ocurrencias.
+［イベントID 115｜talk01_jp.dat｜レコード 956｜0x2FF64｜同一内容 1件］	CLASES_Y_RANGOS	魔法使い	Mago	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 118｜talk01_jp.dat｜レコード 960｜0x306AB｜同一内容 1件］	CLASES_Y_RANGOS	魔法使い	Mago	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 702｜talk07_jp.dat｜レコード 922｜0x29E86｜同一内容 1件］	CENTRAL	プリニー	Prinny	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 2002367｜talk01_jp.dat｜レコード 782｜0x200F5｜同一内容 13件］	CENTRAL	プリニー	Prinny	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 1008｜talk10_jp.dat｜レコード 934｜0x2BDF0｜同一内容 1件］	CENTRAL	プリニー	Prinny	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 1110｜talk11_jp.dat｜レコード 934｜0x2BD01｜同一内容 1件］	CENTRAL	プリニー	Prinny	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 1111｜talk11_jp.dat｜レコード 936｜0x2C4F4｜同一内容 1件］	CENTRAL	プリニー	Prinny	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 2602001｜talk00.dat｜レコード 811｜0x12471｜同一内容 1件］	CENTRAL	プリニー	Prinny	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 2602021｜talk00.dat｜レコード 813｜0x12564｜同一内容 1件］	CENTRAL	プリニー	Prinny	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 2002015｜talk01_jp.dat｜レコード 80｜0xAFA0｜同一内容 17件］	CENTRAL	プリニー	Prinny	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 2002166｜talk01_jp.dat｜レコード 412｜0x16DFA｜同一内容 13件］	CENTRAL	プリニー	Prinny	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 2002717｜talk01_jp.dat｜レコード 911｜0x27A8B｜同一内容 13件］	CENTRAL	プリニー	Prinny	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 2003008｜talk17_jp.dat｜レコード 13｜0x3FAE｜同一内容 4件］	CENTRAL	プリニー	Prinny	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 2003512｜talk17_jp.dat｜レコード 205｜0x9155｜同一内容 4件］	CENTRAL	プリニー	Prinny	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 2003715｜talk17_jp.dat｜レコード 423｜0x166A7｜同一内容 4件］	CENTRAL	プリニー	Prinny	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 2002164｜talk01_jp.dat｜レコード 409｜0x16B31｜同一内容 13件］	CLASES_Y_RANGOS	ぼったくりバー	Bar de estafadores	VARIANTE_CONTEXTUAL_CONSERVADA	bar donde me estafaron, paráfrasis contextual
+［イベントID 1412｜talk00.dat｜レコード 1604｜0x33B17｜同一内容 1件］	CLASES_Y_RANGOS	地球防衛軍	Fuerza de Defensa de la Tierra	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 1447｜talk00.dat｜レコード 1671｜0x3D562｜同一内容 1件］	CLASES_Y_RANGOS	邪悪学園理事長	Director de la Academia Maligna	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 2677001｜talk00.dat｜レコード 953｜0x173F1｜同一内容 1件］	PERSONAJES_Y_UNIDADES	ヴィーネ	Vine	COINCIDENCIA_RESTABLECIDA	Coincidencia recuperada tras corrección editorial; no prueba todas las ocurrencias.
+［イベントID 2677011｜talk00.dat｜レコード 954｜0x175ED｜同一内容 1件］	PERSONAJES_Y_UNIDADES	ヴィーネ	Vine	COINCIDENCIA_RESTABLECIDA	Coincidencia recuperada tras corrección editorial; no prueba todas las ocurrencias.
+［イベントID 1701｜talk17_jp.dat｜レコード 447｜0x1A5D5｜同一内容 1件］	CLASES_Y_RANGOS	敏腕ディレクター	Directora competente	VARIANTE_CONTEXTUAL_CONSERVADA	competente directora, inversión sintáctica
+［イベントID 2003049｜talk17_jp.dat｜レコード 59｜0x5119｜同一内容 4件］	PERSONAJES_Y_UNIDADES	大家さん	Casera	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 1709｜talk17_jp.dat｜レコード 473｜0x1E340｜同一内容 1件］	PERSONAJES_Y_UNIDADES	勇者その１	Héroe n.º 1	COINCIDENCIA_RESTABLECIDA	Coincidencia recuperada tras corrección editorial; no prueba todas las ocurrencias.
+［イベントID 2003023｜talk17_jp.dat｜レコード 36｜0x4896｜同一内容 4件］	PERSONAJES_Y_UNIDADES	勇者その１	Héroe n.º 1	COINCIDENCIA_RESTABLECIDA	Coincidencia recuperada tras corrección editorial; no prueba todas las ocurrencias.
+［イベントID 1709｜talk17_jp.dat｜レコード 473｜0x1E340｜同一内容 1件］	CLASES_Y_RANGOS	元ワルガキ隊	Exmiembro de la pandilla	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 1706｜talk17_jp.dat｜レコード 467｜0x1D9FF｜同一内容 1件］	CLASES_Y_RANGOS	スタッフ	Personal	VARIANTE_CONTEXTUAL_CONSERVADA	miembros del equipo
+［イベントID 1803｜talk18_jp.dat｜レコード 451｜0x1AD2D｜同一内容 1件］	CLASES_Y_RANGOS	チビッコ	Pequeñín	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 1908｜talk19_jp.dat｜レコード 461｜0x1C5C2｜同一内容 1件］	CLASES_Y_RANGOS	チビッコ	Pequeñín	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 2001｜talk20_jp.dat｜レコード 447｜0x1A475｜同一内容 1件］	CLASES_Y_RANGOS	チビッコ	Pequeñín	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 2002｜talk20_jp.dat｜レコード 449｜0x1AD40｜同一内容 1件］	CLASES_Y_RANGOS	チビッコ	Pequeñín	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 2003｜talk20_jp.dat｜レコード 451｜0x1B1E9｜同一内容 1件］	CLASES_Y_RANGOS	チビッコ	Pequeñín	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 2004｜talk20_jp.dat｜レコード 453｜0x1B696｜同一内容 1件］	CLASES_Y_RANGOS	チビッコ	Pequeñín	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 2005｜talk20_jp.dat｜レコード 455｜0x1C04C｜同一内容 1件］	CLASES_Y_RANGOS	チビッコ	Pequeñín	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 2007｜talk20_jp.dat｜レコード 459｜0x1D646｜同一内容 1件］	CLASES_Y_RANGOS	チビッコ	Pequeñín	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 2003007｜talk17_jp.dat｜レコード 12｜0x3F31｜同一内容 4件］	CLASES_Y_RANGOS	チビッコ	Pequeñín	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 2003504｜talk17_jp.dat｜レコード 177｜0x8440｜同一内容 4件］	CLASES_Y_RANGOS	チビッコ	Pequeñín	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 2004｜talk20_jp.dat｜レコード 453｜0x1B696｜同一内容 1件］	PERSONAJES_Y_UNIDADES	地上げ屋	Especulador inmobiliario	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 2005｜talk20_jp.dat｜レコード 455｜0x1C04C｜同一内容 1件］	PERSONAJES_Y_UNIDADES	地上げ屋	Especulador inmobiliario	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 2006｜talk20_jp.dat｜レコード 457｜0x1C8FD｜同一内容 1件］	PERSONAJES_Y_UNIDADES	地上げ屋	Especulador inmobiliario	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 2003047｜talk17_jp.dat｜レコード 66｜0x5583｜同一内容 4件］	PERSONAJES_Y_UNIDADES	地上げ屋	Especulador inmobiliario	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 2003048｜talk17_jp.dat｜レコード 67｜0x55FA｜同一内容 4件］	PERSONAJES_Y_UNIDADES	地上げ屋	Especulador inmobiliario	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 2005｜talk20_jp.dat｜レコード 455｜0x1C04C｜同一内容 1件］	CLASES_Y_RANGOS	園長先生	Director de guardería	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 2003529｜talk17_jp.dat｜レコード 247｜0xC764｜同一内容 4件］	PERSONAJES_Y_UNIDADES	アイワード	Iward	COINCIDENCIA_RESTABLECIDA	Coincidencia recuperada tras corrección editorial; no prueba todas las ocurrencias.
+［イベントID 2003219｜talk17_jp.dat｜レコード 156｜0x754E｜同一内容 4件］	PERSONAJES_Y_UNIDADES	コーレス	Chorus	COINCIDENCIA_RESTABLECIDA	Coincidencia recuperada tras corrección editorial; no prueba todas las ocurrencias.
+［イベントID 1456｜talk00.dat｜レコード 1679｜0x43537｜DL_JP_00.EDAT］	PERSONAJES_Y_UNIDADES	ストライク	Strike	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 2003731｜talk17_jp.dat｜レコード 420｜0x15AF2｜同一内容 4件］	CLASES_Y_RANGOS	武器マニア	Fanático de las armas	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 1455｜talk00.dat｜レコード 1683｜0x3DE91｜同一内容 1件］	HABILIDADES	ファイア	Fuego	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 1456｜talk00.dat｜レコード 1685｜0x3DFA7｜同一内容 1件］	HABILIDADES	ファイア	Fuego	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 1453｜talk00.dat｜レコード 1648｜0x403B4｜DL_JP_00.EDAT］	HABILIDADES	ファイア	Fuego	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 1454｜talk00.dat｜レコード 1657｜0x41741｜DL_JP_00.EDAT］	HABILIDADES	ファイア	Fuego	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 1455｜talk00.dat｜レコード 1665｜0x420ED｜DL_JP_00.EDAT］	HABILIDADES	ファイア	Fuego	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 1475｜talk00.dat｜レコード 1673｜0x42BE8｜DL_JP_00.EDAT］	HABILIDADES	ファイア	Fuego	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 1475｜talk00.dat｜レコード 1675｜0x42D34｜DL_JP_00.EDAT］	HABILIDADES	ファイア	Fuego	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 1456｜talk00.dat｜レコード 1677｜0x43096｜DL_JP_00.EDAT］	HABILIDADES	ファイア	Fuego	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 1456｜talk00.dat｜レコード 1679｜0x43537｜DL_JP_00.EDAT］	HABILIDADES	ファイア	Fuego	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 1476｜talk00.dat｜レコード 1684｜0x4403B｜DL_JP_00.EDAT］	HABILIDADES	ファイア	Fuego	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 1470｜talk00.dat｜レコード 1726｜0x4AF93｜DL_JP_00.EDAT］	HABILIDADES	ファイア	Fuego	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 2002202｜talk01_jp.dat｜レコード 477｜0x185C1｜同一内容 13件］	HABILIDADES	ピンポンダッシュ	Timbre y fuga	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 2002202｜talk01_jp.dat｜レコード 478｜0x186C8｜同一内容 13件］	HABILIDADES	ピンポンダッシュ	Timbre y fuga	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 407｜talk04_jp.dat｜レコード 932｜0x2C0F2｜同一内容 1件］	HABILIDADES	ピンポンダッシュ	Timbre y fuga	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 2002911｜talk00.dat｜レコード 1004｜0x1993C｜同一内容 1件］	HABILIDADES	ピンポンダッシュ	Timbre y fuga	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 2002207｜talk01_jp.dat｜レコード 486｜0x18D57｜同一内容 13件］	HABILIDADES	ピンポンダッシュ	Timbre y fuga	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 2002207｜talk01_jp.dat｜レコード 487｜0x18E4E｜同一内容 13件］	HABILIDADES	ピンポンダッシュ	Timbre y fuga	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 2002911｜talk00.dat｜レコード 960｜0x19C95｜DL_JP_00.EDAT］	HABILIDADES	ピンポンダッシュ	Timbre y fuga	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 1428｜talk00.dat｜レコード 1638｜0x391C5｜同一内容 1件］	HABILIDADES	ゾンビ汁	Jugo zombi	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 1475｜talk00.dat｜レコード 1675｜0x42D34｜DL_JP_00.EDAT］	ARMAS_OBJETOS	地獄突き	Estocada infernal	COINCIDENCIA_RESTABLECIDA	Coincidencia recuperada tras corrección editorial; no prueba todas las ocurrencias.
+［イベントID 1451｜talk00.dat｜レコード 1643｜0x3F34C｜DL_JP_00.EDAT］	ARMAS_OBJETOS	銀河王者ベルト	Cinturón del campeón galáctico	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 604｜talk06_jp.dat｜レコード 926｜0x2BE07｜同一内容 1件］	ARMAS_OBJETOS	無敵シューズ	Zapatos invencibles	COINCIDENCIA_RESTABLECIDA	Coincidencia recuperada tras corrección editorial; no prueba todas las ocurrencias.
+［イベントID 1451｜talk00.dat｜レコード 1643｜0x3F34C｜DL_JP_00.EDAT］	ARMAS_OBJETOS	宇宙筋肉	Músculo cósmico	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 3034000｜talk00.dat｜レコード 1349｜0x2A8C5｜同一内容 1件］	ARMAS_OBJETOS	地図の切れ端	Fragmento de mapa	VARIANTE_CONTEXTUAL_CONSERVADA	fragmentos del mapa, plural e inversión
+［イベントID 2002079｜talk01_jp.dat｜レコード 224｜0x11B5D｜同一内容 17件］	ARMAS_OBJETOS	地図の切れ端	Fragmento de mapa	VARIANTE_CONTEXTUAL_CONSERVADA	fragmentos del mapa, plural e inversión
+［イベントID 2002673｜talk01_jp.dat｜レコード 248｜0x12267｜同一内容 17件］	ARMAS_OBJETOS	地図の切れ端	Fragmento de mapa	VARIANTE_CONTEXTUAL_CONSERVADA	fragmentos del mapa, plural e inversión
+［イベントID 2002674｜talk01_jp.dat｜レコード 249｜0x1231F｜同一内容 17件］	ARMAS_OBJETOS	地図の切れ端	Fragmento de mapa	VARIANTE_CONTEXTUAL_CONSERVADA	fragmentos del mapa, plural e inversión
+［イベントID 2002680｜talk01_jp.dat｜レコード 250｜0x123AC｜同一内容 17件］	ARMAS_OBJETOS	地図の切れ端	Fragmento de mapa	VARIANTE_CONTEXTUAL_CONSERVADA	fragmentos del mapa, plural e inversión
+［イベントID 1451｜talk00.dat｜レコード 1643｜0x3F34C｜DL_JP_00.EDAT］	ARMAS_OBJETOS	せくしーぱんつ	Braguitas sensuales	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 4500009｜talk00.dat｜レコード 1395｜0x2BE90｜同一内容 1件］	ARMAS_OBJETOS	乾燥ミミズ	Lombriz seca	VARIANTE_CONTEXTUAL_CONSERVADA	Lombrices Secas, plural
+［イベントID 1426｜talk00.dat｜レコード 1632｜0x37E3A｜同一内容 1件］	ARMAS_OBJETOS	ラーメン	Ramen	VARIANTE_CONTEXTUAL_CONSERVADA	fideos instantáneos, compuesto カップラーメン
+［イベントID 2701001｜talk00.dat｜レコード 1171｜0x2543F｜同一内容 1件］	ARMAS_OBJETOS	携帯電話	Teléfono móvil	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 2702001｜talk00.dat｜レコード 1172｜0x255B1｜同一内容 1件］	ARMAS_OBJETOS	携帯電話	Teléfono móvil	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 2702002｜talk00.dat｜レコード 1173｜0x2574D｜同一内容 1件］	ARMAS_OBJETOS	携帯電話	Teléfono móvil	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 2702003｜talk00.dat｜レコード 1174｜0x25916｜同一内容 1件］	ARMAS_OBJETOS	携帯電話	Teléfono móvil	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 2702004｜talk00.dat｜レコード 1175｜0x25A9A｜同一内容 1件］	ARMAS_OBJETOS	携帯電話	Teléfono móvil	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 2703001｜talk00.dat｜レコード 1176｜0x25BFA｜同一内容 1件］	ARMAS_OBJETOS	携帯電話	Teléfono móvil	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 2711001｜talk00.dat｜レコード 1177｜0x25DD4｜同一内容 1件］	ARMAS_OBJETOS	携帯電話	Teléfono móvil	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 2721001｜talk00.dat｜レコード 1178｜0x25EED｜同一内容 1件］	ARMAS_OBJETOS	携帯電話	Teléfono móvil	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 2722001｜talk00.dat｜レコード 1179｜0x2602E｜同一内容 1件］	ARMAS_OBJETOS	携帯電話	Teléfono móvil	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 2731001｜talk00.dat｜レコード 1180｜0x261A6｜同一内容 1件］	ARMAS_OBJETOS	携帯電話	Teléfono móvil	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 2732001｜talk00.dat｜レコード 1181｜0x2633A｜同一内容 1件］	ARMAS_OBJETOS	携帯電話	Teléfono móvil	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 2733001｜talk00.dat｜レコード 1182｜0x264EE｜同一内容 1件］	ARMAS_OBJETOS	携帯電話	Teléfono móvil	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 2734001｜talk00.dat｜レコード 1183｜0x266BD｜同一内容 1件］	ARMAS_OBJETOS	携帯電話	Teléfono móvil	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 2735001｜talk00.dat｜レコード 1184｜0x268E6｜同一内容 1件］	ARMAS_OBJETOS	携帯電話	Teléfono móvil	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 2736001｜talk00.dat｜レコード 1185｜0x26A70｜同一内容 1件］	ARMAS_OBJETOS	携帯電話	Teléfono móvil	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 2791001｜talk00.dat｜レコード 1186｜0x26C39｜同一内容 1件］	ARMAS_OBJETOS	携帯電話	Teléfono móvil	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 2792001｜talk00.dat｜レコード 1187｜0x26D0A｜同一内容 1件］	ARMAS_OBJETOS	携帯電話	Teléfono móvil	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 2793001｜talk00.dat｜レコード 1188｜0x26E18｜同一内容 1件］	ARMAS_OBJETOS	携帯電話	Teléfono móvil	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 2799001｜talk00.dat｜レコード 1189｜0x26EF3｜同一内容 1件］	ARMAS_OBJETOS	携帯電話	Teléfono móvil	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 3033104｜talk00.dat｜レコード 1334｜0x29F34｜同一内容 1件］	CENTRAL	アイテム界	Mundo de los Objetos	VARIANTE_CONTEXTUAL_CONSERVADA	plural Mundos de los Objetos / sus mundos, decisión V81
+［イベントID 3033110｜talk00.dat｜レコード 1340｜0x2A34A｜同一内容 1件］	CENTRAL	アイテム界	Mundo de los Objetos	VARIANTE_CONTEXTUAL_CONSERVADA	plural Mundos de los Objetos / sus mundos, decisión V81
+［イベントID 2002039｜talk01_jp.dat｜レコード 114｜0xD4FD｜同一内容 17件］	CENTRAL	アイテム界	Mundo de los Objetos	VARIANTE_CONTEXTUAL_CONSERVADA	plural Mundos de los Objetos / sus mundos, decisión V81
+［イベントID 2002422｜talk01_jp.dat｜レコード 842｜0x2158D｜同一内容 17件］	CENTRAL	修羅の国	Tierra de los Shura	VARIANTE_CONTEXTUAL_CONSERVADA	esta tierra, deíctico situado en Tierra de los Shura
+［イベントID 2002881｜talk01_jp.dat｜レコード 865｜0x22481｜同一内容 13件］	CENTRAL	ウェポンマスタリー	Dominio de armas	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 2002882｜talk01_jp.dat｜レコード 866｜0x227C5｜同一内容 13件］	CENTRAL	ウェポンマスタリー	Dominio de armas	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 2002883｜talk01_jp.dat｜レコード 867｜0x228F0｜同一内容 13件］	CENTRAL	ウェポンマスタリー	Dominio de armas	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 2002884｜talk01_jp.dat｜レコード 868｜0x22B6D｜同一内容 13件］	CENTRAL	ウェポンマスタリー	Dominio de armas	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 2002885｜talk01_jp.dat｜レコード 869｜0x22E61｜同一内容 13件］	CENTRAL	ウェポンマスタリー	Dominio de armas	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 2002887｜talk01_jp.dat｜レコード 871｜0x2358D｜同一内容 13件］	CENTRAL	ウェポンマスタリー	Dominio de armas	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 2002733｜talk01_jp.dat｜レコード 910｜0x2740B｜同一内容 13件］	CENTRAL	ウェポンマスタリー	Dominio de armas	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 2003733｜talk17_jp.dat｜レコード 422｜0x16025｜同一内容 4件］	CENTRAL	ウェポンマスタリー	Dominio de armas	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 2003881｜talk17_jp.dat｜レコード 438｜0x18D28｜同一内容 4件］	CENTRAL	ウェポンマスタリー	Dominio de armas	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 2003882｜talk17_jp.dat｜レコード 439｜0x1906B｜同一内容 4件］	CENTRAL	ウェポンマスタリー	Dominio de armas	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 2003883｜talk17_jp.dat｜レコード 440｜0x19199｜同一内容 4件］	CENTRAL	ウェポンマスタリー	Dominio de armas	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 2003884｜talk17_jp.dat｜レコード 441｜0x19419｜同一内容 4件］	CENTRAL	ウェポンマスタリー	Dominio de armas	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 2003885｜talk17_jp.dat｜レコード 442｜0x19710｜同一内容 4件］	CENTRAL	ウェポンマスタリー	Dominio de armas	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 2003887｜talk17_jp.dat｜レコード 444｜0x19E5C｜同一内容 4件］	CENTRAL	ウェポンマスタリー	Dominio de armas	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 2002491｜talk01_jp.dat｜レコード 107｜0xC233｜同一内容 17件］	CENTRAL	不思議な小部屋	sala misteriosa	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 2002807｜talk01_jp.dat｜レコード 115｜0xD731｜同一内容 17件］	CENTRAL	不思議な小部屋	sala misteriosa	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 2002533｜talk01_jp.dat｜レコード 123｜0xDD8B｜同一内容 17件］	CENTRAL	不思議な小部屋	sala misteriosa	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 2002541｜talk01_jp.dat｜レコード 131｜0xE1FD｜同一内容 17件］	CENTRAL	不思議な小部屋	sala misteriosa	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 121｜talk01_jp.dat｜レコード 951｜0x2ED7A｜同一内容 1件］	CENTRAL	ゲームオーバー	Fin de la partida	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 2002019｜talk01_jp.dat｜レコード 68｜0xA1AC｜同一内容 13件］	CENTRAL	ゲームオーバー	Fin de la partida	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 2002721｜talk01_jp.dat｜レコード 897｜0x249BB｜同一内容 13件］	CENTRAL	ゲームオーバー	Fin de la partida	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 2002019｜talk17_jp.dat｜レコード 216｜0xAB7B｜同一内容 4件］	CENTRAL	ゲームオーバー	Fin de la partida	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
+［イベントID 2003721｜talk17_jp.dat｜レコード 409｜0x136BF｜同一内容 4件］	CENTRAL	ゲームオーバー	Fin de la partida	PENDIENTE_DE_CLASIFICACION	Requiere cotejo individual; no se presume error.
