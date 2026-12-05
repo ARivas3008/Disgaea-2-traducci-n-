@@ -32,3 +32,8 @@ El [módulo de ingeniería inversa START JP](rom_hacking/start_jp/README.md) con
 ## V93-S01 — Consolidación de sistema (estática)
 
 [Aplicador, resultados y reproducción](rom_hacking/v93_s01/README.md). Procesadas realmente 3.807/6.108 entradas de sistema en la variante experimental; modo predeterminado 2.702/6.108 con las 1.105 variables aisladas. Los 42 glifos V91-P02 coinciden por SHA-256; cinco variantes DLC y 18 EDAT se reconstruyen con campos divergentes conservados. Pruebas de título en PPSSPP detectaron etiquetas incorrectas: **no se declara certificación del motor ni 100 % de localización**. No se integraron deltas narrativos ni gráficos históricos en este lote. 
+
+
+## V93-S02 — Corrección de compresión LZS
+
+[Aplicador y QA](rom_hacking/v93_s02/README.md). La recompresión exacta de los seis START originales y las pruebas comparativas en PPSSPP corrigen la regresión de selección de cadenas V93-S01. Los 3.807 candidatos y 42 glifos se integran en la candidata completa; el título y la apertura de configuración se verificaron, con recortes/solapamientos de interfaz pendientes. Cinco variantes y 18 EDAT reconstruidos estáticamente. No se declara cierre integral ni validación de todos los menús.
