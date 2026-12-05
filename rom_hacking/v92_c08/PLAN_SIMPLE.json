@@ -412,28 +412,77 @@
       "es": "【Tutorial: geoefectos】 Las casillas de colores del mapa se llaman «Geopaneles». Los símbolos que hay en el mapa se llaman «Geosímbolos㍉». Por ejemplo, si un geosímbolo㍉ de ataque +50 % está sobre un panel rojo, los personajes situados en paneles rojos reciben una bonificación de ataque del +50 %. Algunos geosímbolos㍉ tienen efectos perjudiciales y otros pueden aprovecharse. Para principiantes, lo más seguro es destruir los perjudiciales. Al destruir un geosímbolo㍉, los geopaneles cambian de color o desaparecen. Si combinas bien los cambios de color y eliminas todos los geopaneles, recibirás la bonificación por eliminación total. Por cierto, puedes activar o desactivar la visualización de geopaneles con el botón SELECT.",
       "es_fnv": "0b274860",
       "label": "Axel"
+    },
+    {
+      "key": "DLC12|2002902|talk00.dat|956|0x19A83",
+      "jp_fnv": "37513037",
+      "jp_lines": 3,
+      "es": "Papá y Mamá me tratan estupendamente, miau. [￥] ¡A Toro también le gustaría tener unos padres así, miau!",
+      "es_fnv": "497db842",
+      "label": "Toro"
+    },
+    {
+      "key": "DLC12|2002904|talk00.dat|958|0x19B8B",
+      "jp_fnv": "e748fc95",
+      "jp_lines": 3,
+      "es": "¡La comida que prepara Hanako está requetebuena, miau! ¡Espero con muchísima ilusión la comida de cada día, miau! [￥]",
+      "es_fnv": "bc4d5708",
+      "label": "Toro"
+    },
+    {
+      "key": "DLC13|2671001|talk00.dat|897|0x16DE9",
+      "jp_fnv": "806718eb",
+      "jp_lines": 7,
+      "es": "¡Hola, miau! ¿Están enamorados, miau? He traído un regalo maravilloso para quienes albergan en su corazón un amor puro, miau. ¡Se llama «Arco de Toro»! ¡Con esto conquistarán de un flechazo el corazón de esa persona, miau! [￥] ¡Me encantaría que lo usaran, miau!",
+      "es_fnv": "92f02b8c",
+      "label": "Toro"
+    },
+    {
+      "key": "DLC13|2673001|talk00.dat|903|0x1724D",
+      "jp_fnv": "798f2ac8",
+      "jp_lines": 10,
+      "es": "¡Hola, miau! ¿Nunca han deseado obtener el poder de vencer de un solo golpe, miau? Para ustedes, hoy he venido a regalarles el «Hacha de Toro», miau. Es pesada, pero ¡tiene una potencia extraordinaria! ¡Es dorada, reluciente y muy lujosa, miau! [￥] ¿Les gustaría llevarla consigo a la batalla, miau?",
+      "es_fnv": "a1fff802",
+      "label": "Toro"
     }
   ],
-  "blocked": [
+  "blocked": [],
+  "excluded_editorial_keys": [
     [
-      "DLC12|2002902|talk00.dat|956|0x19A83",
-      "トロ：",
-      "Toro: Papá y Mamá me tratan estupendamente, miau. [￥] ¡A Toro también le gustaría tener unos padres "
+      "talk01_jp.dat",
+      "355",
+      "2002131",
+      "0x15796"
     ],
     [
-      "DLC12|2002904|talk00.dat|958|0x19B8B",
-      "トロ：",
-      "Toro: ¡La comida que prepara Hanako está requetebuena, miau! ¡Espero con muchísima ilusión la comida"
+      "talk01_jp.dat",
+      "356",
+      "2002131",
+      "0x15849"
     ],
     [
-      "DLC13|2671001|talk00.dat|897|0x16DE9",
-      "トロ：",
-      "Toro: ¡Hola, miau! ¿Están enamorados, miau? He traído un regalo maravilloso para quienes albergan en"
+      "talk00.dat",
+      "941",
+      "2671001",
+      "0x16EC3"
     ],
     [
-      "DLC13|2673001|talk00.dat|903|0x1724D",
-      "トロ：",
-      "Toro: ¡Hola, miau! ¿Nunca han deseado obtener el poder de vencer de un solo golpe, miau? Para ustede"
+      "talk00.dat",
+      "947",
+      "2673001",
+      "0x17155"
+    ],
+    [
+      "talk01_jp.dat",
+      "595",
+      "2002266",
+      "0x1B8EC"
+    ],
+    [
+      "talk00.dat",
+      "895",
+      "2670011",
+      "0x16CD8"
     ]
   ]
 }
