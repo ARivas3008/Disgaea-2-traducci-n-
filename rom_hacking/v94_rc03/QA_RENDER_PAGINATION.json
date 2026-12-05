@@ -1,0 +1,54 @@
+{
+  "version": "V94-RC03-probe",
+  "scope": "diagnostic only; event 101 record 920 first 3 original groups, 4 pages; not a release",
+  "editorial_base": "V90-P09",
+  "runtime": {
+    "emulator": "PPSSPP 1.20.4 Linux",
+    "ignore_bad_memory_access": false,
+    "invalid_accesses": 0,
+    "first_two_groups": "Adell: displayed 2 and 3 lines respectively, no duplicated characters or clipping",
+    "third_group": "Mamá: 3 lines followed by 1 line after Circle; same name and portrait, previous page cleared",
+    "frame_skip": 3
+  },
+  "hashes": {
+    "original_pack": "9fdf5b66163047b999d84519a8e26d4c1405a4471d3bed3b1c1b9183f1d68812",
+    "probe_pack": "f3a183919c9415798ce8807c1e8448481321f6dc5ddc34f437400c46a1d880c3",
+    "source_start_decoded": "dbb1b6429dd6c91b520a97a4e92b3555daf22d47d63004ebebc852b1f1604869",
+    "probe_start_decoded": "d9a917a9d881c6ce8e3f6b28259178aeed59a0360f529f4b06bf2a722158ae1e",
+    "probe_start_compressed": "abcc9ec119c3a9696780924529409db7ef6c7034681ba4629a01469f8b9aacdb",
+    "probe_iso": "9192c4009e6801a61f5adddba2deb05cdcc480d4b423984942f8f3ef4bdb42c6"
+  },
+  "render": {
+    "alias_count": 90,
+    "source": "existing fontB glyph IDs and metrics, private double-byte slots; Japanese glyphs untouched",
+    "observed_advance_px": "approximately 15",
+    "max_characters_per_line": 27,
+    "max_rows": 3,
+    "control_01": "line",
+    "control_02": "confirmed wait and clear including inserted continuation",
+    "control_03": "original retained"
+  },
+  "space": {
+    "original_event_bytes": 2774,
+    "full_event_doublebyte_candidate_bytes": 5432,
+    "additional_bytes": 2658,
+    "consecutive_duplicate_body_bytes_available": 619,
+    "probe_increase": 221,
+    "probe_talk_size": 202363,
+    "original_talk_size": 202734,
+    "original_member_offsets_preserved": true
+  },
+  "limits": [
+    "Fixed-width tracking is too wide for final typography. FTD-based 7px model not observed at runtime for double-byte aliases.",
+    "Only 3 groups tested; remaining historical translated records not included in this diagnostic ISO; RC02 not replaced.",
+    "Full event will not fit original TALK01 footprint with current method. Need proportional native renderer/compact encoding and safe memory layout.",
+    "Published probe script mirrors local tested logic; independent CLI execution not yet verified.",
+    "No Windows executable produced for this diagnostic."
+  ],
+  "evidence": [
+    "probe_fixed27_first.png",
+    "probe_fixed27_second.png",
+    "probe_fixed27_mama_page1.png",
+    "probe_fixed27_mama_page2.png"
+  ]
+}
