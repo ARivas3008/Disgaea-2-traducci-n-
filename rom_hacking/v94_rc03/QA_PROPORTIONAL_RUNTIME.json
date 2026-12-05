@@ -1,0 +1,68 @@
+{
+  "version": "V94-RC03-proportional-runtime",
+  "status": "runtime proof, not persistent ISO/EXE release",
+  "game": "ULJS00183 v1.02",
+  "emulator": "PPSSPP 1.20.4 Linux JIT",
+  "editorial_base": "V90-P09",
+  "test_iso": "probe_fixed27.iso",
+  "renderer": {
+    "glyph_draw": "0x088A7ED8",
+    "cursor_load": "0x088A9D1C",
+    "cursor_add": "0x088A9D20",
+    "fontB_ftd_global_pointer": "0x08C55BC8",
+    "observed_fontB_ftd": "0x09640D00",
+    "private_lead": 240,
+    "ftd_index": "0x2360 + unsigned trail",
+    "advance": "15 - (FTD[index] >> 8); for private lead 0xF0 only; fallback to original advance on null table or high byte >= 15",
+    "original_site_hex": "c801a38f21a8a302",
+    "patched_site_hex": "0004200a00000000",
+    "temporary_ram_cave": "0x08801000",
+    "hook_bytes": 72,
+    "hook_sha256": "1a4329aef856794757e78e0aeb58e734909da824a3d7e99869dc6fa18bf38a02"
+  },
+  "measurements": {
+    "string": "La Pucelle",
+    "fixed_ink_span_px": 140,
+    "proportional_ink_span_px": 70,
+    "proportional_cursor_advance_px": 73,
+    "iiii_cursor_advance_px": 20,
+    "mmmm_cursor_advance_px": 32,
+    "original_japanese_dark_pixel_count": 1165,
+    "hook_japanese_dark_pixel_count": 1165,
+    "japanese_dark_pixel_mask_difference": 0,
+    "invalid_memory_access_messages": 0,
+    "bad_execution_address_messages": 0
+  },
+  "evidence": {
+    "before": {
+      "file": "proportional_before.png",
+      "sha256": "a67a5d1a9d47c4c9cf1c5a0224455ef2a7094d585d15c966fbf08fa13054d728"
+    },
+    "after": {
+      "file": "proportional_after.png",
+      "sha256": "3e0e85bb77ace39621a9e7d54db4206e8cb70ba018d3161f1ebc9b2521253aac"
+    },
+    "v90_phrase": {
+      "file": "proportional_v90_phrase.png",
+      "sha256": "f7183c6d93a0b09093712648c605a001a896594848d6bcac564e6e82ca53347a",
+      "text": "¿Dónde me hallo?",
+      "note": "temporary injection into current dialogue buffer; speaker in screenshot is not intended editorial speaker"
+    },
+    "jp_hook": {
+      "file": "proportional_jp_hook.png",
+      "sha256": "6da27773cbb63d23fc083dea3a01371b11ad1f35846f0554d5e46302ecb8f317"
+    },
+    "jp_original": {
+      "file": "proportional_jp_original.png",
+      "sha256": "f8a9d5c22b8223033f819f8202300462da96d618bacd597e726e5470955bfced"
+    }
+  },
+  "limits": [
+    "Original EBOOT is encrypted PSP container; BOOT.BIN zero-filled. No permanent patch of EBOOT or full ROM produced.",
+    "Temporary memory hook uses an observed empty RAM area, not a certified persistent executable region.",
+    "Runtime debugger operations were performed directly; independent published CLI not yet executed.",
+    "Only private F0 glyphs affected; other fullwidth/ASCII paths unchanged. Need full alias coverage and renderer tests.",
+    "Repagination using measured proportional metrics, complete event 101 and accumulated record reinsertion remain pending.",
+    "No standalone Windows installer for RC03 yet. RC02 remains defective for dialogue rendering."
+  ]
+}
