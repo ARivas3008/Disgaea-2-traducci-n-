@@ -1,0 +1,605 @@
+{
+  "version": "V92-C09/C10-r03",
+  "master_blob": "95feb2905f2f15e8c5ab4dd67d56ef2b9c945a45",
+  "candidate_blob": "d53c392bfab84b84e68313af6ffe357de5debe7d",
+  "entries": [
+    {
+      "section": "CMTMS",
+      "event": "1415",
+      "resource": "talk00.dat",
+      "record": "1610",
+      "offset": "0x34EB6",
+      "assessment": "turn_count_mismatch",
+      "type": "scene",
+      "groups": [
+        {
+          "jp": [
+            "ど、どうだ……！？"
+          ],
+          "es": "¡¿Q-qué te parece...?!"
+        },
+        {
+          "jp": [
+            "………………。"
+          ],
+          "es": "..."
+        },
+        {
+          "jp": [
+            "消えちまった……。"
+          ],
+          "es": "Ha desaparecido..."
+        },
+        {
+          "jp": [
+            "せっかくじゃから、お笑い系の魔女を",
+            "見たかったのじゃが……。"
+          ],
+          "es": "Ya que estábamos aquí, me habría gustado ver a la bruja cómica..."
+        },
+        {
+          "jp": [
+            "封印とは、元の人格までも抑え込むのか。",
+            "ああはなりたくないものじゃのぅ……。"
+          ],
+          "es": "¿Los sellos llegan hasta el punto de reprimir la personalidad original? No quisiera acabar de esa manera..."
+        },
+        {
+          "jp": [
+            "お？　何か落ちてるぞ。"
+          ],
+          "es": "¿Oh? Hay algo en el suelo."
+        },
+        {
+          "jp": [
+            "……しゃべらなくても、落としてったもんは",
+            "しっかり、お笑い系だな。"
+          ],
+          "es": "...Aunque no haya dicho una palabra, lo que ha dejado caer sí que tiene su gracia."
+        },
+        {
+          "jp": [
+            "うむ。敵ながら、あっぱれなやつ。"
+          ],
+          "es": "Así es. Aun siendo nuestra enemiga, merece elogio."
+        }
+      ],
+      "groups_per_editorial_turn": [
+        1,
+        1,
+        1,
+        2,
+        2,
+        1
+      ]
+    },
+    {
+      "section": "EXTRA",
+      "event": "1471",
+      "resource": "talk00.dat",
+      "record": "1715",
+      "offset": "0x3EDE1",
+      "assessment": "turn_count_mismatch",
+      "type": "demo",
+      "face_id": 420,
+      "native_numeric_line_preserved": "４２０",
+      "jp_native_lines": [
+        "デモ　１４７１",
+        "４２０",
+        "戦闘前イベントです。",
+        "テスト",
+        "テスト",
+        "テスト",
+        "テスト",
+        "テスト",
+        "テスト",
+        "テスト",
+        "テスト",
+        "テスト"
+      ],
+      "es_native_lines": [
+        "Demo 1471",
+        null,
+        "Evento previo al combate.",
+        "Prueba",
+        "Prueba",
+        "Prueba",
+        "Prueba",
+        "Prueba",
+        "Prueba",
+        "Prueba",
+        "Prueba",
+        "Prueba"
+      ]
+    },
+    {
+      "section": "EXTRA",
+      "event": "1472",
+      "resource": "talk00.dat",
+      "record": "1717",
+      "offset": "0x3EEE5",
+      "assessment": "turn_count_mismatch",
+      "type": "demo",
+      "face_id": 420,
+      "native_numeric_line_preserved": "４２０",
+      "jp_native_lines": [
+        "デモ　１４７２",
+        "４２０",
+        "戦闘後イベントです。",
+        "テスト",
+        "テスト",
+        "テスト"
+      ],
+      "es_native_lines": [
+        "Demo 1472",
+        null,
+        "Evento posterior al combate.",
+        "Prueba",
+        "Prueba",
+        "Prueba"
+      ]
+    },
+    {
+      "section": "EXTRA",
+      "event": "1473",
+      "resource": "talk00.dat",
+      "record": "1719",
+      "offset": "0x3EFA9",
+      "assessment": "turn_count_mismatch",
+      "type": "demo",
+      "face_id": 430,
+      "native_numeric_line_preserved": "４３０",
+      "jp_native_lines": [
+        "デモ　１４７３",
+        "４３０",
+        "戦闘前イベントです。",
+        "テスト",
+        "テスト",
+        "テスト",
+        "テスト",
+        "テスト",
+        "テスト",
+        "テスト",
+        "テスト",
+        "テスト"
+      ],
+      "es_native_lines": [
+        "Demo 1473",
+        null,
+        "Evento previo al combate.",
+        "Prueba",
+        "Prueba",
+        "Prueba",
+        "Prueba",
+        "Prueba",
+        "Prueba",
+        "Prueba",
+        "Prueba",
+        "Prueba"
+      ]
+    },
+    {
+      "section": "EXTRA",
+      "event": "1474",
+      "resource": "talk00.dat",
+      "record": "1721",
+      "offset": "0x3F0AD",
+      "assessment": "turn_count_mismatch",
+      "type": "demo",
+      "face_id": 430,
+      "native_numeric_line_preserved": "４３０",
+      "jp_native_lines": [
+        "デモ　１４７４",
+        "４３０",
+        "戦闘後イベントです。",
+        "テスト",
+        "テスト",
+        "テスト"
+      ],
+      "es_native_lines": [
+        "Demo 1474",
+        null,
+        "Evento posterior al combate.",
+        "Prueba",
+        "Prueba",
+        "Prueba"
+      ]
+    },
+    {
+      "section": "EXTRA",
+      "event": "1475",
+      "resource": "talk00.dat",
+      "record": "1723",
+      "offset": "0x3F171",
+      "assessment": "turn_count_mismatch",
+      "type": "demo",
+      "face_id": 440,
+      "native_numeric_line_preserved": "４４０",
+      "jp_native_lines": [
+        "デモ　１４７５",
+        "４４０",
+        "戦闘前イベントです。",
+        "テスト",
+        "テスト",
+        "テスト",
+        "テスト",
+        "テスト",
+        "テスト",
+        "テスト",
+        "テスト",
+        "テスト"
+      ],
+      "es_native_lines": [
+        "Demo 1475",
+        null,
+        "Evento previo al combate.",
+        "Prueba",
+        "Prueba",
+        "Prueba",
+        "Prueba",
+        "Prueba",
+        "Prueba",
+        "Prueba",
+        "Prueba",
+        "Prueba"
+      ]
+    },
+    {
+      "section": "EXTRA",
+      "event": "1476",
+      "resource": "talk00.dat",
+      "record": "1725",
+      "offset": "0x3F275",
+      "assessment": "turn_count_mismatch",
+      "type": "demo",
+      "face_id": 440,
+      "native_numeric_line_preserved": "４４０",
+      "jp_native_lines": [
+        "デモ　１４７６",
+        "４４０",
+        "戦闘後イベントです。",
+        "テスト",
+        "テスト",
+        "テスト"
+      ],
+      "es_native_lines": [
+        "Demo 1476",
+        null,
+        "Evento posterior al combate.",
+        "Prueba",
+        "Prueba",
+        "Prueba"
+      ]
+    },
+    {
+      "section": "EXTRA",
+      "event": "1477",
+      "resource": "talk00.dat",
+      "record": "1727",
+      "offset": "0x3F339",
+      "assessment": "turn_count_mismatch",
+      "type": "demo",
+      "face_id": 450,
+      "native_numeric_line_preserved": "４５０",
+      "jp_native_lines": [
+        "デモ　１４７７",
+        "４５０",
+        "戦闘前イベントです。",
+        "テスト",
+        "テスト",
+        "テスト",
+        "テスト",
+        "テスト",
+        "テスト",
+        "テスト",
+        "テスト",
+        "テスト"
+      ],
+      "es_native_lines": [
+        "Demo 1477",
+        null,
+        "Evento previo al combate.",
+        "Prueba",
+        "Prueba",
+        "Prueba",
+        "Prueba",
+        "Prueba",
+        "Prueba",
+        "Prueba",
+        "Prueba",
+        "Prueba"
+      ]
+    },
+    {
+      "section": "EXTRA",
+      "event": "1478",
+      "resource": "talk00.dat",
+      "record": "1729",
+      "offset": "0x3F43D",
+      "assessment": "turn_count_mismatch",
+      "type": "demo",
+      "face_id": 450,
+      "native_numeric_line_preserved": "４５０",
+      "jp_native_lines": [
+        "デモ　１４７８",
+        "４５０",
+        "戦闘後イベントです。",
+        "テスト",
+        "テスト",
+        "テスト"
+      ],
+      "es_native_lines": [
+        "Demo 1478",
+        null,
+        "Evento posterior al combate.",
+        "Prueba",
+        "Prueba",
+        "Prueba"
+      ]
+    },
+    {
+      "section": "EXTRA",
+      "event": "1479",
+      "resource": "talk00.dat",
+      "record": "1731",
+      "offset": "0x3F501",
+      "assessment": "turn_count_mismatch",
+      "type": "demo",
+      "face_id": 460,
+      "native_numeric_line_preserved": "４６０",
+      "jp_native_lines": [
+        "デモ　１４７９",
+        "４６０",
+        "戦闘前イベントです。",
+        "テスト",
+        "テスト",
+        "テスト",
+        "テスト",
+        "テスト",
+        "テスト",
+        "テスト",
+        "テスト",
+        "テスト"
+      ],
+      "es_native_lines": [
+        "Demo 1479",
+        null,
+        "Evento previo al combate.",
+        "Prueba",
+        "Prueba",
+        "Prueba",
+        "Prueba",
+        "Prueba",
+        "Prueba",
+        "Prueba",
+        "Prueba",
+        "Prueba"
+      ]
+    },
+    {
+      "section": "EXTRA",
+      "event": "1480",
+      "resource": "talk00.dat",
+      "record": "1733",
+      "offset": "0x3F605",
+      "assessment": "turn_count_mismatch",
+      "type": "demo",
+      "face_id": 460,
+      "native_numeric_line_preserved": "４６０",
+      "jp_native_lines": [
+        "デモ　１４８０",
+        "４６０",
+        "戦闘後イベントです。",
+        "テスト",
+        "テスト",
+        "テスト"
+      ],
+      "es_native_lines": [
+        "Demo 1480",
+        null,
+        "Evento posterior al combate.",
+        "Prueba",
+        "Prueba",
+        "Prueba"
+      ]
+    },
+    {
+      "section": "EXTRA",
+      "event": "1481",
+      "resource": "talk00.dat",
+      "record": "1735",
+      "offset": "0x3F6C9",
+      "assessment": "turn_count_mismatch",
+      "type": "demo",
+      "face_id": 470,
+      "native_numeric_line_preserved": "４７０",
+      "jp_native_lines": [
+        "デモ　１４８１",
+        "４７０",
+        "戦闘前イベントです。",
+        "テスト",
+        "テスト",
+        "テスト",
+        "テスト",
+        "テスト",
+        "テスト",
+        "テスト",
+        "テスト",
+        "テスト"
+      ],
+      "es_native_lines": [
+        "Demo 1481",
+        null,
+        "Evento previo al combate.",
+        "Prueba",
+        "Prueba",
+        "Prueba",
+        "Prueba",
+        "Prueba",
+        "Prueba",
+        "Prueba",
+        "Prueba",
+        "Prueba"
+      ]
+    },
+    {
+      "section": "EXTRA",
+      "event": "1482",
+      "resource": "talk00.dat",
+      "record": "1737",
+      "offset": "0x3F7CD",
+      "assessment": "turn_count_mismatch",
+      "type": "demo",
+      "face_id": 470,
+      "native_numeric_line_preserved": "４７０",
+      "jp_native_lines": [
+        "デモ　１４８２",
+        "４７０",
+        "戦闘後イベントです。",
+        "テスト",
+        "テスト",
+        "テスト"
+      ],
+      "es_native_lines": [
+        "Demo 1482",
+        null,
+        "Evento posterior al combate.",
+        "Prueba",
+        "Prueba",
+        "Prueba"
+      ]
+    },
+    {
+      "section": "EXTRA",
+      "event": "1483",
+      "resource": "talk00.dat",
+      "record": "1739",
+      "offset": "0x3F891",
+      "assessment": "turn_count_mismatch",
+      "type": "demo",
+      "face_id": 480,
+      "native_numeric_line_preserved": "４８０",
+      "jp_native_lines": [
+        "デモ　１４８３",
+        "４８０",
+        "戦闘前イベントです。",
+        "テスト",
+        "テスト",
+        "テスト",
+        "テスト",
+        "テスト",
+        "テスト",
+        "テスト",
+        "テスト",
+        "テスト"
+      ],
+      "es_native_lines": [
+        "Demo 1483",
+        null,
+        "Evento previo al combate.",
+        "Prueba",
+        "Prueba",
+        "Prueba",
+        "Prueba",
+        "Prueba",
+        "Prueba",
+        "Prueba",
+        "Prueba",
+        "Prueba"
+      ]
+    },
+    {
+      "section": "EXTRA",
+      "event": "1484",
+      "resource": "talk00.dat",
+      "record": "1741",
+      "offset": "0x3F995",
+      "assessment": "turn_count_mismatch",
+      "type": "demo",
+      "face_id": 480,
+      "native_numeric_line_preserved": "４８０",
+      "jp_native_lines": [
+        "デモ　１４８４",
+        "４８０",
+        "戦闘後イベントです。",
+        "テスト",
+        "テスト",
+        "テスト"
+      ],
+      "es_native_lines": [
+        "Demo 1484",
+        null,
+        "Evento posterior al combate.",
+        "Prueba",
+        "Prueba",
+        "Prueba"
+      ]
+    },
+    {
+      "section": "EXTRA",
+      "event": "1485",
+      "resource": "talk00.dat",
+      "record": "1743",
+      "offset": "0x3FA59",
+      "assessment": "turn_count_mismatch",
+      "type": "demo",
+      "face_id": 490,
+      "native_numeric_line_preserved": "４９０",
+      "jp_native_lines": [
+        "デモ　１４８５",
+        "４９０",
+        "戦闘前イベントです。",
+        "テスト",
+        "テスト",
+        "テスト",
+        "テスト",
+        "テスト",
+        "テスト",
+        "テスト",
+        "テスト",
+        "テスト"
+      ],
+      "es_native_lines": [
+        "Demo 1485",
+        null,
+        "Evento previo al combate.",
+        "Prueba",
+        "Prueba",
+        "Prueba",
+        "Prueba",
+        "Prueba",
+        "Prueba",
+        "Prueba",
+        "Prueba",
+        "Prueba"
+      ]
+    },
+    {
+      "section": "EXTRA",
+      "event": "1486",
+      "resource": "talk00.dat",
+      "record": "1745",
+      "offset": "0x3FB5D",
+      "assessment": "turn_count_mismatch",
+      "type": "demo",
+      "face_id": 490,
+      "native_numeric_line_preserved": "４９０",
+      "jp_native_lines": [
+        "デモ　１４８６",
+        "４９０",
+        "戦闘後イベントです。",
+        "テスト",
+        "テスト",
+        "テスト"
+      ],
+      "es_native_lines": [
+        "Demo 1486",
+        null,
+        "Evento posterior al combate.",
+        "Prueba",
+        "Prueba",
+        "Prueba"
+      ]
+    }
+  ]
+}
