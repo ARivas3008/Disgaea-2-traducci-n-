@@ -22,12 +22,76 @@
       "label": "Interlocutor no identificado (rostro 2903)"
     },
     {
+      "key": "CMEPA|2608011|talk00.dat|830|0x12D84",
+      "jp_fnv": "5959a0c9",
+      "jp_lines": 4,
+      "es": "¡Ya tengo el puesto de protagonista! ¡Comienza el nuevo programa «Etna, la bella chica mágica»! ¡No se lo pierdan la semana que viene! ¡Aterrizaje mágico en tu corazón! [￥]",
+      "es_fnv": "9f827b9a",
+      "label": "Interlocutor no identificado [Etna por contexto]"
+    },
+    {
+      "key": "CMFPA|2609011|talk00.dat|833|0x12F64",
+      "jp_fnv": "a6752ae6",
+      "jp_lines": 4,
+      "es": "¡Lo hemos conseguido! ¡Es la victoria del amor! ¡Nuevo programa: «Flonne Justicia, el ángel del amor»! ¡No se lo pierdan la semana que viene! Lleven siempre el amor y la justicia en su corazón... [￥]",
+      "es_fnv": "8362ef22",
+      "label": "Interlocutor no identificado [Flonne por contexto]"
+    },
+    {
       "key": "PSP|1723|talk17_jp.dat|460|0x1C6FE",
       "jp_fnv": "8f226673",
       "jp_lines": 2,
       "es": "¿Quiere saberlo, miau? Al señor Axel se lo enseñaré gratis, miau. [￥]",
       "es_fnv": "9b3408ad",
       "label": "Interlocutor no identificado (rostro 3020)"
+    },
+    {
+      "key": "EXTRA|2607001|talk00.dat|826|0x12B0C",
+      "jp_fnv": "120b9d7b",
+      "jp_lines": 3,
+      "es": "Llevaba tiempo queriendo decírtelo... Adellcito, eres exactamente mi tipo. [￥] Por favor, seamos amigos muy, muy íntimos. [￥]",
+      "es_fnv": "8f20f24c",
+      "label": null
+    },
+    {
+      "key": "EXTRA|2607011|talk00.dat|827|0x12BA3",
+      "jp_fnv": "2a578a34",
+      "jp_lines": 3,
+      "es": "¡Bieeen! ¡¡Lo conseguí!! ¡Ahora sí que Adellcito y yo vamos a enamorarnos! [￥] ¡Avancemos a rastras hacia una relación apasionada!",
+      "es_fnv": "bc40898a",
+      "label": null
+    },
+    {
+      "key": "EXTRA|2607021|talk00.dat|828|0x12C2F",
+      "jp_fnv": "ae1a17bb",
+      "jp_lines": 2,
+      "es": "¿A-Adellcito, pretendes hacerte de rogar? Resulta que se te dan sorprendentemente bien los juegos del amor. [￥]",
+      "es_fnv": "0d21bd1b",
+      "label": null
+    },
+    {
+      "key": "EXTRA|2663001|talk00.dat|917|0x161E4",
+      "jp_fnv": "ae9675af",
+      "jp_lines": 4,
+      "es": "Señor Axel... [￥] ¡Déjeme unirme al grupo, miau! ¡Quiero que me arrastre con sus acciones disparatadas, miau! [￥]",
+      "es_fnv": "1e8ccc42",
+      "label": null
+    },
+    {
+      "key": "EXTRA|2663021|talk00.dat|919|0x1632C",
+      "jp_fnv": "c81cc723",
+      "jp_lines": 3,
+      "es": "No esperaba menos del señor Axel. ¡Rechazar mi petición sin pensárselo dos veces demuestra lo grande que es, miau! [￥]",
+      "es_fnv": "fb1cf0d9",
+      "label": null
+    },
+    {
+      "key": "EXTRA|2670011|talk00.dat|939|0x16E0F",
+      "jp_fnv": "51b79ba3",
+      "jp_lines": 3,
+      "es": "¡Qué alegría que Adell y sus compañeros vayan a usarla, miau! [￥] ¡Adelante, úsenla, miau!",
+      "es_fnv": "36de7cce",
+      "label": null
     },
     {
       "key": "EXTRA|2002902|talk00.dat|1000|0x1976E",
@@ -134,12 +198,76 @@
       "label": "Interlocutor no identificado (rostro 2170)"
     },
     {
+      "key": "EXTRA|4500014|talk00.dat|1400|0x2C0B3",
+      "jp_fnv": "bd794dcb",
+      "jp_lines": 2,
+      "es": "¡Por fin he conseguido el móvil que tanto quería! Voy a enviarles enseguida un mensaje en cadena a mis amigos. [￥]",
+      "es_fnv": "9c259a3b",
+      "label": null
+    },
+    {
+      "key": "EXTRA|4500024|talk00.dat|1410|0x2C485",
+      "jp_fnv": "5278dafd",
+      "jp_lines": 2,
+      "es": "Vaaaya, jovencito. [￥] ¿No quieres pasártelo bien conmigo?",
+      "es_fnv": "691a1370",
+      "label": null
+    },
+    {
       "key": "EXTRA|4605040|talk00.dat|1459|0x2DF3D",
       "jp_fnv": "eb20cedc",
       "jp_lines": 2,
       "es": "Me he escabullido sin que Rojo me viera para buscar novio a escondidas. Je. [￥]",
       "es_fnv": "97161df6",
       "label": "Interlocutor no identificado (rostro 680)"
+    },
+    {
+      "key": "EXTRA|4802001|talk00.dat|1472|0x2EA33",
+      "jp_fnv": "ef0f1943",
+      "jp_lines": 1,
+      "es": "Mi dulce amor... [￥]",
+      "es_fnv": "0f804b02",
+      "label": null
+    },
+    {
+      "key": "EXTRA|4804001|talk00.dat|1482|0x2ECCF",
+      "jp_fnv": "5b8bb32b",
+      "jp_lines": 1,
+      "es": "Te amo, cariño mío... [￥]",
+      "es_fnv": "2e3fa088",
+      "label": null
+    },
+    {
+      "key": "EXTRA|4804004|talk00.dat|1485|0x2ED89",
+      "jp_fnv": "f0c8c277",
+      "jp_lines": 1,
+      "es": "Je, je, je, qué apetitoso... [￥]",
+      "es_fnv": "c0401286",
+      "label": null
+    },
+    {
+      "key": "EXTRA|4804009|talk00.dat|1490|0x2EEB5",
+      "jp_fnv": "b1f9a433",
+      "jp_lines": 1,
+      "es": "Je, je, qué felicidad... [￥]",
+      "es_fnv": "dd384962",
+      "label": null
+    },
+    {
+      "key": "EXTRA|4902002|talk00.dat|1503|0x2F3A9",
+      "jp_fnv": "cacd3e19",
+      "jp_lines": 2,
+      "es": "S-si es para hacerme más fuerte... haz conmigo lo que quieras. [￥]",
+      "es_fnv": "d76b8164",
+      "label": null
+    },
+    {
+      "key": "EXTRA|4902009|talk00.dat|1510|0x2F5E1",
+      "jp_fnv": "2503600d",
+      "jp_lines": 2,
+      "es": "¡Sí, entrenador! ¡Me esforzaré! [￥]",
+      "es_fnv": "b4ce7295",
+      "label": null
     },
     {
       "key": "EXTRA|2002022|talk01_jp.dat|57|0x881D",
@@ -172,6 +300,14 @@
       "es": "【Tutorial: piratas dimensionales】 Dicen que en el Mundo de los Objetos hay unos forajidos llamados «piratas dimensionales». Yo tampoco conozco los detalles. Porque nadie que se haya encontrado con ellos ha regresado con vida... [￥]",
       "es_fnv": "95b8dddc",
       "label": "Interlocutor no identificado (rostro 1140)"
+    },
+    {
+      "key": "EXTRA|2002065|talk01_jp.dat|172|0xF681",
+      "jp_fnv": "855cefe2",
+      "jp_lines": 21,
+      "es": "【Tutorial: objetos para robar】 Los objetos de tipo «Mano» que se venden en la tienda de suministros permiten robar los objetos equipados por los enemigos. Voy a enseñarte el secreto para robar con éxito. Primero, los «ladrones» tienen ventaja. Otras clases también pueden robar, pero los ladrones son con diferencia los mejores. Cuanto mayor sea el nivel del aliado que roba y menor el del enemigo al que roba, más probable será el éxito. También aumenta cuanto mayor sea la precisión (HIT) del objeto de tipo Mano. Por otra parte, cuanto mayores sean el rango y la rareza del objeto que quieras robar, más difícil resultará. Si fracasas, no se consume el objeto de tipo Mano, así que inténtalo sin miedo. Si te preparas teniendo esto en cuenta, debería aumentar tu probabilidad de éxito. ¡Buena suerte! [￥]",
+      "es_fnv": "372288f3",
+      "label": null
     },
     {
       "key": "EXTRA|2002644|talk01_jp.dat|182|0x10516",
@@ -276,125 +412,28 @@
       "es": "【Tutorial: geoefectos】 Las casillas de colores del mapa se llaman «Geopaneles». Los símbolos que hay en el mapa se llaman «Geosímbolos㍉». Por ejemplo, si un geosímbolo㍉ de ataque +50 % está sobre un panel rojo, los personajes situados en paneles rojos reciben una bonificación de ataque del +50 %. Algunos geosímbolos㍉ tienen efectos perjudiciales y otros pueden aprovecharse. Para principiantes, lo más seguro es destruir los perjudiciales. Al destruir un geosímbolo㍉, los geopaneles cambian de color o desaparecen. Si combinas bien los cambios de color y eliminas todos los geopaneles, recibirás la bonificación por eliminación total. Por cierto, puedes activar o desactivar la visualización de geopaneles con el botón SELECT.",
       "es_fnv": "0b274860",
       "label": "Axel"
-    },
-    {
-      "key": "DLC12|2002902|talk00.dat|956|0x19A83",
-      "jp_fnv": "37513037",
-      "jp_lines": 3,
-      "es": "Papá y Mamá me tratan estupendamente, miau. [￥] ¡A Toro también le gustaría tener unos padres así, miau!",
-      "es_fnv": "497db842",
-      "label": "Toro"
-    },
-    {
-      "key": "DLC12|2002904|talk00.dat|958|0x19B8B",
-      "jp_fnv": "e748fc95",
-      "jp_lines": 3,
-      "es": "¡La comida que prepara Hanako está requetebuena, miau! ¡Espero con muchísima ilusión la comida de cada día, miau! [￥]",
-      "es_fnv": "bc4d5708",
-      "label": "Toro"
-    },
-    {
-      "key": "DLC13|2671001|talk00.dat|897|0x16DE9",
-      "jp_fnv": "806718eb",
-      "jp_lines": 7,
-      "es": "¡Hola, miau! ¿Están enamorados, miau? He traído un regalo maravilloso para quienes albergan en su corazón un amor puro, miau. ¡Se llama «Arco de Toro»! ¡Con esto conquistarán de un flechazo el corazón de esa persona, miau! [￥] ¡Me encantaría que lo usaran, miau!",
-      "es_fnv": "92f02b8c",
-      "label": "Toro"
-    },
-    {
-      "key": "DLC13|2673001|talk00.dat|903|0x1724D",
-      "jp_fnv": "798f2ac8",
-      "jp_lines": 10,
-      "es": "¡Hola, miau! ¿Nunca han deseado obtener el poder de vencer de un solo golpe, miau? Para ustedes, hoy he venido a regalarles el «Hacha de Toro», miau. Es pesada, pero ¡tiene una potencia extraordinaria! ¡Es dorada, reluciente y muy lujosa, miau! [￥] ¿Les gustaría llevarla consigo a la batalla, miau?",
-      "es_fnv": "a1fff802",
-      "label": "Toro"
     }
   ],
   "blocked": [
     [
-      "CMEPA|2608011|talk00.dat|830|0x12D84",
-      "話者未確定：",
-      "Interlocutor no identificado [Etna por contexto]: ¡Ya tengo el puesto de protagonista! ¡Comienza el "
+      "DLC12|2002902|talk00.dat|956|0x19A83",
+      "トロ：",
+      "Toro: Papá y Mamá me tratan estupendamente, miau. [￥] ¡A Toro también le gustaría tener unos padres "
     ],
     [
-      "CMFPA|2609011|talk00.dat|833|0x12F64",
-      "話者未確定：",
-      "Interlocutor no identificado [Flonne por contexto]: ¡Lo hemos conseguido! ¡Es la victoria del amor! "
+      "DLC12|2002904|talk00.dat|958|0x19B8B",
+      "トロ：",
+      "Toro: ¡La comida que prepara Hanako está requetebuena, miau! ¡Espero con muchísima ilusión la comida"
     ],
     [
-      "EXTRA|2607001|talk00.dat|826|0x12B0C",
-      "話者未確定：",
-      "Llevaba tiempo queriendo decírtelo... Adellcito, eres exactamente mi tipo. [￥] Por favor, seamos ami"
+      "DLC13|2671001|talk00.dat|897|0x16DE9",
+      "トロ：",
+      "Toro: ¡Hola, miau! ¿Están enamorados, miau? He traído un regalo maravilloso para quienes albergan en"
     ],
     [
-      "EXTRA|2607011|talk00.dat|827|0x12BA3",
-      "話者未確定：",
-      "¡Bieeen! ¡¡Lo conseguí!! ¡Ahora sí que Adellcito y yo vamos a enamorarnos! [￥] ¡Avancemos a rastras "
-    ],
-    [
-      "EXTRA|2607021|talk00.dat|828|0x12C2F",
-      "話者未確定：",
-      "¿A-Adellcito, pretendes hacerte de rogar? Resulta que se te dan sorprendentemente bien los juegos de"
-    ],
-    [
-      "EXTRA|2663001|talk00.dat|917|0x161E4",
-      "話者未確定：",
-      "Señor Axel... [￥] ¡Déjeme unirme al grupo, miau! ¡Quiero que me arrastre con sus acciones disparatad"
-    ],
-    [
-      "EXTRA|2663021|talk00.dat|919|0x1632C",
-      "話者未確定：",
-      "No esperaba menos del señor Axel. ¡Rechazar mi petición sin pensárselo dos veces demuestra lo grande"
-    ],
-    [
-      "EXTRA|2670011|talk00.dat|939|0x16E0F",
-      "話者未確定：",
-      "¡Qué alegría que Adell y sus compañeros vayan a usarla, miau! [￥] ¡Adelante, úsenla, miau!"
-    ],
-    [
-      "EXTRA|4500014|talk00.dat|1400|0x2C0B3",
-      "話者未確定：",
-      "¡Por fin he conseguido el móvil que tanto quería! Voy a enviarles enseguida un mensaje en cadena a m"
-    ],
-    [
-      "EXTRA|4500024|talk00.dat|1410|0x2C485",
-      "話者未確定：",
-      "Vaaaya, jovencito. [￥] ¿No quieres pasártelo bien conmigo?"
-    ],
-    [
-      "EXTRA|4802001|talk00.dat|1472|0x2EA33",
-      "話者未確定：",
-      "Mi dulce amor... [￥]"
-    ],
-    [
-      "EXTRA|4804001|talk00.dat|1482|0x2ECCF",
-      "話者未確定：",
-      "Te amo, cariño mío... [￥]"
-    ],
-    [
-      "EXTRA|4804004|talk00.dat|1485|0x2ED89",
-      "話者未確定：",
-      "Je, je, je, qué apetitoso... [￥]"
-    ],
-    [
-      "EXTRA|4804009|talk00.dat|1490|0x2EEB5",
-      "話者未確定：",
-      "Je, je, qué felicidad... [￥]"
-    ],
-    [
-      "EXTRA|4902002|talk00.dat|1503|0x2F3A9",
-      "話者未確定：",
-      "S-si es para hacerme más fuerte... haz conmigo lo que quieras. [￥]"
-    ],
-    [
-      "EXTRA|4902009|talk00.dat|1510|0x2F5E1",
-      "話者未確定：",
-      "¡Sí, entrenador! ¡Me esforzaré! [￥]"
-    ],
-    [
-      "EXTRA|2002065|talk01_jp.dat|172|0xF681",
-      "話者未確定：",
-      "【Tutorial: objetos para robar】"
+      "DLC13|2673001|talk00.dat|903|0x1724D",
+      "トロ：",
+      "Toro: ¡Hola, miau! ¿Nunca han deseado obtener el poder de vencer de un solo golpe, miau? Para ustede"
     ]
   ]
 }
