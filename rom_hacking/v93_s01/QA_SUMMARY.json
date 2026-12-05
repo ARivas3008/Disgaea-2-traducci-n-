@@ -69,7 +69,7 @@
     "experimental_sha256": "e9266f6714339a627e14397d138804934a1d01a47754e15a0d506f998e86be88",
     "written": 1090,
     "identical": 15,
-    "engine_regression": "Title menu shows hospital labels rather than correct options; isolated by default."
+    "engine_regression": "Incorrect labels in experimental mode; also reproduced with original variable DB in conservative mode. Cause not isolated."
   },
   "font": {
     "glyphs": 42,
@@ -207,5 +207,42 @@
     "graphics": "Not integrated; historical packages not recovered in this turn",
     "maps": "Not integrated",
     "pmf": "Not integrated"
+  },
+  "runtime_control": {
+    "emulator": "PPSSPP 1.20.4",
+    "original": {
+      "boot": true,
+      "title_correct": true,
+      "labels": [
+        "はじめから",
+        "つづきから",
+        "設定"
+      ]
+    },
+    "fixed_font": {
+      "boot": true,
+      "title_correct": false,
+      "labels": [
+        "みんなの罪",
+        "罪状はありません",
+        "設定"
+      ]
+    },
+    "experimental": {
+      "boot": true,
+      "title_correct": false,
+      "labels": [
+        "Hospital del Mundo de los Objetos",
+        "Recibir tratamiento",
+        "Configuración (parcialmente visible)"
+      ]
+    },
+    "root_cause": "unresolved; both modified candidates fail; original succeeds; variable table cannot be sole cause",
+    "engine_certified": false,
+    "screenshot_sha256": {
+      "original": "ffccef6401e0faf07e457782f9fe3dbae37704c2569dafea0db12f6a26a0ec35",
+      "fixed_font": "0debcf6195b20bd86e0bed5fba248232575daf4130f343949edd90db644abd63",
+      "experimental": "8f0d1436cb97ad5b55f25058e8e28af4fe7bbfbf654d8892fcf48efffbfd93f8"
+    }
   }
 }
