@@ -1,0 +1,1708 @@
+{
+  "source": "original ULJS00183 exact hashes",
+  "entries": [
+    {
+      "key": "CM221|204|talk02_jp.dat|926|0x2ACE7",
+      "status": "compiled",
+      "old_sha256": "9946fcc445ac88ac5c5954eb9e46fd9388f784865e6ab6e60e25387e9bb9f4bd",
+      "new_sha256": "2aec862f91da92b3a1f9b9d9e2aca161d780a3e6bc95898b565ba45a18dd0f2a",
+      "original_pages": 8,
+      "new_pages": 9,
+      "copies": [
+        [
+          "pack",
+          "talk02_jp.dat",
+          926,
+          175335
+        ]
+      ],
+      "delta": [
+        {
+          "offset": 93,
+          "patched_offset": 93,
+          "old_hex": "0183418366838b82bf82e182f1814191e58fe4957682a982b582e781638163814800",
+          "new_hex": "01f0554573746172f040206269656e204164656c6c2e2e2e3f00",
+          "pages": [
+            [
+              "¿Estará bien Adell...?"
+            ]
+          ],
+          "original_pages": 1
+        },
+        {
+          "offset": 169,
+          "patched_offset": 161,
+          "old_hex": "0182b382c182ab82cd8bba82b582c482bd82cc82c981418e9f82cd9053947a82a982a28148000182e282e282b182b582a2905395cf82ed82e882be82cb814200",
+          "new_hex": "014861636520756e207261746f206c6f20616d656e617a616261732079000161686f7261207465207072656f637570617320706f7220f0416c2e205175f0410001636f6d706c696361646f2063616d62696f20646520706172656365722e00",
+          "pages": [
+            [
+              "Hace un rato lo amenazabas y",
+              "ahora te preocupas por él. Qué",
+              "complicado cambio de parecer."
+            ]
+          ],
+          "original_pages": 1
+        },
+        {
+          "offset": 269,
+          "patched_offset": 292,
+          "old_hex": "01968289a4835b836d839382c997c7905382f0924482ed82ea82bd82a982e781638163000182c182c482b182c682c982b582c482a882a282c482e6814200",
+          "new_hex": "01446967616d6f732071756520657320706f7271756520656c20726579000164656d6f6e696f205a656e6f6e206d6520686120726f6261646f206c610001636f6e6369656e636961206d6f72616c2e2e2e20f0554465206163756572646f3f00",
+          "pages": [
+            [
+              "Digamos que es porque el rey",
+              "demonio Zenon me ha robado la",
+              "conciencia moral... ¿De acuerdo?"
+            ]
+          ],
+          "original_pages": 1
+        },
+        {
+          "offset": 352,
+          "patched_offset": 409,
+          "old_hex": "0182a082cc8e7182cc8b438e9d82bf82f093dd82e782b982e982e682a482c882b182c68141000182c882a982c882a98cbe82a682c882a282b682e182c882a2814200",
+          "new_hex": "014d65206375657374612064656369726c6520636f736173207175652070756564616e0001686163657220666c6171756561722073752064657465726d696e616369f0436e2e00",
+          "pages": [
+            [
+              "Me cuesta decirle cosas que puedan",
+              "hacer flaquear su determinación."
+            ]
+          ],
+          "original_pages": 1
+        },
+        {
+          "offset": 458,
+          "patched_offset": 520,
+          "old_hex": "018163816382c682b182eb82c58142000197e182cc82b182c681418e7682a28f6f82b582bd82a982a2814800",
+          "new_hex": "012e2e2e506f722063696572746f2c20f055686173207265636f726461646f20617175656c6c6f3f00",
+          "pages": [
+            [
+              "...Por cierto, ¿has recordado aquello?"
+            ]
+          ],
+          "original_pages": 1
+        },
+        {
+          "offset": 520,
+          "patched_offset": 579,
+          "old_hex": "0182ba815b82f182ba82f1814282b382c182cf82e88e7682a28f6f82b982c882a282ed814200",
+          "new_hex": "0150617261206e6164612e204e6f20636f6e7369676f207265636f7264617200016162736f6c7574616d656e7465206e6164612e00",
+          "pages": [
+            [
+              "Para nada. No consigo recordar",
+              "absolutamente nada."
+            ]
+          ],
+          "original_pages": 1
+        },
+        {
+          "offset": 580,
+          "patched_offset": 654,
+          "old_hex": "0197c7905382c688ea8f8f82c989df8b8e82cc8b4c89af82dc82c582e0924482a482c882f182c481410001968289a4835b836d839382cc8ef482a282cd8d4996ad82c5e0c2e0cf82be82e681638163814200",
+          "new_hex": "01417272656261746172206c6f7320726563756572646f732064656c2070617361646f00016a756e746f20636f6e206c6120636f6e6369656e636961206d6f72616c2e2e2e204c6100016d616c64696369f0436e2064656c207265792064656d6f6e696f205a656e6f6e206573000201737574696c2079206172746572616d656e746520636f6e6365626964612e00",
+          "pages": [
+            [
+              "Arrebatar los recuerdos del pasado",
+              "junto con la conciencia moral... La",
+              "maldición del rey demonio Zenon es"
+            ],
+            [
+              "sutil y arteramente concebida."
+            ]
+          ],
+          "original_pages": 1
+        },
+        {
+          "offset": 680,
+          "patched_offset": 815,
+          "old_hex": "0182d982f182c682c982cb82a581638163000190cc82cc82b182c682aa814182bf82c182c682e08e7682a28f6f82b982e282b582c882a282ed814200",
+          "new_hex": "015961206c6f206372656f2e2e2e20506f72206df0407320717565206c6f0001696e74656e746f2c206e6f206c6f67726f207265636f72646172206e6164612064650001616e7465732e00",
+          "pages": [
+            [
+              "Ya lo creo... Por más que lo",
+              "intento, no logro recordar nada de",
+              "antes."
+            ]
+          ],
+          "original_pages": 1
+        }
+      ]
+    },
+    {
+      "key": "CM423|408|talk04_jp.dat|934|0x2CF23",
+      "status": "compiled",
+      "old_sha256": "5ad72704156d5c7d29ae09493df4e390b205e586a3a24972ba33882a735ac403",
+      "new_sha256": "f880a2012f79d73115ac0668fd0e961f9308594d440a3258fc48eb4142ba9f01",
+      "original_pages": 8,
+      "new_pages": 9,
+      "copies": [
+        [
+          "pack",
+          "talk04_jp.dat",
+          934,
+          184099
+        ]
+      ],
+      "delta": [
+        {
+          "offset": 23,
+          "patched_offset": 23,
+          "old_hex": "018163816382a0814182e082b582e082b5814800018349838c82be82af82c7814182dd82f182c88cb38b4382c582e282c182c482e982a9814800",
+          "new_hex": "012e2e2ef05541682c20686f6c613f20536f7920796f2e20f05543f0436d6f20657374f0406e0001746f646f733f00",
+          "pages": [
+            [
+              "...¿Ah, hola? Soy yo. ¿Cómo están",
+              "todos?"
+            ]
+          ],
+          "original_pages": 1
+        },
+        {
+          "offset": 92,
+          "patched_offset": 81,
+          "old_hex": "0182bf82e582c182c6814182dd82f182c882cc90ba82f095b782ab82bd82ad82c882c182c482b38142000195ca82c98ee282b582ad82c882c182bd82ed82af82b682e182c882a282ba814800",
+          "new_hex": "0154656ef042612067616e6173206465206ff042722073757320766f6365732e20f0544e6f0001657320717565206d65207369656e746120736f6c6f2c2065682100",
+          "pages": [
+            [
+              "Tenía ganas de oír sus voces. ¡No",
+              "es que me sienta solo, eh!"
+            ]
+          ],
+          "original_pages": 1
+        },
+        {
+          "offset": 179,
+          "patched_offset": 158,
+          "old_hex": "0182a082a0814182bb82ea82a982e78e64919782e882cc82b182c682c882f182be82af82c7814100018e968fee82aa82a082c182c4919782ea82bb82a482c982c882a282f182be8142000182d982f182c683538381839382c881638163814200",
+          "new_hex": "0141682c207920726573706563746f20616c2064696e65726f20717565206c657300016d616e646f2e2e2e20506f7220636965727461732063697263756e7374616e636961732c000170617265636520717565206e6f20766f79206120706f646572000201656e766961726c6f2e204c6f207369656e746f2064652076657261732e2e2e00",
+          "pages": [
+            [
+              "Ah, y respecto al dinero que les",
+              "mando... Por ciertas circunstancias,",
+              "parece que no voy a poder"
+            ],
+            [
+              "enviarlo. Lo siento de veras..."
+            ]
+          ],
+          "original_pages": 1
+        },
+        {
+          "offset": 292,
+          "patched_offset": 308,
+          "old_hex": "018163816382a681488140924e82c182c481418349838c82be82e6814200018341834e835e815b838c82be82e6814290ba82c582ed82a982e782c882a282cc82a9814800",
+          "new_hex": "012e2e2ef05545683f20f055517569f0416e20736f793f20f054536f7920796f2120f0544178656c210001f0554e6f206d65207265636f6e6f63657320706f72206c6120766f7a3f00",
+          "pages": [
+            [
+              "...¿Eh? ¿Quién soy? ¡Soy yo! ¡Axel!",
+              "¿No me reconoces por la voz?"
+            ]
+          ],
+          "original_pages": 1
+        },
+        {
+          "offset": 371,
+          "patched_offset": 392,
+          "old_hex": "018163816382cd8149814881408341834e835e815b838c82cd8e8082f182be8148000188e182a482c182c48149814082a082ea82cd8365838c83728bc782cc8941966482be82e68149814900",
+          "new_hex": "012e2e2ef054f0555175f0413f2120f055517565204178656c206861206d756572746f3f20f0544e6f210001f054546f646f20657320756e6120636f6e73706972616369f0436e206465206c610001636164656e612064652074656c6576697369f0436e2100",
+          "pages": [
+            [
+              "...¡¿Qué?! ¿Que Axel ha muerto? ¡No!",
+              "¡Todo es una conspiración de la",
+              "cadena de televisión!"
+            ]
+          ],
+          "original_pages": 1
+        },
+        {
+          "offset": 458,
+          "patched_offset": 505,
+          "old_hex": "0182d982f182c682be82c182c4814195ea82bf82e182f1814900018349838c82cc82b182c68141904d82b682c482ad82ea82c882a282cc82a98149814800",
+          "new_hex": "01f0544465207665726461642c206d616df0402120f0554e6f206d652063726565733f00",
+          "pages": [
+            [
+              "¡De verdad, mamá! ¿No me crees?"
+            ]
+          ],
+          "original_pages": 1
+        },
+        {
+          "offset": 537,
+          "patched_offset": 558,
+          "old_hex": "018163816382ed82a982c182bd82e6814282e082a482b782ae8349838c82aa90b682ab82c482e982b182c6814100018365838c837282c595fa919782b382ea82e982a982e78ca982c482c482ad82ea82e6814182c8814800",
+          "new_hex": "012e2e2e457374f040206269656e2e2044656e74726f20646520706f636f2073616c6472f0410001656e2074656c6576697369f0436e207920766572f0407320717565207369676f00017669766f2c20f0556465206163756572646f3f00",
+          "pages": [
+            [
+              "...Está bien. Dentro de poco saldré",
+              "en televisión y verás que sigo",
+              "vivo, ¿de acuerdo?"
+            ]
+          ],
+          "original_pages": 1
+        },
+        {
+          "offset": 636,
+          "patched_offset": 663,
+          "old_hex": "01904d82b682c491d282c182c482c482ad82ea82e6814195ea82bf82e182f1814900018349838c814182e082c182c683728362834f82c982c882c182c48b4182e982a982e78149814900",
+          "new_hex": "01f05454656e20666520656e206df042207920657370f04172616d652c206d616df040210001f054566f6c766572f04120636f6e7665727469646f20656e20756e612065737472656c6c610001746f646176f04261206df04073206772616e64652100",
+          "pages": [
+            [
+              "¡Ten fe en mí y espérame, mamá!",
+              "¡Volveré convertido en una estrella",
+              "todavía más grande!"
+            ]
+          ],
+          "original_pages": 1
+        }
+      ]
+    },
+    {
+      "key": "CM1100|1101|talk11_jp.dat|920|0x2996B",
+      "status": "compiled",
+      "old_sha256": "a64a04443cce3a4c1580539b4d6b877d97f12d4d246d1c5767eb9e218bdccbd3",
+      "new_sha256": "f3c839b4a35d04e1c5065d762a7cd468a3cdbe0fa9703d42e3c82c8a04a494f0",
+      "original_pages": 8,
+      "new_pages": 8,
+      "copies": [
+        [
+          "pack",
+          "talk11_jp.dat",
+          920,
+          170347
+        ]
+      ],
+      "delta": [
+        {
+          "offset": 44,
+          "patched_offset": 44,
+          "old_hex": "0182a081418c5a8ed2829f829f829f815b815b815b815b815b815b814981498149814900",
+          "new_hex": "01f054f054f054482d4845524d414e4f4f4f4f21212100",
+          "pages": [
+            [
+              "¡¡¡H-HERMANOOOO!!!"
+            ]
+          ],
+          "original_pages": 1
+        },
+        {
+          "offset": 97,
+          "patched_offset": 84,
+          "old_hex": "0182a0814182a082a282c281638163814981400001837583628e4582b582bd82cd82b882c882cc82c9814182c882f182c582a58149814800",
+          "new_hex": "01f054452d657365207469706f2e2e2e2120f0545365207375706f6e6520717565206c6f0001686162f04261206c697175696461646f2120f055f05443f0436d6f20657320706f7369626c65213f00",
+          "pages": [
+            [
+              "¡E-ese tipo...! ¡Se supone que lo",
+              "había liquidado! ¿¡Cómo es posible!?"
+            ]
+          ],
+          "original_pages": 1
+        },
+        {
+          "offset": 170,
+          "patched_offset": 180,
+          "old_hex": "0182d382f18163816381498149000182508254944e914f82cc965397ec82aa82dc82be91bc82c982e082a282bd82c682cd82c8814900",
+          "new_hex": "01f05448756d2e2e2e2120f0544173f042207175652061f0446e20717565646162616e206f74726f73000166616e7461736d61732064652068616365207175696e63652061f04a6f732100",
+          "pages": [
+            [
+              "¡Hum...! ¡Así que aún quedaban otros",
+              "fantasmas de hace quince años!"
+            ]
+          ],
+          "original_pages": 1
+        },
+        {
+          "offset": 241,
+          "patched_offset": 272,
+          "old_hex": "0182b1814182b182cc8ed788ab82c882e9946793ae81638163814900018b4d976c81638163814182a082cc82c682ab82cc81638163816381638149814800",
+          "new_hex": "01f054452d6573746120656d616e616369f0436e206d616c69676e612e2e2e2120f05454f0442e2e2e210001f054f055456c20646520617175656c6c612076657a2e2e2e3f2100",
+          "pages": [
+            [
+              "¡E-esta emanación maligna...! ¡Tú...!",
+              "¡¿El de aquella vez...?!"
+            ]
+          ],
+          "original_pages": 1
+        },
+        {
+          "offset": 320,
+          "patched_offset": 360,
+          "old_hex": "0182d382cd82cd82cd82cd82cd82c18149814082bb82a482be81498149814900018b4d976c82e790e188ea91b082f096c5965382c992c782a282e282c182bd82cc82cd89e482c882e8814900",
+          "new_hex": "01f0544a612c206a612c206a612c206a612120f0544173f0422065732120f05446756920796f0001717569656e20636f6e64756a6f2061207675657374726f20636c616e206465206c6100014e696576652061206c612070657264696369f0436e2100",
+          "pages": [
+            [
+              "¡Ja, ja, ja, ja! ¡Así es! ¡Fui yo",
+              "quien condujo a vuestro clan de la",
+              "Nieve a la perdición!"
+            ]
+          ],
+          "original_pages": 1
+        },
+        {
+          "offset": 413,
+          "patched_offset": 476,
+          "old_hex": "0182ad82c1816381638149814900018b4d976c82cc82d982a482a982e78cbb82ea82e982c682cd8d4493738d87816381638149814900",
+          "new_hex": "01f0544772722e2e2e2120f05454616e746f206d656a6f7220717565206861796173000176656e69646f2074f044206d69736d6f2e2e2e2100",
+          "pages": [
+            [
+              "¡Grr...! ¡Tanto mejor que hayas",
+              "venido tú mismo...!"
+            ]
+          ],
+          "original_pages": 1
+        },
+        {
+          "offset": 478,
+          "patched_offset": 544,
+          "old_hex": "0182b182cc906781418b8082bf89ca82c482e682a482c682e08163816300018b4d976c82be82af82cd93a282bf96c582da82b582c482ad82ea82e9816381638149814900",
+          "new_hex": "01f05441756e71756520657374652063756572706f20736520636f6e73756d612e2e2e20616c00016d656e6f7320616361626172f04120636f6e7469676f2100",
+          "pages": [
+            [
+              "¡Aunque este cuerpo se consuma... al",
+              "menos acabaré contigo!"
+            ]
+          ],
+          "original_pages": 1
+        },
+        {
+          "offset": 563,
+          "patched_offset": 625,
+          "old_hex": "0182a282b48149814089e482aa88ea91b082cc8b778149000194e9899c8b6081498140979082ea908190e182cc959183428342834283438343836283628149814900",
+          "new_hex": "01f054456e20677561726469612c20656e656d69676f206465206d6920636c616e210001f05454f041636e69636120736563726574612120f054f054f05444414e5a41204445204c41000156454e544953434120465552494f534121212100",
+          "pages": [
+            [
+              "¡En guardia, enemigo de mi clan!",
+              "¡Técnica secreta! ¡¡¡DANZA DE LA",
+              "VENTISCA FURIOSA!!!"
+            ]
+          ],
+          "original_pages": 1
+        }
+      ]
+    },
+    {
+      "key": "PSP|1722|talk17_jp.dat|458|0x1C5C5",
+      "status": "compiled",
+      "old_sha256": "27431eea6637da84896cf4190d09c3d34e7864d5bf64c07bbdb83881da7ab8d8",
+      "new_sha256": "b026494d0b5802fb7a40f138152b1572d81983d7348d51588b25108e6fc6c7d7",
+      "original_pages": 2,
+      "new_pages": 3,
+      "copies": [
+        [
+          "pack",
+          "talk17_jp.dat",
+          458,
+          116165
+        ]
+      ],
+      "delta": [
+        {
+          "offset": 41,
+          "patched_offset": 41,
+          "old_hex": "018ca982e6814981408349838c976c82cc000181778345838b836783898358815b8370815b834d83838389834e8356815b8dec90ed817882f08149000188ab8abf82c882c788ea8c8282c5919282c182c482e282e982ba8149814900",
+          "new_hex": "01f054436f6e74656d706c61206d6920f0564f706572616369f0436e20556c7472612053f044706572000147616c61786961f0572120f054416361626172f04120636f6e206375616c717569657200016d616c686563686f7220646520756e20736f6c6f20676f6c70652100",
+          "pages": [
+            [
+              "¡Contempla mi «Operación Ultra Súper",
+              "Galaxia»! ¡Acabaré con cualquier",
+              "malhechor de un solo golpe!"
+            ]
+          ],
+          "original_pages": 1
+        },
+        {
+          "offset": 144,
+          "patched_offset": 160,
+          "old_hex": "0182b382b782aa8341834e835e815b838c976c82be836a83838142000196bc914f82a982e782b582c48141837a8393836782cd89bd82e000018d6c82a682c482a282c882a282cc82aa836f838c836f838c82be836a8383818f00",
+          "new_hex": "014e6f206573706572616261206d656e6f732064656c207365f04a6f72204178656c2c00016d6961752e20536f6c6f20706f7220656c206e6f6d62726520796120736500016e6f74612061206c61206c656775612071756520656e207265616c696461640002016e6f2068612070656e7361646f20656e206e6164612c206d6961752e20818f00",
+          "pages": [
+            [
+              "No esperaba menos del señor Axel,",
+              "miau. Solo por el nombre ya se",
+              "nota a la legua que en realidad"
+            ],
+            [
+              "no ha pensado en nada, miau. ￥"
+            ]
+          ],
+          "original_pages": 1
+        }
+      ]
+    },
+    {
+      "key": "PSP|1706|talk17_jp.dat|467|0x1D9FF",
+      "status": "compiled",
+      "old_sha256": "e32ee285a1bf28d8f7e87faf6b19da47761ad804fa293a52b5ea01a4c7768827",
+      "new_sha256": "cea8b59010509c7495ad22d9a108289d20b31c11fa8757385a55bc51de84e24c",
+      "original_pages": 5,
+      "new_pages": 8,
+      "copies": [
+        [
+          "pack",
+          "talk17_jp.dat",
+          467,
+          121343
+        ]
+      ],
+      "delta": [
+        {
+          "offset": 48,
+          "patched_offset": 48,
+          "old_hex": "0182b582dc82c182bd81418349838c976c82c682b582bd82b182c682aa816381638149000182c282a28ec097cd82f08f6f82b582b782ac82c48358835e8362837482cc8a4682b382f182f000018daa90e282e282b582c982b582c482b582dc82c182bd81638163814900",
+          "new_hex": "01f0544d616c64696369f0436e2120f05443f0436d6f20686520706f6469646f2068616365720001616c676f206173f0422e2e2e212053696e2071756572657220686520757361646f000164656d61736961646120667565727a612079206865206163616261646f20636f6e000201746f646f73206c6f73206d69656d62726f732064656c2065717569706f2e2e2e00",
+          "pages": [
+            [
+              "¡Maldición! ¡Cómo he podido hacer",
+              "algo así...! Sin querer he usado",
+              "demasiada fuerza y he acabado con"
+            ],
+            [
+              "todos los miembros del equipo..."
+            ]
+          ],
+          "original_pages": 1
+        },
+        {
+          "offset": 171,
+          "patched_offset": 209,
+          "old_hex": "0182a682a682a28141834e837282be8141834e83728149000182a8914f82dd82bd82a282c88384836382cc91e382ed82e882c882f182c4000182c782b182c982c582e082a282e982f182be82e6814900",
+          "new_hex": "01f05442617374612c20657374f040732064657370656469646f2120f054f05444657370656469646f21210001f0544861792073757374697475746f732070617261207469706f7320636f6d6f2074f0440001706f7220746f646173207061727465732100",
+          "pages": [
+            [
+              "¡Basta, estás despedido! ¡¡Despedido!!",
+              "¡Hay sustitutos para tipos como tú",
+              "por todas partes!"
+            ]
+          ],
+          "original_pages": 1
+        },
+        {
+          "offset": 268,
+          "patched_offset": 327,
+          "old_hex": "01836f834a82c881498140834e8372814182be82c68163816381498148000181400001814000",
+          "new_hex": "01f054496d706f7369626c652120f05544657370656469646f2e2e2e3f000181400001814000",
+          "pages": [
+            [
+              "¡Imposible! ¿Despedido...?",
+              "　",
+              "　"
+            ]
+          ],
+          "original_pages": 1
+        },
+        {
+          "offset": 323,
+          "patched_offset": 382,
+          "old_hex": "018349838c976c82cc91e382ed82e8814182a9816381638142000189bd937895b782a282c482e081418bb982c993cb82ab8e6882b382e882e282aa82e900018cbe977482be82ba81638163814200",
+          "new_hex": "01556e2073757374697475746f2070617261206df0422c20f05565682e2e2e3f20506f7200016d756368617320766563657320717565206c6f206f6967612c2065736173000170616c6162726173207365206d6520636c6176616e20656e20656c000201636f72617af0436e2e2e2e00",
+          "pages": [
+            [
+              "Un sustituto para mí, ¿eh...? Por",
+              "muchas veces que lo oiga, esas",
+              "palabras se me clavan en el"
+            ],
+            [
+              "corazón..."
+            ]
+          ],
+          "original_pages": 1
+        },
+        {
+          "offset": 415,
+          "patched_offset": 508,
+          "old_hex": "018b4382c982b782e982b182c682c882a2836a8383818f00018341834e835e815b838c976c82dd82bd82a282c88c7c959782cc8c7c906c82b382f182cd000196828a45928682c782b182c982e082a282c882a2836a8383818f00",
+          "new_hex": "014e6f206c652064f04120696d706f7274616e6369612c206d6961752e20818f204e6f000168617920656e20746f646f20656c206d756e646f2064656d6f6ef04261636f00016f74726f206172746973746120636f6e20756e20657374696c6f20636f6d6f20656c00020164656c207365f04a6f72204178656c2c206d6961752e20818f00",
+          "pages": [
+            [
+              "No le dé importancia, miau. ￥ No",
+              "hay en todo el mundo demoníaco",
+              "otro artista con un estilo como el"
+            ],
+            [
+              "del señor Axel, miau. ￥"
+            ]
+          ],
+          "original_pages": 1
+        }
+      ]
+    },
+    {
+      "key": "EXTRA|3005011|talk00.dat|1266|0x279D6",
+      "status": "compiled",
+      "old_sha256": "204cabf6572a95894c139f0e31219838994474b9a3d9d93fa87d9ff65f1a523a",
+      "new_sha256": "8934db4ea6c44f7633315c5cc5035cbedb164dace809e8098ed6508db4083dc3",
+      "original_pages": 1,
+      "new_pages": 1,
+      "copies": [
+        [
+          "base",
+          "talk00.dat",
+          1266,
+          162262
+        ],
+        [
+          "dlc00",
+          "talk00.dat",
+          1222,
+          166445
+        ],
+        [
+          "dlc05",
+          "talk00.dat",
+          1222,
+          166445
+        ],
+        [
+          "dlc09",
+          "talk00.dat",
+          1222,
+          166445
+        ],
+        [
+          "dlc13",
+          "talk00.dat",
+          1222,
+          166445
+        ],
+        [
+          "dlc17",
+          "talk00.dat",
+          1222,
+          166445
+        ]
+      ],
+      "delta": [
+        {
+          "offset": 28,
+          "patched_offset": 28,
+          "old_hex": "0182e482c182ad82e88a7982b582f182c582a282c182c482cb814282a482d382d3818f00",
+          "new_hex": "0154f0436d617465207475207469656d706f20792064697669f04172746574652e204a652c00016a652e20818f00",
+          "pages": [
+            [
+              "Tómate tu tiempo y diviértete. Je,",
+              "je. ￥"
+            ]
+          ],
+          "original_pages": 1
+        }
+      ]
+    },
+    {
+      "key": "EXTRA|3005021|talk00.dat|1268|0x27A87",
+      "status": "compiled",
+      "old_sha256": "1944834f37c6c4f880822d375fc5fa20b014968a72cc86bd303bcb4d27b15c4f",
+      "new_sha256": "723bd1fe67f8096b00b4b2d6b08226ce95f6015a0a6f98b1afaf80bd5b1850e1",
+      "original_pages": 1,
+      "new_pages": 1,
+      "copies": [
+        [
+          "base",
+          "talk00.dat",
+          1268,
+          162439
+        ],
+        [
+          "dlc00",
+          "talk00.dat",
+          1224,
+          166622
+        ],
+        [
+          "dlc05",
+          "talk00.dat",
+          1224,
+          166622
+        ],
+        [
+          "dlc09",
+          "talk00.dat",
+          1224,
+          166622
+        ],
+        [
+          "dlc13",
+          "talk00.dat",
+          1224,
+          166622
+        ],
+        [
+          "dlc17",
+          "talk00.dat",
+          1224,
+          166622
+        ]
+      ],
+      "delta": [
+        {
+          "offset": 28,
+          "patched_offset": 28,
+          "old_hex": "0182bd82c182d582e88a7982b582f182c582a282c182c482cb814282a482d382d3818f00",
+          "new_hex": "0144697669f0417274657465206d7563686f2e204a652c206a652e20818f00",
+          "pages": [
+            [
+              "Diviértete mucho. Je, je. ￥"
+            ]
+          ],
+          "original_pages": 1
+        }
+      ]
+    },
+    {
+      "key": "EXTRA|2002046|talk01_jp.dat|151|0xE864",
+      "status": "compiled",
+      "old_sha256": "40045411b6b2aae80c1ea8faca93a70b162a281f316b00b0c77656cb67b116e1",
+      "new_sha256": "3b680c7c1876b2f6a136ce0680753fe730b0e4417bdb0d35b5cb7fce7a95c25f",
+      "original_pages": 4,
+      "new_pages": 4,
+      "copies": [
+        [
+          "pack",
+          "talk06_jp.dat",
+          151,
+          58724
+        ],
+        [
+          "pack",
+          "talk10_jp.dat",
+          151,
+          58596
+        ],
+        [
+          "pack",
+          "talk09_jp.dat",
+          151,
+          58596
+        ],
+        [
+          "pack",
+          "talk08_jp.dat",
+          151,
+          58404
+        ],
+        [
+          "pack",
+          "talk05_jp.dat",
+          151,
+          58532
+        ],
+        [
+          "pack",
+          "talk07_jp.dat",
+          151,
+          58532
+        ],
+        [
+          "pack",
+          "talk11_jp.dat",
+          151,
+          58596
+        ],
+        [
+          "pack",
+          "talk02_jp.dat",
+          151,
+          58596
+        ],
+        [
+          "pack",
+          "talk03_jp.dat",
+          151,
+          58724
+        ],
+        [
+          "pack",
+          "talk04_jp.dat",
+          151,
+          58596
+        ],
+        [
+          "pack",
+          "talk12_jp.dat",
+          151,
+          58916
+        ],
+        [
+          "pack",
+          "talk13_jp.dat",
+          151,
+          58628
+        ],
+        [
+          "pack",
+          "talk01_jp.dat",
+          151,
+          59492
+        ]
+      ],
+      "delta": [
+        {
+          "offset": 28,
+          "patched_offset": 28,
+          "old_hex": "01817996688bef89ae817a000182a282e782c182b582e182a282dc82b981420001838d815b835b8393834e8343815b83938fa489ef82d6814182e682a482b182bb814200020182ed82bd82ad82b582c782e08141838d815b835b8393834e8343815b83938fa489ef82cd000182a88b7182b382dc82c98aec82f182c582a282bd82be82af82e9956991b582a682f0838283628367815b82c9000193fa96e9937797cd82b582c482a882e882dc82b78142000201956991b582a682cd8141935882c993fc82e982bd82d182c995cf89bb82b582dc82b7814200018b4382c993fc82c182bd82e082cc82aa82c882af82ea82ce814182a282c182bd82f1935882f08f6f82c48141000182e082a488ea937893fc82e892bc82b582c482dd82c482ad82be82b382a2814200020182c582cd814182e482c182ad82e882c682b2979782ad82be82b382a2814200",
+          "new_hex": "0181795469656e64612064652061726d616475726173817a204269656e76656e69646f206100016c6120436f6d7061f04af0426120526f73656e20517565656e2e20456e206c610001436f6d7061f04af0426120526f73656e20517565656e2074726162616a616d6f732064f0426100020179206e6f63686520636f6e20656c2070726f70f0437369746f20646500016f66726563657220756e207375727469646f2071756520736174697366616761206100016e75657374726f7320636c69656e7465732e20456c207375727469646f2063616d626961000201636164612076657a2071756520656e7472617320656e206c61207469656e64612e00015369206e6f20656e6375656e7472617320616c676f206465207475000161677261646f2c2073616c20756e206d6f6d656e746f2079207675656c76652061000201656e747261722e204578616d696e61206c6f732070726f647563746f7320636f6e000163616c6d612e00",
+          "pages": [
+            [
+              "【Tienda de armaduras】 Bienvenido a",
+              "la Compañía Rosen Queen. En la",
+              "Compañía Rosen Queen trabajamos día"
+            ],
+            [
+              "y noche con el propósito de",
+              "ofrecer un surtido que satisfaga a",
+              "nuestros clientes. El surtido cambia"
+            ],
+            [
+              "cada vez que entras en la tienda.",
+              "Si no encuentras algo de tu",
+              "agrado, sal un momento y vuelve a"
+            ],
+            [
+              "entrar. Examina los productos con",
+              "calma."
+            ]
+          ],
+          "original_pages": 4
+        }
+      ]
+    },
+    {
+      "key": "EXTRA|2002051|talk01_jp.dat|161|0xEB8B",
+      "status": "compiled",
+      "old_sha256": "482f5c42f94882619d92070e45e5cb9521243c42f7f54347263e34f2d56fda1a",
+      "new_sha256": "66fc9c1537c8d1906d9d3e806ab4f25e0683107ffca6db5c843d2259106e25ce",
+      "original_pages": 4,
+      "new_pages": 4,
+      "copies": [
+        [
+          "pack",
+          "talk06_jp.dat",
+          161,
+          59531
+        ],
+        [
+          "pack",
+          "talk10_jp.dat",
+          161,
+          59403
+        ],
+        [
+          "pack",
+          "talk09_jp.dat",
+          161,
+          59403
+        ],
+        [
+          "pack",
+          "talk08_jp.dat",
+          161,
+          59211
+        ],
+        [
+          "pack",
+          "talk05_jp.dat",
+          161,
+          59339
+        ],
+        [
+          "pack",
+          "talk07_jp.dat",
+          161,
+          59339
+        ],
+        [
+          "pack",
+          "talk11_jp.dat",
+          161,
+          59403
+        ],
+        [
+          "pack",
+          "talk02_jp.dat",
+          161,
+          59403
+        ],
+        [
+          "pack",
+          "talk03_jp.dat",
+          161,
+          59531
+        ],
+        [
+          "pack",
+          "talk04_jp.dat",
+          161,
+          59403
+        ],
+        [
+          "pack",
+          "talk12_jp.dat",
+          161,
+          59723
+        ],
+        [
+          "pack",
+          "talk13_jp.dat",
+          161,
+          59435
+        ],
+        [
+          "pack",
+          "talk01_jp.dat",
+          161,
+          60299
+        ]
+      ],
+      "delta": [
+        {
+          "offset": 28,
+          "patched_offset": 28,
+          "old_hex": "01817982e682eb82b889ae817a000182a282e782c182b582e182a282dc82b981420001838d815b835b8393834e8343815b83938fa489ef82d6814182e682a482b182bb8142000201834183438365838082c182c482a282a482c6814182c782a482b582c482e095908aed82e2000196688bef82f0974490e682b582aa82bf82be82af82c7814189f1959c834183438365838082e000018c8b8d5c8f64977682c882f182c582b782e6814800020182a282b482c182c48e9e82c996b382a282c68da282e982e082cc82f082bb82eb82a682c482e982cc82aa000182b182cc817782e682eb82b889ae817882c182c482ed82af82c582b7814200020182b3829f814182bd82c182d582e8948382a295a882b582c482ad82be82b382a282cb815b814200",
+          "new_hex": "0181795469656e64612064652073756d696e697374726f73817a204269656e76656e69646f206100016c6120436f6d7061f04af0426120526f73656e20517565656e2e204375616e646f000170656e73616d6f7320656e206f626a65746f732c2074656e64656d6f732061000201646172207072696f72696461642061206c61732061726d61732079206c6173000161726d6164757261732c207065726f206c6f73206f626a65746f73206465000172656375706572616369f0436e2074616d6269f0416e20736f6e206d7579000201696d706f7274616e7465732c20f05573616265733f204573746120f0567469656e6461206465000173756d696e697374726f73f057207265f0446e6520746f646f20617175656c6c6f2071756500016563686172f0426173206465206d656e6f7320656e20756e20617075726f2e000201f05456616d6f732c20636f6d707261206375616e746f20717569657261732100",
+          "pages": [
+            [
+              "【Tienda de suministros】 Bienvenido a",
+              "la Compañía Rosen Queen. Cuando",
+              "pensamos en objetos, tendemos a"
+            ],
+            [
+              "dar prioridad a las armas y las",
+              "armaduras, pero los objetos de",
+              "recuperación también son muy"
+            ],
+            [
+              "importantes, ¿sabes? Esta «tienda de",
+              "suministros» reúne todo aquello que",
+              "echarías de menos en un apuro."
+            ],
+            [
+              "¡Vamos, compra cuanto quieras!"
+            ]
+          ],
+          "original_pages": 4
+        }
+      ]
+    },
+    {
+      "key": "EXTRA|2002126|talk01_jp.dat|348|0x152C1",
+      "status": "compiled",
+      "old_sha256": "020748c4acf806f89a8312bd0acae1aeff87a32e136ebf9b7aa05b36342d03eb",
+      "new_sha256": "388c48bf2f487ca1dce03f57ccfa0500c4aa71875f9ef9d7b5d230d28c82851f",
+      "original_pages": 3,
+      "new_pages": 3,
+      "copies": [
+        [
+          "pack",
+          "talk06_jp.dat",
+          348,
+          85953
+        ],
+        [
+          "pack",
+          "talk10_jp.dat",
+          348,
+          85825
+        ],
+        [
+          "pack",
+          "talk09_jp.dat",
+          348,
+          85825
+        ],
+        [
+          "pack",
+          "talk08_jp.dat",
+          348,
+          85633
+        ],
+        [
+          "pack",
+          "talk05_jp.dat",
+          348,
+          85761
+        ],
+        [
+          "pack",
+          "talk07_jp.dat",
+          348,
+          85761
+        ],
+        [
+          "pack",
+          "talk11_jp.dat",
+          348,
+          85825
+        ],
+        [
+          "pack",
+          "talk02_jp.dat",
+          348,
+          85825
+        ],
+        [
+          "pack",
+          "talk03_jp.dat",
+          348,
+          85953
+        ],
+        [
+          "pack",
+          "talk04_jp.dat",
+          348,
+          85825
+        ],
+        [
+          "pack",
+          "talk12_jp.dat",
+          348,
+          86145
+        ],
+        [
+          "pack",
+          "talk13_jp.dat",
+          348,
+          85857
+        ],
+        [
+          "pack",
+          "talk01_jp.dat",
+          348,
+          86721
+        ]
+      ],
+      "delta": [
+        {
+          "offset": 28,
+          "patched_offset": 28,
+          "old_hex": "0182a482c182d382c182d381420001838d8355838a815b82bf82e182f182c6814182a482dc82ad82a282c182c482e982dd82bd82a282cb818f00",
+          "new_hex": "014a652c206a652c206a652e205061726563652071756520746520657374f040000179656e646f206d7579206269656e20636f6e20526f7a792c2063617269f04a6f2e20818f00",
+          "pages": [
+            [
+              "Je, je, je. Parece que te está",
+              "yendo muy bien con Rozy, cariño. ￥"
+            ]
+          ],
+          "original_pages": 1
+        },
+        {
+          "offset": 93,
+          "patched_offset": 106,
+          "old_hex": "0182c8814182c882f182be82e6814182bb82ea8149814800",
+          "new_hex": "01f054f055512d7175f041207175696572657320646563697220636f6e2065736f3f2100",
+          "pages": [
+            [
+              "¡¿Q-qué quieres decir con eso?!"
+            ]
+          ],
+          "original_pages": 1
+        },
+        {
+          "offset": 124,
+          "patched_offset": 149,
+          "old_hex": "0182bb814182bb82a482b682e18149000183418366838b82c6975d82cd934793af8e6d82c882cc82b682e182bc814900",
+          "new_hex": "01f054412d6173f0422065732120f0544164656c6c207920796f20736f6d6f730001656e656d69676f732100",
+          "pages": [
+            [
+              "¡A-así es! ¡Adell y yo somos",
+              "enemigos!"
+            ]
+          ],
+          "original_pages": 1
+        }
+      ]
+    },
+    {
+      "key": "EXTRA|2003014|talk17_jp.dat|23|0x4390",
+      "status": "compiled",
+      "old_sha256": "c5aacb070c1498faac34097d22f74ace64bb718f0ad78e708a885985b5e718bf",
+      "new_sha256": "d77c6e70353455f1a01ed64748296f674b5fd59e174868a7a66f5b9c02a3a211",
+      "original_pages": 2,
+      "new_pages": 2,
+      "copies": [
+        [
+          "pack",
+          "talk17_jp.dat",
+          23,
+          17296
+        ],
+        [
+          "pack",
+          "talk20_jp.dat",
+          23,
+          16944
+        ],
+        [
+          "pack",
+          "talk18_jp.dat",
+          23,
+          16912
+        ],
+        [
+          "pack",
+          "talk19_jp.dat",
+          23,
+          16912
+        ]
+      ],
+      "delta": [
+        {
+          "offset": 34,
+          "patched_offset": 34,
+          "old_hex": "018349838c976c82aa8e5189c182b782e982a982e782c982cd91e58fe4957681490001954b82b88aae90ac82b782e982b3814900",
+          "new_hex": "01f05441686f7261207175652070617274696369706120656c206772616e204178656c2c00016e6f20686179206465207175f041207072656f637570617273652120f0544c6100017465726d696e6172f0406e2073696e2066616c74612100",
+          "pages": [
+            [
+              "¡Ahora que participa el gran Axel,",
+              "no hay de qué preocuparse! ¡La",
+              "terminarán sin falta!"
+            ]
+          ],
+          "original_pages": 1
+        },
+        {
+          "offset": 93,
+          "patched_offset": 136,
+          "old_hex": "0182bb82cc8ea9904d82cd814182c782b182a982e790b682dc82ea82e982cc82a900018b4382c982c882e9836a8383818f00",
+          "new_hex": "014d6520696e74726967612064652064f0436e646520736163612074616e74610001636f6e6669616e7a612c206d6961752e20818f00",
+          "pages": [
+            [
+              "Me intriga de dónde saca tanta",
+              "confianza, miau. ￥"
+            ]
+          ],
+          "original_pages": 1
+        }
+      ]
+    },
+    {
+      "key": "EXTRA|2003024|talk17_jp.dat|37|0x4909",
+      "status": "compiled",
+      "old_sha256": "fea67c09684f34aece95f246504bb4d588c1ae2d56d21fbfb323e3ff73fe3523",
+      "new_sha256": "82cb812dd0933abecb02f63a15a88ca6b8607db04305fbda36af259bf6acc88c",
+      "original_pages": 4,
+      "new_pages": 4,
+      "copies": [
+        [
+          "pack",
+          "talk17_jp.dat",
+          37,
+          18697
+        ],
+        [
+          "pack",
+          "talk20_jp.dat",
+          37,
+          18345
+        ],
+        [
+          "pack",
+          "talk18_jp.dat",
+          37,
+          18313
+        ],
+        [
+          "pack",
+          "talk19_jp.dat",
+          37,
+          18313
+        ]
+      ],
+      "delta": [
+        {
+          "offset": 34,
+          "patched_offset": 34,
+          "old_hex": "0182c882f182be82c68149814800018163816382c682a282a482a9814196bc914f82cd82bb82ea82c582a282a282cc82a9814800",
+          "new_hex": "01f054f0555175f0413f21202e2e2e506f722063696572746f2c20f05564652076657264616420736500016c6c616d61206173f0423f00",
+          "pages": [
+            [
+              "¡¿Qué?! ...Por cierto, ¿de verdad se",
+              "llama así?"
+            ]
+          ],
+          "original_pages": 1
+        },
+        {
+          "offset": 93,
+          "patched_offset": 96,
+          "old_hex": "0182a482f1814190e882a28e7482cc8f958cbe82c589fc96bc82b582bd82f182be82c182c4814900018367839383678393948f8e7182c58dc4836683728385815b82b782e982c182c400018cbe82ed82ea82bd82e782b582a282af82c781418358835383438cf897cd82cb81490002018341834e835e815b838c82e089fc96bc82b582bd82e7814800",
+          "new_hex": "01f05453f0422c20646963656e207175652073652063616d6269f04320656c206e6f6d6272650001706f7220636f6e73656a6f20646520756e2061646976696e6f21204c65000170726564696a6f2071756520766f6c766572f042612061206c6f73000201657363656e6172696f732073696e206e696e67f0446e2074726f7069657a6f2e20f0545175f041000165666963617a2120f055506f72207175f041206e6f2074652063616d626961732074f044000174616d6269f0416e206465206e6f6d6272653f00",
+          "pages": [
+            [
+              "¡Sí, dicen que se cambió el nombre",
+              "por consejo de un adivino! Le",
+              "predijo que volvería a los"
+            ],
+            [
+              "escenarios sin ningún tropiezo. ¡Qué",
+              "eficaz! ¿Por qué no te cambias tú",
+              "también de nombre?"
+            ]
+          ],
+          "original_pages": 2
+        },
+        {
+          "offset": 237,
+          "patched_offset": 303,
+          "old_hex": "0181778377835e815b838c817882c882f182c4814182c782a4836a8383814800018177836e8369835e815b838c817882e088ab82ad82c882a2836a8383818f00",
+          "new_hex": "01f0555175f0412074616c20f0564178656c2d746f727065f0572c206d6961753f0001f0564178656c2d6d6f636f73f0572074616d706f636f20657374f040206d616c2c00016d6961752e20818f00",
+          "pages": [
+            [
+              "¿Qué tal «Axel-torpe», miau?",
+              "«Axel-mocos» tampoco está mal,",
+              "miau. ￥"
+            ]
+          ],
+          "original_pages": 1
+        }
+      ]
+    },
+    {
+      "key": "EXTRA|2003028|talk17_jp.dat|41|0x4BB1",
+      "status": "compiled",
+      "old_sha256": "fb7c0d089e5077eb446f45145473bd64eb278be1077af4c12c9ef95ad8bce297",
+      "new_sha256": "80610d7487cba576decc5cc528a2313283eb8c15f6ef566f2e7822a9120b76a5",
+      "original_pages": 2,
+      "new_pages": 2,
+      "copies": [
+        [
+          "pack",
+          "talk17_jp.dat",
+          41,
+          19377
+        ],
+        [
+          "pack",
+          "talk20_jp.dat",
+          41,
+          19025
+        ],
+        [
+          "pack",
+          "talk18_jp.dat",
+          41,
+          18993
+        ],
+        [
+          "pack",
+          "talk19_jp.dat",
+          41,
+          18993
+        ]
+      ],
+      "delta": [
+        {
+          "offset": 34,
+          "patched_offset": 34,
+          "old_hex": "018da193788141838a836a8385815b8341838b8349815b8376839382b582bd82c682ab82c900018d7382c182c482dd82e982c682a282a282ba814200",
+          "new_hex": "015072756562612061206972206375616e646f207675656c76616e20612061627269720001656c206c6f63616c2072656e6f7661646f2e00",
+          "pages": [
+            [
+              "Prueba a ir cuando vuelvan a abrir",
+              "el local renovado."
+            ]
+          ],
+          "original_pages": 1
+        },
+        {
+          "offset": 101,
+          "patched_offset": 97,
+          "old_hex": "0195bd8b4382c88ae782b582c4906c82f08ad782ea82e9836a838382f182c4000182b382b782aa8341834e835e815b838c976c836a8383818f00",
+          "new_hex": "0154656e6465726c6520756e61207472616d7061206120616c677569656e20636f6e0001657361206361726120646520696e6f63656e74652e2e2e204e6f20657370657261626100016d656e6f732064656c207365f04a6f72204178656c2c206d6961752e20818f00",
+          "pages": [
+            [
+              "Tenderle una trampa a alguien con",
+              "esa cara de inocente... No esperaba",
+              "menos del señor Axel, miau. ￥"
+            ]
+          ],
+          "original_pages": 1
+        }
+      ]
+    },
+    {
+      "key": "EXTRA|2003044|talk17_jp.dat|63|0x5359",
+      "status": "compiled",
+      "old_sha256": "c5c5e6586807ceaddc29f0e22d30389f4385be6714290cc50b5ae76a8037b9ee",
+      "new_sha256": "9eb23ab171ecb7b8ffe6b8be77464cd282a92b15ae5f52b32d4fb6d3d867ab92",
+      "original_pages": 2,
+      "new_pages": 2,
+      "copies": [
+        [
+          "pack",
+          "talk17_jp.dat",
+          63,
+          21337
+        ],
+        [
+          "pack",
+          "talk20_jp.dat",
+          63,
+          20985
+        ],
+        [
+          "pack",
+          "talk18_jp.dat",
+          63,
+          20953
+        ],
+        [
+          "pack",
+          "talk19_jp.dat",
+          63,
+          20953
+        ]
+      ],
+      "delta": [
+        {
+          "offset": 34,
+          "patched_offset": 34,
+          "old_hex": "01837483748374816381638142000182b182cc95e982e782b582cd81418349838c976c82cc89898b5a82cc959d82f000018d4c82b082e982bd82df88c88a4f82cc8369836a8382836d82c582e082c882a2814900",
+          "new_hex": "014a652c206a652c206a652e2e2e20f054457374612076696461206e6f207469656e6500016f74726f2070726f70f0437369746f2071756520616d706c696172206d6900017265706572746f72696f20696e74657270726574617469766f2100",
+          "pages": [
+            [
+              "Je, je, je... ¡Esta vida no tiene",
+              "otro propósito que ampliar mi",
+              "repertorio interpretativo!"
+            ]
+          ],
+          "original_pages": 1
+        },
+        {
+          "offset": 125,
+          "patched_offset": 137,
+          "old_hex": "018341834e835e815b838c976c82e082bd82a282aa82a282be82af82c78141000192ed82cc835f837d82b382ea82e282b782b382e0814182bd82a282aa82a282be836a8383818f00",
+          "new_hex": "014c6f2064656c207365f04a6f72204178656c207961206573207472656d656e646f2c00017065726f206c6f2066f04063696c2071756520657320656e6761f04a6172206120737500016865726d616e6f2074616d6269f0416e2c206d6961752e20818f00",
+          "pages": [
+            [
+              "Lo del señor Axel ya es tremendo,",
+              "pero lo fácil que es engañar a su",
+              "hermano también, miau. ￥"
+            ]
+          ],
+          "original_pages": 1
+        }
+      ]
+    },
+    {
+      "key": "EXTRA|2003088|talk17_jp.dat|114|0x676C",
+      "status": "compiled",
+      "old_sha256": "daf916200bfc7620d3fd3ab9df547a9955336be5e2c6f0c043f799ce81da4e72",
+      "new_sha256": "77199c67650b9584a68d646b94066278545b3ab94e6ae1156c672bd344ffcdf1",
+      "original_pages": 2,
+      "new_pages": 3,
+      "copies": [
+        [
+          "pack",
+          "talk17_jp.dat",
+          114,
+          26476
+        ],
+        [
+          "pack",
+          "talk20_jp.dat",
+          114,
+          26124
+        ],
+        [
+          "pack",
+          "talk18_jp.dat",
+          114,
+          26092
+        ],
+        [
+          "pack",
+          "talk19_jp.dat",
+          114,
+          26092
+        ]
+      ],
+      "delta": [
+        {
+          "offset": 34,
+          "patched_offset": 34,
+          "old_hex": "01899382a293638ec982c581418aeb8caf82c896da82c9919882a482a982e082b582ea82c882a282be82c68148000182bb82f182c88fea8f8a82c58349838c82aa82e082b58e8082f182be82e882b582bd82e7814100018e6382b382ea82bd89c691b082cd814182c782a482b782e981638163814800",
+          "new_hex": "01f05551756520706f6472f0426120636f727265722070656c6967726f20656e20756e00016c756761722072656d6f746f3f205369206c6c65676172612061206d6f72697220656e000173656d656a616e746520736974696f2c20f0557175f04120736572f04261206465206d6900020166616d696c69613f00",
+          "pages": [
+            [
+              "¿Que podría correr peligro en un",
+              "lugar remoto? Si llegara a morir en",
+              "semejante sitio, ¿qué sería de mi"
+            ],
+            [
+              "familia?"
+            ]
+          ],
+          "original_pages": 1
+        },
+        {
+          "offset": 159,
+          "patched_offset": 163,
+          "old_hex": "0182a6815b814182a282a282b182c682b682e182f1818f00018aeb8caf82c182c495b782a282bd82be82af82c58141838f834e838f834e82b582c882a2814800",
+          "new_hex": "01f05445682c2065736f206573206573747570656e646f2120818f20f0554e6f2074650001656d6f63696f6e6120636f6e20736f6c6f206573637563686172206c61000170616c6162726120f05670656c6967726ff0573f00",
+          "pages": [
+            [
+              "¡Eh, eso es estupendo! ￥ ¿No te",
+              "emociona con solo escuchar la",
+              "palabra «peligro»?"
+            ]
+          ],
+          "original_pages": 1
+        }
+      ]
+    },
+    {
+      "key": "EXTRA|2003106|talk17_jp.dat|140|0x6E79",
+      "status": "compiled",
+      "old_sha256": "4e6e027574bb4ffc82b72acbebb7e13f8ddfdf6c6c552961a674af69cf209a2f",
+      "new_sha256": "b023c0e12b56a682e2c9cbc2ee7067b9778a519c5adc484d56fa9af6190b932f",
+      "original_pages": 2,
+      "new_pages": 2,
+      "copies": [
+        [
+          "pack",
+          "talk17_jp.dat",
+          140,
+          28281
+        ],
+        [
+          "pack",
+          "talk20_jp.dat",
+          140,
+          27929
+        ],
+        [
+          "pack",
+          "talk18_jp.dat",
+          140,
+          27897
+        ],
+        [
+          "pack",
+          "talk19_jp.dat",
+          140,
+          27897
+        ]
+      ],
+      "delta": [
+        {
+          "offset": 34,
+          "patched_offset": 34,
+          "old_hex": "0182a282e2814981408349838c976c82cc814182b182cc8b5082ad93f791cc94fc82cc00018eca905e8f5782cc95fb82aa948482ea82e982cd82b882be814900",
+          "new_hex": "01f0544e6f2120f054556e20f0406c62756d206465206c61206465736c756d6272616e7465000162656c6c657a612064656c2066f0427369636f2064656c206772616e204178656c207365000176656e646572f040206d7563686f206d656a6f722100",
+          "pages": [
+            [
+              "¡No! ¡Un álbum de la deslumbrante",
+              "belleza del físico del gran Axel se",
+              "venderá mucho mejor!"
+            ]
+          ],
+          "original_pages": 1
+        },
+        {
+          "offset": 105,
+          "patched_offset": 140,
+          "old_hex": "0183798362836782c6967b8b4382c5918882a48341834e835e815b838c976c82cc0001838c8378838b82cc92e182b382c98ab48c83836a8383818f00",
+          "new_hex": "014d6520696d70726573696f6e61206c6f2062616a6f20717565206861206361f042646f0001656c207365f04a6f72204178656c2c20636f6d70697469656e646f20656e20736572696f0001636f6e207375206d6173636f74612c206d6961752e20818f00",
+          "pages": [
+            [
+              "Me impresiona lo bajo que ha caído",
+              "el señor Axel, compitiendo en serio",
+              "con su mascota, miau. ￥"
+            ]
+          ],
+          "original_pages": 1
+        }
+      ]
+    },
+    {
+      "key": "DLC04|1474|talk00.dat|1671|0x4291E",
+      "status": "blocked",
+      "reason": "blank filler overflow"
+    },
+    {
+      "key": "DLC13|2669011|talk00.dat|892|0x16A80",
+      "status": "compiled",
+      "old_sha256": "d48fb721fe8ce47a9839d780d56845399d74d6b47514ec4cdf6aff6b6fd26820",
+      "new_sha256": "daaabce0f675126fa0473bacf76914d87764985cc01531780e0dd7d3924cf86a",
+      "original_pages": 2,
+      "new_pages": 3,
+      "copies": [
+        [
+          "dlc00",
+          "talk00.dat",
+          892,
+          92800
+        ],
+        [
+          "dlc05",
+          "talk00.dat",
+          892,
+          92800
+        ],
+        [
+          "dlc09",
+          "talk00.dat",
+          892,
+          92800
+        ],
+        [
+          "dlc13",
+          "talk00.dat",
+          892,
+          92800
+        ],
+        [
+          "dlc17",
+          "talk00.dat",
+          892,
+          92800
+        ]
+      ],
+      "delta": [
+        {
+          "offset": 28,
+          "patched_offset": 28,
+          "old_hex": "0182b182ea82c58349838c82c182bf82c68141000182dc82a282c982bf82a282c182b582e582c882f182be82dd8383814200",
+          "new_hex": "0141686f7261206573746172656d6f73206a756e746f7320746f646f73206c6f73000164f04261732c206d6961752e00",
+          "pages": [
+            [
+              "Ahora estaremos juntos todos los",
+              "días, miau."
+            ]
+          ],
+          "original_pages": 1
+        },
+        {
+          "offset": 111,
+          "patched_offset": 109,
+          "old_hex": "018349838c82c182bf82cc905382aa82b182e082c182bd8c958141000182c582ab82ea82ce8141835a834e83588342815b82c882a88e6f82b382f182c900018e6782c182c482e082e782a282bd82a282dd8383818f00",
+          "new_hex": "014573746120657370616461206c6c65766120746f646f206d692063617269f04a6f2e0001536920667565726120706f7369626c652c206d6520677573746172f042612071756500016c61207574696c697a61736520616c67756e61207365f04a6f7269746120736578692c0002016d6961752e20818f00",
+          "pages": [
+            [
+              "Esta espada lleva todo mi cariño.",
+              "Si fuera posible, me gustaría que",
+              "la utilizase alguna señorita sexi,"
+            ],
+            [
+              "miau. ￥"
+            ]
+          ],
+          "original_pages": 1
+        }
+      ]
+    },
+    {
+      "key": "DLC13|2671011|talk00.dat|898|0x16EE7",
+      "status": "compiled",
+      "old_sha256": "450b85782359ea0549c4d73b0bfc247dcc1bfe8f38a01b63fbd20c03160ff884",
+      "new_sha256": "599bf7cfc328191b081327ff759dfb2bedc3b110bdc2218c8258f03779275c6f",
+      "original_pages": 2,
+      "new_pages": 3,
+      "copies": [
+        [
+          "dlc00",
+          "talk00.dat",
+          898,
+          93927
+        ],
+        [
+          "dlc05",
+          "talk00.dat",
+          898,
+          93927
+        ],
+        [
+          "dlc09",
+          "talk00.dat",
+          898,
+          93927
+        ],
+        [
+          "dlc13",
+          "talk00.dat",
+          898,
+          93927
+        ],
+        [
+          "dlc17",
+          "talk00.dat",
+          898,
+          93927
+        ]
+      ],
+      "delta": [
+        {
+          "offset": 28,
+          "patched_offset": 28,
+          "old_hex": "0182e082b597f68fc582aa82ea82c482a282e9906c82aa82a282e982cc82c982e182e7814100018367838d82c98bb382a682c4836a8383814881408367838d82aa97f682cc834c8385815b83738362836882c9000182c882c182c482a082b082e982cc836a8383818f00",
+          "new_hex": "0153692068617920616c677569656e20706f7220717569656e20737573706972616e0001646520616d6f722c206375f0416e74656e73656c6f206120546f726f2c206d6961752e0001f054546f726f20736572f0402073752043757069646f2c206d6961752120818f00",
+          "pages": [
+            [
+              "Si hay alguien por quien suspiran",
+              "de amor, cuéntenselo a Toro, miau.",
+              "¡Toro será su Cupido, miau! ￥"
+            ]
+          ],
+          "original_pages": 1
+        },
+        {
+          "offset": 167,
+          "patched_offset": 167,
+          "old_hex": "0182a082ea82ea8148814082b182ea82c182c4814182e082b582a982b582c495908aed836a838381480001836e815b836782f08ecb8e7e82df82e982bd82df82c98e6782a482f182b682e182c882a282a982e08163000182c482d682d6814182dc82bf82aa82c182bf82e182c182bd836a838300",
+          "new_hex": "01f05545683f20f0554e6f20736572f040206573746f20756e2061726d612c206d6961753f00015175697af040206e6f207369727661207061726120636f6e717569737461720001636f72617a6f6e65732e2e2e204a652c206a652c206d652068652065717569766f6361646f2c0002016d6961752e00",
+          "pages": [
+            [
+              "¿Eh? ¿No será esto un arma, miau?",
+              "Quizá no sirva para conquistar",
+              "corazones... Je, je, me he equivocado,"
+            ],
+            [
+              "miau."
+            ]
+          ],
+          "original_pages": 1
+        }
+      ]
+    },
+    {
+      "key": "DLC13|2672011|talk00.dat|901|0x17140",
+      "status": "compiled",
+      "old_sha256": "6a7995d3fe32d3e0c86601d345903c4093f76dc4a0cfee1e6df1695131b0cf6d",
+      "new_sha256": "d50d5d9122052583b6d765e0a64cb2534eda105268d66ce99936b16ba8d3bcc1",
+      "original_pages": 2,
+      "new_pages": 2,
+      "copies": [
+        [
+          "dlc00",
+          "talk00.dat",
+          901,
+          94528
+        ],
+        [
+          "dlc05",
+          "talk00.dat",
+          901,
+          94528
+        ],
+        [
+          "dlc09",
+          "talk00.dat",
+          901,
+          94528
+        ],
+        [
+          "dlc13",
+          "talk00.dat",
+          901,
+          94528
+        ],
+        [
+          "dlc17",
+          "talk00.dat",
+          901,
+          94528
+        ]
+      ],
+      "delta": [
+        {
+          "offset": 28,
+          "patched_offset": 28,
+          "old_hex": "018349838c82c182bf82cc8f6582cd955394ad9553928682dd8383814900018163816382dc82be88ea937882e08e6782c182c482c882a282af82c782dd8383814200",
+          "new_hex": "01f0544d6920706973746f6c61206e6f2066616c6c61206e6920756e207469726f2c00016d69617521202e2e2e41756e71756520746f646176f04261206e6f206c6120686500017574696c697a61646f206e6920756e6120736f6c612076657a2c206d6961752e00",
+          "pages": [
+            [
+              "¡Mi pistola no falla ni un tiro,",
+              "miau! ...Aunque todavía no la he",
+              "utilizado ni una sola vez, miau."
+            ]
+          ],
+          "original_pages": 1
+        },
+        {
+          "offset": 127,
+          "patched_offset": 165,
+          "old_hex": "0182a0814182bb82a482bb82a481418177834e838d82cc8f6582cd817881410001834c838c834382c882a88e6f82b382f182c98e978d8782a482c68e7682a482dd83838160818f00",
+          "new_hex": "0141682c20706f722063696572746f2c206372656f20717565206c610001f056506973746f6c61206465204b75726ff057206c6520717565646172f04261206269656e00016120616c67756e61207365f04a6f72697461206865726d6f73612c206d6961752e20818f00",
+          "pages": [
+            [
+              "Ah, por cierto, creo que la",
+              "«Pistola de Kuro» le quedaría bien",
+              "a alguna señorita hermosa, miau. ￥"
+            ]
+          ],
+          "original_pages": 1
+        }
+      ]
+    },
+    {
+      "key": "DLC13|2673011|talk00.dat|904|0x17378",
+      "status": "compiled",
+      "old_sha256": "0d05fcc490c86a0c71168bc3ae357176cb9cbf9ca3ffd8441b3b55e017dacef9",
+      "new_sha256": "21d7ab649e62b824a3270185ef6343a1c16b3d612c1f6e5fe4a5b4818e9bee63",
+      "original_pages": 2,
+      "new_pages": 3,
+      "copies": [
+        [
+          "dlc00",
+          "talk00.dat",
+          904,
+          95096
+        ],
+        [
+          "dlc05",
+          "talk00.dat",
+          904,
+          95096
+        ],
+        [
+          "dlc09",
+          "talk00.dat",
+          904,
+          95096
+        ],
+        [
+          "dlc13",
+          "talk00.dat",
+          904,
+          95096
+        ],
+        [
+          "dlc17",
+          "talk00.dat",
+          904,
+          95096
+        ]
+      ],
+      "delta": [
+        {
+          "offset": 28,
+          "patched_offset": 28,
+          "old_hex": "0182e282c182bd836a8383815b814900018e6782c182c482ad82ea82e982c882f182c482a482ea82b582a282cc836a8383814900",
+          "new_hex": "01f0544269656e2c206d6961752120f0545175f04120696c757369f0436e2071756520766179616e00016120757361726c612c206d6961752100",
+          "pages": [
+            [
+              "¡Bien, miau! ¡Qué ilusión que vayan",
+              "a usarla, miau!"
+            ]
+          ],
+          "original_pages": 1
+        },
+        {
+          "offset": 113,
+          "patched_offset": 119,
+          "old_hex": "0182cd829f8160814082c582e08f6482a982c182bd836a83838163000182b182b182dc82c58e9d82c182c482ad82e982be82af82c591e595cf82be82c182bd82af82c78141000190ed93ac82c596f082c997a782c182c482ad82ea82e982c6814182a482ea82b582a2836a8383818f00",
+          "new_hex": "0155662e2e2e205065726f2063f0436d6f207065736162612c206d6961752e2e2e204d652068610001636f737461646f206d756368f04273696d6f2074726165726c6120686173746120617175f0422c00017065726f2065737065726f20717565206c65732073656120f04474696c20656e000201636f6d626174652c206d6961752e20818f00",
+          "pages": [
+            [
+              "Uf... Pero cómo pesaba, miau... Me ha",
+              "costado muchísimo traerla hasta aquí,",
+              "pero espero que les sea útil en"
+            ],
+            [
+              "combate, miau. ￥"
+            ]
+          ],
+          "original_pages": 1
+        }
+      ]
+    }
+  ]
+}
