@@ -1,0 +1,107 @@
+{
+  "version": "V93-U02",
+  "date": "2026-12-05",
+  "scope": "original input validation and exact audit recovery; no patched ISO build",
+  "iso": {
+    "bytes": 854360064,
+    "sha256": "afe3475c3754cf1fc4170798ee36213b4434d5c4c2e585b91e3917962a6ddc55",
+    "zip_crc_ok": true,
+    "expected_sha256_match": true
+  },
+  "scriptpack_sha256": "9fdf5b66163047b999d84519a8e26d4c1405a4471d3bed3b1c1b9183f1d68812",
+  "tables": [
+    {
+      "file": "ISO_FILES.tsv",
+      "rows": 47,
+      "git_blob": "0eb0b787fb64b66ffbffdc92391ea26bec0f7def",
+      "historical_match": true
+    },
+    {
+      "file": "MAPAS.tsv",
+      "rows": 287,
+      "git_blob": "1a1a634fad2e5961b9b327443b7dab553cf3097f",
+      "historical_match": true
+    },
+    {
+      "file": "MAPAS_COMPONENTES.tsv",
+      "rows": 969,
+      "git_blob": "94ddc932f464e7368b3b129fcb9220aba5821b95",
+      "historical_match": true
+    },
+    {
+      "file": "NISPACK.tsv",
+      "rows": 1112,
+      "git_blob": "3707957268b17d9cebff0f5ab850488579814f3e",
+      "historical_match": true
+    },
+    {
+      "file": "TXP_QA.tsv",
+      "rows": 224,
+      "git_blob": "a25507a6db683c37a627e9c36021df05a47d5b1b",
+      "historical_match": true
+    },
+    {
+      "file": "SONIDO_EXTENTS.tsv",
+      "rows": 11,
+      "git_blob": "b339c45f70df57bdab9b7d4bf770528de5339daf",
+      "historical_match": null
+    }
+  ],
+  "lzs_originals": [
+    {
+      "variant": "base",
+      "raw_bytes": 9809296,
+      "nonoverlap_copies": 578665,
+      "compressed_sha256": "16ee1a4d54e714a4583db53b88574573f3a11074506fb31f77ee822840860b18",
+      "raw_sha256": "0b56c023a10daab416adcc0e09f7a9ef65f82aab751df1c4d119cc590d1d3d4a",
+      "exact_recompression": true
+    },
+    {
+      "variant": "00-04",
+      "raw_bytes": 10113040,
+      "nonoverlap_copies": 598230,
+      "compressed_sha256": "1eefba5adb682ec0b4422884c06130441e466bda4b3630739f666dddb1a15f51",
+      "raw_sha256": "962d363d5c827b225fc71856ddc66e3fbca2ec9da1b04236527745527e43eea2",
+      "exact_recompression": true
+    },
+    {
+      "variant": "05-08",
+      "raw_bytes": 10240944,
+      "nonoverlap_copies": 607729,
+      "compressed_sha256": "d74b94213784ff2b8bbf4732cba2eb99900d4b5dd3e1b86de2d1b1c813217bf8",
+      "raw_sha256": "9593fd65fc490f02781b4e634a99ac70d8cc8d86e3c172c221bcc5e447609465",
+      "exact_recompression": true
+    },
+    {
+      "variant": "09-12",
+      "raw_bytes": 10312112,
+      "nonoverlap_copies": 612455,
+      "compressed_sha256": "517e472da19dd4a097582ca08975b13a07835dbbc874139a8b3e9fe80dfbb76e",
+      "raw_sha256": "0b15d530a5ff62ac3c19f9c1c5dd8b4990c4617ac05af0429bd6b1995ea7b1f5",
+      "exact_recompression": true
+    },
+    {
+      "variant": "13-16",
+      "raw_bytes": 10381760,
+      "nonoverlap_copies": 617356,
+      "compressed_sha256": "14bdbd554182cf7253993ba64699f26cad234c8c597426d8fbc8f3eafe1fb1d5",
+      "raw_sha256": "5beefc8bb8529c00afd7bd3831e68ea69ebf828e9674b61be93286157e77f5ab",
+      "exact_recompression": true
+    },
+    {
+      "variant": "17",
+      "raw_bytes": 10448288,
+      "nonoverlap_copies": 623101,
+      "compressed_sha256": "58979ccdfad35705ae9069de7b370286c47be018a095c7c8a0341be470666803",
+      "raw_sha256": "2037b41f04cb0194791b463dbf47a3cfe72efa24f917e413e9d9291fc78e659e",
+      "exact_recompression": true
+    }
+  ],
+  "original_edat_verified": 18,
+  "param_pbp_sha256": "84f9786496dd920b45c68d8b09be96bfaa4886a768193ee38e6272319dbf60d6",
+  "limitations": [
+    "Git clone blocked by DNS; audit and compressor transcribed from fetched sources and executed locally",
+    "Five recovered tables local; this manifest records exact blob identities and regeneration procedure, not uploaded TSV contents",
+    "N01/U01 full build not executed; PPSSPP not tested"
+  ]
+}
