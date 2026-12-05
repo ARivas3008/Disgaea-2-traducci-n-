@@ -187,6 +187,7 @@ def main():
  ap=argparse.ArgumentParser(description=__doc__)
  ap.add_argument("iso",type=P);ap.add_argument("dlc",type=P);ap.add_argument("out",type=P)
  ap.add_argument("--recipe",type=P,default=HERE/"font_recipe.json")
+ ap.add_argument("--accept-runtime-regression",action="store_true",required=True,help="acknowledge observed title-menu regression in both candidates")
  ap.add_argument("--experimental-variable",action="store_true",help="known title menu text-selection regression; for debugging only")
  ap.add_argument("--no-iso",action="store_true",help="write only START, EDAT and QA")
  a=ap.parse_args();assert not a.out.exists()
