@@ -1,0 +1,13 @@
+componente	avance acreditado	estado
+Animaciones	565 externas; 1396 bloques; 3416 planos; 849 atlas; 28460 bancos; 4396 imágenes RGBA distintas	Auditoría masiva; falta inspección visual de variantes y semántica motor
+ANM03-07	58 rangos ISO; 5 atlas nuevos o ampliados; 6 ocurrencias base	Composiciones provisionales y marcas ambiguas pendientes
+Créditos	66 planos idénticos en tres miembros	No se recuperó delta Visual01; no sobrescribir
+FontB	42 glifos recuperados exactos; 3 hashes históricos; FontB0000 intacto	Integrado en base ANM07 y DLC; métricas/códigos sin certificar
+DLC	DLC01 y DLC02 blobs históricos exactos; DLC03 36 ocurrencias; 19 archivos verificados	Gráficos/fuente/OMITIR recuperados; no combina narrativa C03
+Mapas	287 inventariados anteriormente	Extracción texturas pendiente
+Gráficos	OMITIR base recuperado, Visual05 completo no recuperado	Otros rótulos, inscripciones y subtítulos contextuales pendientes
+Audiovisual	9 PMF inventariadas	Reinserción pendiente
+Narrativa	1704/1704 editorial; 528/1704 C03 completos según repo previo	Reinserción restante
+Sistema	6108/6108 editorial	Reinserción integral pendiente
+Consolidación	ANM03-07+FontB+OMITIR; DLC03 independiente	Visual05 y narrativa completos aún no integrados
+QA	ISO aplicada y revertida; 19 DLC02/03 verificados; catálogos regenerados	Sin ejecución del motor ni betatesting

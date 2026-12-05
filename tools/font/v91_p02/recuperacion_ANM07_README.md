@@ -1,0 +1,2 @@
+# DLC01/DLC02 exactos y DLC03 acumulativo
+Los dos primeros JSON reproducen los blobs históricos del manifiesto V91-P02. El nuevo DLC03 incluye todas las ediciones del DLC02 más dos planos START (36 ocurrencias en 18 EDAT). Los tres requieren DLC japoneses originales exactos. No aplicar acumulados uno sobre otro. Usar tools/aplicar_dlc_visual.py para DLC01 y tools/font/v91_p02/aplicar_dlc.py para DLC02/DLC03. Aplicación/reversión 19 archivos comprobada. No incluye narrativa, ni ficheros comerciales completos, ni betatesting.

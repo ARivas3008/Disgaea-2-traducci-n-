@@ -1,0 +1,24 @@
+# ANM07 — gráficos parciales, recuperación FontB/DLC y auditoría de paletas
+
+Fuente: ULJS00183 v1.02 exacta; SHA-256 y destino en QA.json. Acumulado ANM03-07 + FontB V91-P02 + OMITIR base; **58 rangos, aplicar solo a la ISO original**, no sobre ANM06, Visual05 ni narrativa. Aplicación y reversión en copia ISO verificadas por hash completo; 50 rangos anteriores intactos, 2 ampliados, 6 nuevos. El aislado contiene los 8 rangos de esta iteración (incluye versiones ampliadas de dos rangos anteriores), no constituye parche global.
+
+## Gráficos
+5 atlas únicos, 6 ocurrencias base. Se completa cabecera 今週のピックアップ de atlas 239/470, se traduce Congratulations! (475), 仮 (248) y siete campos de claqueta (385, dos copias). Director ya está en español; PLASMA HEART y firma preservadas. Fondo restaurado mediante interpolación/inpainting localizado y cuantización a CLUT original; tipografía aproximada; campos ocultos por firma no certificados. 13.893 nuevos índices modificados en las seis ocurrencias; el resto de cada plano, referencias, CLUT, dimensiones y tamaños originales intactos. Los encabezados no pisan el titular previo. LZS de anm9998 y segundo tramo de START recompresos a longitud exacta. No se distribuye imagen original.
+
+## Recuperación
+Se ejecutó la lógica publicada de font_recipe.json: los tres hashes históricos de fontB.fnt, fontB.ftd y FontB0001.txp coinciden exactamente. FontB0000.txp intacto; 42 glifos, 2490 celdas anteriores intactas. Recompresión de rango font a longitud exacta, sin solapar los dos rangos ANM en START. Se aplicó el delta publicado dlc_visual_delta.b64 al tramo original equivalente de START base; solo sys2.txp cambia (OMITIR). En el START acumulado cambian 5 miembros (anm0000.dat, fontB.fnt, fontB.ftd, FontB0001.txp, sys2.txp), 16 idénticos. Métricas y códigos privados no certificados por motor.
+Se reconstruyeron DLC01 y DLC02 con receta publicada, desde ULUS10461.7z (solo carpeta japonesa ULJS00183), DejaVu Sans Bold exacta, Pillow 12.3.0, compresor publicado. Los JSON coinciden con blobs históricos del manifiesto V91-P02: 1f6fbb1e6e88c145df353ebb21d6bb89c0afa917 y 6d862df22883ea4b2c16165b71dee6c6e28313a4. Los cinco hashes históricos DLC02 coinciden; 18 EDAT y PARAM.PBP verificados y reversibles. DLC03 se construye desde DLC02 recuperado: los planos base START bloques 69/72 corresponden exactamente (raw + CLUT) a bloques DLC 71/74, en cinco variantes. 36 ocurrencias de planos en 18 EDAT; recomposición por tramos, solo anm0000.dat cambia respecto a DLC02. El nuevo acumulado DLC03 parte del original y contiene DLC02; reversión 19/19. No incluye narrativa C03. Trailer PBP opaco conservado.
+
+## Auditoría de bancos
+28.460 bancos candidatos locales contando repeticiones; 14.368 combinaciones distintas por ocurrencia de plano (hash de banco deduplicado); 4.679 pares únicos de índices y CLUT. 4.396 imágenes RGBA exactas distintas por dimensiones, normalizando RGB solo donde alpha=0; 1.316 máscaras alpha distintas; 165 pares únicos totalmente transparentes. 621/849 planos únicos tienen más de una imagen visible candidata, 317 más de una máscara alpha. Esto **no** certifica elección real del banco ni inspección visual completa. Las tres tablas se regeneraron byte a byte con auditar_paletas.py en entorno local. No se elimina ninguna variante por esta auditoría. Las 2.808 excepciones ANM06 y composiciones provisionales siguen abiertas.
+
+## Reproducción desde raíz del repositorio
+    python tools/anm/lote07/auditar_paletas.py original.iso tools/anm/ATLAS.tsv salida_paletas
+    g++ -O2 -std=c++17 tools/lzs_encoder.cpp -o lzs_encoder
+    python tools/generar_dlc_visual.py ULJS00183 dlc01.json
+    python tools/font/v91_p02/generar_fuente.py dlc ULJS00183 dlc01.json dlc02.json --encoder ./lzs_encoder
+    python tools/anm/lote07/propagar_start_dlc.py original.iso parche_ANM03_07_FontB_OMITIR_acumulado.json dlc02.json ULJS00183 dlc03.json --encoder ./lzs_encoder
+    python tools/aplicar_parche_visual.py original.iso salida.iso --patch parche_ANM03_07_FontB_OMITIR_acumulado.json
+    python tools/font/v91_p02/aplicar_dlc.py ULJS00183 salida_dlc --patch dlc03.json
+
+Se probaron las funciones equivalentes de regeneración histórica y la función make de propagar_start_dlc.py; su salida coincide exactamente con el JSON local. Los CLI del repositorio no se ejecutaron desde un clon; aplicación/reversión local real verificada. No se incluye ISO, EDAT, arte original, fuentes tipográficas ni emulador. Visual05 completo y delta exacto de créditos no recuperados (25 archivos históricos pendientes antes del lote, dos JSON recuperados). No sobrescribir créditos heredados. Los 3 candidatos de lectura incierta y NO DATA, las composiciones CULPABLE/FIN/DIFICULTAD/Asamblea y el motor siguen pendientes; no declarar cierre global. Sin betatesting.
