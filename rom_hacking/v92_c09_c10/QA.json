@@ -1,17 +1,17 @@
 {
-  "version": "V92-C09/C10-r02",
+  "version": "V92-C09/C10-r03",
   "base_commit": "7ac4314035c96c1acfd915d6cfd7e91e269d1bcd",
   "master_blob": "95feb2905f2f15e8c5ab4dd67d56ef2b9c945a45",
   "candidate_blob": "d53c392bfab84b84e68313af6ffe357de5debe7d",
   "coverage_blob": "c48af2d8ab0769050427e8588fa7aa36aa0bcb55",
   "inventory": 210,
   "exclusions": 1494,
-  "source_key_verified": 186,
+  "source_key_verified": 210,
   "scriptpack_keys_verified": 158,
   "base_start_keys_verified": 28,
-  "dlc_specific_keys_unverified": 24,
-  "static_complete": 23,
-  "pending": 187,
+  "dlc_specific_keys_unverified": 0,
+  "static_complete": 40,
+  "pending": 170,
   "native_shape_blocked": {
     "assigned": 121,
     "complete": 20,
@@ -19,11 +19,11 @@
   },
   "turn_count_mismatch": {
     "assigned": 89,
-    "complete": 3,
-    "pending": 86
+    "complete": 20,
+    "pending": 69
   },
   "choice_blocks": 14,
-  "scene_blocks": 9,
+  "scene_blocks": 10,
   "native_records": 145,
   "talk_members": 17,
   "native_records_scanned": 16136,
@@ -44,15 +44,53 @@
   "repository_entrypoint_tested": false,
   "runtime_verified": false,
   "cumulative_verified": false,
-  "dlc_variants_verified": 0,
+  "dlc_variants_verified": 5,
   "font_integrated": false,
   "width_provisional": 272,
   "rows_provisional": 3,
   "max_line_width_px": 272,
   "limitations": [
-    "JP DLC EDAT and C03/C04/C05 cumulative patch binaries unavailable locally",
-    "Repository entrypoint uses previous modules; local standalone builder and delta applicator executed and output hash verified",
-    "23 complete static entries only; no claim of runtime or cumulative certification",
-    "No START/DLC changes in r02"
-  ]
+    "C03/C04/C05 cumulative patch binaries and previous applicators not recovered; no cumulative integration",
+    "16 demo/debug records are included in assigned inventory; not confirmed playable narrative",
+    "Font not integrated; provisional 272px/3 rows; PPSSPP runtime not tested",
+    "170 blocks remain; repository entrypoint covers 23 SCRIPTPACK blocks only; tested standalone START delta tools supplied in ZIP",
+    "Opaque commands preserved outside text spans, not fully semantically decoded"
+  ],
+  "dlc_specific_keys_verified": 24,
+  "demo_blocks": 16,
+  "pack_blocks": 23,
+  "start_blocks": 17,
+  "pack_native_records": 145,
+  "start_base_native_records": 17,
+  "start_dlc_native_records": 5,
+  "total_native_record_copies": 167,
+  "native_records_scanned_all_revisions": 25961,
+  "edats_verified": 18,
+  "start_delta_applicator_tested": true,
+  "start_raw_rebuild_tested": true,
+  "patched_start_sha256": "09105ca7ecae297c90bd1543049733cb8358cfab83723a43b594946419b82066",
+  "start_variant_pairs": [
+    [
+      "1eefba5adb682ec0b4422884c06130441e466bda4b3630739f666dddb1a15f51",
+      "74102d1fa4d0b34fa79defa7cc15c846c1dbfabe69cf03c299e2a51e1fd8a6c6"
+    ],
+    [
+      "d74b94213784ff2b8bbf4732cba2eb99900d4b5dd3e1b86de2d1b1c813217bf8",
+      "6ae13e17112bd21faa4b1f6a4fc86c0ee9857d104c17d3814c15c317bdab85a4"
+    ],
+    [
+      "517e472da19dd4a097582ca08975b13a07835dbbc874139a8b3e9fe80dfbb76e",
+      "25ca20c726fbad25818b8f4db1965c9b0d3b1586921f1bb515180d373472e723"
+    ],
+    [
+      "14bdbd554182cf7253993ba64699f26cad234c8c597426d8fbc8f3eafe1fb1d5",
+      "6c16962528a33ed1f210c228386252e66d1b13b866af57b35495bdf86b630e94"
+    ],
+    [
+      "58979ccdfad35705ae9069de7b370286c47be018a095c7c8a0341be470666803",
+      "b7f1d13343aef9ab93384540278a4222404f28600a49fdbcd9993e81a8c45be8"
+    ]
+  ],
+  "zip_sha256": "41bcf4ae1e7f7c41d8ae423307d289c120cc3aff7ce0bc1e844ce7a6b8a9e138",
+  "zip_bytes": 327089
 }
