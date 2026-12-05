@@ -20,3 +20,6 @@ El segundo comando audita los 1704 bloques e intenta solo el subconjunto seguro 
 
 ## Límites
 El avance es parcial e independiente de P03/P04. La paginación dinámica de variables, elecciones, voces, múltiples turnos, escenas complejas y talk00 del START/DLC sigue pendiente. No se ha validado el botón de confirmación, el motor, las dimensiones ni la fuente en ejecución. El 100% solo se alcanzará después de cubrir los 1704 bloques del inventario narrativo, sus copias y variantes, validar los textos de sistema pendientes y probar el resultado en PPSSPP. No contar las 143 ocurrencias como 143 entradas editoriales únicas.
+
+## V92-P06 — Paginador compartido
+El lote NPC importa `layout` directamente de `../v92_p04/apply_layout.py`; ya no mantiene un segundo algoritmo. Conserva sus filtros específicos, métricas, alcance y hash esperado de `--probe`. Los resultados históricos no se presentan como una nueva ejecución del CLI. La integración acumulativa con el evento 101 y la validación PPSSPP continúan pendientes.
