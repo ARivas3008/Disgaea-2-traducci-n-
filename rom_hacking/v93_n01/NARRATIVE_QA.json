@@ -1,0 +1,1026 @@
+{
+  "version": "V93-N01",
+  "master_blob": "95feb2905f2f15e8c5ab4dd67d56ef2b9c945a45",
+  "source_iso_sha256": "afe3475c3754cf1fc4170798ee36213b4434d5c4c2e585b91e3917962a6ddc55",
+  "source_pack_sha256": "9fdf5b66163047b999d84519a8e26d4c1405a4471d3bed3b1c1b9183f1d68812",
+  "plan_sha256": "a870d5741b6f06ffa8f55c9374c1b63972efd7da7e34f70b8735d4b15b929853",
+  "splits_sha256": "24ce8d50d8c94b6eb9a3874f88ed390d03962f1a20180579546fe1eb15ff1c57",
+  "new_blocks": 20,
+  "blocked_blocks": 1,
+  "physical_records": 100,
+  "counts": {
+    "pack": 68,
+    "base": 2,
+    "dlc00": 6,
+    "dlc05": 6,
+    "dlc09": 6,
+    "dlc13": 6,
+    "dlc17": 6
+  },
+  "native_pages_original": 66,
+  "native_pages_patched": 76,
+  "archives": {
+    "pack": {
+      "source_sha256": "9fdf5b66163047b999d84519a8e26d4c1405a4471d3bed3b1c1b9183f1d68812",
+      "patched_sha256": "eba101c47f1e04103cdebb8af991c109821021306a47b0811762898090e39362",
+      "bytes": 3367011,
+      "reverse_exact": true
+    },
+    "base": {
+      "source_sha256": "0b56c023a10daab416adcc0e09f7a9ef65f82aab751df1c4d119cc590d1d3d4a",
+      "patched_sha256": "a389b72b3a0bc2c2a0e25a1c850078180853b0419510207a789ae79610aa7654",
+      "bytes": 9809301,
+      "reverse_exact": true
+    },
+    "dlc00": {
+      "source_sha256": "962d363d5c827b225fc71856ddc66e3fbca2ec9da1b04236527745527e43eea2",
+      "patched_sha256": "ec82c9b795dd0ec6e4765b6655e41d3ba180d9faccba7840edb1a346c377d95d",
+      "bytes": 10113181,
+      "reverse_exact": true
+    },
+    "dlc05": {
+      "source_sha256": "9593fd65fc490f02781b4e634a99ac70d8cc8d86e3c172c221bcc5e447609465",
+      "patched_sha256": "c438a9b3fba71249de43e7ec9918dd511cbccab118d2568d50f089002a1b37f1",
+      "bytes": 10241085,
+      "reverse_exact": true
+    },
+    "dlc09": {
+      "source_sha256": "0b15d530a5ff62ac3c19f9c1c5dd8b4990c4617ac05af0429bd6b1995ea7b1f5",
+      "patched_sha256": "c6a880ac48a832c2e9a125f52a85ca28545e014b94fbb6a2520b612b5485f7ca",
+      "bytes": 10312253,
+      "reverse_exact": true
+    },
+    "dlc13": {
+      "source_sha256": "5beefc8bb8529c00afd7bd3831e68ea69ebf828e9674b61be93286157e77f5ab",
+      "patched_sha256": "9362e0a93b71b48c2434c3555636d088f152c9c6db74165f9df65f65bcb8af2a",
+      "bytes": 10381901,
+      "reverse_exact": true
+    },
+    "dlc17": {
+      "source_sha256": "2037b41f04cb0194791b463dbf47a3cfe72efa24f917e413e9d9291fc78e659e",
+      "patched_sha256": "eea77a476ce5c8313212925fedd397fbe79c374c808e5da78fd0cd7eb5806c84",
+      "bytes": 10448429,
+      "reverse_exact": true
+    }
+  },
+  "system_plus_narrative": {
+    "base": {
+      "system_sha256": "69e615d25f561fcd2d947c061db5ed4447fd734716bebb657416d7c33c7381c5",
+      "system_size": 5029077,
+      "raw_sha256": "ee8f688ac57ec286abdf0a041b58b70de9cfddb7f229584e6fe2e7cf9f129db7",
+      "sha256": "c9556ee1479f5140fd8f4636981301d9d1f05c0530dcde6427625108f761aedb",
+      "size": 5029128,
+      "reverse_to_S02": true,
+      "original_recompression_exact": true
+    },
+    "dlc00": {
+      "system_sha256": "c0122e72a6c6d03fb58fedcb8f40f5998aa6ac0d5689dcb8ac28349cc9de537c",
+      "system_size": 5221652,
+      "raw_sha256": "b53bd55662853ef1c8f4208d202bb17bdfbbfefd1f08875ff865f28aaf1d1565",
+      "sha256": "a5281f2f5f637f555c4158743b446e600f20618913a80e1b910c070e6c9ac902",
+      "size": 5221922,
+      "reverse_to_S02": true,
+      "original_recompression_exact": true
+    },
+    "dlc05": {
+      "system_sha256": "54e37758ac0865b8d995f5e84ac56260f582eb5c0300df71ffbb45583bd83968",
+      "system_size": 5293771,
+      "raw_sha256": "4961636ad87e2ca5fbe9974be3611b4920962802686e55312532baeab2f88644",
+      "sha256": "6c689c201745c487b4f67cc82148569287032850446cb4ee51f8c9cdf6e9b00f",
+      "size": 5294040,
+      "reverse_to_S02": true,
+      "original_recompression_exact": true
+    },
+    "dlc09": {
+      "system_sha256": "99f9c365de3f978b3dd71217cca86093f9b8f8bf994e64eefe334240a2561cd5",
+      "system_size": 5331829,
+      "raw_sha256": "d2ac01aae97e3b22e05cedf548a9730c4abf7ec6bed5991d164b935b8f5d9a42",
+      "sha256": "e6e9e1f375993bf9522359668563fa1142fdb43d07e28ddf68a84ea28c447621",
+      "size": 5332091,
+      "reverse_to_S02": true,
+      "original_recompression_exact": true
+    },
+    "dlc13": {
+      "system_sha256": "b4d3f0c924cd262e4cfac1d852cba7e7285e43d0039729064f9c69569f958529",
+      "system_size": 5372186,
+      "raw_sha256": "5b808fa015d10134c155b05ae21953c7242cee8b488be7b393aae5c4ee675576",
+      "sha256": "4973e529c1cb20679033dc94857d80f3c02e2c8faa8d1e0fdb591ca356cc2659",
+      "size": 5372447,
+      "reverse_to_S02": true,
+      "original_recompression_exact": true
+    },
+    "dlc17": {
+      "system_sha256": "279e3c8ae5ab6bafc0ba7e05b7c0c19cb4581fbef1b17cf57d2066ba5b7d9687",
+      "system_size": 5409675,
+      "raw_sha256": "75c8e55a706118b0ece3c998680c1d70794bbd3fa4a8bea57380b8ba7d2e621c",
+      "sha256": "1d45e92c60d50ebf067f3c43c597872220de11a344d6dacfe124431173e82cb6",
+      "size": 5409938,
+      "reverse_to_S02": true,
+      "original_recompression_exact": true
+    }
+  },
+  "iso": {
+    "sha256": "78ef7dc01b1f14751529a38a6bd7ed98194da4d1f4d056030e105473011689db",
+    "bytes": 862781440,
+    "resources": [
+      [
+        "/PSP_GAME/USRDIR/START_JP.LZS",
+        417168,
+        5029128,
+        52910
+      ],
+      [
+        "/PSP_GAME/USRDIR/SCRIPTPACK.DAT",
+        419632,
+        3367011,
+        52658
+      ]
+    ],
+    "reverse_exact": true
+  },
+  "edats": [
+    {
+      "file": "DL_JP_00.EDAT",
+      "sha256": "09e284a83671755a4d9d0bb1c1632fa62efb369308bfd93606465c19c4690638"
+    },
+    {
+      "file": "DL_JP_01.EDAT",
+      "sha256": "09e284a83671755a4d9d0bb1c1632fa62efb369308bfd93606465c19c4690638"
+    },
+    {
+      "file": "DL_JP_02.EDAT",
+      "sha256": "09e284a83671755a4d9d0bb1c1632fa62efb369308bfd93606465c19c4690638"
+    },
+    {
+      "file": "DL_JP_03.EDAT",
+      "sha256": "09e284a83671755a4d9d0bb1c1632fa62efb369308bfd93606465c19c4690638"
+    },
+    {
+      "file": "DL_JP_04.EDAT",
+      "sha256": "09e284a83671755a4d9d0bb1c1632fa62efb369308bfd93606465c19c4690638"
+    },
+    {
+      "file": "DL_JP_05.EDAT",
+      "sha256": "4360a50c17f8a079862ee2da2d80b733bc30b44cd284a82f53d2e525c7a67649"
+    },
+    {
+      "file": "DL_JP_06.EDAT",
+      "sha256": "4360a50c17f8a079862ee2da2d80b733bc30b44cd284a82f53d2e525c7a67649"
+    },
+    {
+      "file": "DL_JP_07.EDAT",
+      "sha256": "4360a50c17f8a079862ee2da2d80b733bc30b44cd284a82f53d2e525c7a67649"
+    },
+    {
+      "file": "DL_JP_08.EDAT",
+      "sha256": "4360a50c17f8a079862ee2da2d80b733bc30b44cd284a82f53d2e525c7a67649"
+    },
+    {
+      "file": "DL_JP_09.EDAT",
+      "sha256": "24e1ce6a41afe2cf75d088a935f93107d1479c67b1ba00f85d84d4ec89868d27"
+    },
+    {
+      "file": "DL_JP_10.EDAT",
+      "sha256": "24e1ce6a41afe2cf75d088a935f93107d1479c67b1ba00f85d84d4ec89868d27"
+    },
+    {
+      "file": "DL_JP_11.EDAT",
+      "sha256": "24e1ce6a41afe2cf75d088a935f93107d1479c67b1ba00f85d84d4ec89868d27"
+    },
+    {
+      "file": "DL_JP_12.EDAT",
+      "sha256": "24e1ce6a41afe2cf75d088a935f93107d1479c67b1ba00f85d84d4ec89868d27"
+    },
+    {
+      "file": "DL_JP_13.EDAT",
+      "sha256": "d66f2e00b429f79aa2906b979fbc5d9b0a27acceb459479aa9f224420465d44e"
+    },
+    {
+      "file": "DL_JP_14.EDAT",
+      "sha256": "d66f2e00b429f79aa2906b979fbc5d9b0a27acceb459479aa9f224420465d44e"
+    },
+    {
+      "file": "DL_JP_15.EDAT",
+      "sha256": "d66f2e00b429f79aa2906b979fbc5d9b0a27acceb459479aa9f224420465d44e"
+    },
+    {
+      "file": "DL_JP_16.EDAT",
+      "sha256": "d66f2e00b429f79aa2906b979fbc5d9b0a27acceb459479aa9f224420465d44e"
+    },
+    {
+      "file": "DL_JP_17.EDAT",
+      "sha256": "20cf1f1b2b976bd1654307b7f4bd05fa0377d994e2c0f526f291489b026c739a"
+    }
+  ],
+  "param_pbp_sha256": "84f9786496dd920b45c68d8b09be96bfaa4886a768193ee38e6272319dbf60d6",
+  "entries": [
+    {
+      "key": "CM221|204|talk02_jp.dat|926|0x2ACE7",
+      "status": "compiled",
+      "old_sha256": "9946fcc445ac88ac5c5954eb9e46fd9388f784865e6ab6e60e25387e9bb9f4bd",
+      "new_sha256": "2aec862f91da92b3a1f9b9d9e2aca161d780a3e6bc95898b565ba45a18dd0f2a",
+      "original_pages": 8,
+      "new_pages": 9,
+      "copies": [
+        [
+          "pack",
+          "talk02_jp.dat",
+          926,
+          175335
+        ]
+      ]
+    },
+    {
+      "key": "CM423|408|talk04_jp.dat|934|0x2CF23",
+      "status": "compiled",
+      "old_sha256": "5ad72704156d5c7d29ae09493df4e390b205e586a3a24972ba33882a735ac403",
+      "new_sha256": "f880a2012f79d73115ac0668fd0e961f9308594d440a3258fc48eb4142ba9f01",
+      "original_pages": 8,
+      "new_pages": 9,
+      "copies": [
+        [
+          "pack",
+          "talk04_jp.dat",
+          934,
+          184099
+        ]
+      ]
+    },
+    {
+      "key": "CM1100|1101|talk11_jp.dat|920|0x2996B",
+      "status": "compiled",
+      "old_sha256": "a64a04443cce3a4c1580539b4d6b877d97f12d4d246d1c5767eb9e218bdccbd3",
+      "new_sha256": "f3c839b4a35d04e1c5065d762a7cd468a3cdbe0fa9703d42e3c82c8a04a494f0",
+      "original_pages": 8,
+      "new_pages": 8,
+      "copies": [
+        [
+          "pack",
+          "talk11_jp.dat",
+          920,
+          170347
+        ]
+      ]
+    },
+    {
+      "key": "PSP|1722|talk17_jp.dat|458|0x1C5C5",
+      "status": "compiled",
+      "old_sha256": "27431eea6637da84896cf4190d09c3d34e7864d5bf64c07bbdb83881da7ab8d8",
+      "new_sha256": "b026494d0b5802fb7a40f138152b1572d81983d7348d51588b25108e6fc6c7d7",
+      "original_pages": 2,
+      "new_pages": 3,
+      "copies": [
+        [
+          "pack",
+          "talk17_jp.dat",
+          458,
+          116165
+        ]
+      ]
+    },
+    {
+      "key": "PSP|1706|talk17_jp.dat|467|0x1D9FF",
+      "status": "compiled",
+      "old_sha256": "e32ee285a1bf28d8f7e87faf6b19da47761ad804fa293a52b5ea01a4c7768827",
+      "new_sha256": "cea8b59010509c7495ad22d9a108289d20b31c11fa8757385a55bc51de84e24c",
+      "original_pages": 5,
+      "new_pages": 8,
+      "copies": [
+        [
+          "pack",
+          "talk17_jp.dat",
+          467,
+          121343
+        ]
+      ]
+    },
+    {
+      "key": "EXTRA|3005011|talk00.dat|1266|0x279D6",
+      "status": "compiled",
+      "old_sha256": "204cabf6572a95894c139f0e31219838994474b9a3d9d93fa87d9ff65f1a523a",
+      "new_sha256": "8934db4ea6c44f7633315c5cc5035cbedb164dace809e8098ed6508db4083dc3",
+      "original_pages": 1,
+      "new_pages": 1,
+      "copies": [
+        [
+          "base",
+          "talk00.dat",
+          1266,
+          162262
+        ],
+        [
+          "dlc00",
+          "talk00.dat",
+          1222,
+          166445
+        ],
+        [
+          "dlc05",
+          "talk00.dat",
+          1222,
+          166445
+        ],
+        [
+          "dlc09",
+          "talk00.dat",
+          1222,
+          166445
+        ],
+        [
+          "dlc13",
+          "talk00.dat",
+          1222,
+          166445
+        ],
+        [
+          "dlc17",
+          "talk00.dat",
+          1222,
+          166445
+        ]
+      ]
+    },
+    {
+      "key": "EXTRA|3005021|talk00.dat|1268|0x27A87",
+      "status": "compiled",
+      "old_sha256": "1944834f37c6c4f880822d375fc5fa20b014968a72cc86bd303bcb4d27b15c4f",
+      "new_sha256": "723bd1fe67f8096b00b4b2d6b08226ce95f6015a0a6f98b1afaf80bd5b1850e1",
+      "original_pages": 1,
+      "new_pages": 1,
+      "copies": [
+        [
+          "base",
+          "talk00.dat",
+          1268,
+          162439
+        ],
+        [
+          "dlc00",
+          "talk00.dat",
+          1224,
+          166622
+        ],
+        [
+          "dlc05",
+          "talk00.dat",
+          1224,
+          166622
+        ],
+        [
+          "dlc09",
+          "talk00.dat",
+          1224,
+          166622
+        ],
+        [
+          "dlc13",
+          "talk00.dat",
+          1224,
+          166622
+        ],
+        [
+          "dlc17",
+          "talk00.dat",
+          1224,
+          166622
+        ]
+      ]
+    },
+    {
+      "key": "EXTRA|2002046|talk01_jp.dat|151|0xE864",
+      "status": "compiled",
+      "old_sha256": "40045411b6b2aae80c1ea8faca93a70b162a281f316b00b0c77656cb67b116e1",
+      "new_sha256": "3b680c7c1876b2f6a136ce0680753fe730b0e4417bdb0d35b5cb7fce7a95c25f",
+      "original_pages": 4,
+      "new_pages": 4,
+      "copies": [
+        [
+          "pack",
+          "talk06_jp.dat",
+          151,
+          58724
+        ],
+        [
+          "pack",
+          "talk10_jp.dat",
+          151,
+          58596
+        ],
+        [
+          "pack",
+          "talk09_jp.dat",
+          151,
+          58596
+        ],
+        [
+          "pack",
+          "talk08_jp.dat",
+          151,
+          58404
+        ],
+        [
+          "pack",
+          "talk05_jp.dat",
+          151,
+          58532
+        ],
+        [
+          "pack",
+          "talk07_jp.dat",
+          151,
+          58532
+        ],
+        [
+          "pack",
+          "talk11_jp.dat",
+          151,
+          58596
+        ],
+        [
+          "pack",
+          "talk02_jp.dat",
+          151,
+          58596
+        ],
+        [
+          "pack",
+          "talk03_jp.dat",
+          151,
+          58724
+        ],
+        [
+          "pack",
+          "talk04_jp.dat",
+          151,
+          58596
+        ],
+        [
+          "pack",
+          "talk12_jp.dat",
+          151,
+          58916
+        ],
+        [
+          "pack",
+          "talk13_jp.dat",
+          151,
+          58628
+        ],
+        [
+          "pack",
+          "talk01_jp.dat",
+          151,
+          59492
+        ]
+      ]
+    },
+    {
+      "key": "EXTRA|2002051|talk01_jp.dat|161|0xEB8B",
+      "status": "compiled",
+      "old_sha256": "482f5c42f94882619d92070e45e5cb9521243c42f7f54347263e34f2d56fda1a",
+      "new_sha256": "66fc9c1537c8d1906d9d3e806ab4f25e0683107ffca6db5c843d2259106e25ce",
+      "original_pages": 4,
+      "new_pages": 4,
+      "copies": [
+        [
+          "pack",
+          "talk06_jp.dat",
+          161,
+          59531
+        ],
+        [
+          "pack",
+          "talk10_jp.dat",
+          161,
+          59403
+        ],
+        [
+          "pack",
+          "talk09_jp.dat",
+          161,
+          59403
+        ],
+        [
+          "pack",
+          "talk08_jp.dat",
+          161,
+          59211
+        ],
+        [
+          "pack",
+          "talk05_jp.dat",
+          161,
+          59339
+        ],
+        [
+          "pack",
+          "talk07_jp.dat",
+          161,
+          59339
+        ],
+        [
+          "pack",
+          "talk11_jp.dat",
+          161,
+          59403
+        ],
+        [
+          "pack",
+          "talk02_jp.dat",
+          161,
+          59403
+        ],
+        [
+          "pack",
+          "talk03_jp.dat",
+          161,
+          59531
+        ],
+        [
+          "pack",
+          "talk04_jp.dat",
+          161,
+          59403
+        ],
+        [
+          "pack",
+          "talk12_jp.dat",
+          161,
+          59723
+        ],
+        [
+          "pack",
+          "talk13_jp.dat",
+          161,
+          59435
+        ],
+        [
+          "pack",
+          "talk01_jp.dat",
+          161,
+          60299
+        ]
+      ]
+    },
+    {
+      "key": "EXTRA|2002126|talk01_jp.dat|348|0x152C1",
+      "status": "compiled",
+      "old_sha256": "020748c4acf806f89a8312bd0acae1aeff87a32e136ebf9b7aa05b36342d03eb",
+      "new_sha256": "388c48bf2f487ca1dce03f57ccfa0500c4aa71875f9ef9d7b5d230d28c82851f",
+      "original_pages": 3,
+      "new_pages": 3,
+      "copies": [
+        [
+          "pack",
+          "talk06_jp.dat",
+          348,
+          85953
+        ],
+        [
+          "pack",
+          "talk10_jp.dat",
+          348,
+          85825
+        ],
+        [
+          "pack",
+          "talk09_jp.dat",
+          348,
+          85825
+        ],
+        [
+          "pack",
+          "talk08_jp.dat",
+          348,
+          85633
+        ],
+        [
+          "pack",
+          "talk05_jp.dat",
+          348,
+          85761
+        ],
+        [
+          "pack",
+          "talk07_jp.dat",
+          348,
+          85761
+        ],
+        [
+          "pack",
+          "talk11_jp.dat",
+          348,
+          85825
+        ],
+        [
+          "pack",
+          "talk02_jp.dat",
+          348,
+          85825
+        ],
+        [
+          "pack",
+          "talk03_jp.dat",
+          348,
+          85953
+        ],
+        [
+          "pack",
+          "talk04_jp.dat",
+          348,
+          85825
+        ],
+        [
+          "pack",
+          "talk12_jp.dat",
+          348,
+          86145
+        ],
+        [
+          "pack",
+          "talk13_jp.dat",
+          348,
+          85857
+        ],
+        [
+          "pack",
+          "talk01_jp.dat",
+          348,
+          86721
+        ]
+      ]
+    },
+    {
+      "key": "EXTRA|2003014|talk17_jp.dat|23|0x4390",
+      "status": "compiled",
+      "old_sha256": "c5aacb070c1498faac34097d22f74ace64bb718f0ad78e708a885985b5e718bf",
+      "new_sha256": "d77c6e70353455f1a01ed64748296f674b5fd59e174868a7a66f5b9c02a3a211",
+      "original_pages": 2,
+      "new_pages": 2,
+      "copies": [
+        [
+          "pack",
+          "talk17_jp.dat",
+          23,
+          17296
+        ],
+        [
+          "pack",
+          "talk20_jp.dat",
+          23,
+          16944
+        ],
+        [
+          "pack",
+          "talk18_jp.dat",
+          23,
+          16912
+        ],
+        [
+          "pack",
+          "talk19_jp.dat",
+          23,
+          16912
+        ]
+      ]
+    },
+    {
+      "key": "EXTRA|2003024|talk17_jp.dat|37|0x4909",
+      "status": "compiled",
+      "old_sha256": "fea67c09684f34aece95f246504bb4d588c1ae2d56d21fbfb323e3ff73fe3523",
+      "new_sha256": "82cb812dd0933abecb02f63a15a88ca6b8607db04305fbda36af259bf6acc88c",
+      "original_pages": 4,
+      "new_pages": 4,
+      "copies": [
+        [
+          "pack",
+          "talk17_jp.dat",
+          37,
+          18697
+        ],
+        [
+          "pack",
+          "talk20_jp.dat",
+          37,
+          18345
+        ],
+        [
+          "pack",
+          "talk18_jp.dat",
+          37,
+          18313
+        ],
+        [
+          "pack",
+          "talk19_jp.dat",
+          37,
+          18313
+        ]
+      ]
+    },
+    {
+      "key": "EXTRA|2003028|talk17_jp.dat|41|0x4BB1",
+      "status": "compiled",
+      "old_sha256": "fb7c0d089e5077eb446f45145473bd64eb278be1077af4c12c9ef95ad8bce297",
+      "new_sha256": "80610d7487cba576decc5cc528a2313283eb8c15f6ef566f2e7822a9120b76a5",
+      "original_pages": 2,
+      "new_pages": 2,
+      "copies": [
+        [
+          "pack",
+          "talk17_jp.dat",
+          41,
+          19377
+        ],
+        [
+          "pack",
+          "talk20_jp.dat",
+          41,
+          19025
+        ],
+        [
+          "pack",
+          "talk18_jp.dat",
+          41,
+          18993
+        ],
+        [
+          "pack",
+          "talk19_jp.dat",
+          41,
+          18993
+        ]
+      ]
+    },
+    {
+      "key": "EXTRA|2003044|talk17_jp.dat|63|0x5359",
+      "status": "compiled",
+      "old_sha256": "c5c5e6586807ceaddc29f0e22d30389f4385be6714290cc50b5ae76a8037b9ee",
+      "new_sha256": "9eb23ab171ecb7b8ffe6b8be77464cd282a92b15ae5f52b32d4fb6d3d867ab92",
+      "original_pages": 2,
+      "new_pages": 2,
+      "copies": [
+        [
+          "pack",
+          "talk17_jp.dat",
+          63,
+          21337
+        ],
+        [
+          "pack",
+          "talk20_jp.dat",
+          63,
+          20985
+        ],
+        [
+          "pack",
+          "talk18_jp.dat",
+          63,
+          20953
+        ],
+        [
+          "pack",
+          "talk19_jp.dat",
+          63,
+          20953
+        ]
+      ]
+    },
+    {
+      "key": "EXTRA|2003088|talk17_jp.dat|114|0x676C",
+      "status": "compiled",
+      "old_sha256": "daf916200bfc7620d3fd3ab9df547a9955336be5e2c6f0c043f799ce81da4e72",
+      "new_sha256": "77199c67650b9584a68d646b94066278545b3ab94e6ae1156c672bd344ffcdf1",
+      "original_pages": 2,
+      "new_pages": 3,
+      "copies": [
+        [
+          "pack",
+          "talk17_jp.dat",
+          114,
+          26476
+        ],
+        [
+          "pack",
+          "talk20_jp.dat",
+          114,
+          26124
+        ],
+        [
+          "pack",
+          "talk18_jp.dat",
+          114,
+          26092
+        ],
+        [
+          "pack",
+          "talk19_jp.dat",
+          114,
+          26092
+        ]
+      ]
+    },
+    {
+      "key": "EXTRA|2003106|talk17_jp.dat|140|0x6E79",
+      "status": "compiled",
+      "old_sha256": "4e6e027574bb4ffc82b72acbebb7e13f8ddfdf6c6c552961a674af69cf209a2f",
+      "new_sha256": "b023c0e12b56a682e2c9cbc2ee7067b9778a519c5adc484d56fa9af6190b932f",
+      "original_pages": 2,
+      "new_pages": 2,
+      "copies": [
+        [
+          "pack",
+          "talk17_jp.dat",
+          140,
+          28281
+        ],
+        [
+          "pack",
+          "talk20_jp.dat",
+          140,
+          27929
+        ],
+        [
+          "pack",
+          "talk18_jp.dat",
+          140,
+          27897
+        ],
+        [
+          "pack",
+          "talk19_jp.dat",
+          140,
+          27897
+        ]
+      ]
+    },
+    {
+      "key": "DLC04|1474|talk00.dat|1671|0x4291E",
+      "status": "blocked",
+      "reason": "blank filler overflow"
+    },
+    {
+      "key": "DLC13|2669011|talk00.dat|892|0x16A80",
+      "status": "compiled",
+      "old_sha256": "d48fb721fe8ce47a9839d780d56845399d74d6b47514ec4cdf6aff6b6fd26820",
+      "new_sha256": "daaabce0f675126fa0473bacf76914d87764985cc01531780e0dd7d3924cf86a",
+      "original_pages": 2,
+      "new_pages": 3,
+      "copies": [
+        [
+          "dlc00",
+          "talk00.dat",
+          892,
+          92800
+        ],
+        [
+          "dlc05",
+          "talk00.dat",
+          892,
+          92800
+        ],
+        [
+          "dlc09",
+          "talk00.dat",
+          892,
+          92800
+        ],
+        [
+          "dlc13",
+          "talk00.dat",
+          892,
+          92800
+        ],
+        [
+          "dlc17",
+          "talk00.dat",
+          892,
+          92800
+        ]
+      ]
+    },
+    {
+      "key": "DLC13|2671011|talk00.dat|898|0x16EE7",
+      "status": "compiled",
+      "old_sha256": "450b85782359ea0549c4d73b0bfc247dcc1bfe8f38a01b63fbd20c03160ff884",
+      "new_sha256": "599bf7cfc328191b081327ff759dfb2bedc3b110bdc2218c8258f03779275c6f",
+      "original_pages": 2,
+      "new_pages": 3,
+      "copies": [
+        [
+          "dlc00",
+          "talk00.dat",
+          898,
+          93927
+        ],
+        [
+          "dlc05",
+          "talk00.dat",
+          898,
+          93927
+        ],
+        [
+          "dlc09",
+          "talk00.dat",
+          898,
+          93927
+        ],
+        [
+          "dlc13",
+          "talk00.dat",
+          898,
+          93927
+        ],
+        [
+          "dlc17",
+          "talk00.dat",
+          898,
+          93927
+        ]
+      ]
+    },
+    {
+      "key": "DLC13|2672011|talk00.dat|901|0x17140",
+      "status": "compiled",
+      "old_sha256": "6a7995d3fe32d3e0c86601d345903c4093f76dc4a0cfee1e6df1695131b0cf6d",
+      "new_sha256": "d50d5d9122052583b6d765e0a64cb2534eda105268d66ce99936b16ba8d3bcc1",
+      "original_pages": 2,
+      "new_pages": 2,
+      "copies": [
+        [
+          "dlc00",
+          "talk00.dat",
+          901,
+          94528
+        ],
+        [
+          "dlc05",
+          "talk00.dat",
+          901,
+          94528
+        ],
+        [
+          "dlc09",
+          "talk00.dat",
+          901,
+          94528
+        ],
+        [
+          "dlc13",
+          "talk00.dat",
+          901,
+          94528
+        ],
+        [
+          "dlc17",
+          "talk00.dat",
+          901,
+          94528
+        ]
+      ]
+    },
+    {
+      "key": "DLC13|2673011|talk00.dat|904|0x17378",
+      "status": "compiled",
+      "old_sha256": "0d05fcc490c86a0c71168bc3ae357176cb9cbf9ca3ffd8441b3b55e017dacef9",
+      "new_sha256": "21d7ab649e62b824a3270185ef6343a1c16b3d612c1f6e5fe4a5b4818e9bee63",
+      "original_pages": 2,
+      "new_pages": 3,
+      "copies": [
+        [
+          "dlc00",
+          "talk00.dat",
+          904,
+          95096
+        ],
+        [
+          "dlc05",
+          "talk00.dat",
+          904,
+          95096
+        ],
+        [
+          "dlc09",
+          "talk00.dat",
+          904,
+          95096
+        ],
+        [
+          "dlc13",
+          "talk00.dat",
+          904,
+          95096
+        ],
+        [
+          "dlc17",
+          "talk00.dat",
+          904,
+          95096
+        ]
+      ]
+    }
+  ],
+  "layout": "272 px/3 lines provisional; preserve native page minimum, opaque command boundaries and explicit blank filler; visual markers bracket annotation encoded as native glyph",
+  "runtime_certified": false,
+  "historical_merged": false
+}

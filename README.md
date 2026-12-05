@@ -37,3 +37,8 @@ El [módulo de ingeniería inversa START JP](rom_hacking/start_jp/README.md) con
 ## V93-S02 — Corrección de compresión LZS
 
 [Aplicador y QA](rom_hacking/v93_s02/README.md). La recompresión exacta de los seis START originales y las pruebas comparativas en PPSSPP corrigen la regresión de selección de cadenas V93-S01. Los 3.807 candidatos y 42 glifos se integran en la candidata completa; el título y la apertura de configuración se verificaron, con recortes/solapamientos de interfaz pendientes. Cinco variantes y 18 EDAT reconstruidos estáticamente. No se declara cierre integral ni validación de todos los menús.
+
+
+## V93 — Recuperación y unificación de trabajos
+
+[Índice central de recuperación](tools/recovery/README.md) · [Inventario verificable](tools/recovery/INVENTORY.json). Conserva la variante histórica del evento 101, el aplicador N01 exacto con sus deltas y QA, los informes PPSSPP S01/S02 y los diez paquetes gráficos ANM/DLC. N01 se reconstruyó nuevamente con hash idéntico desde los originales. Los trabajos históricos sin deltas recuperados y la fusión binaria gráfica/narrativa integral permanecen pendientes.

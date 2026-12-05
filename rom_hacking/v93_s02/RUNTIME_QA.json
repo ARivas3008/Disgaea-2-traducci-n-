@@ -1,0 +1,35 @@
+{
+  "emulator": "PPSSPP 1.20.4",
+  "tests": [
+    {
+      "case": "original",
+      "correct": true,
+      "evidence": "original.png"
+    },
+    {
+      "case": "V93-S01 recompress unchanged START",
+      "correct": false,
+      "evidence": "recompress.png"
+    },
+    {
+      "case": "V93-S02 fixed plus FontB",
+      "correct": true,
+      "evidence": "corrected_fixed_title.png"
+    },
+    {
+      "case": "V93-S02 full system plus FontB",
+      "correct": true,
+      "evidence": "corrected_full_title.png"
+    },
+    {
+      "case": "V93-S02 settings opened",
+      "correct_text_references": true,
+      "visual_overlap": true,
+      "evidence": "corrected_settings.png"
+    }
+  ],
+  "engine_full_certified": false,
+  "dlc_runtime_certified": false,
+  "reproduction_iso_sha256": "7c102f4a6ca66e80641208f00079c9c44abbd98a2e0a78169d0ab89c542073f7",
+  "recompression_exact_originals": 6
+}
