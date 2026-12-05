@@ -1,0 +1,802 @@
+{
+  "version": "V92-C09/C10-r01",
+  "master_blob": "95feb2905f2f15e8c5ab4dd67d56ef2b9c945a45",
+  "candidate_blob": "d53c392bfab84b84e68313af6ffe357de5debe7d",
+  "entries": [
+    {
+      "section": "CM121",
+      "resource": "talk01_jp.dat",
+      "record": "950",
+      "event": "112",
+      "offset": "0x2ED07",
+      "status": "native_alignment_pending",
+      "markers": [],
+      "assessment": "native_shape_blocked",
+      "jp_fnv": "6d23246c",
+      "es_fnv": "0054f669",
+      "type": "choice",
+      "jp_prompt": [
+        "戦闘チュートリアルを開始します。",
+        "チュートリアルを見ますか？"
+      ],
+      "jp_options": [
+        "はい",
+        "いいえ"
+      ],
+      "es_prompt": "Se iniciará el tutorial de combate. ¿Quieres ver el tutorial?",
+      "es_options": [
+        "Sí",
+        "No"
+      ]
+    },
+    {
+      "section": "CM122",
+      "resource": "talk01_jp.dat",
+      "record": "953",
+      "event": "113",
+      "offset": "0x2FA47",
+      "status": "native_alignment_pending",
+      "markers": [],
+      "assessment": "native_shape_blocked",
+      "jp_fnv": "6d23246c",
+      "es_fnv": "0054f669",
+      "type": "choice",
+      "jp_prompt": [
+        "戦闘チュートリアルを開始します。",
+        "チュートリアルを見ますか？"
+      ],
+      "jp_options": [
+        "はい",
+        "いいえ"
+      ],
+      "es_prompt": "Se iniciará el tutorial de combate. ¿Quieres ver el tutorial?",
+      "es_options": [
+        "Sí",
+        "No"
+      ]
+    },
+    {
+      "section": "CM123",
+      "resource": "talk01_jp.dat",
+      "record": "964",
+      "event": "114",
+      "offset": "0x30A7C",
+      "status": "native_alignment_pending",
+      "markers": [],
+      "assessment": "native_shape_blocked",
+      "jp_fnv": "6d23246c",
+      "es_fnv": "0054f669",
+      "type": "choice",
+      "jp_prompt": [
+        "戦闘チュートリアルを開始します。",
+        "チュートリアルを見ますか？"
+      ],
+      "jp_options": [
+        "はい",
+        "いいえ"
+      ],
+      "es_prompt": "Se iniciará el tutorial de combate. ¿Quieres ver el tutorial?",
+      "es_options": [
+        "Sí",
+        "No"
+      ]
+    },
+    {
+      "section": "CM124",
+      "resource": "talk01_jp.dat",
+      "record": "967",
+      "event": "116",
+      "offset": "0x30EE8",
+      "status": "native_alignment_pending",
+      "markers": [],
+      "assessment": "native_shape_blocked",
+      "jp_fnv": "6d23246c",
+      "es_fnv": "0054f669",
+      "type": "choice",
+      "jp_prompt": [
+        "戦闘チュートリアルを開始します。",
+        "チュートリアルを見ますか？"
+      ],
+      "jp_options": [
+        "はい",
+        "いいえ"
+      ],
+      "es_prompt": "Se iniciará el tutorial de combate. ¿Quieres ver el tutorial?",
+      "es_options": [
+        "Sí",
+        "No"
+      ]
+    },
+    {
+      "section": "CM1220",
+      "resource": "talk12_jp.dat",
+      "record": "924",
+      "event": "1203",
+      "offset": "0x2A4F0",
+      "status": "native_alignment_pending",
+      "markers": [],
+      "assessment": "native_shape_blocked",
+      "jp_fnv": "19321983",
+      "es_fnv": "58b5d5b3",
+      "type": "scene",
+      "groups": [
+        {
+          "jp": [
+            "おい。斧雪を追うのはいいが、",
+            "どこへ行きゃいいんだ……？"
+          ],
+          "es": "Oigan, está bien que vayamos tras Fubuki, pero ¿adónde tenemos que ir?"
+        },
+        {
+          "jp": [
+            "オレたちは、ニセゼノンがどこにいるのか",
+            "知らないんだぜ？"
+          ],
+          "es": "No sabemos dónde se encuentra el falso Zenon."
+        },
+        {
+          "jp": [
+            "あ、それなら大丈夫。",
+            "あたしとタローちゃんがメモしといたから。"
+          ],
+          "es": "Ah, de eso no te preocupes. Taro y yo lo apuntamos."
+        },
+        {
+          "jp": [
+            "メモじゃと……？"
+          ],
+          "es": "¿Lo apuntasteis?"
+        },
+        {
+          "jp": [
+            "昨日、テレビで言ってたんですよ。",
+            "ゼノン城へつながる時空ゲートの番号は、",
+            "えーと、『ＡＸ６６６』だって。"
+          ],
+          "es": "Lo dijeron ayer en la tele. El número del portal dimensional que lleva al castillo de Zenon era... A ver, «AX666»."
+        },
+        {
+          "jp": [
+            "……そんなのテレビでやってるのか？"
+          ],
+          "es": "...¿Esas cosas salen en televisión?"
+        },
+        {
+          "jp": [
+            "うん。アクターレのニュース番組だよ。",
+            "……すっごく、つまんないけどね。"
+          ],
+          "es": "Sí. En el programa de noticias de Axel. Aunque es aburridísimo."
+        },
+        {
+          "jp": [
+            "あやつも役に立つときがあるのか……、",
+            "意外な発見じゃな。"
+          ],
+          "es": "Así que hasta ese hombre resulta útil en ocasiones... Qué descubrimiento tan inesperado."
+        }
+      ],
+      "groups_per_editorial_turn": [
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "section": "CM1221",
+      "resource": "talk12_jp.dat",
+      "record": "928",
+      "event": "1205",
+      "offset": "0x2AECB",
+      "status": "native_alignment_pending",
+      "markers": [],
+      "assessment": "native_shape_blocked",
+      "jp_fnv": "267c8697",
+      "es_fnv": "5e4f2998",
+      "type": "scene",
+      "groups": [
+        {
+          "jp": [
+            "（………………）"
+          ],
+          "es": "(...)"
+        },
+        {
+          "jp": [
+            "（すべては、あのニセゼノンの仕業……",
+            "　ほんとにそうだといいんだがな……）"
+          ],
+          "es": "(Todo es obra de ese falso Zenon... Ojalá fuera verdad.)"
+        },
+        {
+          "jp": [
+            "（言ってみたものの、あれはオレの願望だ。",
+            "　自分に都合のいい願望でしかない……）"
+          ],
+          "es": "(Lo he dicho, pero no es más que un deseo mío. Un deseo que me conviene.)"
+        },
+        {
+          "jp": [
+            "（オレは本物の魔王ゼノンと……",
+            "　あいつの父親と戦うのを怖がってるんだ）"
+          ],
+          "es": "(Tengo miedo de luchar contra el verdadero rey demonio Zenon... contra su padre.)"
+        },
+        {
+          "jp": [
+            "（ずっと憎んできたのに……。",
+            "　世界を魔界に変えた魔王ゼノンを",
+            "　必ず倒してやると誓ったのに……）"
+          ],
+          "es": "(Y eso que lo he odiado durante todos estos años... Y eso que juré derrotar al rey demonio Zenon, que convirtió nuestro mundo en un mundo demoníaco.)"
+        },
+        {
+          "jp": [
+            "（くそっ……。",
+            "　オレがこんなに優柔不断な男だったとはな。",
+            "　どうしちまったんだ、まったく……）"
+          ],
+          "es": "(Maldición... Quién diría que era un hombre tan indeciso. ¿Qué demonios me está pasando?)"
+        },
+        {
+          "jp": [
+            "（こんな中途半端な気持ちで、",
+            "　約束を守り抜けるのか……？）"
+          ],
+          "es": "(¿Seré capaz de cumplir mi promesa hasta el final con sentimientos tan contradictorios...?)"
+        }
+      ],
+      "groups_per_editorial_turn": [
+        7
+      ]
+    },
+    {
+      "section": "CM1222",
+      "resource": "talk12_jp.dat",
+      "record": "930",
+      "event": "1206",
+      "offset": "0x2B170",
+      "status": "native_alignment_pending",
+      "markers": [],
+      "assessment": "native_shape_blocked",
+      "jp_fnv": "4e3b8bcf",
+      "es_fnv": "b695afe0",
+      "type": "scene",
+      "groups": [
+        {
+          "jp": [
+            "（………………）"
+          ],
+          "es": "(...)"
+        },
+        {
+          "jp": [
+            "（……まだ身体の火照りがおさまらぬ。",
+            "　胸の中にドス黒い熱の塊があるようじゃ）"
+          ],
+          "es": "(...Mi cuerpo aún no se ha enfriado. Es como si albergara en el pecho una masa de calor negro y siniestro.)"
+        },
+        {
+          "jp": [
+            "（余の身に何が起きているのか……。",
+            "　誰も『神螺の塔』での出来事を",
+            "　詳しく語ろうとせぬし……）"
+          ],
+          "es": "(¿Qué está sucediendo en mi interior? Nadie quiere contarme en detalle lo ocurrido en la Torre de la Espiral Divina...)"
+        },
+        {
+          "jp": [
+            "（あのとき何が起こったのじゃ……？",
+            "　意識が薄れてゆく間に余の中に住まう",
+            "　何かが暴れ出して……）"
+          ],
+          "es": "(¿Qué sucedió entonces...? Mientras iba perdiendo la conciencia, algo que habita en mi interior se desató...)"
+        },
+        {
+          "jp": [
+            "（あれは、いったい何だったのじゃ……？）"
+          ],
+          "es": "(¿Qué era exactamente aquello?)"
+        },
+        {
+          "jp": [
+            "（皆の手前、強がってはおるものの、",
+            "　このまま進んでもよいのじゃろうか？）"
+          ],
+          "es": "(Por más que me muestre fuerte ante los demás, ¿estará bien que siga adelante de esta manera?)"
+        },
+        {
+          "jp": [
+            "（父上……。教えてくだされ。",
+            "　ワタクシは、どうすればよいのでしょう？）"
+          ],
+          "es": "(Padre... Decídmelo. ¿Qué debo hacer?)"
+        }
+      ],
+      "groups_per_editorial_turn": [
+        7
+      ]
+    },
+    {
+      "section": "CM1224",
+      "resource": "talk12_jp.dat",
+      "record": "938",
+      "event": "1210",
+      "offset": "0x2BCC5",
+      "status": "native_alignment_pending",
+      "markers": [],
+      "assessment": "native_shape_blocked",
+      "jp_fnv": "79553b3a",
+      "es_fnv": "ac4cb80d",
+      "type": "scene",
+      "groups": [
+        {
+          "jp": [
+            "（………………）"
+          ],
+          "es": "(...)"
+        },
+        {
+          "jp": [
+            "（しかし、こんな辺境まで追いかけてくるなんて",
+            "　殿下もよっぽど困ってたんだろうねー）"
+          ],
+          "es": "(Pero mira que venir a buscarme hasta un lugar tan remoto. Debe de haber estado realmente en apuros el príncipe.)"
+        },
+        {
+          "jp": [
+            "（ま、泣いて土下座して謝るってんなら、",
+            "　また家来になってやってもいいけど……）"
+          ],
+          "es": "(Bueno, si se postra llorando y me suplica perdón, quizá acepte volver a ser su vasalla...)"
+        },
+        {
+          "jp": [
+            "（でも、まだダメ。",
+            "　満足のいくレベルに戻るまでは、",
+            "　コイツらに取り憑いててやる……）"
+          ],
+          "es": "(Pero todavía no. Hasta recuperar un nivel que me satisfaga, seguiré pegada a estos tipos...)"
+        },
+        {
+          "jp": [
+            "（殿下の家来に戻ってやるにしても、",
+            "　実力はあたしのほうが上じゃないと、",
+            "　プライドが許さないもんねー）"
+          ],
+          "es": "(Incluso si vuelvo a servir al príncipe, mi orgullo no me permitirá hacerlo a menos que yo sea más fuerte que él.)"
+        },
+        {
+          "jp": [
+            "（せいぜいニセゼノンをブッ殺して、",
+            "　レベルアップさせてもらうわ。",
+            "　フフフッ……）"
+          ],
+          "es": "(Voy a liquidar al falso Zenon y aprovechar para subir de nivel. Je, je, je...)"
+        }
+      ],
+      "groups_per_editorial_turn": [
+        6
+      ]
+    },
+    {
+      "section": "CM1300",
+      "resource": "talk13_jp.dat",
+      "record": "920",
+      "event": "1301",
+      "offset": "0x2998B",
+      "status": "native_alignment_pending",
+      "markers": [],
+      "assessment": "native_shape_blocked",
+      "jp_fnv": "d76e81ab",
+      "es_fnv": "fa8e3223",
+      "type": "scene",
+      "groups": [
+        {
+          "jp": [
+            "いよいよ、じゃな……。"
+          ],
+          "es": "Por fin ha llegado el momento..."
+        },
+        {
+          "jp": [
+            "ああ……。いよいよだ。"
+          ],
+          "es": "Sí... Por fin."
+        },
+        {
+          "jp": [
+            "もう迷う必要はない。",
+            "ニセゼノンがすべての元凶だとわかったいま、",
+            "正々堂々、全力でブッ倒すのみ！！"
+          ],
+          "es": "Ya no tengo motivos para dudar. Ahora que sabemos que el falso Zenon es el responsable de todo, ¡solo queda derrotarlo de frente, en buena lid, con todas nuestras fuerzas!"
+        },
+        {
+          "jp": [
+            "（………………）"
+          ],
+          "es": "(...)"
+        },
+        {
+          "jp": [
+            "（この戦い、もはやあとには引けぬ。",
+            "　アデルの申すとおり全力を尽くすまで……）"
+          ],
+          "es": "(En esta batalla ya no podemos dar marcha atrás. Como dice Adell, no queda sino emplear todas nuestras fuerzas...)"
+        },
+        {
+          "jp": [
+            "（唯一の気がかりは、余の中に住まう何かが、",
+            "　またいつ暴れだすとも限らぬことじゃ……）"
+          ],
+          "es": "(Lo único que me inquieta es que aquello que habita en mi interior podría desatarse otra vez en cualquier momento...)"
+        },
+        {
+          "jp": [
+            "（あのとき感じた強大な力……。",
+            "　あの力は危険すぎる……）"
+          ],
+          "es": "(Aquel inmenso poder que sentí entonces... Es demasiado peligroso...)"
+        }
+      ],
+      "groups_per_editorial_turn": [
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "section": "CM1303",
+      "resource": "talk13_jp.dat",
+      "record": "930",
+      "event": "1306",
+      "offset": "0x2B41A",
+      "status": "native_alignment_pending",
+      "markers": [],
+      "assessment": "native_shape_blocked",
+      "jp_fnv": "185329a9",
+      "es_fnv": "4eb7e0f1",
+      "type": "scene",
+      "groups": [
+        {
+          "jp": [
+            "見事だ、雪丸よ……。"
+          ],
+          "es": "Magnífico, Yukimaru..."
+        },
+        {
+          "jp": [
+            "兄者……。"
+          ],
+          "es": "Hermano..."
+        },
+        {
+          "jp": [
+            "拙者は、もう動けそうに無い……。",
+            "あとは、そなたに任せるとしよう。"
+          ],
+          "es": "Me temo que ya no puedo moverme... Dejaré el resto en tus manos."
+        },
+        {
+          "jp": [
+            "承知……！　この雪丸、必ずや使命を",
+            "果たしてみせるでゴザル！"
+          ],
+          "es": "¡Entendido...! ¡Esta Yukimaru cumplirá su misión sin falta, gozaru!"
+        },
+        {
+          "jp": [
+            "死ぬなよ、雪丸……。"
+          ],
+          "es": "No mueras, Yukimaru..."
+        },
+        {
+          "jp": [
+            "もちろん！",
+            "絶対に生きて帰ってくるでゴザルよ。"
+          ],
+          "es": "¡Por supuesto! Volveré con vida sin falta, gozaru."
+        },
+        {
+          "jp": [
+            "兄者は、しばらく安静にしていてくだされ。",
+            "すぐに帰ってくるでゴザルからな。"
+          ],
+          "es": "Os ruego que descanséis un tiempo, hermano. Regresaré enseguida, gozaru."
+        },
+        {
+          "jp": [
+            "雪丸よ……。復讐に染まった我が心に",
+            "そなたが光を与えてくれた……。"
+          ],
+          "es": "Yukimaru... Has iluminado mi corazón, oscurecido por la venganza..."
+        },
+        {
+          "jp": [
+            "生きろ、雪丸……。",
+            "生きて、一族の復讐のためではなく、",
+            "自分自身のための道を歩むのだ……。"
+          ],
+          "es": "Vive, Yukimaru... Vive y emprende tu propio camino, no el de la venganza de nuestro clan..."
+        }
+      ],
+      "groups_per_editorial_turn": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2
+      ]
+    },
+    {
+      "section": "PSP",
+      "resource": "talk17_jp.dat",
+      "record": "464",
+      "event": "1726",
+      "offset": "0x1D57D",
+      "status": "native_alignment_pending",
+      "markers": [],
+      "assessment": "native_shape_blocked",
+      "jp_fnv": "c8500a0b",
+      "es_fnv": "2569224e",
+      "type": "choice",
+      "jp_prompt": [
+        "チュートリアルを見ますか？"
+      ],
+      "jp_options": [
+        "はい",
+        "いいえ"
+      ],
+      "es_prompt": "¿Quieres ver el tutorial?",
+      "es_options": [
+        "Sí",
+        "No"
+      ]
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk01_jp.dat",
+      "record": "41",
+      "event": "2002083",
+      "offset": "0x7D4B",
+      "status": "native_alignment_pending",
+      "markers": [],
+      "assessment": "native_shape_blocked",
+      "jp_fnv": "987268f8",
+      "es_fnv": "3153cd63",
+      "type": "choice",
+      "jp_prompt": [
+        "ここは強者のみが入ることを許された",
+        "せまき門、『裏時空ゲート』なり……。",
+        "無謀なる若者よ。我が試練を乗り越えて、",
+        "いまだ見ぬ世界を体験したいか？"
+      ],
+      "jp_options": [
+        "もちろんだ",
+        "やめときます"
+      ],
+      "es_prompt": "Esta es la puerta estrecha que solo los fuertes pueden atravesar: la «Puerta alternativa del espacio-tiempo»... Joven temerario, ¿deseas superar mi prueba y conocer un mundo que aún no has visto?",
+      "es_options": [
+        "Por supuesto",
+        "Mejor no"
+      ]
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk01_jp.dat",
+      "record": "42",
+      "event": "2002638",
+      "offset": "0x7E2A",
+      "status": "native_alignment_pending",
+      "markers": [],
+      "assessment": "native_shape_blocked",
+      "jp_fnv": "cccaaff1",
+      "es_fnv": "1280a3eb",
+      "type": "choice",
+      "jp_prompt": [
+        "我が試練、そう甘くはないぞ……。",
+        "それでも挑むというのか？"
+      ],
+      "jp_options": [
+        "望むところだ",
+        "やっぱりやめときます"
+      ],
+      "es_prompt": "Mi prueba no será tan fácil... ¿Aun así deseas afrontarla?",
+      "es_options": [
+        "¡Eso es justo lo que quiero!",
+        "Mejor no"
+      ]
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk01_jp.dat",
+      "record": "256",
+      "event": "2002690",
+      "offset": "0x12612",
+      "status": "native_alignment_pending",
+      "markers": [],
+      "assessment": "native_shape_blocked",
+      "jp_fnv": "00500d3c",
+      "es_fnv": "4855dc6d",
+      "type": "choice",
+      "jp_prompt": [
+        "怪しいボタンがある。",
+        "押しますか？"
+      ],
+      "jp_options": [
+        "はい",
+        "いいえ"
+      ],
+      "es_prompt": "Hay un botón sospechoso. ¿Pulsarlo?",
+      "es_options": [
+        "Sí",
+        "No"
+      ]
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk01_jp.dat",
+      "record": "257",
+      "event": "2002691",
+      "offset": "0x1265F",
+      "status": "native_alignment_pending",
+      "markers": [],
+      "assessment": "native_shape_blocked",
+      "jp_fnv": "00500d3c",
+      "es_fnv": "4855dc6d",
+      "type": "choice",
+      "jp_prompt": [
+        "怪しいボタンがある。",
+        "押しますか？"
+      ],
+      "jp_options": [
+        "はい",
+        "いいえ"
+      ],
+      "es_prompt": "Hay un botón sospechoso. ¿Pulsarlo?",
+      "es_options": [
+        "Sí",
+        "No"
+      ]
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk01_jp.dat",
+      "record": "258",
+      "event": "2002692",
+      "offset": "0x126AC",
+      "status": "native_alignment_pending",
+      "markers": [],
+      "assessment": "native_shape_blocked",
+      "jp_fnv": "00500d3c",
+      "es_fnv": "4855dc6d",
+      "type": "choice",
+      "jp_prompt": [
+        "怪しいボタンがある。",
+        "押しますか？"
+      ],
+      "jp_options": [
+        "はい",
+        "いいえ"
+      ],
+      "es_prompt": "Hay un botón sospechoso. ¿Pulsarlo?",
+      "es_options": [
+        "Sí",
+        "No"
+      ]
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk01_jp.dat",
+      "record": "259",
+      "event": "2002693",
+      "offset": "0x126F9",
+      "status": "native_alignment_pending",
+      "markers": [],
+      "assessment": "native_shape_blocked",
+      "jp_fnv": "00500d3c",
+      "es_fnv": "4855dc6d",
+      "type": "choice",
+      "jp_prompt": [
+        "怪しいボタンがある。",
+        "押しますか？"
+      ],
+      "jp_options": [
+        "はい",
+        "いいえ"
+      ],
+      "es_prompt": "Hay un botón sospechoso. ¿Pulsarlo?",
+      "es_options": [
+        "Sí",
+        "No"
+      ]
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk01_jp.dat",
+      "record": "260",
+      "event": "2002694",
+      "offset": "0x12746",
+      "status": "native_alignment_pending",
+      "markers": [],
+      "assessment": "native_shape_blocked",
+      "jp_fnv": "00500d3c",
+      "es_fnv": "4855dc6d",
+      "type": "choice",
+      "jp_prompt": [
+        "怪しいボタンがある。",
+        "押しますか？"
+      ],
+      "jp_options": [
+        "はい",
+        "いいえ"
+      ],
+      "es_prompt": "Hay un botón sospechoso. ¿Pulsarlo?",
+      "es_options": [
+        "Sí",
+        "No"
+      ]
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk17_jp.dat",
+      "record": "193",
+      "event": "2003604",
+      "offset": "0x86BC",
+      "status": "native_alignment_pending",
+      "markers": [],
+      "assessment": "native_shape_blocked",
+      "jp_fnv": "987268f8",
+      "es_fnv": "3153cd63",
+      "type": "choice",
+      "jp_prompt": [
+        "ここは強者のみが入ることを許された",
+        "せまき門、『裏時空ゲート』なり……。",
+        "無謀なる若者よ。我が試練を乗り越えて、",
+        "いまだ見ぬ世界を体験したいか？"
+      ],
+      "jp_options": [
+        "もちろんだ",
+        "やめときます"
+      ],
+      "es_prompt": "Esta es la puerta estrecha que solo los fuertes pueden atravesar: la «Puerta alternativa del espacio-tiempo»... Joven temerario, ¿deseas superar mi prueba y conocer un mundo que aún no has visto?",
+      "es_options": [
+        "Por supuesto",
+        "Mejor no"
+      ]
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk17_jp.dat",
+      "record": "194",
+      "event": "2003605",
+      "offset": "0x879B",
+      "status": "native_alignment_pending",
+      "markers": [],
+      "assessment": "native_shape_blocked",
+      "jp_fnv": "cccaaff1",
+      "es_fnv": "1280a3eb",
+      "type": "choice",
+      "jp_prompt": [
+        "我が試練、そう甘くはないぞ……。",
+        "それでも挑むというのか？"
+      ],
+      "jp_options": [
+        "望むところだ",
+        "やっぱりやめときます"
+      ],
+      "es_prompt": "Mi prueba no será tan fácil... ¿Aun así deseas afrontarla?",
+      "es_options": [
+        "¡Eso es justo lo que quiero!",
+        "Mejor no"
+      ]
+    }
+  ]
+}
