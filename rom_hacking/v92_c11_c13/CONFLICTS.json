@@ -1,0 +1,42 @@
+{
+  "blocked": [
+    {
+      "resource": "talk17_jp.dat",
+      "record": 457,
+      "event": 1721,
+      "offset": "0x1C53A",
+      "reason": "option width 430 > provisional 272"
+    },
+    {
+      "resource": "talk01_jp.dat",
+      "record": 105,
+      "event": 2002530,
+      "offset": "0xC08D",
+      "reason": "native extra option RARITY not in master"
+    },
+    {
+      "resource": "talk01_jp.dat",
+      "record": 121,
+      "event": 2002531,
+      "offset": "0xDBD9",
+      "reason": "native extra option RARITY not in master"
+    },
+    {
+      "resource": "talk01_jp.dat",
+      "record": 205,
+      "event": 2002074,
+      "offset": "0x10FE9",
+      "reason": "option width 284 > provisional 272"
+    },
+    {
+      "resource": "talk01_jp.dat",
+      "record": 211,
+      "event": 2002550,
+      "offset": "0x11757",
+      "reason": "option width 284 > provisional 272"
+    }
+  ],
+  "event102_dependency": "ac07d6876a55ed097854dbceae6828c2b4c7cc6908813bc2ec1b96a94bbb7dcd",
+  "prior_protected_physical": 485,
+  "intersection": 0
+}
