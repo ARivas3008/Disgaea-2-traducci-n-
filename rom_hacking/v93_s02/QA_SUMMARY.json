@@ -1,0 +1,111 @@
+{
+  "version": "V93-S02",
+  "source_main": "2d172436974d8fe3fe48a1e28e712665891fc33b",
+  "root_cause": {
+    "old_compressor_overlapping_copies_on_original": 39119,
+    "native_overlapping_copies": 0,
+    "old_max_length": 255,
+    "native_max_length": 254,
+    "control": "recompressed unchanged raw data reproduces wrong Japanese menu labels; corrected compression with same fixed+FontB and full system restores correct labels",
+    "original_recompression_exact": 6
+  },
+  "base": {
+    "static_accepted": 3807,
+    "written": 3787,
+    "identical": 20,
+    "overflows": 1204,
+    "other_pending": 1097,
+    "font_glyphs": 42,
+    "start_size": 5029077,
+    "start_sha256": "69e615d25f561fcd2d947c061db5ed4447fd734716bebb657416d7c33c7381c5",
+    "fixed_only_start_sha256": "f3864110dd43ab31558ad62c9d5f5e0b47bebc5f2f1c2a99da1e0361a562c4cb",
+    "iso_sha256": "7c102f4a6ca66e80641208f00079c9c44abbd98a2e0a78169d0ab89c542073f7",
+    "iso_bytes": 859406336,
+    "original_lba": 249824,
+    "new_lba": 417168,
+    "iso_reverse_verified": true,
+    "independent_reproduction_equal": true
+  },
+  "dlc_variants": [
+    {
+      "files": [
+        "DL_JP_00.EDAT",
+        "DL_JP_01.EDAT",
+        "DL_JP_02.EDAT",
+        "DL_JP_03.EDAT",
+        "DL_JP_04.EDAT"
+      ],
+      "size": 5221652,
+      "written": 2617,
+      "conflicts": 80,
+      "start_sha256": "c0122e72a6c6d03fb58fedcb8f40f5998aa6ac0d5689dcb8ac28349cc9de537c",
+      "edat_sha256": "6d2fcf13461ae636d36439857f42972de0d339c559d7e86370e6a1b55fd28ed8",
+      "original_recompression_exact": true
+    },
+    {
+      "files": [
+        "DL_JP_05.EDAT",
+        "DL_JP_06.EDAT",
+        "DL_JP_07.EDAT",
+        "DL_JP_08.EDAT"
+      ],
+      "size": 5293771,
+      "written": 2628,
+      "conflicts": 69,
+      "start_sha256": "54e37758ac0865b8d995f5e84ac56260f582eb5c0300df71ffbb45583bd83968",
+      "edat_sha256": "b32de0b9f615598aa75a2fc8bd77944c90005e01de519743be47fe0d8fb0f3da",
+      "original_recompression_exact": true
+    },
+    {
+      "files": [
+        "DL_JP_09.EDAT",
+        "DL_JP_10.EDAT",
+        "DL_JP_11.EDAT",
+        "DL_JP_12.EDAT"
+      ],
+      "size": 5331829,
+      "written": 2634,
+      "conflicts": 63,
+      "start_sha256": "99f9c365de3f978b3dd71217cca86093f9b8f8bf994e64eefe334240a2561cd5",
+      "edat_sha256": "0af8237dccec50280d47df2cbd4ac8deb3e1a4de2eb9df3241caabba2aebb30c",
+      "original_recompression_exact": true
+    },
+    {
+      "files": [
+        "DL_JP_13.EDAT",
+        "DL_JP_14.EDAT",
+        "DL_JP_15.EDAT",
+        "DL_JP_16.EDAT"
+      ],
+      "size": 5372186,
+      "written": 2650,
+      "conflicts": 47,
+      "start_sha256": "b4d3f0c924cd262e4cfac1d852cba7e7285e43d0039729064f9c69569f958529",
+      "edat_sha256": "7046fd90a07bdf643feaddf3179ee31c32f554cd5043e9bc40a92f8c2825e6bd",
+      "original_recompression_exact": true
+    },
+    {
+      "files": [
+        "DL_JP_17.EDAT"
+      ],
+      "size": 5409675,
+      "written": 2652,
+      "conflicts": 45,
+      "start_sha256": "279e3c8ae5ab6bafc0ba7e05b7c0c19cb4581fbef1b17cf57d2066ba5b7d9687",
+      "edat_sha256": "09694898b9e9ff111e48729d8cf5ff7b7659827c96bf853d0c9d318d8c99908e",
+      "original_recompression_exact": true
+    }
+  ],
+  "runtime": {
+    "emulator": "PPSSPP 1.20.4",
+    "original_title_correct": true,
+    "recompress_old_title_correct": false,
+    "fixed_font_title_correct": true,
+    "full_system_title_correct": true,
+    "settings_opened": true,
+    "visual_defect": "Title strings clipped, settings labels overlap adjacent values. No abbreviation performed.",
+    "dlc_runtime_verified": false,
+    "full_engine_certified": false
+  },
+  "limits": "No new narrative or graphics integrated; 304 variant field occurrences remain different and unmodified; no exhaustive runtime tests."
+}
