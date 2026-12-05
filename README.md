@@ -52,3 +52,8 @@ El [módulo de ingeniería inversa START JP](rom_hacking/start_jp/README.md) con
 ## V93-U02 — Originales y recuperación exacta
 
 [Informe y reproducción](rom_hacking/v93_u02/README.md) · [QA](rom_hacking/v93_u02/ORIGINALS_QA.json). ISO original completa verificada, 18 EDAT y PARAM.PBP exactos, seis START originales recompresos byte a byte y cinco TSV históricos regenerados localmente con hashes Git idénticos. Compilación acumulativa y PPSSPP pendientes por falta de acceso local al clon; el maestro permanece intacto.
+
+
+## V93-U03 — Candidata parcial diagnóstica
+
+[Informe y herramientas](rom_hacking/v93_u03/README.md) · [QA](rom_hacking/v93_u03/PARTIAL_QA.json). N01 narrativa (100 registros) y evento V92-P05 101 recuperados; FontB exacta, 18 EDAT parciales, compresión experimental y variante in-place. La candidata reubicada no supera la carga de partida en PPSSPP; no se declara N01+U01 completo. Sistema, resto de gráficos y revisión de interfaces pendientes.
