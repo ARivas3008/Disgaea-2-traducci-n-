@@ -42,3 +42,8 @@ El [módulo de ingeniería inversa START JP](rom_hacking/start_jp/README.md) con
 ## V93 — Recuperación y unificación de trabajos
 
 [Índice central de recuperación](tools/recovery/README.md) · [Inventario verificable](tools/recovery/INVENTORY.json). Conserva la variante histórica del evento 101, el aplicador N01 exacto con sus deltas y QA, los informes PPSSPP S01/S02 y los diez paquetes gráficos ANM/DLC. N01 se reconstruyó nuevamente con hash idéntico desde los originales. Los trabajos históricos sin deltas recuperados y la fusión binaria gráfica/narrativa integral permanecen pendientes.
+
+
+## V93-U01 — Integrador acumulativo experimental
+
+[Integrador, pruebas y procedimiento](rom_hacking/v93_u01/README.md). Fusiona por miembros N01/S02 con ANM03–07 y DLC03 desde originales verificados, rechaza conflictos y conserva los recursos externos. Se verificaron los 18 EDAT japoneses y PARAM.PBP; la compilación completa permanece pendiente por el ZIP de ISO incompleto. No modifica el maestro ni certifica una nueva ISO.
