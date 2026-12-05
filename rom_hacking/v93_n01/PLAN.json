@@ -1,0 +1,425 @@
+[
+  [
+    "CM221|204|talk02_jp.dat|926|0x2ACE7",
+    [
+      [
+        1,
+        "6941c46b"
+      ],
+      [
+        2,
+        "59c1d540"
+      ],
+      [
+        4,
+        "4f3447ee"
+      ],
+      [
+        2,
+        "f9534340"
+      ],
+      [
+        1,
+        "986b17c9"
+      ],
+      [
+        2,
+        "7e1f1ded"
+      ],
+      [
+        2,
+        "5c521ccc"
+      ]
+    ],
+    [
+      "¿Estará bien Adell...?",
+      "Hace un rato lo amenazabas y ahora te preocupas por él. Qué complicado cambio de parecer.",
+      "Digamos que es porque el rey demonio Zenon me ha robado la conciencia moral... ¿De acuerdo? Me cuesta decirle cosas que puedan hacer flaquear su determinación.",
+      "...Por cierto, ¿has recordado aquello?",
+      "Para nada. No consigo recordar absolutamente nada.",
+      "Arrebatar los recuerdos del pasado junto con la conciencia moral... La maldición del rey demonio Zenon es sutil y arteramente concebida.",
+      "Ya lo creo... Por más que lo intento, no logro recordar nada de antes."
+    ],
+    "f171c144"
+  ],
+  [
+    "CM423|408|talk04_jp.dat|934|0x2CF23",
+    [
+      [
+        17,
+        "5126ec57"
+      ]
+    ],
+    [
+      "...¿Ah, hola? Soy yo. ¿Cómo están todos? Tenía ganas de oír sus voces. ¡No es que me sienta solo, eh! Ah, y respecto al dinero que les mando... Por ciertas circunstancias, parece que no voy a poder enviarlo. Lo siento de veras... ...¿Eh? ¿Quién soy? ¡Soy yo! ¡Axel! ¿No me reconoces por la voz? ...¡¿Qué?! ¿Que Axel ha muerto? ¡No! ¡Todo es una conspiración de la cadena de televisión! ¡De verdad, mamá! ¿No me crees? ...Está bien. Dentro de poco saldré en televisión y verás que sigo vivo, ¿de acuerdo? ¡Ten fe en mí y espérame, mamá! ¡Volveré convertido en una estrella todavía más grande!"
+    ],
+    "abc80e7d"
+  ],
+  [
+    "CM1100|1101|talk11_jp.dat|920|0x2996B",
+    [
+      [
+        1,
+        "9fe4eb5c"
+      ],
+      [
+        2,
+        "c1037be0"
+      ],
+      [
+        2,
+        "3276217f"
+      ],
+      [
+        2,
+        "5019e163"
+      ],
+      [
+        2,
+        "4ad1bfea"
+      ],
+      [
+        6,
+        "e8e3e321"
+      ]
+    ],
+    [
+      "¡¡¡H-HERMANOOOO!!!",
+      "¡E-ese tipo...! ¡Se supone que lo había liquidado! ¿¡Cómo es posible!?",
+      "¡Hum...! ¡Así que aún quedaban otros fantasmas de hace quince años!",
+      "¡E-esta emanación maligna...! ¡Tú...! ¡¿El de aquella vez...?!",
+      "¡Ja, ja, ja, ja! ¡Así es! ¡Fui yo quien condujo a vuestro clan de la Nieve a la perdición!",
+      "¡Grr...! ¡Tanto mejor que hayas venido tú mismo...! ¡Aunque este cuerpo se consuma... al menos acabaré contigo! ¡En guardia, enemigo de mi clan! ¡Técnica secreta! ¡¡¡DANZA DE LA VENTISCA FURIOSA!!!"
+    ],
+    "43905afb"
+  ],
+  [
+    "PSP|1722|talk17_jp.dat|458|0x1C5C5",
+    [
+      [
+        3,
+        "10dc327e"
+      ],
+      [
+        3,
+        "1e3759e9"
+      ]
+    ],
+    [
+      "¡Contempla mi «Operación Ultra Súper Galaxia»! ¡Acabaré con cualquier malhechor de un solo golpe!",
+      "No esperaba menos del señor Axel, miau. Solo por el nombre ya se nota a la legua que en realidad no ha pensado en nada, miau. [￥]"
+    ],
+    "99b85a8f"
+  ],
+  [
+    "PSP|1706|talk17_jp.dat|467|0x1D9FF",
+    [
+      [
+        3,
+        "d01ebcb3"
+      ],
+      [
+        3,
+        "05ea604b"
+      ],
+      [
+        6,
+        "449daaba"
+      ],
+      [
+        3,
+        "4c7f4bf5"
+      ]
+    ],
+    [
+      "¡Maldición! ¡Cómo he podido hacer algo así...! Sin querer he usado demasiada fuerza y he acabado con todos los miembros del equipo...",
+      "¡Basta, estás despedido! ¡¡Despedido!! ¡Hay sustitutos para tipos como tú por todas partes!",
+      "¡Imposible! ¿Despedido...? Un sustituto para mí, ¿eh...? Por muchas veces que lo oiga, esas palabras se me clavan en el corazón...",
+      "No le dé importancia, miau. [￥] No hay en todo el mundo demoníaco otro artista con un estilo como el del señor Axel, miau. [￥]"
+    ],
+    "3398110f"
+  ],
+  [
+    "EXTRA|3005011|talk00.dat|1266|0x279D6",
+    [
+      [
+        1,
+        "2454e0be"
+      ]
+    ],
+    [
+      "Tómate tu tiempo y diviértete. Je, je. [￥]"
+    ],
+    "a8d64d4b"
+  ],
+  [
+    "EXTRA|3005021|talk00.dat|1268|0x27A87",
+    [
+      [
+        1,
+        "dc530021"
+      ]
+    ],
+    [
+      "Diviértete mucho. Je, je. [￥]"
+    ],
+    "3fac74e5"
+  ],
+  [
+    "EXTRA|2002046|talk01_jp.dat|151|0xE864",
+    [
+      [
+        10,
+        "e863c5bb"
+      ]
+    ],
+    [
+      "【Tienda de armaduras】 Bienvenido a la Compañía Rosen Queen. En la Compañía Rosen Queen trabajamos día y noche con el propósito de ofrecer un surtido que satisfaga a nuestros clientes. El surtido cambia cada vez que entras en la tienda. Si no encuentras algo de tu agrado, sal un momento y vuelve a entrar. Examina los productos con calma."
+    ],
+    "58f1fbca"
+  ],
+  [
+    "EXTRA|2002051|talk01_jp.dat|161|0xEB8B",
+    [
+      [
+        9,
+        "b3e853d0"
+      ]
+    ],
+    [
+      "【Tienda de suministros】 Bienvenido a la Compañía Rosen Queen. Cuando pensamos en objetos, tendemos a dar prioridad a las armas y las armaduras, pero los objetos de recuperación también son muy importantes, ¿sabes? Esta «tienda de suministros» reúne todo aquello que echarías de menos en un apuro. ¡Vamos, compra cuanto quieras!"
+    ],
+    "e2cd3f1e"
+  ],
+  [
+    "EXTRA|2002126|talk01_jp.dat|348|0x152C1",
+    [
+      [
+        2,
+        "0029590b"
+      ],
+      [
+        1,
+        "d9728c9f"
+      ],
+      [
+        2,
+        "b9da7088"
+      ]
+    ],
+    [
+      "Je, je, je. Parece que te está yendo muy bien con Rozy, cariño. [￥]",
+      "¡¿Q-qué quieres decir con eso?!",
+      "¡A-así es! ¡Adell y yo somos enemigos!"
+    ],
+    "e9a1ef40"
+  ],
+  [
+    "EXTRA|2003014|talk17_jp.dat|23|0x4390",
+    [
+      [
+        2,
+        "5445093f"
+      ],
+      [
+        2,
+        "0b840120"
+      ]
+    ],
+    [
+      "¡Ahora que participa el gran Axel, no hay de qué preocuparse! ¡La terminarán sin falta!",
+      "Me intriga de dónde saca tanta confianza, miau. [￥]"
+    ],
+    "b8dbd774"
+  ],
+  [
+    "EXTRA|2003024|talk17_jp.dat|37|0x4909",
+    [
+      [
+        2,
+        "20a8cac3"
+      ],
+      [
+        4,
+        "c29df8dc"
+      ],
+      [
+        2,
+        "2312a8d4"
+      ]
+    ],
+    [
+      "¡¿Qué?! ...Por cierto, ¿de verdad se llama así?",
+      "¡Sí, dicen que se cambió el nombre por consejo de un adivino! Le predijo que volvería a los escenarios sin ningún tropiezo. ¡Qué eficaz! ¿Por qué no te cambias tú también de nombre?",
+      "¿Qué tal «Axel-torpe», miau? «Axel-mocos» tampoco está mal, miau. [￥]"
+    ],
+    "507ffabe"
+  ],
+  [
+    "EXTRA|2003028|talk17_jp.dat|41|0x4BB1",
+    [
+      [
+        2,
+        "af9939fe"
+      ],
+      [
+        2,
+        "4519f72a"
+      ]
+    ],
+    [
+      "Prueba a ir cuando vuelvan a abrir el local renovado.",
+      "Tenderle una trampa a alguien con esa cara de inocente... No esperaba menos del señor Axel, miau. [￥]"
+    ],
+    "9d3e67fc"
+  ],
+  [
+    "EXTRA|2003044|talk17_jp.dat|63|0x5359",
+    [
+      [
+        3,
+        "57539ffa"
+      ],
+      [
+        2,
+        "441b46c2"
+      ]
+    ],
+    [
+      "Je, je, je... ¡Esta vida no tiene otro propósito que ampliar mi repertorio interpretativo!",
+      "Lo del señor Axel ya es tremendo, pero lo fácil que es engañar a su hermano también, miau. [￥]"
+    ],
+    "dcf9e8dc"
+  ],
+  [
+    "EXTRA|2003088|talk17_jp.dat|114|0x676C",
+    [
+      [
+        3,
+        "df60c6cd"
+      ],
+      [
+        2,
+        "7f862e1a"
+      ]
+    ],
+    [
+      "¿Que podría correr peligro en un lugar remoto? Si llegara a morir en semejante sitio, ¿qué sería de mi familia?",
+      "¡Eh, eso es estupendo! [￥] ¿No te emociona con solo escuchar la palabra «peligro»?"
+    ],
+    "c54b4201"
+  ],
+  [
+    "EXTRA|2003106|talk17_jp.dat|140|0x6E79",
+    [
+      [
+        2,
+        "b887363e"
+      ],
+      [
+        2,
+        "7b35be7b"
+      ]
+    ],
+    [
+      "¡No! ¡Un álbum de la deslumbrante belleza del físico del gran Axel se venderá mucho mejor!",
+      "Me impresiona lo bajo que ha caído el señor Axel, compitiendo en serio con su mascota, miau. [￥]"
+    ],
+    "9bf68af6"
+  ],
+  [
+    "DLC04|1474|talk00.dat|1671|0x4291E",
+    [
+      [
+        3,
+        "8f884f24"
+      ],
+      [
+        6,
+        "14758bb3"
+      ],
+      [
+        3,
+        "f1a1b254"
+      ],
+      [
+        2,
+        "eb1c5b1d"
+      ],
+      [
+        3,
+        "efa98ffe"
+      ],
+      [
+        3,
+        "d34a8e74"
+      ],
+      [
+        2,
+        "8e6d1ce3"
+      ]
+    ],
+    [
+      "No es que me gusten las princesas. Intentaba invocar al rey demonio Zenon y, por casualidad, apareció esta...",
+      "Mmm. Eso suena mucho a excusa. Si me invocaste para satisfacer tus propios gustos (deseos), tendré que cambiar la opinión que tengo de ti.",
+      "Vaya, qué bajeza. Señorita Rozy, señorita Hanako, tengan cuidado.",
+      "Parece que los hombres tienen debilidad por los uniformes, las princesas, las hermanitas y esas cosas. Habrá que tener cuidado.",
+      "Como tú también eres una hermana pequeña, ten cuidado.",
+      "¡Sí!",
+      "¡¡NO DIGAS QUE SÍ!! ¡¡Yo no tengo esos gustos!!"
+    ],
+    "50b7f648"
+  ],
+  [
+    "DLC13|2669011|talk00.dat|892|0x16A80",
+    [
+      [
+        5,
+        "9a613f66"
+      ]
+    ],
+    [
+      "Ahora estaremos juntos todos los días, miau. Esta espada lleva todo mi cariño. Si fuera posible, me gustaría que la utilizase alguna señorita sexi, miau. [￥]"
+    ],
+    "6d7902ab"
+  ],
+  [
+    "DLC13|2671011|talk00.dat|898|0x16EE7",
+    [
+      [
+        6,
+        "69e3687e"
+      ]
+    ],
+    [
+      "Si hay alguien por quien suspiran de amor, cuéntenselo a Toro, miau. ¡Toro será su Cupido, miau! [￥] ¿Eh? ¿No será esto un arma, miau? Quizá no sirva para conquistar corazones... Je, je, me he equivocado, miau."
+    ],
+    "2b733c2a"
+  ],
+  [
+    "DLC13|2672011|talk00.dat|901|0x17140",
+    [
+      [
+        4,
+        "90c8e196"
+      ]
+    ],
+    [
+      "¡Mi pistola no falla ni un tiro, miau! ...Aunque todavía no la he utilizado ni una sola vez, miau. Ah, por cierto, creo que la «Pistola de Kuro» le quedaría bien a alguna señorita hermosa, miau. [￥]"
+    ],
+    "ff04f0eb"
+  ],
+  [
+    "DLC13|2673011|talk00.dat|904|0x17378",
+    [
+      [
+        5,
+        "edc3550a"
+      ]
+    ],
+    [
+      "¡Bien, miau! ¡Qué ilusión que vayan a usarla, miau! Uf... Pero cómo pesaba, miau... Me ha costado muchísimo traerla hasta aquí, pero espero que les sea útil en combate, miau. [￥]"
+    ],
+    "089d0b19"
+  ]
+]
