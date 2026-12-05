@@ -1,5 +1,5 @@
 {
-  "version": "V92-C09/C10-r01",
+  "version": "V92-C09/C10-r02",
   "master_blob": "95feb2905f2f15e8c5ab4dd67d56ef2b9c945a45",
   "candidate_blob": "d53c392bfab84b84e68313af6ffe357de5debe7d",
   "entries": [
@@ -796,6 +796,218 @@
       "es_options": [
         "¡Eso es justo lo que quiero!",
         "Mejor no"
+      ]
+    },
+    {
+      "section": "CM221",
+      "resource": "talk02_jp.dat",
+      "record": "924",
+      "event": "203",
+      "offset": "0x2A8F6",
+      "status": "native_alignment_pending",
+      "markers": [],
+      "assessment": "turn_count_mismatch",
+      "jp_fnv": "03323267",
+      "es_fnv": "7b4cefcd",
+      "type": "scene",
+      "groups": [
+        {
+          "jp": [
+            "お、おお！？",
+            "なんと、このようなところに宮殿が！？"
+          ],
+          "es": "¡O-oh! ¡¿Quién hubiera dicho que habría un palacio en semejante lugar?!"
+        },
+        {
+          "jp": [
+            "お前が案内したんだろ？　なに驚いてんだ？"
+          ],
+          "es": "Tú nos has guiado hasta aquí, ¿no? ¿De qué te sorprendes?"
+        },
+        {
+          "jp": [
+            "おお、そうじゃった。",
+            "この宮殿に父上はいらっしゃるぞ。"
+          ],
+          "es": "Ah, es verdad. Mi padre se halla en este palacio."
+        },
+        {
+          "jp": [
+            "ほんとかぁ？",
+            "すげーテキトーに案内された気がするが……。"
+          ],
+          "es": "¿De verdad? Tengo la impresión de que me has guiado completamente al azar..."
+        },
+        {
+          "jp": [
+            "しかも、こんなボロボロに壊れた建物が",
+            "魔王ゼノンの宮殿なんてなぁ……。"
+          ],
+          "es": "Y que un edificio tan destrozado sea el palacio del rey demonio Zenon..."
+        },
+        {
+          "jp": [
+            "何じゃ？　もう疑っておるのか？",
+            "余を信用すると申したのは、やはり偽りの言葉であったか？"
+          ],
+          "es": "¿Qué sucede? ¿Ya estás dudando? ¿Acaso mentías cuando dijiste que confiarías en mí?"
+        },
+        {
+          "jp": [
+            "バ、バカを言うな。オレは嘘はつかない。",
+            "信用するといったら、どこまでも信用する。"
+          ],
+          "es": "N-no digas tonterías. Yo no miento. Si he dicho que confiaré en ti, confiaré hasta el final."
+        },
+        {
+          "jp": [
+            "うむ、それでよい。",
+            "信用とは素晴らしき言葉じゃのぅ。"
+          ],
+          "es": "Bien, así me gusta. Confianza... Qué palabra tan admirable."
+        },
+        {
+          "jp": [
+            "（ふふふ……。愚か者めが。",
+            "　安易に敵を信用すると、どうなるか、",
+            "　その身に思い知らせてくれるわ……）"
+          ],
+          "es": "(Je, je... Pobre necio. Le enseñaré en carne propia lo que sucede cuando se confía tan a la ligera en el enemigo...)"
+        }
+      ],
+      "groups_per_editorial_turn": [
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "section": "CM1110",
+      "resource": "talk01_jp.dat",
+      "record": "314",
+      "event": "2002111",
+      "offset": "0x145B2",
+      "status": "native_alignment_pending",
+      "markers": [],
+      "assessment": "turn_count_mismatch",
+      "jp_fnv": "472ee9cc",
+      "es_fnv": "ee2fcdaf",
+      "type": "scene",
+      "groups": [
+        {
+          "jp": [
+            "一命は取り留めたとはいえ、",
+            "斧雪くんは昏睡状態のままだ。"
+          ],
+          "es": "Aunque ha salvado la vida, Fubuki sigue en coma."
+        },
+        {
+          "jp": [
+            "このまま衰弱していけば、いずれは……。"
+          ],
+          "es": "Si continúa debilitándose de esta manera, tarde o temprano..."
+        },
+        {
+          "jp": [
+            "死んじまうぞーーー！！"
+          ],
+          "es": "¡¡Se va a moriiir!!"
+        },
+        {
+          "jp": [
+            "そ、そんな……、兄者……。"
+          ],
+          "es": "N-no puede ser... Hermano..."
+        },
+        {
+          "jp": [
+            "大丈夫だ。必ずお前の兄貴を助けてやる。",
+            "だから、お前も絶対に諦めるな。"
+          ],
+          "es": "Tranquila. Te aseguro que salvaremos a tu hermano. Así que tú tampoco te rindas jamás."
+        },
+        {
+          "jp": [
+            "わ、わかったでゴザル！"
+          ],
+          "es": "¡E-entendido, gozaru!"
+        }
+      ],
+      "groups_per_editorial_turn": [
+        2,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "section": "CM1224",
+      "resource": "talk12_jp.dat",
+      "record": "940",
+      "event": "1211",
+      "offset": "0x2BF2F",
+      "status": "native_alignment_pending",
+      "markers": [],
+      "assessment": "turn_count_mismatch",
+      "jp_fnv": "c51954c2",
+      "es_fnv": "b04f428f",
+      "type": "scene",
+      "groups": [
+        {
+          "jp": [
+            "おのれ……！",
+            "別魔界の魔王どもか……！？"
+          ],
+          "es": "¡Malditos seáis...! ¡¿Reyes demonio de otros mundos?!"
+        },
+        {
+          "jp": [
+            "我は魔竜王ドラゴ……！",
+            "邪竜の墓場を治める魔王なり……！"
+          ],
+          "es": "¡Soy Drago, rey de los dragones demoníacos! ¡Rey demonio que gobierna el Cementerio de los Dragones Malignos!"
+        },
+        {
+          "jp": [
+            "魔王姫ヒルダ。",
+            "吸血鬼どもを統べる女魔王よ。"
+          ],
+          "es": "Hilda, princesa demonio. Soy la reina demonio que gobierna a los vampiros."
+        },
+        {
+          "jp": [
+            "黒勇者ジェダ。",
+            "魔王の首を刈り続けるのが我が宿命。"
+          ],
+          "es": "Jeda, el héroe negro. Mi destino es segar las cabezas de los reyes demonio."
+        },
+        {
+          "jp": [
+            "ふん……！　魔王神の名に釣られて",
+            "愚か者どもが集いおったか……！！"
+          ],
+          "es": "¡Hum! ¡Así que estos necios se han congregado atraídos por el nombre de Dios de los Reyes Demonio!"
+        },
+        {
+          "jp": [
+            "我は魔王ゼノン！",
+            "貴様らごとき、皆殺しにしてくれるわ！！"
+          ],
+          "es": "¡Yo soy el rey demonio Zenon! ¡Os exterminaré a todos, criaturas insignificantes!"
+        }
+      ],
+      "groups_per_editorial_turn": [
+        1,
+        1,
+        1,
+        1,
+        2
       ]
     }
   ]
