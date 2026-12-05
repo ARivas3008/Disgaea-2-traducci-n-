@@ -14,7 +14,7 @@ import websocket
 SITE=0x088A9D1C
 CAVE=0x08801000
 ORIGINAL=bytes.fromhex("c801a38f21a8a302")
-JUMP=bytes.fromhex("0404220a00000000")
+JUMP=bytes.fromhex("0004200a00000000")
 # Machine code matches the observed dynamic test, not a permanent PRX patch.
 HOOK=bytes.fromhex(
     "c801a38ff00008240d00481600000000c508083cc85b088d0900001160232926"
@@ -36,7 +36,12 @@ def main():
                 if r.get("event")=="error":raise RuntimeError(r)
                 return r
     def read(addr,n):
-        return base64.b64decode(request("memory.read",address=addr,size=n)["base64"])
+        # PPSSPP JIT replaces words in raw memory with block markers.
+        # Disassembly reports the underlying guest instructions.
+        lines=request("memory.disasm",address=addr,count=n//4)["lines"]
+        if len(lines)!=n//4 or any(l["address"]!=addr+4*i or l["addressSize"]!=4 for i,l in enumerate(lines)):
+            raise RuntimeError("Unexpected disassembly boundaries")
+        return b"".join(struct.pack("<I",l["encoding"]) for l in lines)
     def write(addr,b):
         request("memory.write",address=addr,base64=base64.b64encode(b).decode())
         if read(addr,len(b))!=b:raise RuntimeError("Memory readback mismatch")
@@ -44,7 +49,9 @@ def main():
         game=request("game.status")["game"]
         if game["id"]!="ULJS00183" or game["version"]!="1.02":
             raise ValueError("Wrong game/version")
-        if request("cpu.status")["stepping"] is not True:
+        status=request("cpu.status")
+        if CAVE<=status["pc"]<CAVE+len(HOOK):raise ValueError("Pause outside hook")
+        if status["stepping"] is not True:
             raise ValueError("Pause CPU in debugger before invoking")
         # Verify exact bytes before writing. No automatic address discovery.
         if a.restore:
