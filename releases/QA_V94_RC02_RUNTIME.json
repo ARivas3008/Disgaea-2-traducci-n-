@@ -1,0 +1,46 @@
+{
+  "version": "V94-RC02",
+  "status": "experimental; initial load regression fixed in PPSSPP Linux, no full playthrough",
+  "reference": "V90-P09",
+  "source_iso_sha256": "afe3475c3754cf1fc4170798ee36213b4434d5c4c2e585b91e3917962a6ddc55",
+  "target_iso_sha256": "0c0c57e2efb696ecf9464e6aaaf2b8e5d27eddc8d7f936b076d15f0b910c3c96",
+  "windows_exe_sha256": "f2d5595ff6b6a24688782d0567a7042d8858100a79bd961b34f7772439eac27a",
+  "tests": {
+    "original": "prologue; 0 Bad memory access",
+    "rc01": "Now Loading; 99 Bad memory access",
+    "font_graphics": "prologue; 0 Bad memory access",
+    "narrative_graphics": "Bad Execution Address, Atrac3 Play; RA 08825cf0; 99 Bad memory access",
+    "fixed_full_unaligned": "99 Bad memory access",
+    "fixed_slots_367": "prologue; 0 Bad memory access",
+    "aligned_extended_425": "99 Bad memory access",
+    "rc02": "prologue; 0 Bad memory access"
+  },
+  "changes": {
+    "scriptpack_original_size": 3362798,
+    "rc01_size": 3365416,
+    "rc02_size": 3362798,
+    "original_member_offsets_preserved": true,
+    "physical_translated_records": 426,
+    "aliases": {
+      "talk01_jp.dat": [
+        254,
+        255,
+        884,
+        887
+      ],
+      "talk09_jp.dat": [
+        32,
+        33
+      ]
+    },
+    "alias_method": "Each listed record points to the identical preceding body; descriptors preserved except body offsets. Every body content verified at its new pointer; equal offsets require later runtime coverage.",
+    "graphics_and_font_unchanged_from_rc01": true
+  },
+  "limits": [
+    "Windows GUI compiled, not run on Windows",
+    "Full ritual and affected alias records not yet reached dynamically",
+    "No DLC required or included",
+    "No full playthrough; do not certify stable"
+  ],
+  "installer_engine_linux": "applied original ISO; target SHA-256 exact"
+}
