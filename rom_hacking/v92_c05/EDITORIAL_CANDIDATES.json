@@ -8,11 +8,12 @@
     "partial_protected": 1,
     "control": 243,
     "protected_event": 39,
-    "candidate": 276,
+    "candidate": 274,
     "native_shape_blocked": 121,
     "turn_count_mismatch": 89,
     "choice": 72,
-    "parse_error": 5
+    "parse_error": 5,
+    "parser_recheck": 2
   },
   "entries": [
     {
@@ -9464,9 +9465,7 @@
       "offset": "0x3B600",
       "status": "start_or_dlc_mapping_pending",
       "markers": [],
-      "assessment": "candidate",
-      "jp_fnv64": "683fb76c8d56ad03",
-      "es_fnv64": "72230c01471643a2",
+      "assessment": "parser_recheck",
       "turns": 14,
       "jp_lines": [
         2,
@@ -9483,95 +9482,6 @@
         3,
         2,
         1
-      ],
-      "jp": [
-        [
-          "ん？　なんじゃ、どこからともなく",
-          "かぐわしい香りが漂っておるぞ……？"
-        ],
-        [
-          "な、なんだぁ！！？",
-          "　",
-          "　"
-        ],
-        [
-          "ふっはっはっはっ！",
-          "やり込み道を極めんとする",
-          "将来有望な若者は、おぬしらか！？"
-        ],
-        [
-          "や、やり込み道？",
-          "なんのことだ？"
-        ],
-        [
-          "拙者は魔立邪悪学園から",
-          "やり込み道の何たるかを伝授するために",
-          "やってきた三大凶師がひとり───！！",
-          "強火流混沌派厨房拳、師範！",
-          "邪悪学園家諦科担当チャンプルぞなもし！"
-        ],
-        [
-          "……おい。",
-          "この状況、どうしてくれるんだ？"
-        ],
-        [
-          "よくわからんが、料理を教えてくれる",
-          "ということではないのか？",
-          "じゃが、余には料理の知識など必要ない。",
-          "料理は人に作らせるものじゃ。"
-        ],
-        [
-          "断じて、ちがーーーーーう！！！！",
-          "　",
-          "　",
-          "料理はココロ！",
-          "料理は常に命がけのもの！",
-          "料理は、すなわち人生そのものぞなもし！！"
-        ],
-        [
-          "どんどんやり込み道とやらの話から",
-          "脱線している気もするが……",
-          "なにしに来たんだ、お前？"
-        ],
-        [
-          "そうじゃ、たかが料理。",
-          "そうムキになることもあるまい？"
-        ],
-        [
-          "なんと！？　たかが料理とな！！？",
-          "その言葉、撤回してもらおうか！！",
-          "さもなくば……",
-          "料理対決（クッキングバトル）で",
-          "決着をつけようぞなもし！！"
-        ],
-        [
-          "そこまで申すならば、よかろう！",
-          "花嫁修業は万全の、このロザリンド！",
-          "受けて立とうぞ！！"
-        ],
-        [
-          "されば、ゆくぞなもしィィッ！",
-          "いざっ！！　クッキングバトルゥゥゥッッ！！"
-        ],
-        [
-          "……なんか、ちがう戦いになってるぞ、お前ら。"
-        ]
-      ],
-      "es": [
-        "¿Hm? ¿Qué sucede? De alguna parte llega un aroma delicioso...",
-        "¡¿Q-qué es eso?!",
-        "Sakakibara]: ¡Ja, ja, ja, ja! ¿Son ustedes los jóvenes prometedores que aspiran a dominar la senda del juego exhaustivo?",
-        "¿L-la senda del juego exhaustivo? ¿De qué hablas?",
-        "Sakakibara]: ¡Soy uno de los tres grandes maestros feroces que han venido de la Academia Demoníaca Maligna para transmitir la esencia de esa senda! ¡Maestro del Puño de Cocina, escuela del Fuego Vivo, rama del Caos! ¡Soy Champloo, encargado de Economía Doméstica de la Academia Maligna, a fe mía!",
-        "...Oye. ¿Y qué hacemos ahora con esto?",
-        "No lo comprendo muy bien, mas ¿no querrá enseñarnos a cocinar? Aunque no necesito conocimientos culinarios. La comida es algo que se manda preparar a otros.",
-        "Sakakibara]: ¡¡ROTUNDAMENTE FALSO!! ¡La cocina es corazón! ¡Cocinar exige siempre arriesgar la vida! ¡La cocina es, en suma, la vida misma, a fe mía!",
-        "Me parece que te desvías cada vez más de esa senda del juego exhaustivo... ¿A qué has venido?",
-        "Así es. No es más que cocina. ¿Qué necesidad hay de tomárselo tan a pecho?",
-        "Sakakibara]: ¡¿Cómo?! ¡¿No es más que cocina?! ¡Retira esas palabras! De lo contrario... ¡resolveremos esto en un duelo culinario, a fe mía!",
-        "Si tanto insistes, ¡sea! ¡Yo, Rozalin, que estoy perfectamente preparada para ser esposa, acepto tu desafío!",
-        "Sakakibara]: ¡Pues vamos allá, a fe mía! ¡¡QUE COMIENCE EL DUELO CULINARIO!!",
-        "...Oigan, esto se está convirtiendo en otra clase de combate."
       ]
     },
     {
@@ -9582,9 +9492,7 @@
       "offset": "0x3BBBE",
       "status": "start_or_dlc_mapping_pending",
       "markers": [],
-      "assessment": "candidate",
-      "jp_fnv64": "57c4272ea21101ff",
-      "es_fnv64": "e080826b2d1b535a",
+      "assessment": "parser_recheck",
       "turns": 6,
       "jp_lines": [
         6,
@@ -9593,49 +9501,6 @@
         4,
         2,
         3
-      ],
-      "jp": [
-        [
-          "フハハハッ！　いや、あっぱれ！",
-          "おぬしらの腕前、とくと拝見した！",
-          "見事な調理であったぞなもし！",
-          "もはや、おぬしらに教えることは何もない！",
-          "免許皆伝ぞな！　今後は強火流混沌派厨房拳、",
-          "師範代を名乗るがよい！！"
-        ],
-        [
-          "うむ！　しかと承知した！！",
-          "　",
-          "　"
-        ],
-        [
-          "承知するのかよ！？",
-          "　",
-          "　"
-        ],
-        [
-          "だがな！　料理の道は修羅の道！",
-          "そして終わりなき永遠の旅路！",
-          "拙者も、おぬしらとともに",
-          "さらなる修行を重ねる所存ぞなもし！"
-        ],
-        [
-          "なにがなんだか、よくわからないが",
-          "チャンプル先生が仲間になった！"
-        ],
-        [
-          "……おい。だから、やり込み道とやらは",
-          "どこへ行ったんだ？",
-          "すげー気になるじゃねーか。"
-        ]
-      ],
-      "es": [
-        "Sakakibara]: ¡Ja, ja, ja! ¡Bravo! ¡He contemplado su destreza! ¡Han cocinado admirablemente, a fe mía! ¡Ya no tengo nada que enseñarles! ¡Han alcanzado la maestría! ¡En adelante podrán ostentar el título de maestros adjuntos del Puño de Cocina, escuela del Fuego Vivo, rama del Caos!",
-        "¡Bien! ¡Así lo haré!",
-        "¡¿Vas a aceptar?!",
-        "Sakakibara]: ¡Mas la senda de la cocina es la senda de los Shura! ¡Un viaje eterno sin fin! También yo me propongo continuar mi entrenamiento junto a ustedes, a fe mía.",
-        "¡Sin que se entienda muy bien qué está pasando, el profesor Champloo se ha unido al grupo!",
-        "...Oye, ¿y qué ha sido de esa senda del juego exhaustivo? Me muero de curiosidad."
       ]
     },
     {
@@ -12334,7 +12199,7 @@
       "markers": [],
       "assessment": "candidate",
       "jp_fnv64": "a8ff8a40c26e1ea2",
-      "es_fnv64": "a48ce55fefbcde1b",
+      "es_fnv64": "4d4fc2f44c56d7a9",
       "turns": 1,
       "jp_lines": [
         21
@@ -12365,7 +12230,7 @@
         ]
       ],
       "es": [
-        "conceptos básicos de las compras】 Lo fundamental al comprar es elegir los objetos de mayor precio. Un precio más alto equivale a mejores atributos. Si equipas objetos de precio (rango) elevado, tus personajes se fortalecerán. La armería vende principalmente objetos que elevan el ataque (ATK); cada personaje puede equipar uno solo. Allí también se venden los «bastones», apropiados para las clases de magos. La tienda de armaduras vende principalmente objetos que elevan la defensa (DEF); cada personaje puede equipar hasta tres. Cuando aumente el surtido, también aparecerán objetos de tipo «calzado», que elevan el movimiento (MV), y «gafas», que aumentan la precisión (HIT). La tienda de suministros vende objetos para recuperar la salud (HP) y el poder mágico (SP) durante el combate. No se pueden equipar. Aquí puedes comprar objetos de tipo «Mano» para robar los objetos de los enemigos."
+        "【Tutorial: conceptos básicos de las compras】 Lo fundamental al comprar es elegir los objetos de mayor precio. Un precio más alto equivale a mejores atributos. Si equipas objetos de precio (rango) elevado, tus personajes se fortalecerán. La armería vende principalmente objetos que elevan el ataque (ATK); cada personaje puede equipar uno solo. Allí también se venden los «bastones», apropiados para las clases de magos. La tienda de armaduras vende principalmente objetos que elevan la defensa (DEF); cada personaje puede equipar hasta tres. Cuando aumente el surtido, también aparecerán objetos de tipo «calzado», que elevan el movimiento (MV), y «gafas», que aumentan la precisión (HIT). La tienda de suministros vende objetos para recuperar la salud (HP) y el poder mágico (SP) durante el combate. No se pueden equipar. Aquí puedes comprar objetos de tipo «Mano» para robar los objetos de los enemigos."
       ]
     },
     {
@@ -12378,7 +12243,7 @@
       "markers": [],
       "assessment": "candidate",
       "jp_fnv64": "0dc45c7655c398b5",
-      "es_fnv64": "be3f98199e0e34f9",
+      "es_fnv64": "2c33b1935523593f",
       "turns": 1,
       "jp_lines": [
         20
@@ -12408,7 +12273,7 @@
         ]
       ],
       "es": [
-        "consejos para comprar】 Si vas a comprar un objeto, querrás conseguir el mejor posible, ¿verdad? En ese caso, compara las estadísticas para decidir cuál comprar. Por ejemplo, dos «Guantes de pacotilla» pueden mostrar «Especialista en ATK 2» o «Especialista en DEF 2». Respecto al guante normal, significa: Especialista en ATK 2 = añade dos puntos de ataque. Especialista en DEF 2 = añade dos puntos de defensa. Cuantos más efectos de este tipo tenga un objeto, más podrás potenciar sus atributos y más rentable será. Si no encuentras un producto de tu agrado, sal de la tienda. La próxima vez que entres habrá un surtido nuevo. Ya que vas a gastar dinero, consigue un producto que te satisfaga."
+        "【Tutorial: consejos para comprar】 Si vas a comprar un objeto, querrás conseguir el mejor posible, ¿verdad? En ese caso, compara las estadísticas para decidir cuál comprar. Por ejemplo, dos «Guantes de pacotilla» pueden mostrar «Especialista en ATK 2» o «Especialista en DEF 2». Respecto al guante normal, significa: Especialista en ATK 2 = añade dos puntos de ataque. Especialista en DEF 2 = añade dos puntos de defensa. Cuantos más efectos de este tipo tenga un objeto, más podrás potenciar sus atributos y más rentable será. Si no encuentras un producto de tu agrado, sal de la tienda. La próxima vez que entres habrá un surtido nuevo. Ya que vas a gastar dinero, consigue un producto que te satisfaga."
       ]
     },
     {
@@ -12421,7 +12286,7 @@
       "markers": [],
       "assessment": "candidate",
       "jp_fnv64": "da3fa43b5d0ea2fe",
-      "es_fnv64": "6e38d0a6e4f43875",
+      "es_fnv64": "bd72d08a567678d3",
       "turns": 1,
       "jp_lines": [
         14
@@ -12445,7 +12310,7 @@
         ]
       ],
       "es": [
-        "¿Qué es el rango de cliente?】 Al comprar objetos aumenta tu «rango de cliente». Es necesario para elevar el nivel del surtido de productos. Al subir el nivel de los productos, se ofrecerán artículos más caros y de mejores capacidades. Cuando eleves tu rango y vayas a la Asamblea Oscura, podrás elegir la propuesta «Quiero objetos más caros en las tiendas». Si se aprueba, mejorará el surtido. El rango de cliente es común a todas las tiendas. Tenlo presente."
+        "【Tutorial: ¿Qué es el rango de cliente?】 Al comprar objetos aumenta tu «rango de cliente». Es necesario para elevar el nivel del surtido de productos. Al subir el nivel de los productos, se ofrecerán artículos más caros y de mejores capacidades. Cuando eleves tu rango y vayas a la Asamblea Oscura, podrás elegir la propuesta «Quiero objetos más caros en las tiendas». Si se aprueba, mejorará el surtido. El rango de cliente es común a todas las tiendas. Tenlo presente."
       ]
     },
     {
@@ -13705,7 +13570,7 @@
       "markers": [],
       "assessment": "candidate",
       "jp_fnv64": "e059bb1e33f76d42",
-      "es_fnv64": "31b4d1a6b793152d",
+      "es_fnv64": "dd6d681fbe0ab2fb",
       "turns": 2,
       "jp_lines": [
         20,
@@ -13740,7 +13605,7 @@
         ]
       ],
       "es": [
-        "arma de puño】 El puño es un arma apropiada para personajes diestros en el combate cuerpo a cuerpo, como Adell. En los ataques normales eleva ligeramente la probabilidad de iniciar un ataque en equipo y aumenta en dos el número de contraataques. Otra peculiaridad de las armas de puño es que el daño se calcula en función del ataque (ATK) y la velocidad (SPD). Esto significa que incluso quien tiene poca fuerza puede compensarla con velocidad. Es una ventaja importante. Por mucho que eleves el ataque, si la velocidad es baja no infligirás el daño que esperas. Tenlo presente. Recuerda también que muchas de las técnicas especiales aprendidas mediante el dominio del puño cambian la posición del adversario. El puño es el arma predilecta de Adell. Lo más eficaz es entrenarse con el arma que mejor domina, sin distraerse con otras.",
+        "【Tutorial: arma de puño】 El puño es un arma apropiada para personajes diestros en el combate cuerpo a cuerpo, como Adell. En los ataques normales eleva ligeramente la probabilidad de iniciar un ataque en equipo y aumenta en dos el número de contraataques. Otra peculiaridad de las armas de puño es que el daño se calcula en función del ataque (ATK) y la velocidad (SPD). Esto significa que incluso quien tiene poca fuerza puede compensarla con velocidad. Es una ventaja importante. Por mucho que eleves el ataque, si la velocidad es baja no infligirás el daño que esperas. Tenlo presente. Recuerda también que muchas de las técnicas especiales aprendidas mediante el dominio del puño cambian la posición del adversario. El puño es el arma predilecta de Adell. Lo más eficaz es entrenarse con el arma que mejor domina, sin distraerse con otras.",
         "Sí, ya lo sé. Yo soy fiel a mis puños. No pienso serles infiel."
       ]
     },
@@ -13754,7 +13619,7 @@
       "markers": [],
       "assessment": "candidate",
       "jp_fnv64": "0d5ed6e4793d7fac",
-      "es_fnv64": "2c07c7dde8924629",
+      "es_fnv64": "1e554a560d34ce23",
       "turns": 1,
       "jp_lines": [
         7
@@ -13771,7 +13636,7 @@
         ]
       ],
       "es": [
-        "espada】 La espada es el arma más común. La recomiendo especialmente a los principiantes. Las técnicas especiales que se aprenden mediante el dominio de la espada son muy variadas, por lo que serán útiles en distintas situaciones. Si un personaje es hábil con la espada, equípasela sin dudar y sigue entrenándolo."
+        "【Tutorial: espada】 La espada es el arma más común. La recomiendo especialmente a los principiantes. Las técnicas especiales que se aprenden mediante el dominio de la espada son muy variadas, por lo que serán útiles en distintas situaciones. Si un personaje es hábil con la espada, equípasela sin dudar y sigue entrenándolo."
       ]
     },
     {
@@ -13784,7 +13649,7 @@
       "markers": [],
       "assessment": "candidate",
       "jp_fnv64": "ec0ea56ab37974fc",
-      "es_fnv64": "7ea54f95dc06e1ca",
+      "es_fnv64": "fa80106f922f0df0",
       "turns": 1,
       "jp_lines": [
         17
@@ -13811,7 +13676,7 @@
         ]
       ],
       "es": [
-        "lanza】 La lanza es la segunda arma más popular, después de la espada. Su mayor ventaja es que permite atacar a un enemigo situado a dos casillas de distancia. Al permitir atacar desde lejos, también resulta excelente para efectuar ataques en equipo y combos simultáneamente. Otra gran peculiaridad es que permite defenderse al recibir un ataque frontal. (La defensa solo se activa ante ataques frontales.) Equipar una lanza también eleva la defensa (DEF). Recuerda que muchas de las técnicas especiales aprendidas mediante el dominio de la lanza cambian tu propia posición después de ejecutarlas. Es un arma que amplía mucho tus posibilidades tácticas."
+        "【Tutorial: lanza】 La lanza es la segunda arma más popular, después de la espada. Su mayor ventaja es que permite atacar a un enemigo situado a dos casillas de distancia. Al permitir atacar desde lejos, también resulta excelente para efectuar ataques en equipo y combos simultáneamente. Otra gran peculiaridad es que permite defenderse al recibir un ataque frontal. (La defensa solo se activa ante ataques frontales.) Equipar una lanza también eleva la defensa (DEF). Recuerda que muchas de las técnicas especiales aprendidas mediante el dominio de la lanza cambian tu propia posición después de ejecutarlas. Es un arma que amplía mucho tus posibilidades tácticas."
       ]
     },
     {
@@ -13824,7 +13689,7 @@
       "markers": [],
       "assessment": "candidate",
       "jp_fnv64": "a976fc52d0a06eec",
-      "es_fnv64": "91e19000d5ebc3fc",
+      "es_fnv64": "e89fd9b11c100d32",
       "turns": 1,
       "jp_lines": [
         19
@@ -13853,7 +13718,7 @@
         ]
       ],
       "es": [
-        "hacha】 El hacha presume de una de las mayores potencias entre todas las armas. Su precisión en ataques normales es baja, pero cuando acierta su poder es inmenso. Al atacar con un hacha, puede activarse un efecto adicional que reduce la defensa (DEF) del adversario. Si primero reduces su defensa con un hachazo y después encadenas un combo, te resultará más fácil acabar incluso con enemigos de defensa elevada. Otro atractivo del hacha es que su probabilidad de golpe crítico es superior a la de otras armas. Las técnicas especiales que se aprenden mediante el dominio del hacha tienen límites sencillos de distancia y alcance, por lo que es fácil combinarlas con ataques normales y combos. Además, cuanto más potente es la técnica especial, mayor es la proporción en que reduce la defensa (DEF) de su objetivo, un elemento importante de la estrategia. Combinada con ataques en equipo y combos, es ideal para infligir grandes cantidades de daño."
+        "【Tutorial: hacha】 El hacha presume de una de las mayores potencias entre todas las armas. Su precisión en ataques normales es baja, pero cuando acierta su poder es inmenso. Al atacar con un hacha, puede activarse un efecto adicional que reduce la defensa (DEF) del adversario. Si primero reduces su defensa con un hachazo y después encadenas un combo, te resultará más fácil acabar incluso con enemigos de defensa elevada. Otro atractivo del hacha es que su probabilidad de golpe crítico es superior a la de otras armas. Las técnicas especiales que se aprenden mediante el dominio del hacha tienen límites sencillos de distancia y alcance, por lo que es fácil combinarlas con ataques normales y combos. Además, cuanto más potente es la técnica especial, mayor es la proporción en que reduce la defensa (DEF) de su objetivo, un elemento importante de la estrategia. Combinada con ataques en equipo y combos, es ideal para infligir grandes cantidades de daño."
       ]
     },
     {
@@ -13866,7 +13731,7 @@
       "markers": [],
       "assessment": "candidate",
       "jp_fnv64": "acec699fdb9e38ed",
-      "es_fnv64": "bea4fbf39b54cd0a",
+      "es_fnv64": "99d57bf66d84bdd0",
       "turns": 1,
       "jp_lines": [
         22
@@ -13898,7 +13763,7 @@
         ]
       ],
       "es": [
-        "arco】 El arco es un arma de ataque a distancia que permite atacar enemigos lejanos. En los ataques normales influyen el ataque (ATK) y la precisión (HIT). No basta con elevar el ataque para aprovechar su poder: eleva también la precisión. El arco tiene un amplio alcance de ataque y es muy práctico. Equiparlo eleva la precisión (HIT), por lo que también es adecuado para combatir enemigos veloces. Las técnicas especiales que se aprenden mediante el dominio del arco tienen gran alcance y una amplia variedad de áreas de efecto, sobre uno o varios objetivos. También infligen daño en función del ataque (ATK) y la precisión (HIT). Otra peculiaridad es que muchas de ellas provocan estados alterados. Es un arma ideal para que personajes de defensa baja participen en ataques desde lejos o para aumentar el número de golpes de un combo. Otra ventaja es que, si asestas el golpe de gracia con un arco, puede aparecer un cofre."
+        "【Tutorial: arco】 El arco es un arma de ataque a distancia que permite atacar enemigos lejanos. En los ataques normales influyen el ataque (ATK) y la precisión (HIT). No basta con elevar el ataque para aprovechar su poder: eleva también la precisión. El arco tiene un amplio alcance de ataque y es muy práctico. Equiparlo eleva la precisión (HIT), por lo que también es adecuado para combatir enemigos veloces. Las técnicas especiales que se aprenden mediante el dominio del arco tienen gran alcance y una amplia variedad de áreas de efecto, sobre uno o varios objetivos. También infligen daño en función del ataque (ATK) y la precisión (HIT). Otra peculiaridad es que muchas de ellas provocan estados alterados. Es un arma ideal para que personajes de defensa baja participen en ataques desde lejos o para aumentar el número de golpes de un combo. Otra ventaja es que, si asestas el golpe de gracia con un arco, puede aparecer un cofre."
       ]
     },
     {
@@ -13911,7 +13776,7 @@
       "markers": [],
       "assessment": "candidate",
       "jp_fnv64": "7a9426fb43687fd1",
-      "es_fnv64": "8ea925ea3ec4a2dd",
+      "es_fnv64": "43958ac925ad99f7",
       "turns": 2,
       "jp_lines": [
         24,
@@ -13950,7 +13815,7 @@
         ]
       ],
       "es": [
-        "arma de fuego】 El arma de fuego es la que posee mayor alcance. En los ataques normales se caracteriza por infligir daño en función de la precisión (HIT). Por mucho que aumentes el ataque (ATK), no influirá al atacar con un arma de fuego. Tenlo presente. Al atacar con ella puede activarse un efecto adicional que reduce la velocidad (SPD) del adversario. Si no consigues derrotar a un enemigo por su rapidez, primero reduce su velocidad disparándole y luego encadena un combo. Así será mucho más fácil derrotarlo. El arma de fuego tiene mayor alcance que el arco, pero solo puede atacar a enemigos situados en línea recta. Planifica bien tu estrategia. Muchas de las técnicas especiales que se aprenden mediante el dominio de armas de fuego tienen gran alcance. Al igual que los ataques normales, infligen daño según la precisión (HIT). Algunas también pueden reducir la velocidad (SPD) del objetivo. Parece que la señorita Rozalin es hábil con las armas de fuego, así que, cuando equipe una, le convendrá aumentar la precisión con unas gafas u otros accesorios.",
+        "【Tutorial: arma de fuego】 El arma de fuego es la que posee mayor alcance. En los ataques normales se caracteriza por infligir daño en función de la precisión (HIT). Por mucho que aumentes el ataque (ATK), no influirá al atacar con un arma de fuego. Tenlo presente. Al atacar con ella puede activarse un efecto adicional que reduce la velocidad (SPD) del adversario. Si no consigues derrotar a un enemigo por su rapidez, primero reduce su velocidad disparándole y luego encadena un combo. Así será mucho más fácil derrotarlo. El arma de fuego tiene mayor alcance que el arco, pero solo puede atacar a enemigos situados en línea recta. Planifica bien tu estrategia. Muchas de las técnicas especiales que se aprenden mediante el dominio de armas de fuego tienen gran alcance. Al igual que los ataques normales, infligen daño según la precisión (HIT). Algunas también pueden reducir la velocidad (SPD) del objetivo. Parece que la señorita Rozalin es hábil con las armas de fuego, así que, cuando equipe una, le convendrá aumentar la precisión con unas gafas u otros accesorios.",
         "Vaya, unas gafas... ¿Me sentarán bien?"
       ]
     },
@@ -13964,7 +13829,7 @@
       "markers": [],
       "assessment": "candidate",
       "jp_fnv64": "e29c5ea360862ab2",
-      "es_fnv64": "7c1ed69e2ee11b03",
+      "es_fnv64": "5ada1090b81c5235",
       "turns": 1,
       "jp_lines": [
         18
@@ -13992,7 +13857,7 @@
         ]
       ],
       "es": [
-        "bastón】 El bastón es un arma destinada a potenciar el poder mágico. Apenas tiene utilidad como arma física y, por desgracia, tampoco se aprenden técnicas especiales mediante su dominio. ¡Sin embargo! Al usar magia aumenta el dominio del bastón. ¡¿Y qué ocurre entonces?! ¡Al elevar el dominio del bastón, aumentan cada vez más el área de efecto y el alcance de los hechizos! Así podrás atacar a varios enemigos desde lejos, curar a tus aliados y conseguir una gran ventaja en combate. Equipar un bastón a un personaje que combate principalmente con magia es la elección acertada. Si lo entrenas mucho, llegará incluso a exterminar a todos los enemigos sin acercarse a ellos."
+        "【Tutorial: bastón】 El bastón es un arma destinada a potenciar el poder mágico. Apenas tiene utilidad como arma física y, por desgracia, tampoco se aprenden técnicas especiales mediante su dominio. ¡Sin embargo! Al usar magia aumenta el dominio del bastón. ¡¿Y qué ocurre entonces?! ¡Al elevar el dominio del bastón, aumentan cada vez más el área de efecto y el alcance de los hechizos! Así podrás atacar a varios enemigos desde lejos, curar a tus aliados y conseguir una gran ventaja en combate. Equipar un bastón a un personaje que combate principalmente con magia es la elección acertada. Si lo entrenas mucho, llegará incluso a exterminar a todos los enemigos sin acercarse a ellos."
       ]
     },
     {
@@ -19275,5 +19140,6 @@
       ],
       "assessment": "control"
     }
-  ]
+  ],
+  "parser": "explicit speaker whitelist; headings and prose colons preserved"
 }
