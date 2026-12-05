@@ -1,0 +1,99 @@
+{
+  "version": "V93-U03",
+  "status": "experimental_not_runtime_certified",
+  "base": "V93-U02",
+  "original_iso_sha256": "afe3475c3754cf1fc4170798ee36213b4434d5c4c2e585b91e3917962a6ddc55",
+  "narrative": {
+    "blocks": 20,
+    "physical": 100,
+    "archives": 7,
+    "all_archive_hashes_match": true,
+    "reverse_records_exact": true,
+    "counts": {
+      "pack": 68,
+      "base": 2,
+      "dlc00": 6,
+      "dlc05": 6,
+      "dlc09": 6,
+      "dlc13": 6,
+      "dlc17": 6
+    }
+  },
+  "historical_event101": {
+    "groups": 35,
+    "turns": 22,
+    "jp_lines": 66,
+    "pages": 42,
+    "max_width": 272,
+    "record_sha256": "d951a40478de0cee0ff58b20e81f0c0f60faf12172530986666bf399a736ce89",
+    "historical_hash_match": true,
+    "merged_pack_sha256": "c79336281c044f656b60484906bcab4e4024f698ef05ac58efd5de088b92e4ab",
+    "reverse_exact": true
+  },
+  "font": {
+    "glyphs": 42,
+    "identical_graphics_targets": [
+      "fontB.fnt",
+      "fontB.ftd",
+      "FontB0001.txp"
+    ],
+    "hashes": {
+      "fontB.fnt": "b79d4f8e65f4d3e09d321f221ac458cde616597b7b2ff57d73704ff121c6da3c",
+      "fontB.ftd": "e7bb49ea2bf27adb52b491bd404fb6462b6e9eaaf042af3d637ae9184e6dd20c",
+      "FontB0001.txp": "ea0335db895ae6f0e6a3860846ecc3a7dcb96cd69c46f4485336fb1a83cbe9b1"
+    }
+  },
+  "relocated": {
+    "bytes": 862781440,
+    "sha256": "62f213666fb0d9a2c2672f68e86fe3310ef30a9b6286165bd4b74b906c8dd52e",
+    "reverse_exact": true,
+    "edats": 18
+  },
+  "optimized": {
+    "s02_bytes": 5014485,
+    "optimized_bytes": 4936676,
+    "saving": 77809,
+    "capacity": 5013504,
+    "copies": 543219,
+    "nonoverlap": true,
+    "roundtrip": true,
+    "sha256": "ebd6c6a4192e18de117afd71b9da290cadc6a4ad82382ba4a893f55a482932e0",
+    "raw_sha256": "c8dda6252339d277ebbc3aeaafd3b80fd3489354f92c8f16c94cb907509590bd",
+    "source_git_blob": "09a91da55ca63a7f998594a3faa04f81c2248712"
+  },
+  "inplace": {
+    "bytes": 854360064,
+    "sha256": "a6bc7c18216adbb564b4044c5f0e322952a7f28a4fb962215a1197f7f0d90f5d",
+    "reverse_exact": true,
+    "pack_lba": 248176,
+    "start_lba": 249824,
+    "pack_remaining": 7618,
+    "start_remaining": 76828
+  },
+  "ppsspp": {
+    "version": "1.20.4",
+    "relocated_boot": true,
+    "title_render_corruption_observed": true,
+    "load_menu": true,
+    "new_game": "Now Loading; memory faults",
+    "memory_fault_log_lines": 99,
+    "original_control": "title and prologue reached; no memory faults logged",
+    "original_control_resolution": "480x272",
+    "relocated_resolution": "960x544",
+    "cause_confirmed": false,
+    "inplace_runtime_tested": false
+  },
+  "not_completed": [
+    "full N01 system build",
+    "full U01 graphical integration",
+    "remaining V92 narrative",
+    "1204 system overflows",
+    "1097 additional entries",
+    "remaining graphical translation",
+    "full PPSSPP beta"
+  ],
+  "notes": [
+    "Local build used compact copies of pinned narrative data verified by archive and record SHA-256; remote CLI not executed from clone due DNS.",
+    "Reproducible source bundle delivered separately; second run matched both ISO hashes, but timed out before final in-place report."
+  ]
+}
