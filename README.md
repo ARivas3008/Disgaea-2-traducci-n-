@@ -47,3 +47,8 @@ El [módulo de ingeniería inversa START JP](rom_hacking/start_jp/README.md) con
 ## V93-U01 — Integrador acumulativo experimental
 
 [Integrador, pruebas y procedimiento](rom_hacking/v93_u01/README.md). Fusiona por miembros N01/S02 con ANM03–07 y DLC03 desde originales verificados, rechaza conflictos y conserva los recursos externos. Se verificaron los 18 EDAT japoneses y PARAM.PBP; la compilación completa permanece pendiente por el ZIP de ISO incompleto. No modifica el maestro ni certifica una nueva ISO.
+
+
+## V93-U02 — Originales y recuperación exacta
+
+[Informe y reproducción](rom_hacking/v93_u02/README.md) · [QA](rom_hacking/v93_u02/ORIGINALS_QA.json). ISO original completa verificada, 18 EDAT y PARAM.PBP exactos, seis START originales recompresos byte a byte y cinco TSV históricos regenerados localmente con hashes Git idénticos. Compilación acumulativa y PPSSPP pendientes por falta de acceso local al clon; el maestro permanece intacto.
