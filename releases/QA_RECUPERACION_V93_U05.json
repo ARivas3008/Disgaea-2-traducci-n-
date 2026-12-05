@@ -1,0 +1,52 @@
+{
+  "version": "V93-U05",
+  "source_commit": "6c11b40b2eff0625275606c2cd097ff0e7381db7",
+  "source_iso_sha256": "afe3475c3754cf1fc4170798ee36213b4434d5c4c2e585b91e3917962a6ddc55",
+  "local_recovery_zip": {
+    "name": "Disgaea2_V93_U05_Recuperacion_Verificada.zip",
+    "bytes": 174592,
+    "sha256": "d66c2009bc69f494469678e64e95876a2e88277735fdb1c288ea9a8e380c7e2f",
+    "published_bytes": false
+  },
+  "exact_regenerated": {
+    "audits/recuperacion/ISO_FILES.tsv": "0eb0b787fb64b66ffbffdc92391ea26bec0f7def",
+    "audits/recuperacion/MAPAS.tsv": "1a1a634fad2e5961b9b327443b7dab553cf3097f",
+    "audits/recuperacion/MAPAS_COMPONENTES.tsv": "94ddc932f464e7368b3b129fcb9220aba5821b95",
+    "audits/recuperacion/NISPACK.tsv": "3707957268b17d9cebff0f5ab850488579814f3e",
+    "audits/recuperacion/TXP_QA.tsv": "a25507a6db683c37a627e9c36021df05a47d5b1b"
+  },
+  "visual04_isolated": {
+    "sha256": "95902b347ad0a14a3457c446ffd6026eb717c859277f95ec7d46a6369f711356",
+    "bytes": 21232,
+    "changed_bytes": 15621,
+    "targets": {
+      "bg301.txp": "7dd7feff5f75badabc967b689670b26c6c48d68e22144c68579efc076396e685",
+      "bg801.txp": "564466fd7f54e63047d15539a9380b4ec97dbbcc7dc46f4ea5ad5ccbc386325e",
+      "bg307.txp": "34d04a4c211c6f9287ea3a60e58c1da10bc9c4376e7a0b95b2a90aceba3b352a"
+    },
+    "cumulative_visual01_04": false
+  },
+  "historical_manifest": {
+    "total": 25,
+    "already_published_exact": 2,
+    "regenerated_local_exact": 5,
+    "not_recovered_exact": 18
+  },
+  "checks": {
+    "repository_branches_listed": 20,
+    "releases": 0,
+    "actions_artifacts": 0,
+    "visual_delta_blob_lookups_404": 5,
+    "local_zip_crc_ok": true,
+    "merger_synthetic_test_ok": true,
+    "merger_full_repo_test": false,
+    "master_changed": false,
+    "runtime_certified": false,
+    "complete_recovery": false
+  },
+  "limitations": [
+    "Historical ZIP bytes not found in accessible file library or Google Drive search.",
+    "GitHub source archive unavailable in local runtime; 628 files not copied into local U05 ZIP.",
+    "Visual01-05 cumulative and historical narrative C01-C05 original archives remain unconfirmed. This is a checkpoint, not a final patch."
+  ]
+}
