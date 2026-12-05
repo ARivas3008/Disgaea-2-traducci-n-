@@ -1,0 +1,36 @@
+{
+  "emulator": "PPSSPP 1.20.4",
+  "source": "supplied AppImage; extracted; Xvfb; SDL dummy audio; OpenGL software",
+  "original": {
+    "boot": true,
+    "title_correct": true,
+    "labels": [
+      "はじめから",
+      "つづきから",
+      "設定"
+    ],
+    "screenshot": "original_menu.png"
+  },
+  "fixed_font": {
+    "boot": true,
+    "title_correct": false,
+    "labels": [
+      "みんなの罪",
+      "罪状はありません",
+      "設定"
+    ],
+    "screenshot": "safe_menu.png"
+  },
+  "experimental": {
+    "boot": true,
+    "title_correct": false,
+    "labels": [
+      "Hospital del Mundo de los Objetos",
+      "Recibir tratamiento",
+      "Configuración (partially visible)"
+    ],
+    "screenshot": "runtime_menu_wrong.png"
+  },
+  "root_cause": "unresolved; both modified candidates fail; original succeeds; variable table cannot be sole cause",
+  "engine_certified": false
+}
