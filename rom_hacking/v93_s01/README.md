@@ -1,6 +1,6 @@
 # V93-S01 — Consolidación estática de sistema y FontB
 
-**Candidata de ingeniería, no versión final ni certificación de motor.** Se construyó desde ULJS00183 sin ROM ni recursos originales publicados. El modo predeterminado conserva InProgramTxtDB.dat original. El modo experimental recompone la tabla variable, pero se observó una selección incorrecta de textos en el menú de título. El modo conservador también mostró una selección incorrecta en japonés; no debe llamarse una versión jugable validada ni atribuirse el defecto exclusivamente al nuevo DB hasta completar el control comparativo.
+**Candidata de ingeniería, no versión final ni certificación de motor.** Se construyó desde ULJS00183 sin ROM ni recursos originales publicados. El modo predeterminado conserva InProgramTxtDB.dat original. El modo experimental recompone la tabla variable, pero se observó una selección incorrecta de textos en el menú de título. El modo conservador también mostró una selección incorrecta en japonés; no debe llamarse una versión jugable validada ni atribuirse el defecto exclusivamente al nuevo DB El control con la ISO original mostró las opciones correctas; ambas candidatas presentan una regresión real.
 
 ## Reproducción
 
@@ -8,9 +8,9 @@ Requiere Python 3.11+, numpy y g++ C++17. Extrae legalmente la ISO japonesa y lo
 
 ```sh
 python -m pip install numpy
-python rom_hacking/v93_s01/apply_system.py original.iso DLC_JP salida_v93
+python rom_hacking/v93_s01/apply_system.py original.iso DLC_JP salida_v93 --accept-runtime-regression
 # Sólo investigación del fallo de selección de cadenas (NO distribuir como release):
-python rom_hacking/v93_s01/apply_system.py original.iso DLC_JP salida_experimental --experimental-variable
+python rom_hacking/v93_s01/apply_system.py original.iso DLC_JP salida_experimental --accept-runtime-regression --experimental-variable
 ```
 
 La carpeta de salida debe ser nueva. Las entradas se conservan intactas. El compilador C++ reconstruye LZS y cada salida se descomprime y comprueba. Se verifica la huella SHA-256 de la ISO original, los cinco START y EDAT originales, la receta FontB por hashes y la proyección exacta del PATCH_PLAN V92-P02. El manifiesto QA.json generado localmente contiene todas las excepciones por campo, los hashes por miembro, los desplazamientos desbordados y los 18 EDAT agrupados por cinco variantes.
