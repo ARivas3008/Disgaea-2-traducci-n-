@@ -27,3 +27,8 @@ No se certifica el 100 % de todos los textos del juego. La cobertura del 100 % s
 
 ## ROM hacking e integración de los DLC (START_JP.LZS)
 El [módulo de ingeniería inversa START JP](rom_hacking/start_jp/README.md) conserva el código, el parche experimental reproducible y el [manifiesto de validación de los 18 DLC y cinco variantes](rom_hacking/start_jp/validacion.json). Es el punto de partida obligatorio para la integración binaria tras finalizar la traducción editorial: no sustituir los START de los DLC por el de la ISO ni perder los datos exclusivos de cada variante. La prueba de HABIT.dat está validada estáticamente; la integración completa y la comprobación de persistencia del español en PPSSPP siguen pendientes. Consultar el procedimiento y los criterios de cierre del módulo antes de generar una versión final.
+
+
+## V93-S01 — Consolidación de sistema (estática)
+
+[Aplicador, resultados y reproducción](rom_hacking/v93_s01/README.md). Procesadas realmente 3.807/6.108 entradas de sistema en la variante experimental; modo predeterminado 2.702/6.108 con las 1.105 variables aisladas. Los 42 glifos V91-P02 coinciden por SHA-256; cinco variantes DLC y 18 EDAT se reconstruyen con campos divergentes conservados. Pruebas de título en PPSSPP detectaron etiquetas incorrectas: **no se declara certificación del motor ni 100 % de localización**. No se integraron deltas narrativos ni gráficos históricos en este lote. 
