@@ -1,0 +1,248 @@
+{
+  "version": "V93-S01",
+  "source_main": "0cbe43624743ad192d0bf1883ccff0a7abe413d3",
+  "plan_git_blob": "8b49ca9bd113f01b437a02946f4ba504c3f64f34",
+  "plan_sha256": "348657adcc53e1124037d2f96c7d107bdb99bbebe0283071b448e137bd004f6d",
+  "master_git_blob": "95feb2905f2f15e8c5ab4dd67d56ef2b9c945a45",
+  "original_iso_sha256": "afe3475c3754cf1fc4170798ee36213b4434d5c4c2e585b91e3917962a6ddc55",
+  "original_start_sha256": "16ee1a4d54e714a4583db53b88574573f3a11074506fb31f77ee822840860b18",
+  "fixed": [
+    {
+      "name": "HABIT.dat",
+      "original_sha256": "a896ec837bdf69ea42556f20c8d7ee0d9bb407d13c8b71dabf3611fb0822a1dd",
+      "patched_sha256": "b10dbc22429f8f133c06e2c6eef3894f648cc318cfdb4828e9acf4ca4fd6aea4",
+      "written": 124,
+      "identical": 0,
+      "overflow": 1
+    },
+    {
+      "name": "char.dat",
+      "original_sha256": "ddaac2d49c254c26d699ebcacdd7f2305884bb63a38de7b55918e125f5066bf9",
+      "patched_sha256": "23ac02db1f6dd2652e40d1b387a846a94ffbe79bd4b0ad332e19b22736e3d90c",
+      "written": 946,
+      "identical": 0,
+      "overflow": 54
+    },
+    {
+      "name": "charhelp.dat",
+      "original_sha256": "1840c213304905e0da1d93374c66d4b4e433eced8cf0f4b41a30688bfb69f05a",
+      "patched_sha256": "44f18d2cd50b41f3756c228c3d5ad3c17e1e21441298341e524a538e85be7dbd",
+      "written": 244,
+      "identical": 0,
+      "overflow": 187
+    },
+    {
+      "name": "dungeon.dat",
+      "original_sha256": "8d33971bf4db3746b3dba5ed0588f5fd5ed48a70781d62398ea0f674f2f659b7",
+      "patched_sha256": "17c82f3b8f02ae23cfa64b342081b71d5b5a15f0194125a7a4deaa1a1f6802e8",
+      "written": 73,
+      "identical": 0,
+      "overflow": 145
+    },
+    {
+      "name": "magic.dat",
+      "original_sha256": "ef16b5eaae6b4a9b73da2f24d349aacdf7b2b091dfc6623076a05beda342c96c",
+      "patched_sha256": "54403040c92945a8701a94bba6ae75ae75035eb0024fc633f6835a1cf438bd88",
+      "written": 405,
+      "identical": 5,
+      "overflow": 334
+    },
+    {
+      "name": "mitem.dat",
+      "original_sha256": "ef10006abb9acfdc8038259089938c5a4e89fc4e6086fdd5efbf3e978b7e0f1b",
+      "patched_sha256": "370e2de83eba2f8b2de4b4c2d0a4f7fb95fa9e1f7f57126e8e645d6d2c597ba7",
+      "written": 735,
+      "identical": 0,
+      "overflow": 481
+    },
+    {
+      "name": "music.dat",
+      "original_sha256": "9f3881491b47c5281f8facff71f53b7f0b07dd39f68eece2cb87e19c74c6025d",
+      "patched_sha256": "aa3a996cebccf8ef4d76d5842fc8074d9ed7eb16807bd98404499f6876ecbed8",
+      "written": 170,
+      "identical": 0,
+      "overflow": 2
+    }
+  ],
+  "variable": {
+    "original_sha256": "e6789528c9ac5d54f36c5fb2dde44ef435771c58833fd8123bbcbc9e7d00a9fd",
+    "experimental_sha256": "e9266f6714339a627e14397d138804934a1d01a47754e15a0d506f998e86be88",
+    "written": 1090,
+    "identical": 15,
+    "engine_regression": "Incorrect labels in experimental mode; also reproduced with original variable DB in conservative mode. Cause not isolated."
+  },
+  "font": {
+    "glyphs": 42,
+    "hashes": {
+      "fontB.fnt": "b79d4f8e65f4d3e09d321f221ac458cde616597b7b2ff57d73704ff121c6da3c",
+      "fontB.ftd": "e7bb49ea2bf27adb52b491bd404fb6462b6e9eaaf042af3d637ae9184e6dd20c",
+      "FontB0001.txp": "ea0335db895ae6f0e6a3860846ecc3a7dcb96cd69c46f4485336fb1a83cbe9b1"
+    }
+  },
+  "default_mode": {
+    "fixed_accepted": 2702,
+    "variable_isolated": 1105,
+    "start_sha256": "5bc271ff111b012a422d67d4a5f95a75d1c0308bde375311fccd983c019c12eb",
+    "iso_sha256": "2c195d342c543f016a4e41bf1b21d17f44787f268d9548480832c628a2321849",
+    "qa_file_sha256": "1717b3a3873067bb01d139333e8c5427a10f9c921cdab8b4b1f4e4b09da59ec7"
+  },
+  "experimental_mode": {
+    "static_accepted": 3807,
+    "static_written": 3787,
+    "start_sha256": "5550e5ddf5780a4d8a411df6d83b28f7dfc9d74f31dc762d63ace5b0480c99e7",
+    "start_size": 4957208,
+    "raw_sha256": "1adf5ccbeb5c3978f575a34cfae0937dfb6b306e39f273193580f88f670366b3",
+    "iso_sha256": "f906c1f132bebbffd508c5e6867faa65b2acf98d259bd9303237cdaaeb49a72e",
+    "engine_booted": true,
+    "engine_verified": false
+  },
+  "dlc_variants": [
+    {
+      "files": [
+        "DL_JP_00.EDAT",
+        "DL_JP_01.EDAT",
+        "DL_JP_02.EDAT",
+        "DL_JP_03.EDAT",
+        "DL_JP_04.EDAT"
+      ],
+      "original_start_sha256": "1eefba5adb682ec0b4422884c06130441e466bda4b3630739f666dddb1a15f51",
+      "original_edat_sha256": "fe96431e2881a3a3166163be46fc3977a78731814e441d775e07d7c2f7ed3aed",
+      "fixed_written": 2617,
+      "conflicts": 80,
+      "experimental_start_sha256": "9550e7b2b3c4afddc8786625f4155a3f042f617e030652910dbaff1f3538ef35",
+      "experimental_edat_sha256": "b2f96121c682a439abbce42c4453beb0266d750ce334671ebaf3cc737941737e",
+      "default_start_sha256": "92f6601d681542544da0a08a84162cfb2aadf874cb0a33515a85e2332bc28c4d",
+      "default_edat_sha256": "431a0cc42ee776bdc8903989c1456b1df6bc1dae99a2417631536011c95a9537",
+      "font_glyphs": 42,
+      "static_roundtrip": true
+    },
+    {
+      "files": [
+        "DL_JP_05.EDAT",
+        "DL_JP_06.EDAT",
+        "DL_JP_07.EDAT",
+        "DL_JP_08.EDAT"
+      ],
+      "original_start_sha256": "d74b94213784ff2b8bbf4732cba2eb99900d4b5dd3e1b86de2d1b1c813217bf8",
+      "original_edat_sha256": "3a43d79e4cc5d2db32f1282eb7c072a39bfd2f8c603b1f8b3a1fa7cd23b26c3d",
+      "fixed_written": 2628,
+      "conflicts": 69,
+      "experimental_start_sha256": "a60d41cc9d94bd0c89a5656e37238752744c9afcc034199b83d8fd3bdd8350ed",
+      "experimental_edat_sha256": "5cfd43471bf7231a1c74df41aa8337f88415428db02f30c1e85f9d457c0c4563",
+      "default_start_sha256": "4c68670c801d26deb0fe7270b6c76dfd50d6b3cb7e5b9381a63e9fd256eb9f7a",
+      "default_edat_sha256": "df1c7e585682ff4e53cf58c6a8c7565ee02140a11d9844d4182f6b4f44390e9c",
+      "font_glyphs": 42,
+      "static_roundtrip": true
+    },
+    {
+      "files": [
+        "DL_JP_09.EDAT",
+        "DL_JP_10.EDAT",
+        "DL_JP_11.EDAT",
+        "DL_JP_12.EDAT"
+      ],
+      "original_start_sha256": "517e472da19dd4a097582ca08975b13a07835dbbc874139a8b3e9fe80dfbb76e",
+      "original_edat_sha256": "605abe5f19d02744ef2f17582e2e9009cc490afa513cb0bb9379de643e205fb8",
+      "fixed_written": 2634,
+      "conflicts": 63,
+      "experimental_start_sha256": "0728e98d65fb086b76f1d39c0ddea15273e0500e971894a4a03b129fea8553d8",
+      "experimental_edat_sha256": "81336e313eae511d98e4e6876ac095ec5b9cf7d386956e8ac6c95d56bdf482db",
+      "default_start_sha256": "88648ae012def905be1742a4cfc78aff4794368c1ad7f0679aaf704f9323dbba",
+      "default_edat_sha256": "416b9499d0475a602a8eb4105862a272f07f0f12ca4b43ca5a3ffc916fa2f1a5",
+      "font_glyphs": 42,
+      "static_roundtrip": true
+    },
+    {
+      "files": [
+        "DL_JP_13.EDAT",
+        "DL_JP_14.EDAT",
+        "DL_JP_15.EDAT",
+        "DL_JP_16.EDAT"
+      ],
+      "original_start_sha256": "14bdbd554182cf7253993ba64699f26cad234c8c597426d8fbc8f3eafe1fb1d5",
+      "original_edat_sha256": "c93c1b70f8615afccf51e83ea17d99ba4c9a2952986f75d21aae1b22e181e52f",
+      "fixed_written": 2650,
+      "conflicts": 47,
+      "experimental_start_sha256": "684cc744bec5feaa0d72c1a1d3d49721c5ae4658613c675b6a5765c3bc8c0ef7",
+      "experimental_edat_sha256": "4497f34f0afb8873ba2f99252f67a41b113f2eab82936ddc363bea27e84599df",
+      "default_start_sha256": "e75082899325dea709d6cb58d6d04605e89c71f43474c79e75254d642ed79eb7",
+      "default_edat_sha256": "240c81a7715ad91125c0dba0ebe8c517a2602a7f1b87b575c9b0bbe3629b1c42",
+      "font_glyphs": 42,
+      "static_roundtrip": true
+    },
+    {
+      "files": [
+        "DL_JP_17.EDAT"
+      ],
+      "original_start_sha256": "58979ccdfad35705ae9069de7b370286c47be018a095c7c8a0341be470666803",
+      "original_edat_sha256": "c0fc7185c43fc1d7d307e4afe2f1b518ae95a2f4b5e21cd458b5950c6ec232b0",
+      "fixed_written": 2652,
+      "conflicts": 45,
+      "experimental_start_sha256": "18461c4ea9cb7e66b2d577a28092a6088904538aa1db8ecb69f6b648af656545",
+      "experimental_edat_sha256": "8a5fd450be261d7888ad7df0aee2aef387e51b832f6c582a40fcdf70154cb803",
+      "default_start_sha256": "e5a23beed678ddf05719343fb6449da6200fc2083d44a5bb998d945b1b6b8dc0",
+      "default_edat_sha256": "df76947413c437bdeea867ccbb25c9d810fd4559b4f91145e8b5be4cf10b6a30",
+      "font_glyphs": 42,
+      "static_roundtrip": true
+    }
+  ],
+  "param_pbp_sha256": "84f9786496dd920b45c68d8b09be96bfaa4886a768193ee38e6272319dbf60d6",
+  "qa": {
+    "original_hashes_checked": true,
+    "plan_exact_git_blob_match": true,
+    "iso_directory_both_endian": true,
+    "lzs_roundtrip": true,
+    "raw_reverse": true,
+    "iso_reverse_with_original": true,
+    "edat_reverse_with_original": true,
+    "nonmodified_members_unchanged": true,
+    "full_manifest_generated": "QA.json",
+    "engine_full_certification": false
+  },
+  "pending": {
+    "system_overflows": 1204,
+    "system_other": 1097,
+    "system_variable_regression": 1105,
+    "narrative": "No new consolidated blocks",
+    "graphics": "Not integrated; historical packages not recovered in this turn",
+    "maps": "Not integrated",
+    "pmf": "Not integrated"
+  },
+  "runtime_control": {
+    "emulator": "PPSSPP 1.20.4",
+    "original": {
+      "boot": true,
+      "title_correct": true,
+      "labels": [
+        "はじめから",
+        "つづきから",
+        "設定"
+      ]
+    },
+    "fixed_font": {
+      "boot": true,
+      "title_correct": false,
+      "labels": [
+        "みんなの罪",
+        "罪状はありません",
+        "設定"
+      ]
+    },
+    "experimental": {
+      "boot": true,
+      "title_correct": false,
+      "labels": [
+        "Hospital del Mundo de los Objetos",
+        "Recibir tratamiento",
+        "Configuración (parcialmente visible)"
+      ]
+    },
+    "root_cause": "unresolved; both modified candidates fail; original succeeds; variable table cannot be sole cause",
+    "engine_certified": false,
+    "screenshot_sha256": {
+      "original": "ffccef6401e0faf07e457782f9fe3dbae37704c2569dafea0db12f6a26a0ec35",
+      "fixed_font": "0debcf6195b20bd86e0bed5fba248232575daf4130f343949edd90db644abd63",
+      "experimental": "8f0d1436cb97ad5b55f25058e8e28af4fe7bbfbf654d8892fcf48efffbfd93f8"
+    }
+  }
+}
