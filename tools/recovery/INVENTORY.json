@@ -1,0 +1,574 @@
+{
+  "version": "V93-RECOVERY",
+  "source_main": "f6d5aa6301c97091fc0d4fcd387ef906ca1dd1c7",
+  "graphical_archives": [
+    {
+      "path": "tools/anm/paquetes/Disgaea2_ANM_Atlas_Estatico.zip",
+      "bytes": 288182,
+      "sha256": "a141e2164208e61839c35411d009553b0c4fb07e7cc0a93b5eb412217d30a3c2",
+      "git_blob_sha1": "cdc8cea60ba905bb9db997409b522adbab5b097a",
+      "members": [
+        {
+          "path": "tools/anm/extraer_atlas.py",
+          "bytes": 6010,
+          "crc32": "9477d33f"
+        },
+        {
+          "path": "ATLAS.tsv",
+          "bytes": 1178511,
+          "crc32": "56bf28ba"
+        },
+        {
+          "path": "QA.json",
+          "bytes": 787,
+          "crc32": "325ddc27"
+        },
+        {
+          "path": "README.txt",
+          "bytes": 722,
+          "crc32": "f697e562"
+        }
+      ]
+    },
+    {
+      "path": "tools/anm/paquetes/Disgaea2_ANM_Referencias_02.zip",
+      "bytes": 16366,
+      "sha256": "c036b2a31cb163774235c1c06ce29683a81aebd2dda3919046c3c4985adffe09",
+      "git_blob_sha1": "87b31b17d6c2c98ed9eae248d15d564a6cead8d5",
+      "members": [
+        {
+          "path": "DELTA_ANM_START69.json",
+          "bytes": 2215,
+          "crc32": "3f3588ba"
+        },
+        {
+          "path": "QA.json",
+          "bytes": 715,
+          "crc32": "10e1876c"
+        },
+        {
+          "path": "README.txt",
+          "bytes": 367,
+          "crc32": "1dfc6061"
+        },
+        {
+          "path": "REFERENCIAS.tsv",
+          "bytes": 74476,
+          "crc32": "2a1445ba"
+        },
+        {
+          "path": "referencias_anm.py",
+          "bytes": 3221,
+          "crc32": "b5c9da81"
+        }
+      ]
+    },
+    {
+      "path": "tools/anm/paquetes/Disgaea2_ANM_Lote03.zip",
+      "bytes": 235184,
+      "sha256": "245a5d25af9e4a9389c23ddab6c8fbef680969006521d5ad17881dbf60a496c8",
+      "git_blob_sha1": "6712fa03516193e3b7fabfa07f9edcda69785f6e",
+      "members": [
+        {
+          "path": "CANDIDATOS.tsv",
+          "bytes": 4938,
+          "crc32": "1fb105a5"
+        },
+        {
+          "path": "CRIBADO_ATLAS.tsv",
+          "bytes": 166028,
+          "crc32": "eb3ad602"
+        },
+        {
+          "path": "LEEME.txt",
+          "bytes": 1576,
+          "crc32": "d38d246e"
+        },
+        {
+          "path": "MANIFIESTO.tsv",
+          "bytes": 1308,
+          "crc32": "56a0bad5"
+        },
+        {
+          "path": "MIEMBROS_QA.tsv",
+          "bytes": 2032,
+          "crc32": "af39cd10"
+        },
+        {
+          "path": "OCURRENCIAS.tsv",
+          "bytes": 282011,
+          "crc32": "7f08d760"
+        },
+        {
+          "path": "PLANOS.tsv",
+          "bytes": 1688,
+          "crc32": "8d46c342"
+        },
+        {
+          "path": "QA.json",
+          "bytes": 1023,
+          "crc32": "4bf0326b"
+        },
+        {
+          "path": "TEXTOS_EDITADOS.tsv",
+          "bytes": 4063,
+          "crc32": "f956bec5"
+        },
+        {
+          "path": "generar_anm03.py",
+          "bytes": 7562,
+          "crc32": "adf34a87"
+        },
+        {
+          "path": "parche_ANM03_aislado.json",
+          "bytes": 197369,
+          "crc32": "72cc5096"
+        }
+      ]
+    },
+    {
+      "path": "tools/anm/paquetes/Disgaea2_ANM_Lote04.zip",
+      "bytes": 373071,
+      "sha256": "53b9d9f4416d3c9c3a92fcf00b5a29742c467f669c8053300687f65734e4bd06",
+      "git_blob_sha1": "de41e3e8a30f7f5ced93649476f994e8171330b0",
+      "members": [
+        {
+          "path": "AVANCE_ANM_04_20261204.tsv",
+          "bytes": 1079,
+          "crc32": "10b1bc0b"
+        },
+        {
+          "path": "CANDIDATOS_ACTUALIZADOS.tsv",
+          "bytes": 4955,
+          "crc32": "f645c031"
+        },
+        {
+          "path": "DIMENSIONES.tsv",
+          "bytes": 236,
+          "crc32": "bbfdb702"
+        },
+        {
+          "path": "MANIFIESTO.tsv",
+          "bytes": 1471,
+          "crc32": "2b2e3c93"
+        },
+        {
+          "path": "OCURRENCIAS.tsv",
+          "bytes": 1565,
+          "crc32": "adb46caf"
+        },
+        {
+          "path": "PLANOS_QA.tsv",
+          "bytes": 7756,
+          "crc32": "1be61f02"
+        },
+        {
+          "path": "QA.json",
+          "bytes": 869,
+          "crc32": "27a47039"
+        },
+        {
+          "path": "README.md",
+          "bytes": 1597,
+          "crc32": "cd2a9ce1"
+        },
+        {
+          "path": "TEXTOS_EDITADOS.tsv",
+          "bytes": 2399,
+          "crc32": "b73e64d7"
+        },
+        {
+          "path": "generar_anm04.py",
+          "bytes": 6088,
+          "crc32": "1f2748ae"
+        },
+        {
+          "path": "parche_ANM03_04_acumulado.json",
+          "bytes": 370038,
+          "crc32": "be63fe9b"
+        },
+        {
+          "path": "parche_ANM04_aislado.json",
+          "bytes": 172917,
+          "crc32": "7e55009b"
+        }
+      ]
+    },
+    {
+      "path": "tools/anm/paquetes/Disgaea2_ANM_Lote05.zip",
+      "bytes": 698856,
+      "sha256": "edc8d0dc7dba655e7487e9825ba9379b7bd159bbad65b26b2fdd499119a0586b",
+      "git_blob_sha1": "07cafb511a74f4e1ae6caf9e759f90c6d6153577",
+      "members": [
+        {
+          "path": "AVANCE_ANM_05.tsv",
+          "bytes": 1250,
+          "crc32": "e0af3968"
+        },
+        {
+          "path": "CANDIDATOS_ACTUALIZADOS.tsv",
+          "bytes": 6800,
+          "crc32": "02ba0e78"
+        },
+        {
+          "path": "CREDITOS_DUPLICADOS.tsv",
+          "bytes": 11330,
+          "crc32": "91afdf7c"
+        },
+        {
+          "path": "DELTA_START69_ACUMULADO.json",
+          "bytes": 2993,
+          "crc32": "05511e85"
+        },
+        {
+          "path": "MANIFIESTO.tsv",
+          "bytes": 1890,
+          "crc32": "febc09ba"
+        },
+        {
+          "path": "PLANOS_QA.tsv",
+          "bytes": 1233,
+          "crc32": "8f57884d"
+        },
+        {
+          "path": "QA.json",
+          "bytes": 1095,
+          "crc32": "e49c5cb7"
+        },
+        {
+          "path": "README.md",
+          "bytes": 3172,
+          "crc32": "c2a6e1aa"
+        },
+        {
+          "path": "RECOMPRESION.tsv",
+          "bytes": 348,
+          "crc32": "55b10304"
+        },
+        {
+          "path": "REFERENCIAS_RECTANGULOS.tsv",
+          "bytes": 4699794,
+          "crc32": "6a92e40a"
+        },
+        {
+          "path": "TEXTOS_EDITADOS.tsv",
+          "bytes": 1407,
+          "crc32": "dc304cdd"
+        },
+        {
+          "path": "aplicar_start69.py",
+          "bytes": 1334,
+          "crc32": "88190026"
+        },
+        {
+          "path": "auditar_rectangulos.py",
+          "bytes": 2465,
+          "crc32": "70d7b9f0"
+        },
+        {
+          "path": "parche_ANM03_05_acumulado.json",
+          "bytes": 425930,
+          "crc32": "41530a7b"
+        },
+        {
+          "path": "parche_ANM05_aislado.json",
+          "bytes": 56140,
+          "crc32": "785b5fe6"
+        }
+      ]
+    },
+    {
+      "path": "tools/anm/paquetes/Disgaea2_ANM_Lote06.zip",
+      "bytes": 564519,
+      "sha256": "c7be651f743d7aa9be5cb381c39b6dc04b6df33d415c8ac710737fb9c76cadcd",
+      "git_blob_sha1": "e84c7f8cd982891f904899f838d43dac531b0619",
+      "members": [
+        {
+          "path": "AVANCE_ANM_06.tsv",
+          "bytes": 992,
+          "crc32": "e0274268"
+        },
+        {
+          "path": "BLOQUES.tsv",
+          "bytes": 63713,
+          "crc32": "cb42d4b4"
+        },
+        {
+          "path": "COMPOSICIONES_PRIORITARIAS.tsv",
+          "bytes": 7674,
+          "crc32": "9dd5a1d1"
+        },
+        {
+          "path": "EXCEPCIONES.tsv",
+          "bytes": 294417,
+          "crc32": "8446b425"
+        },
+        {
+          "path": "MANIFIESTO.tsv",
+          "bytes": 1596,
+          "crc32": "3b12b357"
+        },
+        {
+          "path": "MIEMBROS_QA.tsv",
+          "bytes": 474,
+          "crc32": "696ed5ac"
+        },
+        {
+          "path": "QA.json",
+          "bytes": 1505,
+          "crc32": "8c5c985f"
+        },
+        {
+          "path": "README.md",
+          "bytes": 2682,
+          "crc32": "b9da2d6d"
+        },
+        {
+          "path": "TEXTOS_EDITADOS.tsv",
+          "bytes": 322,
+          "crc32": "b900295d"
+        },
+        {
+          "path": "USO_RECTANGULOS.tsv",
+          "bytes": 2174737,
+          "crc32": "6024080e"
+        },
+        {
+          "path": "auditar_uso.py",
+          "bytes": 3433,
+          "crc32": "516a52b8"
+        },
+        {
+          "path": "parche_ANM03_06_acumulado.json",
+          "bytes": 453248,
+          "crc32": "069d5b19"
+        },
+        {
+          "path": "parche_ANM06_aislado.json",
+          "bytes": 49470,
+          "crc32": "645ddb75"
+        }
+      ]
+    },
+    {
+      "path": "tools/anm/paquetes/Disgaea2_ANM_Lote07_Core.zip",
+      "bytes": 1133810,
+      "sha256": "03e22989617d01a62ca39ec180335dc142ce1d03a4bf6467d59951380ebca78f",
+      "git_blob_sha1": "9d9e282fd246585099e197b6c30c59a4e635ec9b",
+      "members": [
+        {
+          "path": "AVANCE_ANM_07.tsv",
+          "bytes": 1377,
+          "crc32": "448a443c"
+        },
+        {
+          "path": "CANDIDATOS_ACTUALIZADOS.tsv",
+          "bytes": 7005,
+          "crc32": "cdba3947"
+        },
+        {
+          "path": "DLC02_QA.tsv",
+          "bytes": 4234,
+          "crc32": "0ec7a971"
+        },
+        {
+          "path": "DLC03_PLANOS_QA.tsv",
+          "bytes": 1997,
+          "crc32": "62ae92e0"
+        },
+        {
+          "path": "DLC03_QA.tsv",
+          "bytes": 4234,
+          "crc32": "b246328a"
+        },
+        {
+          "path": "MANIFIESTO.tsv",
+          "bytes": 2286,
+          "crc32": "03af0b5d"
+        },
+        {
+          "path": "PLANOS_QA.tsv",
+          "bytes": 1142,
+          "crc32": "43491a38"
+        },
+        {
+          "path": "QA.json",
+          "bytes": 1864,
+          "crc32": "2fc1901e"
+        },
+        {
+          "path": "README.md",
+          "bytes": 4890,
+          "crc32": "8f787ced"
+        },
+        {
+          "path": "START_MIEMBROS_QA.tsv",
+          "bytes": 3347,
+          "crc32": "15b792d2"
+        },
+        {
+          "path": "TEXTOS_EDITADOS.tsv",
+          "bytes": 855,
+          "crc32": "54683027"
+        },
+        {
+          "path": "auditar_paletas.py",
+          "bytes": 3533,
+          "crc32": "bb76a420"
+        },
+        {
+          "path": "parche_ANM03_07_FontB_OMITIR_acumulado.json",
+          "bytes": 968029,
+          "crc32": "34cf1200"
+        },
+        {
+          "path": "parche_ANM07_recuperacion_aislado.json",
+          "bytes": 534249,
+          "crc32": "42072707"
+        },
+        {
+          "path": "propagar_start_dlc.py",
+          "bytes": 5567,
+          "crc32": "67a9e9b2"
+        }
+      ]
+    },
+    {
+      "path": "tools/anm/paquetes/Disgaea2_ANM_Lote07_Paletas.zip",
+      "bytes": 1678047,
+      "sha256": "d238dd8f6161a1e30c38b82158138addb0ab13f020b2db496ed5d3eb511e390a",
+      "git_blob_sha1": "a4a9dd3e37aa451a7ec16b28c51d5c3b97cc8e48",
+      "members": [
+        {
+          "path": "MANIFIESTO.tsv",
+          "bytes": 2286,
+          "crc32": "03af0b5d"
+        },
+        {
+          "path": "PALETAS_OCURRENCIAS.tsv",
+          "bytes": 9147688,
+          "crc32": "398f8359"
+        },
+        {
+          "path": "PALETAS_UNICAS.tsv",
+          "bytes": 1339737,
+          "crc32": "8621fec3"
+        },
+        {
+          "path": "PLANOS_VARIANTES.tsv",
+          "bytes": 76469,
+          "crc32": "3a12703e"
+        }
+      ]
+    },
+    {
+      "path": "tools/anm/paquetes/Disgaea2_DLC01_02_Recuperados.zip",
+      "bytes": 1634998,
+      "sha256": "1b55a4b873669940a7c30df99da7cd55a021b55f700282ae57c727a786a6cf47",
+      "git_blob_sha1": "ee557ed96db43d3265f26f0c2dc96d8feceee959",
+      "members": [
+        {
+          "path": "DLC02_QA.tsv",
+          "bytes": 4234,
+          "crc32": "0ec7a971"
+        },
+        {
+          "path": "MANIFIESTO.tsv",
+          "bytes": 956,
+          "crc32": "40d858b9"
+        },
+        {
+          "path": "README.md",
+          "bytes": 534,
+          "crc32": "1e001f7c"
+        },
+        {
+          "path": "parche_DLC01_exacto.json",
+          "bytes": 24999,
+          "crc32": "552b44b7"
+        },
+        {
+          "path": "parche_DLC02_exacto.json",
+          "bytes": 2133072,
+          "crc32": "e0509fb5"
+        }
+      ]
+    },
+    {
+      "path": "tools/anm/paquetes/Disgaea2_DLC03_ANM.zip",
+      "bytes": 1772849,
+      "sha256": "f16d816ba3e1698a494ae2aeadc22b86b9fe3881555edd34512a1e03bbf3095d",
+      "git_blob_sha1": "9e4b91a5ed5bb96aa847cc79964f7a33c69ffb3b",
+      "members": [
+        {
+          "path": "DLC03_PLANOS_QA.tsv",
+          "bytes": 1997,
+          "crc32": "62ae92e0"
+        },
+        {
+          "path": "DLC03_QA.tsv",
+          "bytes": 4234,
+          "crc32": "b246328a"
+        },
+        {
+          "path": "MANIFIESTO.tsv",
+          "bytes": 956,
+          "crc32": "40d858b9"
+        },
+        {
+          "path": "README.md",
+          "bytes": 534,
+          "crc32": "1e001f7c"
+        },
+        {
+          "path": "parche_DLC03_ANM_acumulado.json",
+          "bytes": 2357589,
+          "crc32": "03be15ed"
+        }
+      ]
+    }
+  ],
+  "graphical_archive_count": 10,
+  "graphical_member_count": 89,
+  "recovered_exact_blobs": {
+    "rom_hacking/v92_p05_event101_layout/EVENT101_PLAN.json": "7f701d7b97b9bde0630e3bd44d7778bb98e424f1",
+    "rom_hacking/v92_p05_event101_layout/QA_EVENT101.json": "0397de016b73cf6cea4ee1d0d71d83a83022e7c5",
+    "rom_hacking/v92_p05_event101_layout/README.md": "f0382eb48f9e27a22c96e0916fc234ebaacb1b97",
+    "rom_hacking/v92_p05_event101_layout/apply_event101.py": "a16f3b3d2682002d7ab7d919a3f5462cb8d7977f",
+    "rom_hacking/v93_n01/apply_narrative.py": "3bc5c7da0f57ef55f91a40bc3f5a5658e1068474",
+    "rom_hacking/v93_n01/NARRATIVE_QA.json": "f060029e31e93272bacc30a1f1329c2a6ee2b4d4",
+    "rom_hacking/v93_n01/RECORD_DELTAS.json": "e706df3412bcd233e6d6bed0853566157d9cc692"
+  },
+  "n01_dependencies": {
+    "rom_hacking/v93_n01/PLAN.json": "9a2ac5c1334c68e856b8c85d2b0546256bc3f348",
+    "rom_hacking/v93_n01/SPLITS.json": "4660ed92f8e6d74708fce9650d6f40040f49c5e8",
+    "rom_hacking/v93_s02/apply_native.py": "8eda91c58b93d8d9c90aa92219a99c58cf3acad7",
+    "rom_hacking/v93_s02/compress.cpp": "f8526f605f466aef20565dd538b2e6fb4c7e52aa",
+    "rom_hacking/v93_s01/apply_system.py": "e2457787a7b70e7d2b8fcc24ff1c0b6675beac91",
+    "rom_hacking/v93_s01/system_plan.json": "8b49ca9bd113f01b437a02946f4ba504c3f64f34",
+    "rom_hacking/v93_s01/font_recipe.json": "4b791f9b7aeac969d812cde68cc186107e72c269"
+  },
+  "local_n01_rebuild": {
+    "iso_sha256": "78ef7dc01b1f14751529a38a6bd7ed98194da4d1f4d056030e105473011689db",
+    "bytes": 862781440,
+    "edat": 18,
+    "reverse_exact": true,
+    "new_blocks": 20,
+    "physical_records": 100,
+    "blocked": 1,
+    "runtime_certified": false
+  },
+  "historical_coverage": {
+    "master_keys": 1704,
+    "individually_documented": 1086,
+    "aggregate_only_c05": 81,
+    "potential": 1167,
+    "unconfirmed_individually": 618
+  },
+  "limitations": [
+    "C01-C05 original archives and several later historical binary deltas not accessible",
+    "V91-P02 missing files tracked separately; two DLC patch paths already exact, five audit TSV regenerable",
+    "ANM graphical archive package recovery does not constitute unified ISO validation",
+    "No commercial original ISO, EDAT or executable committed"
+  ]
+}
