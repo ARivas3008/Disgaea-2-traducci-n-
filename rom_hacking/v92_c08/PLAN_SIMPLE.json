@@ -1,0 +1,400 @@
+{
+  "version": "V92-C08",
+  "status": "candidate_only",
+  "master_blob": "95feb2905f2f15e8c5ab4dd67d56ef2b9c945a45",
+  "candidates_blob": "d53c392bfab84b84e68313af6ffe357de5debe7d",
+  "source": "native simple visual shape preselection; apply requires exact native JP sequence and verified font",
+  "entries": [
+    {
+      "key": "CM1110|2002131|talk01_jp.dat|357|0x1589B",
+      "jp_fnv": "c5c04e67",
+      "jp_lines": 2,
+      "es": "Me alegra que papá tenga más personalidad. Y todos felices para siempre, ¿verdad? [￥]",
+      "es_fnv": "75a286df",
+      "label": "Mamá"
+    },
+    {
+      "key": "CM1210|2002232|talk01_jp.dat|530|0x1A1DA",
+      "jp_fnv": "6b42110c",
+      "jp_lines": 3,
+      "es": "Ayer anunciaron en las noticias dónde está el castillo del rey demonio Zenon. Parece que va a haber algún lío. [￥]",
+      "es_fnv": "f4b4eea6",
+      "label": "Interlocutor no identificado (rostro 2903)"
+    },
+    {
+      "key": "PSP|1723|talk17_jp.dat|460|0x1C6FE",
+      "jp_fnv": "8f226673",
+      "jp_lines": 2,
+      "es": "¿Quiere saberlo, miau? Al señor Axel se lo enseñaré gratis, miau. [￥]",
+      "es_fnv": "9b3408ad",
+      "label": "Interlocutor no identificado (rostro 3020)"
+    },
+    {
+      "key": "EXTRA|2002902|talk00.dat|1000|0x1976E",
+      "jp_fnv": "9e1dec8a",
+      "jp_lines": 3,
+      "es": "Papá y mamá me tratan muy bien, miau. [￥] Muchas gracias, miau.",
+      "es_fnv": "46de1d1b",
+      "label": "Interlocutor no identificado (rostro 850)"
+    },
+    {
+      "key": "EXTRA|2002904|talk00.dat|1002|0x1986C",
+      "jp_fnv": "2c9807c5",
+      "jp_lines": 2,
+      "es": "La comida de Hanako es digna de una profesional, miau. ¡Cada día espero la hora de comer con mucha ilusión, miau! [￥]",
+      "es_fnv": "1afaeab9",
+      "label": "Interlocutor no identificado (rostro 850)"
+    },
+    {
+      "key": "EXTRA|3005002|talk00.dat|1264|0x27926",
+      "jp_fnv": "4bd8f2fd",
+      "jp_lines": 1,
+      "es": "Vuelve pronto. Je, je. [￥]",
+      "es_fnv": "1b8e87d1",
+      "label": "Interlocutor no identificado (rostro 2040)"
+    },
+    {
+      "key": "EXTRA|3005012|talk00.dat|1267|0x27A23",
+      "jp_fnv": "6940cf9d",
+      "jp_lines": 2,
+      "es": "Vaya, parece que no tienes suficientes HL. Vuelve cuando estés en condiciones de pagar. Je, je. [￥]",
+      "es_fnv": "ac6c6ce1",
+      "label": "Interlocutor no identificado (rostro 2040)"
+    },
+    {
+      "key": "EXTRA|3005031|talk00.dat|1269|0x27AD4",
+      "jp_fnv": "4bd8f2fd",
+      "jp_lines": 1,
+      "es": "Vuelve pronto. Je, je. [￥]",
+      "es_fnv": "1b8e87d1",
+      "label": "Interlocutor no identificado (rostro 2040)"
+    },
+    {
+      "key": "EXTRA|3005041|talk00.dat|1270|0x27B0C",
+      "jp_fnv": "bbcfe85e",
+      "jp_lines": 2,
+      "es": "Hoy voy a mimarte mucho. No te dejaré marchar hasta el amanecer. [￥]",
+      "es_fnv": "685d96d9",
+      "label": "Interlocutor no identificado (rostro 2042)"
+    },
+    {
+      "key": "EXTRA|3005051|talk00.dat|1271|0x27B68",
+      "jp_fnv": "fb5756fd",
+      "jp_lines": 2,
+      "es": "Te haré tener dulces sueños. No tienes nada que temer, relájate... [￥]",
+      "es_fnv": "660b385e",
+      "label": "Interlocutor no identificado (rostro 2054)"
+    },
+    {
+      "key": "EXTRA|3005061|talk00.dat|1272|0x27BC6",
+      "jp_fnv": "7535e482",
+      "jp_lines": 1,
+      "es": "Je, je. [￥] Bienvenido al país de los sueños.",
+      "es_fnv": "85de11b4",
+      "label": "Interlocutor no identificado (rostro 2140)"
+    },
+    {
+      "key": "EXTRA|3017000|talk00.dat|1297|0x288EB",
+      "jp_fnv": "9a00e2c6",
+      "jp_lines": 4,
+      "es": "¿Vaya? Entrar en la habitación de una dama sin llamar... Qué persona tan descortés. Te daré un escarmiento. [￥]",
+      "es_fnv": "9db671c8",
+      "label": "Interlocutor no identificado (rostro 3514)"
+    },
+    {
+      "key": "EXTRA|3017100|talk00.dat|1298|0x28979",
+      "jp_fnv": "9ce6be81",
+      "jp_lines": 3,
+      "es": "¿Te ha gustado mi escarmiento? Si quieres más, la próxima vez te daré una clase particular. [￥]",
+      "es_fnv": "c836e500",
+      "label": "Interlocutor no identificado (rostro 3514)"
+    },
+    {
+      "key": "EXTRA|3030000|talk00.dat|1323|0x298F2",
+      "jp_fnv": "5952f634",
+      "jp_lines": 2,
+      "es": "Chúpame hasta el último hueso. [￥] Vamos, no tengas reparos. [￥]",
+      "es_fnv": "9848afdf",
+      "label": "Interlocutor no identificado (rostro 3527)"
+    },
+    {
+      "key": "EXTRA|3030100|talk00.dat|1324|0x2994A",
+      "jp_fnv": "bf4cb8e1",
+      "jp_lines": 3,
+      "es": "¿Qué tal ha estado? [￥] ¿He sido un hueso duro de roer, aunque sea un poco? [￥] Si te ha gustado, vuelve a probarme. [￥]",
+      "es_fnv": "eb4e4b12",
+      "label": "Interlocutor no identificado (rostro 3527)"
+    },
+    {
+      "key": "EXTRA|3038003|talk00.dat|1363|0x2B494",
+      "jp_fnv": "a4bd4084",
+      "jp_lines": 10,
+      "es": "【Tutorial: cambio de color】 Aquí puedes cambiar el color del personaje seleccionado. Sin embargo, solo puedes elegir los colores de los rangos que hayas desbloqueado. Cuando me encuentres aquí, solo podrás cambiar el color una vez, pero te lo haré gratis. ¡Tiñe a tu personaje favorito con el color que más te guste! [￥]",
+      "es_fnv": "3748429c",
+      "label": "Interlocutor no identificado (rostro 2170)"
+    },
+    {
+      "key": "EXTRA|4605040|talk00.dat|1459|0x2DF3D",
+      "jp_fnv": "eb20cedc",
+      "jp_lines": 2,
+      "es": "Me he escabullido sin que Rojo me viera para buscar novio a escondidas. Je. [￥]",
+      "es_fnv": "97161df6",
+      "label": "Interlocutor no identificado (rostro 680)"
+    },
+    {
+      "key": "EXTRA|2002022|talk01_jp.dat|57|0x881D",
+      "jp_fnv": "048dbacd",
+      "jp_lines": 21,
+      "es": "Bienvenido a la Asamblea Oscura. Los miembros de la asamblea van a votar, pero antes conviene hacer algunos preparativos. Estos consisten principalmente en «Ofrecer sobornos». Entrega a los miembros de la asamblea los sobornos que deseen para conseguir su apoyo. Los senadores azules se inclinan a favor y los rojos, en contra. Procura ganarte a los senadores de los partidos (razas) más influyentes para conseguir la aprobación de la propuesta. Si ofreces un soborno a un senador, también puedes influir del mismo modo en la actitud de los demás senadores de su partido (raza). Que un senador se incline a favor antes de la votación no garantiza que vote a favor. Tenlo presente... Una vez concluidos los preparativos, pulsa el botón △ y elige «Iniciar votación» o «Volver al mapa de la base». No recuperarás el maná consumido, pero si no tienes confianza, también es importante saber cuándo volver a la base. De nada sirve si acabas muerto. ¡Bien, que comience la Asamblea Oscura!",
+      "es_fnv": "b543db83",
+      "label": "Interlocutor no identificado (rostro 1180)"
+    },
+    {
+      "key": "EXTRA|2002655|talk01_jp.dat|58|0x8B61",
+      "jp_fnv": "e93a1341",
+      "jp_lines": 21,
+      "es": "Bienvenido a la Asamblea de Objetos. Los miembros de la asamblea van a votar, pero antes conviene hacer algunos preparativos. Estos consisten principalmente en «Ofrecer sobornos». Entrega a los miembros de la asamblea los sobornos que deseen para conseguir su apoyo. Los senadores azules se inclinan a favor y los rojos, en contra. Procura ganarte a los senadores de los partidos (razas) más influyentes para conseguir la aprobación de la propuesta. Si ofreces un soborno a un senador, también puedes influir del mismo modo en la actitud de los demás senadores de su partido (raza). Que un senador se incline a favor antes de la votación no garantiza que vote a favor. Tenlo presente... Una vez concluidos los preparativos, pulsa el botón △ y elige «Iniciar votación» o «Volver al mapa de la base». No recuperarás el maná consumido, pero si no tienes confianza, también es importante saber cuándo volver a la base. De nada sirve si acabas muerto. ¡Bien, que comience la Asamblea de Objetos!",
+      "es_fnv": "df7f67af",
+      "label": "Interlocutor no identificado (rostro 2210)"
+    },
+    {
+      "key": "EXTRA|2002032|talk01_jp.dat|101|0xBE1A",
+      "jp_fnv": "89d3cc50",
+      "jp_lines": 13,
+      "es": "¡Nunca sabes qué puede pasar! ¡Bienvenido al Mundo de los Objetos, una mazmorra aleatoria! Es uno de los lugares más peligrosos del mundo demoníaco. Si un novato entra sin cuidado, ¡podría perder la vida! El terreno, los geopaneles y los geosímbolos [㍉] cambian cada vez, así que incluso podría quedar bloqueado el camino. Si entras sin un objeto de escape, no puedo garantizar que salgas con vida. ...Pero, como será duro para un principiante, te regalaré un solo objeto de escape, «Salida de emergencia».",
+      "es_fnv": "3ea377b1",
+      "label": "Interlocutor no identificado (rostro 1140)"
+    },
+    {
+      "key": "EXTRA|2002813|talk01_jp.dat|117|0xDA26",
+      "jp_fnv": "81d35d3d",
+      "jp_lines": 6,
+      "es": "【Tutorial: piratas dimensionales】 Dicen que en el Mundo de los Objetos hay unos forajidos llamados «piratas dimensionales». Yo tampoco conozco los detalles. Porque nadie que se haya encontrado con ellos ha regresado con vida... [￥]",
+      "es_fnv": "95b8dddc",
+      "label": "Interlocutor no identificado (rostro 1140)"
+    },
+    {
+      "key": "EXTRA|2002644|talk01_jp.dat|182|0x10516",
+      "jp_fnv": "349a37a9",
+      "jp_lines": 21,
+      "es": "【Tutorial: objetos para robar】 Los objetos de tipo «Mano» que se venden en la tienda de suministros permiten robar los objetos equipados por los enemigos, colega. Voy a enseñarte el secreto para robar con éxito, colega. Primero, los «ladrones» tienen ventaja, colega. Otras clases también pueden robar, pero los ladrones son con diferencia los mejores, colega. Cuanto mayor sea el nivel del aliado que roba y menor el del enemigo al que roba, más probable será el éxito, colega. También aumenta cuanto mayor sea la precisión (HIT) del objeto de tipo Mano, colega. Cuanto mayores sean el rango y la rareza del objeto que quieras robar, más difícil resultará, colega. Pero si fracasas, no se consume el objeto de tipo Mano, así que inténtalo sin miedo, colega. Si te preparas teniendo esto en cuenta, debería aumentar tu probabilidad de éxito, colega. ¡Buena suerte, colega! [￥]",
+      "es_fnv": "4d14263c",
+      "label": "Prinny"
+    },
+    {
+      "key": "EXTRA|2002815|talk01_jp.dat|279|0x13714",
+      "jp_fnv": "b91b5075",
+      "jp_lines": 9,
+      "es": "【Tutorial: cambio de color】 Aquí puedes cambiar el color del personaje seleccionado. Sin embargo, solo puedes elegir los colores de los rangos que hayas desbloqueado. Puedes cambiarlo cuantas veces quieras, pero te cobraremos una cantidad cada vez. ¡Tiñe a tu personaje favorito con el color que más te guste! [￥]",
+      "es_fnv": "24e9e9a1",
+      "label": "Interlocutor no identificado (rostro 2170)"
+    },
+    {
+      "key": "EXTRA|2002126|talk01_jp.dat|349|0x15372",
+      "jp_fnv": "0029590b",
+      "jp_lines": 2,
+      "es": "Je, je, je. Parece que te está yendo muy bien con Rozy, cariño. [￥]",
+      "es_fnv": "4878fba3",
+      "label": "Mamá"
+    },
+    {
+      "key": "EXTRA|2002246|talk01_jp.dat|560|0x1AC88",
+      "jp_fnv": "3727adf9",
+      "jp_lines": 3,
+      "es": "¡Ay, no! ¿Adellcito y sus compañeros también participan? Si les toca enfrentarse a nosotros, trátennos con delicadeza, ¿eh? Je, je. [￥]",
+      "es_fnv": "403070d4",
+      "label": "Interlocutor no identificado (rostro 2900)"
+    },
+    {
+      "key": "EXTRA|2002266|talk01_jp.dat|596|0x1B950",
+      "jp_fnv": "fa00e7f2",
+      "jp_lines": 3,
+      "es": "Parece que si participan en el torneo, no podrán regresar a la aldea durante una temporada. Procuren no dejar nada pendiente. [￥]",
+      "es_fnv": "23cfc82d",
+      "label": "Interlocutor no identificado (rostro 2904)"
+    },
+    {
+      "key": "EXTRA|2002722|talk01_jp.dat|898|0x24D90",
+      "jp_fnv": "7d2b5e7d",
+      "jp_lines": 17,
+      "es": "【Tutorial: dirección de ataque】 En combate, la orientación al atacar es muy importante. Los ataques laterales infligen más daño que los frontales, y los ataques por la espalda son aún más eficaces. Lo mismo ocurre cuando el enemigo te ataca: recibirás más daño por los lados o por detrás. También es más fácil acertar desde un lateral que de frente, y desde atrás que desde un lateral. Por eso, antes de terminar el turno, comprueba la posición de tus aliados y oriéntalos de la manera más favorable. (Pulsa □ y los botones de dirección para cambiar la orientación.) Si tienes en cuenta la dirección de tus ataques, podrás infligir daño con mayor eficacia.",
+      "es_fnv": "6bb10828",
+      "label": "Adell"
+    },
+    {
+      "key": "EXTRA|2002715|talk01_jp.dat|912|0x2805A",
+      "jp_fnv": "b7cb4a4b",
+      "jp_lines": 16,
+      "es": "【Tutorial: geoefectos】 Las casillas de colores del mapa se llaman «Geopaneles». Los símbolos que hay en el mapa se llaman «Geosímbolos㍉». Por ejemplo, si un geosímbolo㍉ de ataque +50 % está sobre un panel rojo, los personajes situados en paneles rojos reciben una bonificación de ataque del +50 %. Algunos geosímbolos㍉ tienen efectos perjudiciales y otros pueden aprovecharse. Para principiantes, lo más seguro es destruir los perjudiciales. Al destruir un geosímbolo㍉, los geopaneles cambian de color o desaparecen. Si combinas bien los cambios de color y eliminas todos los geopaneles, recibirás la bonificación por eliminación total. Por cierto, puedes activar o desactivar la visualización de geopaneles con el botón SELECT.",
+      "es_fnv": "0b274860",
+      "label": "Adell"
+    },
+    {
+      "key": "EXTRA|2003018|talk17_jp.dat|27|0x4634",
+      "jp_fnv": "fdcb5f72",
+      "jp_lines": 3,
+      "es": "Son emociones que no existen en el mundo celestial. [￥] Oye, Axel, ¿qué se siente cuando la prensa te maltrata? ¿Es agradable?",
+      "es_fnv": "5c216d4b",
+      "label": "Interlocutor no identificado (rostro 3024)"
+    },
+    {
+      "key": "EXTRA|2003212|talk17_jp.dat|159|0x7A8E",
+      "jp_fnv": "0be2f3fd",
+      "jp_lines": 28,
+      "es": "【Tutorial: oficina de registros】 Me presento de nuevo. Soy del periódico demoníaco. ¡Déjenme a mí la recopilación de información! Por orden de mi superior, soy el periodista encargado de seguir al señor Axel. Observo sus acciones y registro toda clase de información. Si quieren consultar los archivos, pregúntenme. Se los mostraré cuando quieran. Les explicaré el contenido de los archivos que puedo mostrarles. En primer lugar, el «Registro de colección» contiene información sobre los objetos que han conseguido. Una vez obtenido un objeto, no se borrará del archivo aunque se deshagan de él. A continuación, el «Registro demoníaco» recoge sus acciones en el mundo demoníaco. Utilícenlo como referencia para dominar la senda del juego exhaustivo. Por último, la «Enciclopedia» contiene información sobre los personajes que ya pueden crear. Incluye también curiosidades exclusivas, así que no dejen de consultarla. No son más que registros, pero, si aspiran a ser los más temibles del mundo demoníaco, aprovechen estos archivos. Si puedo serle útil al señor Axel, disfrutaré más de mi trabajo. [￥]",
+      "es_fnv": "5d8ab426",
+      "label": "Interlocutor no identificado (rostro 3062)"
+    },
+    {
+      "key": "EXTRA|2003505|talk17_jp.dat|178|0x84B2",
+      "jp_fnv": "66cc18fb",
+      "jp_lines": 3,
+      "es": "Axel, cariño... ¡Todavía faltan «indicadores» de la historia por activar! Bueno, elige el lugar al que quieras ir. [￥]",
+      "es_fnv": "1ffd08be",
+      "label": "Interlocutor no identificado (rostro 3050)"
+    },
+    {
+      "key": "EXTRA|2003522|talk17_jp.dat|250|0xC827",
+      "jp_fnv": "d48764d0",
+      "jp_lines": 11,
+      "es": "El Mundo de los Objetos es uno de los lugares más peligrosos del mundo demoníaco. Si un novato entra sin cuidado, ¡podría perder la vida! El terreno, los geopaneles y los geosímbolos [㍉] cambian cada vez, así que incluso podría quedar bloqueado el camino. Si entras sin un objeto de escape, no puedo garantizar que salgas con vida. ...Pero, como será duro para un principiante, te regalaré un solo objeto de escape, «Salida de emergencia».",
+      "es_fnv": "5374739b",
+      "label": "Interlocutor no identificado (rostro 3051)"
+    },
+    {
+      "key": "EXTRA|2003722|talk17_jp.dat|410|0x13AD3",
+      "jp_fnv": "7d2b5e7d",
+      "jp_lines": 17,
+      "es": "【Tutorial: dirección de ataque】 En combate, la orientación al atacar es muy importante. Los ataques laterales infligen más daño que los frontales, y los ataques por la espalda son aún más eficaces. Lo mismo ocurre cuando el enemigo te ataca: recibirás más daño por los lados o por detrás. También es más fácil acertar desde un lateral que de frente, y desde atrás que desde un lateral. Por eso, antes de terminar el turno, comprueba la posición de tus aliados y oriéntalos de la manera más favorable. (Pulsa □ y los botones de dirección para cambiar la orientación.) Si tienes en cuenta la dirección de tus ataques, podrás infligir daño con mayor eficacia.",
+      "es_fnv": "6bb10828",
+      "label": "Axel"
+    },
+    {
+      "key": "EXTRA|2003716|talk17_jp.dat|424|0x16C76",
+      "jp_fnv": "b7cb4a4b",
+      "jp_lines": 16,
+      "es": "【Tutorial: geoefectos】 Las casillas de colores del mapa se llaman «Geopaneles». Los símbolos que hay en el mapa se llaman «Geosímbolos㍉». Por ejemplo, si un geosímbolo㍉ de ataque +50 % está sobre un panel rojo, los personajes situados en paneles rojos reciben una bonificación de ataque del +50 %. Algunos geosímbolos㍉ tienen efectos perjudiciales y otros pueden aprovecharse. Para principiantes, lo más seguro es destruir los perjudiciales. Al destruir un geosímbolo㍉, los geopaneles cambian de color o desaparecen. Si combinas bien los cambios de color y eliminas todos los geopaneles, recibirás la bonificación por eliminación total. Por cierto, puedes activar o desactivar la visualización de geopaneles con el botón SELECT.",
+      "es_fnv": "0b274860",
+      "label": "Axel"
+    },
+    {
+      "key": "DLC12|2002902|talk00.dat|956|0x19A83",
+      "jp_fnv": "37513037",
+      "jp_lines": 3,
+      "es": "Papá y Mamá me tratan estupendamente, miau. [￥] ¡A Toro también le gustaría tener unos padres así, miau!",
+      "es_fnv": "497db842",
+      "label": "Toro"
+    },
+    {
+      "key": "DLC12|2002904|talk00.dat|958|0x19B8B",
+      "jp_fnv": "e748fc95",
+      "jp_lines": 3,
+      "es": "¡La comida que prepara Hanako está requetebuena, miau! ¡Espero con muchísima ilusión la comida de cada día, miau! [￥]",
+      "es_fnv": "bc4d5708",
+      "label": "Toro"
+    },
+    {
+      "key": "DLC13|2671001|talk00.dat|897|0x16DE9",
+      "jp_fnv": "806718eb",
+      "jp_lines": 7,
+      "es": "¡Hola, miau! ¿Están enamorados, miau? He traído un regalo maravilloso para quienes albergan en su corazón un amor puro, miau. ¡Se llama «Arco de Toro»! ¡Con esto conquistarán de un flechazo el corazón de esa persona, miau! [￥] ¡Me encantaría que lo usaran, miau!",
+      "es_fnv": "92f02b8c",
+      "label": "Toro"
+    },
+    {
+      "key": "DLC13|2673001|talk00.dat|903|0x1724D",
+      "jp_fnv": "798f2ac8",
+      "jp_lines": 10,
+      "es": "¡Hola, miau! ¿Nunca han deseado obtener el poder de vencer de un solo golpe, miau? Para ustedes, hoy he venido a regalarles el «Hacha de Toro», miau. Es pesada, pero ¡tiene una potencia extraordinaria! ¡Es dorada, reluciente y muy lujosa, miau! [￥] ¿Les gustaría llevarla consigo a la batalla, miau?",
+      "es_fnv": "a1fff802",
+      "label": "Toro"
+    }
+  ],
+  "blocked": [
+    [
+      "CMEPA|2608011|talk00.dat|830|0x12D84",
+      "話者未確定：",
+      "Interlocutor no identificado [Etna por contexto]: ¡Ya tengo el puesto de protagonista! ¡Comienza el "
+    ],
+    [
+      "CMFPA|2609011|talk00.dat|833|0x12F64",
+      "話者未確定：",
+      "Interlocutor no identificado [Flonne por contexto]: ¡Lo hemos conseguido! ¡Es la victoria del amor! "
+    ],
+    [
+      "EXTRA|2607001|talk00.dat|826|0x12B0C",
+      "話者未確定：",
+      "Llevaba tiempo queriendo decírtelo... Adellcito, eres exactamente mi tipo. [￥] Por favor, seamos ami"
+    ],
+    [
+      "EXTRA|2607011|talk00.dat|827|0x12BA3",
+      "話者未確定：",
+      "¡Bieeen! ¡¡Lo conseguí!! ¡Ahora sí que Adellcito y yo vamos a enamorarnos! [￥] ¡Avancemos a rastras "
+    ],
+    [
+      "EXTRA|2607021|talk00.dat|828|0x12C2F",
+      "話者未確定：",
+      "¿A-Adellcito, pretendes hacerte de rogar? Resulta que se te dan sorprendentemente bien los juegos de"
+    ],
+    [
+      "EXTRA|2663001|talk00.dat|917|0x161E4",
+      "話者未確定：",
+      "Señor Axel... [￥] ¡Déjeme unirme al grupo, miau! ¡Quiero que me arrastre con sus acciones disparatad"
+    ],
+    [
+      "EXTRA|2663021|talk00.dat|919|0x1632C",
+      "話者未確定：",
+      "No esperaba menos del señor Axel. ¡Rechazar mi petición sin pensárselo dos veces demuestra lo grande"
+    ],
+    [
+      "EXTRA|2670011|talk00.dat|939|0x16E0F",
+      "話者未確定：",
+      "¡Qué alegría que Adell y sus compañeros vayan a usarla, miau! [￥] ¡Adelante, úsenla, miau!"
+    ],
+    [
+      "EXTRA|4500014|talk00.dat|1400|0x2C0B3",
+      "話者未確定：",
+      "¡Por fin he conseguido el móvil que tanto quería! Voy a enviarles enseguida un mensaje en cadena a m"
+    ],
+    [
+      "EXTRA|4500024|talk00.dat|1410|0x2C485",
+      "話者未確定：",
+      "Vaaaya, jovencito. [￥] ¿No quieres pasártelo bien conmigo?"
+    ],
+    [
+      "EXTRA|4802001|talk00.dat|1472|0x2EA33",
+      "話者未確定：",
+      "Mi dulce amor... [￥]"
+    ],
+    [
+      "EXTRA|4804001|talk00.dat|1482|0x2ECCF",
+      "話者未確定：",
+      "Te amo, cariño mío... [￥]"
+    ],
+    [
+      "EXTRA|4804004|talk00.dat|1485|0x2ED89",
+      "話者未確定：",
+      "Je, je, je, qué apetitoso... [￥]"
+    ],
+    [
+      "EXTRA|4804009|talk00.dat|1490|0x2EEB5",
+      "話者未確定：",
+      "Je, je, qué felicidad... [￥]"
+    ],
+    [
+      "EXTRA|4902002|talk00.dat|1503|0x2F3A9",
+      "話者未確定：",
+      "S-si es para hacerme más fuerte... haz conmigo lo que quieras. [￥]"
+    ],
+    [
+      "EXTRA|4902009|talk00.dat|1510|0x2F5E1",
+      "話者未確定：",
+      "¡Sí, entrenador! ¡Me esforzaré! [￥]"
+    ],
+    [
+      "EXTRA|2002065|talk01_jp.dat|172|0xF681",
+      "話者未確定：",
+      "【Tutorial: objetos para robar】"
+    ]
+  ]
+}
