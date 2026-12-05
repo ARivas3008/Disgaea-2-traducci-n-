@@ -1,0 +1,61 @@
+{
+  "version": "V92-C06-preflight",
+  "base_commit": "7ac4314035c96c1acfd915d6cfd7e91e269d1bcd",
+  "scope": {
+    "candidate_pool": 274,
+    "c05_binary_evaluated": 130,
+    "c05_completed": 81,
+    "c05_rejected": 49,
+    "c05_untouched": 144,
+    "c06_assigned": 193,
+    "exact_scope_certified": false,
+    "blocked_by": "C05 ZIP raw-byte materialization denied; repository publishes aggregate QA only",
+    "expected_c05_zip_sha256": "198618fd1665f2dad0eb15ebcb47ea47ec7d65c4b79952b2cde66e38dc5f4c41"
+  },
+  "audit": {
+    "exact_jp_key_matches": 274,
+    "full_native_sequence": 269,
+    "preliminary_shape": 257,
+    "structural_blockers": 17,
+    "physical_match_observations": 811,
+    "strict_jp_projection": 269,
+    "strict_es_projection": 264,
+    "strict_both": 259,
+    "p04_turn_model": {
+      "blocks": 274,
+      "turns": 877,
+      "lines": 4538,
+      "pages": 1842,
+      "width_px": 272,
+      "lines_per_page": 3,
+      "colon_candidates": 119,
+      "provisional": true
+    },
+    "new_static_reinsertions": 0,
+    "runtime_verified": 0,
+    "modified_records": 0
+  },
+  "inputs": {
+    "pack_sha256": "9fdf5b66163047b999d84519a8e26d4c1405a4471d3bed3b1c1b9183f1d68812",
+    "start_sha256": "16ee1a4d54e714a4583db53b88574573f3a11074506fb31f77ee822840860b18",
+    "jp_chain_sha256": "0fca72e6987cc3d059cac33654d21684fc39f3a46ec5624474e4bf8f2f7a2508",
+    "fontb_ftd_sha256": "f1b15ed72bb5baff8f3f492e97e54b24b77f12e0e019739b5d9a61ad195d1b00",
+    "master_blob": "95feb2905f2f15e8c5ab4dd67d56ef2b9c945a45",
+    "coverage_blob": "c48af2d8ab0769050427e8588fa7aa36aa0bcb55",
+    "c05_candidates_blob": "d53c392bfab84b84e68313af6ffe357de5debe7d",
+    "c05_qa_blob": "f43f9cead4e8eebbc1a4360e7a45b1aa81b76042",
+    "glyph_manifest_blob": "ac362f9d87776a396232e7e620308655dc6277c1"
+  },
+  "dlc": {
+    "edat": 18,
+    "variants": 5,
+    "decompressed": true,
+    "recompressed": false
+  },
+  "limitations": [
+    "No scope inference from counts or ordinal",
+    "Read-only binary audit, not completed reinsertion",
+    "No output binary or reversible delta; no PPSSPP validation",
+    "P04 model measures turn-level layout only"
+  ]
+}
