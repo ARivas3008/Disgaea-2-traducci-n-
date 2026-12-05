@@ -1,0 +1,109 @@
+{
+  "version": "V93-N01",
+  "master_blob": "95feb2905f2f15e8c5ab4dd67d56ef2b9c945a45",
+  "historical_exact_keys": 1066,
+  "c05_aggregate_only": 81,
+  "new_unique_keys": 20,
+  "exact_keys_total": 1086,
+  "potential_documented_total": 1167,
+  "master_total": 1704,
+  "unconfirmed_exact": 618,
+  "potential_remaining": 537,
+  "new_physical": {
+    "pack": 68,
+    "base": 2,
+    "dlc00": 6,
+    "dlc05": 6,
+    "dlc09": 6,
+    "dlc13": 6,
+    "dlc17": 6
+  },
+  "pages": {
+    "old": 66,
+    "new": 76
+  },
+  "layout": {
+    "width_px": 272,
+    "lines": 3,
+    "provisional": true
+  },
+  "blocked": {
+    "key": "DLC04|1474|talk00.dat|1671|0x4291E",
+    "reason": "blank filler overflow"
+  },
+  "source_iso": "afe3475c3754cf1fc4170798ee36213b4434d5c4c2e585b91e3917962a6ddc55",
+  "iso": {
+    "bytes": 862781440,
+    "sha256": "78ef7dc01b1f14751529a38a6bd7ed98194da4d1f4d056030e105473011689db",
+    "independent_reproductions": 2,
+    "reverse_exact": true
+  },
+  "raw_archives": [
+    {
+      "name": "pack",
+      "sha256": "eba101c47f1e04103cdebb8af991c109821021306a47b0811762898090e39362",
+      "reverse_exact": true
+    },
+    {
+      "name": "base",
+      "sha256": "a389b72b3a0bc2c2a0e25a1c850078180853b0419510207a789ae79610aa7654",
+      "reverse_exact": true
+    },
+    {
+      "name": "dlc00",
+      "sha256": "ec82c9b795dd0ec6e4765b6655e41d3ba180d9faccba7840edb1a346c377d95d",
+      "reverse_exact": true
+    },
+    {
+      "name": "dlc05",
+      "sha256": "c438a9b3fba71249de43e7ec9918dd511cbccab118d2568d50f089002a1b37f1",
+      "reverse_exact": true
+    },
+    {
+      "name": "dlc09",
+      "sha256": "c6a880ac48a832c2e9a125f52a85ca28545e014b94fbb6a2520b612b5485f7ca",
+      "reverse_exact": true
+    },
+    {
+      "name": "dlc13",
+      "sha256": "9362e0a93b71b48c2434c3555636d088f152c9c6db74165f9df65f65bcb8af2a",
+      "reverse_exact": true
+    },
+    {
+      "name": "dlc17",
+      "sha256": "eea77a476ce5c8313212925fedd397fbe79c374c808e5da78fd0cd7eb5806c84",
+      "reverse_exact": true
+    }
+  ],
+  "edat_variants": [
+    [
+      "00-04",
+      "09e284a83671755a4d9d0bb1c1632fa62efb369308bfd93606465c19c4690638"
+    ],
+    [
+      "05-08",
+      "4360a50c17f8a079862ee2da2d80b733bc30b44cd284a82f53d2e525c7a67649"
+    ],
+    [
+      "09-12",
+      "24e1ce6a41afe2cf75d088a935f93107d1479c67b1ba00f85d84d4ec89868d27"
+    ],
+    [
+      "13-16",
+      "d66f2e00b429f79aa2906b979fbc5d9b0a27acceb459479aa9f224420465d44e"
+    ],
+    [
+      "17",
+      "20cf1f1b2b976bd1654307b7f4bd05fa0377d994e2c0f526f291489b026c739a"
+    ]
+  ],
+  "runtime_certified": false,
+  "historical_merged": false,
+  "local_package": {
+    "filename": "Disgaea2_V93_N01_Narrativa_QA.zip",
+    "sha256": "ac0f988aca4e909952959139a61dbdf92d8505f76dc0372f1f56236b6ce99028",
+    "applicator_sha256": "cfefb0eedf513b3cbe9585d0b546d319e09ab12fbe5da6a0a5b903b1f07e6e10",
+    "detailed_qa_sha256": "7caca995c2c3f25a906f150748563dcf67ba12a98263f37e61a228d91b4dc14d",
+    "record_deltas_sha256": "94e15b2ff11a1e8b6f3d632d679f4ec082dcb2441241198b9d9f0df50e927a8e"
+  }
+}
