@@ -1,0 +1,4167 @@
+{
+  "version": "V92-C08",
+  "source_commit": "7ac4314035c96c1acfd915d6cfd7e91e269d1bcd",
+  "master_blob": "95feb2905f2f15e8c5ab4dd67d56ef2b9c945a45",
+  "candidates_blob": "d53c392bfab84b84e68313af6ffe357de5debe7d",
+  "coverage_blob": "c48af2d8ab0769050427e8588fa7aa36aa0bcb55",
+  "scope_count": 243,
+  "entries": [
+    {
+      "section": "CM110",
+      "resource": "talk01_jp.dat",
+      "record": "956",
+      "event": "115",
+      "offset": "0x2FF64",
+      "status": "native_alignment_pending",
+      "markers": [
+        "△"
+      ],
+      "assessment": "control",
+      "jp_sequence": "△",
+      "es_sequence": "△",
+      "marker_order_equal": true,
+      "coverage_status": "native_alignment_pending"
+    },
+    {
+      "section": "CM121",
+      "resource": "talk01_jp.dat",
+      "record": "951",
+      "event": "121",
+      "offset": "0x2ED7A",
+      "status": "native_alignment_pending",
+      "markers": [
+        "○",
+        "×",
+        "△"
+      ],
+      "assessment": "control",
+      "jp_sequence": "○○×△△△",
+      "es_sequence": "○○×△△△",
+      "marker_order_equal": true,
+      "coverage_status": "native_alignment_pending"
+    },
+    {
+      "section": "CM123",
+      "resource": "talk01_jp.dat",
+      "record": "965",
+      "event": "123",
+      "offset": "0x30AEF",
+      "status": "native_alignment_pending",
+      "markers": [
+        "㍉"
+      ],
+      "assessment": "control",
+      "jp_sequence": "㍉",
+      "es_sequence": "㍉",
+      "marker_order_equal": true,
+      "coverage_status": "native_alignment_pending"
+    },
+    {
+      "section": "CM124",
+      "resource": "talk01_jp.dat",
+      "record": "968",
+      "event": "124",
+      "offset": "0x30F5B",
+      "status": "native_alignment_pending",
+      "markers": [
+        "㍉",
+        "△"
+      ],
+      "assessment": "control",
+      "jp_sequence": "㍉㍉㍉㍉㍉㍉㍉㍉㍉㍉㍉㍉△",
+      "es_sequence": "㍉㍉㍉㍉㍉㍉㍉㍉㍉㍉㍉㍉△",
+      "marker_order_equal": true,
+      "coverage_status": "native_alignment_pending"
+    },
+    {
+      "section": "CM224",
+      "resource": "talk02_jp.dat",
+      "record": "938",
+      "event": "210",
+      "offset": "0x2CF59",
+      "status": "native_alignment_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥",
+      "es_sequence": "￥",
+      "marker_order_equal": true,
+      "coverage_status": "native_alignment_pending"
+    },
+    {
+      "section": "CM422",
+      "resource": "talk04_jp.dat",
+      "record": "928",
+      "event": "405",
+      "offset": "0x2B760",
+      "status": "native_alignment_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥",
+      "es_sequence": "￥",
+      "marker_order_equal": true,
+      "coverage_status": "native_alignment_pending"
+    },
+    {
+      "section": "CM500",
+      "resource": "talk05_jp.dat",
+      "record": "920",
+      "event": "501",
+      "offset": "0x2992B",
+      "status": "native_alignment_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥￥",
+      "es_sequence": "￥￥",
+      "marker_order_equal": true,
+      "coverage_status": "native_alignment_pending"
+    },
+    {
+      "section": "CM522",
+      "resource": "talk05_jp.dat",
+      "record": "928",
+      "event": "505",
+      "offset": "0x2AE05",
+      "status": "native_alignment_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥",
+      "es_sequence": "￥",
+      "marker_order_equal": true,
+      "coverage_status": "native_alignment_pending"
+    },
+    {
+      "section": "CM622",
+      "resource": "talk06_jp.dat",
+      "record": "932",
+      "event": "607",
+      "offset": "0x2D363",
+      "status": "native_alignment_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥",
+      "es_sequence": "￥",
+      "marker_order_equal": true,
+      "coverage_status": "native_alignment_pending"
+    },
+    {
+      "section": "CM921",
+      "resource": "talk09_jp.dat",
+      "record": "926",
+      "event": "904",
+      "offset": "0x2ACA6",
+      "status": "native_alignment_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥",
+      "es_sequence": "￥",
+      "marker_order_equal": true,
+      "coverage_status": "native_alignment_pending"
+    },
+    {
+      "section": "CM1023",
+      "resource": "talk10_jp.dat",
+      "record": "934",
+      "event": "1008",
+      "offset": "0x2BDF0",
+      "status": "native_alignment_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥",
+      "es_sequence": "￥",
+      "marker_order_equal": true,
+      "coverage_status": "native_alignment_pending"
+    },
+    {
+      "section": "CM1030",
+      "resource": "talk10_jp.dat",
+      "record": "940",
+      "event": "1011",
+      "offset": "0x2D14F",
+      "status": "native_alignment_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥",
+      "es_sequence": "￥",
+      "marker_order_equal": true,
+      "coverage_status": "native_alignment_pending"
+    },
+    {
+      "section": "CM1110",
+      "resource": "talk01_jp.dat",
+      "record": "357",
+      "event": "2002131",
+      "offset": "0x1589B",
+      "status": "native_alignment_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥",
+      "es_sequence": "￥",
+      "marker_order_equal": true,
+      "coverage_status": "native_alignment_pending"
+    },
+    {
+      "section": "CM1210",
+      "resource": "talk01_jp.dat",
+      "record": "530",
+      "event": "2002232",
+      "offset": "0x1A1DA",
+      "status": "p08_marker_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥",
+      "es_sequence": "￥",
+      "marker_order_equal": true,
+      "coverage_status": "p08_marker_pending"
+    },
+    {
+      "section": "CM1301",
+      "resource": "talk13_jp.dat",
+      "record": "924",
+      "event": "1303",
+      "offset": "0x2A2D8",
+      "status": "native_alignment_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥",
+      "es_sequence": "￥",
+      "marker_order_equal": true,
+      "coverage_status": "native_alignment_pending"
+    },
+    {
+      "section": "CM1310",
+      "resource": "talk13_jp.dat",
+      "record": "941",
+      "event": "1310",
+      "offset": "0x2D582",
+      "status": "native_alignment_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥",
+      "es_sequence": "￥",
+      "marker_order_equal": true,
+      "coverage_status": "native_alignment_pending"
+    },
+    {
+      "section": "CMLA3",
+      "resource": "talk00.dat",
+      "record": "1638",
+      "event": "1428",
+      "offset": "0x391C5",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥",
+      "es_sequence": "￥",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "CMEPA",
+      "resource": "talk00.dat",
+      "record": "830",
+      "event": "2608011",
+      "offset": "0x12D84",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥",
+      "es_sequence": "￥",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "CMFPA",
+      "resource": "talk00.dat",
+      "record": "833",
+      "event": "2609011",
+      "offset": "0x12F64",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥",
+      "es_sequence": "￥",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "PSP",
+      "resource": "talk17_jp.dat",
+      "record": "449",
+      "event": "1702",
+      "offset": "0x1AFCA",
+      "status": "native_alignment_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥",
+      "es_sequence": "￥",
+      "marker_order_equal": true,
+      "coverage_status": "native_alignment_pending"
+    },
+    {
+      "section": "PSP",
+      "resource": "talk17_jp.dat",
+      "record": "453",
+      "event": "1704",
+      "offset": "0x1BCEC",
+      "status": "native_alignment_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥￥￥￥￥",
+      "es_sequence": "￥￥￥￥￥",
+      "marker_order_equal": true,
+      "coverage_status": "native_alignment_pending"
+    },
+    {
+      "section": "PSP",
+      "resource": "talk17_jp.dat",
+      "record": "455",
+      "event": "1720",
+      "offset": "0x1C127",
+      "status": "native_alignment_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥￥",
+      "es_sequence": "￥￥",
+      "marker_order_equal": true,
+      "coverage_status": "native_alignment_pending"
+    },
+    {
+      "section": "PSP",
+      "resource": "talk17_jp.dat",
+      "record": "458",
+      "event": "1722",
+      "offset": "0x1C5C5",
+      "status": "native_alignment_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥",
+      "es_sequence": "￥",
+      "marker_order_equal": true,
+      "coverage_status": "native_alignment_pending"
+    },
+    {
+      "section": "PSP",
+      "resource": "talk17_jp.dat",
+      "record": "460",
+      "event": "1723",
+      "offset": "0x1C6FE",
+      "status": "native_alignment_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥",
+      "es_sequence": "￥",
+      "marker_order_equal": true,
+      "coverage_status": "native_alignment_pending"
+    },
+    {
+      "section": "PSP",
+      "resource": "talk17_jp.dat",
+      "record": "462",
+      "event": "1725",
+      "offset": "0x1C798",
+      "status": "native_alignment_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥￥￥￥￥￥￥￥",
+      "es_sequence": "￥￥￥￥￥￥￥￥",
+      "marker_order_equal": true,
+      "coverage_status": "native_alignment_pending"
+    },
+    {
+      "section": "PSP",
+      "resource": "talk17_jp.dat",
+      "record": "467",
+      "event": "1706",
+      "offset": "0x1D9FF",
+      "status": "native_alignment_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥￥",
+      "es_sequence": "￥￥",
+      "marker_order_equal": true,
+      "coverage_status": "native_alignment_pending"
+    },
+    {
+      "section": "PSP",
+      "resource": "talk17_jp.dat",
+      "record": "471",
+      "event": "1708",
+      "offset": "0x1DFEA",
+      "status": "native_alignment_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥￥",
+      "es_sequence": "￥￥",
+      "marker_order_equal": true,
+      "coverage_status": "native_alignment_pending"
+    },
+    {
+      "section": "PSP",
+      "resource": "talk18_jp.dat",
+      "record": "449",
+      "event": "1802",
+      "offset": "0x1A7E5",
+      "status": "native_alignment_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥",
+      "es_sequence": "￥",
+      "marker_order_equal": true,
+      "coverage_status": "native_alignment_pending"
+    },
+    {
+      "section": "PSP",
+      "resource": "talk18_jp.dat",
+      "record": "451",
+      "event": "1803",
+      "offset": "0x1AD2D",
+      "status": "native_alignment_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥",
+      "es_sequence": "￥",
+      "marker_order_equal": true,
+      "coverage_status": "native_alignment_pending"
+    },
+    {
+      "section": "PSP",
+      "resource": "talk18_jp.dat",
+      "record": "453",
+      "event": "1804",
+      "offset": "0x1B151",
+      "status": "native_alignment_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥",
+      "es_sequence": "￥",
+      "marker_order_equal": true,
+      "coverage_status": "native_alignment_pending"
+    },
+    {
+      "section": "PSP",
+      "resource": "talk18_jp.dat",
+      "record": "455",
+      "event": "1805",
+      "offset": "0x1B419",
+      "status": "native_alignment_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥￥",
+      "es_sequence": "￥￥",
+      "marker_order_equal": true,
+      "coverage_status": "native_alignment_pending"
+    },
+    {
+      "section": "PSP",
+      "resource": "talk18_jp.dat",
+      "record": "459",
+      "event": "1807",
+      "offset": "0x1C248",
+      "status": "native_alignment_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥￥",
+      "es_sequence": "￥￥",
+      "marker_order_equal": true,
+      "coverage_status": "native_alignment_pending"
+    },
+    {
+      "section": "PSP",
+      "resource": "talk19_jp.dat",
+      "record": "451",
+      "event": "1903",
+      "offset": "0x1B23F",
+      "status": "native_alignment_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥￥",
+      "es_sequence": "￥￥",
+      "marker_order_equal": true,
+      "coverage_status": "native_alignment_pending"
+    },
+    {
+      "section": "PSP",
+      "resource": "talk19_jp.dat",
+      "record": "455",
+      "event": "1905",
+      "offset": "0x1B7C6",
+      "status": "native_alignment_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥",
+      "es_sequence": "￥",
+      "marker_order_equal": true,
+      "coverage_status": "native_alignment_pending"
+    },
+    {
+      "section": "PSP",
+      "resource": "talk19_jp.dat",
+      "record": "457",
+      "event": "1906",
+      "offset": "0x1BC9C",
+      "status": "native_alignment_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥￥",
+      "es_sequence": "￥￥",
+      "marker_order_equal": true,
+      "coverage_status": "native_alignment_pending"
+    },
+    {
+      "section": "PSP",
+      "resource": "talk19_jp.dat",
+      "record": "459",
+      "event": "1907",
+      "offset": "0x1C188",
+      "status": "native_alignment_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥￥￥",
+      "es_sequence": "￥￥￥",
+      "marker_order_equal": true,
+      "coverage_status": "native_alignment_pending"
+    },
+    {
+      "section": "PSP",
+      "resource": "talk20_jp.dat",
+      "record": "449",
+      "event": "2002",
+      "offset": "0x1AD40",
+      "status": "native_alignment_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥￥￥",
+      "es_sequence": "￥￥￥",
+      "marker_order_equal": true,
+      "coverage_status": "native_alignment_pending"
+    },
+    {
+      "section": "PSP",
+      "resource": "talk20_jp.dat",
+      "record": "455",
+      "event": "2005",
+      "offset": "0x1C04C",
+      "status": "native_alignment_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥",
+      "es_sequence": "￥",
+      "marker_order_equal": true,
+      "coverage_status": "native_alignment_pending"
+    },
+    {
+      "section": "PSP",
+      "resource": "talk20_jp.dat",
+      "record": "462",
+      "event": "2009",
+      "offset": "0x1E3CE",
+      "status": "native_alignment_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥￥",
+      "es_sequence": "￥￥",
+      "marker_order_equal": true,
+      "coverage_status": "native_alignment_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "826",
+      "event": "2607001",
+      "offset": "0x12B0C",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥￥",
+      "es_sequence": "￥￥",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "827",
+      "event": "2607011",
+      "offset": "0x12BA3",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥",
+      "es_sequence": "￥",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "828",
+      "event": "2607021",
+      "offset": "0x12C2F",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥",
+      "es_sequence": "￥",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "907",
+      "event": "2690001",
+      "offset": "0x15C44",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＃"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＃",
+      "es_sequence": "＃",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "917",
+      "event": "2663001",
+      "offset": "0x161E4",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥￥",
+      "es_sequence": "￥￥",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "918",
+      "event": "2663011",
+      "offset": "0x16275",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥",
+      "es_sequence": "￥",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "919",
+      "event": "2663021",
+      "offset": "0x1632C",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥",
+      "es_sequence": "￥",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "921",
+      "event": "2664011",
+      "offset": "0x16485",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥",
+      "es_sequence": "￥",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "939",
+      "event": "2670011",
+      "offset": "0x16E0F",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥",
+      "es_sequence": "￥",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "996",
+      "event": "2681011",
+      "offset": "0x194E6",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "⑫"
+      ],
+      "assessment": "control",
+      "jp_sequence": "⑫",
+      "es_sequence": "⑫",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1000",
+      "event": "2002902",
+      "offset": "0x1976E",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥",
+      "es_sequence": "￥",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1002",
+      "event": "2002904",
+      "offset": "0x1986C",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥",
+      "es_sequence": "￥",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1032",
+      "event": "2800001",
+      "offset": "0x19C76",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§",
+      "es_sequence": "＄＃§",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1033",
+      "event": "2800002",
+      "offset": "0x19E14",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§",
+      "es_sequence": "＄＃§",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1034",
+      "event": "2801001",
+      "offset": "0x19FB9",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§",
+      "es_sequence": "＄＃§",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1035",
+      "event": "2801002",
+      "offset": "0x1A1C3",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§",
+      "es_sequence": "＄＃§",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1036",
+      "event": "2802001",
+      "offset": "0x1A3D4",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§",
+      "es_sequence": "＄＃§",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1037",
+      "event": "2802002",
+      "offset": "0x1A5E6",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§",
+      "es_sequence": "＄＃§",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1038",
+      "event": "2803001",
+      "offset": "0x1A7FF",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§",
+      "es_sequence": "＄＃§",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1039",
+      "event": "2803002",
+      "offset": "0x1AA52",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§",
+      "es_sequence": "＄＃§",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1040",
+      "event": "2810001",
+      "offset": "0x1ACAC",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§",
+      "es_sequence": "＄＃§",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1041",
+      "event": "2811001",
+      "offset": "0x1AEDA",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§",
+      "es_sequence": "＄＃§",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1042",
+      "event": "2812001",
+      "offset": "0x1B174",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§",
+      "es_sequence": "＄＃§",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1043",
+      "event": "2813001",
+      "offset": "0x1B41C",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§",
+      "es_sequence": "＄＃§",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1044",
+      "event": "2820001",
+      "offset": "0x1B705",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§",
+      "es_sequence": "＄＃§",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1045",
+      "event": "2821001",
+      "offset": "0x1B946",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§",
+      "es_sequence": "＄＃§",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1046",
+      "event": "2822001",
+      "offset": "0x1BBF3",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§",
+      "es_sequence": "＄＃§",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1047",
+      "event": "2823001",
+      "offset": "0x1BEAC",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§",
+      "es_sequence": "＄＃§",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1048",
+      "event": "2830001",
+      "offset": "0x1C1A6",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§",
+      "es_sequence": "＄＃§",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1049",
+      "event": "2831001",
+      "offset": "0x1C43F",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§",
+      "es_sequence": "＄＃§",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1050",
+      "event": "2832001",
+      "offset": "0x1C744",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§",
+      "es_sequence": "＄＃§",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1051",
+      "event": "2833001",
+      "offset": "0x1CA55",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§",
+      "es_sequence": "＄＃§",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1052",
+      "event": "2840001",
+      "offset": "0x1CDA7",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§＃＃",
+      "es_sequence": "＄＃§＃＃",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1053",
+      "event": "2841001",
+      "offset": "0x1CFF1",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§＃＃",
+      "es_sequence": "＄＃§＃＃",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1054",
+      "event": "2842001",
+      "offset": "0x1D294",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§＃＃",
+      "es_sequence": "＄＃§＃＃",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1055",
+      "event": "2843001",
+      "offset": "0x1D551",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§＃＃",
+      "es_sequence": "＄＃§＃＃",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1080",
+      "event": "2900001",
+      "offset": "0x1D938",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§",
+      "es_sequence": "＄＃§",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1081",
+      "event": "2900002",
+      "offset": "0x1DADF",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§",
+      "es_sequence": "＄＃§",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1082",
+      "event": "2901001",
+      "offset": "0x1DC8D",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§",
+      "es_sequence": "＄＃§",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1083",
+      "event": "2901002",
+      "offset": "0x1DE94",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§",
+      "es_sequence": "＄＃§",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1084",
+      "event": "2902001",
+      "offset": "0x1E0A2",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§",
+      "es_sequence": "＄＃§",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1085",
+      "event": "2902002",
+      "offset": "0x1E2B1",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§",
+      "es_sequence": "＄＃§",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1086",
+      "event": "2903001",
+      "offset": "0x1E4C7",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§",
+      "es_sequence": "＄＃§",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1087",
+      "event": "2903002",
+      "offset": "0x1E711",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§",
+      "es_sequence": "＄＃§",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1088",
+      "event": "2910001",
+      "offset": "0x1E962",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§",
+      "es_sequence": "＄＃§",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1089",
+      "event": "2911001",
+      "offset": "0x1EBA2",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§",
+      "es_sequence": "＄＃§",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1090",
+      "event": "2912001",
+      "offset": "0x1EE42",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§",
+      "es_sequence": "＄＃§",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1091",
+      "event": "2913001",
+      "offset": "0x1F0F0",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§",
+      "es_sequence": "＄＃§",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1092",
+      "event": "2920001",
+      "offset": "0x1F3D9",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§",
+      "es_sequence": "＄＃§",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1093",
+      "event": "2921001",
+      "offset": "0x1F620",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§",
+      "es_sequence": "＄＃§",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1094",
+      "event": "2922001",
+      "offset": "0x1F8C7",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§",
+      "es_sequence": "＄＃§",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1095",
+      "event": "2923001",
+      "offset": "0x1FB7A",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§",
+      "es_sequence": "＄＃§",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1096",
+      "event": "2930001",
+      "offset": "0x1FE68",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§",
+      "es_sequence": "＄＃§",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1097",
+      "event": "2931001",
+      "offset": "0x20107",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§",
+      "es_sequence": "＄＃§",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1098",
+      "event": "2932001",
+      "offset": "0x20406",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§",
+      "es_sequence": "＄＃§",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1099",
+      "event": "2933001",
+      "offset": "0x20711",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§",
+      "es_sequence": "＄＃§",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1100",
+      "event": "2940001",
+      "offset": "0x20A57",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§＃＃",
+      "es_sequence": "＄＃§＃＃",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1101",
+      "event": "2941001",
+      "offset": "0x20CED",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§＃＃",
+      "es_sequence": "＄＃§＃＃",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1102",
+      "event": "2942001",
+      "offset": "0x20FD6",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§＃＃",
+      "es_sequence": "＄＃§＃＃",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1103",
+      "event": "2943001",
+      "offset": "0x212D9",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§＃＃",
+      "es_sequence": "＄＃§＃＃",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1128",
+      "event": "2904001",
+      "offset": "0x21706",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§",
+      "es_sequence": "＄＃§",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1129",
+      "event": "2904002",
+      "offset": "0x218AD",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§",
+      "es_sequence": "＄＃§",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1130",
+      "event": "2905001",
+      "offset": "0x21A5B",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§",
+      "es_sequence": "＄＃§",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1131",
+      "event": "2905002",
+      "offset": "0x21C62",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§",
+      "es_sequence": "＄＃§",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1132",
+      "event": "2906001",
+      "offset": "0x21E70",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§",
+      "es_sequence": "＄＃§",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1133",
+      "event": "2906002",
+      "offset": "0x2207F",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§",
+      "es_sequence": "＄＃§",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1134",
+      "event": "2907001",
+      "offset": "0x22295",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§",
+      "es_sequence": "＄＃§",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1135",
+      "event": "2907002",
+      "offset": "0x224DF",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§",
+      "es_sequence": "＄＃§",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1136",
+      "event": "2914001",
+      "offset": "0x22730",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§",
+      "es_sequence": "＄＃§",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1137",
+      "event": "2915001",
+      "offset": "0x22970",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§",
+      "es_sequence": "＄＃§",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1138",
+      "event": "2916001",
+      "offset": "0x22C10",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§",
+      "es_sequence": "＄＃§",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1139",
+      "event": "2917001",
+      "offset": "0x22EBE",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§",
+      "es_sequence": "＄＃§",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1140",
+      "event": "2924001",
+      "offset": "0x231A7",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§",
+      "es_sequence": "＄＃§",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1141",
+      "event": "2925001",
+      "offset": "0x233EE",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§",
+      "es_sequence": "＄＃§",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1142",
+      "event": "2926001",
+      "offset": "0x23695",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§",
+      "es_sequence": "＄＃§",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1143",
+      "event": "2927001",
+      "offset": "0x23948",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§",
+      "es_sequence": "＄＃§",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1144",
+      "event": "2934001",
+      "offset": "0x23C36",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§",
+      "es_sequence": "＄＃§",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1145",
+      "event": "2935001",
+      "offset": "0x23ED5",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§",
+      "es_sequence": "＄＃§",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1146",
+      "event": "2936001",
+      "offset": "0x241D4",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§",
+      "es_sequence": "＄＃§",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1147",
+      "event": "2937001",
+      "offset": "0x244DF",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§",
+      "es_sequence": "＄＃§",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1148",
+      "event": "2944001",
+      "offset": "0x24825",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§＃＃",
+      "es_sequence": "＄＃§＃＃",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1149",
+      "event": "2945001",
+      "offset": "0x24AB9",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§＃＃",
+      "es_sequence": "＄＃§＃＃",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1150",
+      "event": "2946001",
+      "offset": "0x24DA0",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§＃＃",
+      "es_sequence": "＄＃§＃＃",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1151",
+      "event": "2947001",
+      "offset": "0x250A1",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§＃＃",
+      "es_sequence": "＄＃§＃＃",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1263",
+      "event": "3005001",
+      "offset": "0x27818",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥￥",
+      "es_sequence": "￥￥",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1264",
+      "event": "3005002",
+      "offset": "0x27926",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥",
+      "es_sequence": "￥",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1266",
+      "event": "3005011",
+      "offset": "0x279D6",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥",
+      "es_sequence": "￥",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1267",
+      "event": "3005012",
+      "offset": "0x27A23",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥",
+      "es_sequence": "￥",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1268",
+      "event": "3005021",
+      "offset": "0x27A87",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥",
+      "es_sequence": "￥",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1269",
+      "event": "3005031",
+      "offset": "0x27AD4",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥",
+      "es_sequence": "￥",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1270",
+      "event": "3005041",
+      "offset": "0x27B0C",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥",
+      "es_sequence": "￥",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1271",
+      "event": "3005051",
+      "offset": "0x27B68",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥",
+      "es_sequence": "￥",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1272",
+      "event": "3005061",
+      "offset": "0x27BC6",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥",
+      "es_sequence": "￥",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1297",
+      "event": "3017000",
+      "offset": "0x288EB",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥",
+      "es_sequence": "￥",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1298",
+      "event": "3017100",
+      "offset": "0x28979",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥",
+      "es_sequence": "￥",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1323",
+      "event": "3030000",
+      "offset": "0x298F2",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥￥",
+      "es_sequence": "￥￥",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1324",
+      "event": "3030100",
+      "offset": "0x2994A",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥￥￥",
+      "es_sequence": "￥￥￥",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1363",
+      "event": "3038003",
+      "offset": "0x2B494",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥",
+      "es_sequence": "￥",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1389",
+      "event": "4500003",
+      "offset": "0x2BB3F",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥",
+      "es_sequence": "￥",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1400",
+      "event": "4500014",
+      "offset": "0x2C0B3",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥",
+      "es_sequence": "￥",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1410",
+      "event": "4500024",
+      "offset": "0x2C485",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥",
+      "es_sequence": "￥",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1458",
+      "event": "4605030",
+      "offset": "0x2DECC",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥",
+      "es_sequence": "￥",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1459",
+      "event": "4605040",
+      "offset": "0x2DF3D",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥",
+      "es_sequence": "￥",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1472",
+      "event": "4802001",
+      "offset": "0x2EA33",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥",
+      "es_sequence": "￥",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1482",
+      "event": "4804001",
+      "offset": "0x2ECCF",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥",
+      "es_sequence": "￥",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1485",
+      "event": "4804004",
+      "offset": "0x2ED89",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥",
+      "es_sequence": "￥",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1490",
+      "event": "4804009",
+      "offset": "0x2EEB5",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥",
+      "es_sequence": "￥",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1503",
+      "event": "4902002",
+      "offset": "0x2F3A9",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥",
+      "es_sequence": "￥",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk00.dat",
+      "record": "1510",
+      "event": "4902009",
+      "offset": "0x2F5E1",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥",
+      "es_sequence": "￥",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk01_jp.dat",
+      "record": "57",
+      "event": "2002022",
+      "offset": "0x881D",
+      "status": "native_alignment_pending",
+      "markers": [
+        "△"
+      ],
+      "assessment": "control",
+      "jp_sequence": "△",
+      "es_sequence": "△",
+      "marker_order_equal": true,
+      "coverage_status": "native_alignment_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk01_jp.dat",
+      "record": "58",
+      "event": "2002655",
+      "offset": "0x8B61",
+      "status": "native_alignment_pending",
+      "markers": [
+        "△"
+      ],
+      "assessment": "control",
+      "jp_sequence": "△",
+      "es_sequence": "△",
+      "marker_order_equal": true,
+      "coverage_status": "native_alignment_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk01_jp.dat",
+      "record": "67",
+      "event": "2002029",
+      "offset": "0x9EB6",
+      "status": "native_alignment_pending",
+      "markers": [
+        "△"
+      ],
+      "assessment": "control",
+      "jp_sequence": "△",
+      "es_sequence": "△",
+      "marker_order_equal": true,
+      "coverage_status": "native_alignment_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk01_jp.dat",
+      "record": "68",
+      "event": "2002019",
+      "offset": "0xA1AC",
+      "status": "native_alignment_pending",
+      "markers": [
+        "○",
+        "△"
+      ],
+      "assessment": "control",
+      "jp_sequence": "○△",
+      "es_sequence": "○△",
+      "marker_order_equal": true,
+      "coverage_status": "native_alignment_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk01_jp.dat",
+      "record": "93",
+      "event": "2002095",
+      "offset": "0xBB65",
+      "status": "native_alignment_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥",
+      "es_sequence": "￥",
+      "marker_order_equal": true,
+      "coverage_status": "native_alignment_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk01_jp.dat",
+      "record": "101",
+      "event": "2002032",
+      "offset": "0xBE1A",
+      "status": "native_alignment_pending",
+      "markers": [
+        "㍉"
+      ],
+      "assessment": "control",
+      "jp_sequence": "㍉",
+      "es_sequence": "㍉",
+      "marker_order_equal": true,
+      "coverage_status": "native_alignment_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk01_jp.dat",
+      "record": "117",
+      "event": "2002813",
+      "offset": "0xDA26",
+      "status": "native_alignment_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥",
+      "es_sequence": "￥",
+      "marker_order_equal": true,
+      "coverage_status": "native_alignment_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk01_jp.dat",
+      "record": "172",
+      "event": "2002065",
+      "offset": "0xF681",
+      "status": "native_alignment_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥",
+      "es_sequence": "￥",
+      "marker_order_equal": true,
+      "coverage_status": "native_alignment_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk01_jp.dat",
+      "record": "182",
+      "event": "2002644",
+      "offset": "0x10516",
+      "status": "native_alignment_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥",
+      "es_sequence": "￥",
+      "marker_order_equal": true,
+      "coverage_status": "native_alignment_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk01_jp.dat",
+      "record": "279",
+      "event": "2002815",
+      "offset": "0x13714",
+      "status": "native_alignment_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥",
+      "es_sequence": "￥",
+      "marker_order_equal": true,
+      "coverage_status": "native_alignment_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk01_jp.dat",
+      "record": "348",
+      "event": "2002126",
+      "offset": "0x152C1",
+      "status": "native_alignment_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥",
+      "es_sequence": "￥",
+      "marker_order_equal": true,
+      "coverage_status": "native_alignment_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk01_jp.dat",
+      "record": "349",
+      "event": "2002126",
+      "offset": "0x15372",
+      "status": "p08_marker_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥",
+      "es_sequence": "￥",
+      "marker_order_equal": true,
+      "coverage_status": "p08_marker_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk01_jp.dat",
+      "record": "560",
+      "event": "2002246",
+      "offset": "0x1AC88",
+      "status": "p08_marker_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥",
+      "es_sequence": "￥",
+      "marker_order_equal": true,
+      "coverage_status": "p08_marker_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk01_jp.dat",
+      "record": "596",
+      "event": "2002266",
+      "offset": "0x1B950",
+      "status": "p08_marker_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥",
+      "es_sequence": "￥",
+      "marker_order_equal": true,
+      "coverage_status": "p08_marker_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk01_jp.dat",
+      "record": "897",
+      "event": "2002721",
+      "offset": "0x249BB",
+      "status": "native_alignment_pending",
+      "markers": [
+        "○",
+        "△"
+      ],
+      "assessment": "control",
+      "jp_sequence": "○△△",
+      "es_sequence": "○△△",
+      "marker_order_equal": true,
+      "coverage_status": "native_alignment_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk01_jp.dat",
+      "record": "898",
+      "event": "2002722",
+      "offset": "0x24D90",
+      "status": "native_alignment_pending",
+      "markers": [
+        "□"
+      ],
+      "assessment": "control",
+      "jp_sequence": "□",
+      "es_sequence": "□",
+      "marker_order_equal": true,
+      "coverage_status": "native_alignment_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk01_jp.dat",
+      "record": "905",
+      "event": "2002713",
+      "offset": "0x2688D",
+      "status": "native_alignment_pending",
+      "markers": [
+        "△"
+      ],
+      "assessment": "control",
+      "jp_sequence": "△",
+      "es_sequence": "△",
+      "marker_order_equal": true,
+      "coverage_status": "native_alignment_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk01_jp.dat",
+      "record": "912",
+      "event": "2002715",
+      "offset": "0x2805A",
+      "status": "native_alignment_pending",
+      "markers": [
+        "㍉"
+      ],
+      "assessment": "control",
+      "jp_sequence": "㍉㍉㍉㍉",
+      "es_sequence": "㍉㍉㍉㍉",
+      "marker_order_equal": true,
+      "coverage_status": "native_alignment_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk01_jp.dat",
+      "record": "914",
+      "event": "2002741",
+      "offset": "0x2835E",
+      "status": "native_alignment_pending",
+      "markers": [
+        "㍉",
+        "△"
+      ],
+      "assessment": "control",
+      "jp_sequence": "㍉㍉㍉△㍉㍉㍉㍉㍉㍉",
+      "es_sequence": "㍉㍉㍉△㍉㍉㍉㍉㍉㍉",
+      "marker_order_equal": true,
+      "coverage_status": "native_alignment_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk17_jp.dat",
+      "record": "23",
+      "event": "2003014",
+      "offset": "0x4390",
+      "status": "native_alignment_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥",
+      "es_sequence": "￥",
+      "marker_order_equal": true,
+      "coverage_status": "native_alignment_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk17_jp.dat",
+      "record": "27",
+      "event": "2003018",
+      "offset": "0x4634",
+      "status": "native_alignment_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥",
+      "es_sequence": "￥",
+      "marker_order_equal": true,
+      "coverage_status": "native_alignment_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk17_jp.dat",
+      "record": "37",
+      "event": "2003024",
+      "offset": "0x4909",
+      "status": "native_alignment_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥",
+      "es_sequence": "￥",
+      "marker_order_equal": true,
+      "coverage_status": "native_alignment_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk17_jp.dat",
+      "record": "41",
+      "event": "2003028",
+      "offset": "0x4BB1",
+      "status": "native_alignment_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥",
+      "es_sequence": "￥",
+      "marker_order_equal": true,
+      "coverage_status": "native_alignment_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk17_jp.dat",
+      "record": "63",
+      "event": "2003044",
+      "offset": "0x5359",
+      "status": "native_alignment_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥",
+      "es_sequence": "￥",
+      "marker_order_equal": true,
+      "coverage_status": "native_alignment_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk17_jp.dat",
+      "record": "114",
+      "event": "2003088",
+      "offset": "0x676C",
+      "status": "native_alignment_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥",
+      "es_sequence": "￥",
+      "marker_order_equal": true,
+      "coverage_status": "native_alignment_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk17_jp.dat",
+      "record": "140",
+      "event": "2003106",
+      "offset": "0x6E79",
+      "status": "native_alignment_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥",
+      "es_sequence": "￥",
+      "marker_order_equal": true,
+      "coverage_status": "native_alignment_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk17_jp.dat",
+      "record": "159",
+      "event": "2003212",
+      "offset": "0x7A8E",
+      "status": "native_alignment_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥",
+      "es_sequence": "￥",
+      "marker_order_equal": true,
+      "coverage_status": "native_alignment_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk17_jp.dat",
+      "record": "178",
+      "event": "2003505",
+      "offset": "0x84B2",
+      "status": "native_alignment_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥",
+      "es_sequence": "￥",
+      "marker_order_equal": true,
+      "coverage_status": "native_alignment_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk17_jp.dat",
+      "record": "215",
+      "event": "2002029",
+      "offset": "0xA863",
+      "status": "native_alignment_pending",
+      "markers": [
+        "△"
+      ],
+      "assessment": "control",
+      "jp_sequence": "△",
+      "es_sequence": "△",
+      "marker_order_equal": true,
+      "coverage_status": "native_alignment_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk17_jp.dat",
+      "record": "216",
+      "event": "2002019",
+      "offset": "0xAB7B",
+      "status": "native_alignment_pending",
+      "markers": [
+        "○",
+        "△"
+      ],
+      "assessment": "control",
+      "jp_sequence": "○△",
+      "es_sequence": "○△",
+      "marker_order_equal": true,
+      "coverage_status": "native_alignment_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk17_jp.dat",
+      "record": "250",
+      "event": "2003522",
+      "offset": "0xC827",
+      "status": "native_alignment_pending",
+      "markers": [
+        "㍉"
+      ],
+      "assessment": "control",
+      "jp_sequence": "㍉",
+      "es_sequence": "㍉",
+      "marker_order_equal": true,
+      "coverage_status": "native_alignment_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk17_jp.dat",
+      "record": "409",
+      "event": "2003721",
+      "offset": "0x136BF",
+      "status": "native_alignment_pending",
+      "markers": [
+        "○",
+        "△"
+      ],
+      "assessment": "control",
+      "jp_sequence": "○△△",
+      "es_sequence": "○△△",
+      "marker_order_equal": true,
+      "coverage_status": "native_alignment_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk17_jp.dat",
+      "record": "410",
+      "event": "2003722",
+      "offset": "0x13AD3",
+      "status": "native_alignment_pending",
+      "markers": [
+        "□"
+      ],
+      "assessment": "control",
+      "jp_sequence": "□",
+      "es_sequence": "□",
+      "marker_order_equal": true,
+      "coverage_status": "native_alignment_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk17_jp.dat",
+      "record": "417",
+      "event": "2003713",
+      "offset": "0x15578",
+      "status": "native_alignment_pending",
+      "markers": [
+        "△"
+      ],
+      "assessment": "control",
+      "jp_sequence": "△",
+      "es_sequence": "△",
+      "marker_order_equal": true,
+      "coverage_status": "native_alignment_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk17_jp.dat",
+      "record": "421",
+      "event": "2003732",
+      "offset": "0x15EE4",
+      "status": "native_alignment_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥",
+      "es_sequence": "￥",
+      "marker_order_equal": true,
+      "coverage_status": "native_alignment_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk17_jp.dat",
+      "record": "424",
+      "event": "2003716",
+      "offset": "0x16C76",
+      "status": "native_alignment_pending",
+      "markers": [
+        "㍉"
+      ],
+      "assessment": "control",
+      "jp_sequence": "㍉㍉㍉㍉",
+      "es_sequence": "㍉㍉㍉㍉",
+      "marker_order_equal": true,
+      "coverage_status": "native_alignment_pending"
+    },
+    {
+      "section": "EXTRA",
+      "resource": "talk17_jp.dat",
+      "record": "426",
+      "event": "2003741",
+      "offset": "0x16F8E",
+      "status": "native_alignment_pending",
+      "markers": [
+        "㍉",
+        "△"
+      ],
+      "assessment": "control",
+      "jp_sequence": "㍉㍉㍉△㍉㍉㍉㍉㍉㍉",
+      "es_sequence": "㍉㍉㍉△㍉㍉㍉㍉㍉㍉",
+      "marker_order_equal": true,
+      "coverage_status": "native_alignment_pending"
+    },
+    {
+      "section": "DLC06",
+      "resource": "talk00.dat",
+      "record": "1697",
+      "event": "1459",
+      "offset": "0x455D3",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥",
+      "es_sequence": "￥",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "DLC10",
+      "resource": "talk00.dat",
+      "record": "1719",
+      "event": "1467",
+      "offset": "0x495BE",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥",
+      "es_sequence": "￥",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "DLC12",
+      "resource": "talk00.dat",
+      "record": "956",
+      "event": "2002902",
+      "offset": "0x19A83",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥",
+      "es_sequence": "￥",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "DLC12",
+      "resource": "talk00.dat",
+      "record": "958",
+      "event": "2002904",
+      "offset": "0x19B8B",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥",
+      "es_sequence": "￥",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "DLC13",
+      "resource": "talk00.dat",
+      "record": "892",
+      "event": "2669011",
+      "offset": "0x16A80",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥",
+      "es_sequence": "￥",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "DLC13",
+      "resource": "talk00.dat",
+      "record": "897",
+      "event": "2671001",
+      "offset": "0x16DE9",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥",
+      "es_sequence": "￥",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "DLC13",
+      "resource": "talk00.dat",
+      "record": "898",
+      "event": "2671011",
+      "offset": "0x16EE7",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥",
+      "es_sequence": "￥",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "DLC13",
+      "resource": "talk00.dat",
+      "record": "901",
+      "event": "2672011",
+      "offset": "0x17140",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥",
+      "es_sequence": "￥",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "DLC13",
+      "resource": "talk00.dat",
+      "record": "903",
+      "event": "2673001",
+      "offset": "0x1724D",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥",
+      "es_sequence": "￥",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "DLC13",
+      "resource": "talk00.dat",
+      "record": "904",
+      "event": "2673011",
+      "offset": "0x17378",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "￥",
+      "es_sequence": "￥",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "DLC14",
+      "resource": "talk00.dat",
+      "record": "1036",
+      "event": "2900001",
+      "offset": "0x1DC93",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§",
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§￥",
+      "es_sequence": "＄＃§￥",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "DLC14",
+      "resource": "talk00.dat",
+      "record": "1037",
+      "event": "2900002",
+      "offset": "0x1DE8A",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§",
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§￥",
+      "es_sequence": "＄＃§￥",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "DLC14",
+      "resource": "talk00.dat",
+      "record": "1038",
+      "event": "2901001",
+      "offset": "0x1E088",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§",
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§￥",
+      "es_sequence": "＄＃§￥",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "DLC14",
+      "resource": "talk00.dat",
+      "record": "1039",
+      "event": "2901002",
+      "offset": "0x1E2DB",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§",
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§￥",
+      "es_sequence": "＄＃§￥",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "DLC14",
+      "resource": "talk00.dat",
+      "record": "1040",
+      "event": "2902001",
+      "offset": "0x1E535",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§",
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§￥",
+      "es_sequence": "＄＃§￥",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "DLC14",
+      "resource": "talk00.dat",
+      "record": "1041",
+      "event": "2902002",
+      "offset": "0x1E7A0",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§",
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§￥",
+      "es_sequence": "＄＃§￥",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "DLC14",
+      "resource": "talk00.dat",
+      "record": "1042",
+      "event": "2903001",
+      "offset": "0x1EA12",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§",
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§￥",
+      "es_sequence": "＄＃§￥",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "DLC14",
+      "resource": "talk00.dat",
+      "record": "1043",
+      "event": "2903002",
+      "offset": "0x1ECB2",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§",
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§￥",
+      "es_sequence": "＄＃§￥",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "DLC14",
+      "resource": "talk00.dat",
+      "record": "1044",
+      "event": "2910001",
+      "offset": "0x1EF59",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§",
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§￥",
+      "es_sequence": "＄＃§￥",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "DLC14",
+      "resource": "talk00.dat",
+      "record": "1045",
+      "event": "2911001",
+      "offset": "0x1F1F7",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§",
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§￥",
+      "es_sequence": "＄＃§￥",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "DLC14",
+      "resource": "talk00.dat",
+      "record": "1046",
+      "event": "2912001",
+      "offset": "0x1F4FD",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§",
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§￥",
+      "es_sequence": "＄＃§￥",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "DLC14",
+      "resource": "talk00.dat",
+      "record": "1047",
+      "event": "2913001",
+      "offset": "0x1F7F7",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§",
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§￥",
+      "es_sequence": "＄＃§￥",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "DLC14",
+      "resource": "talk00.dat",
+      "record": "1048",
+      "event": "2920001",
+      "offset": "0x1FB4C",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§",
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§￥",
+      "es_sequence": "＄＃§￥",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "DLC14",
+      "resource": "talk00.dat",
+      "record": "1049",
+      "event": "2921001",
+      "offset": "0x1FE0A",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§",
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§￥",
+      "es_sequence": "＄＃§￥",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "DLC14",
+      "resource": "talk00.dat",
+      "record": "1050",
+      "event": "2922001",
+      "offset": "0x2012E",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§",
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§￥",
+      "es_sequence": "＄＃§￥",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "DLC14",
+      "resource": "talk00.dat",
+      "record": "1051",
+      "event": "2923001",
+      "offset": "0x20450",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§",
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§￥",
+      "es_sequence": "＄＃§￥",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "DLC14",
+      "resource": "talk00.dat",
+      "record": "1052",
+      "event": "2930001",
+      "offset": "0x207A4",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§",
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§￥",
+      "es_sequence": "＄＃§￥",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "DLC14",
+      "resource": "talk00.dat",
+      "record": "1053",
+      "event": "2931001",
+      "offset": "0x20A87",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§",
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§￥",
+      "es_sequence": "＄＃§￥",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "DLC14",
+      "resource": "talk00.dat",
+      "record": "1054",
+      "event": "2932001",
+      "offset": "0x20DC4",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§",
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§￥",
+      "es_sequence": "＄＃§￥",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "DLC14",
+      "resource": "talk00.dat",
+      "record": "1055",
+      "event": "2933001",
+      "offset": "0x21113",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§",
+        "￥"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§￥",
+      "es_sequence": "＄＃§￥",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "DLC14",
+      "resource": "talk00.dat",
+      "record": "1056",
+      "event": "2940001",
+      "offset": "0x214A3",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§＃＃",
+      "es_sequence": "＄＃§＃＃",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "DLC14",
+      "resource": "talk00.dat",
+      "record": "1057",
+      "event": "2941001",
+      "offset": "0x21790",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§＃＃",
+      "es_sequence": "＄＃§＃＃",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "DLC14",
+      "resource": "talk00.dat",
+      "record": "1058",
+      "event": "2942001",
+      "offset": "0x21ADE",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§＃＃",
+      "es_sequence": "＄＃§＃＃",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "DLC14",
+      "resource": "talk00.dat",
+      "record": "1059",
+      "event": "2943001",
+      "offset": "0x21E30",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§＃＃",
+      "es_sequence": "＄＃§＃＃",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "DLC14",
+      "resource": "talk00.dat",
+      "record": "1084",
+      "event": "2904001",
+      "offset": "0x222B6",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§",
+      "es_sequence": "＄＃§",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "DLC14",
+      "resource": "talk00.dat",
+      "record": "1085",
+      "event": "2904002",
+      "offset": "0x2247B",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§",
+      "es_sequence": "＄＃§",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "DLC14",
+      "resource": "talk00.dat",
+      "record": "1086",
+      "event": "2905001",
+      "offset": "0x22647",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§",
+      "es_sequence": "＄＃§",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "DLC14",
+      "resource": "talk00.dat",
+      "record": "1087",
+      "event": "2905002",
+      "offset": "0x22876",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§",
+      "es_sequence": "＄＃§",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "DLC14",
+      "resource": "talk00.dat",
+      "record": "1088",
+      "event": "2906001",
+      "offset": "0x22AAC",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§",
+      "es_sequence": "＄＃§",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "DLC14",
+      "resource": "talk00.dat",
+      "record": "1089",
+      "event": "2906002",
+      "offset": "0x22CD1",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§",
+      "es_sequence": "＄＃§",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "DLC14",
+      "resource": "talk00.dat",
+      "record": "1090",
+      "event": "2907001",
+      "offset": "0x22EFD",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§",
+      "es_sequence": "＄＃§",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "DLC14",
+      "resource": "talk00.dat",
+      "record": "1091",
+      "event": "2907002",
+      "offset": "0x2315D",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§",
+      "es_sequence": "＄＃§",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "DLC14",
+      "resource": "talk00.dat",
+      "record": "1092",
+      "event": "2914001",
+      "offset": "0x233C4",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§",
+      "es_sequence": "＄＃§",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "DLC14",
+      "resource": "talk00.dat",
+      "record": "1093",
+      "event": "2915001",
+      "offset": "0x23633",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§",
+      "es_sequence": "＄＃§",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "DLC14",
+      "resource": "talk00.dat",
+      "record": "1094",
+      "event": "2916001",
+      "offset": "0x23902",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§",
+      "es_sequence": "＄＃§",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "DLC14",
+      "resource": "talk00.dat",
+      "record": "1095",
+      "event": "2917001",
+      "offset": "0x23BDF",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§",
+      "es_sequence": "＄＃§",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "DLC14",
+      "resource": "talk00.dat",
+      "record": "1096",
+      "event": "2924001",
+      "offset": "0x23EC6",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§",
+      "es_sequence": "＄＃§",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "DLC14",
+      "resource": "talk00.dat",
+      "record": "1097",
+      "event": "2925001",
+      "offset": "0x24155",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§",
+      "es_sequence": "＄＃§",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "DLC14",
+      "resource": "talk00.dat",
+      "record": "1098",
+      "event": "2926001",
+      "offset": "0x24460",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§",
+      "es_sequence": "＄＃§",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "DLC14",
+      "resource": "talk00.dat",
+      "record": "1099",
+      "event": "2927001",
+      "offset": "0x24751",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§",
+      "es_sequence": "＄＃§",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "DLC14",
+      "resource": "talk00.dat",
+      "record": "1100",
+      "event": "2934001",
+      "offset": "0x24A58",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§",
+      "es_sequence": "＄＃§",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "DLC14",
+      "resource": "talk00.dat",
+      "record": "1101",
+      "event": "2935001",
+      "offset": "0x24D1B",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§",
+      "es_sequence": "＄＃§",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "DLC14",
+      "resource": "talk00.dat",
+      "record": "1102",
+      "event": "2936001",
+      "offset": "0x2503C",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§",
+      "es_sequence": "＄＃§",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "DLC14",
+      "resource": "talk00.dat",
+      "record": "1103",
+      "event": "2937001",
+      "offset": "0x25351",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§",
+      "es_sequence": "＄＃§",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "DLC14",
+      "resource": "talk00.dat",
+      "record": "1104",
+      "event": "2944001",
+      "offset": "0x2569E",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§＃＃",
+      "es_sequence": "＄＃§＃＃",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "DLC14",
+      "resource": "talk00.dat",
+      "record": "1105",
+      "event": "2945001",
+      "offset": "0x259A9",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§＃＃",
+      "es_sequence": "＄＃§＃＃",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "DLC14",
+      "resource": "talk00.dat",
+      "record": "1106",
+      "event": "2946001",
+      "offset": "0x25D13",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§＃＃",
+      "es_sequence": "＄＃§＃＃",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    },
+    {
+      "section": "DLC14",
+      "resource": "talk00.dat",
+      "record": "1107",
+      "event": "2947001",
+      "offset": "0x26087",
+      "status": "start_or_dlc_mapping_pending",
+      "markers": [
+        "＄",
+        "＃",
+        "§"
+      ],
+      "assessment": "control",
+      "jp_sequence": "＄＃§＃＃",
+      "es_sequence": "＄＃§＃＃",
+      "marker_order_equal": true,
+      "coverage_status": "start_or_dlc_mapping_pending"
+    }
+  ]
+}
