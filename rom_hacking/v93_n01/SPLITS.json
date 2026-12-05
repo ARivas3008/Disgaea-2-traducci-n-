@@ -1,0 +1,63 @@
+{
+  "CM221|204|talk02_jp.dat|926|0x2ACE7": {
+    "2": [
+      "Digamos que es porque el rey demonio Zenon me ha robado la conciencia moral... ¿De acuerdo?",
+      "Me cuesta decirle cosas que puedan hacer flaquear su determinación."
+    ]
+  },
+  "CM423|408|talk04_jp.dat|934|0x2CF23": {
+    "0": [
+      "...¿Ah, hola? Soy yo. ¿Cómo están todos?",
+      "Tenía ganas de oír sus voces. ¡No es que me sienta solo, eh!",
+      "Ah, y respecto al dinero que les mando... Por ciertas circunstancias, parece que no voy a poder enviarlo. Lo siento de veras...",
+      "...¿Eh? ¿Quién soy? ¡Soy yo! ¡Axel! ¿No me reconoces por la voz?",
+      "...¡¿Qué?! ¿Que Axel ha muerto? ¡No! ¡Todo es una conspiración de la cadena de televisión!",
+      "¡De verdad, mamá! ¿No me crees?",
+      "...Está bien. Dentro de poco saldré en televisión y verás que sigo vivo, ¿de acuerdo?",
+      "¡Ten fe en mí y espérame, mamá! ¡Volveré convertido en una estrella todavía más grande!"
+    ]
+  },
+  "CM1100|1101|talk11_jp.dat|920|0x2996B": {
+    "5": [
+      "¡Grr...! ¡Tanto mejor que hayas venido tú mismo...!",
+      "¡Aunque este cuerpo se consuma... al menos acabaré contigo!",
+      "¡En guardia, enemigo de mi clan! ¡Técnica secreta! ¡¡¡DANZA DE LA VENTISCA FURIOSA!!!"
+    ]
+  },
+  "PSP|1706|talk17_jp.dat|467|0x1D9FF": {
+    "2": [
+      "¡Imposible! ¿Despedido...?",
+      "Un sustituto para mí, ¿eh...? Por muchas veces que lo oiga, esas palabras se me clavan en el corazón..."
+    ]
+  },
+  "DLC04|1474|talk00.dat|1671|0x4291E": {
+    "1": [
+      "Mmm. Eso suena mucho a excusa.",
+      "Si me invocaste para satisfacer tus propios gustos (deseos), tendré que cambiar la opinión que tengo de ti."
+    ]
+  },
+  "DLC13|2669011|talk00.dat|892|0x16A80": {
+    "0": [
+      "Ahora estaremos juntos todos los días, miau.",
+      "Esta espada lleva todo mi cariño. Si fuera posible, me gustaría que la utilizase alguna señorita sexi, miau. [￥]"
+    ]
+  },
+  "DLC13|2671011|talk00.dat|898|0x16EE7": {
+    "0": [
+      "Si hay alguien por quien suspiran de amor, cuéntenselo a Toro, miau. ¡Toro será su Cupido, miau! [￥]",
+      "¿Eh? ¿No será esto un arma, miau? Quizá no sirva para conquistar corazones... Je, je, me he equivocado, miau."
+    ]
+  },
+  "DLC13|2672011|talk00.dat|901|0x17140": {
+    "0": [
+      "¡Mi pistola no falla ni un tiro, miau! ...Aunque todavía no la he utilizado ni una sola vez, miau.",
+      "Ah, por cierto, creo que la «Pistola de Kuro» le quedaría bien a alguna señorita hermosa, miau. [￥]"
+    ]
+  },
+  "DLC13|2673011|talk00.dat|904|0x17378": {
+    "0": [
+      "¡Bien, miau! ¡Qué ilusión que vayan a usarla, miau!",
+      "Uf... Pero cómo pesaba, miau... Me ha costado muchísimo traerla hasta aquí, pero espero que les sea útil en combate, miau. [￥]"
+    ]
+  }
+}
