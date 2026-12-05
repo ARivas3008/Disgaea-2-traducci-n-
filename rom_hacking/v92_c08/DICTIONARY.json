@@ -1,0 +1,139 @@
+{
+  "version": "V92-C08",
+  "markers": [
+    [
+      "＄",
+      "8190",
+      120,
+      "delito, hipótesis contextual"
+    ],
+    [
+      "＃",
+      "8194",
+      161,
+      "nombre/objeto, hipótesis contextual"
+    ],
+    [
+      "§",
+      "8198",
+      120,
+      "cantidad, hipótesis contextual"
+    ],
+    [
+      "￥",
+      "818f",
+      149,
+      "corazón, observado FontB"
+    ],
+    [
+      "㍉",
+      "875f",
+      41,
+      "icono geométrico, observado FontB"
+    ],
+    [
+      "⑫",
+      "874b",
+      1,
+      "marca registrada, observado FontB"
+    ],
+    [
+      "□",
+      "81a0",
+      2,
+      "cuadrado"
+    ],
+    [
+      "△",
+      "81a2",
+      19,
+      "triángulo"
+    ],
+    [
+      "○",
+      "819b",
+      6,
+      "círculo"
+    ],
+    [
+      "×",
+      "817e",
+      1,
+      "cruz"
+    ],
+    [
+      "①",
+      "8740",
+      0,
+      "sin ocurrencias asignadas"
+    ],
+    [
+      "②",
+      "8741",
+      0,
+      "sin ocurrencias asignadas"
+    ],
+    [
+      "③",
+      "8742",
+      0,
+      "sin ocurrencias asignadas"
+    ],
+    [
+      "④",
+      "8743",
+      0,
+      "sin ocurrencias asignadas"
+    ],
+    [
+      "⑤",
+      "8744",
+      0,
+      "sin ocurrencias asignadas"
+    ],
+    [
+      "⑥",
+      "8745",
+      0,
+      "sin ocurrencias asignadas"
+    ],
+    [
+      "⑦",
+      "8746",
+      0,
+      "sin ocurrencias asignadas"
+    ],
+    [
+      "⑧",
+      "8747",
+      0,
+      "sin ocurrencias asignadas"
+    ],
+    [
+      "⑨",
+      "8748",
+      0,
+      "sin ocurrencias asignadas"
+    ],
+    [
+      "⑩",
+      "8749",
+      0,
+      "sin ocurrencias asignadas"
+    ],
+    [
+      "⑪",
+      "874a",
+      0,
+      "sin ocurrencias asignadas"
+    ]
+  ],
+  "opcodes": {
+    "01 ... 00": "línea estática",
+    "02": "página (P03/P04)",
+    "03": "terminador aceptado",
+    "05 xx xx": "posible retrato, no certificado",
+    "04 06 07 08 0b 0d 0e 18": "opacos, no aridad inferida"
+  },
+  "runtime_verified": false
+}
