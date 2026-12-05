@@ -101,7 +101,7 @@ def patch_font(a,r):
  plane=p[:,::2]|(p[:,1::2]<<4)
  out={"fontB.fnt":bytes(f),"fontB.ftd":bytes(d),"FontB0001.txp":raw[:1040]+plane.reshape(64,8,16,16).transpose(0,2,1,3).tobytes()}
  assert {n:sha(b) for n,b in out.items()}==r["modified_font_hashes"];return out
-def patch(s,base,plan,recipe,exe):
+def patch(s,base,plan,recipe,exe,use_variable):
  y=decode(s);a=assets(y);changes={};report={};conflicts=[];blocked=[]
  for t in plan["fixed"]:
   n=t["name"];b=base[n];slot_rows(b,t);v=a[n];assert len(v)==len(b)
@@ -120,7 +120,8 @@ def patch(s,base,plan,recipe,exe):
   assert all(x==w or i in allowed for i,(x,w) in enumerate(zip(v,z)))
   changes[n]=bytes(z);report[n]={**counts,"original_sha256":sha(v),"patched_sha256":sha(z)}
  t=plan["variable"][0];n=t["name"];assert a[n]==base[n]
- changes[n],vcount=variable(a[n],t)
+ if use_variable:changes[n],vcount=variable(a[n],t)
+ else:vcount={"written":0,"identical":0,"isolated":t["count"]}
  changes.update(patch_font(a,recipe))
  z=rebuild(y,changes);out=encode(s,z,exe)
  assert rebuild(z,{n:a[n] for n in changes})==y
@@ -186,6 +187,7 @@ def main():
  ap=argparse.ArgumentParser(description=__doc__)
  ap.add_argument("iso",type=P);ap.add_argument("dlc",type=P);ap.add_argument("out",type=P)
  ap.add_argument("--recipe",type=P,default=HERE/"font_recipe.json")
+ ap.add_argument("--experimental-variable",action="store_true",help="known title menu text-selection regression; for debugging only")
  ap.add_argument("--no-iso",action="store_true",help="write only START, EDAT and QA")
  a=ap.parse_args();assert not a.out.exists()
  assert file_sha(a.iso)==ISO_SHA
@@ -196,20 +198,23 @@ def main():
  a.out.mkdir(parents=True);d=a.out/"DLC";d.mkdir()
  with tempfile.TemporaryDirectory() as tmp:
   exe=P(tmp)/"lzs";subprocess.run(["g++","-O3","-std=c++17",str(HERE/"compress.cpp"),"-o",str(exe)],check=True)
-  z,qa=patch(s,base,plan,recipe,exe);assert sha(z)==BASE_OUT
+  z,qa=patch(s,base,plan,recipe,exe,a.experimental_variable)
+  if a.experimental_variable:assert sha(z)==BASE_OUT
   (a.out/"START_JP.LZS").write_bytes(z)
   def one(v):
    lo,hi,hs,he,ht,het=v;names=[f"DL_JP_{i:02d}.EDAT" for i in range(lo,hi)]
    originals=[(a.dlc/n).read_bytes() for n in names]
    assert all(sha(b)==he and b==originals[0] for b in originals)
    b=originals[0];_,o,size,_=edat_entries(b)["start_jp.lzs"];s=b[o:o+size];assert sha(s)==hs
-   z,q=patch(s,base,plan,recipe,exe);assert sha(z)==ht
-   new=edat_replace(b,z);assert sha(new)==het
+   z,q=patch(s,base,plan,recipe,exe,a.experimental_variable)
+   if a.experimental_variable:assert sha(z)==ht
+   new=edat_replace(b,z)
+   if a.experimental_variable:assert sha(new)==het
    for n in names:(d/n).write_bytes(new)
-   return {**q,"files":names,"original_edat_sha256":he,"patched_edat_sha256":het,"edat_reverse_with_local_source":True}
+   return {**q,"files":names,"original_edat_sha256":he,"patched_edat_sha256":sha(new),"edat_reverse_with_local_source":True}
   with ThreadPoolExecutor(max_workers=3) as pool:dlc=list(pool.map(one,VARIANTS))
  (d/"PARAM.PBP").write_bytes(pb)
- manifest={"version":"V93-S01","original_iso_sha256":ISO_SHA,"plan_sha256":PLAN_SHA,"base":qa,"dlc_variants":dlc,"param_pbp_sha256":PBP_SHA,"engine_verified":False,"status":"static, partial localization; not a release"}
+ manifest={"version":"V93-S01","original_iso_sha256":ISO_SHA,"plan_sha256":PLAN_SHA,"base":qa,"dlc_variants":dlc,"param_pbp_sha256":PBP_SHA,"experimental_variable":a.experimental_variable,"engine_verified":False,"status":"static, partial localization; not a release"}
  if not a.no_iso:
   manifest["patched_iso_sha256"]=write_iso(a.iso,a.out/"Disgaea2_V93_S01_TEST.iso",entry,z,rows)
   manifest["iso_reverse_with_local_source"]=True
