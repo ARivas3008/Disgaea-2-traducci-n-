@@ -1,0 +1,132 @@
+{
+  "version": "V93-U07",
+  "scope": "17 native chapter covers reconstructed directly from Japanese textures; not historical Visual01 byte-identical",
+  "editorial_base": {
+    "path": "translation/es/revision/DISGAEA2_Game_Script_ES_DLC_V90_P09.txt",
+    "git_blob": "0159a327a4d60a71bb2e71126865406daf6220f6"
+  },
+  "terms": {
+    "path": "translation/es/revision/V80_CATALOGO_TERMINOS.tsv",
+    "git_blob": "f0d65c1875fc5b31a2b26e7ec1cf5a5f49f9d174"
+  },
+  "glossary": {
+    "path": "translation/es/CRITERIOS_Y_GLOSARIO.md",
+    "git_blob": "766567a5fbe6f375e53b50be3e66bc65720c22b3"
+  },
+  "covers": [
+    [
+      "bg110.txp",
+      "魔王の一人娘",
+      "La hija única del rey demonio"
+    ],
+    [
+      "bg120.txp",
+      "うそつきロザリンド",
+      "Rozalin, la mentirosa"
+    ],
+    [
+      "bg130.txp",
+      "魔神降臨",
+      "Desciende la deidad demoníaca"
+    ],
+    [
+      "bg140.txp",
+      "アクターレの秘策",
+      "El plan secreto de Axel"
+    ],
+    [
+      "bg150.txp",
+      "不器用な約束",
+      "Una promesa torpe"
+    ],
+    [
+      "bg160.txp",
+      "コロシアム",
+      "El coliseo"
+    ],
+    [
+      "bg170.txp",
+      "ためらいの武闘会",
+      "El torneo de las dudas"
+    ],
+    [
+      "bg180.txp",
+      "魔王ゼノン登場！！",
+      "¡¡Aparece el rey demonio Zenon!!"
+    ],
+    [
+      "bg190.txp",
+      "魔王召喚",
+      "Invocación del rey demonio"
+    ],
+    [
+      "bg200.txp",
+      "忍者ふたり",
+      "Dos ninjas"
+    ],
+    [
+      "bg210.txp",
+      "覚醒",
+      "El despertar"
+    ],
+    [
+      "bg220.txp",
+      "ゼノン城攻略",
+      "La toma del castillo de Zenon"
+    ],
+    [
+      "bg230.txp",
+      "真実",
+      "La verdad"
+    ],
+    [
+      "bg810.txp",
+      "邪悪戦隊アクレンジャー",
+      "Escuadrón Maligno Akuranger"
+    ],
+    [
+      "bg820.txp",
+      "魔界ウォーズ",
+      "Makai Wars"
+    ],
+    [
+      "bg830.txp",
+      "ディナーショー",
+      "Espectáculo con cena"
+    ],
+    [
+      "bg840.txp",
+      "ダークヒーロー！",
+      "¡Héroe oscuro!"
+    ]
+  ],
+  "qa": {
+    "covers": 17,
+    "changed_bytes": 98721,
+    "original_iso_sha256": "afe3475c3754cf1fc4170798ee36213b4434d5c4c2e585b91e3917962a6ddc55",
+    "target_iso_sha256": "2ffc155d4e5261bf4b459fb902c8839b763a4443ca6a8f96e2a2c6af9d694b88",
+    "patch_sha256": "1f7ac90cc9724dfd3a423ff01c45fe44408ac3f86577b7efd2cbb0d784602890",
+    "combined_visual04": {
+      "ranges": 20,
+      "sha256": "82d4227eeefcb4811bd6259642f1cd3a7261dbbe5b237c83449eedced8ca6201",
+      "patch_sha256": "414432df2bd082776ad1a13a56363ea14bfb03ebcd4be7aab3ddc953e9502ad9",
+      "cli_forward_reverse_test": true
+    },
+    "generator_cli_exact": true,
+    "palette_header_alpha_preserved": 17,
+    "outside_mask_unchanged": 17,
+    "runtime_certified": false,
+    "historical_delta_identical": false
+  },
+  "local_zip": {
+    "name": "Disgaea2_V93_U07_Caratulas_Acumulado.zip",
+    "bytes": 430401,
+    "sha256": "6e90d0ecbcdbe2f0a6b3607c31f46fb17ae504e5bc1d8a9dc1a6af89d87f62c1",
+    "binary_published": false
+  },
+  "limitations": [
+    "V90-P09 episode index does not contain all cover subtitles as approved strings. Titles reconstructed from Japanese images with verified contextual terms.",
+    "Approximate typography and local background reconstruction.",
+    "Credits and labels not reconstructed here. Narrative deltas retained separately. No runtime test."
+  ]
+}
