@@ -1,0 +1,75 @@
+{
+  "version": "V94-RC04 reconstructed diagnostic",
+  "status": "Static binary QA passed; not cumulative or runtime-certified",
+  "source_iso_sha256": "afe3475c3754cf1fc4170798ee36213b4434d5c4c2e585b91e3917962a6ddc55",
+  "editorial_reference": "V90-P09 via pinned V92-P05 event 101 plan",
+  "font": {
+    "historical_v91_and_three_bearing_hashes_reproduced": true,
+    "new_glyphs": {
+      "í": "left 2 px",
+      "Í": "left 2 px",
+      "ì": "left 2 px",
+      "¡": "left 2 px",
+      "!": "left 2 px",
+      "j": "left 1 px",
+      "r": "left 1 px",
+      "¿": "rotate question mark ink 180 degrees, anchor x0 y2",
+      "v": "up 1 px",
+      "z": "up 1 px"
+    },
+    "hashes": {
+      "fontB.fnt": "6e369bd16085fc03caae0a2c0f9a4d25295ca7acfb2e202206d1e8543abd6a89",
+      "fontB.ftd": "93c34ea362c9db7b3be4651d814c08cf054ad92e3666a9d3c7eb60687fafa3a5",
+      "FontB0000.txp": "ac47b974c353b9125d14051fe02f57f0a4ed5aa36e1cf2de310349bd05fea150",
+      "FontB0001.txp": "008b14473c40021e223d9b3d85f899b0e9e379ba69c1c4e954606cb0647a8019"
+    }
+  },
+  "event": {
+    "groups": 35,
+    "turns": 22,
+    "other_talk_records_verified": 969,
+    "original_record_bytes": 2774,
+    "original_pack_bytes": 3362798,
+    "observed_zero_gap_bytes": 12306,
+    "width_model_px": 272,
+    "rows": 3,
+    "variants": [
+      {
+        "max_chars": 27,
+        "pages": 49,
+        "lines": 105,
+        "max_width": 197,
+        "record_bytes": 5432,
+        "pack_bytes": 3365456,
+        "pack_sha256": "63f86d195b59fdfef72b60f39a68690097377f5ffd6596fdf79a92856e6a98e2"
+      },
+      {
+        "max_chars": 40,
+        "pages": 38,
+        "lines": 79,
+        "max_width": 272,
+        "record_bytes": 5421,
+        "pack_bytes": 3365445,
+        "pack_sha256": "b4e1566966f1f6e6df2624a30d6a84638e993f9bf87bbc5681c32ccb42e410f5"
+      }
+    ]
+  },
+  "diagnostic_iso": {
+    "sha256": "4ff4463999e6081f60254f6a3b856de3c74c2647ee234ab4eae9b57fb915809f",
+    "start_compressed_bytes": 4937285,
+    "start_compressed_sha256": "1722392bb16759fc970ba82b80e3e6b4f0f318778841c6590451b27bc1894f99",
+    "start_decoded_sha256": "2a28bec4aa43af44355e6f1a29c713dd85f3009893e2cae3d0f50778b22b3657",
+    "start_roundtrip": true,
+    "iso_directory_size_little_and_big_endian_verified": true,
+    "original_member_offsets_preserved": true,
+    "contains_only_font_and_event101": true,
+    "not_distributed": true
+  },
+  "limits": [
+    "PPSSPP attempted; SDL initialization fails with Could not setup connection to PulseAudio before game boot. No visual or runtime evidence from this session.",
+    "RC03 proportional hook is RAM only, not integrated in EBOOT; widths are modeled, not observed for RC04.",
+    "40-character row buffer is unverified; do not distribute or apply as default.",
+    "Local equivalent code executed, repository wrapper is hash-gated but not independently run because local GitHub clone unavailable.",
+    "Other historical translation deltas, graphic and DLC changes not integrated. No Windows EXE generated."
+  ]
+}
