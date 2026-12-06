@@ -1,0 +1,72 @@
+{
+  "version": "RC06",
+  "status": "diagnostic static",
+  "editorial_override": {
+    "section": "CMP02",
+    "event": 101,
+    "resource": "talk01_jp.dat",
+    "record": 920,
+    "group_offset": 85,
+    "original_jp": "───なぁ、本気でやるのかよ？",
+    "old_es": "—Oye, ¿de verdad vas a hacerlo?",
+    "new_es": "Oye, ¿de verdad vas a hacerlo?",
+    "reason": "Decisión del usuario: el hablante ya aparece en el cuadro; eliminar la raya inicial. No tocar guiones de tartamudeo ni separadores."
+  },
+  "profile": {
+    "width_px": 340,
+    "row_bytes_including_nul": 101,
+    "stride_bytes": 112,
+    "rows": 3,
+    "global_certified": false
+  },
+  "base_iso": "10bf646b0a8480d8be5584bf1841442c7562edcae95290d2430bd52ebf4732b4",
+  "output_iso": "d980b2b77e2a655395c7b3f7ad3d6551458628c3e820ceed28e5c275682d3de9",
+  "pack_sha256": "61bbd4317ca63d632251bdd2bb6bb73220fb87cf9b15912f7e68c8396203a5e7",
+  "pack_size": 3362798,
+  "talk_size": 202730,
+  "original_talk_size": 202734,
+  "unchanged_records": 969,
+  "translated_groups": 6,
+  "first_line_width": 213,
+  "first_line_bytes_including_nul": 61,
+  "full_event": {
+    "groups": 35,
+    "pages": 35,
+    "record_bytes": 5416,
+    "growth": 2642,
+    "available_growth_after_aliases": 619,
+    "overflow_after_aliases": 2023
+  },
+  "master_inventory": {
+    "narrative": 1704,
+    "base_narrative": 1584,
+    "dlc_narrative": 120,
+    "system": 6108,
+    "total": 7812
+  },
+  "historical_coverage_not_merged": {
+    "exact_narrative_keys": 1086,
+    "unconfirmed_exact": 618,
+    "system_s02_processed": 3807
+  },
+  "speaker_labels": {
+    "observed": [
+      "アデル",
+      "ママ"
+    ],
+    "status": "untranslated in diagnostic; native source not identified uniquely; preserve separate investigation"
+  },
+  "dash_audit": {
+    "narrative_lines_starting_with_dash": 4,
+    "dialogue_lines": 1,
+    "editorial_separators": 3
+  },
+  "local_regression_tests": "6/6 pass for RC05",
+  "limits": [
+    "Local equivalent used native offsets and the 35 ES strings retrieved from the pinned plan; published wrapper checks the full master and plan but has not been independently run locally.",
+    "Only six groups inserted; no prior historical narrative or system deltas merged into this diagnostic. No full game integration, no Windows EXE.",
+    "The 112-byte in-place layout needs global allocation audit. Full event exceeds native slot; do not resize blindly.",
+    "Evidence ZIP is local, not uploaded as a GitHub binary; SHA-256 recorded. No commercial assets published."
+  ],
+  "release_allowed": false
+}

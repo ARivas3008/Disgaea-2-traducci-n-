@@ -1,0 +1,68 @@
+{
+  "zip": "Disgaea2_V94_RC05_Beta02_evidencias.zip",
+  "sha256": "d4fde485d4c10edcd4dbe783cb961805a87980d1757fe54b677afdd673133521",
+  "uploaded_to_repo": false,
+  "runtime": [
+    {
+      "group": 1,
+      "lines": 1,
+      "bytes": [
+        62
+      ],
+      "buffer_exact": true,
+      "sha256": "d5fdae9f4cf0b3b95d6828275043fefc8499b6cc2c892fada5b50c7fa7668351"
+    },
+    {
+      "group": 2,
+      "lines": 2,
+      "bytes": [
+        90,
+        56
+      ],
+      "buffer_exact": true,
+      "sha256": "e7da54b0c76bd1291f45f295b443fc0719cb2c73602a18eafbc12c1bda9a82e3"
+    },
+    {
+      "group": 3,
+      "lines": 2,
+      "bytes": [
+        92,
+        96
+      ],
+      "buffer_exact": true,
+      "sha256": "ae2c122565034bf4e62140e80315c1f2bcf92ea621fdbc52086d3fb0d3594b5e"
+    },
+    {
+      "group": 4,
+      "lines": 2,
+      "bytes": [
+        96,
+        36
+      ],
+      "buffer_exact": true,
+      "sha256": "192d2c63f1bb60a71de744dd1582c2d8c8c85c10eee2680b0a30460050301503"
+    },
+    {
+      "group": 5,
+      "lines": 3,
+      "bytes": [
+        84,
+        88,
+        40
+      ],
+      "buffer_exact": true,
+      "sha256": "a2e256a826b9c48bc4c40077f63f120e5f8a749b1388a46a678a31e1436c6af8"
+    },
+    {
+      "group": 6,
+      "lines": 3,
+      "bytes": [
+        98,
+        98,
+        38
+      ],
+      "buffer_exact": true,
+      "sha256": "0e57b81bd84ca8c590c5ab2b3506d3b7283ac9cde3d2ac9c2ee13196b6e147b4"
+    }
+  ]
+}

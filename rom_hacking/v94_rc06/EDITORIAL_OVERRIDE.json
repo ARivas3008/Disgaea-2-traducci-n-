@@ -1,0 +1,18 @@
+{
+  "version": "V94-RC06",
+  "base_master_blob": "95feb2905f2f15e8c5ab4dd67d56ef2b9c945a45",
+  "event_plan_blob": "7f701d7b97b9bde0630e3bd44d7778bb98e424f1",
+  "changes": [
+    {
+      "section": "CMP02",
+      "event": 101,
+      "resource": "talk01_jp.dat",
+      "record": 920,
+      "group_offset": 85,
+      "original_jp": "───なぁ、本気でやるのかよ？",
+      "old_es": "—Oye, ¿de verdad vas a hacerlo?",
+      "new_es": "Oye, ¿de verdad vas a hacerlo?",
+      "reason": "Decisión del usuario: el hablante ya aparece en el cuadro; eliminar la raya inicial. No tocar guiones de tartamudeo ni separadores."
+    }
+  ]
+}
