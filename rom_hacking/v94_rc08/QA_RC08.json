@@ -1,0 +1,134 @@
+{
+  "version": "V94-RC08",
+  "release_allowed": false,
+  "canonical_commit": "b1a74be6f8069c9b35ba58cb6f1f47a2f911f638",
+  "master_blob": "95feb2905f2f15e8c5ab4dd67d56ef2b9c945a45",
+  "disk_910": {
+    "iso_sha256": "2dc94f46b9cacadf6d643bb50da98b7f35f1af768c34090e09a723e32794568f",
+    "elf_sha256": "2b47895cf2a480403625aba44fb310fd624d941bb32d2a5d91a83bc5a61d48de",
+    "bank_sha256": "c9f21ae09deca98d35d1a1e43c2b51b098bb832843692e5fe1e6eb5ee1d3d5ab",
+    "rows": 2817,
+    "old_resident_bytes": 145231,
+    "resident_bytes": 3844,
+    "runtime": {
+      "boot": true,
+      "menu": true,
+      "new_game": true,
+      "prologue": true,
+      "ritual_groups_verified": 22,
+      "rows_verified": 44,
+      "group_23": "timeout; not certified",
+      "disk_read_error_counter": 0,
+      "guest_invalid_memory_or_execution_messages": 0,
+      "allocation_failure_messages": 0,
+      "emulator": "PPSSPP 1.20.4 JIT/OpenGL, dummy audio, IgnoreBadMemAccess=False, read-only RAM comparisons"
+    }
+  },
+  "extended": {
+    "staging_iso_sha256": "20acd7f23d773c32614e3fab0e823acb0b917da33ba954dbbc471932a1cddaab",
+    "staging_elf_sha256": "0a0d7c22e714b02c79502358cb1249e3945b958edf21de8acce170dc7ce95280",
+    "iso_sha256": "ad0be012a3a376df0287f921c3e42786351848e73ff34c1625edf714af915711",
+    "elf_sha256": "c2c3edfd39db80dc0b86dbb21cab91e5758b7b65c559c68834d45fde65ae15ec",
+    "bank_sha256": "3a3a231073400004ea5faff37f0bdd0e82d189714835561d37a994b67f558889",
+    "pack_sha256": "76eeb69f2f6d5f224cafabec35ed6b065c514fb169d1596412b29f9623ad30fe",
+    "start_sha256": "b69543f31ac94f877a544f899b9cc18137e4d6dc3a52e2a4f00824ca16525df2",
+    "bank_rows": 3776,
+    "prior_bank_rows": 2817,
+    "prior_keys_preserved": 910,
+    "old_resident_bytes": 198874,
+    "resident_bytes": 3844,
+    "added_base": 99,
+    "added_dlc": 26,
+    "base_inserted": 1009,
+    "base_pending": 575,
+    "dlc_inserted": 26,
+    "dlc_pending": 94,
+    "total_inserted": 1035,
+    "pending": 669,
+    "blocked_reasons": {
+      "dynamic controls": 260,
+      "unsupported native terminal 9": 10,
+      "opaque native boundary": 220,
+      "full native row inventory mismatch": 49,
+      "unsupported native terminal 10": 1,
+      "native blank filler": 13,
+      "unsupported native terminal 20": 61,
+      "unsupported native terminal 11": 1,
+      "editorial turn mismatch": 53,
+      "unsupported native terminal -1": 1
+    },
+    "ledger_vector_fnv": "892ee2e8",
+    "ledger_vector_sha256": "e71fafac0b9d69cb4851b329f7f30966607b2757003031cc4f1d3ea17907078e",
+    "full_local_qa_sha256": "48a8ce3e87954e318a56701459658383ad817af1e1c07b5bd7027f046e0142f4",
+    "aliases": {
+      "【": {
+        "trail": 188,
+        "advance": 15
+      },
+      "】": {
+        "trail": 189,
+        "advance": 7
+      },
+      "♪": {
+        "trail": 190,
+        "advance": 12
+      }
+    },
+    "dlc_variants": [
+      {
+        "range": "0-4",
+        "start": "c79c08aee39cfcb7cde6098a9cbcf7fd3ce1f28d3e66d3d3b6e9f5876885c6c7",
+        "edat": "552c7bc8bd997c7bc2da9a08e2077800659ff76ac330ecf05d0a114db34a9fd4",
+        "physical_records": 389,
+        "original_talk_bytes": 314320,
+        "new_talk_bytes": 281146
+      },
+      {
+        "range": "5-8",
+        "start": "a78de4e96388e967b952a6210ae0af43a91c8689ecbb18804125965b590b709a",
+        "edat": "18c1150b9f4daacf91eb8b89bfc96cdfe6b43c922b5e107c645fb1788e67b20e",
+        "physical_records": 389,
+        "original_talk_bytes": 314320,
+        "new_talk_bytes": 281146
+      },
+      {
+        "range": "9-12",
+        "start": "26bfd1008d4bee0138659161a3b80adce546575ad4651974721cdd742534ebfd",
+        "edat": "6b535d411c3eedc27b0bcd1e21ff26278a9ebc734d2010840b1560a88172d478",
+        "physical_records": 389,
+        "original_talk_bytes": 314320,
+        "new_talk_bytes": 281146
+      },
+      {
+        "range": "13-16",
+        "start": "a5ef8648371e432aa8db4f9a9a51f78bc7e5ea98e341b67307919192c488be43",
+        "edat": "a9171f15594d7403b3e84ea2c769349ab371f0336851e6a3e79ff11660a18b47",
+        "physical_records": 389,
+        "original_talk_bytes": 314320,
+        "new_talk_bytes": 281146
+      },
+      {
+        "range": "17",
+        "start": "4a951d0dec402c30b575f3be63959aecdd0b3905df2a7130fa08fd0801f569d4",
+        "edat": "915b50223ab9abb0eb63065e56bb1a419129abee62d5e936df394702796b3dd1",
+        "physical_records": 389,
+        "original_talk_bytes": 314320,
+        "new_talk_bytes": 281146
+      }
+    ],
+    "runtime": {
+      "boot": true,
+      "menu": true,
+      "new_game_loading": true,
+      "dlc_runtime_certified": false,
+      "full_narrative_runtime_certified": false
+    }
+  },
+  "limits": [
+    "669 blocks not inserted. 910 candidate tested 22 groups; 1035 candidate tested early boot/menu/new game loading only at this checkpoint.",
+    "Disk reader concurrency/cancellation, physical UMD performance and actual PSP not certified.",
+    "New glyph aliases not individually visually tested; original textures preserved.",
+    "Exact tested extension source retained; portable entrypoint path-only changes not independently rerun.",
+    "Historical graphics/system/Windows installer remain separate. No game binaries distributed."
+  ]
+}

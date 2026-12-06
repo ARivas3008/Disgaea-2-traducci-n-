@@ -31,3 +31,7 @@ La observación de japonés pendiente se refiere al guion narrativo, no a los no
 ### Punto de recuperación canónico V94
 
 Iniciar toda nueva integración desde `BASE_CANONICA.md` y `rom_hacking/v94_canonical/QA_CANONICAL.json`. Conservar el maestro completo, todas las fuentes históricas, los 21 bloques del checkpoint RC07 reproducible y la integración masiva experimental de 910 bloques. No confundir compilación estática con ejecución ni reemplazar RC07 por la candidata que falla por memoria. Los 18 EDAT y PARAM.PBP japoneses están verificados; sus 120 bloques requieren compilación. Las futuras candidatas deben conservar el perfil aprobado y actualizar el inventario individual sin regresiones. Canónica significa base de desarrollo, no autorización de distribución.
+
+### Continuidad RC08
+
+Conservar la base canónica original y continuar desde `rom_hacking/v94_rc08/README.md`: banco en disco, 910 bloques conservados y 1035/1704 estáticos. No volver al banco residente masivo. Los 669 pendientes y DLC requieren reinserción/QA. Mantener métricas y fuente aprobadas.
