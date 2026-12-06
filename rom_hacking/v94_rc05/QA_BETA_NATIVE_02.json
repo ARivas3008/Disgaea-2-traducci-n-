@@ -1,0 +1,168 @@
+{
+  "version": "V94-RC05-beta-02-native-stride112",
+  "date": "2026-12-06",
+  "release_allowed": false,
+  "scope": "Local diagnostic ISO, event 101 record 920 first six groups; no cumulative full game or DLC",
+  "source_iso_sha256": "afe3475c3754cf1fc4170798ee36213b4434d5c4c2e585b91e3917962a6ddc55",
+  "source_elf_sha256": "630631c2df14612c6e005920c128e655894f6f08787ab2a58f022775d6c47a77",
+  "editorial": {
+    "master_blob": "95feb2905f2f15e8c5ab4dd67d56ef2b9c945a45",
+    "event_plan_blob": "7f701d7b97b9bde0630e3bd44d7778bb98e424f1"
+  },
+  "font": {
+    "decoded_start_sha256": "2a28bec4aa43af44355e6f1a29c713dd85f3009893e2cae3d0f50778b22b3657",
+    "compressed_start_sha256": "1722392bb16759fc970ba82b80e3e6b4f0f318778841c6590451b27bc1894f99",
+    "compressed_bytes": 4937285,
+    "roundtrip": true,
+    "all_rc04_font_hashes_exact": true
+  },
+  "renderer": {
+    "site": "0x088A9D1C",
+    "new_executable_segment": "0x08D3F800",
+    "original_elf_type": "ET_EXEC MIPS32 fixed VA",
+    "persistent_elf_sha256": "196ac67189c1a58ff03b663f7ff8c85beced8164151948716fd58c8740492c07",
+    "row_stride_elf_sha256": "4d82dd746d985a4d7152e2390065611e7a25e3e1fbfb8cd8a55ceb6bb62426a6",
+    "row_stride_instruction_changes": 17,
+    "original_stride_bytes": 56,
+    "new_stride_bytes": 112,
+    "observed_row_addresses": [
+      "0x08BE3054",
+      "0x08BE30C4",
+      "0x08BE3134"
+    ],
+    "source_row_initializer_pc": "0x08890F60",
+    "source_row_initializer_instruction": "sb zero,0x3874(s2)",
+    "producer_stride_sites": [
+      "0x088917C4",
+      "0x088918A4",
+      "0x088918DC",
+      "0x0889193C",
+      "0x08891974",
+      "0x088919D4",
+      "0x08891A0C",
+      "0x08891A6C",
+      "0x08891AA4",
+      "0x08891AD8",
+      "0x08891AFC",
+      "0x08891B20"
+    ],
+    "draw_stride_site": "0x08890074",
+    "row_reset_sites": [
+      "0x08890884",
+      "0x08890888",
+      "0x088917A8",
+      "0x088917AC"
+    ],
+    "storage": "In-place stride expansion; adjacent storage allocation not yet independently proven. Do not certify other contexts or unrestricted rows."
+  },
+  "tests": [
+    {
+      "iso": "3dae13cbbd9450cb64aa29820a9a3839233a808b2e869e099526d16517727c98",
+      "result": "persistent renderer starts, reaches ritual; 56-byte stride corrupts long rows",
+      "evidence": "rc05_second.png",
+      "invalid_accesses_reported": 0
+    },
+    {
+      "iso": "e73ecfe923635535e9647a6d475bcc4e246245e75f3b31cf3d94f0fe2937a8de",
+      "result": "three translated groups fully visible, follow-up original Japanese page visible, no stale row observed",
+      "evidence": [
+        "stride112_first_complete.png",
+        "stride112_second.png",
+        "stride112_mama_final.png",
+        "stride112_jp_next.png"
+      ],
+      "invalid_accesses_reported": 0
+    },
+    {
+      "iso": "10bf646b0a8480d8be5584bf1841442c7562edcae95290d2430bd52ebf4732b4",
+      "result": "clean new game, six groups/13 rows match original editorial text byte for byte in read-only RAM checks, next original Japanese page visible; no temporary hook or cheats",
+      "pack_sha256": "3fb32f3506cf53ad5fd90cebe152158a87e52cd687cfe35c2a4e8755efe5726d",
+      "pack_bytes": 3362798,
+      "talk_bytes": 202732,
+      "original_talk_bytes": 202734,
+      "record_bytes": 3364,
+      "untouched_records": 969,
+      "invalid_accesses_reported": 0,
+      "profile_width_px": 340,
+      "profile_row_bytes_including_nul": 101,
+      "max_tested_payload_bytes": 98,
+      "max_tested_payload_plus_nul": 99,
+      "max_tested_chars": 49,
+      "groups": [
+        {
+          "id": 1,
+          "lines": 1,
+          "payload_bytes": [
+            62
+          ],
+          "image_sha256": "d5fdae9f4cf0b3b95d6828275043fefc8499b6cc2c892fada5b50c7fa7668351"
+        },
+        {
+          "id": 2,
+          "lines": 2,
+          "payload_bytes": [
+            90,
+            56
+          ],
+          "image_sha256": "e7da54b0c76bd1291f45f295b443fc0719cb2c73602a18eafbc12c1bda9a82e3"
+        },
+        {
+          "id": 3,
+          "lines": 2,
+          "payload_bytes": [
+            92,
+            96
+          ],
+          "image_sha256": "ae2c122565034bf4e62140e80315c1f2bcf92ea621fdbc52086d3fb0d3594b5e"
+        },
+        {
+          "id": 4,
+          "lines": 2,
+          "payload_bytes": [
+            96,
+            36
+          ],
+          "image_sha256": "192d2c63f1bb60a71de744dd1582c2d8c8c85c10eee2680b0a30460050301503"
+        },
+        {
+          "id": 5,
+          "lines": 3,
+          "payload_bytes": [
+            84,
+            88,
+            40
+          ],
+          "image_sha256": "a2e256a826b9c48bc4c40077f63f120e5f8a749b1388a46a678a31e1436c6af8",
+          "screenshot_note": "typewriter still animating final glyphs; RAM complete"
+        },
+        {
+          "id": 6,
+          "lines": 3,
+          "payload_bytes": [
+            98,
+            98,
+            38
+          ],
+          "image_sha256": "0e57b81bd84ca8c590c5ab2b3506d3b7283ac9cde3d2ac9c2ee13196b6e147b4",
+          "stable_screenshot_sha256": "8efe035f33d51975cbf41ebb4714e41bb610b3b8f745d7250906c7c40b68eb69"
+        }
+      ],
+      "after_jp_sha256": "4bf77faf6653c66613c6ea2b370bf21ec1edc6b40cc9bbfd78033d18427b2462"
+    }
+  ],
+  "measurement": {
+    "adell_rc04_previous_longest_ink_px": 190,
+    "adell_stride112_longest_ink_px": 323,
+    "crop": "RGB max <95, x 40:403, y205:221",
+    "second_row_ink_px": 190
+  },
+  "emulator": "PPSSPP 1.20.4 Linux, JIT/OpenGL, dummy audio; debugger extraction DumpFileTypes=1 used only to obtain original ELF, disabled for test; no memory writes in final tests",
+  "limits": [
+    "Not complete cumulative patch; six of 35 ritual groups, other scenes, system, graphic and DLC deltas not integrated.",
+    "112-byte stride uses existing adjacent structure storage; need allocation/alias proof or dedicated storage for release. All six groups pass only this scene; cannot claim global safety.",
+    "No test on physical PSP or Windows installer. No complete save/load/reopen test of identical final ISO; clean boots of both stride variants observed.",
+    "No full glyph inventory individually visually certified. Some diagnostic screenshots captured during typewriter animation; stable examples and RAM exactness recorded.",
+    "GitHub reproduction scripts match algorithms and fixed hash inputs; local equivalent scripts actually ran; independently running published wrappers still pending.",
+    "Log shows unrelated PPSSPP version-check DNS and debugger port bind warnings; no observed guest invalid memory or execution errors."
+  ]
+}
