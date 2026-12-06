@@ -71,7 +71,7 @@ def font(start):
 def event(pack,adv,encode,cap):
     need(sha(pack)=="9fdf5b66163047b999d84519a8e26d4c1405a4471d3bed3b1c1b9183f1d68812","Original pack mismatch")
     raw=(HERE.parent/"v92_p05_event101/EVENT101_PLAN.json").read_bytes()
-    need(hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\\0"+raw).hexdigest()=="7f701d7b97b9bde0630e3bd44d7778bb98e424f1","Plan mismatch")
+    need(hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()=="7f701d7b97b9bde0630e3bd44d7778bb98e424f1","Plan mismatch")
     plan=json.loads(raw);need(plan["master_blob"]=="95feb2905f2f15e8c5ab4dd67d56ef2b9c945a45","Master mismatch")
     # Historical plan is pinned; original JP text is checked against native bytes.
     talk=pn.unpack_pack(pack)[plan["resource"]];hdr,off,old=pn.talk_record(talk,920)
@@ -83,7 +83,7 @@ def event(pack,adv,encode,cap):
         pg=layout(g["es"],272,3,adv.__getitem__,encode,cap*2+1)
         need(" ".join(s for p in pg for s in p)==g["es"],"Editorial loss")
         need(g["terminal"] in (2,3) or len(pg)==1,"Unverified continuation control")
-        b=b"\\x02".join(b"".join(b"\\x01"+encode(s)+b"\\0" for s in p) for p in pg)
+        b=b"\x02".join(b"".join(b"\x01"+encode(s)+b"\0" for s in p) for p in pg)
         pieces.extend([old[cursor:start],b]);reverse.append((start+delta,orig,b));delta+=len(b)-len(orig);cursor=end
         pages+=len(pg);lines+=sum(map(len,pg));maxwidth=max(maxwidth,max(sum(adv[c] for c in s) for p in pg for s in p))
     pieces.append(old[cursor:]);new=b"".join(pieces);restored=bytearray(new)
