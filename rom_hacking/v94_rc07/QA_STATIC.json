@@ -1,0 +1,78 @@
+{
+  "version": "V94-RC07 static cumulative diagnostic",
+  "editorial_master_blob": "95feb2905f2f15e8c5ab4dd67d56ef2b9c945a45",
+  "source_pack_sha256": "9fdf5b66163047b999d84519a8e26d4c1405a4471d3bed3b1c1b9183f1d68812",
+  "full_ritual": {
+    "groups": 35,
+    "pages": 35,
+    "pack_sha256": "1a3a98115b19d11678a46bf6c633601977e778a27b62512f03586acbb3d4af0c",
+    "elf_sha256": "57a5878592aadc90ab90355d2b808cccbce08187b6b4f436a170f0df0466c599",
+    "iso_sha256": "1207869fe3687ac03d3337c6bd77cf8244f07c60af31b8e85991065e6319e2ca",
+    "pack_size": 3362798,
+    "talk_size": 202716,
+    "original_talk_size": 202734,
+    "record_size": 3348,
+    "record_growth": 574,
+    "original_doublebyte_growth": 2642,
+    "unchanged_talk_records": 969,
+    "marker": "7F1D",
+    "hook_addr": "0x08D3F850",
+    "hook_site": "0x08891790",
+    "hook_instructions": 106,
+    "marker_collision_check": "01 7F 1D absent from original SCRIPTPACK and RC04 decoded START"
+  },
+  "failed_repack": {
+    "pack_sha256": "12c28993aa425b83f1af08b4ab05b1e7de98002c22ab16c887333495379d5dd6",
+    "iso_sha256": "3a959156ba98f4284e5a60a72e9bab7224905879237e6af4e5e717406baa3e5c",
+    "result": "99 Bad memory access at new game, reject changed member offsets despite fixed total bytes and 2048-byte alignment"
+  },
+  "npc_cumulative": {
+    "pack_sha256": "e936f541cb6115864c32dbec07ab329e308c77beee52be08258265f3cb85c71b",
+    "iso_sha256": "5ca0a87a34755df03a14744f036d595ca946e52fa600b12c5627c46b564021be",
+    "candidates": 31,
+    "inserted": 20,
+    "blocked": 11,
+    "physical_records": 260,
+    "affected_talk_members": 13,
+    "original_member_offsets_preserved": true,
+    "original_pack_size": 3362798,
+    "accepted_records": [
+      344,
+      340,
+      660,
+      809,
+      59,
+      320,
+      823,
+      735,
+      386,
+      599,
+      603,
+      571,
+      725,
+      673,
+      521,
+      550,
+      308,
+      363,
+      299,
+      359
+    ],
+    "talk01_slack": 20,
+    "other_12_modified_members_slack": 2
+  },
+  "inventory": {
+    "total": 1704,
+    "base": 1584,
+    "complete_static": 21,
+    "pending_base": 1563,
+    "pending_dlc": 120
+  },
+  "limits": [
+    "Original offsets and sizes are preserved or reduced; no general expansion of TALK storage solved.",
+    "Compact parser scans back to marker, native behavior and marker collisions outside tested scene/START and DLC require further audit. 112-byte in-place stride not globally certified.",
+    "No GUI Windows installer, all chapters, or DLC. Local equivalents executed; published hash-gated wrappers not independently run end-to-end due to local GitHub access limitation.",
+    "Historical integrations not yet all merged; static count is actual RC07 diagnostic only."
+  ],
+  "release_allowed": false
+}
