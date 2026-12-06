@@ -24,4 +24,4 @@ Compilación ejecutada: 910/1704 bloques insertados, 6008 registros físicos en 
 
 Los 18 EDAT y PARAM.PBP japoneses se localizaron y verificaron por hash; no se distribuyen. Siguiente trabajo: banco con memoria acotada, controles nativos, glifos faltantes, alineaciones y DLC. Mantener cobertura individual, sin omitir texto para caber.
 
-Ver rom_hacking/v94_canonical/QA_CANONICAL.json. El informe individual completo de 1704 claves se genera con el compilador masivo. No publicar ISO, EDAT originales ni instalador de producción hasta superar AGENTS.
+Ver rom_hacking/v94_canonical/QA_CANONICAL.json. El inventario NARRATIVE_INTEGRATION_INVENTORY.json contiene las 1704 claves, cotejadas contra el resultado local, y distingue RC07 de la compilación masiva. No publicar ISO, EDAT originales ni instalador de producción hasta superar AGENTS.
