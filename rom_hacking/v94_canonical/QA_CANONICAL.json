@@ -1,0 +1,87 @@
+{
+  "version": "V94-CANONICAL",
+  "release_allowed": false,
+  "source_master_git_blob": "95feb2905f2f15e8c5ab4dd67d56ef2b9c945a45",
+  "source_iso_sha256": "afe3475c3754cf1fc4170798ee36213b4434d5c4c2e585b91e3917962a6ddc55",
+  "checkpoint": {
+    "iso_sha256": "5ca0a87a34755df03a14744f036d595ca946e52fa600b12c5627c46b564021be",
+    "pack_sha256": "e936f541cb6115864c32dbec07ab329e308c77beee52be08258265f3cb85c71b",
+    "elf_sha256": "57a5878592aadc90ab90355d2b808cccbce08187b6b4f436a170f0df0466c599",
+    "start_sha256": "1722392bb16759fc970ba82b80e3e6b4f0f318778841c6590451b27bc1894f99",
+    "rebuilt_from_exact_repository_sources": true,
+    "narrative_keys": 21,
+    "ritual_groups": 35,
+    "npc_keys": 20,
+    "npc_physical_records": 260
+  },
+  "bank_probe": {
+    "iso_sha256": "bb3ac41f00803a3c49ec67548045b423afc8620268ed0145c5a554b1c646fb5a",
+    "pack_sha256": "5704db85b4a857f2b5cb76d9dac09601aedc0b4b6d3615b0ebb968cb6af45988",
+    "elf_sha256": "75f14f9e46f155214ab4a550ccb9a2ea217b67eddc5af2902d1e4136846412a6",
+    "static_keys": 32,
+    "npc_physical_records": 411,
+    "bank_rows": 115,
+    "bank_segment_bytes": 6734,
+    "talk01_free_bytes": 3739,
+    "runtime": {
+      "emulator": "PPSSPP 1.20.4",
+      "ignore_bad_mem_access": false,
+      "ritual_groups_byte_exact": 22,
+      "group_23": "timeout; not certified",
+      "npc_runtime_certified": 0
+    }
+  },
+  "mass": {
+    "iso_sha256": "5f7e536aede17171c2c72bf58977ca5619432c3075fd3bb2921c66329b88e643",
+    "iso_bytes": 856129536,
+    "pack_sha256": "af54a24b7d3d385c3eaf728008834bd7807e568e31233aa4e5c7a3b0616c9b8b",
+    "start_sha256": "415ad9bcf846a15221c98452b92771430c9f69ae692bc14ff90b0fad6cd004dc",
+    "start_decoded_sha256": "7d00a67b80f7229bc76c8fd9303306acc3ca2e572c4977be45d2f350895eab66",
+    "elf_sha256": "9e8825325128a59c5967e55f115a7ae0d277fd5d0e59fdfe53a8b1ceb92f6299",
+    "elf_bytes": 1756432,
+    "elf_lba": 417168,
+    "bank_sha256": "50691f4499f902f042cb467c248ce115c9456770062b1efe2b12a51cf17d9ba3",
+    "bank_rows": 2817,
+    "bank_data_bytes": 121511,
+    "bank_segment_bytes": 145231,
+    "static_keys": 910,
+    "physical_records": 6008,
+    "pack_records": 5613,
+    "start_records": 395,
+    "prior_keys_preserved": 21,
+    "pending_base": 674,
+    "pending_dlc": 120,
+    "runtime": "FAIL: contiguous 81920-byte allocations for Atrac3 Play Thread and Ss PlayThread; NO_MEMORY and UNKNOWN_THID. Cause not isolated. Do not promote.",
+    "blocked_reasons": {
+      "dynamic_controls": 194,
+      "native_terminal_9": 10,
+      "opaque_boundary": 206,
+      "native_row_inventory": 42,
+      "native_terminal_10": 1,
+      "blank_filler": 7,
+      "native_terminal_20": 61,
+      "native_terminal_11": 1,
+      "missing_music_glyph": 4,
+      "missing_bracket_glyph": 96,
+      "editorial_turn_mismatch": 52,
+      "dlc_not_integrated": 120
+    }
+  },
+  "original_dlc": {
+    "archive": "ULUS10461.7z",
+    "folder": "ULJS00183",
+    "edat_count": 18,
+    "variants": 5,
+    "all_edat_and_inner_START_hashes_verified_against": "rom_hacking/v93_s01/apply_system.py VARIANTS",
+    "param_pbp_verified": true,
+    "param_pbp_sha256": "84f9786496dd920b45c68d8b09be96bfaa4886a768193ee38e6272319dbf60d6",
+    "integration": "not yet performed"
+  },
+  "individual_ledger_committed": false,
+  "limitations": [
+    "Full editorial master is in Git; not all native blocks integrated.",
+    "Mass bank RAM lifecycle, HI/LO and cancellation safety need audit.",
+    "Historical system/graphic/DLC recipes retained, not merged into checkpoint.",
+    "No production installer, playthrough or distribution ISO/EDAT."
+  ]
+}
