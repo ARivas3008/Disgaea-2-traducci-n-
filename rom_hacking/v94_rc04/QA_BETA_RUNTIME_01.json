@@ -1,0 +1,89 @@
+{
+  "version": "V94-RC04 beta 01",
+  "date": "2026-12-06",
+  "scope": "Runtime differential QA, diagnostic ISO only; not cumulative release",
+  "emulator": "PPSSPP 1.20.4 Linux, OpenGL, JIT, SDL dummy audio; launch ELF directly via bundled loader to bypass AppRun audio initialization failure",
+  "tests": [
+    {
+      "variant": "original",
+      "sha256": "afe3475c3754cf1fc4170798ee36213b4434d5c4c2e585b91e3917962a6ddc55",
+      "result": "prologue reached",
+      "bad_memory": 0,
+      "invalid_jump": 0
+    },
+    {
+      "variant": "font only",
+      "sha256": "29552fcd64a090896ae8dc3195048c1f9d5e5dcdf3aa23536db6f70d1160b6b9",
+      "result": "prologue reached",
+      "bad_memory": 0,
+      "invalid_jump": 0
+    },
+    {
+      "variant": "expanded SCRIPTPACK only",
+      "sha256": "9b8c14935628a4140001d7c743aafd6b357d8885aa664d919fbec561920351d3",
+      "result": "new game memory errors",
+      "bad_memory": 99,
+      "invalid_jump": 0
+    },
+    {
+      "variant": "RC04 diagnostic full event",
+      "sha256": "4ff4463999e6081f60254f6a3b856de3c74c2647ee234ab4eae9b57fb915809f",
+      "result": "crash at new game",
+      "bad_memory": 99,
+      "invalid_jump": 1,
+      "pc": "08819bf8",
+      "ra": "08825cf0",
+      "destination": "04f35438",
+      "thread": "Atrac3 Play"
+    },
+    {
+      "variant": "RC04 font + historical fixed-size RC03 three-group probe",
+      "sha256": "63b0ab5b32ba6d47f5d3729d31f3663d9bc686fd52c7d97017c8ebfccc4ce44f",
+      "result": "three dialogue groups, four pages, native continuation observed, same portrait and name on continuation",
+      "bad_memory": 0,
+      "invalid_jump": 0,
+      "scriptpack_sha256": "f3a183919c9415798ce8807c1e8448481321f6dc5ddc34f437400c46a1d880c3",
+      "pack_size": 3362798,
+      "record_size": 2995,
+      "talk_size": 202363,
+      "duplicate_alias_records": [
+        254,
+        255,
+        884,
+        887
+      ]
+    }
+  ],
+  "render": {
+    "runtime_hook": "RC03 historical 72 bytes at 0x08801000, jump at 0x088A9D1C; verified original instructions, zero cave and readback; CPU resume request timed out but running game and changed rendering subsequently observed",
+    "first_line_ink_span_px_before": 320,
+    "first_line_ink_span_px_after": 160,
+    "second_line_before": 110,
+    "second_line_after": 55,
+    "measure_method": "480x272 screenshot RGB max channel <95, crop x40:400 y204:258, first 16 rows per line",
+    "visible_text": [
+      "—Oye, ¿de verdad vas a hacerlo?",
+      "No hace falta todo esto. Con que yo encuentre al rey demonio Zenon, basta.",
+      "¡De eso nada! Por más que lo hemos buscado, no hemos dado con él. Ya no nos",
+      "queda otro remedio."
+    ],
+    "observations": "Visible ¿ and ¡, v in verdad and vas, narrow l and i present; no clipping in sampled pages; line use still limited by 27-character cap and hook temporary. No per-glyph runtime certification."
+  },
+  "evidence_sha256": {
+    "newgame2.png": "814bbbfb2d9f4318131b9d8f99780389dd9bbecd6cb6fc93f99cdbb5e0e5695d",
+    "orig_start.png": "ab35ffb344fd6d9d8e17b9334cec79ff2b5487d31d008db55df82895ace0ff69",
+    "font_prologue.png": "c12b872b8046e0555db61146cd19a17452ea80e78ddd0be23aaaaeb5026983aa",
+    "fixed_first.png": "459fbac34dd55e3f5deed04d5781479d56793cea7bced7c4ee8592e12cdd6c7e",
+    "fixed_hook_first.png": "e6d4deec51de97680f31ab44047cf5dac637ff196a871bad7e2eea9195851bcb",
+    "fixed_second.png": "05862e522f1ccc32ad5a5dbbfbca946922063fb569c1fad3b592d42b84d75057",
+    "fixed_mama1.png": "168a912111610dc1b5cce6da3fab312d0694364d8189f711d4a087fbdac75e5b",
+    "fixed_mama2.png": "6d93b3523a2bfcfa7560a51f2ae06f336261bc23c496028a320ee0e315003f16"
+  },
+  "limits": [
+    "Physical ISO capacity is insufficient proof of runtime capacity. Exact overflowing allocation still unverified.",
+    "Full event fails; remaining 32 groups not validated; no 40-character row runtime test.",
+    "Temporary RAM hook not persistent EBOOT; no release EXE, DLC or full game tested.",
+    "Evidence PNGs and raw logs packaged separately in conversation ZIP; no original ROM assets published."
+  ],
+  "release_gate": "FAIL, do not distribute"
+}
