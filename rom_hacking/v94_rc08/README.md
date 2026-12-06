@@ -13,3 +13,9 @@ Generar MASIVA.iso y QA.json con v94_canonical/build_mass_narrative.py. Después
     python rom_hacking/v94_rc08/disk_bank.py SALIDA/staging.iso RC08_1035.iso --qa QA_EXT.json
 
 No ejecutar staging con banco residente. Se conserva el script local probado y el punto de entrada portable con cambios de rutas únicamente. Consultar QA_RC08.json e inventario. Resolver controles y alineaciones pendientes; conservar presentación aprobada y maestro íntegro.
+
+## Incidencia visual de la ampliación y corrección de alineación
+
+La variante de 1035 llega al ritual y recupera exactamente los bytes de la primera fila; sin embargo, los glifos aparecen corruptos. Se identificó FontB a un offset no múltiplo de 4. El diagnóstico `align_start.py` añade 3 bytes nulos al final de TALK00, conserva el contenido de todos los registros y los otros 20 miembros, y restaura alineación de 16 bytes de FontB. El resultado ha arrancado en PPSSPP, pero falta certificar visualmente el diálogo y revisar igualmente las variantes DLC. Mantener la variante 910 como referencia de ejecución parcial, no como versión final.
+
+    python rom_hacking/v94_rc08/align_start.py RC08_1035.iso RC08_1035_aligned.iso

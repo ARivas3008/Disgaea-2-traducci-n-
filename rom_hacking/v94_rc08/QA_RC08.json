@@ -121,7 +121,11 @@
       "menu": true,
       "new_game_loading": true,
       "dlc_runtime_certified": false,
-      "full_narrative_runtime_certified": false
+      "full_narrative_runtime_certified": false,
+      "ritual_reached": true,
+      "first_row_ram_exact": true,
+      "disk_read_errors": 0,
+      "visual_regression": "Corrupt glyphs on first dialog despite exact row bytes; FontB member start unaligned. Do not certify."
     }
   },
   "limits": [
@@ -130,5 +134,18 @@
     "New glyph aliases not individually visually tested; original textures preserved.",
     "Exact tested extension source retained; portable entrypoint path-only changes not independently rerun.",
     "Historical graphics/system/Windows installer remain separate. No game binaries distributed."
-  ]
+  ],
+  "alignment_candidate": {
+    "iso_sha256": "203b3904094ccbf0a17aa540bce680c38bcbbcb43718d22e3042329c367d4f54",
+    "start_sha256": "2f4d7960d779c0a3fe351e154494849b7df6e8da2cb09dd23234c6e5bbda44cf",
+    "start_decoded_sha256": "4b964bea12c11d104737ea57a3937a79c53179ebf92d345e3b72da49cde68e45",
+    "talk_padding": 3,
+    "old_font_offset": 8894445,
+    "new_font_offset": 8894448,
+    "unchanged_non_talk_members": 20,
+    "booted_in_ppsspp": true,
+    "visual_fix_certified": false,
+    "dlc_alignment_pending": true,
+    "release_allowed": false
+  }
 }
