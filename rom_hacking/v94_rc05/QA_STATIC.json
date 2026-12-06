@@ -1,0 +1,66 @@
+{
+  "version": "V94-RC05 static diagnostic",
+  "source_iso_sha256": "afe3475c3754cf1fc4170798ee36213b4434d5c4c2e585b91e3917962a6ddc55",
+  "source_git_blob": "b08531b40fae0ba3a1d032d9b63dbc1a327db872",
+  "local_source_git_blob": "b08531b40fae0ba3a1d032d9b63dbc1a327db872",
+  "font_metrics_sha256": "93c34ea362c9db7b3be4651d814c08cf054ad92e3666a9d3c7eb60687fafa3a5",
+  "font_indices_sha256": "6e369bd16085fc03caae0a2c0f9a4d25295ca7acfb2e202206d1e8543abd6a89",
+  "mapped_glyphs": 118,
+  "variants": [
+    {
+      "width_px": 272,
+      "row_bytes": 81,
+      "pages": 3,
+      "lines": 6,
+      "pack_sha256": "9ca3388735f75337f22be716a7bfd4ae91e1f9c264868e96d02a364524bd6880",
+      "adell_lines": [
+        "No hace falta todo esto. Con que yo",
+        "encuentre al rey demonio Zenon, basta."
+      ],
+      "adell_widths": [
+        251,
+        268
+      ]
+    },
+    {
+      "width_px": 340,
+      "row_bytes": 101,
+      "pages": 3,
+      "lines": 5,
+      "pack_sha256": "e76dd0249302ea59fecbdbcb67d9ae6aaa5a9c14a736b4ffc0e80a46c77aa29d",
+      "adell_lines": [
+        "No hace falta todo esto. Con que yo encuentre",
+        "al rey demonio Zenon, basta."
+      ],
+      "adell_widths": [
+        326,
+        193
+      ],
+      "longest_line_bytes_including_nul": 97,
+      "longest_line_px": 336
+    }
+  ],
+  "pack_size": 3362798,
+  "talk_size": 202362,
+  "record_size": 2994,
+  "unchanged_records_verified": 969,
+  "original_nontext_reversal": true,
+  "deterministic_build": true,
+  "negative_tests_passed": [
+    "double space",
+    "native control",
+    "indivisible word exceeding bytes",
+    "unknown glyph",
+    "incorrect font",
+    "incorrect pack"
+  ],
+  "previous_pages": 4,
+  "previous_lines": 9,
+  "limits": [
+    "Candidate profiles not runtime certified; 340 px chosen below reference 356 px, not certified native width.",
+    "Local binary packs built for three original groups only. Font textures and executable not included in those packs; RC04 corrected metric tables exactly reproduced from original START.",
+    "No persistent executable hook yet; original ISO booted in PPSSPP but long-row probe not yet executed.",
+    "No accumulated ISO or standalone Windows executable; do not distribute."
+  ],
+  "release_allowed": false
+}
