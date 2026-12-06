@@ -38,3 +38,9 @@ Estado: **bloqueado para ejecución nueva; no candidato distribuible**. Base: co
 | Variantes DLC |5|5 reconstruidas estáticamente|0 documentados aquí|0|ND|5|0% documentado|
 
 ND = no determinado; no sustituir registros físicos por bloques editoriales. Pruebas nuevas PPSSPP: 0. Capturas nuevas: 0. No publicar EXE mientras falten pruebas limpias y Windows. No modificar créditos ni gráficos de Axel.
+
+## Reproducción estática
+Desde raíz del repositorio: `node reportes/v94/check_hook.cjs`. La lógica equivalente se ejecutó en este turno sobre los bytes recuperados; el CLI Node publicado no se ejecutó localmente por ClientError. La prueba no certifica registros vivos, relocaciones, loader ni el render completo.
+
+## Partidas externas
+Se localizó un índice japonés con sección de partidas de 魔界戦記ディスガイア2 PORTABLE: https://www.save-editor.com/bbs/savedata/psp/bbs.cgi . No se descargó ni verificó un save ULJS00183 compatible; ningún archivo se contabiliza como evidencia. El archivo del proyecto ULUS10461.7z tiene identificador nominal de región distinta; no usarlo sin comprobación del contenido y conversión explícitamente validada.
