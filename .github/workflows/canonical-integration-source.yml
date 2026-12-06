@@ -1,0 +1,21 @@
+name: Canonical integration source bundle
+on:
+  push:
+    branches: [v94-canonical-integration]
+jobs:
+  source-bundle:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Bundle exact tracked integration sources (no game binaries)
+        uses: actions/upload-artifact@v4
+        with:
+          name: canonical-integration-sources
+          path: |
+            script/master/
+            rom_hacking/
+            tools/font/
+            tools/recovery/
+            AGENTS.md
+            translation/es/CRITERIOS_Y_GLOSARIO.md
+          retention-days: 1
