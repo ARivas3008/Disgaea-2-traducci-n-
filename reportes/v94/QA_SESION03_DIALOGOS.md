@@ -1,0 +1,23 @@
+# Sesión 03 — Visualización nativa de diálogos (ULJS00183 1.02)
+## Alcance
+PPSSPP 1.20.4. Pruebas controladas del motor en la ISO original y arranque de una ISO diagnóstica independiente. No se recuperó el acumulado RC02. No se modifica main ni el maestro V90-P09.
+## Fuente y renderizador
+Se extrajo START original y se verificaron sus tres miembros FontB contra tools/font/v91_p02/font_recipe.json. Los 42 glifos históricos se reconstruyeron con hashes exactos; 90 alias ASCII y 28 códigos privados adicionales (118 en total). Faltan alias para backslash, ^, acento grave, | y ~; no se certifica cobertura visual completa. Se encontraron en RAM fontB.fnt 0963B240, fontB.ftd 09640D00 y FontB0001.txp 09666BD0, coincidencia byte a byte con originales. Se instalaron tablas, textura y hook RC03 temporal; se restauraron después del ensayo aislado.
+## QA-009 — Duplicación por almacenamiento de fila
+- Prueba: primera frase aprobada del evento 101, “—Oye, ¿de verdad vas a hacerlo?”, 31 caracteres, 62 bytes F0, avance previsto 230 px.
+- Observado: la primera fila muestra el texto y la segunda repite “lo?”. Causa probable: las filas comparten una estructura con paso de 56 bytes; el renderizador recorre hasta cero. La escritura sobrepasa el límite de una fila aunque quepa visualmente.
+- Corrección provisional: restricciones simultáneas de ancho y bytes codificados. Usar 56 bytes de ranura como hipótesis conservadora, máximo 27 códigos dobles (54 bytes más terminador); no es solución definitiva. La primera frase se dibujó íntegra en dos filas, sin la duplicación observada. El ancho candidato 272 no se certifica globalmente.
+- QA-010: en la inyección sobre una escena originalmente de una sola línea se dibujan dos filas, no se demuestra la tercera. Las frases 2 y 3 solo se observaron parcialmente en esas capturas; la página adicional de la tercera se inyectó manualmente, no mediante avance de control nativo. El retrato de Adell es de la escena de prueba, no el hablante editorial de la tercera frase. Nombres japoneses sin modificar.
+- Primera serie de capturas desplazada un caso por latencia de imagen; se repitió con espera y se conservaron las capturas estables verificadas.
+## QA estática
+Nuevo módulo [layout_bounded.py](https://github.com/ARivas3008/Disgaea-2-traducci-n-/blob/v94-rc03-native-recovery/rom_hacking/v94_rc03/layout_bounded.py): 8 casos positivos (4 textos por 2 y 3 filas), conservación exacta de texto y límite de bytes/píxeles; 4 entradas inválidas rechazadas. Adaptación de la lógica voraz P04, no integrada aún en compilador acumulado.
+## ISO diagnóstica
+Se reconstruyó desde el original una ISO local independiente con 42 glifos V91, alias RC03 y 3 grupos de evento 101. SCRIPTPACK preserva tamaño y posición original; 372 bytes de espacio restante en TALK después de alias; START recomprimido con compresor nativo (recompresión original exacta) y reubicado alineado. SHA256 ISO b21fd25d30102958c4d8d385bbf7580727f19032d7e77a0cc083b93a51b08e8a. Arranque y prólogo JP observados, no certificada todavía en ritual. No se distribuye ISO ni se genera EXE.
+## Evidencia
+ZIP local entregado en chat: Disgaea2_QA_V94_sesion03_dialogos.zip, SHA256 e032848098d28f33d51db228c98212dc48f4e0f8c04f8d520a95525905fd6399, CRC verificado. Contiene capturas reales, arneses, fuente del guard y manifiesto. No incluye ISO ni respaldos RAM. Imágenes no publicadas como binarios en GitHub; hashes de referencia:
+- Original: 01_actual.png 6a0710c138abfcab872b0c34410c399b70f100b33e9f5c949261898b01510290
+- Fallo duplicación: 02_frase_es.png 9367cb86ee1bc8d3c127a1c2067cdfeb9fbc790838ef570167463e01f53ce95a
+- Frase corregida: validada_frase_1_p1.png 7d57ac5976ab6959927f7e83b29c55922482a16dbf9c27bcd582635da125aa14
+- Glifos áéíóú ÁÉÍÓÚ ñÑ üÜ ¡¿? —: validada_glifos_p1.png 6efc44144ebe213a60a33f47d168247c6839ce3f18446e5122c7fc1aeab13842
+## Próximo criterio de cierre
+Identificar referencias de almacenamiento, carga, dibujo y revelado progresivo de filas. Ampliar o redirigir búfer de manera segura; demostrar tres filas, ausencia de duplicación y uso del ancho real con texto español desde SCRIPTPACK; validar avance nativo, retrato y nombre. Mantener restaurabilidad. No certificar toda la fuente, ritual ni juego hasta completar pruebas.
