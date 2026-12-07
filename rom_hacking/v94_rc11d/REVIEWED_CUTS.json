@@ -1,0 +1,550 @@
+{
+  "version": "RC11D",
+  "master_blob": "95feb2905f2f15e8c5ab4dd67d56ef2b9c945a45",
+  "method": "Individual source/target semantic alignment. Split at unique space plus exact Spanish phrase; never delete words or native instructions.",
+  "entries": [
+    {
+      "key": [
+        "CM210",
+        "2002222",
+        "talk01_jp.dat",
+        "515",
+        "0x19893"
+      ],
+      "cuts": {
+        "1": [
+          "(¿Guardar"
+        ]
+      }
+    },
+    {
+      "key": [
+        "CMLA1",
+        "1430",
+        "talk00.dat",
+        "1642",
+        "0x39C4D"
+      ],
+      "cuts": {
+        "0": [
+          "¡Maldición",
+          "¡Que salte"
+        ]
+      }
+    },
+    {
+      "key": [
+        "CMLA2",
+        "1419",
+        "talk00.dat",
+        "1618",
+        "0x35902"
+      ],
+      "cuts": {
+        "0": [
+          "¡Maldición",
+          "¡Que salte"
+        ]
+      }
+    },
+    {
+      "key": [
+        "CMLA2",
+        "1420",
+        "talk00.dat",
+        "1620",
+        "0x359FA"
+      ],
+      "cuts": {
+        "0": [
+          "Tal como esperaba"
+        ]
+      }
+    },
+    {
+      "key": [
+        "CMTBE",
+        "1408",
+        "talk00.dat",
+        "1592",
+        "0x32FCF"
+      ],
+      "cuts": {
+        "0": [
+          "¡Yo...!",
+          "¡Y eso"
+        ],
+        "2": [
+          "¡¿Grr?!"
+        ]
+      }
+    },
+    {
+      "key": [
+        "CMTWE",
+        "1437",
+        "talk00.dat",
+        "1594",
+        "0x33137"
+      ],
+      "cuts": {
+        "0": [
+          "N-no..."
+        ]
+      }
+    },
+    {
+      "key": [
+        "DLC04",
+        "1475",
+        "talk00.dat",
+        "1673",
+        "0x42BE8"
+      ],
+      "cuts": {
+        "0": [
+          "No sé dónde",
+          "¡Acabaré"
+        ]
+      }
+    },
+    {
+      "key": [
+        "DLC13",
+        "2668011",
+        "talk00.dat",
+        "889",
+        "0x1682B"
+      ],
+      "cuts": {
+        "0": [
+          "Es tan bonito"
+        ]
+      }
+    },
+    {
+      "key": [
+        "DLC13",
+        "2669011",
+        "talk00.dat",
+        "892",
+        "0x16A80"
+      ],
+      "cuts": {
+        "0": [
+          "Esta espada"
+        ]
+      }
+    },
+    {
+      "key": [
+        "DLC13",
+        "2670011",
+        "talk00.dat",
+        "895",
+        "0x16CD8"
+      ],
+      "cuts": {
+        "0": [
+          "Naturalmente"
+        ]
+      }
+    },
+    {
+      "key": [
+        "DLC13",
+        "2671011",
+        "talk00.dat",
+        "898",
+        "0x16EE7"
+      ],
+      "cuts": {
+        "0": [
+          "¿Eh?"
+        ]
+      }
+    },
+    {
+      "key": [
+        "DLC13",
+        "2672011",
+        "talk00.dat",
+        "901",
+        "0x17140"
+      ],
+      "cuts": {
+        "0": [
+          "Ah, por cierto"
+        ]
+      }
+    },
+    {
+      "key": [
+        "DLC13",
+        "2673011",
+        "talk00.dat",
+        "904",
+        "0x17378"
+      ],
+      "cuts": {
+        "0": [
+          "Uf..."
+        ]
+      }
+    },
+    {
+      "key": [
+        "DLC13",
+        "2674011",
+        "talk00.dat",
+        "907",
+        "0x175BF"
+      ],
+      "cuts": {
+        "0": [
+          "...¡Ah!"
+        ]
+      }
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2002133",
+        "talk01_jp.dat",
+        "362",
+        "0x15C47"
+      ],
+      "cuts": {
+        "0": [
+          "Que les vaya"
+        ]
+      }
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2002674",
+        "talk01_jp.dat",
+        "249",
+        "0x1231F"
+      ],
+      "cuts": {
+        "0": [
+          "Será arduo"
+        ]
+      }
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2677011",
+        "talk00.dat",
+        "954",
+        "0x175ED"
+      ],
+      "cuts": {
+        "0": [
+          "¡Si quieren"
+        ]
+      }
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2678011",
+        "talk00.dat",
+        "957",
+        "0x177B7"
+      ],
+      "cuts": {
+        "0": [
+          "¡Je, je!"
+        ]
+      }
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2679011",
+        "talk00.dat",
+        "960",
+        "0x17AA6"
+      ],
+      "cuts": {
+        "0": [
+          "Aunque el juego"
+        ]
+      }
+    },
+    {
+      "key": [
+        "EXTRA",
+        "4500001",
+        "talk00.dat",
+        "1387",
+        "0x2BA52"
+      ],
+      "cuts": {
+        "0": [
+          "Pero tú"
+        ]
+      }
+    },
+    {
+      "key": [
+        "EXTRA",
+        "4500003",
+        "talk00.dat",
+        "1389",
+        "0x2BB3F"
+      ],
+      "cuts": {
+        "0": [
+          "...¡Es broma!"
+        ]
+      }
+    },
+    {
+      "key": [
+        "EXTRA",
+        "4500004",
+        "talk00.dat",
+        "1390",
+        "0x2BBBA"
+      ],
+      "cuts": {
+        "0": [
+          "¿Cuándo"
+        ]
+      }
+    },
+    {
+      "key": [
+        "EXTRA",
+        "4500005",
+        "talk00.dat",
+        "1391",
+        "0x2BC79"
+      ],
+      "cuts": {
+        "0": [
+          "...Ah"
+        ]
+      }
+    },
+    {
+      "key": [
+        "EXTRA",
+        "4500006",
+        "talk00.dat",
+        "1392",
+        "0x2BCF8"
+      ],
+      "cuts": {
+        "0": [
+          "Su nombre",
+          "¡Eso, ya"
+        ]
+      }
+    },
+    {
+      "key": [
+        "EXTRA",
+        "4500011",
+        "talk00.dat",
+        "1397",
+        "0x2BF60"
+      ],
+      "cuts": {
+        "0": [
+          "Tú no"
+        ]
+      }
+    },
+    {
+      "key": [
+        "EXTRA",
+        "4500029",
+        "talk00.dat",
+        "1415",
+        "0x2C621"
+      ],
+      "cuts": {
+        "0": [
+          "¿Será"
+        ]
+      }
+    },
+    {
+      "key": [
+        "EXTRA",
+        "4600030",
+        "talk00.dat",
+        "1420",
+        "0x2CA32"
+      ],
+      "cuts": {
+        "0": [
+          "¡Pero ahora"
+        ]
+      }
+    },
+    {
+      "key": [
+        "EXTRA",
+        "4600040",
+        "talk00.dat",
+        "1421",
+        "0x2CB56"
+      ],
+      "cuts": {
+        "0": [
+          "¡Siendo así"
+        ]
+      }
+    },
+    {
+      "key": [
+        "EXTRA",
+        "4600052",
+        "talk00.dat",
+        "1423",
+        "0x2CF0D"
+      ],
+      "cuts": {
+        "0": [
+          "¡Hasta entonces"
+        ]
+      }
+    },
+    {
+      "key": [
+        "EXTRA",
+        "4601010",
+        "talk00.dat",
+        "1424",
+        "0x2CFF7"
+      ],
+      "cuts": {
+        "0": [
+          "Si consigues",
+          "¡Que empiece"
+        ]
+      }
+    },
+    {
+      "key": [
+        "EXTRA",
+        "4601111",
+        "talk00.dat",
+        "1434",
+        "0x2D469"
+      ],
+      "cuts": {
+        "0": [
+          "Lo has hecho"
+        ]
+      }
+    },
+    {
+      "key": [
+        "EXTRA",
+        "4605020",
+        "talk00.dat",
+        "1457",
+        "0x2DE2B"
+      ],
+      "cuts": {
+        "0": [
+          "Quiero casarme"
+        ]
+      }
+    },
+    {
+      "key": [
+        "EXTRA",
+        "4605030",
+        "talk00.dat",
+        "1458",
+        "0x2DECC"
+      ],
+      "cuts": {
+        "0": [
+          "...¡Ah!"
+        ]
+      }
+    },
+    {
+      "key": [
+        "EXTRA",
+        "4606010",
+        "talk00.dat",
+        "1512",
+        "0x2F69D"
+      ],
+      "cuts": {
+        "0": [
+          "Si consigues",
+          "¡Que empiece"
+        ]
+      }
+    },
+    {
+      "key": [
+        "EXTRA",
+        "4606111",
+        "talk00.dat",
+        "1522",
+        "0x2FADD"
+      ],
+      "cuts": {
+        "0": [
+          "Ahora mismo"
+        ]
+      }
+    },
+    {
+      "key": [
+        "EXTRA",
+        "4607010",
+        "talk00.dat",
+        "1524",
+        "0x2FCC7"
+      ],
+      "cuts": {
+        "0": [
+          "Si me encuentras",
+          "¡Que empiece"
+        ]
+      }
+    },
+    {
+      "key": [
+        "EXTRA",
+        "4607111",
+        "talk00.dat",
+        "1534",
+        "0x3015B"
+      ],
+      "cuts": {
+        "0": [
+          "¡Toma esto"
+        ]
+      }
+    },
+    {
+      "key": [
+        "EXTRA",
+        "4800010",
+        "talk00.dat",
+        "1471",
+        "0x2E996"
+      ],
+      "cuts": {
+        "0": [
+          "¡Entonces"
+        ]
+      }
+    }
+  ]
+}
