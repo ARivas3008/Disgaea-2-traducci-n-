@@ -1,0 +1,92 @@
+{
+  "version": "V94-RC10E",
+  "scope": "isolated diagnostic of five records, twelve intervention spans; not cumulative",
+  "source_blob": "c15b5a16bb32ba4b2b7afcac9ad6ada99811deed",
+  "master_blob": "95feb2905f2f15e8c5ab4dd67d56ef2b9c945a45",
+  "source_iso_sha256": "afe3475c3754cf1fc4170798ee36213b4434d5c4c2e585b91e3917962a6ddc55",
+  "iso_sha256": "74957f1f52236ee51a1fd9690ee12aff6ccdc3dc5b18427e574576cfc9f52535",
+  "merged_elf_sha256": "9a0d89abc2fb53e2949c7510d2a8ad169a3f850d654369583e066d72b1e21e4c",
+  "bank_sha256": "9f90e419a501fb7f0e5bd5f2175afad76f20f8c87824b0bfb3eb36053bc57fd6",
+  "bank_bytes": 2745,
+  "resident_segment_bytes": 7279,
+  "record_identity_bytes": 3854,
+  "buffer_capacity": 2048,
+  "state": "0x08d40390",
+  "buffer": "0x08d403c0",
+  "entries": 12,
+  "records": 5,
+  "original_scriptpack_unchanged": true,
+  "records_audited": [
+    {
+      "event": 101,
+      "index": 920,
+      "record_sha256": "9e4557f3ce1a57b0d696047b7eaddf44b06c479016471430830fe2bc0e5653b7",
+      "occurrences": 1,
+      "spans": 3,
+      "previously_integrated": true
+    },
+    {
+      "event": 2002141,
+      "index": 369,
+      "record_sha256": "54ee5ed642c4a9b76930827b0d84dd8dba25b65ce23b890da37652284bc03b07",
+      "occurrences": 13,
+      "spans": 3
+    },
+    {
+      "event": 2002142,
+      "index": 371,
+      "record_sha256": "fd65cbc0bc05eb0d05c7a598d86f63b414593224a37884556fabe34360acd185",
+      "occurrences": 13,
+      "spans": 3
+    },
+    {
+      "event": 3014011,
+      "index": 1289,
+      "record_sha256": "56cadcb11ece419ddb2e50dd901e5de3a874967b240ca0ee36377875205ba460",
+      "occurrences": 1,
+      "spans": 1
+    },
+    {
+      "event": 2002041,
+      "index": 141,
+      "record_sha256": "03e9b8d98c627148eeb58c67c258a80665299e21aa500997cbf3e04fe7d07907",
+      "occurrences": 13,
+      "spans": 2,
+      "tutorial_first_span_pages": 6,
+      "tutorial_first_span_rows": 17,
+      "max_width": 339
+    }
+  ],
+  "machine_code_test": {
+    "method": "independent interpreter of generated MIPS instructions with modeled PSP syscall responses, not PPSSPP",
+    "reads": 12,
+    "redirects": 12,
+    "restores": 12,
+    "errors": 0,
+    "cancellations": 0,
+    "registers_and_hi_lo_preserved": true,
+    "ram_payload_exact": true,
+    "failure_injection_passed": [
+      "open",
+      "seek",
+      "short",
+      "checksum",
+      "close"
+    ],
+    "mutated_record_rejected": true,
+    "other_context_preserved": true,
+    "owner_cancellation_passed": true
+  },
+  "limitations": [
+    "RC10D resumed in PPSSPP and new game/prologue observed but target not yet reached during this pass",
+    "RC10E ISO compiled, not runtime certified",
+    "Exact records resident; linear table, not a scalable whole-game index",
+    "One active context, no concurrent translation",
+    "Published wrapper generated from RC10D; local equivalent build executed, wrapper not independently run",
+    "No RC08 migration, no DLC or dynamic control support"
+  ],
+  "prior_static": 1035,
+  "new_cumulative_integrated": 0,
+  "pending": 669,
+  "release_allowed": false
+}
