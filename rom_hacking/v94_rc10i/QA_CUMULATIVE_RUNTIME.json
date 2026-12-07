@@ -1,0 +1,60 @@
+{
+  "version": "V94-RC10I actual cumulative runtime",
+  "candidate_iso_sha256": "9e64f21dbe4cf6d40ecbb2ec1a5cea4d0468016a31afd6b971626f164cf8dd25",
+  "emulator": "PPSSPP 1.20.4",
+  "ignore_bad_mem_access": false,
+  "external_textures": false,
+  "plugins": false,
+  "boot": true,
+  "title": true,
+  "new_game": true,
+  "prologue": true,
+  "event": 101,
+  "record": 920,
+  "visual_groups": [
+    {
+      "group": 1,
+      "rows": 1,
+      "text": "Oye, ¿de verdad vas a hacerlo?",
+      "last_legacy_bank_row_id": 0,
+      "ram_slot_sha256": "beef96822a039b3816e9942024a7b7a1b9e90e884e2cf88a89c0a07b5bcecaf3",
+      "screenshot_sha256": "5b5b0fbf6e0b71152b1c1ab26408e8aa352eac887a39a2ae51ddca277f4dd03f"
+    },
+    {
+      "group": 2,
+      "rows": 2,
+      "last_legacy_bank_row_id": 2,
+      "ram_slot_sha256": "996a2756e98a26080a6d1814059903783bb0aacf9fb7f957a12f3964a90bba49",
+      "screenshot_sha256": "898878f6a52a6250ca2414d8dffbc5a17e3cf5f0c7b42eeaf14bd3208851d30c"
+    },
+    {
+      "group": 3,
+      "rows": 2,
+      "last_legacy_bank_row_id": 4,
+      "ram_slot_sha256": "1f189a08cdd84faa1d0a41e57daf22b209883295c131d06ef11e85cc7f0b955f",
+      "screenshot_sha256": "7348495a1f5181eb288291073324d86695b1faa6e4af22fe3345e1fcb7a2f6a6"
+    }
+  ],
+  "legacy_read_error_counter": 0,
+  "indexed_state_address": "0x08d413c0",
+  "indexed_state": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1380135238,
+    0,
+    0,
+    0,
+    0
+  ],
+  "legacy_ritual_not_redirected": true,
+  "observed_invalid_memory_or_allocation_log_matches": 0,
+  "scope": "three prior groups in actual cumulative candidate; last buffer slot of each checked byte exact; visual correction of previously corrupted ritual demonstrated",
+  "new_overlay_keys_runtime_certified": 0,
+  "dlc_gameplay_certified": false,
+  "release_allowed": false
+}
