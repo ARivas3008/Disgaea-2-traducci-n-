@@ -1,0 +1,38 @@
+name: RC11 source-only reconstruction bundle
+on:
+  push:
+    paths:
+      - '.github/workflows/rc11-source-bundle.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  bundle:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Package tracked source files only
+        run: |
+          python - <<'PY'
+          import subprocess,pathlib,hashlib,json
+          root=pathlib.Path('source-bundle')
+          manifest={}
+          for name in subprocess.check_output(['git','ls-files','-z','rom_hacking','script/master','tools/font']).decode().split('\0'):
+              if not name:continue
+              p=pathlib.Path(name)
+              if p.suffix.lower() not in ('.py','.json','.hex','.cpp','.mjs','.md','.txt','.tsv'):continue
+              b=p.read_bytes()
+              if len(b)>8*1024*1024:continue
+              dst=root/p
+              dst.parent.mkdir(parents=True,exist_ok=True)
+              dst.write_bytes(b)
+              manifest[name]=hashlib.sha1(b'blob '+str(len(b)).encode()+b'\0'+b).hexdigest()
+          (root/'SOURCE_MANIFEST.json').write_text(json.dumps(manifest,indent=2))
+          print(len(manifest),'tracked source files')
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rc11c-source-only
+          path: source-bundle/
+          if-no-files-found: error
+          retention-days: 30
