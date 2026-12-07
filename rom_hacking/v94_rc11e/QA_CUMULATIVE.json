@@ -1,0 +1,66 @@
+{
+  "version": "V94-RC11E",
+  "source_blob": "dac30cd833cf5c7e844e729d1c8feaf54d14dadf",
+  "source_exact_local": true,
+  "prior_iso_sha256": "3192e5784d6120908b38d0dabc04b4fae3580d019f28b50ffdaf16f7ab14efc4",
+  "iso_sha256": "021ca3ad7e4f1ea78ea52c4dbde8be0828c339729378312f17cb7f611306aca5",
+  "elf_sha256": "ded73a6f3dfac3f8e3ac869907dda77c01f7f8cc1ca7a7b4890b606ea03ab868",
+  "pack_sha256": "a135297e2b78e4b0496858a53d21d0dfd4b449e086a5ba5dc9fcb07e9a1e7cbd",
+  "start_sha256": "ec5b60fede1fa4460b4435762a2604f69e858d115fc6b32bdd1f35fd80686ef0",
+  "coverage": {
+    "prior": 1198,
+    "new_base": 12,
+    "new_dlc": 0,
+    "total_static": 1210,
+    "base": 1171,
+    "dlc": 39,
+    "pending": 494
+  },
+  "base": {
+    "menus": 12,
+    "options": 33,
+    "physical_changes": 27,
+    "unchanged_physical_records": 16108,
+    "padding": 2,
+    "original_prompt_page_counts_preserved": true,
+    "max_option_width_px": 173,
+    "max_option_bytes_including_nul": 49,
+    "branch_bytes_reverse_verified": true,
+    "elf_and_banks_byte_exact": true,
+    "font_aligned": true
+  },
+  "dlc": {
+    "edats": 18,
+    "variants": 5,
+    "physical_changes_each": 10,
+    "padding_each": 2,
+    "edat_sha256": [
+      "27c0f6877d2939112ce2dd87631122fbeca825def1848cb900bfef2fbb799826",
+      "e6a95c9f13156f113d031a8d4376f75878a036c1cacffbc3c63bd2f7b3b1746c",
+      "ce2ae35c79d17a5b5ac6c332214985b982f964079a020380437078150639e7e4",
+      "db961097dbcc6f8fe06ebed29ee91146b435548c1e3833d7792f3d38691249d5",
+      "e2abd8d88f6d47587798df7a41336eaa39492dbf6043fe9725a16f7922ab2575"
+    ],
+    "reverse_verified": true,
+    "font_aligned": true
+  },
+  "runtime": {
+    "emulator": "PPSSPP 1.20.4",
+    "boot_log_observed": true,
+    "new_menus_runtime_certified": 0,
+    "dlc_gameplay_certified": false
+  },
+  "remaining": {
+    "opaque_editorial": 208,
+    "row_mismatch": 55,
+    "blank_only_turn": 1,
+    "terminal_12": 3,
+    "filler_capacity": 10,
+    "dynamic": 121,
+    "terminal_20": 37,
+    "turn_mismatch": 56,
+    "Unmapped glyph: 〈": 2,
+    "terminal_-1": 1
+  },
+  "release_allowed": false
+}
