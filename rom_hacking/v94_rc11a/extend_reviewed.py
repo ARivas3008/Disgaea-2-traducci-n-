@@ -28,6 +28,7 @@ def prepare(original,aligned,start,dlc):
     raw=(RH.parent/"script/master/GAME_SCRIPT_MASTER.json").read_bytes()
     need(gitblob(raw)==MASTER,"master pin")
     lookup={(s["id"],*e[:4]):e for s in json.loads(raw)["narrative"]["sections"] for e in s["entries"]}
+    start=start.read_bytes()
     records,prior=bi.cross_payloads(original,start,io.record(original))
     a=assets(decode(start));adv,enc=pl.font_codec(a["fontB.fnt"],a["fontB.ftd"])
     r={n:ac.records(t) for n,t in orig.items()};c={n:ac.records(t) for n,t in cur.items()}
