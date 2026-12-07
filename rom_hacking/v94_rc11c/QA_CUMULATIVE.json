@@ -1,0 +1,108 @@
+{
+  "version": "V94-RC11C",
+  "source_blob": "8d596efbb0f631f20bba4b5e916baeb3b5de0086",
+  "source_exact_local": true,
+  "prior_iso_sha256": "babfdfa47f66e77af63504041d605970103a3f5917fe358add8fd9b4037af97b",
+  "iso_sha256": "c6d09c183f0809aa42a76142cc013a99358a53eefa5000270fdeb92b305df1b4",
+  "elf_sha256": "ded73a6f3dfac3f8e3ac869907dda77c01f7f8cc1ca7a7b4890b606ea03ab868",
+  "pack_sha256": "1e2a1c43373c23c7ff51172d9feede29d1810823bb33f4e9209d40f60fe25fe6",
+  "start_sha256": "ccb8117ff6a18602b9c6a803a9c0df1e6ef27e980542c0d2d9437f37a2c16b3e",
+  "coverage": {
+    "prior": 1068,
+    "new_base": 70,
+    "new_dlc": 4,
+    "total_static": 1142,
+    "base": 1112,
+    "dlc": 30,
+    "pending": 562
+  },
+  "native_analysis": {
+    "dynamic_parser_cases": [
+      {
+        "symbol": "＃",
+        "cp932": "8194",
+        "context_offset": "0xd2fc",
+        "code": "0x08891864"
+      },
+      {
+        "symbol": "＄",
+        "cp932": "8190",
+        "context_offset": "0xd31c",
+        "code": "0x08891900"
+      },
+      {
+        "symbol": "＠",
+        "cp932": "8197",
+        "context_offset": "0xd39c",
+        "code": "0x08891998"
+      },
+      {
+        "symbol": "§",
+        "cp932": "8198",
+        "context_offset": "0xd3dc",
+        "code": "0x08891a30"
+      }
+    ],
+    "fixed_symbols_kept": {
+      "￥": 65,
+      "㍉": 10,
+      "△": 8,
+      "○": 2,
+      "□": 2
+    },
+    "native_symbol_sequence_preserved": true,
+    "bracketed_single_symbol_editorial_notation_rendered_as_original_native_glyph": true,
+    "new_spans": 96,
+    "max_width_px": 340,
+    "special_terminal_page_counts_preserved": true
+  },
+  "base": {
+    "changed_physical_records": 358,
+    "unchanged_physical_records": 15777,
+    "added_tail_padding": 9,
+    "elf_and_banks_byte_exact": true,
+    "font_aligned": true,
+    "all_opaque_bytes_reverse_verified": true
+  },
+  "dlc": {
+    "edats": 18,
+    "variants": 5,
+    "physical_changes_per_variant": 34,
+    "added_tail_padding_each": 13,
+    "prior_dlc_keys_preserved": 26,
+    "edat_sha256": [
+      "410fd11afdf5c6563d01d8c24480ac600f86d69efbc6abfdad2bbd96a6d4fbc7",
+      "fcf0e37ebb455543c513a0ecb6550d02932cef1525f6cba0b30b6b8abaa3f7b9",
+      "9b05d636394b73e5953ea8cbada814b7a690fef69f9b8aeb15ba2433c0b6a1c2",
+      "176f0e7ef049ec3fec7566a0ad52bef19e47d1094b1d80b3ba6b5ecc8dd20a8f",
+      "279ba7943dfb5b17bb47c769af1e668672550a38e07cf7cae30a025691ce4b23"
+    ],
+    "reverse_verified": true,
+    "all_other_assets_equal": true,
+    "font_aligned": true
+  },
+  "blocked": {
+    "opaque": 234,
+    "turns": 59,
+    "inventory": 55,
+    "blank": 33,
+    "terminal": 52,
+    "dynamic": 121,
+    "special_pages": 6,
+    "unmapped_glyph": 2
+  },
+  "runtime": {
+    "emulator": "PPSSPP 1.20.4",
+    "boot_log_observed": true,
+    "opening_title_visible": true,
+    "new_blocks_runtime_certified": 0,
+    "menus_runtime_certified": 0,
+    "dlc_gameplay_certified": false
+  },
+  "limits": [
+    "Static proof does not certify native option selection or fixed-symbol visual appearance.",
+    "Actual dynamic token expansion lengths not yet guarded.",
+    "No release or full game QA."
+  ],
+  "release_allowed": false
+}
