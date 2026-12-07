@@ -1,0 +1,89 @@
+{
+  "version": "V94-RC10C",
+  "scope": "single Spanish intervention; original ISO diagnostic, not RC08 cumulative",
+  "source_overlay_blob": "3382042c8de1cea46312b3f894e1a8f0f88cbb9d",
+  "source_builder_blob": "5fb309d371cf94863fff9436eabdfb0935fe1b81",
+  "master_blob": "95feb2905f2f15e8c5ab4dd67d56ef2b9c945a45",
+  "event_plan_blob": "7f701d7b97b9bde0630e3bd44d7778bb98e424f1",
+  "font_hashes": {
+    "fontB.fnt": "6e369bd16085fc03caae0a2c0f9a4d25295ca7acfb2e202206d1e8543abd6a89",
+    "fontB.ftd": "93c34ea362c9db7b3be4651d814c08cf054ad92e3666a9d3c7eb60687fafa3a5",
+    "FontB0000.txp": "ac47b974c353b9125d14051fe02f57f0a4ed5aa36e1cf2de310349bd05fea150",
+    "FontB0001.txp": "008b14473c40021e223d9b3d85f899b0e9e379ba69c1c4e954606cb0647a8019"
+  },
+  "start": {
+    "bytes": 4937285,
+    "sha256": "1722392bb16759fc970ba82b80e3e6b4f0f318778841c6590451b27bc1894f99",
+    "decoded_sha256": "2a28bec4aa43af44355e6f1a29c713dd85f3009893e2cae3d0f50778b22b3657",
+    "roundtrip": true,
+    "font_offsets_mod16": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "renderer_elf_sha256": "4d82dd746d985a4d7152e2390065611e7a25e3e1fbfb8cd8a55ceb6bb62426a6",
+  "merged_elf_sha256": "3a13a1fbadefe832c47c386c4ad5fa4833ce9c4a373b0ab2902fd68d3414c734",
+  "iso_sha256": "fc7fa15189afa0c933c846a9ddf4f5c1b65b6c00fbd4cf7a34cdc44774a9ec91",
+  "intervention": {
+    "event": 101,
+    "record": 920,
+    "original_span": [
+      85,
+      117
+    ],
+    "terminal": 2,
+    "text": "Oye, ¿de verdad vas a hacerlo?",
+    "width_px": 213,
+    "characters": 30,
+    "row_bytes_with_nul": 61,
+    "bank_bytes": 62,
+    "bank_offset": 1835008,
+    "bank_fnv1a": "0x60fc0f33",
+    "bank_sha256": "0db706ef334563976a8352410a250932fd63d436cd840f2a1766078aefd71ce9",
+    "profile": {
+      "width": 340,
+      "row_bytes": 101,
+      "rows": 3,
+      "stride": 112
+    }
+  },
+  "runtime": {
+    "emulator": "PPSSPP 1.20.4",
+    "boot": true,
+    "title": true,
+    "new_game": true,
+    "prologue": true,
+    "initial_state": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1380135234,
+      0,
+      0,
+      0,
+      0
+    ],
+    "initial_buffer_zero": true,
+    "state_address": "0x08d40300",
+    "buffer_address": "0x08d40330",
+    "span_end": "0x08d4036e",
+    "spanish_visual_verified": false,
+    "read_and_return_verified": false
+  },
+  "notes": [
+    "Local equivalent code executed; published overlay source hash matched. Full repository wrapper not independently executed.",
+    "Exact single original record identity; no scalable index or RC08 migration.",
+    "RC04 and RC05 reproduced byte-for-byte, not global validation.",
+    "No commercial assets published."
+  ],
+  "prior_static": 1035,
+  "new_native_integrated": 0,
+  "pending": 669,
+  "release_allowed": false
+}
