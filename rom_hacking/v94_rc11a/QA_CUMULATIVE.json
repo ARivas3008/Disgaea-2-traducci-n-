@@ -1,0 +1,171 @@
+{
+  "version": "V94-RC11A",
+  "master_blob": "95feb2905f2f15e8c5ab4dd67d56ef2b9c945a45",
+  "source_blob": "8131d290c33ef0cf29330c8dd79f7e67ef04c758",
+  "source_exact_local": true,
+  "prior_iso_sha256": "9e64f21dbe4cf6d40ecbb2ec1a5cea4d0468016a31afd6b971626f164cf8dd25",
+  "prior_rebuilt_from_locked_sources": true,
+  "iso_sha256": "e65622ff846255c20bfd0c712e55fdafaabc469e38bb671bc5181d5d126fcb95",
+  "iso_bytes": 859052032,
+  "elf_sha256": "ded73a6f3dfac3f8e3ac869907dda77c01f7f8cc1ca7a7b4890b606ea03ab868",
+  "index": {
+    "bank_offset": 2359296,
+    "bank_bytes": 4577,
+    "bank_sha256": "c466a8d99042cfb713824114a084c270ff08b811a968b38a08b9b49e6e38bd04",
+    "entries": 23,
+    "records": 7,
+    "resident_bytes": 9764,
+    "capacity": 2048,
+    "nonempty_buckets": 16,
+    "max_bucket_entries": 4,
+    "state": "0x08d413c0",
+    "overlay": "0x08d413f0"
+  },
+  "preservation": {
+    "legacy_bank_byte_exact": true,
+    "legacy_rows": 3776,
+    "prior_indexed_payload_prefix_byte_exact": true,
+    "prior_indexed_bytes": 2745,
+    "prior_talks_equal": true,
+    "pack_sha256": "76eeb69f2f6d5f224cafabec35ed6b065c514fb169d1596412b29f9623ad30fe",
+    "start_sha256": "2f4d7960d779c0a3fe351e154494849b7df6e8da2cb09dd23234c6e5bbda44cf",
+    "old_prefix_reverse_verified": true,
+    "directory_entries": 54,
+    "dlc_aliases_new_records": 0
+  },
+  "new_blocks": [
+    {
+      "key": [
+        "CM521",
+        "503",
+        "talk05_jp.dat",
+        "924",
+        "0x2A696"
+      ],
+      "record_sha256": "53b83a1401e5f30adf68b109ed7e945f65fab799a04ed0f9d4da17855b93ae43",
+      "spans": [
+        [
+          23,
+          87,
+          3
+        ],
+        [
+          104,
+          196,
+          3
+        ],
+        [
+          213,
+          263,
+          3
+        ],
+        [
+          280,
+          344,
+          3
+        ],
+        [
+          361,
+          475,
+          3
+        ],
+        [
+          492,
+          550,
+          3
+        ],
+        [
+          567,
+          659,
+          2
+        ],
+        [
+          670,
+          786,
+          2
+        ],
+        [
+          797,
+          863,
+          3
+        ]
+      ],
+      "rows": [
+        3,
+        2,
+        1,
+        3,
+        3,
+        2,
+        2,
+        3,
+        2
+      ],
+      "max_widths": [
+        328,
+        340,
+        247,
+        321,
+        306,
+        327,
+        319,
+        330,
+        311
+      ],
+      "physical_copies": 1
+    },
+    {
+      "key": [
+        "EXTRA",
+        "1216",
+        "talk12_jp.dat",
+        "950",
+        "0x2DB80"
+      ],
+      "record_sha256": "e917f3f7481ab8f7c964b95182271162939b959c3dc20549d9480d93bc0295d8",
+      "spans": [
+        [
+          85,
+          105,
+          3
+        ],
+        [
+          130,
+          150,
+          3
+        ]
+      ],
+      "rows": [
+        1,
+        1
+      ],
+      "max_widths": [
+        128,
+        128
+      ],
+      "physical_copies": 1
+    }
+  ],
+  "coverage": {
+    "prior": 1039,
+    "new_static": 2,
+    "total_static": 1041,
+    "base": 1015,
+    "dlc": 26,
+    "pending": 663,
+    "new_scenes_runtime_certified": 0
+  },
+  "runtime": {
+    "emulator": "PPSSPP 1.20.4",
+    "boot_log_observed": true,
+    "opening_video_visible": true,
+    "ignore_bad_mem_access": false,
+    "new_scenes_not_reached": true
+  },
+  "limits": [
+    "DLC alignment from RC10I is unchanged as a separate recipe; this turn regenerated unaligned RC08 DLC only for identity exclusion, not a new aligned DLC release.",
+    "No new scenes or menu selections runtime certified.",
+    "No release."
+  ],
+  "release_allowed": false
+}
