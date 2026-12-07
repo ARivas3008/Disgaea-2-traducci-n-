@@ -1,0 +1,93 @@
+{
+  "version": "V94-RC11D",
+  "prior_iso_sha256": "c6d09c183f0809aa42a76142cc013a99358a53eefa5000270fdeb92b305df1b4",
+  "iso_sha256": "3192e5784d6120908b38d0dabc04b4fae3580d019f28b50ffdaf16f7ab14efc4",
+  "elf_sha256": "ded73a6f3dfac3f8e3ac869907dda77c01f7f8cc1ca7a7b4890b606ea03ab868",
+  "pack_sha256": "2243af992195e1440fe0b1f2efa37d9c98f849f37ecdc97b280dea654979e38a",
+  "start_sha256": "697eaec0233d21a88477df3d294ee0340686fa1b3078e5bd4341cbaddb75f4ce",
+  "source_blob": "4157e4844325d2cc04ff530eeea3eb8a9ed44ce9",
+  "reviewed_cuts_blob": "c8712e577e381494a380376a659bf95670018d63",
+  "source_exact_local": true,
+  "source_bundle": {
+    "commit": "8479854fa54e5657b2c0c8c87111e62fcbbeca10",
+    "run": 47919347807,
+    "artifact": 16104941241
+  },
+  "coverage": {
+    "prior": 1142,
+    "new_base": 47,
+    "new_dlc": 9,
+    "total_static": 1198,
+    "base": 1159,
+    "dlc": 39,
+    "pending": 506
+  },
+  "mass_audit": {
+    "pending_examined": 562,
+    "native_row_regex_matches": 14257,
+    "opaque_gaps": 5388,
+    "reviewed_cut_records": 38,
+    "prepared_spans": 164,
+    "span_rows": 320,
+    "native_blank_rows_preserved": 20,
+    "max_width_px": 340,
+    "prior_body_collisions": 0,
+    "competing_body_collisions": 0
+  },
+  "dynamic_audit": {
+    "blocks": 121,
+    "base": 73,
+    "dlc": 48,
+    "occurrences": 401,
+    "symbols": {
+      "＃": 161,
+      "＄": 120,
+      "§": 120
+    },
+    "unique_source_row_templates": 27,
+    "all_source_byte_offsets_and_master_sequence_matched": true,
+    "installed": false
+  },
+  "base": {
+    "physical_changes": 111,
+    "unchanged_physical_records": 16024,
+    "alignment_padding": 4,
+    "elf_and_banks_byte_exact": true
+  },
+  "dlc": {
+    "edats": 18,
+    "variants": 5,
+    "physical_changes_each": 49,
+    "padding_each": 13,
+    "edat_sha256": [
+      "02b4d7836c05d3c04dbed37b3c18b1c7cf7d60cbf921b8c5bd3cc7ca8f11c478",
+      "422b0018e256a4d13b34b018334d73a8d59854cb1daae097e94a95105501db6e",
+      "501d9e7ccbfb01b5cabd072e18899c13a093208219b7494c22b3fdf40801430e",
+      "e0cf04e8bc3d7f6716133ceb41b08aeb2183643d4a12a5a5e2dca06419a37181",
+      "ef183a6f007af6688264147567456f8929feafba1b3d71ca5b219362131ef6c4"
+    ],
+    "reverse_verified": true,
+    "font_aligned": true
+  },
+  "blocked": {
+    "opaque_editorial": 209,
+    "row_mismatch": 55,
+    "blank_only_turn": 1,
+    "terminal_12": 3,
+    "filler_capacity": 10,
+    "dynamic": 121,
+    "terminal_20": 48,
+    "turn_mismatch": 56,
+    "Unmapped glyph: 〈": 2,
+    "terminal_-1": 1
+  },
+  "runtime": {
+    "emulator": "PPSSPP 1.20.4",
+    "boot_log_observed": true,
+    "opening_company_logo_visible": true,
+    "screenshot_sha256": "a7cf017fcd65f572deffa5a913e9ca2820f6c2f466ee097181e1256dfe5cc92a",
+    "new_scenes_certified": 0,
+    "dlc_gameplay_certified": false
+  },
+  "release_allowed": false
+}
