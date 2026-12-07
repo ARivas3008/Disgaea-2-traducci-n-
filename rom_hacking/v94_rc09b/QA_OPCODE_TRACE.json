@@ -1,0 +1,147 @@
+{
+  "version": "V94-RC09B",
+  "baseline": "33f2646df96757560cd58b5a043822321bd65648",
+  "source_blob": "07a2c671e5e9dc13849ed74fd34282f734e98307",
+  "scope": "diagnostic original ISO; no RC08 cumulative changes installed; no translation substitution",
+  "source_iso_sha256": "afe3475c3754cf1fc4170798ee36213b4434d5c4c2e585b91e3917962a6ddc55",
+  "source_elf_sha256": "630631c2df14612c6e005920c128e655894f6f08787ab2a58f022775d6c47a77",
+  "diagnostic_iso_sha256": "a83d432a4929466c3134e47204e13e3afc5e26cc7e748a0a2dc7231b8459c591",
+  "diagnostic_elf_sha256": "114aeacdd08ba18e60e3b6a62d2649adf0607cfabee98e30aba5b60b99bf146c",
+  "hook": {
+    "site": "0x08891574",
+    "return": "0x0889157C",
+    "opcode_read": "0x08891588",
+    "cursor_context_offset": "0xD2B0",
+    "resident_bytes": 4240,
+    "trace_address": "0x08D3F880",
+    "capacity": 256,
+    "entry_bytes": 16
+  },
+  "static": {
+    "source_pack_sha256": "9fdf5b66163047b999d84519a8e26d4c1405a4471d3bed3b1c1b9183f1d68812",
+    "source_start_sha256": "16ee1a4d54e714a4583db53b88574573f3a11074506fb31f77ee822840860b18",
+    "iso_bytewise_equal_outside_ranges": [
+      [
+        0,
+        49314
+      ],
+      [
+        49322,
+        65536
+      ],
+      [
+        1703936,
+        854360064
+      ]
+    ],
+    "excluded_ranges_are_conservative": true
+  },
+  "runtime": {
+    "emulator": "PPSSPP 1.20.4 SDL/OpenGL, Linux",
+    "boot": true,
+    "title": true,
+    "new_game": true,
+    "prologue_visible": true,
+    "trace_header": [
+      9,
+      1380137282,
+      16,
+      256
+    ],
+    "trace_snapshot_sha256": "292b3d3970795b94154399c6d13e04d445fc6457ffac2873c2dc19fa0c48eccf",
+    "trace_matches": 9,
+    "trace_total": 9,
+    "context": "0x08BDF7E0",
+    "first_cursor": "0x09A9EB43",
+    "record_selection_field": 0,
+    "record_selection_is_not_master_record_id": true,
+    "record": {
+      "member": "talk01_jp.dat",
+      "index": 920,
+      "event": 101,
+      "offset": "0x29CEB",
+      "size": 2774,
+      "sha256": "9e4557f3ce1a57b0d696047b7eaddf44b06c479016471430830fe2bc0e5653b7",
+      "match_method": "32-byte live RAM prefix unique in SCRIPTPACK, then nine opcode bytes verified at corresponding record-relative offsets"
+    },
+    "offset_opcode": [
+      [
+        0,
+        9
+      ],
+      [
+        3,
+        11
+      ],
+      [
+        7,
+        100
+      ],
+      [
+        11,
+        11
+      ],
+      [
+        15,
+        5
+      ],
+      [
+        18,
+        4
+      ],
+      [
+        24,
+        14
+      ],
+      [
+        30,
+        24
+      ],
+      [
+        36,
+        11
+      ]
+    ],
+    "observed_invalid_memory_or_allocation_log_matches": 0,
+    "normal_row_opcode_01_observed": false
+  },
+  "static_control_routes": [
+    {
+      "cp932": "8194",
+      "symbol": "＃",
+      "context_offset": "0xD2FC",
+      "branch": "0x08891884"
+    },
+    {
+      "cp932": "8190",
+      "symbol": "＄",
+      "context_offset": "0xD31C",
+      "branch": "0x0889191C"
+    },
+    {
+      "cp932": "8197",
+      "symbol": "＠",
+      "context_offset": "0xD39C",
+      "branch": "0x088919B4"
+    },
+    {
+      "cp932": "8198",
+      "symbol": "§",
+      "context_offset": "0xD3DC",
+      "branch": "0x08891A4C"
+    }
+  ],
+  "controls_dynamic_certified": false,
+  "substitution_installed": false,
+  "prior_integrated_static": 1035,
+  "new_native_integrated": 0,
+  "pending_in_game": 669,
+  "release_allowed": false,
+  "limitations": [
+    "trace only; no opcode 01 captured, no cursor redirection or restoration tested",
+    "selected index field was zero; not a stable master key",
+    "no RC08 alignment fix retest, no cumulative candidate or DLC tested",
+    "four expansion paths inferred by static disassembly; variable values and bounds unverified",
+    "ring buffer overwrites old entries after 256; concurrency not certified"
+  ]
+}
