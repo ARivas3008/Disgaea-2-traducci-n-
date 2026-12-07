@@ -1,0 +1,103 @@
+{
+  "version": "V94-RC11F base-only",
+  "source_blob": "56aa2d8fb3322faef3ff3c85b6c25924adc7ecac",
+  "source_exact_local": true,
+  "prior_iso_sha256": "021ca3ad7e4f1ea78ea52c4dbde8be0828c339729378312f17cb7f611306aca5",
+  "iso_sha256": "c9a49ad3960b31da4da4aad7a7f7e84bd7a42587f2bbc3787f7a07ec2a9c5123",
+  "elf_sha256": "ded73a6f3dfac3f8e3ac869907dda77c01f7f8cc1ca7a7b4890b606ea03ab868",
+  "pack_sha256": "402ceeaa8056bbaff570de673d9f18a81dd650ea8a9247c5e701e350ee71857b",
+  "start_sha256": "830563b41377a459dc1566c886ce773bcbbb9bbfde2e6e492b9c1d541690b6fe",
+  "coverage": {
+    "base_prior": 1171,
+    "base_new": 54,
+    "base_total": 1225,
+    "base_master": 1584,
+    "base_pending": 359,
+    "dlc_unchanged": 39,
+    "dlc_pending": 81,
+    "total_static": 1264,
+    "pending": 440
+  },
+  "inventory": {
+    "prior_pending_base_keys_fnv": "be1ff923",
+    "new_base_keys_fnv": "ef95b5c2",
+    "local_reconstructed_status_sets_matched_published_inventory": true,
+    "master_blob": "95feb2905f2f15e8c5ab4dd67d56ef2b9c945a45"
+  },
+  "batch": {
+    "reviewed_dialogue_blocks": 24,
+    "internal_demo_records": 26,
+    "choice_blocks": 4,
+    "reviewed_dialogue_spans": 132,
+    "internal_demo_spans": 248,
+    "choice_spans": 24,
+    "total_spans": 404,
+    "options": 20,
+    "physical_changes": 112,
+    "unchanged_records": 16023,
+    "base_tail_padding": 6,
+    "max_dialogue_width_px": 340,
+    "original_opaque_bytes_reverse_verified": true,
+    "all_prior_bodies_excluded": true,
+    "elf_and_banks_byte_exact": true,
+    "font_aligned": true,
+    "minimum_pre_padding_member_free_bytes": 8931
+  },
+  "native_analysis": {
+    "choice_slot_stride": 56,
+    "choice_stride_pc": "0x088924ac",
+    "retained_option_limit_including_nul": 55,
+    "typographic_quotes_cp932": [
+      "8167",
+      "8168"
+    ],
+    "numeric_metadata_rows_preserved": 16
+  },
+  "dlc": {
+    "modified_edats": 0,
+    "rc11e_variants_sha256": [
+      "27c0f6877d2939112ce2dd87631122fbeca825def1848cb900bfef2fbb799826",
+      "e6a95c9f13156f113d031a8d4376f75878a036c1cacffbc3c63bd2f7b3b1746c",
+      "ce2ae35c79d17a5b5ac6c332214985b982f964079a020380437078150639e7e4",
+      "db961097dbcc6f8fe06ebed29ee91146b435548c1e3833d7792f3d38691249d5",
+      "e2abd8d88f6d47587798df7a41336eaa39492dbf6043fe9725a16f7922ab2575"
+    ]
+  },
+  "remaining_base": {
+    "opaque_editorial": 153,
+    "dynamic": 73,
+    "row_mismatch": 46,
+    "terminal_20": 37,
+    "turn_mismatch": 35,
+    "filler_capacity": 8,
+    "terminal_12": 3,
+    "Unmapped glyph: 〈": 2,
+    "blank_only_turn": 1,
+    "terminal_-1": 1
+  },
+  "dynamic_base": {
+    "blocks": 73,
+    "occurrences": 241,
+    "symbols": {
+      "＃": 97,
+      "＄": 72,
+      "§": 72
+    },
+    "templates": 20,
+    "installed": false
+  },
+  "runtime": {
+    "emulator": "PPSSPP 1.20.4",
+    "boot_log_observed": true,
+    "new_dialogue_scenes_certified": 0,
+    "new_choices_certified": 0,
+    "new_demo_records_certified": 0
+  },
+  "limitations": [
+    "26 added keys are internal demo/test records, not player-facing story scenes.",
+    "No DLC records updated by user request.",
+    "Native dynamic expansions and selector choices are not certified.",
+    "No full playthrough, production installer, or release."
+  ],
+  "release_allowed": false
+}
