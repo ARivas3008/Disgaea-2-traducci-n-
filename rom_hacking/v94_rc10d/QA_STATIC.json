@@ -1,0 +1,81 @@
+{
+  "version": "V94-RC10D",
+  "scope": "three interventions of original event 101, record 920; isolated diagnostic",
+  "source_blob": "b3b3a73158baca5ac5d5daf82260942edc2db7db",
+  "master_blob": "95feb2905f2f15e8c5ab4dd67d56ef2b9c945a45",
+  "plan_blob": "7f701d7b97b9bde0630e3bd44d7778bb98e424f1",
+  "iso_sha256": "e87674c7b94f4ab41c7f945719cfe2d564634e6ae6e74dc431f4b15124ea450b",
+  "merged_elf_sha256": "ce908022ee79a8516ae69237580d6866d895d717e55031072a6defa16f35e046",
+  "bank_sha256": "16a2397b9d0bb55fc99da4392b785ed0b42cd00f7248fa05ae9ef96151028a26",
+  "bank_bytes": 404,
+  "buffer_capacity": 2048,
+  "resident_segment_bytes": 5871,
+  "state": "0x08d40380",
+  "buffer": "0x08d403b0",
+  "profile": {
+    "width_px": 340,
+    "row_bytes_including_nul": 101,
+    "rows": 3,
+    "stride": 112
+  },
+  "groups": [
+    {
+      "span": [
+        85,
+        117
+      ],
+      "terminal": 2,
+      "widths": [
+        213
+      ],
+      "row_bytes": [
+        61
+      ],
+      "sha256": "0db706ef334563976a8352410a250932fd63d436cd840f2a1766078aefd71ce9"
+    },
+    {
+      "span": [
+        140,
+        212
+      ],
+      "terminal": 3,
+      "widths": [
+        326,
+        193
+      ],
+      "row_bytes": [
+        91,
+        57
+      ],
+      "sha256": "9d087980e49e0e6a658b39f583240a0f995811749b03243dd02115b86b23e85f"
+    },
+    {
+      "span": [
+        248,
+        330
+      ],
+      "terminal": 2,
+      "widths": [
+        323,
+        336
+      ],
+      "row_bytes": [
+        93,
+        97
+      ],
+      "sha256": "c193b00aa67b1681f71d9dd365fecf2e9da2acccb7d046af8028adc292b82928"
+    }
+  ],
+  "scriptpack_unchanged": true,
+  "boot_observed": true,
+  "title_observed": true,
+  "multi_runtime_verified": false,
+  "limits": [
+    "One exact original record, one active context; not a scalable cross-record index",
+    "Local generator source matched published Git blob; full wrapper not independently executed",
+    "No RC08 migration or global coverage change"
+  ],
+  "prior_static": 1035,
+  "new_cumulative_integrated": 0,
+  "release_allowed": false
+}
