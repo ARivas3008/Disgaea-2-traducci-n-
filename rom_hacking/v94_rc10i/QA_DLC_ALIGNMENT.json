@@ -1,0 +1,83 @@
+{
+  "version": "V94-RC10I",
+  "source_blob": "c70898c3895b5701f6927b96a2448a09bfcca374",
+  "variants": [
+    {
+      "range": [
+        0,
+        5
+      ],
+      "source": "552c7bc8bd997c7bc2da9a08e2077800659ff76ac330ecf05d0a114db34a9fd4",
+      "edat": "96bd5955f6617e5d1c4aaee8aba0a7758a3be04dde4605c076ad3c8ba7a9249f",
+      "start": "2cf995cee6cc2c6c003b4cbf50e7ecf7833d020c798ecaebaf266880d941a6a9",
+      "decoded": "16d793cfca05396bc851ea885bdb743972910327a0e5d5ef9e63c4ac7826b0c2",
+      "old_font_offset": 9197162,
+      "new_font_offset": 9197168
+    },
+    {
+      "range": [
+        5,
+        9
+      ],
+      "source": "18c1150b9f4daacf91eb8b89bfc96cdfe6b43c922b5e107c645fb1788e67b20e",
+      "edat": "55904f88d10cd8d398ec53ab2b9c64827c12357b82bddeaf5e5edff6a6256ccd",
+      "start": "3c3e7aaefcc1706f53c68d0a180bde4f46a7f9268be65cfa01ed9b958d60d623",
+      "decoded": "5a5d52cf9238cb7714c788c2e14e46a130d7badd1bf3bbf808ff9a0f2c52cf87",
+      "old_font_offset": 9325066,
+      "new_font_offset": 9325072
+    },
+    {
+      "range": [
+        9,
+        13
+      ],
+      "source": "6b535d411c3eedc27b0bcd1e21ff26278a9ebc734d2010840b1560a88172d478",
+      "edat": "222870173d0b90d0bfecb43b4ebb87444403e65d4652f1cfee7877d519decb14",
+      "start": "4e9060471db96ab3d5668febb5824ee1d91ae89fda516f59657b1959380efa13",
+      "decoded": "47fcbc15d533bebacf863d2eaf2fb8118022be72f7920297af5f23832e0cec48",
+      "old_font_offset": 9397514,
+      "new_font_offset": 9397520
+    },
+    {
+      "range": [
+        13,
+        17
+      ],
+      "source": "a9171f15594d7403b3e84ea2c769349ab371f0336851e6a3e79ff11660a18b47",
+      "edat": "30cc3950a354b0b2f4608f051237eb8011a153bfbbb9135181788068f180ad04",
+      "start": "dd7209474cc1bb1850829afe7e3dd29a4953b549ce36eca3de76ea16beac772e",
+      "decoded": "dce44ff2cc1dde37d75afbad8db354745a38279f99daa4609c4f24275654238e",
+      "old_font_offset": 9467162,
+      "new_font_offset": 9467168
+    },
+    {
+      "range": [
+        17,
+        18
+      ],
+      "source": "915b50223ab9abb0eb63065e56bb1a419129abee62d5e936df394702796b3dd1",
+      "edat": "24414d973765ca27a26ff17b13de83c3513bd99954abfe0ac8777bbeebc561fe",
+      "start": "19b345bade17042ae0e5b80f5dda741a7903503c0812c73b7a7321d89628224f",
+      "decoded": "1d9cf56ccb6be6139c4c517d8216a7f9a15914a2923ec5ddf69026fb7bc7a34b",
+      "old_font_offset": 9533690,
+      "new_font_offset": 9533696
+    }
+  ],
+  "edats": 18,
+  "record_count_per_variant": 1965,
+  "added_padding_per_variant": 6,
+  "unchanged_other_members_per_variant": 20,
+  "all_reverse_verified": true,
+  "param_pbp_sha256": "84f9786496dd920b45c68d8b09be96bfaa4886a768193ee38e6272319dbf60d6",
+  "legacy_dlc_blocks_preserved": 26,
+  "extra_overlay_alias": {
+    "event": 3014011,
+    "index": 1245,
+    "exact_copies_per_variant": 1,
+    "other_three_target_hits": 0,
+    "ritual_hits": 0,
+    "not_counted_as_new_dlc_master_keys": true
+  },
+  "runtime_certified": false,
+  "release_allowed": false
+}
