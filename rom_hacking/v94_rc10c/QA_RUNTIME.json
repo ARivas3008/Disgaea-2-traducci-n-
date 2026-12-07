@@ -1,0 +1,60 @@
+{
+  "version": "V94-RC10C runtime",
+  "source_commit": "0f729a07455753cfb2bf16fd03d1ce4adfa3cbdd",
+  "candidate_iso_sha256": "fc7fa15189afa0c933c846a9ddf4f5c1b65b6c00fbd4cf7a34cdc44774a9ec91",
+  "emulator": "PPSSPP 1.20.4",
+  "event": 101,
+  "record": 920,
+  "span": [
+    85,
+    117
+  ],
+  "text": "Oye, ¿de verdad vas a hacerlo?",
+  "state_address": "0x08d40300",
+  "buffer_address": "0x08d40330",
+  "active": [
+    146667488,
+    162130872,
+    1,
+    0,
+    0,
+    0,
+    162130840,
+    1380135234,
+    0,
+    1,
+    0,
+    0
+  ],
+  "after": [
+    0,
+    162130872,
+    1,
+    1,
+    162130872,
+    0,
+    162130840,
+    1380135234,
+    0,
+    1,
+    0,
+    0
+  ],
+  "buffer_bytes": 62,
+  "buffer_sha256": "0db706ef334563976a8352410a250932fd63d436cd840f2a1766078aefd71ce9",
+  "visual_spanish": true,
+  "visual_original_next": true,
+  "reads": 1,
+  "redirects": 1,
+  "restores": 1,
+  "errors": 0,
+  "cancellations": 0,
+  "local_screenshot_sha256": {
+    "spanish": "6716e5a129e9c4f9b6025a85bc0ab327401331ac3f909c9f7ac0f6b1a524ee1e",
+    "resume": "c8fd7b68bb11f179b1edd7aa5612a56dde02a15239fc3d2ef9a898719185d80f"
+  },
+  "scope": "one Spanish intervention in isolated diagnostic; no RC08 cumulative integration",
+  "prior_static": 1035,
+  "new_cumulative_integrated": 0,
+  "release_allowed": false
+}
