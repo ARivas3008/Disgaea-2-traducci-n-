@@ -1,0 +1,58 @@
+{
+  "version": "V94-RC11B",
+  "prior_iso_sha256": "e65622ff846255c20bfd0c712e55fdafaabc469e38bb671bc5181d5d126fcb95",
+  "iso_sha256": "babfdfa47f66e77af63504041d605970103a3f5917fe358add8fd9b4037af97b",
+  "elf_sha256": "ded73a6f3dfac3f8e3ac869907dda77c01f7f8cc1ca7a7b4890b606ea03ab868",
+  "pack_sha256": "818d15ab4b766b168e52da49952fab4ad7b60453bdeb1475fa2a4705b233a5d6",
+  "start_sha256": "383af869e150c3ecb77318bdb21df32cd780a9ecf2c1d45fe0cb8316e9a50001",
+  "source_blob": "15bb815a03454461918b23e2d947cad34d90e9b0",
+  "dlc_source_blob": "bf7e425152903e5c06141b513751cc3816b6c949",
+  "source_exact_local": true,
+  "coverage": {
+    "prior": 1041,
+    "new_base": 27,
+    "total_static": 1068,
+    "pending": 636,
+    "base": 1042,
+    "dlc": 26
+  },
+  "base": {
+    "menus": 27,
+    "options": 87,
+    "changed_physical_copies": 280,
+    "unchanged_physical_records": 15855,
+    "last_record_padding_bytes": 8,
+    "all_branch_bytes_preserved_by_reverse": true,
+    "both_banks_and_elf_byte_exact": true,
+    "font_aligned": true
+  },
+  "dlc": {
+    "edats": 18,
+    "variants": 5,
+    "base_menu_aliases_each_variant": 2,
+    "unchanged_records_each": 1962,
+    "added_padding_each": 14,
+    "prior_master_keys_preserved": 26,
+    "new_master_keys": 0,
+    "edat_sha256": [
+      "732d8c2c26f2cc1cbf705c1d591d6698e6ef5881f0236ceba82c418a584c87cc",
+      "e546e7b794365e34a9d4e5e7b9c8a802dc690181567af0593904f7c355420f2b",
+      "73acda081db0317e6291804d7b0a2b6bdf66bd184eb1f10c3e37978d5564702a",
+      "ac927873a757355a9bc7d2c47a16230a5f1ac46d2b8a3a5b591af4ec8492e4bb",
+      "8550f88f5cb67d51ee09f72688bd7cb466020f5fb8f8e717d88db2fe542a29d2"
+    ],
+    "reverse_verified": true,
+    "font_aligned": true
+  },
+  "runtime": {
+    "emulator": "PPSSPP 1.20.4",
+    "boot_log": true,
+    "opening_visible": true,
+    "logo_visible": true,
+    "observed_invalid_memory_or_allocation_log_matches": 0,
+    "logo_screenshot_sha256": "c1c849676076cadbf5210e2b0753b21f4be9cb02dcddc77fc003aaecd4fc6b3f",
+    "menus_selected": 0,
+    "dlc_gameplay_verified": false
+  },
+  "release_allowed": false
+}
