@@ -1,0 +1,47 @@
+{
+  "version": "V94-RC10H",
+  "originals_verified": {
+    "iso_sha256": "afe3475c3754cf1fc4170798ee36213b4434d5c4c2e585b91e3917962a6ddc55",
+    "iso_bytes": 854360064,
+    "ppsspp_version": "1.20.4",
+    "appimage_sha256": "661c098e6b7f7610171a57b7c533ce8bba6f2312b71e76d61e850461973eba21",
+    "decrypted_elf_sha256": "630631c2df14612c6e005920c128e655894f6f08787ab2a58f022775d6c47a77",
+    "decrypted_elf_bytes": 1611136,
+    "elf_recovery": "PPSSPP native DumpFileTypes = 1, original Japanese ISO boot",
+    "dlc_archive": "ULUS10461.7z",
+    "dlc_folder": "ULJS00183",
+    "edat_hashes_matched": 18,
+    "embedded_start_hashes_matched": 18,
+    "variants": 5,
+    "param_pbp_sha256": "84f9786496dd920b45c68d8b09be96bfaa4886a768193ee38e6272319dbf60d6"
+  },
+  "renderer_reproduction": {
+    "method": "executed local equivalent of pinned RC05 native and stride112 routines",
+    "renderer_elf_sha256": "196ac67189c1a58ff03b663f7ff8c85beced8164151948716fd58c8740492c07",
+    "stride_elf_sha256": "4d82dd746d985a4d7152e2390065611e7a25e3e1fbfb8cd8a55ceb6bb62426a6",
+    "bytes": 1611280,
+    "stride_patch_words": 17,
+    "reverse_verified": true
+  },
+  "runtime": {
+    "original_iso_boot_log_observed": true,
+    "rc10g_original_eboot_relocation_iso_sha256": "0cbcea0dd732c1245db3a29c9689b956b5bb63119abec68a81713c92d09f72dd",
+    "relocated_original_boot_log_observed": true,
+    "relocated_gameplay_verified": false,
+    "combined_runtime_verified": false
+  },
+  "source_recovery": {
+    "locked_files": 32,
+    "master_blob": "95feb2905f2f15e8c5ab4dd67d56ef2b9c945a45",
+    "indexed_builder_published": true,
+    "rebuild_driver_published": true,
+    "driver_executed": false,
+    "blocker": "local git clone failed: Could not resolve host: github.com; connector can read/write sources but full checkout unavailable in local runtime"
+  },
+  "coverage": {
+    "prior_static": 1035,
+    "pending": 669,
+    "new_cumulative": 0
+  },
+  "release_allowed": false
+}
