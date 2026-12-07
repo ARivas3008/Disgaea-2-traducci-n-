@@ -1,0 +1,133 @@
+{
+  "version": "RC10H",
+  "files": {
+    "script/master/GAME_SCRIPT_MASTER.json": {
+      "git_blob": "95feb2905f2f15e8c5ab4dd67d56ef2b9c945a45",
+      "bytes": 2739628
+    },
+    "rom_hacking/v94_canonical/build_mass_narrative.py": {
+      "git_blob": "285c866f7b23cd711fabb9f71b1809820c397221",
+      "bytes": 8956
+    },
+    "rom_hacking/v94_canonical/bank_engine.py": {
+      "git_blob": "ea4b19d20f48b641cae6be10cb910b15279f30ab",
+      "bytes": 2766
+    },
+    "rom_hacking/v94_canonical/narrative_plan.py": {
+      "git_blob": "48071d3a4f7965ce2ae1314427cf8c2e60e80571",
+      "bytes": 7189
+    },
+    "rom_hacking/v94_canonical/BANK_TEMPLATE.hex": {
+      "git_blob": "abdff5092b8f862dd4965ad295c848861db0ea5d",
+      "bytes": 2225
+    },
+    "rom_hacking/v94_rc07/NARRATIVE_INTEGRATION_INVENTORY.json": {
+      "git_blob": "3ab321cf35accf407c85200b0195417fe55ff564",
+      "bytes": 597203
+    },
+    "rom_hacking/v94_rc07/compact_event101.py": {
+      "git_blob": "57543abd77bd19a9b41bdf00a6c2683c5cc2e849",
+      "bytes": 9122
+    },
+    "rom_hacking/v94_rc05/persistent_layout.py": {
+      "git_blob": "b08531b40fae0ba3a1d032d9b63dbc1a327db872",
+      "bytes": 5685
+    },
+    "rom_hacking/v94_rc05/build_native_stride112.py": {
+      "git_blob": "477e5904ca1ede9b522564303f155b5da55b103d",
+      "bytes": 5234
+    },
+    "rom_hacking/v94_rc04/reconstruct_diagnostic.py": {
+      "git_blob": "49fb941a4d5c854bb9c148d5a8fae91a49a20a1e",
+      "bytes": 6927
+    },
+    "rom_hacking/v94_rc03/bearing_variant.py": {
+      "git_blob": "3736d9f870fda99952ba86ec1ab3c26856595550",
+      "bytes": 2764
+    },
+    "rom_hacking/v94_rc03/probe_doublebyte.py": {
+      "git_blob": "a11f58df50d0b89395efd479406727f997ba2bc8",
+      "bytes": 5286
+    },
+    "rom_hacking/v94_rc03/layout_bounded.py": {
+      "git_blob": "f81c366c7ccf8bae6f1b7ef696f7c97474e2e45d",
+      "bytes": 1507
+    },
+    "rom_hacking/v92_p03/paginate_native.py": {
+      "git_blob": "cf70c0800d863d8d2fbbc8e184889d41fa5b637f",
+      "bytes": 6866
+    },
+    "rom_hacking/v92_p01/compile_master.py": {
+      "git_blob": "51c6b59d8779be6aeb6bd41453277436bef9d576",
+      "bytes": 9037
+    },
+    "tools/font/v91_p02/generar_fuente.py": {
+      "git_blob": "6563883cb9e99c29c6e6acb176dfdcfd74d67d95",
+      "bytes": 7505
+    },
+    "tools/font/v91_p02/font_recipe.json": {
+      "git_blob": "469704559d457ee046ec40176316b58b525574ce",
+      "bytes": 3454
+    },
+    "rom_hacking/v92_p05_event101/EVENT101_PLAN.json": {
+      "git_blob": "7f701d7b97b9bde0630e3bd44d7778bb98e424f1",
+      "bytes": 10282
+    },
+    "rom_hacking/v94_rc06/EDITORIAL_OVERRIDE.json": {
+      "git_blob": "f7dd4119a5dd4ffb5ac24f67ab4443dd007d7faf",
+      "bytes": 645
+    },
+    "rom_hacking/v92_p07_a/QA.json": {
+      "git_blob": "02e3079be93d982a7214bf6e8cd2bc21ad14aa86",
+      "bytes": 6907
+    },
+    "rom_hacking/v92_c09_c10/PLAN.json": {
+      "git_blob": "e241cbcf3b6bd1598f36730f0c87995cbcc3b902",
+      "bytes": 30928
+    },
+    "rom_hacking/v92_c09_c10/START_PLAN.json": {
+      "git_blob": "931b8020a5c6b4e30ee91d73e37963e9310777b8",
+      "bytes": 14200
+    },
+    "rom_hacking/v93_u03/compress_opt.cpp": {
+      "git_blob": "09a91da55ca63a7f998594a3faa04f81c2248712",
+      "bytes": 2215
+    },
+    "rom_hacking/v93_s01/apply_system.py": {
+      "git_blob": "e2457787a7b70e7d2b8fcc24ff1c0b6675beac91",
+      "bytes": 13528
+    },
+    "rom_hacking/start_jp/start_jp_tool.py": {
+      "git_blob": "374b7923c06cb05fd672e0527442fd33ecb3d74f",
+      "bytes": 8212
+    },
+    "rom_hacking/v94_rc08/extend_narrative.py": {
+      "git_blob": "055d9ffe37b4c1b88b25517079871cb4521c129e",
+      "bytes": 10869
+    },
+    "rom_hacking/v94_rc08/disk_bank.py": {
+      "git_blob": "b63df2cdcc065f34e9cfb8a724c6ccdf4a602279",
+      "bytes": 7211
+    },
+    "rom_hacking/v94_rc08/align_start.py": {
+      "git_blob": "d8c7870162822902cb2e0d747ff9769917c2aab0",
+      "bytes": 2212
+    },
+    "rom_hacking/v94_rc10f/indexed_overlay.py": {
+      "git_blob": "32209a798314e4359c184cf7398657bda6f0efff",
+      "bytes": 9438
+    },
+    "rom_hacking/v94_rc10f/build_indexed_probe.py": {
+      "git_blob": "aa774f1d79bc7714a712a2e250cbe7480e39689b",
+      "bytes": 8709
+    },
+    "rom_hacking/v94_rc10f/merge_rc08.py": {
+      "git_blob": "e211f508821dcca3e95bfb53a1bc91079c29e3fb",
+      "bytes": 4409
+    },
+    "rom_hacking/v94_rc10g/audit_coexistence.py": {
+      "git_blob": "a81f1d581aefbef5fc4dc72caf13286527297f47",
+      "bytes": 11560
+    }
+  }
+}
