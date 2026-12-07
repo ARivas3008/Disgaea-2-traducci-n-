@@ -1,0 +1,60 @@
+{
+  "version": "V94-RC10F",
+  "source_blob": "32209a798314e4359c184cf7398657bda6f0efff",
+  "parent_iso_sha256": "74957f1f52236ee51a1fd9690ee12aff6ccdc3dc5b18427e574576cfc9f52535",
+  "iso_sha256": "e39ccdf9ace2994f58dc01461f7d40a7aed03bed92a001a7dfe0bae25af99eb4",
+  "merged_elf_sha256": "0fe3075773b88aa462934ef9ea817a105366da5ec5d14c769137139fa7aa535e",
+  "standalone_hook_elf_sha256": "de80e902613815378f6c7db622e6ed5bf386fee6491c27d9ba602f239a6b2a62",
+  "bank_sha256": "9f90e419a501fb7f0e5bd5f2175afad76f20f8c87824b0bfb3eb36053bc57fd6",
+  "entries": 12,
+  "records": 5,
+  "bank_bytes": 2745,
+  "buffer_bytes": 2048,
+  "resident_segment_bytes": 8355,
+  "index_bytes": 1028,
+  "buckets": 256,
+  "nonempty_buckets": 10,
+  "max_bucket_entries": 2,
+  "configured_entry_limit": 16384,
+  "rc08_compatibility": {
+    "old_segment_start": "0x08d3f800",
+    "old_segment_end_exclusive": "0x08d40704",
+    "new_segment_start": "0x08d41000",
+    "old_bank_start": "0x1c0000",
+    "old_bank_end_exclusive": "0x236000",
+    "new_bank_start": "0x240000",
+    "addresses_disjoint": true,
+    "merge_builder_published": true,
+    "merge_executed_against_real_rc08": false
+  },
+  "machine_code_test": {
+    "method": "local instruction interpreter with modeled PSP I/O and zero-filled uninitialized guest RAM; not PPSSPP",
+    "valid_entries": 12,
+    "redirects": 12,
+    "restores": 12,
+    "registers_hi_lo_preserved": true,
+    "exact_payload": true,
+    "failed_io_cases": [
+      "open",
+      "seek",
+      "short",
+      "checksum",
+      "close"
+    ],
+    "mutated_record_rejected": true,
+    "empty_bucket_rejected": true
+  },
+  "runtime": {
+    "rc10f_ppsspp_verified": false,
+    "rc10d_screenshot_attempt": "display capture failed on current turn; no new visual certification"
+  },
+  "limits": [
+    "RC08 aligned ISO not available in current local workspace; merge builder not executed against it",
+    "full exact identity data remains resident; bucket distribution on 669 pending keys not yet measured",
+    "one active context; no DLC/menu/control certification",
+    "no cumulative additions"
+  ],
+  "prior_static": 1035,
+  "pending": 669,
+  "release_allowed": false
+}
