@@ -1,0 +1,38 @@
+{
+  "version": "V94-RC10A-runtime",
+  "baseline": "329720dffdb0243394db7c74bd5eb0ba8b8eb4a9",
+  "iso_sha256": "61bb776f6a3e5e51199d1a1abf81f0b76a8316a61be81e8d2fd96f4bfaad35d8",
+  "elf_sha256": "04e7f25755a9751477608f5e4625256b014918d106b81904d83e1d0c28f69e25",
+  "state_address": "0x08d3f970",
+  "state_words": [
+    0,
+    162130872,
+    1,
+    1,
+    162130872,
+    0,
+    162130840,
+    1380135216
+  ],
+  "original_entry": "0x09a9eb98",
+  "original_resume": "0x09a9ebb8",
+  "original_span": [
+    85,
+    117
+  ],
+  "original_bytes": 32,
+  "overlay_bytes": 34,
+  "original_terminal": 2,
+  "redirections": 1,
+  "restorations": 1,
+  "cancellations": 0,
+  "ppsspp": "1.20.4",
+  "visual_two_rows": true,
+  "visual_next_dialogue": true,
+  "observed_invalid_memory_or_allocation_log_matches": 0,
+  "scope": "one original Japanese dialogue group; no Spanish font/bank, no cumulative RC08 test",
+  "new_native_integrated": 0,
+  "prior_static": 1035,
+  "pending": 669,
+  "release_allowed": false
+}
