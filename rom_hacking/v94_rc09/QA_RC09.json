@@ -1,0 +1,50 @@
+{
+  "version": "V94-RC09",
+  "master_blob": "95feb2905f2f15e8c5ab4dd67d56ef2b9c945a45",
+  "baseline_commit": "248e26bd57e568be75eff3b4d8941c71c97d3613",
+  "source_blob": "15383374debe0e4e92a833048ce29f469736e894",
+  "test_blob": "566d2a8aca126b22b4c3b066f8e8b18ed57664a4",
+  "local_report_sha256": "3c564ca32876cd8703ce3db2bd97ac728fba9750ecf944babfb71888bd4bf2df",
+  "status_vector_sha256": "90bea1f05cb5ea76eaee16df5ad88ba925055dbd91bde731faab402497b6dd3e",
+  "status_vector_fnv": "1f851bb2",
+  "prior_static": 1035,
+  "new_native_integrated": 0,
+  "pending_in_game": 669,
+  "counts": {
+    "preserved_rc08_static": 1035,
+    "controls_bound_not_executable": 248,
+    "reference_dialogue": 4,
+    "blocked": 388,
+    "reference_choice": 27,
+    "reference_editorial_review": 2
+  },
+  "original_inputs": {
+    "pack_sha256": "9fdf5b66163047b999d84519a8e26d4c1405a4471d3bed3b1c1b9183f1d68812",
+    "start_sha256": "16ee1a4d54e714a4583db53b88574573f3a11074506fb31f77ee822840860b18",
+    "dlc_edat_verified": 18,
+    "dlc_variants": 5,
+    "param_pbp_verified": true
+  },
+  "analyzed": {
+    "native_rows": 13006,
+    "opaque_gaps": 4631,
+    "control_occurrences_bound": 611,
+    "control_blocks_base": 184,
+    "control_blocks_dlc": 64,
+    "reference_spans": 134,
+    "choice_spans": 114
+  },
+  "unit_tests": {
+    "passed": 7,
+    "failed": 0,
+    "environment": "local Python; reference model only"
+  },
+  "native_hook_installed": false,
+  "release_allowed": false,
+  "limitations": [
+    "33 blocks have reference replacements only; 2 require editorial alignment review. Menu rendering and special terminals not certified.",
+    "248 blocks have bound symbols, not executable replacements; their semantics and dynamic widths remain unresolved.",
+    "388 blocks remain blocked at analysis stage.",
+    "No new ISO built, no PPSSPP retest, RC08 visual alignment fix remains unverified. Source does not modify the prior binaries."
+  ]
+}

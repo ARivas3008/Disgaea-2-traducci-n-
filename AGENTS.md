@@ -35,3 +35,7 @@ Iniciar toda nueva integración desde `BASE_CANONICA.md` y `rom_hacking/v94_cano
 ### Continuidad RC08
 
 Conservar la base canónica original y continuar desde `rom_hacking/v94_rc08/README.md`: banco en disco, 910 bloques conservados y 1035/1704 estáticos. No volver al banco residente masivo. Los 669 pendientes y DLC requieren reinserción/QA. Mantener métricas y fuente aprobadas.
+
+### Continuidad RC09: sustitución por intervención
+
+Usar `rom_hacking/v94_rc09/runtime_overlay.py` como modelo de referencia del despacho por identidad del registro y cursor exacto. Los 33 planes de referencia y 248 enlaces de controles no son integración nativa; no incrementar la cobertura de 1035 hasta instalar y probar el hook MIPS y validar sus resultados. Conservar bytes opacos, acciones de menú, paginación proporcional, banco en disco y maestro completo. Mantener la rama canónica original intacta.
