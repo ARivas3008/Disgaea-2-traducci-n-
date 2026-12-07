@@ -1,0 +1,146 @@
+{
+  "version": "V94-RC10I cumulative",
+  "source_recovery": {
+    "workflow_commit": "da138759b7d0ad587e47d1ea883388c10a12e741",
+    "workflow_run": 47882906137,
+    "artifact_id": 16089115649,
+    "source_lock_files_verified": 32,
+    "layout_regression_run": 47882905946,
+    "layout_regression": "success",
+    "historical_rebuild_driver_executed": true
+  },
+  "checkpoints": {
+    "mass": "5f7e536aede17171c2c72bf58977ca5619432c3075fd3bb2921c66329b88e643",
+    "extended": "20acd7f23d773c32614e3fab0e823acb0b917da33ba954dbbc471932a1cddaab",
+    "rc08": "ad0be012a3a376df0287f921c3e42786351848e73ff34c1625edf714af915711",
+    "aligned": "203b3904094ccbf0a17aa540bce680c38bcbbcb43718d22e3042329c367d4f54",
+    "rc04_start": "1722392bb16759fc970ba82b80e3e6b4f0f318778841c6590451b27bc1894f99",
+    "rc10f": "e39ccdf9ace2994f58dc01461f7d40a7aed03bed92a001a7dfe0bae25af99eb4"
+  },
+  "candidate": {
+    "iso_sha256": "9e64f21dbe4cf6d40ecbb2ec1a5cea4d0468016a31afd6b971626f164cf8dd25",
+    "iso_bytes": 859049984,
+    "elf_sha256": "b44883d5b219a206bcaefeb8abdbdc359433291a74529b413f91deb7e0206f03",
+    "pack_sha256": "76eeb69f2f6d5f224cafabec35ed6b065c514fb169d1596412b29f9623ad30fe",
+    "start_sha256": "2f4d7960d779c0a3fe351e154494849b7df6e8da2cb09dd23234c6e5bbda44cf",
+    "legacy_bank_sha256": "3a3a231073400004ea5faff37f0bdd0e82d189714835561d37a994b67f558889",
+    "indexed_bank_sha256": "9f90e419a501fb7f0e5bd5f2175afad76f20f8c87824b0bfb3eb36053bc57fd6",
+    "legacy_rows": 3776,
+    "legacy_bank_byte_exact": true,
+    "pack_byte_exact": true,
+    "start_byte_exact": true,
+    "iso_directory_entries": 54,
+    "old_prefix_reverse_verified": true,
+    "new_lba": 418304,
+    "old_lba": 417168,
+    "resident_segments": [
+      {
+        "va": "0x08d3f800",
+        "bytes": 3844
+      },
+      {
+        "va": "0x08d41000",
+        "bytes": 8355
+      }
+    ],
+    "indexed_state": "0x08d413c0"
+  },
+  "coverage": {
+    "master_total": 1704,
+    "prior_base_verified_by_record_hash": 1009,
+    "prior_dlc_verified_by_record_hash": 26,
+    "dlc_variants_each_verified": 5,
+    "prior_total_preserved": 1035,
+    "earlier_910_record_hashes_preserved": 910,
+    "new_overlay_keys_installed_static": 4,
+    "new_overlay_spans": 9,
+    "new_overlay_base_copies": 40,
+    "compiled_static_total": 1039,
+    "remaining_uninstalled": 665,
+    "new_overlay_keys_runtime_certified": 0,
+    "legacy_ritual_excluded_by_identity": true,
+    "new_keys": [
+      [
+        "CM110",
+        "2002141",
+        "talk01_jp.dat",
+        "369",
+        "0x15DD4"
+      ],
+      [
+        "CM210",
+        "2002142",
+        "talk01_jp.dat",
+        "371",
+        "0x15EC7"
+      ],
+      [
+        "EXTRA",
+        "3014011",
+        "talk00.dat",
+        "1289",
+        "0x2851A"
+      ],
+      [
+        "CM121",
+        "2002041",
+        "talk01_jp.dat",
+        "141",
+        "0xE455"
+      ]
+    ]
+  },
+  "fixture": {
+    "source_blob": "09c2978f92ea1f1e3476ab2f9ed62deef5de7350",
+    "aligned_iso": "7ddc30e1effcee692e2a10c1b36b9bb4d0b90a8a0018f6606998744c892ba1ae",
+    "misaligned_iso": "2ddb7b003425a0ec385101453f7f55ade8af0b6764afda489808132625c37302",
+    "combined_elf": "9843475fc0c7f589c827ba248b7d5d7f7275e97dffaedecdd2d256e26d79357a",
+    "same_pack_and_elf": true,
+    "misaligned_font_offsets_mod16": 13,
+    "aligned_font_offsets_mod16": 0,
+    "misaligned_menu_corrupt": true,
+    "aligned_second_group_visual": true,
+    "aligned_legacy_buffer_exact": true,
+    "aligned_new_buffer_exact": true,
+    "aligned_new_state_after": [
+      0,
+      162135038,
+      1,
+      1,
+      162135038,
+      0,
+      162134966,
+      1380135241,
+      0,
+      1,
+      0,
+      0
+    ],
+    "legacy_read_errors": 0,
+    "original_next_dialogue_visible": true,
+    "local_screenshot_hashes": {
+      "aligned_second": "c3098d08298124cadb4fa451d8c87da4be87ce295552a7fbf80f22410c0001ca",
+      "aligned_resume": "6900c984c4b3ff7bffda7ba61a517c49a0b6799cb13a274b35f24b0d6c654465",
+      "misaligned_menu": "f0b8a8277818415b07c9f5e0715cf738a19deef7923b879356bf873f4454e57d"
+    }
+  },
+  "cumulative_runtime": {
+    "emulator": "PPSSPP 1.20.4",
+    "ignore_bad_mem_access": false,
+    "texture_replacements": false,
+    "plugins": false,
+    "boot": true,
+    "title": true,
+    "new_game": true,
+    "prologue": true,
+    "menu_screenshot_sha256": "ffccef6401e0faf07e457782f9fe3dbae37704c2569dafea0db12f6a26a0ec35",
+    "new_key_runtime_certified": false
+  },
+  "limitations": [
+    "Static coverage includes four new overlay keys; the four scenes have not yet been played in the cumulative candidate.",
+    "Fixture is single-span and not the full indexed engine.",
+    "DLC alignment statically reversible; DLC gameplay not yet certified.",
+    "No full playthrough, system/graphics or Windows installer certification."
+  ],
+  "release_allowed": false
+}
