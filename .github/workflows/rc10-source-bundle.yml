@@ -1,0 +1,47 @@
+name: RC10 reproducible source bundle
+on:
+  push:
+    paths:
+      - '.github/workflows/rc10-source-bundle.yml'
+      - 'rom_hacking/v94_rc10h/SOURCE_LOCK.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  source-bundle:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify and collect pinned build sources (no game files)
+        shell: bash
+        run: |
+          python - <<'PY'
+          import hashlib, json, pathlib, shutil
+          root = pathlib.Path('.')
+          lock = root/'rom_hacking/v94_rc10h/SOURCE_LOCK.json'
+          files = json.loads(lock.read_text())['files']
+          dest = pathlib.Path('source-bundle')
+          for name, spec in files.items():
+              src = root/name
+              b = src.read_bytes()
+              blob = hashlib.sha1(b'blob '+str(len(b)).encode()+b'\0'+b).hexdigest()
+              assert blob == spec['git_blob'] and len(b) == spec['bytes'], name
+              out = dest/name
+              out.parent.mkdir(parents=True, exist_ok=True)
+              out.write_bytes(b)
+          for name in ('rom_hacking/v94_rc10h/SOURCE_LOCK.json', 'rom_hacking/v94_rc10h/rebuild_all.py'):
+              out = dest/name
+              out.parent.mkdir(parents=True, exist_ok=True)
+              shutil.copyfile(root/name, out)
+          for p in (root/'rom_hacking/v94_rc10i').glob('*.py'):
+              out = dest/p
+              out.parent.mkdir(parents=True, exist_ok=True)
+              shutil.copyfile(p,out)
+          print('Verified',len(files),'pinned source files')
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rc10h-pinned-source-bundle
+          path: source-bundle/
+          if-no-files-found: error
+          retention-days: 30
