@@ -1,0 +1,88 @@
+{
+  "version": "V94-RC10G",
+  "source_blob": "a81f1d581aefbef5fc4dc72caf13286527297f47",
+  "original_iso_sha256": "afe3475c3754cf1fc4170798ee36213b4434d5c4c2e585b91e3917962a6ddc55",
+  "source_pack_sha256": "9fdf5b66163047b999d84519a8e26d4c1405a4471d3bed3b1c1b9183f1d68812",
+  "source_start_sha256": "16ee1a4d54e714a4583db53b88574573f3a11074506fb31f77ee822840860b18",
+  "source_audit": {
+    "members": 18,
+    "physical_records": 16136,
+    "targets": [
+      {
+        "section": "CM110",
+        "event": 2002141,
+        "record": 369,
+        "bytes": 147,
+        "sha256": "54ee5ed642c4a9b76930827b0d84dd8dba25b65ce23b890da37652284bc03b07",
+        "spans": 3,
+        "occurrences": 13,
+        "opaque_span_bytes": 0
+      },
+      {
+        "section": "CM210",
+        "event": 2002142,
+        "record": 371,
+        "bytes": 245,
+        "sha256": "fd65cbc0bc05eb0d05c7a598d86f63b414593224a37884556fabe34360acd185",
+        "spans": 3,
+        "occurrences": 13,
+        "opaque_span_bytes": 0
+      },
+      {
+        "section": "EXTRA",
+        "event": 3014011,
+        "record": 1289,
+        "bytes": 90,
+        "sha256": "56cadcb11ece419ddb2e50dd901e5de3a874967b240ca0ee36377875205ba460",
+        "spans": 1,
+        "occurrences": 1,
+        "opaque_span_bytes": 0
+      },
+      {
+        "section": "CM121",
+        "event": 2002041,
+        "record": 141,
+        "bytes": 598,
+        "sha256": "03e9b8d98c627148eeb58c67c258a80665299e21aa500997cbf3e04fe7d07907",
+        "spans": 2,
+        "occurrences": 13,
+        "opaque_span_bytes": 0
+      }
+    ],
+    "total_spans": 9,
+    "physical_target_copies": 40,
+    "substring_collisions": 0
+  },
+  "relocation_test": {
+    "method": "actual original ISO, append unchanged original EBOOT, not a merged game or emulator test",
+    "iso_sha256": "0cbcea0dd732c1245db3a29c9689b956b5bb63119abec68a81713c92d09f72dd",
+    "eboot_sha256": "273a6316137ed8773832acfb2d1d95db3d9f92813524c122b809aa92063ecf19",
+    "old_lba": 32,
+    "new_lba": 417168,
+    "old_bytes": 1611136,
+    "new_bytes": 1611136,
+    "directory_entries": 54,
+    "prefix_reverse_verified": true,
+    "original_unchanged": true
+  },
+  "synthetic_tests": {
+    "method": "in-memory modified original TALK copies and output checks; not RC08",
+    "valid_candidate_fixture": true,
+    "rejections": {
+      "unmodified_ritual": "legacy ritual still matches new overlay",
+      "changed_pending_copy": "pending record changed by legacy candidate",
+      "existing_destination": "output exists or empty ELF",
+      "empty_eboot": "output exists or empty ELF",
+      "embedded_identity": "candidate substring collision"
+    }
+  },
+  "limits": [
+    "Neither aligned RC08 nor RC10F diagnostic ISO present locally in this turn; real merge not executed.",
+    "No new PPSSPP test. Original EBOOT relocation is file-layout QA only.",
+    "The legacy ritual must be excluded by exact identity; real RC08 exclusion unverified.",
+    "No new cumulative integration, no release."
+  ],
+  "prior_static": 1035,
+  "pending": 669,
+  "release_allowed": false
+}
