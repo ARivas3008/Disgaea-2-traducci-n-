@@ -1,0 +1,87 @@
+{
+  "version": "RC11O + RC11R consolidated beta",
+  "artifact": {
+    "filename": "Disgaea2_Parcheador_Beta_RC11O_RC11R.exe",
+    "bytes": 12811776,
+    "sha256": "d665cd94d0fcf6870da07072767505b7f56872b8f6133fefc61f546150263ef7",
+    "platform": "Windows x64 GUI",
+    "compiler": "Go 1.23.2 linux/amd64 cross compilation",
+    "external_runtime": false,
+    "embedded_assets": true
+  },
+  "source_bundle": {
+    "artifact": 16210959120,
+    "verified_git_blobs": 289
+  },
+  "source_blobs": {
+    "engine": "2cf34a49d9844248305b0f2c67faeaef5863ac71",
+    "ui": "2bf8985f761def3dcd3499563bb78e40361bb909",
+    "merge": "cd9c1a350f9fa61762dc5de12c8e7a690bd46918",
+    "delta": "39e7b83b7a2943f16e52bd2c8b7aa40ba8e69ea4",
+    "tests": "3e8d241a69661882cea4adf534d0a7e979e41fd1"
+  },
+  "base": {
+    "source_sha256": "afe3475c3754cf1fc4170798ee36213b4434d5c4c2e585b91e3917962a6ddc55",
+    "target_sha256": "0ae0306931827e5a602e6a0f96af42b8ff90163bee20363491c504fa9df400e6",
+    "source_bytes": 854360064,
+    "target_bytes": 862767104,
+    "pack_sha256": "db3c6660948b747eb9f8e027e40b0262d82d7ddf75680c8eb2030fc628e7ad0a",
+    "start_sha256": "b018f6c5e6569e06afc602dee43e6db6da31c8fe7cfbab432cd7ad8b3fb90925",
+    "elf_sha256": "8469321d6afb3aa52e7f9de7380d830c8a6fb89f9ee4531f83bea928d7b38602",
+    "resource_pins_match": true,
+    "delta": "base.d2p.gz",
+    "delta_sha256": "7878612e110d8b621311b7fe01dbb5c77e9a44ae8aceb4b80e1028cdc932d164",
+    "fixture": {
+      "zip_truncated": true,
+      "known_prefix_bytes": 750800499,
+      "missing_tail_bytes": 103559565,
+      "whole_image_identity_checks_substituted_for_local_fixture_reconstruction_only": true,
+      "reverse_prefix_comparison_used_real_fixture_hash": true,
+      "unknown_tail_copied_from_actual_user_input_at_same_offsets": true,
+      "full_source_and_output_hashes_enforced_in_executable": true,
+      "fixture_roundtrip_pass": true,
+      "complete_original_iso_test": false
+    }
+  },
+  "dlc": {
+    "variants": 5,
+    "files": 18,
+    "previous_120_records_preserved": true,
+    "shared_base_records_per_variant": 530,
+    "alternate_events_with_dlc_specific_or_no_text": 101,
+    "absent_event_ids": 10,
+    "decoded_talk_bytes": 396752,
+    "param_pbp_sha256": "84f9786496dd920b45c68d8b09be96bfaa4886a768193ee38e6272319dbf60d6",
+    "target_edat_sha256": [
+      "fa8a2b08b266947a4697116d19687b6bcdd4799f663ac6347594ac24ea1903c6",
+      "40eb8037be65dcc60db038e48114294d238cb1d45d6e7192fa8cc2f68049c000",
+      "e79723e54547407edecb4b50f77f856593ad5336daf2bb78edc2e8653fe6fd2a",
+      "d3fa9da439f9f5c6c909e31e7ccf96cc62fbff3f39ca526fbf79ef100628e18f",
+      "2f5fd325e21d6b9ba97278ec215614928f0841e6b2e9aad0c06d8309059f4a3b"
+    ],
+    "delta_sha256": [
+      "f172edc35bcd9bc6948fdae36d456be53c7254ed6bb0c79a01285d4710adfd34",
+      "a2e46ba650e5d08337f0663d5a6506e9a75b662fa6e1d55a76e34db5ea70749f",
+      "3fa71d87845f8524efecc40fcae8963d86e72f189a6868d3e555b37c8cb8645b",
+      "b3fc133b737652b145ba995ab73fb9494333c7ce7561b48e9d1fd8e7ed47bb42",
+      "0beed502d417727a4cc7fbdf488054a70121f7ef55111200f200f0775aa23c63"
+    ]
+  },
+  "tests": {
+    "go_test_linux": "PASS",
+    "base_fixture_roundtrip": true,
+    "invalid_original_rejected": true,
+    "dlc_output_sha256_verified": 18,
+    "wrong_target_deleted": true,
+    "windows_pe32_plus_gui": true,
+    "native_windows_dialogs_runtime_tested": false,
+    "ppsspp_merged_dlc_runtime_tested": false
+  },
+  "limitations": [
+    "The complete original ISO was unavailable because the mounted ZIP is truncated. A padded diagnostic fixture was used with historical whole-image identities explicitly substituted only during local reconstruction; the actual PACK, START and ELF hashes independently match. The delta copies the missing tail from the user's verified original and the EXE enforces real full input/output SHA-256, deleting failed outputs. A full original-to-target run remains untested.",
+    "Windows x64 executable cross-compiled successfully, but not launched on Windows. UI preview is a render, not a Windows screenshot.",
+    "DLC coexistence verified structurally, not in gameplay; dynamic substitutions, audio and memory limits remain experimental.",
+    "No commercial game ISO, EDAT, embedded binary deltas or executable committed to GitHub. The binary is delivered separately to the user."
+  ],
+  "release_allowed": false
+}
