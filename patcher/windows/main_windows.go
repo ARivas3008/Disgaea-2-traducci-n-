@@ -180,7 +180,7 @@ func main(){
  aw,ah:=int(area.R-area.L)-30,int(area.B-area.T)-65;cw,ch:=bw,bh;if cw>aw{cw=aw;ch=cw*bh/bw};if ch>ah{ch=ah;cw=ch*bw/bh}
  const style=0x00ca0000
  wr:=rect{0,0,int32(cw),int32(ch)};call(u,"AdjustWindowRectEx",ptr(&wr),style,0,0);ww,hh:=int(wr.R-wr.L),int(wr.B-wr.T)
- hwnd=call(u,"CreateWindowExW",0,ptr(class),ptr(wide("Disgaea 2 — Parcheador español (RC11S Beta)")),style,uintptr(int(area.L)+(int(area.R-area.L)-ww)/2),uintptr(int(area.T)+(int(area.B-area.T)-hh)/2),uintptr(ww),uintptr(hh),0,0,instance,0)
+ hwnd=call(u,"CreateWindowExW",0,ptr(class),ptr(wide("Disgaea 2 — Parcheador español (RC11T Beta)")),style,uintptr(int(area.L)+(int(area.R-area.L)-ww)/2),uintptr(int(area.T)+(int(area.B-area.T)-hh)/2),uintptr(ww),uintptr(hh),0,0,instance,0)
  if hwnd==0{panic(fmt.Sprintf("CreateWindowExW failed"))}
  call(u,"ShowWindow",hwnd,5);call(u,"UpdateWindow",hwnd)
  var m msg;for{v:=call(u,"GetMessageW",ptr(&m),0,0,0);if int32(v)<=0{break};call(u,"TranslateMessage",ptr(&m));call(u,"DispatchMessageW",ptr(&m))}
