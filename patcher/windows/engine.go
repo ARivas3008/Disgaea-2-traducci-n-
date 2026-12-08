@@ -33,6 +33,8 @@ type Manifest struct {
  DLC []Patch `json:"dlc"`
  PBPHash string `json:"param_pbp_sha256"`
  DLCStatus string `json:"dlc_status"`
+ FontBase *FontOverlay `json:"font_base"`
+ FontDLC []Patch `json:"font_dlc"`
 }
 type Update func(string,int)
 func readManifest() (Manifest,error) {
@@ -114,15 +116,18 @@ func runPatch(iso,dlc,out string,update Update)(result string,err error){
   for _,ok:=range seen{if !ok{return "",errors.New("Inventario DLC incompleto")}}
  }
  stage,e:=os.MkdirTemp(out,".disgaea2-");if e!=nil{return "",e};defer func(){if err!=nil{os.RemoveAll(stage)}}()
- name:="Disgaea 2 - Espanol (Beta)"
+ name:="Disgaea 2 - Espanol (RC11S Beta)"
  if len(files)>0{name+=" + DLC"}
  dest:=filepath.Join(stage,"Disgaea 2 - Espanol.iso")
  update("Parcheando juego base...",12)
  if e=applyDelta(base,dest,*m.Base,func(_ string,p int){update("Parcheando juego base...",12+p*63/100)});e!=nil{return "",e}
+ if m.FontBase==nil{return "",errors.New("Falta la corrección tipográfica.")}
+ update("Corrigiendo fuente v/z...",76)
+ if e=applyFontISO(dest,*m.FontBase);e!=nil{return "",e}
  if len(files)>0{
   d:=filepath.Join(stage,"ULJS00183");if e=os.Mkdir(d,0700);e!=nil{return "",e}
   if e=copyVerified(pb,filepath.Join(d,"PARAM.PBP"));e!=nil{return "",e}
-  for i,v:=range files{update(fmt.Sprintf("Parcheando DLC %d/18...",i+1),75+i*23/18);if e=applyDelta(v.file,filepath.Join(d,v.name),v.patch,nil);e!=nil{return "",e}}
+  for i,v:=range files{update(fmt.Sprintf("Parcheando DLC %d/18...",i+1),75+i*23/18);if e=applyDelta(v.file,filepath.Join(d,v.name),v.patch,nil);e!=nil{return "",e};if e=applyFontDLC(filepath.Join(d,v.name),v.patch,m.FontDLC);e!=nil{return "",e}}
  }
  // Never replace an existing output folder.
  for n:=0;n<10000;n++{
