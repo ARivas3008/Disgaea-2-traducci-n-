@@ -1,0 +1,384 @@
+{
+  "version": "RC11J",
+  "scope": "base only, 151 non-menu candidates in RC11I index",
+  "source_bundle": {
+    "artifact_id": 16117696880,
+    "commit": "3994227dedad361b6d110fae2b06f7b8e50dc32e",
+    "master_blob": "95feb2905f2f15e8c5ab4dd67d56ef2b9c945a45"
+  },
+  "original_iso_sha256": "afe3475c3754cf1fc4170798ee36213b4434d5c4c2e585b91e3917962a6ddc55",
+  "local_and_remote_blobs": {
+    "audit_dialogues_py": "f99647211e2c91f0ece1b7b8d362c07d5a5f7f52",
+    "reviewed_cuts_json": "6e2daafbf469953ce7287116056acc77e80d87e6"
+  },
+  "audit_runs": 4,
+  "full_local_report_sha256": "686444e331a7dc9333923ea661a934c100ee023e358a8078880dd35f98640064",
+  "target_list_sha256": "c4fcd4224b34b8c0e700c09efbda70ea093d4fd9ce8bce6ac2b30c0ae34dc3a1",
+  "audited_keys": 151,
+  "audited_rows": 6602,
+  "reviewed_keys": 32,
+  "reviewed_cuts": 80,
+  "prepared_keys": 30,
+  "prepared_native_rows": 1125,
+  "physical_copies": 57,
+  "groups": 562,
+  "pages": 590,
+  "output_rows": 1104,
+  "blanks_preserved": 33,
+  "max_width_px": 340,
+  "growth_bytes": 75899,
+  "blocked": {
+    "opaque_editorial": 64,
+    "row_alignment": 15,
+    "blank_only_turn": 2,
+    "turn_count": 26,
+    "filler_capacity": 8,
+    "fixed_glyph": 2,
+    "terminal_12": 3,
+    "terminal_-1": 1
+  },
+  "base_static_prior": 1290,
+  "base_total": 1584,
+  "installed_new": 0,
+  "dlc_modified": 0,
+  "runtime_certified": false,
+  "release_allowed": false,
+  "limitations": [
+    "Exact source bundle recovered and original compiler executed locally; local and remote RC11J script and cuts git blobs match.",
+    "RC11G cumulative ISO still missing. Capacity and coexistence on cumulative ISO not verified. No new ISO or PSP runtime test.",
+    "Local scope keys reconstructed from native_188 and master; published RC11I index used for GitHub target list.",
+    "Master unchanged; semantic cuts are manually reviewed diagnostic boundaries, not new translation."
+  ],
+  "entries": [
+    {
+      "key": [
+        "CM1020",
+        "1002",
+        "talk10_jp.dat",
+        "922",
+        "0x2A449"
+      ],
+      "target_sha256": "e432fee8caf3a4090aafc7dace5baf3ec4a9be21426a82e6d1616da748a51195",
+      "state": "prepared_native_not_installed"
+    },
+    {
+      "key": [
+        "CM1023",
+        "1008",
+        "talk10_jp.dat",
+        "934",
+        "0x2BDF0"
+      ],
+      "target_sha256": "242807c33bec6a4e0793bd51676857d6fd88d32bd1bac1f7cc76ee548c7c86c4",
+      "state": "prepared_native_not_installed"
+    },
+    {
+      "key": [
+        "CM1024",
+        "1009",
+        "talk10_jp.dat",
+        "936",
+        "0x2C3DC"
+      ],
+      "target_sha256": "da6cc5e8ce1a51078ac6ead2874e40c977381d336b174762f8096c6ebb9cb433",
+      "state": "prepared_native_not_installed"
+    },
+    {
+      "key": [
+        "CM1121",
+        "1104",
+        "talk11_jp.dat",
+        "926",
+        "0x2A575"
+      ],
+      "target_sha256": "aabcbd3e2fa29c4db7b27100f6d622f7040544469c27b6ac56b0b40225c99313",
+      "state": "prepared_native_not_installed"
+    },
+    {
+      "key": [
+        "CM1127",
+        "1110",
+        "talk11_jp.dat",
+        "934",
+        "0x2BD01"
+      ],
+      "target_sha256": "900943def82713bf04d9479c8c9b21505329a5afbf3b58683891cb610c49c8cf",
+      "state": "prepared_native_not_installed"
+    },
+    {
+      "key": [
+        "CM1127",
+        "1111",
+        "talk11_jp.dat",
+        "936",
+        "0x2C4F4"
+      ],
+      "target_sha256": "6a8d5c44568e5cb9960cecb66a844cf381d74466e799799b0a75d4c79c988464",
+      "state": "prepared_native_not_installed"
+    },
+    {
+      "key": [
+        "CM121",
+        "104",
+        "talk01_jp.dat",
+        "928",
+        "0x2BF6E"
+      ],
+      "target_sha256": "fd6cee0be9bdc27083670d634bbf165d6598d20b70d2793d3c1fa2d9afa8e3ae",
+      "state": "prepared_native_not_installed"
+    },
+    {
+      "key": [
+        "CM1301",
+        "1303",
+        "talk13_jp.dat",
+        "924",
+        "0x2A2D8"
+      ],
+      "target_sha256": "22e685efe112259722dfbf549b75e80f6b2e3c09db01fb670497cb0cc0efd28f",
+      "state": "prepared_native_not_installed"
+    },
+    {
+      "key": [
+        "CM224",
+        "210",
+        "talk02_jp.dat",
+        "938",
+        "0x2CF59"
+      ],
+      "target_sha256": "6b7418cf19a8b023cfefe91255a7fd9a807b35cf9e8de8011b309121ae6f7d40",
+      "state": "prepared_native_not_installed"
+    },
+    {
+      "key": [
+        "CM323",
+        "308",
+        "talk03_jp.dat",
+        "934",
+        "0x2CC82"
+      ],
+      "target_sha256": "25bbe5556ddf0e250d4ea7a8d4132e72464c2d4ccc5e138e9a602f84f84ad5d7",
+      "state": "prepared_native_not_installed"
+    },
+    {
+      "key": [
+        "CM324",
+        "310",
+        "talk03_jp.dat",
+        "940",
+        "0x2E906"
+      ],
+      "target_sha256": "282076ac7a4e0495c8acf30bb817b4afee123e9b72694198ca31ab318096839f",
+      "state": "prepared_native_not_installed"
+    },
+    {
+      "key": [
+        "CM421",
+        "404",
+        "talk04_jp.dat",
+        "926",
+        "0x2B12F"
+      ],
+      "target_sha256": "3f350e79ed52adc3d7047d51a4867d667406cb91be8408ba4ce653a84c8a6f95",
+      "state": "prepared_native_not_installed"
+    },
+    {
+      "key": [
+        "CM500",
+        "501",
+        "talk05_jp.dat",
+        "920",
+        "0x2992B"
+      ],
+      "target_sha256": "a7e1a5c900e7ef21618e81963f588109451f0e047d33df12067b69e4bbb9fc27",
+      "state": "prepared_native_not_installed"
+    },
+    {
+      "key": [
+        "CM520",
+        "502",
+        "talk05_jp.dat",
+        "922",
+        "0x2A126"
+      ],
+      "target_sha256": "3c893c5f35158003648f0470184cf5f66e5c718f081c3fac3f844c0eea596085",
+      "state": "prepared_native_not_installed"
+    },
+    {
+      "key": [
+        "CM620",
+        "603",
+        "talk06_jp.dat",
+        "924",
+        "0x2B316"
+      ],
+      "target_sha256": "a5da276f93ddc717b5e85caf33ef68a7632179bb2b64abf3bf9383301c271719",
+      "state": "prepared_native_not_installed"
+    },
+    {
+      "key": [
+        "CM621",
+        "604",
+        "talk06_jp.dat",
+        "926",
+        "0x2BE07"
+      ],
+      "target_sha256": "9b8b845de5fcea801c269cc726e564b404862859cd1dccf3f6cc6a672cd6a82e",
+      "state": "prepared_native_not_installed"
+    },
+    {
+      "key": [
+        "CM621",
+        "605",
+        "talk06_jp.dat",
+        "928",
+        "0x2C828"
+      ],
+      "target_sha256": "c49c142a68474ab88a09aefa0d7aa01dd8a6a130f67a01b2737d29f5b6fcf731",
+      "state": "prepared_native_not_installed"
+    },
+    {
+      "key": [
+        "CM623",
+        "608",
+        "talk06_jp.dat",
+        "934",
+        "0x2E17E"
+      ],
+      "target_sha256": "f24b8c52a1de3cd35b2b67e4d927392f640fa05f84c1ecdcae75c0f8aa2e2c86",
+      "state": "prepared_native_not_installed"
+    },
+    {
+      "key": [
+        "CM723",
+        "708",
+        "talk07_jp.dat",
+        "934",
+        "0x2D70B"
+      ],
+      "target_sha256": "472d8413920347ff0d746a69ab5730dd0add6c2fd48294dd722396ccb8c1f123",
+      "state": "prepared_native_not_installed"
+    },
+    {
+      "key": [
+        "CM924",
+        "909",
+        "talk09_jp.dat",
+        "936",
+        "0x2C693"
+      ],
+      "target_sha256": "198a8e66ad199277a695a62b510c65edcb83f2fda7fe37975c4f98ce5cd03f51",
+      "state": "prepared_native_not_installed"
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2002091",
+        "talk01_jp.dat",
+        "89",
+        "0xB404"
+      ],
+      "target_sha256": "0e5e80428c330863416d77812d5a12f7e25bc9cc800d707a8f45f6f5f40ae7ae",
+      "state": "prepared_native_not_installed"
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2002091",
+        "talk17_jp.dat",
+        "242",
+        "0xBE2B"
+      ],
+      "target_sha256": "0da991acceb0c95756940369f2d1ff0b1828cf543a9c2f12481f93b41d5949d2",
+      "state": "prepared_native_not_installed"
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2002433",
+        "talk01_jp.dat",
+        "849",
+        "0x2183C"
+      ],
+      "target_sha256": "0c1ae6d87b9e3f2e11342359e2dd34c3e8eedc612b2c009bcd4d9994f29ac771",
+      "state": "prepared_native_not_installed"
+    },
+    {
+      "key": [
+        "PSP",
+        "1704",
+        "talk17_jp.dat",
+        "453",
+        "0x1BCEC"
+      ],
+      "target_sha256": "2767a912eaae95628995ff09ee5d2a47da3915716fbf0c177b0ae1ed2cf02a64",
+      "state": "prepared_native_not_installed"
+    },
+    {
+      "key": [
+        "PSP",
+        "1802",
+        "talk18_jp.dat",
+        "449",
+        "0x1A7E5"
+      ],
+      "target_sha256": "60bf14eea2fd147a03d6d105145cb4057bd702ce816644f04a1df5e2c0877da3",
+      "state": "prepared_native_not_installed"
+    },
+    {
+      "key": [
+        "PSP",
+        "1803",
+        "talk18_jp.dat",
+        "451",
+        "0x1AD2D"
+      ],
+      "target_sha256": "a98146856db5978a79e98d84374ae52ee2380e21be366b7748e1b985272343cb",
+      "state": "prepared_native_not_installed"
+    },
+    {
+      "key": [
+        "PSP",
+        "1902",
+        "talk19_jp.dat",
+        "449",
+        "0x1AAC7"
+      ],
+      "target_sha256": "52b3cec4c51278751d9a0fbbea0c8b6ef3bb74ffa2b5ddba1ce491ad5ebe0118",
+      "state": "prepared_native_not_installed"
+    },
+    {
+      "key": [
+        "PSP",
+        "1905",
+        "talk19_jp.dat",
+        "455",
+        "0x1B7C6"
+      ],
+      "target_sha256": "0ffd1b486fe238c6fe1746f259639b9c810c7963e1f0ff92fe7d6642cf981931",
+      "state": "prepared_native_not_installed"
+    },
+    {
+      "key": [
+        "PSP",
+        "2001",
+        "talk20_jp.dat",
+        "447",
+        "0x1A475"
+      ],
+      "target_sha256": "3196769ee24e87b1fb6e3b86c9fb294707d1185f9e0627eedc6d0727b837a722",
+      "state": "prepared_native_not_installed"
+    },
+    {
+      "key": [
+        "PSP",
+        "2002",
+        "talk20_jp.dat",
+        "449",
+        "0x1AD40"
+      ],
+      "target_sha256": "8abf6ae287d935d13812c3ea7e9e327e99c32a9003f8120dd0aa28ed63707659",
+      "state": "prepared_native_not_installed"
+    }
+  ]
+}
