@@ -1,0 +1,125 @@
+{
+  "version": "V94-RC11M",
+  "scope": "73 dynamic base records; original resource diagnostic only",
+  "original_iso_sha256": "afe3475c3754cf1fc4170798ee36213b4434d5c4c2e585b91e3917962a6ddc55",
+  "master_blob": "95feb2905f2f15e8c5ab4dd67d56ef2b9c945a45",
+  "local_source_blobs": {
+    "dynamic_probe": "f6ecd3941859070cb8cdaa27f06845b32f497d12",
+    "test_start": "79f52f0ff6ce0d976573ed387f9c4db2fa9c7379"
+  },
+  "remote_source_blobs": {
+    "dynamic_probe.py": "f6ecd3941859070cb8cdaa27f06845b32f497d12",
+    "test_start.py": "79f52f0ff6ce0d976573ed387f9c4db2fa9c7379"
+  },
+  "native_markers": {
+    "＃": {
+      "count": 97,
+      "cp932": "8194"
+    },
+    "＄": {
+      "count": 72,
+      "cp932": "8190"
+    },
+    "§": {
+      "count": 72,
+      "cp932": "8198"
+    }
+  },
+  "source_native_groups": 287,
+  "profiles": [
+    {
+      "name": "small",
+      "reserve_glyphs": [
+        8,
+        12,
+        3
+      ],
+      "records": 73,
+      "pages": 567,
+      "rows": 1439,
+      "marker_count": 241,
+      "delta": 73669,
+      "records_with_page_change": 63,
+      "voiced_records_with_page_change": 14,
+      "max_reserved_px": 340,
+      "max_reserved_bytes": 101,
+      "targets_sha256": "d461b0811b55b1f6ac2474668ce68d9b1f2cc2c9344e8a548ee0c66ee9f72ab6"
+    },
+    {
+      "name": "medium",
+      "reserve_glyphs": [
+        12,
+        16,
+        4
+      ],
+      "records": 73,
+      "pages": 599,
+      "rows": 1515,
+      "marker_count": 241,
+      "delta": 73701,
+      "records_with_page_change": 59,
+      "voiced_records_with_page_change": 16,
+      "max_reserved_px": 340,
+      "max_reserved_bytes": 101,
+      "targets_sha256": "54deea9d32ed630dbca068704d2a83c7daff65f6b9ee9e938745f282b3e0b339"
+    },
+    {
+      "name": "large",
+      "reserve_glyphs": [
+        16,
+        20,
+        5
+      ],
+      "records": 73,
+      "pages": 617,
+      "rows": 1575,
+      "marker_count": 241,
+      "delta": 73719,
+      "records_with_page_change": 67,
+      "voiced_records_with_page_change": 24,
+      "max_reserved_px": 340,
+      "max_reserved_bytes": 101,
+      "targets_sha256": "7ebd16bced066845acebbbecc61a3c8d60d624c9e1095ddd42e0350ebfc4872a"
+    }
+  ],
+  "resource_test": {
+    "profile": "medium",
+    "changed_records": 73,
+    "other_records": 1915,
+    "record_count": 1988,
+    "source_talk_bytes": 264080,
+    "target_talk_bytes": 337792,
+    "alignment_pad": 11,
+    "source_start_bytes": 5012594,
+    "target_start_bytes": 4975829,
+    "remaining_compressed_bytes": 36765,
+    "source_start_sha256": "16ee1a4d54e714a4583db53b88574573f3a11074506fb31f77ee822840860b18",
+    "target_start_sha256": "72777811fec0b786bcba40a6db6ff59f5c28e964a00a14053c6f33937c1c76ac",
+    "target_talk_sha256": "4a3446acdbd7c0b746205eded6d3b5fc6ed6ebfbcdc3e5eec80960992d1a2d92",
+    "target_decoded_sha256": "05b1ff2d2e59c8e35995bda202494a6467913559197354e0a3e5bde192d4fd84",
+    "other_assets_preserved": 16,
+    "font_assets_rebuilt": 4,
+    "assets": 21,
+    "roundtrip": true,
+    "font_aligned": true
+  },
+  "local_report_sha256": {
+    "dynamic": "b5628ddc9ee85d266eae960ac41493663a1d757c9e06b21c2fd469b740a9b65c",
+    "start": "825ab1bf5f0dbe719c9a633391fa899861733819e7656e07c68408640e61129d"
+  },
+  "coverage": {
+    "integrated_rc11g": 1290,
+    "static_prepared_previous": 120,
+    "dynamic_diagnostic_prepared": 73,
+    "remaining_without_prepared_payload": 101,
+    "total": 1584,
+    "installed_new": 0,
+    "dlc_modified": 0
+  },
+  "limitations": [
+    "Profiles are hypothetical reservations; dynamic substitution, overflow and audio timing must be checked in PPSSPP. Medium changes page counts in 16 voiced records.",
+    "The START experiment used original resources plus four reconstructed RC04 FontB assets; it does not prove coexistence or available decoded memory in RC11G. Last record has 11 bytes of alignment padding appended; all other non-target record bodies and event IDs are unchanged.",
+    "No cumulative ISO recovered or written, and no runtime or Windows patcher certification. No copyrighted binary assets published."
+  ],
+  "release_allowed": false
+}
