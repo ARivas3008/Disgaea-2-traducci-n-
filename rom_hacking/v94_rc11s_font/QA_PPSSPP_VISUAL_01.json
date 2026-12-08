@@ -1,0 +1,44 @@
+{
+  "version": "V94-RC11S",
+  "status": "inconclusive",
+  "emulator": "PPSSPP 1.20.4 Linux",
+  "source": {
+    "archive_bytes": 320290816,
+    "archive_complete": false,
+    "recovered_iso_prefix_bytes": 750800499,
+    "expected_iso_bytes": 854360064,
+    "missing_bytes": 103559565,
+    "fixture_padded": true
+  },
+  "resource_verification": {
+    "previous_start_sha256": "b018f6c5e6569e06afc602dee43e6db6da31c8fe7cfbab432cd7ad8b3fb90925",
+    "corrected_start_sha256": "bd550d934623f2ec213a4fd88af821e4cca386cef152b03efeedc6fb7777e506",
+    "corrected_bytes": 4886858,
+    "actual_delta_from_executable_assets": true
+  },
+  "tests": [
+    {
+      "variant": "RC11S fixture",
+      "iso_sha256": "524806d0e23477591b285cd4db3f0e356cf9f817050ab55b65bc796660922299",
+      "booted": true,
+      "reached": "Now Loading"
+    },
+    {
+      "variant": "RC11O fixture",
+      "iso_sha256": "521350ee8a1c9f7ae334f259702dba789a04255afd969079cf85dcbea18a77a8",
+      "booted": true,
+      "reached": "Now Loading"
+    },
+    {
+      "variant": "original Japanese padded fixture",
+      "iso_sha256": "0ecd4b8ec0db3de431fdc0dc72d7d631c67c7bb37b40ea7af7c802ddee95949b",
+      "booted": true,
+      "reached": "Now Loading",
+      "input_attempted": true
+    }
+  ],
+  "identical_screenshot_sha256": "1f49f571a23679ed7d3025f6a49088e8ad7bee9c93a483b1b59ce0b1bf5f7036",
+  "glyph_rendering_verified": false,
+  "conclusion": "All three incomplete-source controls remain on the same loading screen. No evidence that the font overlay causes the issue. Full original or authentic patched ISO is needed for a conclusive in-game test.",
+  "release_allowed": false
+}
