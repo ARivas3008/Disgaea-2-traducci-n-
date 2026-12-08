@@ -1,0 +1,126 @@
+{
+  "version": "V94-RC11S",
+  "source": "user supplied ULUS10461/DL_US_00.EDAT",
+  "source_sha256": "7c2a14836466cd48eaadaf2dcfc3392e4c15a98ce61f0d86546a9af19d24fa6a",
+  "source_resource": "start_us.lzs/FontB0000.txp",
+  "glyphs": [
+    {
+      "character": "v",
+      "us_index": 374,
+      "us_glyph": 135,
+      "ascii_glyph": 2519,
+      "f0_glyph": 2543,
+      "advance_px": 8,
+      "horizontal_shift": -1,
+      "ascii_vertical_shift": 1,
+      "source_tile_sha256": "09b5e00408d52dbb96cab1095d22f3ad41643cf601d8e8c7ef1e3d2927aa74b6",
+      "target_f0_tile_sha256": "db3a365df27003b8acb0e5e711ffacfac4ae45cffbfc9b92da50217e80a516be",
+      "target_ascii_tile_sha256": "0325108f6b9c3acd37e3b9966e81bf83205a567f0d89d5de84fd0715ef8d61fb"
+    },
+    {
+      "character": "z",
+      "us_index": 378,
+      "us_glyph": 139,
+      "ascii_glyph": 2520,
+      "f0_glyph": 2544,
+      "advance_px": 8,
+      "horizontal_shift": 0,
+      "ascii_vertical_shift": 1,
+      "source_tile_sha256": "9d13d47dd92abc5174528ec0163f19093db96287214875e3b2a6306fdd0c545b",
+      "target_f0_tile_sha256": "9d13d47dd92abc5174528ec0163f19093db96287214875e3b2a6306fdd0c545b",
+      "target_ascii_tile_sha256": "f04182aac54abdf9d8b893eeb4c84fcb0eb30269040cfc3e3ae0d7b017cfda2c"
+    }
+  ],
+  "unchanged_glyph_cells": 2588,
+  "all_font_mapping_and_metrics_preserved": true,
+  "all_other_start_assets_preserved": true,
+  "base": {
+    "source_sha256": "b018f6c5e6569e06afc602dee43e6db6da31c8fe7cfbab432cd7ad8b3fb90925",
+    "target_sha256": "bd550d934623f2ec213a4fd88af821e4cca386cef152b03efeedc6fb7777e506",
+    "source_bytes": 4886688,
+    "target_bytes": 4886858,
+    "delta": "font_base.d2p.gz",
+    "offset": 511639552,
+    "size_offset": 52920,
+    "capacity": 5012594,
+    "delta_bytes": 417
+  },
+  "dlc": [
+    {
+      "first": 0,
+      "last_exclusive": 5,
+      "source_bytes": 5749521,
+      "target_bytes": 5749691,
+      "source_sha256": "fa8a2b08b266947a4697116d19687b6bcdd4799f663ac6347594ac24ea1903c6",
+      "target_sha256": "49f0b3aa11f140c467df4823c037619f63055a29ca421a8a85f3230f61d1f792",
+      "delta_bytes": 426,
+      "delta": "font_dlc_00.d2p.gz"
+    },
+    {
+      "first": 5,
+      "last_exclusive": 9,
+      "source_bytes": 5820616,
+      "target_bytes": 5820786,
+      "source_sha256": "40eb8037be65dcc60db038e48114294d238cb1d45d6e7192fa8cc2f68049c000",
+      "target_sha256": "14e166df6e6a71ec4c4ea7e7e088c72add4b0d646bfbecf4d85a110f4852cb58",
+      "delta_bytes": 430,
+      "delta": "font_dlc_05.d2p.gz"
+    },
+    {
+      "first": 9,
+      "last_exclusive": 13,
+      "source_bytes": 5858181,
+      "target_bytes": 5858351,
+      "source_sha256": "e79723e54547407edecb4b50f77f856593ad5336daf2bb78edc2e8653fe6fd2a",
+      "target_sha256": "aaab53fddce5ca24769fda847e6e9d9195de086386154bfaaff01e0f00e0880f",
+      "delta_bytes": 431,
+      "delta": "font_dlc_09.d2p.gz"
+    },
+    {
+      "first": 13,
+      "last_exclusive": 17,
+      "source_bytes": 5904182,
+      "target_bytes": 5904352,
+      "source_sha256": "d3fa9da439f9f5c6c909e31e7ccf96cc62fbff3f39ca526fbf79ef100628e18f",
+      "target_sha256": "59ecf0dbecd8a2e658bf7a273b5de0cfa332f6fd09c8df3856d107b4c3213b8f",
+      "delta_bytes": 427,
+      "delta": "font_dlc_13.d2p.gz"
+    },
+    {
+      "first": 17,
+      "last_exclusive": 18,
+      "source_bytes": 5945215,
+      "target_bytes": 5945385,
+      "source_sha256": "2f5fd325e21d6b9ba97278ec215614928f0841e6b2e9aad0c06d8309059f4a3b",
+      "target_sha256": "fa94e9e952192e9f6149e2207e2ff418b1e0af9974d42a53ba486b12f9488794",
+      "delta_bytes": 430,
+      "delta": "font_dlc_17.d2p.gz"
+    }
+  ],
+  "source_blobs": {
+    "fix_vz": "0edd1a5e36f9883a58258113be6e2ba28dc2217f",
+    "engine": "9216d9b9fe2a300bb430e425b918f88fe560f91e",
+    "ui": "9249935ff78face8d21dda17b06855a017b1416a",
+    "overlay": "1e5f78bcc94f7442b21a4832e7210e8e647dafc8",
+    "test": "b82d6e4d4fd77fac067c5fc6c7927f6a33dccf9b"
+  },
+  "exe": {
+    "name": "Disgaea2_Parcheador_Beta_RC11S.exe",
+    "bytes": 12835328,
+    "sha256": "e2747e08c110a3faa5fc1e2d818f3de13776097b5450a708466556793b6a20a9"
+  },
+  "tests": {
+    "go_test_font_overlay_local": "PASS",
+    "base_fixture": true,
+    "dlc_verified": 18,
+    "windows_cross_compile": true,
+    "ppsspp_visual": false,
+    "windows_gui_runtime": false
+  },
+  "limitations": [
+    "Full original ISO remains unavailable in this local environment. Prior authentic full ISO hash gates retained; font stage verifies source resource, target resource, and full output against independently calculated hash.",
+    "Native English glyphs translated horizontally/vertically to maintain previous bearings and advances, no resampling.",
+    "Background renderer changed in response to prior black-background report; Windows runtime verification pending.",
+    "Only source and QA committed; no copyrighted assets or binaries committed."
+  ]
+}
