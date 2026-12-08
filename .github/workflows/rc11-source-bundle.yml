@@ -12,7 +12,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Check reconstruction source syntax
-        run: python -m py_compile rom_hacking/v94_rc11n/replay.py rom_hacking/v94_rc11o/relocate_diagnostic.py
+        run: python -m py_compile rom_hacking/v94_rc11n/replay.py rom_hacking/v94_rc11o/relocate_diagnostic.py rom_hacking/v94_rc11o/collect_payloads.py rom_hacking/v94_rc11o/install_bank.py
       - name: Package tracked source files only
         run: |
           python - <<'PY'
@@ -34,7 +34,7 @@ jobs:
           PY
       - uses: actions/upload-artifact@v4
         with:
-          name: rc11o-source-only
+          name: rc11o-beta-source-only
           path: source-bundle/
           if-no-files-found: error
           retention-days: 30
