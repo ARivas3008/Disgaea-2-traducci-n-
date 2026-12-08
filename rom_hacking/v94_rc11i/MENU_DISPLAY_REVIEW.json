@@ -1,0 +1,1035 @@
+{
+  "version": "RC11I diagnostic, not installed",
+  "master_blob": "95feb2905f2f15e8c5ab4dd67d56ef2b9c945a45",
+  "display_overrides": {
+    "¡Eso es justo lo que quiero!": "¡Justo lo que quiero!",
+    "・¿Qué es la Asamblea Oscura?": "・¿Asamblea Oscura?",
+    "・Presentar propuestas a la asamblea": "・Propuestas a la Asamblea",
+    "・Características de los senadores": "・Rasgos de los senadores",
+    "・Conceptos básicos del Mundo de los Objetos": "・Mundo de los Objetos: base",
+    "・Peculiaridades del Mundo de los Objetos": "・Peculiaridades del mundo",
+    "・¿Qué es el Mundo de los Objetos?": "・¿Mundo de los Objetos?",
+    "・Subir el nivel de un objeto": "・Subir nivel de un objeto",
+    "・Conceptos básicos de las compras": "・Bases de las compras",
+    "・¿Qué es el rango de cliente?": "・¿Rango de cliente?",
+    "・Ventajas de los antecedentes penales": "・Ventajas de antecedentes",
+    "・Borrar antecedentes penales": "・Borrar historial penal",
+    "・No zarpar, no vaya a arrepentirme": "・No zarpar: me arrepentiré",
+    "・Regresar a la dimensión original": "・Regresar a mi dimensión",
+    "・Permíteme escuchar la explicación": "・Quiero una explicación",
+    "・Aprender técnicas especiales": "・Aprender técnicas espec.",
+    "←Volver a la página anterior": "←Página anterior",
+    "・Técnicas exclusivas de armas": "・Técnicas propias de armas",
+    "・Técnicas exclusivas de personajes": "・Técnicas de personajes",
+    "・Ya domino la eliminación total": "・Ya sé la eliminación total"
+  },
+  "approval_status": "proposed display-only labels; master unchanged; no distribution approval",
+  "entries": [
+    {
+      "key": [
+        "EXTRA",
+        "2002638",
+        "talk01_jp.dat",
+        "42",
+        "0x7E2A"
+      ],
+      "jp": [
+        "我が試練、そう甘くはないぞ……。",
+        "それでも挑むというのか？",
+        "望むところだ",
+        "やっぱりやめときます"
+      ],
+      "prompt": "Mi prueba no será tan fácil... ¿Aun así deseas afrontarla?",
+      "options": [
+        "¡Justo lo que quiero!",
+        "Mejor no"
+      ]
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2002024",
+        "talk01_jp.dat",
+        "61",
+        "0x8F77"
+      ],
+      "jp": [
+        "どの説明を聞きますか？",
+        "・暗黒議会とは？",
+        "・マナとマナのため方",
+        "・キャラクターを作ろう",
+        "・転生について",
+        "・議会に議題を提案する",
+        "・可決テクニック",
+        "・議員の特徴",
+        "・戻る"
+      ],
+      "prompt": "¿Qué explicación deseas escuchar?",
+      "options": [
+        "・¿Asamblea Oscura?",
+        "・El maná y cómo obtenerlo",
+        "・Crear personajes",
+        "・Reencarnación",
+        "・Propuestas a la Asamblea",
+        "・Técnicas de aprobación",
+        "・Rasgos de los senadores",
+        "・Volver"
+      ]
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2002560",
+        "talk01_jp.dat",
+        "71",
+        "0xAA3C"
+      ],
+      "jp": [
+        "説明だと？　軟弱者めが……ッス。",
+        "・暗黒議会とは？",
+        "・マナとマナのため方",
+        "・キャラクターを作ろう",
+        "・転生について",
+        "・議会に議題を提案する",
+        "・可決テクニック",
+        "・議員の特徴",
+        "・戻る"
+      ],
+      "prompt": "¿Una explicación? Qué enclenque, colega...",
+      "options": [
+        "・¿Asamblea Oscura?",
+        "・El maná y cómo obtenerlo",
+        "・Crear personajes",
+        "・Reencarnación",
+        "・Propuestas a la Asamblea",
+        "・Técnicas de aprobación",
+        "・Rasgos de los senadores",
+        "・Volver"
+      ]
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2002530",
+        "talk01_jp.dat",
+        "105",
+        "0xC08D"
+      ],
+      "jp": [
+        "どの説明を聞きたいの？",
+        "・アイテム界基礎知識",
+        "・住人の移住",
+        "・住人の合体",
+        "・ＲＡＲＩＴＹ",
+        "・アイテム界の非常識",
+        "・戻る"
+      ],
+      "missing_master_row": {
+        "jp": "・ＲＡＲＩＴＹ",
+        "es": "・Rareza",
+        "option_index": 3
+      },
+      "prompt": "¿Qué explicación quieres escuchar?",
+      "options": [
+        "・Mundo de los Objetos: base",
+        "・Trasladar habitantes",
+        "・Fusionar habitantes",
+        "・Rareza",
+        "・Peculiaridades del mundo",
+        "・Volver"
+      ]
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2002490",
+        "talk01_jp.dat",
+        "106",
+        "0xC15B"
+      ],
+      "jp": [
+        "どの基礎知識について聞きたいの？",
+        "・アイテム界とは？",
+        "・アイテムステータス",
+        "・アイテムレベルを上げる",
+        "・『イノセント』を探せ！",
+        "・戻る"
+      ],
+      "prompt": "¿Qué conceptos básicos quieres conocer?",
+      "options": [
+        "・¿Mundo de los Objetos?",
+        "・Estadísticas de objetos",
+        "・Subir nivel de un objeto",
+        "・¡Busca a los Inocentes!",
+        "・Volver"
+      ]
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2002531",
+        "talk01_jp.dat",
+        "121",
+        "0xDBD9"
+      ],
+      "jp": [
+        "貴様にその覚悟があるのか……ッス？",
+        "・アイテム界基礎知識",
+        "・住人の移住",
+        "・住人の合体",
+        "・ＲＡＲＩＴＹ",
+        "・アイテム界の非常識",
+        "・戻る"
+      ],
+      "missing_master_row": {
+        "jp": "・ＲＡＲＩＴＹ",
+        "es": "・Rareza",
+        "option_index": 3
+      },
+      "prompt": "¿Estás preparado para ello, colega...?",
+      "options": [
+        "・Mundo de los Objetos: base",
+        "・Trasladar habitantes",
+        "・Fusionar habitantes",
+        "・Rareza",
+        "・Peculiaridades del mundo",
+        "・Volver"
+      ]
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2002532",
+        "talk01_jp.dat",
+        "122",
+        "0xDCB3"
+      ],
+      "jp": [
+        "どうしても聞きたいのか……ッス？",
+        "・アイテム界とは？",
+        "・アイテムステータス",
+        "・アイテムレベルを上げる",
+        "・『イノセント』を探せ！",
+        "・戻る"
+      ],
+      "prompt": "¿Insistes en saberlo, colega...?",
+      "options": [
+        "・¿Mundo de los Objetos?",
+        "・Estadísticas de objetos",
+        "・Subir nivel de un objeto",
+        "・¡Busca a los Inocentes!",
+        "・Volver"
+      ]
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2002520",
+        "talk01_jp.dat",
+        "168",
+        "0xEDD4"
+      ],
+      "jp": [
+        "何について知りたいですか？",
+        "・買い物の基本知識",
+        "・買い物のコツ",
+        "・お得意様ランクとは？",
+        "・盗みアイテム",
+        "・戻る"
+      ],
+      "prompt": "¿Qué deseas saber?",
+      "options": [
+        "・Bases de las compras",
+        "・Consejos para comprar",
+        "・¿Rango de cliente?",
+        "・Objetos para robar",
+        "・Volver"
+      ]
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2002521",
+        "talk01_jp.dat",
+        "173",
+        "0xF995"
+      ],
+      "jp": [
+        "貴様は何について知りたいのだ……ッス？",
+        "・買い物の基本知識",
+        "・買い物のコツ",
+        "・お得意様ランクとは？",
+        "・盗みアイテム",
+        "・戻る"
+      ],
+      "prompt": "¿Qué deseas saber, colega...?",
+      "options": [
+        "・Bases de las compras",
+        "・Consejos para comprar",
+        "・¿Rango de cliente?",
+        "・Objetos para robar",
+        "・Volver"
+      ]
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2002640",
+        "talk01_jp.dat",
+        "178",
+        "0xFC47"
+      ],
+      "jp": [
+        "何について知りたいッスか？",
+        "・買い物の基本知識",
+        "・買い物のコツ",
+        "・お得意様ランクとは？",
+        "・盗みアイテム",
+        "・戻る"
+      ],
+      "prompt": "¿Qué quieres saber, colega?",
+      "options": [
+        "・Bases de las compras",
+        "・Consejos para comprar",
+        "・¿Rango de cliente?",
+        "・Objetos para robar",
+        "・Volver"
+      ]
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2002074",
+        "talk01_jp.dat",
+        "205",
+        "0x10FE9"
+      ],
+      "jp": [
+        "何について聞きたいんだい？",
+        "・罪状とは？",
+        "・裁判の受け方",
+        "・前科のメリット",
+        "・前科の初期化",
+        "・戻る"
+      ],
+      "prompt": "¿Qué quieres saber?",
+      "options": [
+        "・¿Qué es una acusación?",
+        "・Cómo ser juzgado",
+        "・Ventajas de antecedentes",
+        "・Borrar historial penal",
+        "・Volver"
+      ]
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2002550",
+        "talk01_jp.dat",
+        "211",
+        "0x11757"
+      ],
+      "jp": [
+        "貴様など、この国では赤子同然……ッス。",
+        "・罪状とは？",
+        "・裁判の受け方",
+        "・前科のメリット",
+        "・前科の初期化",
+        "・戻る"
+      ],
+      "prompt": "En este país no eres más que un bebé, colega...",
+      "options": [
+        "・¿Qué es una acusación?",
+        "・Cómo ser juzgado",
+        "・Ventajas de antecedentes",
+        "・Borrar historial penal",
+        "・Volver"
+      ]
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2002076",
+        "talk01_jp.dat",
+        "221",
+        "0x11A28"
+      ],
+      "jp": [
+        "別次元の魔界へ船出しますか？",
+        "・航海へ出る",
+        "・後悔するのでやめる"
+      ],
+      "prompt": "¿Zarpar hacia el mundo demoníaco de otra dimensión?",
+      "options": [
+        "・Emprender la travesía",
+        "・No zarpar: me arrepentiré"
+      ]
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2002077",
+        "talk01_jp.dat",
+        "222",
+        "0x11A9B"
+      ],
+      "jp": [
+        "本来の次元へ戻りますか？",
+        "・本来の次元に戻る",
+        "・もう少し滞在する"
+      ],
+      "prompt": "¿Regresar a la dimensión original?",
+      "options": [
+        "・Regresar a mi dimensión",
+        "・Quedarme un poco más"
+      ]
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2002558",
+        "talk01_jp.dat",
+        "280",
+        "0x1384B"
+      ],
+      "jp": [
+        "己の道を究める上で、たまには気分転換を",
+        "するのも良かろう……ッス。",
+        "・色を替えさせてください",
+        "・説明を聞かせてください",
+        "・戻る"
+      ],
+      "prompt": "Mientras perfeccionas tu senda, tampoco está mal variar un poco de vez en cuando, colega...",
+      "options": [
+        "・Permíteme cambiar de color",
+        "・Quiero una explicación",
+        "・Volver"
+      ]
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2002701",
+        "talk01_jp.dat",
+        "883",
+        "0x23D4E"
+      ],
+      "jp": [
+        "戦いのことならオレに任せろ。",
+        "何を聞きたいんだ？",
+        "・基本知識",
+        "・連携攻撃",
+        "・コンボ",
+        "・特殊の習得",
+        "・エクストラゲイン",
+        "・終わる"
+      ],
+      "prompt": "Si se trata de combatir, déjalo en mis manos. ¿Qué quieres saber?",
+      "options": [
+        "・Conceptos básicos",
+        "・Ataques en equipo",
+        "・Combos",
+        "・Aprender técnicas espec.",
+        "・Extra Gain",
+        "・Terminar"
+      ]
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2002702",
+        "talk01_jp.dat",
+        "884",
+        "0x23E24"
+      ],
+      "jp": [
+        "戦いのことならオレに任せろ。",
+        "何を聞きたいんだ？",
+        "・基本知識",
+        "・連携攻撃",
+        "・コンボ",
+        "・特殊の習得",
+        "・エクストラゲイン",
+        "・終わる"
+      ],
+      "prompt": "Si se trata de combatir, déjalo en mis manos. ¿Qué quieres saber?",
+      "options": [
+        "・Conceptos básicos",
+        "・Ataques en equipo",
+        "・Combos",
+        "・Aprender técnicas espec.",
+        "・Extra Gain",
+        "・Terminar"
+      ]
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2002703",
+        "talk01_jp.dat",
+        "885",
+        "0x23EFA"
+      ],
+      "jp": [
+        "戦いのことならオレに任せろ。",
+        "何を聞きたいんだ？",
+        "・基本知識",
+        "・連携攻撃",
+        "・コンボ",
+        "・特殊の習得",
+        "・持ち上げる＆投げる",
+        "・エクストラゲイン",
+        "・終わる"
+      ],
+      "prompt": "Si se trata de combatir, déjalo en mis manos. ¿Qué quieres saber?",
+      "options": [
+        "・Conceptos básicos",
+        "・Ataques en equipo",
+        "・Combos",
+        "・Aprender técnicas espec.",
+        "・Levantar y lanzar",
+        "・Extra Gain",
+        "・Terminar"
+      ]
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2002704",
+        "talk01_jp.dat",
+        "886",
+        "0x23FF0"
+      ],
+      "jp": [
+        "戦いのことならオレに任せろ。",
+        "何を聞きたいんだ？",
+        "・基本知識",
+        "・連携攻撃",
+        "・コンボ",
+        "・特殊の習得",
+        "・持ち上げる＆投げる",
+        "・ジオエフェクト",
+        "・エクストラゲイン",
+        "・終わる"
+      ],
+      "prompt": "Si se trata de combatir, déjalo en mis manos. ¿Qué quieres saber?",
+      "options": [
+        "・Conceptos básicos",
+        "・Ataques en equipo",
+        "・Combos",
+        "・Aprender técnicas espec.",
+        "・Levantar y lanzar",
+        "・Geoefectos",
+        "・Extra Gain",
+        "・Terminar"
+      ]
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2002706",
+        "talk01_jp.dat",
+        "887",
+        "0x24102"
+      ],
+      "jp": [
+        "戦いのことならオレに任せろ。",
+        "何を聞きたいんだ？",
+        "・基本知識",
+        "・連携攻撃",
+        "・コンボ",
+        "・特殊の習得",
+        "・持ち上げる＆投げる",
+        "・ジオエフェクト",
+        "・エクストラゲイン",
+        "・終わる"
+      ],
+      "prompt": "Si se trata de combatir, déjalo en mis manos. ¿Qué quieres saber?",
+      "options": [
+        "・Conceptos básicos",
+        "・Ataques en equipo",
+        "・Combos",
+        "・Aprender técnicas espec.",
+        "・Levantar y lanzar",
+        "・Geoefectos",
+        "・Extra Gain",
+        "・Terminar"
+      ]
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2002705",
+        "talk01_jp.dat",
+        "888",
+        "0x24214"
+      ],
+      "jp": [
+        "戦いのことならオレに任せろ。",
+        "何を聞きたいんだ？",
+        "・基本知識",
+        "・連携攻撃",
+        "・コンボ",
+        "・特殊の習得",
+        "・持ち上げる＆投げる",
+        "・ジオエフェクト",
+        "・エクストラゲイン",
+        "・裏面について",
+        "・終わる"
+      ],
+      "prompt": "Si se trata de combatir, déjalo en mis manos. ¿Qué quieres saber?",
+      "options": [
+        "・Conceptos básicos",
+        "・Ataques en equipo",
+        "・Combos",
+        "・Aprender técnicas espec.",
+        "・Levantar y lanzar",
+        "・Geoefectos",
+        "・Extra Gain",
+        "・Mapas alternativos",
+        "・Terminar"
+      ]
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2002708",
+        "talk01_jp.dat",
+        "889",
+        "0x24340"
+      ],
+      "jp": [
+        "戦いのことならオレに任せろ。",
+        "何を聞きたいんだ？",
+        "・基本知識",
+        "・連携攻撃",
+        "・コンボ",
+        "・特殊の習得",
+        "・持ち上げる＆投げる",
+        "・ジオエフェクト",
+        "・エクストラゲイン",
+        "→次のページへ",
+        "・終わる"
+      ],
+      "prompt": "Si se trata de combatir, déjalo en mis manos. ¿Qué quieres saber?",
+      "options": [
+        "・Conceptos básicos",
+        "・Ataques en equipo",
+        "・Combos",
+        "・Aprender técnicas espec.",
+        "・Levantar y lanzar",
+        "・Geoefectos",
+        "・Extra Gain",
+        "→Página siguiente",
+        "・Terminar"
+      ]
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2002707",
+        "talk01_jp.dat",
+        "890",
+        "0x2446C"
+      ],
+      "jp": [
+        "戦いのことならオレに任せろ。",
+        "何を聞きたいんだ？",
+        "・基本知識",
+        "・連携攻撃",
+        "・コンボ",
+        "・特殊の習得",
+        "・持ち上げる＆投げる",
+        "・ジオエフェクト",
+        "・エクストラゲイン",
+        "・裏面について",
+        "→次のページへ",
+        "・終わる"
+      ],
+      "prompt": "Si se trata de combatir, déjalo en mis manos. ¿Qué quieres saber?",
+      "options": [
+        "・Conceptos básicos",
+        "・Ataques en equipo",
+        "・Combos",
+        "・Aprender técnicas espec.",
+        "・Levantar y lanzar",
+        "・Geoefectos",
+        "・Extra Gain",
+        "・Mapas alternativos",
+        "→Página siguiente",
+        "・Terminar"
+      ]
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2002709",
+        "talk01_jp.dat",
+        "892",
+        "0x245BB"
+      ],
+      "jp": [
+        "戦いのことならオレに任せろ。",
+        "何を聞きたいんだ？",
+        "・魔チェンジ",
+        "・投げレシーブ",
+        "←前に戻る",
+        "・終わる"
+      ],
+      "prompt": "Si se trata de combatir, déjalo en mis manos. ¿Qué quieres saber?",
+      "options": [
+        "・Magichange",
+        "・Recepción de lanzamiento",
+        "←Página anterior",
+        "・Terminar"
+      ]
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2002709",
+        "talk01_jp.dat",
+        "893",
+        "0x24665"
+      ],
+      "jp": [
+        "戦いのことならオレに任せろ。",
+        "何を聞きたいんだ？",
+        "・魔チェンジ",
+        "・魔チェンジ２",
+        "・投げレシーブ",
+        "←前に戻る",
+        "・終わる"
+      ],
+      "prompt": "Si se trata de combatir, déjalo en mis manos. ¿Qué quieres saber?",
+      "options": [
+        "・Magichange",
+        "・Magichange 2",
+        "・Recepción de lanzamiento",
+        "←Página anterior",
+        "・Terminar"
+      ]
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2002710",
+        "talk01_jp.dat",
+        "894",
+        "0x24729"
+      ],
+      "jp": [
+        "戦いのことならオレに任せろ。",
+        "何を聞きたいんだ？",
+        "・魔チェンジ",
+        "・投げレシーブ",
+        "←前に戻る",
+        "・終わる"
+      ],
+      "prompt": "Si se trata de combatir, déjalo en mis manos. ¿Qué quieres saber?",
+      "options": [
+        "・Magichange",
+        "・Recepción de lanzamiento",
+        "←Página anterior",
+        "・Terminar"
+      ]
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2002710",
+        "talk01_jp.dat",
+        "895",
+        "0x247D3"
+      ],
+      "jp": [
+        "戦いのことならオレに任せろ。",
+        "何を聞きたいんだ？",
+        "・魔チェンジ",
+        "・魔チェンジ２",
+        "・投げレシーブ",
+        "←前に戻る",
+        "・終わる"
+      ],
+      "prompt": "Si se trata de combatir, déjalo en mis manos. ¿Qué quieres saber?",
+      "options": [
+        "・Magichange",
+        "・Magichange 2",
+        "・Recepción de lanzamiento",
+        "←Página anterior",
+        "・Terminar"
+      ]
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2002730",
+        "talk01_jp.dat",
+        "907",
+        "0x26D76"
+      ],
+      "jp": [
+        "どの特殊について聞きたい？",
+        "・武器専用技",
+        "・キャラ専用技",
+        "・魔法",
+        "・前に戻る"
+      ],
+      "prompt": "¿Sobre qué técnicas especiales quieres saber?",
+      "options": [
+        "・Técnicas propias de armas",
+        "・Técnicas de personajes",
+        "・Magia",
+        "・Volver"
+      ]
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2003605",
+        "talk17_jp.dat",
+        "194",
+        "0x879B"
+      ],
+      "jp": [
+        "我が試練、そう甘くはないぞ……。",
+        "それでも挑むというのか？",
+        "望むところだ",
+        "やっぱりやめときます"
+      ],
+      "prompt": "Mi prueba no será tan fácil... ¿Aun así deseas afrontarla?",
+      "options": [
+        "¡Justo lo que quiero!",
+        "Mejor no"
+      ]
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2003710",
+        "talk17_jp.dat",
+        "402",
+        "0x12F75"
+      ],
+      "jp": [
+        "戦いのことならオレ様に任せろ。",
+        "何を聞きたいんだ？",
+        "・基本知識",
+        "・連携攻撃",
+        "・コンボ",
+        "・特殊の習得",
+        "・持ち上げる＆投げる",
+        "・ジオエフェクト",
+        "・エクストラゲイン",
+        "・終わる"
+      ],
+      "prompt": "Si se trata de combatir, déjalo en manos del gran Axel. ¿Qué quieres saber?",
+      "options": [
+        "・Conceptos básicos",
+        "・Ataques en equipo",
+        "・Combos",
+        "・Aprender técnicas espec.",
+        "・Levantar y lanzar",
+        "・Geoefectos",
+        "・Extra Gain",
+        "・Terminar"
+      ]
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2003710",
+        "talk17_jp.dat",
+        "403",
+        "0x13089"
+      ],
+      "jp": [
+        "戦いのことならオレ様に任せろ。",
+        "何を聞きたいんだ？",
+        "・基本知識",
+        "・連携攻撃",
+        "・コンボ",
+        "・特殊の習得",
+        "・持ち上げる＆投げる",
+        "・ジオエフェクト",
+        "・エクストラゲイン",
+        "・裏面について",
+        "・終わる"
+      ],
+      "prompt": "Si se trata de combatir, déjalo en manos del gran Axel. ¿Qué quieres saber?",
+      "options": [
+        "・Conceptos básicos",
+        "・Ataques en equipo",
+        "・Combos",
+        "・Aprender técnicas espec.",
+        "・Levantar y lanzar",
+        "・Geoefectos",
+        "・Extra Gain",
+        "・Mapas alternativos",
+        "・Terminar"
+      ]
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2003710",
+        "talk17_jp.dat",
+        "404",
+        "0x131B7"
+      ],
+      "jp": [
+        "戦いのことならオレ様に任せろ。",
+        "何を聞きたいんだ？",
+        "・基本知識",
+        "・連携攻撃",
+        "・コンボ",
+        "・特殊の習得",
+        "・持ち上げる＆投げる",
+        "・ジオエフェクト",
+        "・エクストラゲイン",
+        "→次のページ",
+        "・終わる"
+      ],
+      "prompt": "Si se trata de combatir, déjalo en manos del gran Axel. ¿Qué quieres saber?",
+      "options": [
+        "・Conceptos básicos",
+        "・Ataques en equipo",
+        "・Combos",
+        "・Aprender técnicas espec.",
+        "・Levantar y lanzar",
+        "・Geoefectos",
+        "・Extra Gain",
+        "→Página siguiente",
+        "・Terminar"
+      ]
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2003710",
+        "talk17_jp.dat",
+        "405",
+        "0x132E3"
+      ],
+      "jp": [
+        "戦いのことならオレ様に任せろ。",
+        "何を聞きたいんだ？",
+        "・基本知識",
+        "・連携攻撃",
+        "・コンボ",
+        "・特殊の習得",
+        "・持ち上げる＆投げる",
+        "・ジオエフェクト",
+        "・エクストラゲイン",
+        "・裏面について",
+        "→次のページ",
+        "・終わる"
+      ],
+      "prompt": "Si se trata de combatir, déjalo en manos del gran Axel. ¿Qué quieres saber?",
+      "options": [
+        "・Conceptos básicos",
+        "・Ataques en equipo",
+        "・Combos",
+        "・Aprender técnicas espec.",
+        "・Levantar y lanzar",
+        "・Geoefectos",
+        "・Extra Gain",
+        "・Mapas alternativos",
+        "→Página siguiente",
+        "・Terminar"
+      ]
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2003728",
+        "talk17_jp.dat",
+        "407",
+        "0x1354D"
+      ],
+      "jp": [
+        "戦いのことならオレ様に任せろ。",
+        "何を聞きたいんだ？",
+        "・魔チェンジ",
+        "・投げレシーブ",
+        "←前に戻る",
+        "・終わる"
+      ],
+      "prompt": "Si se trata de combatir, déjalo en manos del gran Axel. ¿Qué quieres saber?",
+      "options": [
+        "・Magichange",
+        "・Recepción de lanzamiento",
+        "←Página anterior",
+        "・Terminar"
+      ]
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2003728",
+        "talk17_jp.dat",
+        "408",
+        "0x135F9"
+      ],
+      "jp": [
+        "戦いのことならオレ様に任せろ。",
+        "何を聞きたいんだ？",
+        "・魔チェンジ",
+        "・魔チェンジ２",
+        "・投げレシーブ",
+        "←前に戻る",
+        "・終わる"
+      ],
+      "prompt": "Si se trata de combatir, déjalo en manos del gran Axel. ¿Qué quieres saber?",
+      "options": [
+        "・Magichange",
+        "・Magichange 2",
+        "・Recepción de lanzamiento",
+        "←Página anterior",
+        "・Terminar"
+      ]
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2003730",
+        "talk17_jp.dat",
+        "419",
+        "0x15A5E"
+      ],
+      "jp": [
+        "どの特殊について聞きたい？",
+        "・武器専用技",
+        "・キャラ専用技",
+        "・魔法",
+        "・前に戻る"
+      ],
+      "prompt": "¿Sobre qué técnicas especiales quieres saber?",
+      "options": [
+        "・Técnicas propias de armas",
+        "・Técnicas de personajes",
+        "・Magia",
+        "・Volver"
+      ]
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2003740",
+        "talk17_jp.dat",
+        "425",
+        "0x16F12"
+      ],
+      "jp": [
+        "【全消滅講座】を聞くか？",
+        "・教えてアクターレちゃん",
+        "・全消滅はバッチリよ"
+      ],
+      "prompt": "¿Quieres escuchar la «Lección de eliminación total»?",
+      "options": [
+        "・Enséñame, Axel, cariño",
+        "・Ya sé la eliminación total"
+      ]
+    }
+  ]
+}
