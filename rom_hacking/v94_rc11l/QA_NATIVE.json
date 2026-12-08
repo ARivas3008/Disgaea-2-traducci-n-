@@ -1,0 +1,322 @@
+{
+  "version": "RC11L",
+  "base_only": true,
+  "original_iso_sha256": "afe3475c3754cf1fc4170798ee36213b4434d5c4c2e585b91e3917962a6ddc55",
+  "master_blob": "95feb2905f2f15e8c5ab4dd67d56ef2b9c945a45",
+  "local_remote_blobs": {
+    "cuts": "2ebe0c7cad8a77c90a5b9b95e3635b625c6e72bc",
+    "audit": "9a6f305bf9d254bd0cb7b5339bd041525b36a555",
+    "talk00_probe": "ab3d4eae8e9ce0db6aa13092f0f0049460c51381"
+  },
+  "local_report_sha256": "3c4847b9ed65d00fa361d467a2c6dcba54d2dd7af23327b16c61ec1863b954c4",
+  "local_talk00_report_sha256": "3d0718676174025af8d233d48d2b660f94dd925f1d19ab4bf38337ff21d5c33c",
+  "original_compiler_scope": 184,
+  "dynamic_scope": 73,
+  "previous_pending_scope": 196,
+  "false_speaker_headers_removed_from_parser": 12,
+  "new_reviewed_cut_markers": 125,
+  "new_prepared": 22,
+  "prior_narrative_prepared_preserved": 61,
+  "prior_target_hashes_unchanged": 61,
+  "total_narrative_prepared": 83,
+  "new_physical_copies": 112,
+  "total_narrative_physical_copies": 200,
+  "new_native_rows": 974,
+  "new_groups": 371,
+  "new_pages": 472,
+  "new_output_rows": 974,
+  "max_width_px": 340,
+  "pack_blocked": {
+    "opaque_editorial": 16,
+    "blank_only_turn": 7,
+    "filler_capacity": 11,
+    "row alignment": 15,
+    "terminal_101": 1,
+    "turn count": 2,
+    "Unmapped glyph: ・": 4,
+    "Unmapped glyph: →": 4,
+    "Unmapped glyph: ω": 2,
+    "fixed glyph": 2,
+    "terminal_12": 3,
+    "terminal_-1": 1
+  },
+  "talk00": {
+    "original_bytes": 264080,
+    "static_scope": 33,
+    "static_native_rows": 1037,
+    "static_prepared": 0,
+    "static_blocked": {
+      "opaque_editorial": 20,
+      "blank_only_turn": 1,
+      "filler_capacity": 1,
+      "menu": 2,
+      "turn count": 9
+    },
+    "dynamic_scope": 73,
+    "marker_counts": {
+      "＃": 97,
+      "＄": 72,
+      "§": 72
+    },
+    "dynamic_digest": "590149f8b284bbc2b3486bd3a9adefd1ea921773cd5c819b1d5893dafb9816fc"
+  },
+  "base_static_prior": 1290,
+  "base_total": 1584,
+  "menu_prepared_prior": 37,
+  "prepared_total_not_installed": 120,
+  "remaining_to_prepare": 174,
+  "installed_new": 0,
+  "dlc_modified": 0,
+  "runtime_certified": false,
+  "release_allowed": false,
+  "limitations": [
+    "No cumulative ISO write; RC11G absent. TALK00 static candidates remain blocked and dynamic binding is not runtime expansion.",
+    "Speaker exclusions remove false labels from the parser's known set; original editorial text retained. Exact preceding 61 target hashes unchanged.",
+    "Audit requires merged RC11J/RC11K cuts as input; the scope and merged cuts were reconstructed locally.",
+    "No commercial ISO or native resources uploaded."
+  ],
+  "new_entries": [
+    {
+      "key": [
+        "CM1226",
+        "1215",
+        "talk12_jp.dat",
+        "948",
+        "0x2D0D3"
+      ],
+      "source_sha256": "9fc2ade8a37f7a27227f2e30ac0b4e260ece0058c19dd33891c6e2d0087df73e",
+      "target_sha256": "295305a9a8ed6fb1ab761c5e82b73bd7dc2ce9f85440d49be3d20e78b0127be3"
+    },
+    {
+      "key": [
+        "CM132",
+        "108",
+        "talk01_jp.dat",
+        "942",
+        "0x2D01D"
+      ],
+      "source_sha256": "42f9617f5bee0b7159363483b80c3ac7567c0b25090b9e0cd42d6eebffc11055",
+      "target_sha256": "acb244d3b5da4de1bebff1280ca98ce4c8642b1498258dd663f4ba84e3df69f4"
+    },
+    {
+      "key": [
+        "CM133",
+        "109",
+        "talk01_jp.dat",
+        "944",
+        "0x2D9EB"
+      ],
+      "source_sha256": "52792e23b612b3c4eb28142f2329387bf50da6b2f26494889c4ae02288e86b4a",
+      "target_sha256": "541e51e4994399a9a29801d04fbea5362a14c2f14a6dc4744baa40f0214997e7"
+    },
+    {
+      "key": [
+        "CM322",
+        "306",
+        "talk03_jp.dat",
+        "930",
+        "0x2BCCA"
+      ],
+      "source_sha256": "ff41bfa69b87ae5519614c25df82a3fd15a8d1cf296692c32c0c57eee0b610fb",
+      "target_sha256": "4b3c0cbdf91f925143a1467bd976460162d158ce31e056d1ff8f8c2b05e6ea7a"
+    },
+    {
+      "key": [
+        "CM430",
+        "411",
+        "talk04_jp.dat",
+        "940",
+        "0x2DEE6"
+      ],
+      "source_sha256": "c66f041d3f4c7de6d7cbb2d95bba9f5c0440c835c5f3d013b58b867785f7834e",
+      "target_sha256": "61550afc1b7da2bbde946b11b879a86ef3fe2bfe4f5044539d1311db9f9f6d54"
+    },
+    {
+      "key": [
+        "CM522",
+        "505",
+        "talk05_jp.dat",
+        "928",
+        "0x2AE05"
+      ],
+      "source_sha256": "2d2b7703eb0b7e4afbbe0f3f728002759c9a06f2ec79f113f521e18a57f0d8e7",
+      "target_sha256": "5fc5dc9cbf7a0b18f5025ec6678983ca7e7c349ce4675c31d1a179a23c629f6c"
+    },
+    {
+      "key": [
+        "CM524",
+        "509",
+        "talk05_jp.dat",
+        "936",
+        "0x2D582"
+      ],
+      "source_sha256": "938068b4f2383da18ec86c220f1f0a4d0e8cc2c133c4a3d9ed6228d1ec19cab2",
+      "target_sha256": "070b6831e8eec85d29cafd3241532e11772df149ab3c5fb3c60c90f0e29fcbc5"
+    },
+    {
+      "key": [
+        "CM722",
+        "707",
+        "talk07_jp.dat",
+        "932",
+        "0x2CEA5"
+      ],
+      "source_sha256": "22e9f8d4d88b9c001837c523736fc7b6b9b769dc80be472430b5f34016f8062a",
+      "target_sha256": "b4a3ec67e8e8709811f88cb0922c48be0575f24b1df2ce3e5395f95a6d1b842e"
+    },
+    {
+      "key": [
+        "CM723",
+        "709",
+        "talk07_jp.dat",
+        "936",
+        "0x2DDBC"
+      ],
+      "source_sha256": "4321cfb20e7207e5f29e181a3cd13339916ef2d50c4a2a0f9079f2059b193bd4",
+      "target_sha256": "901dcf8fa7ad830f44a4f3a5939c033319d902782063515e808a6bae95c025cd"
+    },
+    {
+      "key": [
+        "CM810",
+        "803",
+        "talk08_jp.dat",
+        "924",
+        "0x2AF4C"
+      ],
+      "source_sha256": "e1c566ea913105939a14d63808e4a0fa65eea79135df19760dd082e7e1d82f29",
+      "target_sha256": "267803fab741bc6d84c3bba0fca4e43d9ad892af54a29a25e2450636215f2625"
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2002028",
+        "talk01_jp.dat",
+        "65",
+        "0x9689"
+      ],
+      "source_sha256": "3404267abba262bd0d39bc252c37fa14d8ff0a51289709ba2827bcf5f9f77b87",
+      "target_sha256": "7d8ca281aa5b7ff3805f7742ad1658898e1b600be593bdf513b3d8447257650d"
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2002028",
+        "talk17_jp.dat",
+        "213",
+        "0x9FB3"
+      ],
+      "source_sha256": "f6a021d3285e81fde020dc488fb74a4fbfaf87cd18cc15fc203ef80e3018edef",
+      "target_sha256": "98aced111e2025aab99f039dc2c4d9331ffb4fb1e1eea0b825dd2d1632c98459"
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2002714",
+        "talk01_jp.dat",
+        "906",
+        "0x26C63"
+      ],
+      "source_sha256": "e20c2611faf5a259a76af369ddab81e2a48e0b91ff225e8215fb85360a2d8918",
+      "target_sha256": "ab18d46f9b835a2bb8e4ef27acddb42db376a627ecffdde772fe30f44586ef86"
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2002717",
+        "talk01_jp.dat",
+        "911",
+        "0x27A8B"
+      ],
+      "source_sha256": "aba6dc111ce732f0f5d6cc8f7482499e3b7815e4607ae86d6ce6250475f54430",
+      "target_sha256": "73387b98430563c2e589b546423394084f0d6e2ecba406d58cd4a25e98e8a01c"
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2002718",
+        "talk01_jp.dat",
+        "916",
+        "0x28C3D"
+      ],
+      "source_sha256": "decfc6111df5c997767bae4a6aee9441581c14a54dd33c77c41021370d800810",
+      "target_sha256": "1711755727573f1c0ebd1a41dcad78156ab3b2906de812471c4c7991328c5473"
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2002720",
+        "talk01_jp.dat",
+        "919",
+        "0x29A6C"
+      ],
+      "source_sha256": "f4658589b760135e9b37f1c599af67f9af79f6ce9a5b5a2baa28e323490a5220",
+      "target_sha256": "7ae7020437d9ea41cb521ad88794a6c7923e11fb8d73a040e4fd116ea5f27669"
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2002731",
+        "talk01_jp.dat",
+        "908",
+        "0x26E0A"
+      ],
+      "source_sha256": "5847398a6a84a739d381aea6146247f016d15605848ef4ad971ee6ea6219fa56",
+      "target_sha256": "5dab34088f01b904408f92a77a8362f4cc5e68927b5b1279b822db64014e406e"
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2003714",
+        "talk17_jp.dat",
+        "418",
+        "0x1594C"
+      ],
+      "source_sha256": "509f283bbbc11d6b9392e027b967ac5d21e2337839d23233dba1111056a01b8d",
+      "target_sha256": "8cd930667c56bf4e4d280ac6cee8edc68407df0495ba0a19c8b33203a4efafda"
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2003715",
+        "talk17_jp.dat",
+        "423",
+        "0x166A7"
+      ],
+      "source_sha256": "933efecfa0ac9a52cb258c00166506807b2759b2696da21c25661bbceb33ee03",
+      "target_sha256": "c2a69fb86739faf796e8244c55a90222e23a494e307895447abb33c67ef67741"
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2003718",
+        "talk17_jp.dat",
+        "428",
+        "0x178DF"
+      ],
+      "source_sha256": "cd90df73ef2b0a89022c9808393a880310a05a2c360e25b3187850ee47a43dd7",
+      "target_sha256": "1a736b935a83c279d789a3c3458c2a1f07bb18aab335270143efc307327e46da"
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2003720",
+        "talk17_jp.dat",
+        "431",
+        "0x187D0"
+      ],
+      "source_sha256": "a5901e5e134fea84a75872106fcee2bb15500dd085efd9e6a8d6ddb8f56bf636",
+      "target_sha256": "474484d7c1a8170761da9ec393064986de1322b9451aa99bac84dfa2d8d046f0"
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2003731",
+        "talk17_jp.dat",
+        "420",
+        "0x15AF2"
+      ],
+      "source_sha256": "ff487ef3a912a94be1471225987e30ff2f1d449dc428ef0defe2b48e1965af21",
+      "target_sha256": "4fb03a91ab386d53570bcaecfeb724fd54b50a9281850b3a751fee35c7c8719f"
+    }
+  ]
+}
