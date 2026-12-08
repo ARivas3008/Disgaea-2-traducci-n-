@@ -1,0 +1,1502 @@
+{
+  "version": "V94-RC11R",
+  "scope": "120 DLC narrative keys, Japanese originals, diagnostic only",
+  "inventory_blob": "f75b28222ea2428262dbe8dcb820ee34c525a0d9",
+  "master_blob": "95feb2905f2f15e8c5ab4dd67d56ef2b9c945a45",
+  "published_source_blobs": {
+    "rebuild": "8d4ffdd8efcba5d4002f82d572bb67c8726adc2d",
+    "cuts": "536274df74fa527865d56a9a3d351456c5e30149"
+  },
+  "coverage": {
+    "historical_recompiled": 39,
+    "rc11q_dynamic": 48,
+    "new_static": 33,
+    "compiled_and_written": 120,
+    "total": 120,
+    "unprepared": 0,
+    "edat_files": 18,
+    "distinct_variants": 5,
+    "physical_targets_all_files": 2160,
+    "records_checked_unique_variants": 9825,
+    "other_records_byte_exact_unique_variants": 9220
+  },
+  "compiler": {
+    "aggregate_sorted_source_target_digest": "127fef04730aae233b71d53baa9c3056f9895337fc9c74d136369d5a5a277c1f",
+    "routes": {
+      "standard": 56,
+      "mixed": 16,
+      "dynamic": 48
+    },
+    "reviewed_cut_markers": 155,
+    "records_with_reviewed_cuts": 38,
+    "groups": 888,
+    "pages": 1189,
+    "rows": 2496,
+    "markers": {
+      "＃": 64,
+      "＄": 48,
+      "§": 48,
+      "￥": 20
+    },
+    "dynamic_reservation": "medium, experimental"
+  },
+  "font_sha256": {
+    "fontB.fnt": "1b1b62ef2b969a5323d3f823c2751f3192da49e29b104bd04146ae2f977da716",
+    "fontB.ftd": "40e00025a9acfefef5a9d27916a154230a1f9bb39f99a000c7c5facddb6dc202",
+    "FontB0000.txp": "ac47b974c353b9125d14051fe02f57f0a4ed5aa36e1cf2de310349bd05fea150",
+    "FontB0001.txp": "008b14473c40021e223d9b3d85f899b0e9e379ba69c1c4e954606cb0647a8019"
+  },
+  "variant_specific_commands": {
+    "variants_first": [
+      9,
+      13,
+      17
+    ],
+    "inserted_native_bytes": "099b08",
+    "source_offset": 28,
+    "records": [
+      {
+        "index": 1651,
+        "source_sha256": "e2cb38bf8b66359d0b1cb13e39286b2e5a3115ab18f6ae2941f36161a4619e26",
+        "target_sha256": "ba61351a0551f9f8e46f3535dacfb5f0d7def5cc1a0bbe99d3a560734a4c6d03"
+      },
+      {
+        "index": 1653,
+        "source_sha256": "00b759f54618b7e73d4873370bdf46247c61cb88e49f681a1034b616205bd9ca",
+        "target_sha256": "662b03cbefb8a93332f407c1b00141befa212e65b86005f47c6fc2eee97820d1"
+      }
+    ]
+  },
+  "variants": [
+    {
+      "first": 0,
+      "last_exclusive": 5,
+      "original_start_bytes": 5205434,
+      "start_bytes": 5191227,
+      "source_edat_sha256": "fe96431e2881a3a3166163be46fc3977a78731814e441d775e07d7c2f7ed3aed",
+      "edat_sha256": "575cdc5ee04e70551d9395095993a3a5389723224d679e1c506c446bc97d41f9",
+      "start_sha256": "82c853abeef07505b899fe0d8b6298c3296fce091a14f3e19be022f53a374c15",
+      "decoded_sha256": "6d6967e17f03c84da142aa7ceca3374ce0e16a3df273ed353281683dbb5b3baf",
+      "talk_sha256": "59dd02876b512716e8721aef377f6edfcbc11e405f079d2276c8aacdc1c0ad34",
+      "original_talk_bytes": 314320,
+      "talk_bytes": 426272,
+      "records": 1965,
+      "changed": 120,
+      "untouched": 1844,
+      "pad": 6,
+      "other_assets": 16,
+      "roundtrip": true
+    },
+    {
+      "first": 5,
+      "last_exclusive": 9,
+      "original_start_bytes": 5277480,
+      "start_bytes": 5262323,
+      "source_edat_sha256": "3a43d79e4cc5d2db32f1282eb7c072a39bfd2f8c603b1f8b3a1fa7cd23b26c3d",
+      "edat_sha256": "f94a05377d0217558efcbd22f3812ebad41565cba6c7337d21ad43e581fdd2a4",
+      "start_sha256": "24f57d960ff75b6fe2ef0a06f55f828bec47f16b4745f9fe5442ae5a546ff104",
+      "decoded_sha256": "b15bf37e2c0d46ee5a16c708ae2bfe69e7aa3e4ec05e99bb597076fb036b6cae",
+      "talk_sha256": "59dd02876b512716e8721aef377f6edfcbc11e405f079d2276c8aacdc1c0ad34",
+      "original_talk_bytes": 314320,
+      "talk_bytes": 426272,
+      "records": 1965,
+      "changed": 120,
+      "untouched": 1844,
+      "pad": 6,
+      "other_assets": 16,
+      "roundtrip": true
+    },
+    {
+      "first": 9,
+      "last_exclusive": 13,
+      "original_start_bytes": 5315497,
+      "start_bytes": 5299895,
+      "source_edat_sha256": "605abe5f19d02744ef2f17582e2e9009cc490afa513cb0bb9379de643e205fb8",
+      "edat_sha256": "5bd9b8c1b3eeeb954667cb26bd311739cd0c9d6955df7b2ab34398a24634440c",
+      "start_sha256": "3d25d308e437eac92f76a35a54268922c7851be8aa53c3a10bcbb1497481f1d7",
+      "decoded_sha256": "1b9145dd876922e4cdf0970b4cafca56d271622783d7f21099511ac58122c09f",
+      "talk_sha256": "e78feb89d3de08f8db22711a665c23500ebb28f14afcc288e9b5218037d14dd8",
+      "original_talk_bytes": 314320,
+      "talk_bytes": 426272,
+      "records": 1965,
+      "changed": 120,
+      "untouched": 1844,
+      "pad": 6,
+      "other_assets": 16,
+      "roundtrip": true
+    },
+    {
+      "first": 13,
+      "last_exclusive": 17,
+      "original_start_bytes": 5355763,
+      "start_bytes": 5339755,
+      "source_edat_sha256": "c93c1b70f8615afccf51e83ea17d99ba4c9a2952986f75d21aae1b22e181e52f",
+      "edat_sha256": "b7325d2eab63dcd31d9cae85d55994353c84bb77e97624104d1f8e0d5bdd2296",
+      "start_sha256": "44482ad6b09a393a9ea2d8fba17b473b77c67622b61249242e0fe910842595d3",
+      "decoded_sha256": "a8904502e540498b99edddbed896ae7d403ed5171ebf92f6a265509c6892a0a7",
+      "talk_sha256": "e78feb89d3de08f8db22711a665c23500ebb28f14afcc288e9b5218037d14dd8",
+      "original_talk_bytes": 314320,
+      "talk_bytes": 426272,
+      "records": 1965,
+      "changed": 120,
+      "untouched": 1844,
+      "pad": 6,
+      "other_assets": 16,
+      "roundtrip": true
+    },
+    {
+      "first": 17,
+      "last_exclusive": 18,
+      "original_start_bytes": 5393244,
+      "start_bytes": 5376689,
+      "source_edat_sha256": "c0fc7185c43fc1d7d307e4afe2f1b518ae95a2f4b5e21cd458b5950c6ec232b0",
+      "edat_sha256": "b364479deb52d2260dd4da029c12f106f8ca5f38c9cadc4f3834fd43444d3296",
+      "start_sha256": "e1a8bb04c80be79bc7337aa11700c895e3afac7f1673669fd21368456107b517",
+      "decoded_sha256": "24a4e5563cc6824c9abb1d4a5a9fcac0bfe28f4399aa8fe1ddfcea9a710a2f21",
+      "talk_sha256": "e78feb89d3de08f8db22711a665c23500ebb28f14afcc288e9b5218037d14dd8",
+      "original_talk_bytes": 314320,
+      "talk_bytes": 426272,
+      "records": 1965,
+      "changed": 120,
+      "untouched": 1844,
+      "pad": 6,
+      "other_assets": 16,
+      "roundtrip": true
+    }
+  ],
+  "param_pbp_sha256": "84f9786496dd920b45c68d8b09be96bfaa4886a768193ee38e6272319dbf60d6",
+  "installed_keys": [
+    {
+      "key": [
+        "DLC01",
+        "1450",
+        "talk00.dat",
+        "1631",
+        "0x3EB10"
+      ],
+      "prior_state": "pending_dlc",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC02",
+        "1451",
+        "talk00.dat",
+        "1643",
+        "0x3F34C"
+      ],
+      "prior_state": "pending_dlc",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC03",
+        "1453",
+        "talk00.dat",
+        "1646",
+        "0x3FADB"
+      ],
+      "prior_state": "pending_dlc",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC03",
+        "1453",
+        "talk00.dat",
+        "1648",
+        "0x403B4"
+      ],
+      "prior_state": "pending_dlc",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC03",
+        "1471",
+        "talk00.dat",
+        "1651",
+        "0x40CEE"
+      ],
+      "prior_state": "pending_dlc",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC03",
+        "1472",
+        "talk00.dat",
+        "1653",
+        "0x40EA8"
+      ],
+      "prior_state": "pending_dlc",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC03",
+        "1454",
+        "talk00.dat",
+        "1655",
+        "0x412DD"
+      ],
+      "prior_state": "pending_dlc",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC03",
+        "1454",
+        "talk00.dat",
+        "1657",
+        "0x41741"
+      ],
+      "prior_state": "pending_dlc",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC03",
+        "1473",
+        "talk00.dat",
+        "1660",
+        "0x41C0D"
+      ],
+      "prior_state": "pending_dlc",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC04",
+        "1455",
+        "talk00.dat",
+        "1663",
+        "0x41D6F"
+      ],
+      "prior_state": "pending_dlc",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC04",
+        "1455",
+        "talk00.dat",
+        "1665",
+        "0x420ED"
+      ],
+      "prior_state": "pending_dlc",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC04",
+        "1474",
+        "talk00.dat",
+        "1667",
+        "0x42544"
+      ],
+      "prior_state": "pending_dlc",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC04",
+        "1474",
+        "talk00.dat",
+        "1669",
+        "0x4269B"
+      ],
+      "prior_state": "pending_dlc",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC04",
+        "1474",
+        "talk00.dat",
+        "1671",
+        "0x4291E"
+      ],
+      "prior_state": "pending_dlc",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC04",
+        "1475",
+        "talk00.dat",
+        "1673",
+        "0x42BE8"
+      ],
+      "prior_state": "preserved",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC04",
+        "1475",
+        "talk00.dat",
+        "1675",
+        "0x42D34"
+      ],
+      "prior_state": "preserved",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC04",
+        "1456",
+        "talk00.dat",
+        "1677",
+        "0x43096"
+      ],
+      "prior_state": "pending_dlc",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC04",
+        "1456",
+        "talk00.dat",
+        "1679",
+        "0x43537"
+      ],
+      "prior_state": "pending_dlc",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC05",
+        "1457",
+        "talk00.dat",
+        "1682",
+        "0x43F0F"
+      ],
+      "prior_state": "preserved",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC05",
+        "1476",
+        "talk00.dat",
+        "1684",
+        "0x4403B"
+      ],
+      "prior_state": "pending_dlc",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC05",
+        "1476",
+        "talk00.dat",
+        "1686",
+        "0x44222"
+      ],
+      "prior_state": "preserved",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC05",
+        "1477",
+        "talk00.dat",
+        "1688",
+        "0x442EB"
+      ],
+      "prior_state": "pending_dlc",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC05",
+        "1458",
+        "talk00.dat",
+        "1690",
+        "0x447EC"
+      ],
+      "prior_state": "pending_dlc",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC05",
+        "1478",
+        "talk00.dat",
+        "1692",
+        "0x44C18"
+      ],
+      "prior_state": "pending_dlc",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC05",
+        "1478",
+        "talk00.dat",
+        "1694",
+        "0x45263"
+      ],
+      "prior_state": "preserved",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC06",
+        "1459",
+        "talk00.dat",
+        "1697",
+        "0x455D3"
+      ],
+      "prior_state": "pending_dlc",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC06",
+        "1460",
+        "talk00.dat",
+        "1699",
+        "0x45EDB"
+      ],
+      "prior_state": "pending_dlc",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC07",
+        "1461",
+        "talk00.dat",
+        "1702",
+        "0x469DE"
+      ],
+      "prior_state": "pending_dlc",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC07",
+        "1462",
+        "talk00.dat",
+        "1704",
+        "0x471E1"
+      ],
+      "prior_state": "pending_dlc",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC07",
+        "1462",
+        "talk00.dat",
+        "1706",
+        "0x47562"
+      ],
+      "prior_state": "pending_dlc",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC08",
+        "1463",
+        "talk00.dat",
+        "1709",
+        "0x479BA"
+      ],
+      "prior_state": "pending_dlc",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC08",
+        "1464",
+        "talk00.dat",
+        "1711",
+        "0x482E9"
+      ],
+      "prior_state": "pending_dlc",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC08",
+        "1464",
+        "talk00.dat",
+        "1713",
+        "0x48578"
+      ],
+      "prior_state": "pending_dlc",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC09",
+        "1465",
+        "talk00.dat",
+        "1716",
+        "0x48AD8"
+      ],
+      "prior_state": "pending_dlc",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC10",
+        "1467",
+        "talk00.dat",
+        "1719",
+        "0x495BE"
+      ],
+      "prior_state": "pending_dlc",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC10",
+        "1468",
+        "talk00.dat",
+        "1721",
+        "0x49E78"
+      ],
+      "prior_state": "pending_dlc",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC11",
+        "1469",
+        "talk00.dat",
+        "1724",
+        "0x4A59C"
+      ],
+      "prior_state": "pending_dlc",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC11",
+        "1470",
+        "talk00.dat",
+        "1726",
+        "0x4AF93"
+      ],
+      "prior_state": "pending_dlc",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC12",
+        "2666001",
+        "talk00.dat",
+        "882",
+        "0x162A2"
+      ],
+      "prior_state": "preserved",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC12",
+        "2666011",
+        "talk00.dat",
+        "883",
+        "0x1640F"
+      ],
+      "prior_state": "preserved",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC12",
+        "2667001",
+        "talk00.dat",
+        "885",
+        "0x164BB"
+      ],
+      "prior_state": "preserved",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC12",
+        "2667011",
+        "talk00.dat",
+        "886",
+        "0x165FC"
+      ],
+      "prior_state": "preserved",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC12",
+        "2002900",
+        "talk00.dat",
+        "954",
+        "0x1997B"
+      ],
+      "prior_state": "preserved",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC12",
+        "2002901",
+        "talk00.dat",
+        "955",
+        "0x199E9"
+      ],
+      "prior_state": "preserved",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC12",
+        "2002902",
+        "talk00.dat",
+        "956",
+        "0x19A83"
+      ],
+      "prior_state": "preserved",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC12",
+        "2002903",
+        "talk00.dat",
+        "957",
+        "0x19B0B"
+      ],
+      "prior_state": "preserved",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC12",
+        "2002904",
+        "talk00.dat",
+        "958",
+        "0x19B8B"
+      ],
+      "prior_state": "preserved",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC12",
+        "2002910",
+        "talk00.dat",
+        "959",
+        "0x19C15"
+      ],
+      "prior_state": "preserved",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC12",
+        "2002911",
+        "talk00.dat",
+        "960",
+        "0x19C95"
+      ],
+      "prior_state": "preserved",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC12",
+        "2002912",
+        "talk00.dat",
+        "961",
+        "0x19D11"
+      ],
+      "prior_state": "preserved",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC12",
+        "2002914",
+        "talk00.dat",
+        "963",
+        "0x19E09"
+      ],
+      "prior_state": "preserved",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC13",
+        "2668001",
+        "talk00.dat",
+        "888",
+        "0x1671C"
+      ],
+      "prior_state": "preserved",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC13",
+        "2668011",
+        "talk00.dat",
+        "889",
+        "0x1682B"
+      ],
+      "prior_state": "preserved",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC13",
+        "2669001",
+        "talk00.dat",
+        "891",
+        "0x16966"
+      ],
+      "prior_state": "preserved",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC13",
+        "2669011",
+        "talk00.dat",
+        "892",
+        "0x16A80"
+      ],
+      "prior_state": "preserved",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC13",
+        "2670001",
+        "talk00.dat",
+        "894",
+        "0x16B8F"
+      ],
+      "prior_state": "preserved",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC13",
+        "2670011",
+        "talk00.dat",
+        "895",
+        "0x16CD8"
+      ],
+      "prior_state": "preserved",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC13",
+        "2671001",
+        "talk00.dat",
+        "897",
+        "0x16DE9"
+      ],
+      "prior_state": "preserved",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC13",
+        "2671011",
+        "talk00.dat",
+        "898",
+        "0x16EE7"
+      ],
+      "prior_state": "preserved",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC13",
+        "2672001",
+        "talk00.dat",
+        "900",
+        "0x17032"
+      ],
+      "prior_state": "preserved",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC13",
+        "2672011",
+        "talk00.dat",
+        "901",
+        "0x17140"
+      ],
+      "prior_state": "preserved",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC13",
+        "2673001",
+        "talk00.dat",
+        "903",
+        "0x1724D"
+      ],
+      "prior_state": "preserved",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC13",
+        "2673011",
+        "talk00.dat",
+        "904",
+        "0x17378"
+      ],
+      "prior_state": "preserved",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC13",
+        "2674001",
+        "talk00.dat",
+        "906",
+        "0x1749B"
+      ],
+      "prior_state": "preserved",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC13",
+        "2674011",
+        "talk00.dat",
+        "907",
+        "0x175BF"
+      ],
+      "prior_state": "preserved",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC13",
+        "1491",
+        "talk00.dat",
+        "1728",
+        "0x4BC50"
+      ],
+      "prior_state": "preserved",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC13",
+        "1492",
+        "talk00.dat",
+        "1730",
+        "0x4BCFB"
+      ],
+      "prior_state": "preserved",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC13",
+        "1493",
+        "talk00.dat",
+        "1732",
+        "0x4BDA6"
+      ],
+      "prior_state": "preserved",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC13",
+        "1494",
+        "talk00.dat",
+        "1734",
+        "0x4BE51"
+      ],
+      "prior_state": "preserved",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC13",
+        "1495",
+        "talk00.dat",
+        "1736",
+        "0x4BEFC"
+      ],
+      "prior_state": "preserved",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC13",
+        "1496",
+        "talk00.dat",
+        "1738",
+        "0x4BFA7"
+      ],
+      "prior_state": "preserved",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC13",
+        "1497",
+        "talk00.dat",
+        "1740",
+        "0x4C052"
+      ],
+      "prior_state": "preserved",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC14",
+        "2900001",
+        "talk00.dat",
+        "1036",
+        "0x1DC93"
+      ],
+      "prior_state": "pending_dlc",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC14",
+        "2900002",
+        "talk00.dat",
+        "1037",
+        "0x1DE8A"
+      ],
+      "prior_state": "pending_dlc",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC14",
+        "2901001",
+        "talk00.dat",
+        "1038",
+        "0x1E088"
+      ],
+      "prior_state": "pending_dlc",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC14",
+        "2901002",
+        "talk00.dat",
+        "1039",
+        "0x1E2DB"
+      ],
+      "prior_state": "pending_dlc",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC14",
+        "2902001",
+        "talk00.dat",
+        "1040",
+        "0x1E535"
+      ],
+      "prior_state": "pending_dlc",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC14",
+        "2902002",
+        "talk00.dat",
+        "1041",
+        "0x1E7A0"
+      ],
+      "prior_state": "pending_dlc",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC14",
+        "2903001",
+        "talk00.dat",
+        "1042",
+        "0x1EA12"
+      ],
+      "prior_state": "pending_dlc",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC14",
+        "2903002",
+        "talk00.dat",
+        "1043",
+        "0x1ECB2"
+      ],
+      "prior_state": "pending_dlc",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC14",
+        "2910001",
+        "talk00.dat",
+        "1044",
+        "0x1EF59"
+      ],
+      "prior_state": "pending_dlc",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC14",
+        "2911001",
+        "talk00.dat",
+        "1045",
+        "0x1F1F7"
+      ],
+      "prior_state": "pending_dlc",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC14",
+        "2912001",
+        "talk00.dat",
+        "1046",
+        "0x1F4FD"
+      ],
+      "prior_state": "pending_dlc",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC14",
+        "2913001",
+        "talk00.dat",
+        "1047",
+        "0x1F7F7"
+      ],
+      "prior_state": "pending_dlc",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC14",
+        "2920001",
+        "talk00.dat",
+        "1048",
+        "0x1FB4C"
+      ],
+      "prior_state": "pending_dlc",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC14",
+        "2921001",
+        "talk00.dat",
+        "1049",
+        "0x1FE0A"
+      ],
+      "prior_state": "pending_dlc",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC14",
+        "2922001",
+        "talk00.dat",
+        "1050",
+        "0x2012E"
+      ],
+      "prior_state": "pending_dlc",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC14",
+        "2923001",
+        "talk00.dat",
+        "1051",
+        "0x20450"
+      ],
+      "prior_state": "pending_dlc",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC14",
+        "2930001",
+        "talk00.dat",
+        "1052",
+        "0x207A4"
+      ],
+      "prior_state": "pending_dlc",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC14",
+        "2931001",
+        "talk00.dat",
+        "1053",
+        "0x20A87"
+      ],
+      "prior_state": "pending_dlc",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC14",
+        "2932001",
+        "talk00.dat",
+        "1054",
+        "0x20DC4"
+      ],
+      "prior_state": "pending_dlc",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC14",
+        "2933001",
+        "talk00.dat",
+        "1055",
+        "0x21113"
+      ],
+      "prior_state": "pending_dlc",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC14",
+        "2940001",
+        "talk00.dat",
+        "1056",
+        "0x214A3"
+      ],
+      "prior_state": "pending_dlc",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC14",
+        "2941001",
+        "talk00.dat",
+        "1057",
+        "0x21790"
+      ],
+      "prior_state": "pending_dlc",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC14",
+        "2942001",
+        "talk00.dat",
+        "1058",
+        "0x21ADE"
+      ],
+      "prior_state": "pending_dlc",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC14",
+        "2943001",
+        "talk00.dat",
+        "1059",
+        "0x21E30"
+      ],
+      "prior_state": "pending_dlc",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC14",
+        "2904001",
+        "talk00.dat",
+        "1084",
+        "0x222B6"
+      ],
+      "prior_state": "pending_dlc",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC14",
+        "2904002",
+        "talk00.dat",
+        "1085",
+        "0x2247B"
+      ],
+      "prior_state": "pending_dlc",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC14",
+        "2905001",
+        "talk00.dat",
+        "1086",
+        "0x22647"
+      ],
+      "prior_state": "pending_dlc",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC14",
+        "2905002",
+        "talk00.dat",
+        "1087",
+        "0x22876"
+      ],
+      "prior_state": "pending_dlc",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC14",
+        "2906001",
+        "talk00.dat",
+        "1088",
+        "0x22AAC"
+      ],
+      "prior_state": "pending_dlc",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC14",
+        "2906002",
+        "talk00.dat",
+        "1089",
+        "0x22CD1"
+      ],
+      "prior_state": "pending_dlc",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC14",
+        "2907001",
+        "talk00.dat",
+        "1090",
+        "0x22EFD"
+      ],
+      "prior_state": "pending_dlc",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC14",
+        "2907002",
+        "talk00.dat",
+        "1091",
+        "0x2315D"
+      ],
+      "prior_state": "pending_dlc",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC14",
+        "2914001",
+        "talk00.dat",
+        "1092",
+        "0x233C4"
+      ],
+      "prior_state": "pending_dlc",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC14",
+        "2915001",
+        "talk00.dat",
+        "1093",
+        "0x23633"
+      ],
+      "prior_state": "pending_dlc",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC14",
+        "2916001",
+        "talk00.dat",
+        "1094",
+        "0x23902"
+      ],
+      "prior_state": "pending_dlc",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC14",
+        "2917001",
+        "talk00.dat",
+        "1095",
+        "0x23BDF"
+      ],
+      "prior_state": "pending_dlc",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC14",
+        "2924001",
+        "talk00.dat",
+        "1096",
+        "0x23EC6"
+      ],
+      "prior_state": "pending_dlc",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC14",
+        "2925001",
+        "talk00.dat",
+        "1097",
+        "0x24155"
+      ],
+      "prior_state": "pending_dlc",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC14",
+        "2926001",
+        "talk00.dat",
+        "1098",
+        "0x24460"
+      ],
+      "prior_state": "pending_dlc",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC14",
+        "2927001",
+        "talk00.dat",
+        "1099",
+        "0x24751"
+      ],
+      "prior_state": "pending_dlc",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC14",
+        "2934001",
+        "talk00.dat",
+        "1100",
+        "0x24A58"
+      ],
+      "prior_state": "pending_dlc",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC14",
+        "2935001",
+        "talk00.dat",
+        "1101",
+        "0x24D1B"
+      ],
+      "prior_state": "pending_dlc",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC14",
+        "2936001",
+        "talk00.dat",
+        "1102",
+        "0x2503C"
+      ],
+      "prior_state": "pending_dlc",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC14",
+        "2937001",
+        "talk00.dat",
+        "1103",
+        "0x25351"
+      ],
+      "prior_state": "pending_dlc",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC14",
+        "2944001",
+        "talk00.dat",
+        "1104",
+        "0x2569E"
+      ],
+      "prior_state": "pending_dlc",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC14",
+        "2945001",
+        "talk00.dat",
+        "1105",
+        "0x259A9"
+      ],
+      "prior_state": "pending_dlc",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC14",
+        "2946001",
+        "talk00.dat",
+        "1106",
+        "0x25D13"
+      ],
+      "prior_state": "pending_dlc",
+      "state": "rebuilt_local_japanese_diagnostic"
+    },
+    {
+      "key": [
+        "DLC14",
+        "2947001",
+        "talk00.dat",
+        "1107",
+        "0x26087"
+      ],
+      "prior_state": "pending_dlc",
+      "state": "rebuilt_local_japanese_diagnostic"
+    }
+  ],
+  "master_modified": false,
+  "base_iso_modified": false,
+  "shared_base_overlay_merged": false,
+  "runtime_certified": false,
+  "release_allowed": false,
+  "limitations": [
+    "All 120 DLC keys compiled and written in all five variants using original Japanese resources. 39 historical keys recompiled from the pinned master, not verified as byte-identical to prior DLC outputs.",
+    "The previous shared base TALK overlay was not carried into the original-only DLC rebuild. Loading DLC with RC11O could regress shared base text; cumulative coexistence must be tested and merged before release.",
+    "Decoded TALK00 grows by 111952 bytes despite smaller compressed START. Memory capacity and all dynamic substitutions remain uncertified.",
+    "Local equivalent functions executed and 18 file readbacks verified; published standalone wrapper has not been run independently end-to-end.",
+    "No DLC gameplay, activation, graphics/system completeness, voice timing or Windows patcher certification. No copyrighted EDAT binaries published."
+  ]
+}
