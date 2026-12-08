@@ -8,7 +8,7 @@ sys.path.insert(0,str(RH/'v94_rc11f'))
 import base_batch as f
 mass=f.mass;prev=mass.prev;ac=mass.ac;np=mass.np;need=mass.need
 PRIOR="c9a49ad3960b31da4da4aad7a7f7e84bd7a42587f2bbc3787f7a07ec2a9c5123"
-INV="2a816e2f70206009c99cc5c1ab014e2f369ec910"
+INV="25470d620b42699e5ecb141d1c635580b4a34a24"
 CUTS_SHA="aa7fec033541745487949171d29f3685118c3dd36bcb6d6211755b95a42a213a"
 KEY_SHA="7de3adbc1b74f39cc8663bee33b21b7826b38d95f2dc9f9bc994721ee20fbe10"
 PLAN_SHA="195a5293f3281fdc01c53ee7a579138351b2a8ab6438eccccd1fb1f946985da6"
