@@ -1,0 +1,110 @@
+{
+  "version": "RC11O",
+  "session": "01",
+  "scope": "Independent recovery and functional/visual opening sequence beta; base game only",
+  "source_bundle": {
+    "artifact": 16184477714,
+    "run": 48097292671,
+    "verified_git_blobs": 282,
+    "layout_regression_run": 48097292578,
+    "result": "success"
+  },
+  "recovery": {
+    "original_sha256": "afe3475c3754cf1fc4170798ee36213b4434d5c4c2e585b91e3917962a6ddc55",
+    "elf_sha256": "630631c2df14612c6e005920c128e655894f6f08787ab2a58f022775d6c47a77",
+    "rc11g_sha256": "02e43177b5431f80996fc066eeb7df197164a2de60ab6e46abe5e825a7b12058",
+    "rc11o_sha256": "0ae0306931827e5a602e6a0f96af42b8ff90163bee20363491c504fa9df400e6",
+    "rc11o_bytes": 862767104,
+    "local_payload_sha256": "fed7d90541b238f951a66823d2623ec61f704eb53ef20c6bca8bc83e9958d0d4",
+    "keys": 294,
+    "physical_copies": 1008,
+    "recovery_script_blob": "6bc52c16f8de93a3a592bd82565a9f95ed4e567e",
+    "dlc_new_changes": 0
+  },
+  "emulator": {
+    "version": "PPSSPP 1.20.4 Linux",
+    "appimage_sha256": "661c098e6b7f7610171a57b7c533ce8bba6f2312b71e76d61e850461973eba21",
+    "graphics": "GLES",
+    "resolution": [
+      960,
+      544
+    ],
+    "strict_memory": true,
+    "audio": "SDL dummy; not audible",
+    "clean_beta_home": true
+  },
+  "tests": {
+    "title": "pass",
+    "settings_six": "pass",
+    "volume_four": "pass",
+    "settings_exit": "pass",
+    "new_game": "pass",
+    "graphical_intro": "pass function / untranslated",
+    "village_transition": "pass",
+    "opening_dialogue_event_101": {
+      "completed_pages": 3,
+      "scope": "previously integrated event, not new 294 keys",
+      "text_visible": true,
+      "portraits": true,
+      "no_visible_overflow": true,
+      "speaker_labels_japanese": true
+    },
+    "invalid_memory_log_matches": 0,
+    "fatal_error_log_matches": 0,
+    "invalid_voiceNum_warnings": 2,
+    "log_sha256": "e44cdb4c21dd874f541de1d566939246426b0142ba2509e516460f6820fb26c4"
+  },
+  "screenshots": [
+    {
+      "name": "RC11O_beta_options.png",
+      "sha256": "c7968a20397ac4d906ddf01416567c50f3ff5d90d85b00f542a9a5db451d8cea",
+      "identical_to_original": true
+    },
+    {
+      "name": "RC11O_beta_options_changed.png",
+      "sha256": "cd16c47453ab802d7911a53c5dbc13b22e5d8bae009d25cd8a4699f2af3e5c66",
+      "identical_to_original": true
+    },
+    {
+      "name": "RC11O_beta_options_sliders.png",
+      "sha256": "df817736f2718a689dbd2ff7c322101b50c89416ca8831197b929f8ff15fa308"
+    },
+    {
+      "name": "RC11O_beta_intro_text.png",
+      "sha256": "30b898d6213f803a93d13fea9260902299d5eb6f7ea5518537fce336f64fb00d"
+    },
+    {
+      "name": "RC11O_beta_scene_02.png",
+      "sha256": "47be45ddfbacda70627d8645d16eaaf7819a4818342b4e92014979cde3885007"
+    },
+    {
+      "name": "RC11O_beta_box_b.png",
+      "sha256": "c1f0ced48689bedfd44033bd182dd5da49edf114b0e43131b9cc558141401f45"
+    },
+    {
+      "name": "RC11O_beta_adell_long.png",
+      "sha256": "58e4e5cd7316981c54badfcfd7ed0bf5698d543ceb3ce3a51d6d7515f105fcbc"
+    },
+    {
+      "name": "RC11O_beta_third.png",
+      "sha256": "5508c3a545d9f0522bd82190c7b32ed3ef7637bc1f956c39f134b857b6acd59a"
+    }
+  ],
+  "open_issues": [
+    "Japanese title/options labels, graphical prologue, village location, speaker labels and skip label",
+    "Two invalid voiceNum warnings; origin not isolated; audio not certified"
+  ],
+  "not_tested": [
+    "294 newly installed keys in actual scenes",
+    "new bank reads",
+    "73 dynamic expansions",
+    "combat",
+    "save/load persistence",
+    "full story",
+    "audio synchronization",
+    "Windows patcher"
+  ],
+  "runtime_certified": false,
+  "release_allowed": false,
+  "notes": "Screenshots and logs kept locally, hashes published. Original historical DLC inputs used for exact base recovery; no new DLC change or DLC runtime testing. No translation changes in this session."
+}
