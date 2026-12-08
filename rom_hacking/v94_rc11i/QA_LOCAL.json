@@ -1,0 +1,72 @@
+{
+  "version": "V94-RC11I — base-only menu diagnostic",
+  "prior_rc11g_commit": "1c9a7275908d220041e43659405f9da3b8bb07ed",
+  "original_iso_sha256": "afe3475c3754cf1fc4170798ee36213b4434d5c4c2e585b91e3917962a6ddc55",
+  "prior_iso_required_sha256": "02e43177b5431f80996fc066eeb7df197164a2de60ab6e46abe5e825a7b12058",
+  "source_pack_sha256": "9fdf5b66163047b999d84519a8e26d4c1405a4471d3bed3b1c1b9183f1d68812",
+  "native_index": {
+    "keys": 188,
+    "rows": 6870,
+    "matching_master_row_screen": 167,
+    "mismatched_master_row_screen": 21,
+    "distinct_native_bodies": 184,
+    "distinct_physical_records": 902,
+    "talk00_aliases": 0,
+    "menu_keys": 37,
+    "dialogue_keys": 151,
+    "local_sha256": "1032b82242adde1a751cf6732891fe66e1836882a17d27f23fdabe82381c5ada"
+  },
+  "font_metric_reconstruction": {
+    "fnt": "6e369bd16085fc03caae0a2c0f9a4d25295ca7acfb2e202206d1e8543abd6a89",
+    "ftd": "93c34ea362c9db7b3be4651d814c08cf054ad92e3666a9d3c7eb60687fafa3a5",
+    "both_exact": true,
+    "texture_reconstruction_not_attempted": true
+  },
+  "menu": {
+    "tested_master_labels": 37,
+    "blocked_before_display_adjustments": 37,
+    "overlong_options_before": 52,
+    "distinct_display_overrides": 20,
+    "override_occurrences": 52,
+    "native_missing_master_rows": 2,
+    "proposed_missing_translation": "・Rareza",
+    "prepared_record_keys": 37,
+    "distinct_bodies": 33,
+    "physical_copies": 440,
+    "options": 210,
+    "intervals": 247,
+    "prompt_rows": 60,
+    "nested_selectors": 6,
+    "max_option_width_px": 201,
+    "max_option_bytes_including_nul": 55,
+    "reversed_opaque_spans_verified": true,
+    "local_plan_sha256": "540b3759e5a85a1ac6b144dc9625d0b2e1d94b5214e45531e0d407cb3d69487f",
+    "growth_by_member": {
+      "talk01_through_talk13_each": {
+        "bytes": 4850,
+        "copies": 28
+      },
+      "talk17_through_talk20_each": {
+        "bytes": 3262,
+        "copies": 19
+      }
+    },
+    "total_projected_growth_bytes": 76098
+  },
+  "coverage": {
+    "base_static_preserved_in_repository": 1290,
+    "base_total": 1584,
+    "base_pending": 294,
+    "new_cumulative_installed": 0,
+    "new_runtime_certified": 0,
+    "dlc_modified": 0
+  },
+  "limitations": [
+    "Local original ISO inspected and equivalent local binary plan executed. The published Python wrapper has not yet been run end-to-end with the repository dependency tree in this runtime.",
+    "Network DNS prevented cloning GitHub in the local container. Exact cumulative RC11G ISO absent; prior bank free space, cumulative aliases, and reinserted output not verified.",
+    "The 20 shorter menu labels are explicitly proposed display variants, not silent edits to the approved editorial master. The two missing native RARITY rows are explicitly proposed additions.",
+    "The 55-byte/272-pixel option limits are conservative historical diagnostic bounds, not certification of the menu renderer. Runtime QA and Windows patcher pending.",
+    "No ISO, DLC, or copyrighted binary resources uploaded."
+  ],
+  "release_allowed": false
+}
