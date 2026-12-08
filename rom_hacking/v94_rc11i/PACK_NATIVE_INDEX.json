@@ -1,0 +1,3217 @@
+{
+  "version": "RC11I base-only original binary screening",
+  "original_iso_sha256": "afe3475c3754cf1fc4170798ee36213b4434d5c4c2e585b91e3917962a6ddc55",
+  "master_blob": "95feb2905f2f15e8c5ab4dd67d56ef2b9c945a45",
+  "preflight_blob": "3411d05c0531167603da25388674320ef89289d3",
+  "local_native_manifest_digest": "1032b82242adde1a751cf6732891fe66e1836882a17d27f23fdabe82381c5ada",
+  "counts": {
+    "keys": 188,
+    "native_rows": 6870,
+    "matching": 167,
+    "mismatched": 21,
+    "menu": 37,
+    "dialogue": 151,
+    "physical_copy_sum_with_duplicates": 1006,
+    "unique_record_bodies_local": 184,
+    "unique_physical_records_local": 902
+  },
+  "notes": "FNV32 and row count are screening only; exact CP932 byte equality and SHA256 are required before applying. Aliases counted by original record bytes locally. No cumulative integration.",
+  "entries": [
+    {
+      "key": [
+        "EXTRA",
+        "2002638",
+        "talk01_jp.dat",
+        "42",
+        "0x7E2A"
+      ],
+      "native_rows": 4,
+      "native_fnv32": "39d17f31",
+      "master_rows": 4,
+      "master_fnv32": "39d17f31",
+      "row_screen_match": true,
+      "physical_copies": 13,
+      "menu_candidate": true,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2002805",
+        "talk01_jp.dat",
+        "44",
+        "0x7F12"
+      ],
+      "native_rows": 52,
+      "native_fnv32": "8049bce6",
+      "master_rows": 52,
+      "master_fnv32": "8049bce6",
+      "row_screen_match": true,
+      "physical_copies": 13,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2002024",
+        "talk01_jp.dat",
+        "61",
+        "0x8F77"
+      ],
+      "native_rows": 9,
+      "native_fnv32": "00fc0dee",
+      "master_rows": 9,
+      "master_fnv32": "00fc0dee",
+      "row_screen_match": true,
+      "physical_copies": 13,
+      "menu_candidate": true,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2002028",
+        "talk01_jp.dat",
+        "65",
+        "0x9689"
+      ],
+      "native_rows": 32,
+      "native_fnv32": "c0b8c2de",
+      "master_rows": 32,
+      "master_fnv32": "c0b8c2de",
+      "row_screen_match": true,
+      "physical_copies": 13,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2002560",
+        "talk01_jp.dat",
+        "71",
+        "0xAA3C"
+      ],
+      "native_rows": 9,
+      "native_fnv32": "1c520c7e",
+      "master_rows": 9,
+      "master_fnv32": "1c520c7e",
+      "row_screen_match": true,
+      "physical_copies": 17,
+      "menu_candidate": true,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2002091",
+        "talk01_jp.dat",
+        "89",
+        "0xB404"
+      ],
+      "native_rows": 34,
+      "native_fnv32": "52c2c6d8",
+      "master_rows": 34,
+      "master_fnv32": "52c2c6d8",
+      "row_screen_match": true,
+      "physical_copies": 13,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2002530",
+        "talk01_jp.dat",
+        "105",
+        "0xC08D"
+      ],
+      "native_rows": 7,
+      "native_fnv32": "4677ec81",
+      "master_rows": 6,
+      "master_fnv32": "d9fb0a79",
+      "row_screen_match": false,
+      "physical_copies": 13,
+      "menu_candidate": true,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2002490",
+        "talk01_jp.dat",
+        "106",
+        "0xC15B"
+      ],
+      "native_rows": 6,
+      "native_fnv32": "22be38e6",
+      "master_rows": 6,
+      "master_fnv32": "22be38e6",
+      "row_screen_match": true,
+      "physical_copies": 13,
+      "menu_candidate": true,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2002531",
+        "talk01_jp.dat",
+        "121",
+        "0xDBD9"
+      ],
+      "native_rows": 7,
+      "native_fnv32": "031bf3e8",
+      "master_rows": 6,
+      "master_fnv32": "254d4d8c",
+      "row_screen_match": false,
+      "physical_copies": 17,
+      "menu_candidate": true,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2002532",
+        "talk01_jp.dat",
+        "122",
+        "0xDCB3"
+      ],
+      "native_rows": 6,
+      "native_fnv32": "8c49a498",
+      "master_rows": 6,
+      "master_fnv32": "8c49a498",
+      "row_screen_match": true,
+      "physical_copies": 17,
+      "menu_candidate": true,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2002520",
+        "talk01_jp.dat",
+        "168",
+        "0xEDD4"
+      ],
+      "native_rows": 6,
+      "native_fnv32": "0eaeff7b",
+      "master_rows": 6,
+      "master_fnv32": "0eaeff7b",
+      "row_screen_match": true,
+      "physical_copies": 17,
+      "menu_candidate": true,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2002521",
+        "talk01_jp.dat",
+        "173",
+        "0xF995"
+      ],
+      "native_rows": 6,
+      "native_fnv32": "61aa8139",
+      "master_rows": 6,
+      "master_fnv32": "61aa8139",
+      "row_screen_match": true,
+      "physical_copies": 17,
+      "menu_candidate": true,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2002640",
+        "talk01_jp.dat",
+        "178",
+        "0xFC47"
+      ],
+      "native_rows": 6,
+      "native_fnv32": "a0dd7192",
+      "master_rows": 6,
+      "master_fnv32": "a0dd7192",
+      "row_screen_match": true,
+      "physical_copies": 17,
+      "menu_candidate": true,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2002056",
+        "talk01_jp.dat",
+        "187",
+        "0x1088C"
+      ],
+      "native_rows": 10,
+      "native_fnv32": "0786ad2d",
+      "master_rows": 10,
+      "master_fnv32": "0786ad2d",
+      "row_screen_match": true,
+      "physical_copies": 13,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2002074",
+        "talk01_jp.dat",
+        "205",
+        "0x10FE9"
+      ],
+      "native_rows": 6,
+      "native_fnv32": "e3d53d59",
+      "master_rows": 6,
+      "master_fnv32": "e3d53d59",
+      "row_screen_match": true,
+      "physical_copies": 13,
+      "menu_candidate": true,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2002550",
+        "talk01_jp.dat",
+        "211",
+        "0x11757"
+      ],
+      "native_rows": 6,
+      "native_fnv32": "d421fe8a",
+      "master_rows": 6,
+      "master_fnv32": "d421fe8a",
+      "row_screen_match": true,
+      "physical_copies": 17,
+      "menu_candidate": true,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2002076",
+        "talk01_jp.dat",
+        "221",
+        "0x11A28"
+      ],
+      "native_rows": 3,
+      "native_fnv32": "705d536d",
+      "master_rows": 3,
+      "master_fnv32": "705d536d",
+      "row_screen_match": true,
+      "physical_copies": 17,
+      "menu_candidate": true,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2002077",
+        "talk01_jp.dat",
+        "222",
+        "0x11A9B"
+      ],
+      "native_rows": 3,
+      "native_fnv32": "6202b410",
+      "master_rows": 3,
+      "master_fnv32": "6202b410",
+      "row_screen_match": true,
+      "physical_copies": 17,
+      "menu_candidate": true,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2002079",
+        "talk01_jp.dat",
+        "224",
+        "0x11B5D"
+      ],
+      "native_rows": 4,
+      "native_fnv32": "ca26e5dd",
+      "master_rows": 4,
+      "master_fnv32": "ca26e5dd",
+      "row_screen_match": true,
+      "physical_copies": 17,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2002686",
+        "talk01_jp.dat",
+        "263",
+        "0x12841"
+      ],
+      "native_rows": 13,
+      "native_fnv32": "280675b8",
+      "master_rows": 13,
+      "master_fnv32": "280675b8",
+      "row_screen_match": true,
+      "physical_copies": 13,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2002558",
+        "talk01_jp.dat",
+        "280",
+        "0x1384B"
+      ],
+      "native_rows": 5,
+      "native_fnv32": "cda262fd",
+      "master_rows": 5,
+      "master_fnv32": "cda262fd",
+      "row_screen_match": true,
+      "physical_copies": 17,
+      "menu_candidate": true,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2002433",
+        "talk01_jp.dat",
+        "849",
+        "0x2183C"
+      ],
+      "native_rows": 18,
+      "native_fnv32": "42a50020",
+      "master_rows": 18,
+      "master_fnv32": "42a50020",
+      "row_screen_match": true,
+      "physical_copies": 13,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2002441",
+        "talk01_jp.dat",
+        "854",
+        "0x21BF1"
+      ],
+      "native_rows": 7,
+      "native_fnv32": "65ea9a20",
+      "master_rows": 7,
+      "master_fnv32": "65ea9a20",
+      "row_screen_match": true,
+      "physical_copies": 17,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2002446",
+        "talk01_jp.dat",
+        "858",
+        "0x21D97"
+      ],
+      "native_rows": 17,
+      "native_fnv32": "0e40ffaf",
+      "master_rows": 17,
+      "master_fnv32": "0e40ffaf",
+      "row_screen_match": true,
+      "physical_copies": 13,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2002880",
+        "talk01_jp.dat",
+        "861",
+        "0x220AB"
+      ],
+      "native_rows": 7,
+      "native_fnv32": "d7f37298",
+      "master_rows": 7,
+      "master_fnv32": "d7f37298",
+      "row_screen_match": true,
+      "physical_copies": 13,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2002701",
+        "talk01_jp.dat",
+        "883",
+        "0x23D4E"
+      ],
+      "native_rows": 8,
+      "native_fnv32": "e33b6b8f",
+      "master_rows": 8,
+      "master_fnv32": "e33b6b8f",
+      "row_screen_match": true,
+      "physical_copies": 26,
+      "menu_candidate": true,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2002702",
+        "talk01_jp.dat",
+        "884",
+        "0x23E24"
+      ],
+      "native_rows": 8,
+      "native_fnv32": "e33b6b8f",
+      "master_rows": 8,
+      "master_fnv32": "e33b6b8f",
+      "row_screen_match": true,
+      "physical_copies": 26,
+      "menu_candidate": true,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2002703",
+        "talk01_jp.dat",
+        "885",
+        "0x23EFA"
+      ],
+      "native_rows": 9,
+      "native_fnv32": "f13391e2",
+      "master_rows": 9,
+      "master_fnv32": "f13391e2",
+      "row_screen_match": true,
+      "physical_copies": 13,
+      "menu_candidate": true,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2002704",
+        "talk01_jp.dat",
+        "886",
+        "0x23FF0"
+      ],
+      "native_rows": 10,
+      "native_fnv32": "c82a5267",
+      "master_rows": 10,
+      "master_fnv32": "c82a5267",
+      "row_screen_match": true,
+      "physical_copies": 26,
+      "menu_candidate": true,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2002706",
+        "talk01_jp.dat",
+        "887",
+        "0x24102"
+      ],
+      "native_rows": 10,
+      "native_fnv32": "c82a5267",
+      "master_rows": 10,
+      "master_fnv32": "c82a5267",
+      "row_screen_match": true,
+      "physical_copies": 26,
+      "menu_candidate": true,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2002705",
+        "talk01_jp.dat",
+        "888",
+        "0x24214"
+      ],
+      "native_rows": 11,
+      "native_fnv32": "d2b528b5",
+      "master_rows": 11,
+      "master_fnv32": "d2b528b5",
+      "row_screen_match": true,
+      "physical_copies": 13,
+      "menu_candidate": true,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2002708",
+        "talk01_jp.dat",
+        "889",
+        "0x24340"
+      ],
+      "native_rows": 11,
+      "native_fnv32": "1740777d",
+      "master_rows": 11,
+      "master_fnv32": "1740777d",
+      "row_screen_match": true,
+      "physical_copies": 13,
+      "menu_candidate": true,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2002707",
+        "talk01_jp.dat",
+        "890",
+        "0x2446C"
+      ],
+      "native_rows": 12,
+      "native_fnv32": "48a83f47",
+      "master_rows": 12,
+      "master_fnv32": "48a83f47",
+      "row_screen_match": true,
+      "physical_copies": 13,
+      "menu_candidate": true,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2002709",
+        "talk01_jp.dat",
+        "892",
+        "0x245BB"
+      ],
+      "native_rows": 6,
+      "native_fnv32": "2a6d4e36",
+      "master_rows": 6,
+      "master_fnv32": "2a6d4e36",
+      "row_screen_match": true,
+      "physical_copies": 26,
+      "menu_candidate": true,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2002709",
+        "talk01_jp.dat",
+        "893",
+        "0x24665"
+      ],
+      "native_rows": 7,
+      "native_fnv32": "867b9021",
+      "master_rows": 7,
+      "master_fnv32": "867b9021",
+      "row_screen_match": true,
+      "physical_copies": 26,
+      "menu_candidate": true,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2002710",
+        "talk01_jp.dat",
+        "894",
+        "0x24729"
+      ],
+      "native_rows": 6,
+      "native_fnv32": "2a6d4e36",
+      "master_rows": 6,
+      "master_fnv32": "2a6d4e36",
+      "row_screen_match": true,
+      "physical_copies": 26,
+      "menu_candidate": true,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2002710",
+        "talk01_jp.dat",
+        "895",
+        "0x247D3"
+      ],
+      "native_rows": 7,
+      "native_fnv32": "867b9021",
+      "master_rows": 7,
+      "master_fnv32": "867b9021",
+      "row_screen_match": true,
+      "physical_copies": 26,
+      "menu_candidate": true,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2002721",
+        "talk01_jp.dat",
+        "897",
+        "0x249BB"
+      ],
+      "native_rows": 26,
+      "native_fnv32": "ef1216a2",
+      "master_rows": 26,
+      "master_fnv32": "ef1216a2",
+      "row_screen_match": true,
+      "physical_copies": 13,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2002725",
+        "talk01_jp.dat",
+        "901",
+        "0x259A7"
+      ],
+      "native_rows": 23,
+      "native_fnv32": "1e05e09f",
+      "master_rows": 23,
+      "master_fnv32": "1e05e09f",
+      "row_screen_match": true,
+      "physical_copies": 13,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2002712",
+        "talk01_jp.dat",
+        "904",
+        "0x264BB"
+      ],
+      "native_rows": 27,
+      "native_fnv32": "546fac0f",
+      "master_rows": 27,
+      "master_fnv32": "546fac0f",
+      "row_screen_match": true,
+      "physical_copies": 13,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2002714",
+        "talk01_jp.dat",
+        "906",
+        "0x26C63"
+      ],
+      "native_rows": 7,
+      "native_fnv32": "96321e3f",
+      "master_rows": 7,
+      "master_fnv32": "96321e3f",
+      "row_screen_match": true,
+      "physical_copies": 13,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2002730",
+        "talk01_jp.dat",
+        "907",
+        "0x26D76"
+      ],
+      "native_rows": 5,
+      "native_fnv32": "1857c09d",
+      "master_rows": 5,
+      "master_fnv32": "1857c09d",
+      "row_screen_match": true,
+      "physical_copies": 13,
+      "menu_candidate": true,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2002731",
+        "talk01_jp.dat",
+        "908",
+        "0x26E0A"
+      ],
+      "native_rows": 30,
+      "native_fnv32": "4317b2d3",
+      "master_rows": 30,
+      "master_fnv32": "4317b2d3",
+      "row_screen_match": true,
+      "physical_copies": 13,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2002733",
+        "talk01_jp.dat",
+        "910",
+        "0x2740B"
+      ],
+      "native_rows": 46,
+      "native_fnv32": "b08ba59d",
+      "master_rows": 46,
+      "master_fnv32": "b08ba59d",
+      "row_screen_match": true,
+      "physical_copies": 13,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2002717",
+        "talk01_jp.dat",
+        "911",
+        "0x27A8B"
+      ],
+      "native_rows": 38,
+      "native_fnv32": "a3940d2d",
+      "master_rows": 38,
+      "master_fnv32": "a3940d2d",
+      "row_screen_match": true,
+      "physical_copies": 13,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2002741",
+        "talk01_jp.dat",
+        "914",
+        "0x2835E"
+      ],
+      "native_rows": 47,
+      "native_fnv32": "ad3da3ab",
+      "master_rows": 47,
+      "master_fnv32": "ad3da3ab",
+      "row_screen_match": true,
+      "physical_copies": 13,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2002718",
+        "talk01_jp.dat",
+        "916",
+        "0x28C3D"
+      ],
+      "native_rows": 40,
+      "native_fnv32": "ce599b59",
+      "master_rows": 40,
+      "master_fnv32": "ce599b59",
+      "row_screen_match": true,
+      "physical_copies": 13,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2002719",
+        "talk01_jp.dat",
+        "917",
+        "0x291D4"
+      ],
+      "native_rows": 41,
+      "native_fnv32": "f5291a8d",
+      "master_rows": 41,
+      "master_fnv32": "f5291a8d",
+      "row_screen_match": true,
+      "physical_copies": 13,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2002720",
+        "talk01_jp.dat",
+        "919",
+        "0x29A6C"
+      ],
+      "native_rows": 17,
+      "native_fnv32": "e6b9b3b4",
+      "master_rows": 17,
+      "master_fnv32": "e6b9b3b4",
+      "row_screen_match": true,
+      "physical_copies": 13,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "CM121",
+        "104",
+        "talk01_jp.dat",
+        "928",
+        "0x2BF6E"
+      ],
+      "native_rows": 32,
+      "native_fnv32": "bd875ed4",
+      "master_rows": 32,
+      "master_fnv32": "bd875ed4",
+      "row_screen_match": true,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "CM132",
+        "108",
+        "talk01_jp.dat",
+        "942",
+        "0x2D01D"
+      ],
+      "native_rows": 60,
+      "native_fnv32": "c9b32353",
+      "master_rows": 60,
+      "master_fnv32": "c9b32353",
+      "row_screen_match": true,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "CM133",
+        "109",
+        "talk01_jp.dat",
+        "944",
+        "0x2D9EB"
+      ],
+      "native_rows": 51,
+      "native_fnv32": "8d8a026f",
+      "master_rows": 51,
+      "master_fnv32": "8d8a026f",
+      "row_screen_match": true,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "CM133",
+        "110",
+        "talk01_jp.dat",
+        "946",
+        "0x2E217"
+      ],
+      "native_rows": 43,
+      "native_fnv32": "cfdc4d53",
+      "master_rows": 42,
+      "master_fnv32": "85a420ae",
+      "row_screen_match": false,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "CM140",
+        "111",
+        "talk01_jp.dat",
+        "948",
+        "0x2E8EA"
+      ],
+      "native_rows": 23,
+      "native_fnv32": "8c4a3a5b",
+      "master_rows": 23,
+      "master_fnv32": "8c4a3a5b",
+      "row_screen_match": true,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "CM121",
+        "121",
+        "talk01_jp.dat",
+        "951",
+        "0x2ED7A"
+      ],
+      "native_rows": 86,
+      "native_fnv32": "38794e67",
+      "master_rows": 86,
+      "master_fnv32": "38794e67",
+      "row_screen_match": true,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "CM110",
+        "115",
+        "talk01_jp.dat",
+        "956",
+        "0x2FF64"
+      ],
+      "native_rows": 26,
+      "native_fnv32": "b522c897",
+      "master_rows": 26,
+      "master_fnv32": "b522c897",
+      "row_screen_match": true,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "CM123",
+        "123",
+        "talk01_jp.dat",
+        "965",
+        "0x30AEF"
+      ],
+      "native_rows": 26,
+      "native_fnv32": "25eb3b68",
+      "master_rows": 26,
+      "master_fnv32": "25eb3b68",
+      "row_screen_match": true,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "CM124",
+        "124",
+        "talk01_jp.dat",
+        "968",
+        "0x30F5B"
+      ],
+      "native_rows": 55,
+      "native_fnv32": "e432124e",
+      "master_rows": 55,
+      "master_fnv32": "e432124e",
+      "row_screen_match": true,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "CM200",
+        "201",
+        "talk02_jp.dat",
+        "920",
+        "0x2996B"
+      ],
+      "native_rows": 47,
+      "native_fnv32": "dcb8d4e0",
+      "master_rows": 47,
+      "master_fnv32": "dcb8d4e0",
+      "row_screen_match": true,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "CM222",
+        "205",
+        "talk02_jp.dat",
+        "928",
+        "0x2B001"
+      ],
+      "native_rows": 53,
+      "native_fnv32": "daf44a4d",
+      "master_rows": 53,
+      "master_fnv32": "daf44a4d",
+      "row_screen_match": true,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "CM223",
+        "207",
+        "talk02_jp.dat",
+        "932",
+        "0x2BC18"
+      ],
+      "native_rows": 40,
+      "native_fnv32": "ba93c9f1",
+      "master_rows": 40,
+      "master_fnv32": "ba93c9f1",
+      "row_screen_match": true,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "CM224",
+        "209",
+        "talk02_jp.dat",
+        "936",
+        "0x2C58D"
+      ],
+      "native_rows": 57,
+      "native_fnv32": "a3233a25",
+      "master_rows": 57,
+      "master_fnv32": "a3233a25",
+      "row_screen_match": true,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "CM224",
+        "210",
+        "talk02_jp.dat",
+        "938",
+        "0x2CF59"
+      ],
+      "native_rows": 37,
+      "native_fnv32": "0f9a1f33",
+      "master_rows": 37,
+      "master_fnv32": "0f9a1f33",
+      "row_screen_match": true,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "CM230",
+        "211",
+        "talk02_jp.dat",
+        "940",
+        "0x2D56A"
+      ],
+      "native_rows": 30,
+      "native_fnv32": "11c72066",
+      "master_rows": 30,
+      "master_fnv32": "11c72066",
+      "row_screen_match": true,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "CM300",
+        "301",
+        "talk03_jp.dat",
+        "920",
+        "0x299EB"
+      ],
+      "native_rows": 53,
+      "native_fnv32": "b87068d4",
+      "master_rows": 52,
+      "master_fnv32": "397f6d57",
+      "row_screen_match": false,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "CM321",
+        "304",
+        "talk03_jp.dat",
+        "926",
+        "0x2AEF3"
+      ],
+      "native_rows": 47,
+      "native_fnv32": "544e639b",
+      "master_rows": 47,
+      "master_fnv32": "544e639b",
+      "row_screen_match": true,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "CM322",
+        "306",
+        "talk03_jp.dat",
+        "930",
+        "0x2BCCA"
+      ],
+      "native_rows": 42,
+      "native_fnv32": "9e743af0",
+      "master_rows": 42,
+      "master_fnv32": "9e743af0",
+      "row_screen_match": true,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "CM323",
+        "307",
+        "talk03_jp.dat",
+        "932",
+        "0x2C3D8"
+      ],
+      "native_rows": 55,
+      "native_fnv32": "de2fe9b6",
+      "master_rows": 54,
+      "master_fnv32": "98752de4",
+      "row_screen_match": false,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "CM323",
+        "308",
+        "talk03_jp.dat",
+        "934",
+        "0x2CC82"
+      ],
+      "native_rows": 43,
+      "native_fnv32": "30845ea1",
+      "master_rows": 43,
+      "master_fnv32": "30845ea1",
+      "row_screen_match": true,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "CM324",
+        "309",
+        "talk03_jp.dat",
+        "938",
+        "0x2D4AB"
+      ],
+      "native_rows": 124,
+      "native_fnv32": "e0ea3c87",
+      "master_rows": 124,
+      "master_fnv32": "e0ea3c87",
+      "row_screen_match": true,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "CM324",
+        "310",
+        "talk03_jp.dat",
+        "940",
+        "0x2E906"
+      ],
+      "native_rows": 42,
+      "native_fnv32": "49411c32",
+      "master_rows": 42,
+      "master_fnv32": "49411c32",
+      "row_screen_match": true,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "CM330",
+        "311",
+        "talk03_jp.dat",
+        "942",
+        "0x2F036"
+      ],
+      "native_rows": 34,
+      "native_fnv32": "dbbdf898",
+      "master_rows": 34,
+      "master_fnv32": "dbbdf898",
+      "row_screen_match": true,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "CM400",
+        "401",
+        "talk04_jp.dat",
+        "920",
+        "0x2996B"
+      ],
+      "native_rows": 50,
+      "native_fnv32": "d5728cfe",
+      "master_rows": 50,
+      "master_fnv32": "d5728cfe",
+      "row_screen_match": true,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "CM420",
+        "402",
+        "talk04_jp.dat",
+        "922",
+        "0x2A32B"
+      ],
+      "native_rows": 51,
+      "native_fnv32": "d86187ea",
+      "master_rows": 50,
+      "master_fnv32": "a0f3f303",
+      "row_screen_match": false,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "CM421",
+        "404",
+        "talk04_jp.dat",
+        "926",
+        "0x2B12F"
+      ],
+      "native_rows": 39,
+      "native_fnv32": "d7f467a2",
+      "master_rows": 39,
+      "master_fnv32": "d7f467a2",
+      "row_screen_match": true,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "CM422",
+        "405",
+        "talk04_jp.dat",
+        "928",
+        "0x2B760"
+      ],
+      "native_rows": 42,
+      "native_fnv32": "adc558fa",
+      "master_rows": 42,
+      "master_fnv32": "adc558fa",
+      "row_screen_match": true,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "CM423",
+        "407",
+        "talk04_jp.dat",
+        "932",
+        "0x2C0F2"
+      ],
+      "native_rows": 78,
+      "native_fnv32": "39a4726c",
+      "master_rows": 78,
+      "master_fnv32": "39a4726c",
+      "row_screen_match": true,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "CM424",
+        "409",
+        "talk04_jp.dat",
+        "936",
+        "0x2D1FE"
+      ],
+      "native_rows": 59,
+      "native_fnv32": "89b8180a",
+      "master_rows": 59,
+      "master_fnv32": "89b8180a",
+      "row_screen_match": true,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "CM430",
+        "411",
+        "talk04_jp.dat",
+        "940",
+        "0x2DEE6"
+      ],
+      "native_rows": 39,
+      "native_fnv32": "65e01df3",
+      "master_rows": 39,
+      "master_fnv32": "65e01df3",
+      "row_screen_match": true,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "CM500",
+        "501",
+        "talk05_jp.dat",
+        "920",
+        "0x2992B"
+      ],
+      "native_rows": 48,
+      "native_fnv32": "f7f36536",
+      "master_rows": 48,
+      "master_fnv32": "f7f36536",
+      "row_screen_match": true,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "CM520",
+        "502",
+        "talk05_jp.dat",
+        "922",
+        "0x2A126"
+      ],
+      "native_rows": 23,
+      "native_fnv32": "c2e7db46",
+      "master_rows": 23,
+      "master_fnv32": "c2e7db46",
+      "row_screen_match": true,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "CM522",
+        "504",
+        "talk05_jp.dat",
+        "926",
+        "0x2AA0A"
+      ],
+      "native_rows": 25,
+      "native_fnv32": "150e587a",
+      "master_rows": 25,
+      "master_fnv32": "150e587a",
+      "row_screen_match": true,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "CM522",
+        "505",
+        "talk05_jp.dat",
+        "928",
+        "0x2AE05"
+      ],
+      "native_rows": 86,
+      "native_fnv32": "522254c6",
+      "master_rows": 86,
+      "master_fnv32": "522254c6",
+      "row_screen_match": true,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "CM523",
+        "506",
+        "talk05_jp.dat",
+        "930",
+        "0x2BB31"
+      ],
+      "native_rows": 50,
+      "native_fnv32": "34d8a7c8",
+      "master_rows": 50,
+      "master_fnv32": "34d8a7c8",
+      "row_screen_match": true,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "CM523",
+        "507",
+        "talk05_jp.dat",
+        "932",
+        "0x2C336"
+      ],
+      "native_rows": 57,
+      "native_fnv32": "772de353",
+      "master_rows": 57,
+      "master_fnv32": "772de353",
+      "row_screen_match": true,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "CM524",
+        "508",
+        "talk05_jp.dat",
+        "934",
+        "0x2CC3F"
+      ],
+      "native_rows": 58,
+      "native_fnv32": "fe14c077",
+      "master_rows": 58,
+      "master_fnv32": "fe14c077",
+      "row_screen_match": true,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "CM524",
+        "509",
+        "talk05_jp.dat",
+        "936",
+        "0x2D582"
+      ],
+      "native_rows": 74,
+      "native_fnv32": "1c306146",
+      "master_rows": 74,
+      "master_fnv32": "1c306146",
+      "row_screen_match": true,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "CM530",
+        "510",
+        "talk05_jp.dat",
+        "938",
+        "0x2E15E"
+      ],
+      "native_rows": 27,
+      "native_fnv32": "2a12b5f4",
+      "master_rows": 27,
+      "master_fnv32": "2a12b5f4",
+      "row_screen_match": true,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "CM620",
+        "602",
+        "talk06_jp.dat",
+        "922",
+        "0x2A0A4"
+      ],
+      "native_rows": 86,
+      "native_fnv32": "f6c6ffd5",
+      "master_rows": 85,
+      "master_fnv32": "a0b54a12",
+      "row_screen_match": false,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "CM620",
+        "603",
+        "talk06_jp.dat",
+        "924",
+        "0x2B316"
+      ],
+      "native_rows": 49,
+      "native_fnv32": "0d39e475",
+      "master_rows": 49,
+      "master_fnv32": "0d39e475",
+      "row_screen_match": true,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "CM621",
+        "604",
+        "talk06_jp.dat",
+        "926",
+        "0x2BE07"
+      ],
+      "native_rows": 62,
+      "native_fnv32": "49cb1989",
+      "master_rows": 62,
+      "master_fnv32": "49cb1989",
+      "row_screen_match": true,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "CM621",
+        "605",
+        "talk06_jp.dat",
+        "928",
+        "0x2C828"
+      ],
+      "native_rows": 33,
+      "native_fnv32": "96b21d16",
+      "master_rows": 33,
+      "master_fnv32": "96b21d16",
+      "row_screen_match": true,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "CM622",
+        "606",
+        "talk06_jp.dat",
+        "930",
+        "0x2CE4D"
+      ],
+      "native_rows": 31,
+      "native_fnv32": "55a8ae6a",
+      "master_rows": 31,
+      "master_fnv32": "55a8ae6a",
+      "row_screen_match": true,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "CM622",
+        "607",
+        "talk06_jp.dat",
+        "932",
+        "0x2D363"
+      ],
+      "native_rows": 71,
+      "native_fnv32": "21341a75",
+      "master_rows": 71,
+      "master_fnv32": "21341a75",
+      "row_screen_match": true,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "CM623",
+        "608",
+        "talk06_jp.dat",
+        "934",
+        "0x2E17E"
+      ],
+      "native_rows": 35,
+      "native_fnv32": "999e8ff5",
+      "master_rows": 35,
+      "master_fnv32": "999e8ff5",
+      "row_screen_match": true,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "CM624",
+        "610",
+        "talk06_jp.dat",
+        "938",
+        "0x2EB3E"
+      ],
+      "native_rows": 31,
+      "native_fnv32": "d0adfa11",
+      "master_rows": 31,
+      "master_fnv32": "d0adfa11",
+      "row_screen_match": true,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "CM624",
+        "611",
+        "talk06_jp.dat",
+        "940",
+        "0x2F09F"
+      ],
+      "native_rows": 47,
+      "native_fnv32": "0535b9d9",
+      "master_rows": 46,
+      "master_fnv32": "06a26a82",
+      "row_screen_match": false,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "CM630",
+        "612",
+        "talk06_jp.dat",
+        "942",
+        "0x2FA42"
+      ],
+      "native_rows": 24,
+      "native_fnv32": "6d7c6baa",
+      "master_rows": 24,
+      "master_fnv32": "6d7c6baa",
+      "row_screen_match": true,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "CM710",
+        "702",
+        "talk07_jp.dat",
+        "922",
+        "0x29E86"
+      ],
+      "native_rows": 75,
+      "native_fnv32": "2d994bab",
+      "master_rows": 75,
+      "master_fnv32": "2d994bab",
+      "row_screen_match": true,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "CM710",
+        "703",
+        "talk07_jp.dat",
+        "924",
+        "0x2AB95"
+      ],
+      "native_rows": 28,
+      "native_fnv32": "437f753e",
+      "master_rows": 28,
+      "master_fnv32": "437f753e",
+      "row_screen_match": true,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "CM721",
+        "704",
+        "talk07_jp.dat",
+        "926",
+        "0x2B112"
+      ],
+      "native_rows": 56,
+      "native_fnv32": "37193e74",
+      "master_rows": 56,
+      "master_fnv32": "37193e74",
+      "row_screen_match": true,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "CM721",
+        "705",
+        "talk07_jp.dat",
+        "928",
+        "0x2BA10"
+      ],
+      "native_rows": 57,
+      "native_fnv32": "f14feb42",
+      "master_rows": 57,
+      "master_fnv32": "f14feb42",
+      "row_screen_match": true,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "CM722",
+        "706",
+        "talk07_jp.dat",
+        "930",
+        "0x2C4CF"
+      ],
+      "native_rows": 55,
+      "native_fnv32": "d6409fbb",
+      "master_rows": 55,
+      "master_fnv32": "d6409fbb",
+      "row_screen_match": true,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "CM722",
+        "707",
+        "talk07_jp.dat",
+        "932",
+        "0x2CEA5"
+      ],
+      "native_rows": 52,
+      "native_fnv32": "747696da",
+      "master_rows": 52,
+      "master_fnv32": "747696da",
+      "row_screen_match": true,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "CM723",
+        "708",
+        "talk07_jp.dat",
+        "934",
+        "0x2D70B"
+      ],
+      "native_rows": 38,
+      "native_fnv32": "bdc7bee7",
+      "master_rows": 38,
+      "master_fnv32": "bdc7bee7",
+      "row_screen_match": true,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "CM723",
+        "709",
+        "talk07_jp.dat",
+        "936",
+        "0x2DDBC"
+      ],
+      "native_rows": 91,
+      "native_fnv32": "16f6ef61",
+      "master_rows": 91,
+      "master_fnv32": "16f6ef61",
+      "row_screen_match": true,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "CM730",
+        "710",
+        "talk07_jp.dat",
+        "938",
+        "0x2EC22"
+      ],
+      "native_rows": 18,
+      "native_fnv32": "c777042f",
+      "master_rows": 18,
+      "master_fnv32": "c777042f",
+      "row_screen_match": true,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "CM800",
+        "801",
+        "talk08_jp.dat",
+        "920",
+        "0x298AB"
+      ],
+      "native_rows": 36,
+      "native_fnv32": "dc8b643a",
+      "master_rows": 33,
+      "master_fnv32": "b3f977b4",
+      "row_screen_match": false,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "CM810",
+        "802",
+        "talk08_jp.dat",
+        "922",
+        "0x2A05D"
+      ],
+      "native_rows": 90,
+      "native_fnv32": "b83517f9",
+      "master_rows": 89,
+      "master_fnv32": "c0107539",
+      "row_screen_match": false,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "CM810",
+        "803",
+        "talk08_jp.dat",
+        "924",
+        "0x2AF4C"
+      ],
+      "native_rows": 91,
+      "native_fnv32": "de18eb4c",
+      "master_rows": 91,
+      "master_fnv32": "de18eb4c",
+      "row_screen_match": true,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "CM824",
+        "805",
+        "talk08_jp.dat",
+        "932",
+        "0x2C272"
+      ],
+      "native_rows": 40,
+      "native_fnv32": "de2ebf3a",
+      "master_rows": 38,
+      "master_fnv32": "73ab7e7d",
+      "row_screen_match": false,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "CM830",
+        "806",
+        "talk08_jp.dat",
+        "934",
+        "0x2CB1D"
+      ],
+      "native_rows": 39,
+      "native_fnv32": "ee8bf8d3",
+      "master_rows": 38,
+      "master_fnv32": "f457ce0e",
+      "row_screen_match": false,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "CM900",
+        "901",
+        "talk09_jp.dat",
+        "920",
+        "0x2996B"
+      ],
+      "native_rows": 77,
+      "native_fnv32": "472875e6",
+      "master_rows": 77,
+      "master_fnv32": "472875e6",
+      "row_screen_match": true,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "CM921",
+        "904",
+        "talk09_jp.dat",
+        "926",
+        "0x2ACA6"
+      ],
+      "native_rows": 53,
+      "native_fnv32": "0e8513bd",
+      "master_rows": 52,
+      "master_fnv32": "b2afb240",
+      "row_screen_match": false,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "CM924",
+        "909",
+        "talk09_jp.dat",
+        "936",
+        "0x2C693"
+      ],
+      "native_rows": 34,
+      "native_fnv32": "381c0dbb",
+      "master_rows": 34,
+      "master_fnv32": "381c0dbb",
+      "row_screen_match": true,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "CM924",
+        "910",
+        "talk09_jp.dat",
+        "938",
+        "0x2CC34"
+      ],
+      "native_rows": 52,
+      "native_fnv32": "00edd0ea",
+      "master_rows": 52,
+      "master_fnv32": "00edd0ea",
+      "row_screen_match": true,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "CM1000",
+        "1001",
+        "talk10_jp.dat",
+        "920",
+        "0x2996B"
+      ],
+      "native_rows": 66,
+      "native_fnv32": "6b77b0e5",
+      "master_rows": 66,
+      "master_fnv32": "6b77b0e5",
+      "row_screen_match": true,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "CM1020",
+        "1002",
+        "talk10_jp.dat",
+        "922",
+        "0x2A449"
+      ],
+      "native_rows": 30,
+      "native_fnv32": "5ddc4083",
+      "master_rows": 30,
+      "master_fnv32": "5ddc4083",
+      "row_screen_match": true,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "CM1023",
+        "1008",
+        "talk10_jp.dat",
+        "934",
+        "0x2BDF0"
+      ],
+      "native_rows": 34,
+      "native_fnv32": "eda247d4",
+      "master_rows": 34,
+      "master_fnv32": "eda247d4",
+      "row_screen_match": true,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "CM1024",
+        "1009",
+        "talk10_jp.dat",
+        "936",
+        "0x2C3DC"
+      ],
+      "native_rows": 50,
+      "native_fnv32": "e8306776",
+      "master_rows": 50,
+      "master_fnv32": "e8306776",
+      "row_screen_match": true,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "CM1121",
+        "1104",
+        "talk11_jp.dat",
+        "926",
+        "0x2A575"
+      ],
+      "native_rows": 25,
+      "native_fnv32": "e9ba570c",
+      "master_rows": 25,
+      "master_fnv32": "e9ba570c",
+      "row_screen_match": true,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "CM1121",
+        "1105",
+        "talk11_jp.dat",
+        "928",
+        "0x2AA78"
+      ],
+      "native_rows": 50,
+      "native_fnv32": "a629b527",
+      "master_rows": 50,
+      "master_fnv32": "a629b527",
+      "row_screen_match": true,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "CM1122",
+        "1107",
+        "talk11_jp.dat",
+        "930",
+        "0x2B35C"
+      ],
+      "native_rows": 25,
+      "native_fnv32": "e97afaea",
+      "master_rows": 25,
+      "master_fnv32": "e97afaea",
+      "row_screen_match": true,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "CM1127",
+        "1110",
+        "talk11_jp.dat",
+        "934",
+        "0x2BD01"
+      ],
+      "native_rows": 45,
+      "native_fnv32": "7414bd0c",
+      "master_rows": 45,
+      "master_fnv32": "7414bd0c",
+      "row_screen_match": true,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "CM1127",
+        "1111",
+        "talk11_jp.dat",
+        "936",
+        "0x2C4F4"
+      ],
+      "native_rows": 40,
+      "native_fnv32": "2c16ab45",
+      "master_rows": 40,
+      "master_fnv32": "2c16ab45",
+      "row_screen_match": true,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "CM1127",
+        "1112",
+        "talk11_jp.dat",
+        "938",
+        "0x2CBEB"
+      ],
+      "native_rows": 40,
+      "native_fnv32": "9bf7619b",
+      "master_rows": 40,
+      "master_fnv32": "9bf7619b",
+      "row_screen_match": true,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "CM1130",
+        "1113",
+        "talk11_jp.dat",
+        "940",
+        "0x2D2DC"
+      ],
+      "native_rows": 49,
+      "native_fnv32": "470d55b7",
+      "master_rows": 49,
+      "master_fnv32": "470d55b7",
+      "row_screen_match": true,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "CM1226",
+        "1214",
+        "talk12_jp.dat",
+        "946",
+        "0x2C97E"
+      ],
+      "native_rows": 41,
+      "native_fnv32": "b128212f",
+      "master_rows": 41,
+      "master_fnv32": "b128212f",
+      "row_screen_match": true,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "CM1226",
+        "1215",
+        "talk12_jp.dat",
+        "948",
+        "0x2D0D3"
+      ],
+      "native_rows": 63,
+      "native_fnv32": "48ad235f",
+      "master_rows": 63,
+      "master_fnv32": "48ad235f",
+      "row_screen_match": true,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "CM1301",
+        "1302",
+        "talk13_jp.dat",
+        "922",
+        "0x29C88"
+      ],
+      "native_rows": 38,
+      "native_fnv32": "e68a4b79",
+      "master_rows": 38,
+      "master_fnv32": "e68a4b79",
+      "row_screen_match": true,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "CM1301",
+        "1303",
+        "talk13_jp.dat",
+        "924",
+        "0x2A2D8"
+      ],
+      "native_rows": 35,
+      "native_fnv32": "95434f63",
+      "master_rows": 35,
+      "master_fnv32": "95434f63",
+      "row_screen_match": true,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "CM1303",
+        "1305",
+        "talk13_jp.dat",
+        "928",
+        "0x2AB4F"
+      ],
+      "native_rows": 52,
+      "native_fnv32": "470286b8",
+      "master_rows": 52,
+      "master_fnv32": "470286b8",
+      "row_screen_match": true,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "CM1305",
+        "1308",
+        "talk13_jp.dat",
+        "934",
+        "0x2BB9C"
+      ],
+      "native_rows": 38,
+      "native_fnv32": "8e4a7ce7",
+      "master_rows": 38,
+      "master_fnv32": "8e4a7ce7",
+      "row_screen_match": true,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "CM1305",
+        "1309",
+        "talk13_jp.dat",
+        "936",
+        "0x2C1DF"
+      ],
+      "native_rows": 121,
+      "native_fnv32": "23b67eae",
+      "master_rows": 121,
+      "master_fnv32": "23b67eae",
+      "row_screen_match": true,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "CM1310",
+        "1310",
+        "talk13_jp.dat",
+        "941",
+        "0x2D582"
+      ],
+      "native_rows": 21,
+      "native_fnv32": "37630564",
+      "master_rows": 21,
+      "master_fnv32": "37630564",
+      "row_screen_match": true,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2003202",
+        "talk17_jp.dat",
+        "147",
+        "0x712A"
+      ],
+      "native_rows": 13,
+      "native_fnv32": "280675b8",
+      "master_rows": 13,
+      "master_fnv32": "280675b8",
+      "row_screen_match": true,
+      "physical_copies": 4,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2003605",
+        "talk17_jp.dat",
+        "194",
+        "0x879B"
+      ],
+      "native_rows": 4,
+      "native_fnv32": "39d17f31",
+      "master_rows": 4,
+      "master_fnv32": "39d17f31",
+      "row_screen_match": true,
+      "physical_copies": 4,
+      "menu_candidate": true,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2002805",
+        "talk17_jp.dat",
+        "196",
+        "0x8887"
+      ],
+      "native_rows": 53,
+      "native_fnv32": "58f86c98",
+      "master_rows": 53,
+      "master_fnv32": "58f86c98",
+      "row_screen_match": true,
+      "physical_copies": 4,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2002028",
+        "talk17_jp.dat",
+        "213",
+        "0x9FB3"
+      ],
+      "native_rows": 33,
+      "native_fnv32": "fb0166db",
+      "master_rows": 33,
+      "master_fnv32": "fb0166db",
+      "row_screen_match": true,
+      "physical_copies": 4,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2002091",
+        "talk17_jp.dat",
+        "242",
+        "0xBE2B"
+      ],
+      "native_rows": 34,
+      "native_fnv32": "9a2ab7e6",
+      "master_rows": 34,
+      "master_fnv32": "9a2ab7e6",
+      "row_screen_match": true,
+      "physical_copies": 4,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2003710",
+        "talk17_jp.dat",
+        "402",
+        "0x12F75"
+      ],
+      "native_rows": 10,
+      "native_fnv32": "85797670",
+      "master_rows": 10,
+      "master_fnv32": "85797670",
+      "row_screen_match": true,
+      "physical_copies": 4,
+      "menu_candidate": true,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2003710",
+        "talk17_jp.dat",
+        "403",
+        "0x13089"
+      ],
+      "native_rows": 11,
+      "native_fnv32": "ad601a0a",
+      "master_rows": 11,
+      "master_fnv32": "ad601a0a",
+      "row_screen_match": true,
+      "physical_copies": 4,
+      "menu_candidate": true,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2003710",
+        "talk17_jp.dat",
+        "404",
+        "0x131B7"
+      ],
+      "native_rows": 11,
+      "native_fnv32": "a8b0e0e4",
+      "master_rows": 11,
+      "master_fnv32": "a8b0e0e4",
+      "row_screen_match": true,
+      "physical_copies": 4,
+      "menu_candidate": true,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2003710",
+        "talk17_jp.dat",
+        "405",
+        "0x132E3"
+      ],
+      "native_rows": 12,
+      "native_fnv32": "1162d5f2",
+      "master_rows": 12,
+      "master_fnv32": "1162d5f2",
+      "row_screen_match": true,
+      "physical_copies": 4,
+      "menu_candidate": true,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2003728",
+        "talk17_jp.dat",
+        "407",
+        "0x1354D"
+      ],
+      "native_rows": 6,
+      "native_fnv32": "638a6faf",
+      "master_rows": 6,
+      "master_fnv32": "638a6faf",
+      "row_screen_match": true,
+      "physical_copies": 4,
+      "menu_candidate": true,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2003728",
+        "talk17_jp.dat",
+        "408",
+        "0x135F9"
+      ],
+      "native_rows": 7,
+      "native_fnv32": "5e5a91f0",
+      "master_rows": 7,
+      "master_fnv32": "5e5a91f0",
+      "row_screen_match": true,
+      "physical_copies": 4,
+      "menu_candidate": true,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2003721",
+        "talk17_jp.dat",
+        "409",
+        "0x136BF"
+      ],
+      "native_rows": 28,
+      "native_fnv32": "2af3543b",
+      "master_rows": 28,
+      "master_fnv32": "2af3543b",
+      "row_screen_match": true,
+      "physical_copies": 4,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2003725",
+        "talk17_jp.dat",
+        "413",
+        "0x1478C"
+      ],
+      "native_rows": 23,
+      "native_fnv32": "abcc1233",
+      "master_rows": 23,
+      "master_fnv32": "abcc1233",
+      "row_screen_match": true,
+      "physical_copies": 4,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2003712",
+        "talk17_jp.dat",
+        "416",
+        "0x1520E"
+      ],
+      "native_rows": 24,
+      "native_fnv32": "bf237bc9",
+      "master_rows": 24,
+      "master_fnv32": "bf237bc9",
+      "row_screen_match": true,
+      "physical_copies": 4,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2003714",
+        "talk17_jp.dat",
+        "418",
+        "0x1594C"
+      ],
+      "native_rows": 7,
+      "native_fnv32": "96321e3f",
+      "master_rows": 7,
+      "master_fnv32": "96321e3f",
+      "row_screen_match": true,
+      "physical_copies": 4,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2003730",
+        "talk17_jp.dat",
+        "419",
+        "0x15A5E"
+      ],
+      "native_rows": 5,
+      "native_fnv32": "1857c09d",
+      "master_rows": 5,
+      "master_fnv32": "1857c09d",
+      "row_screen_match": true,
+      "physical_copies": 4,
+      "menu_candidate": true,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2003731",
+        "talk17_jp.dat",
+        "420",
+        "0x15AF2"
+      ],
+      "native_rows": 26,
+      "native_fnv32": "7edc7871",
+      "master_rows": 26,
+      "master_fnv32": "7edc7871",
+      "row_screen_match": true,
+      "physical_copies": 4,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2003733",
+        "talk17_jp.dat",
+        "422",
+        "0x16025"
+      ],
+      "native_rows": 46,
+      "native_fnv32": "c50241e8",
+      "master_rows": 46,
+      "master_fnv32": "c50241e8",
+      "row_screen_match": true,
+      "physical_copies": 4,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2003715",
+        "talk17_jp.dat",
+        "423",
+        "0x166A7"
+      ],
+      "native_rows": 38,
+      "native_fnv32": "a3940d2d",
+      "master_rows": 38,
+      "master_fnv32": "a3940d2d",
+      "row_screen_match": true,
+      "physical_copies": 4,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2003740",
+        "talk17_jp.dat",
+        "425",
+        "0x16F12"
+      ],
+      "native_rows": 3,
+      "native_fnv32": "b219de53",
+      "master_rows": 3,
+      "master_fnv32": "b219de53",
+      "row_screen_match": true,
+      "physical_copies": 4,
+      "menu_candidate": true,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2003741",
+        "talk17_jp.dat",
+        "426",
+        "0x16F8E"
+      ],
+      "native_rows": 50,
+      "native_fnv32": "7f7da474",
+      "master_rows": 50,
+      "master_fnv32": "7f7da474",
+      "row_screen_match": true,
+      "physical_copies": 4,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2003718",
+        "talk17_jp.dat",
+        "428",
+        "0x178DF"
+      ],
+      "native_rows": 40,
+      "native_fnv32": "ce599b59",
+      "master_rows": 40,
+      "master_fnv32": "ce599b59",
+      "row_screen_match": true,
+      "physical_copies": 4,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2003719",
+        "talk17_jp.dat",
+        "429",
+        "0x17E8C"
+      ],
+      "native_rows": 41,
+      "native_fnv32": "4e938a4c",
+      "master_rows": 41,
+      "master_fnv32": "4e938a4c",
+      "row_screen_match": true,
+      "physical_copies": 4,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2003720",
+        "talk17_jp.dat",
+        "431",
+        "0x187D0"
+      ],
+      "native_rows": 17,
+      "native_fnv32": "05cadc52",
+      "master_rows": 17,
+      "master_fnv32": "05cadc52",
+      "row_screen_match": true,
+      "physical_copies": 4,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2003875",
+        "talk17_jp.dat",
+        "436",
+        "0x18B3D"
+      ],
+      "native_rows": 7,
+      "native_fnv32": "d7f37298",
+      "master_rows": 7,
+      "master_fnv32": "d7f37298",
+      "row_screen_match": true,
+      "physical_copies": 4,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "EXTRA",
+        "2003889",
+        "talk17_jp.dat",
+        "446",
+        "0x1A2F3"
+      ],
+      "native_rows": 18,
+      "native_fnv32": "cd7478e7",
+      "master_rows": 39,
+      "master_fnv32": "845a94fe",
+      "row_screen_match": false,
+      "physical_copies": 4,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "PSP",
+        "1701",
+        "talk17_jp.dat",
+        "447",
+        "0x1A5D5"
+      ],
+      "native_rows": 69,
+      "native_fnv32": "cc01cbf7",
+      "master_rows": 67,
+      "master_fnv32": "2dbe5733",
+      "row_screen_match": false,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "PSP",
+        "1702",
+        "talk17_jp.dat",
+        "449",
+        "0x1AFCA"
+      ],
+      "native_rows": 37,
+      "native_fnv32": "39a8c367",
+      "master_rows": 37,
+      "master_fnv32": "39a8c367",
+      "row_screen_match": true,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "PSP",
+        "1703",
+        "talk17_jp.dat",
+        "451",
+        "0x1B53C"
+      ],
+      "native_rows": 58,
+      "native_fnv32": "95915423",
+      "master_rows": 58,
+      "master_fnv32": "95915423",
+      "row_screen_match": true,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "PSP",
+        "1704",
+        "talk17_jp.dat",
+        "453",
+        "0x1BCEC"
+      ],
+      "native_rows": 25,
+      "native_fnv32": "dd9ad2c4",
+      "master_rows": 25,
+      "master_fnv32": "dd9ad2c4",
+      "row_screen_match": true,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "PSP",
+        "1720",
+        "talk17_jp.dat",
+        "455",
+        "0x1C127"
+      ],
+      "native_rows": 29,
+      "native_fnv32": "028acd1d",
+      "master_rows": 29,
+      "master_fnv32": "028acd1d",
+      "row_screen_match": true,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "PSP",
+        "1721",
+        "talk17_jp.dat",
+        "457",
+        "0x1C53A"
+      ],
+      "native_rows": 3,
+      "native_fnv32": "ba3526b2",
+      "master_rows": 3,
+      "master_fnv32": "ba3526b2",
+      "row_screen_match": true,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "PSP",
+        "1725",
+        "talk17_jp.dat",
+        "462",
+        "0x1C798"
+      ],
+      "native_rows": 106,
+      "native_fnv32": "2890f791",
+      "master_rows": 106,
+      "master_fnv32": "2890f791",
+      "row_screen_match": true,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "PSP",
+        "1709",
+        "talk17_jp.dat",
+        "473",
+        "0x1E340"
+      ],
+      "native_rows": 64,
+      "native_fnv32": "73d7fcf5",
+      "master_rows": 66,
+      "master_fnv32": "33215849",
+      "row_screen_match": false,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "PSP",
+        "1802",
+        "talk18_jp.dat",
+        "449",
+        "0x1A7E5"
+      ],
+      "native_rows": 36,
+      "native_fnv32": "13d8921a",
+      "master_rows": 36,
+      "master_fnv32": "13d8921a",
+      "row_screen_match": true,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "PSP",
+        "1803",
+        "talk18_jp.dat",
+        "451",
+        "0x1AD2D"
+      ],
+      "native_rows": 27,
+      "native_fnv32": "6f455ab9",
+      "master_rows": 27,
+      "master_fnv32": "6f455ab9",
+      "row_screen_match": true,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "PSP",
+        "1804",
+        "talk18_jp.dat",
+        "453",
+        "0x1B151"
+      ],
+      "native_rows": 16,
+      "native_fnv32": "eb48ea27",
+      "master_rows": 16,
+      "master_fnv32": "eb48ea27",
+      "row_screen_match": true,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "PSP",
+        "1805",
+        "talk18_jp.dat",
+        "455",
+        "0x1B419"
+      ],
+      "native_rows": 53,
+      "native_fnv32": "7cae3344",
+      "master_rows": 53,
+      "master_fnv32": "7cae3344",
+      "row_screen_match": true,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "PSP",
+        "1806",
+        "talk18_jp.dat",
+        "457",
+        "0x1BBC9"
+      ],
+      "native_rows": 47,
+      "native_fnv32": "a33f7425",
+      "master_rows": 47,
+      "master_fnv32": "a33f7425",
+      "row_screen_match": true,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "PSP",
+        "1807",
+        "talk18_jp.dat",
+        "459",
+        "0x1C248"
+      ],
+      "native_rows": 21,
+      "native_fnv32": "7163c265",
+      "master_rows": 21,
+      "master_fnv32": "7163c265",
+      "row_screen_match": true,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "PSP",
+        "1808",
+        "talk18_jp.dat",
+        "461",
+        "0x1C596"
+      ],
+      "native_rows": 41,
+      "native_fnv32": "733f738e",
+      "master_rows": 43,
+      "master_fnv32": "e59a8881",
+      "row_screen_match": false,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "PSP",
+        "1901",
+        "talk19_jp.dat",
+        "447",
+        "0x1A455"
+      ],
+      "native_rows": 52,
+      "native_fnv32": "400bfb9e",
+      "master_rows": 50,
+      "master_fnv32": "e3fa1b42",
+      "row_screen_match": false,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "PSP",
+        "1902",
+        "talk19_jp.dat",
+        "449",
+        "0x1AAC7"
+      ],
+      "native_rows": 49,
+      "native_fnv32": "3a3563ef",
+      "master_rows": 49,
+      "master_fnv32": "3a3563ef",
+      "row_screen_match": true,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "PSP",
+        "1905",
+        "talk19_jp.dat",
+        "455",
+        "0x1B7C6"
+      ],
+      "native_rows": 32,
+      "native_fnv32": "52b6ab5d",
+      "master_rows": 32,
+      "master_fnv32": "52b6ab5d",
+      "row_screen_match": true,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "PSP",
+        "1906",
+        "talk19_jp.dat",
+        "457",
+        "0x1BC9C"
+      ],
+      "native_rows": 37,
+      "native_fnv32": "c2515cc5",
+      "master_rows": 35,
+      "master_fnv32": "50f6f479",
+      "row_screen_match": false,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "PSP",
+        "1907",
+        "talk19_jp.dat",
+        "459",
+        "0x1C188"
+      ],
+      "native_rows": 30,
+      "native_fnv32": "16748033",
+      "master_rows": 30,
+      "master_fnv32": "16748033",
+      "row_screen_match": true,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "PSP",
+        "1908",
+        "talk19_jp.dat",
+        "461",
+        "0x1C5C2"
+      ],
+      "native_rows": 44,
+      "native_fnv32": "1a207162",
+      "master_rows": 46,
+      "master_fnv32": "e5b66738",
+      "row_screen_match": false,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "PSP",
+        "2001",
+        "talk20_jp.dat",
+        "447",
+        "0x1A475"
+      ],
+      "native_rows": 65,
+      "native_fnv32": "38acd2c0",
+      "master_rows": 65,
+      "master_fnv32": "38acd2c0",
+      "row_screen_match": true,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "PSP",
+        "2002",
+        "talk20_jp.dat",
+        "449",
+        "0x1AD40"
+      ],
+      "native_rows": 31,
+      "native_fnv32": "8c9dc1bd",
+      "master_rows": 31,
+      "master_fnv32": "8c9dc1bd",
+      "row_screen_match": true,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "PSP",
+        "2004",
+        "talk20_jp.dat",
+        "453",
+        "0x1B696"
+      ],
+      "native_rows": 84,
+      "native_fnv32": "85855ade",
+      "master_rows": 84,
+      "master_fnv32": "85855ade",
+      "row_screen_match": true,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "PSP",
+        "2005",
+        "talk20_jp.dat",
+        "455",
+        "0x1C04C"
+      ],
+      "native_rows": 59,
+      "native_fnv32": "b8951515",
+      "master_rows": 59,
+      "master_fnv32": "b8951515",
+      "row_screen_match": true,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "PSP",
+        "2006",
+        "talk20_jp.dat",
+        "457",
+        "0x1C8FD"
+      ],
+      "native_rows": 118,
+      "native_fnv32": "3f6d9bed",
+      "master_rows": 116,
+      "master_fnv32": "4050bd01",
+      "row_screen_match": false,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    },
+    {
+      "key": [
+        "PSP",
+        "2007",
+        "talk20_jp.dat",
+        "459",
+        "0x1D646"
+      ],
+      "native_rows": 109,
+      "native_fnv32": "baa4877d",
+      "master_rows": 109,
+      "master_fnv32": "baa4877d",
+      "row_screen_match": true,
+      "physical_copies": 1,
+      "menu_candidate": false,
+      "talk00_alias": false
+    }
+  ]
+}
