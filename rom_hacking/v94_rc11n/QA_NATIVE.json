@@ -1,0 +1,99 @@
+{
+  "version": "V94-RC11N",
+  "scope": "base narrative only",
+  "master_blob": "95feb2905f2f15e8c5ab4dd67d56ef2b9c945a45",
+  "original_iso_sha256": "afe3475c3754cf1fc4170798ee36213b4434d5c4c2e585b91e3917962a6ddc55",
+  "source_blobs": {
+    "replay": "8fdd048a8c8451c67f5ac5100a62e7d8e8216bb6",
+    "cuts": "44f07f65bf2041d6dc26722741f9d357a9b6bf3e",
+    "targets": "0bc7775b4165b6ef78b18af559102d5cde14dd70"
+  },
+  "local_replay_report_sha256": "03814674f337c69d344d629c027d3bb9f69db95645e2b812ae9605ecd5ee4b4b",
+  "replay_independent_process": true,
+  "local_remote_source_blobs_match": true,
+  "target_sha256_readback": 101,
+  "coverage": {
+    "base_total": 1584,
+    "prior_installed_static": 1290,
+    "prepared_not_installed": {
+      "RC11I": 37,
+      "RC11J": 30,
+      "RC11K": 31,
+      "RC11L": 22,
+      "RC11M_dynamic_experimental": 73,
+      "RC11N": 101
+    },
+    "distinct_pending_keys_covered": 294,
+    "missing_keys": 0,
+    "extra_keys": 0,
+    "duplicate_keys": 0,
+    "unprepared": 0,
+    "new_cumulative_installed": 0
+  },
+  "new_batch": {
+    "pack": 68,
+    "talk00": 33,
+    "native_rows_examined": 4053,
+    "cut_markers": 453,
+    "non_menu_groups": 1702,
+    "logical_growth_bytes": 164976,
+    "physical_growth_bytes": 378992,
+    "physical_targets": 295,
+    "untouched_records": 15841,
+    "total_verified_records": 16136,
+    "talk_members": 18,
+    "routes": {
+      "enhanced": 58,
+      "mixed": 15,
+      "ordinary": 12,
+      "wedding": 9,
+      "menu": 5,
+      "prior_reviewed": 2
+    },
+    "mixed_page_extension_records": 14,
+    "new_page_breaks": 22,
+    "reverse_reconstruction": true
+  },
+  "original_only_resource_tests": {
+    "pack": {
+      "members": 34,
+      "untouched_script_assets": 17,
+      "alignment": 2048,
+      "original_bytes": 3362798,
+      "rebuilt_bytes": 3699571,
+      "growth": 336773,
+      "rebuilt_sha256": "db8c557270b59f693eeb66b63f925d8397d37f08ad7bc84e298f8d0f53ded52a",
+      "fits_original_extent": false
+    },
+    "start_static_only": {
+      "changed_talk_records": 33,
+      "other_assets_preserved": 16,
+      "font_assets_rebuilt": 4,
+      "talk_growth_bytes": 41029,
+      "alignment_padding": 11,
+      "original_compressed_bytes": 5012594,
+      "rebuilt_compressed_bytes": 4960954,
+      "margin": 51640,
+      "rebuilt_sha256": "380079ce1c0abd26487ef8cdf050bbf4d3f80adfc6ce386f92656fd346dd4e2b",
+      "decoded_sha256": "41178561cffa8f238cd7b61cf1b63c36177be9860daeb58ab50e466646136a94",
+      "roundtrip": true,
+      "combined_with_dynamic_or_prior": false
+    }
+  },
+  "editorial_decisions": [
+    "Master unchanged. Display-only alternatives shorten menu choices, substitute supported fullwidth brackets and restore native wedding speaker label.",
+    "Kurtis recruitment clause reordered to align with native sequence without changing meaning.",
+    "Excluded editorial headings and DLC index contamination from base-only records, not game content.",
+    "Guarded two native 0x65 contexts and preserved command pseudo-rows; mixed page extensions require runtime QA."
+  ],
+  "limitations": [
+    "Exact RC11G cumulative ISO not recovered; historical reconstruction requires additional original inputs. No cumulative write.",
+    "PACK diagnostic exceeds original extent; relocation or compaction must be validated in cumulative build.",
+    "START test for 33 static records is separate from RC11M dynamic test; combined memory and compression not certified.",
+    "73 dynamic targets have experimental reservations; audio and runtime expansion pending. Menu display variants require review.",
+    "No PPSSPP runtime certification or Windows patcher validation. No DLC modification."
+  ],
+  "runtime_certified": false,
+  "release_allowed": false,
+  "dlc_modified": 0
+}
