@@ -1,0 +1,102 @@
+{
+  "version": "V94-RC11G base-only",
+  "source_blob": "cd307aecd39c423c4d6c6ff5001f2b82a4919478",
+  "reviewed_cuts_blob": "67fa55b17fabe162bcee97ca1838a111c6aad511",
+  "prior_inventory_blob": "25470d620b42699e5ecb141d1c635580b4a34a24",
+  "source_exact_local": true,
+  "source_bundle": {
+    "commit": "3994227dedad361b6d110fae2b06f7b8e50dc32e",
+    "run": 47948801338,
+    "artifact": 16117696880
+  },
+  "prior_iso_sha256": "c9a49ad3960b31da4da4aad7a7f7e84bd7a42587f2bbc3787f7a07ec2a9c5123",
+  "iso_sha256": "02e43177b5431f80996fc066eeb7df197164a2de60ab6e46abe5e825a7b12058",
+  "iso_bytes": 859052032,
+  "elf_sha256": "ded73a6f3dfac3f8e3ac869907dda77c01f7f8cc1ca7a7b4890b606ea03ab868",
+  "pack_sha256": "92b567d4ca1344ae41855b694a1583d88627621e23efe4bef40babc18875cdb3",
+  "start_sha256": "adb8f76b827313058eabc9beb32de1a60a80a03acf139c13324694f473565340",
+  "historical_base_recovery": {
+    "RC11C": "c6d09c183f0809aa42a76142cc013a99358a53eefa5000270fdeb92b305df1b4",
+    "RC11D": "3192e5784d6120908b38d0dabc04b4fae3580d019f28b50ffdaf16f7ab14efc4",
+    "RC11E": "021ca3ad7e4f1ea78ea52c4dbde8be0828c339729378312f17cb7f611306aca5",
+    "RC11F": "c9a49ad3960b31da4da4aad7a7f7e84bd7a42587f2bbc3787f7a07ec2a9c5123",
+    "method": "recovered original ELF, reproduced RC11C, then replayed prior audited base plans only to reconstruct exact D/E/F ISO hashes; did not regenerate final DLC variants for this base-only release"
+  },
+  "coverage": {
+    "base_prior": 1225,
+    "base_new": 65,
+    "base_total": 1290,
+    "base_master": 1584,
+    "base_pending": 294,
+    "dlc_unchanged": 39,
+    "dlc_pending": 81,
+    "total_static": 1329,
+    "total_pending": 375
+  },
+  "audit": {
+    "pending_base_examined": 359,
+    "regex_row_matches": 10480,
+    "prepared_keys": 66,
+    "prepared_spans": 686,
+    "prepared_rows": 1314,
+    "prepared_key_sha256": "7de3adbc1b74f39cc8663bee33b21b7826b38d95f2dc9f9bc994721ee20fbe10",
+    "prepared_source_and_target_plan_sha256": "195a5293f3281fdc01c53ee7a579138351b2a8ab6438eccccd1fb1f946985da6",
+    "installed_main": 49,
+    "installed_axel": 7,
+    "installed_extra": 9,
+    "installed_spans": 674,
+    "installed_rows": 1289,
+    "native_blank_rows_preserved": 19,
+    "additional_unmatched_regex_matches_preserved_byte_exact": 30,
+    "physical_changes": 95,
+    "unchanged_physical_records": 16040,
+    "tail_alignment_padding": 11,
+    "original_opaque_bytes_reverse_verified": true,
+    "legacy_banks_and_elf_byte_exact": true,
+    "all_20_non_talk_START_members_byte_exact": true,
+    "max_width_px": 340
+  },
+  "capacity": {
+    "talk00_original_bytes": 264080,
+    "talk00_prior_bytes": 254944,
+    "all_prepared_delta": 10305,
+    "unadjusted_excess": 1169,
+    "deferred_key": [
+      "EXTRA",
+      "1446",
+      "talk00.dat",
+      "1669",
+      "0x3D162"
+    ],
+    "deferred_delta": 1180,
+    "deferred_spans": 12,
+    "deferred_rows": 25,
+    "talk00_final_bytes": 264080
+  },
+  "font_offsets": {
+    "fnt": 8926912,
+    "ftd": 8950144,
+    "txp0": 8973376,
+    "txp1": 9105488
+  },
+  "font_aligned": true,
+  "runtime": {
+    "emulator": "PPSSPP 1.20.4",
+    "boot_log_observed": true,
+    "company_logo_visible": true,
+    "screenshot_sha256": "a7cf017fcd65f572deffa5a913e9ca2820f6c2f466ee097181e1256dfe5cc92a",
+    "new_scenes_runtime_certified": 0
+  },
+  "dlc": {
+    "newly_modified_for_rc11g": 0,
+    "retained_rc11e_coverage": 39
+  },
+  "limits": [
+    "65 new blocks installed statically; no new full scene playthrough.",
+    "Some unmatched regex matches resemble opcode operands or blank rows; their exact bytes are retained, not certified semantically.",
+    "One scene deferred because TALK00 is now at original decoded extent.",
+    "Dynamic expansion and selector runtime remain pending.",
+    "No production release."
+  ],
+  "release_allowed": false
+}
