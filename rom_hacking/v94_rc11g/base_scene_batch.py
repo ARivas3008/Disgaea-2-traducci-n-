@@ -70,6 +70,16 @@ def prepare(original,prior):
             if b in bybody:
                 need(cr[i][2]==b and cr[i][0]==ev,"prior physical conflict");changes[n][i]=bybody[b]
     need(sum(map(len,changes.values()))==96,"physical copies")
+    # Keep TALK00 within the original decoded extent, including FontB alignment.
+    n='talk00.dat';cr=ac.records(cur[n])
+    projected=len(cur[n])+sum(len(v)-len(cr[i][2]) for i,v in changes[n].items())
+    need(projected-len(orig[n])==1169,"TALK00 capacity audit")
+    deferred=[x for x in report if x['key']==['EXTRA','1446',n,'1669','0x3D162']]
+    need(len(deferred)==1 and cr[1669][0]==1446,"capacity deferral identity")
+    need(len(changes[n][1669])-len(cr[1669][2])==1180,"capacity deferral size")
+    del changes[n][1669]
+    need(sum(map(len,changes.values()))==95,"installed copies")
+    for x in report:x['state']='deferred_capacity' if x in deferred else 'installed_static'
     return orig,cur,changes,report
 def build(original,prior,out):
     old_prepare,old_prior=f.prepare,f.PRIOR
@@ -77,7 +87,7 @@ def build(original,prior,out):
         f.prepare=prepare;f.PRIOR=PRIOR
         q=f.build(original,prior,out)
     finally:f.prepare=old_prepare;f.PRIOR=old_prior
-    q.update(base_before=1225,base_new=66,base_total=1291,base_pending=293,dlc_unchanged=39,total_static=1330,base_physical_changes=96)
+    q.update(base_before=1225,base_new=65,base_total=1290,base_pending=294,dlc_unchanged=39,total_static=1329,base_physical_changes=95,prepared=66,deferred_capacity=1)
     return q
 if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__)
