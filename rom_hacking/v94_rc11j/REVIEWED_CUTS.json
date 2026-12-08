@@ -1,0 +1,574 @@
+[
+  {
+    "key": [
+      "CM1020",
+      "1002",
+      "talk10_jp.dat",
+      "922",
+      "0x2A449"
+    ],
+    "cuts": {
+      "7": [
+        "...Muchísimas"
+      ],
+      "11": [
+        "¡Bueno!"
+      ]
+    }
+  },
+  {
+    "key": [
+      "CM1023",
+      "1008",
+      "talk10_jp.dat",
+      "934",
+      "0x2BDF0"
+    ],
+    "cuts": {
+      "12": [
+        "En el mundo"
+      ],
+      "14": [
+        "¡En principio",
+        "¡¿Qué estás"
+      ]
+    }
+  },
+  {
+    "key": [
+      "CM1121",
+      "1104",
+      "talk11_jp.dat",
+      "926",
+      "0x2A575"
+    ],
+    "cuts": {
+      "1": [
+        "Pero, pese"
+      ],
+      "5": [
+        "¡Escucha!"
+      ]
+    }
+  },
+  {
+    "key": [
+      "CM1127",
+      "1111",
+      "talk11_jp.dat",
+      "936",
+      "0x2C4F4"
+    ],
+    "cuts": {
+      "1": [
+        "¡Pretender llamarte"
+      ],
+      "10": [
+        "¿Qué sucederá"
+      ],
+      "22": [
+        "Soy el ser"
+      ]
+    }
+  },
+  {
+    "key": [
+      "CM121",
+      "104",
+      "talk01_jp.dat",
+      "928",
+      "0x2BF6E"
+    ],
+    "cuts": {
+      "0": [
+        "¿Estará ganando"
+      ],
+      "1": [
+        "(A mis enemigos",
+        "(¡Y al fin"
+      ]
+    }
+  },
+  {
+    "key": [
+      "CM140",
+      "111",
+      "talk01_jp.dat",
+      "948",
+      "0x2E8EA"
+    ],
+    "cuts": {
+      "0": [
+        "Esta madrugada"
+      ],
+      "2": [
+        "Desconocemos",
+        "Y como",
+        "El funeral"
+      ]
+    }
+  },
+  {
+    "key": [
+      "CM224",
+      "210",
+      "talk02_jp.dat",
+      "938",
+      "0x2CF59"
+    ],
+    "cuts": {
+      "8": [
+        "¿Eh?"
+      ],
+      "10": [
+        "Imagínese"
+      ],
+      "17": [
+        "¡Sin duda"
+      ]
+    }
+  },
+  {
+    "key": [
+      "CM324",
+      "310",
+      "talk03_jp.dat",
+      "940",
+      "0x2E906"
+    ],
+    "cuts": {
+      "4": [
+        "Hablas como"
+      ],
+      "22": [
+        "¡Yo..."
+      ]
+    }
+  },
+  {
+    "key": [
+      "CM500",
+      "501",
+      "talk05_jp.dat",
+      "920",
+      "0x2992B"
+    ],
+    "cuts": {
+      "3": [
+        "Si lo engulle"
+      ],
+      "14": [
+        "(Ahora estaremos"
+      ]
+    }
+  },
+  {
+    "key": [
+      "CM520",
+      "502",
+      "talk05_jp.dat",
+      "922",
+      "0x2A126"
+    ],
+    "cuts": {
+      "1": [
+        "Mas ¿aún"
+      ],
+      "2": [
+        "Sin embargo"
+      ],
+      "3": [
+        "Las flores"
+      ]
+    }
+  },
+  {
+    "key": [
+      "CM620",
+      "603",
+      "talk06_jp.dat",
+      "924",
+      "0x2B316"
+    ],
+    "cuts": {
+      "11": [
+        "Lo de entonces"
+      ]
+    }
+  },
+  {
+    "key": [
+      "CM621",
+      "605",
+      "talk06_jp.dat",
+      "928",
+      "0x2C828"
+    ],
+    "cuts": {
+      "9": [
+        "No me digas"
+      ]
+    }
+  },
+  {
+    "key": [
+      "CM623",
+      "608",
+      "talk06_jp.dat",
+      "934",
+      "0x2E17E"
+    ],
+    "cuts": {
+      "18": [
+        "¡Te voy a devolver"
+      ]
+    }
+  },
+  {
+    "key": [
+      "CM924",
+      "909",
+      "talk09_jp.dat",
+      "936",
+      "0x2C693"
+    ],
+    "cuts": {
+      "6": [
+        "(¡M-mmm"
+      ]
+    }
+  },
+  {
+    "key": [
+      "EXTRA",
+      "2002091",
+      "talk01_jp.dat",
+      "89",
+      "0xB404"
+    ],
+    "cuts": {
+      "6": [
+        "Aunque escapes"
+      ]
+    }
+  },
+  {
+    "key": [
+      "EXTRA",
+      "2002091",
+      "talk17_jp.dat",
+      "242",
+      "0xBE2B"
+    ],
+    "cuts": {
+      "6": [
+        "Aunque escapes"
+      ]
+    }
+  },
+  {
+    "key": [
+      "EXTRA",
+      "2002433",
+      "talk01_jp.dat",
+      "849",
+      "0x2183C"
+    ],
+    "cuts": {
+      "9": [
+        "no ha quedado"
+      ]
+    }
+  },
+  {
+    "key": [
+      "PSP",
+      "1704",
+      "talk17_jp.dat",
+      "453",
+      "0x1BCEC"
+    ],
+    "cuts": {
+      "1": [
+        "Esa capacidad"
+      ],
+      "2": [
+        "Bueno, no"
+      ]
+    }
+  },
+  {
+    "key": [
+      "PSP",
+      "1802",
+      "talk18_jp.dat",
+      "449",
+      "0x1A7E5"
+    ],
+    "cuts": {
+      "8": [
+        "¡Imposible!"
+      ]
+    }
+  },
+  {
+    "key": [
+      "PSP",
+      "1803",
+      "talk18_jp.dat",
+      "451",
+      "0x1AD2D"
+    ],
+    "cuts": {
+      "4": [
+        "Cuando Aktareon"
+      ],
+      "6": [
+        "B-bueno"
+      ]
+    }
+  },
+  {
+    "key": [
+      "PSP",
+      "1905",
+      "talk19_jp.dat",
+      "455",
+      "0x1B7C6"
+    ],
+    "cuts": {
+      "5": [
+        "Percibo en ti"
+      ],
+      "8": [
+        "¡Pues saboreen"
+      ]
+    }
+  },
+  {
+    "key": [
+      "PSP",
+      "2002",
+      "talk20_jp.dat",
+      "449",
+      "0x1AD40"
+    ],
+    "cuts": {
+      "3": [
+        "...Aunque"
+      ],
+      "7": [
+        "Seguro que"
+      ]
+    }
+  },
+  {
+    "key": [
+      "CM1024",
+      "1009",
+      "talk10_jp.dat",
+      "936",
+      "0x2C3DC"
+    ],
+    "cuts": {
+      "6": [
+        "¡Hermano!"
+      ],
+      "9": [
+        "¿Comprendes"
+      ],
+      "18": [
+        "¡Si pretendes"
+      ],
+      "20": [
+        "Yo también"
+      ]
+    }
+  },
+  {
+    "key": [
+      "CM1127",
+      "1110",
+      "talk11_jp.dat",
+      "934",
+      "0x2BD01"
+    ],
+    "cuts": {
+      "10": [
+        "¡¿Quién limpiará",
+        "¡Y, mientras"
+      ],
+      "17": [
+        "¡Con el legendario",
+        "¡¿Cuánto más"
+      ]
+    }
+  },
+  {
+    "key": [
+      "CM1301",
+      "1303",
+      "talk13_jp.dat",
+      "924",
+      "0x2A2D8"
+    ],
+    "cuts": {
+      "7": [
+        "¿Por qué,"
+      ],
+      "15": [
+        "¡Bueno, no importa!",
+        "¡Les mostraré"
+      ],
+      "16": [
+        "¡Ánimo, ánimo, hermano! ¡Ánimo"
+      ]
+    }
+  },
+  {
+    "key": [
+      "CM323",
+      "308",
+      "talk03_jp.dat",
+      "934",
+      "0x2CC82"
+    ],
+    "cuts": {
+      "4": [
+        "Usted también"
+      ],
+      "5": [
+        "Es una conducta"
+      ],
+      "7": [
+        "Mas perdóname"
+      ],
+      "17": [
+        "Sea, pues"
+      ]
+    }
+  },
+  {
+    "key": [
+      "CM330",
+      "311",
+      "talk03_jp.dat",
+      "942",
+      "0x2F036"
+    ],
+    "cuts": {
+      "0": [
+        "Veldime, el remoto"
+      ],
+      "2": [
+        "¿Quién acabará"
+      ],
+      "3": [
+        "¡Conseguí",
+        "¡Fui yo"
+      ],
+      "4": [
+        "Lo he comprobado"
+      ]
+    }
+  },
+  {
+    "key": [
+      "CM421",
+      "404",
+      "talk04_jp.dat",
+      "926",
+      "0x2B12F"
+    ],
+    "cuts": {
+      "0": [
+        "¡Maldición!"
+      ],
+      "6": [
+        "No me une",
+        "...Mis padres"
+      ],
+      "16": [
+        "Bien, busquemos"
+      ]
+    }
+  },
+  {
+    "key": [
+      "CM621",
+      "604",
+      "talk06_jp.dat",
+      "926",
+      "0x2BE07"
+    ],
+    "cuts": {
+      "6": [
+        "También corren"
+      ],
+      "9": [
+        "¡Entonces te daré"
+      ],
+      "21": [
+        "¡Contemplad"
+      ]
+    }
+  },
+  {
+    "key": [
+      "CM723",
+      "708",
+      "talk07_jp.dat",
+      "934",
+      "0x2D70B"
+    ],
+    "cuts": {
+      "9": [
+        "Como por más"
+      ],
+      "14": [
+        "¡Haaa!"
+      ],
+      "16": [
+        "(¡Es el regreso"
+      ]
+    }
+  },
+  {
+    "key": [
+      "PSP",
+      "1902",
+      "talk19_jp.dat",
+      "449",
+      "0x1AAC7"
+    ],
+    "cuts": {
+      "1": [
+        "¿Cómo?",
+        "¡Pues permítanme"
+      ],
+      "6": [
+        "...Por cierto"
+      ]
+    }
+  },
+  {
+    "key": [
+      "PSP",
+      "2001",
+      "talk20_jp.dat",
+      "447",
+      "0x1A475"
+    ],
+    "cuts": {
+      "4": [
+        "...Oye"
+      ],
+      "7": [
+        "Dedícate"
+      ],
+      "16": [
+        "Las críticas"
+      ]
+    }
+  }
+]
