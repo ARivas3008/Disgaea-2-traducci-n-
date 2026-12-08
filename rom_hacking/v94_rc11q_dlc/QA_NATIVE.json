@@ -1,0 +1,673 @@
+{
+  "version": "RC11Q DLC",
+  "basis": "original Japanese ULJS00183 EDAT files extracted from user supplied archive",
+  "source_bundle": 16184477714,
+  "master_blob": "95feb2905f2f15e8c5ab4dd67d56ef2b9c945a45",
+  "inventory_blob": "f75b28222ea2428262dbe8dcb820ee34c525a0d9",
+  "previous_dlc_installed": 39,
+  "total_dlc_narrative": 120,
+  "previous_pending": 81,
+  "new_diagnostic_rebuilt": 48,
+  "remaining_unprepared": 33,
+  "diagnostic_and_previous_distinct_keys": 87,
+  "diagnostic_plan_sha256": "1612892aef82c81c0d42696e443e320e9d9d122f841093af3eb2a51bc381d69c",
+  "edats_rebuilt_and_readback": 18,
+  "unique_variants": 5,
+  "physical_records_changed_across_18_files": 864,
+  "groups": 164,
+  "pages": 402,
+  "rows": 1047,
+  "native_symbols": {
+    "＃": 64,
+    "＄": 48,
+    "§": 48,
+    "￥": 20
+  },
+  "max_reserved_px": 340,
+  "max_reserved_bytes": 101,
+  "reservation_profile": {
+    "＃": 12,
+    "＄": 16,
+    "§": 4
+  },
+  "records_with_page_count_change": 48,
+  "param_pbp_sha256": "84f9786496dd920b45c68d8b09be96bfaa4886a768193ee38e6272319dbf60d6",
+  "static_blockers": {
+    "opaque_editorial": 21,
+    "row_mismatch": 9,
+    "filler_capacity": 2,
+    "turn_mismatch": 1
+  },
+  "variants": [
+    {
+      "first": 0,
+      "last_exclusive": 5,
+      "old_start_bytes": 5205434,
+      "new_start_bytes": 5157002,
+      "source_edat_sha256": "fe96431e2881a3a3166163be46fc3977a78731814e441d775e07d7c2f7ed3aed",
+      "target_edat_sha256": "a8a636079bbfdbac5d39f7d9e261a50f57cf9828bfd1aae421379074b3add549",
+      "target_start_sha256": "48f989059356d3323c70d60f815e1d2dacc08f11324c192cf3d137252e9a71f8",
+      "target_talk_sha256": "235a5614a8b972094a092e37a5848e9590a01ed95489f49ac3b1529e7e33b452",
+      "old_talk_bytes": 314320,
+      "new_talk_bytes": 366304,
+      "padding": 2,
+      "records": 1965,
+      "changed_records": 48,
+      "untouched_records": 1916,
+      "other_assets": 16,
+      "roundtrip": true
+    },
+    {
+      "first": 5,
+      "last_exclusive": 9,
+      "old_start_bytes": 5277480,
+      "new_start_bytes": 5228097,
+      "source_edat_sha256": "3a43d79e4cc5d2db32f1282eb7c072a39bfd2f8c603b1f8b3a1fa7cd23b26c3d",
+      "target_edat_sha256": "0723c008233d61f769b42acec2dee468111731e2bc29ab9e01dbfa114ba2fdcc",
+      "target_start_sha256": "ebb8582853e64299f38e60ce27abf3cba77475e94f43d33b79ee767ef9d10daa",
+      "target_talk_sha256": "235a5614a8b972094a092e37a5848e9590a01ed95489f49ac3b1529e7e33b452",
+      "old_talk_bytes": 314320,
+      "new_talk_bytes": 366304,
+      "padding": 2,
+      "records": 1965,
+      "changed_records": 48,
+      "untouched_records": 1916,
+      "other_assets": 16,
+      "roundtrip": true
+    },
+    {
+      "first": 9,
+      "last_exclusive": 13,
+      "old_start_bytes": 5315497,
+      "new_start_bytes": 5265665,
+      "source_edat_sha256": "605abe5f19d02744ef2f17582e2e9009cc490afa513cb0bb9379de643e205fb8",
+      "target_edat_sha256": "dd26b607817f9bd45ac1ab7e3226522341c3fbec94245b00be7f77ec11869788",
+      "target_start_sha256": "44d7e3c36a2be462901a06b76733d1baf131afeaa1a74037157e7adeced4dedc",
+      "target_talk_sha256": "d51cfb0f1c322614138aab6eadc9647602eeaa7af4d4cdde11c024ac0990faad",
+      "old_talk_bytes": 314320,
+      "new_talk_bytes": 366304,
+      "padding": 2,
+      "records": 1965,
+      "changed_records": 48,
+      "untouched_records": 1916,
+      "other_assets": 16,
+      "roundtrip": true
+    },
+    {
+      "first": 13,
+      "last_exclusive": 17,
+      "old_start_bytes": 5355763,
+      "new_start_bytes": 5305526,
+      "source_edat_sha256": "c93c1b70f8615afccf51e83ea17d99ba4c9a2952986f75d21aae1b22e181e52f",
+      "target_edat_sha256": "452efa4bd425b939bdf81baed053cd957e42c7590716dc8a78eedab80e5e60d9",
+      "target_start_sha256": "25b24cc1ca5121aeb8dd2d55b816fd56909ee7abe9177058237956781e77baea",
+      "target_talk_sha256": "d51cfb0f1c322614138aab6eadc9647602eeaa7af4d4cdde11c024ac0990faad",
+      "old_talk_bytes": 314320,
+      "new_talk_bytes": 366304,
+      "padding": 2,
+      "records": 1965,
+      "changed_records": 48,
+      "untouched_records": 1916,
+      "other_assets": 16,
+      "roundtrip": true
+    },
+    {
+      "first": 17,
+      "last_exclusive": 18,
+      "old_start_bytes": 5393244,
+      "new_start_bytes": 5342461,
+      "source_edat_sha256": "c0fc7185c43fc1d7d307e4afe2f1b518ae95a2f4b5e21cd458b5950c6ec232b0",
+      "target_edat_sha256": "ff6f5ec036dc05b6bd07440ff632c557b206e4d0d04d42310f86ded822b073c6",
+      "target_start_sha256": "dcca2d6ddc94c1faa8591e56fe291067a54149a08da515dee1ac3c8b38e19b0b",
+      "target_talk_sha256": "d51cfb0f1c322614138aab6eadc9647602eeaa7af4d4cdde11c024ac0990faad",
+      "old_talk_bytes": 314320,
+      "new_talk_bytes": 366304,
+      "padding": 2,
+      "records": 1965,
+      "changed_records": 48,
+      "untouched_records": 1916,
+      "other_assets": 16,
+      "roundtrip": true
+    }
+  ],
+  "entries": [
+    {
+      "key": [
+        "DLC14",
+        "2900001",
+        "talk00.dat",
+        "1036",
+        "0x1DC93"
+      ],
+      "target_sha256": "f4fea990abbdc9cba975531c62996f3547db0e4ebbea84743a9bca50eb1573e0",
+      "state": "rebuilt_original_only_diagnostic"
+    },
+    {
+      "key": [
+        "DLC14",
+        "2900002",
+        "talk00.dat",
+        "1037",
+        "0x1DE8A"
+      ],
+      "target_sha256": "153159cbc7ca9cd42f6cfbf518b3b3f429a421ec4e90f2bfc0b38581f098b7da",
+      "state": "rebuilt_original_only_diagnostic"
+    },
+    {
+      "key": [
+        "DLC14",
+        "2901001",
+        "talk00.dat",
+        "1038",
+        "0x1E088"
+      ],
+      "target_sha256": "e986126eb3732cbdb915730a6d035ea8383115baba78a0817052cca406c4d758",
+      "state": "rebuilt_original_only_diagnostic"
+    },
+    {
+      "key": [
+        "DLC14",
+        "2901002",
+        "talk00.dat",
+        "1039",
+        "0x1E2DB"
+      ],
+      "target_sha256": "de784807603e9086beec3ed116836be0139a5267b8fa5260455c15486cc534e5",
+      "state": "rebuilt_original_only_diagnostic"
+    },
+    {
+      "key": [
+        "DLC14",
+        "2902001",
+        "talk00.dat",
+        "1040",
+        "0x1E535"
+      ],
+      "target_sha256": "5924e9c3b4df0846882f17e0dc307d209e924d0cdc1a69e2207aac029b2c9de4",
+      "state": "rebuilt_original_only_diagnostic"
+    },
+    {
+      "key": [
+        "DLC14",
+        "2902002",
+        "talk00.dat",
+        "1041",
+        "0x1E7A0"
+      ],
+      "target_sha256": "3dfb5016a4419805d35765e8bbf7dea3ba76a9e13c7c2a5f0ea9277411ea6926",
+      "state": "rebuilt_original_only_diagnostic"
+    },
+    {
+      "key": [
+        "DLC14",
+        "2903001",
+        "talk00.dat",
+        "1042",
+        "0x1EA12"
+      ],
+      "target_sha256": "8432645f4854bb02bfd39c3da403afe339916a1207b359af78848e410008e34f",
+      "state": "rebuilt_original_only_diagnostic"
+    },
+    {
+      "key": [
+        "DLC14",
+        "2903002",
+        "talk00.dat",
+        "1043",
+        "0x1ECB2"
+      ],
+      "target_sha256": "faa45e368ea30b4ed71b81f3ab3cbcb55cf8fcffbd9e501deeea7bd5f8d8a963",
+      "state": "rebuilt_original_only_diagnostic"
+    },
+    {
+      "key": [
+        "DLC14",
+        "2910001",
+        "talk00.dat",
+        "1044",
+        "0x1EF59"
+      ],
+      "target_sha256": "07360d02b71cd10d821bcfb10dae399d491690d02b3357944596b695484c3fac",
+      "state": "rebuilt_original_only_diagnostic"
+    },
+    {
+      "key": [
+        "DLC14",
+        "2911001",
+        "talk00.dat",
+        "1045",
+        "0x1F1F7"
+      ],
+      "target_sha256": "65c9f283fbe958cceee17ca123f0d21bff8887e2a217f844f4fe32679486b05e",
+      "state": "rebuilt_original_only_diagnostic"
+    },
+    {
+      "key": [
+        "DLC14",
+        "2912001",
+        "talk00.dat",
+        "1046",
+        "0x1F4FD"
+      ],
+      "target_sha256": "cc8e7fb09aa3fadc1f0ce7b5a99142170e42ddcf48d4b622125e3983d2a7bb8b",
+      "state": "rebuilt_original_only_diagnostic"
+    },
+    {
+      "key": [
+        "DLC14",
+        "2913001",
+        "talk00.dat",
+        "1047",
+        "0x1F7F7"
+      ],
+      "target_sha256": "bd2aaf97daeb09c2c93e552273cb3ff205a1a5dd6c1b32aefe9efaff572da62b",
+      "state": "rebuilt_original_only_diagnostic"
+    },
+    {
+      "key": [
+        "DLC14",
+        "2920001",
+        "talk00.dat",
+        "1048",
+        "0x1FB4C"
+      ],
+      "target_sha256": "477e53387eb9055a0d38a1387fcca150e0a2c3b04a68f058098577532a0e5627",
+      "state": "rebuilt_original_only_diagnostic"
+    },
+    {
+      "key": [
+        "DLC14",
+        "2921001",
+        "talk00.dat",
+        "1049",
+        "0x1FE0A"
+      ],
+      "target_sha256": "7355fbc423abf0e5f74bd2da7217207b5b207381b7017a33407a27f810027e14",
+      "state": "rebuilt_original_only_diagnostic"
+    },
+    {
+      "key": [
+        "DLC14",
+        "2922001",
+        "talk00.dat",
+        "1050",
+        "0x2012E"
+      ],
+      "target_sha256": "58f0da41d9d6190f60c7f46ba0a8d6c896586db175987a2d01a6a98cf0a8dc47",
+      "state": "rebuilt_original_only_diagnostic"
+    },
+    {
+      "key": [
+        "DLC14",
+        "2923001",
+        "talk00.dat",
+        "1051",
+        "0x20450"
+      ],
+      "target_sha256": "0510de85599ed97f979498da4ac0c55194c1808ce3a6840a976e4b4fa502ce22",
+      "state": "rebuilt_original_only_diagnostic"
+    },
+    {
+      "key": [
+        "DLC14",
+        "2930001",
+        "talk00.dat",
+        "1052",
+        "0x207A4"
+      ],
+      "target_sha256": "6415e7b50f19e29c54f8abbedaffc273118e8f47ca927ddf891d785a9d7ea431",
+      "state": "rebuilt_original_only_diagnostic"
+    },
+    {
+      "key": [
+        "DLC14",
+        "2931001",
+        "talk00.dat",
+        "1053",
+        "0x20A87"
+      ],
+      "target_sha256": "df65de948a4a132b70d9852e3ee1422235c1719ad10d615b538d6e3c961877f4",
+      "state": "rebuilt_original_only_diagnostic"
+    },
+    {
+      "key": [
+        "DLC14",
+        "2932001",
+        "talk00.dat",
+        "1054",
+        "0x20DC4"
+      ],
+      "target_sha256": "616fb20c100f7a93772099d7666ead14f69463d2e8f204b08c35006c5bed0053",
+      "state": "rebuilt_original_only_diagnostic"
+    },
+    {
+      "key": [
+        "DLC14",
+        "2933001",
+        "talk00.dat",
+        "1055",
+        "0x21113"
+      ],
+      "target_sha256": "25e8b312ef87d46d116a5a6ba8c8aff25f4a6c5e8373e7088975815200f1a22a",
+      "state": "rebuilt_original_only_diagnostic"
+    },
+    {
+      "key": [
+        "DLC14",
+        "2940001",
+        "talk00.dat",
+        "1056",
+        "0x214A3"
+      ],
+      "target_sha256": "018b61f0b47334bc5489cd7411b75abacbba355509daf0c61c4c6471a915ab97",
+      "state": "rebuilt_original_only_diagnostic"
+    },
+    {
+      "key": [
+        "DLC14",
+        "2941001",
+        "talk00.dat",
+        "1057",
+        "0x21790"
+      ],
+      "target_sha256": "4be0d715bf7a38353da2875dd1e99a89780e40dfddb43950be6f97955c4c92ae",
+      "state": "rebuilt_original_only_diagnostic"
+    },
+    {
+      "key": [
+        "DLC14",
+        "2942001",
+        "talk00.dat",
+        "1058",
+        "0x21ADE"
+      ],
+      "target_sha256": "aa919f34374015e9d931ea89e789f810989637556ac695ee5461832e4154221c",
+      "state": "rebuilt_original_only_diagnostic"
+    },
+    {
+      "key": [
+        "DLC14",
+        "2943001",
+        "talk00.dat",
+        "1059",
+        "0x21E30"
+      ],
+      "target_sha256": "d340bcc83fd910e32dc215b91677b62b23fb2f42fc47dd9bdf3970c4aa428f04",
+      "state": "rebuilt_original_only_diagnostic"
+    },
+    {
+      "key": [
+        "DLC14",
+        "2904001",
+        "talk00.dat",
+        "1084",
+        "0x222B6"
+      ],
+      "target_sha256": "7ebcc0a9be9bd4cbeed65b33268447c93e25cdc094c9bf7a30585b44fde70e35",
+      "state": "rebuilt_original_only_diagnostic"
+    },
+    {
+      "key": [
+        "DLC14",
+        "2904002",
+        "talk00.dat",
+        "1085",
+        "0x2247B"
+      ],
+      "target_sha256": "5d118f6e145b9482971dacae3ed056d6cd5be9a9b4803685dac6196ddd773dea",
+      "state": "rebuilt_original_only_diagnostic"
+    },
+    {
+      "key": [
+        "DLC14",
+        "2905001",
+        "talk00.dat",
+        "1086",
+        "0x22647"
+      ],
+      "target_sha256": "a4d62e51b5095332fc1c953ffc7c5a132ceecb561c18b86509fdd520d1b7db77",
+      "state": "rebuilt_original_only_diagnostic"
+    },
+    {
+      "key": [
+        "DLC14",
+        "2905002",
+        "talk00.dat",
+        "1087",
+        "0x22876"
+      ],
+      "target_sha256": "d9ada6bc95d341426e7c833fb878c87fa7e753ccd4a2d8045bb736e931a2dcdb",
+      "state": "rebuilt_original_only_diagnostic"
+    },
+    {
+      "key": [
+        "DLC14",
+        "2906001",
+        "talk00.dat",
+        "1088",
+        "0x22AAC"
+      ],
+      "target_sha256": "e93755dfd0276564b400dda7b895d4933ab48f5290365ff5703ae08be85552a3",
+      "state": "rebuilt_original_only_diagnostic"
+    },
+    {
+      "key": [
+        "DLC14",
+        "2906002",
+        "talk00.dat",
+        "1089",
+        "0x22CD1"
+      ],
+      "target_sha256": "bdd38913234c0f7fbc054a1a1a574b7316d347358cdc62e12446dd98637f2163",
+      "state": "rebuilt_original_only_diagnostic"
+    },
+    {
+      "key": [
+        "DLC14",
+        "2907001",
+        "talk00.dat",
+        "1090",
+        "0x22EFD"
+      ],
+      "target_sha256": "0c9ae83e6c34cef26fc4496298f6100db4a75c7b55ad87d24bd4d276d391bc53",
+      "state": "rebuilt_original_only_diagnostic"
+    },
+    {
+      "key": [
+        "DLC14",
+        "2907002",
+        "talk00.dat",
+        "1091",
+        "0x2315D"
+      ],
+      "target_sha256": "efce50d8a428c6a87f383d991170a133bfe21068df18177771aebafc76d9dc9f",
+      "state": "rebuilt_original_only_diagnostic"
+    },
+    {
+      "key": [
+        "DLC14",
+        "2914001",
+        "talk00.dat",
+        "1092",
+        "0x233C4"
+      ],
+      "target_sha256": "8eded9341aef4846b8d664b2d1e9c2415fa80a1e98f7616df83e6fa4602ba08d",
+      "state": "rebuilt_original_only_diagnostic"
+    },
+    {
+      "key": [
+        "DLC14",
+        "2915001",
+        "talk00.dat",
+        "1093",
+        "0x23633"
+      ],
+      "target_sha256": "0a837ccbeffac2dc0eb506d135e8ef27f51ca798577b6abec8d15721e72aab3a",
+      "state": "rebuilt_original_only_diagnostic"
+    },
+    {
+      "key": [
+        "DLC14",
+        "2916001",
+        "talk00.dat",
+        "1094",
+        "0x23902"
+      ],
+      "target_sha256": "9c41204c2f23953b4ca16e6b62a4507bc2203ac089010b62fc703faa1ef086c1",
+      "state": "rebuilt_original_only_diagnostic"
+    },
+    {
+      "key": [
+        "DLC14",
+        "2917001",
+        "talk00.dat",
+        "1095",
+        "0x23BDF"
+      ],
+      "target_sha256": "f5f250f09c7eec0b1936dd3bc510a20daaedf1a37a70710c68735e709411e5b8",
+      "state": "rebuilt_original_only_diagnostic"
+    },
+    {
+      "key": [
+        "DLC14",
+        "2924001",
+        "talk00.dat",
+        "1096",
+        "0x23EC6"
+      ],
+      "target_sha256": "b04b4b6b71bca42c0169aacf57a6855c0d1b5cd8d204d7eb001b5ab67a87a1eb",
+      "state": "rebuilt_original_only_diagnostic"
+    },
+    {
+      "key": [
+        "DLC14",
+        "2925001",
+        "talk00.dat",
+        "1097",
+        "0x24155"
+      ],
+      "target_sha256": "78aea70abcc0bc0a212c5b63d7150374918b7089ad42c6cdb0d400201678de74",
+      "state": "rebuilt_original_only_diagnostic"
+    },
+    {
+      "key": [
+        "DLC14",
+        "2926001",
+        "talk00.dat",
+        "1098",
+        "0x24460"
+      ],
+      "target_sha256": "d36d48254d30196e88e965d4b10b09553dce6ee43c9256d096961f66a18a3f8a",
+      "state": "rebuilt_original_only_diagnostic"
+    },
+    {
+      "key": [
+        "DLC14",
+        "2927001",
+        "talk00.dat",
+        "1099",
+        "0x24751"
+      ],
+      "target_sha256": "eb7a2a04ac31ce77cacfcbc34f0f36e34171461fde793432971fcebe43fca0b8",
+      "state": "rebuilt_original_only_diagnostic"
+    },
+    {
+      "key": [
+        "DLC14",
+        "2934001",
+        "talk00.dat",
+        "1100",
+        "0x24A58"
+      ],
+      "target_sha256": "ec207218fec4f4858573647148336dbbcfb1993381570b0b26486c0c1c340c7f",
+      "state": "rebuilt_original_only_diagnostic"
+    },
+    {
+      "key": [
+        "DLC14",
+        "2935001",
+        "talk00.dat",
+        "1101",
+        "0x24D1B"
+      ],
+      "target_sha256": "82affceb0e30e353fc6d17d446547c5267a9f98f91c379dc41cb7d0e4f2044f4",
+      "state": "rebuilt_original_only_diagnostic"
+    },
+    {
+      "key": [
+        "DLC14",
+        "2936001",
+        "talk00.dat",
+        "1102",
+        "0x2503C"
+      ],
+      "target_sha256": "a7524833188cc98c33dc45a0ea78a806081a6e8180c9d3bda90a594386213c78",
+      "state": "rebuilt_original_only_diagnostic"
+    },
+    {
+      "key": [
+        "DLC14",
+        "2937001",
+        "talk00.dat",
+        "1103",
+        "0x25351"
+      ],
+      "target_sha256": "f8bb4bdbad75f738a99d4ab9a3bd9ae30413c85361c56e3875da2fa6d792b4c3",
+      "state": "rebuilt_original_only_diagnostic"
+    },
+    {
+      "key": [
+        "DLC14",
+        "2944001",
+        "talk00.dat",
+        "1104",
+        "0x2569E"
+      ],
+      "target_sha256": "0391e502a924de5550422a3b4696d49e72e04eacacf363391ace8bb965580fad",
+      "state": "rebuilt_original_only_diagnostic"
+    },
+    {
+      "key": [
+        "DLC14",
+        "2945001",
+        "talk00.dat",
+        "1105",
+        "0x259A9"
+      ],
+      "target_sha256": "ae76b60033b698e4f19a10179b5cc16e2dba0f7a5f22bef345b06487e19035de",
+      "state": "rebuilt_original_only_diagnostic"
+    },
+    {
+      "key": [
+        "DLC14",
+        "2946001",
+        "talk00.dat",
+        "1106",
+        "0x25D13"
+      ],
+      "target_sha256": "b4645f28bf7fe1bbea63860f9ce69a39bbc081a584a4b542e23c5fa4dd5e59e2",
+      "state": "rebuilt_original_only_diagnostic"
+    },
+    {
+      "key": [
+        "DLC14",
+        "2947001",
+        "talk00.dat",
+        "1107",
+        "0x26087"
+      ],
+      "target_sha256": "82f9eaf5bbf90d21a9c0c77733beaad32b326401022c76d7748a4c7769212696",
+      "state": "rebuilt_original_only_diagnostic"
+    }
+  ],
+  "base_iso_modified": false,
+  "cumulative": false,
+  "runtime_certified": false,
+  "release_allowed": false,
+  "limitations": [
+    "48 dynamic records reconstructed directly from Japanese originals in a separate diagnostic; previous 39 DLC translations not merged into these outputs.",
+    "Equivalent local functions executed; published standalone wrapper not independently executed end-to-end.",
+    "Compressed START shrinks but decoded TALK00 grows 51984 bytes; RAM capacity, expansion lengths and native page timing not runtime verified.",
+    "No PPSSPP DLC test in this session. No EDAT binaries or original resources published."
+  ]
+}
