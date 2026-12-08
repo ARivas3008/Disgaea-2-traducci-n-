@@ -116,7 +116,7 @@ func runPatch(iso,dlc,out string,update Update)(result string,err error){
   for _,ok:=range seen{if !ok{return "",errors.New("Inventario DLC incompleto")}}
  }
  stage,e:=os.MkdirTemp(out,".disgaea2-");if e!=nil{return "",e};defer func(){if err!=nil{os.RemoveAll(stage)}}()
- name:="Disgaea 2 - Espanol (RC11T Beta)"
+ name:="Disgaea 2 - Espanol (RC11U Desarrollo)"
  if len(files)>0{name+=" + DLC"}
  dest:=filepath.Join(stage,"Disgaea 2 - Espanol.iso")
  update("Parcheando juego base...",12)
@@ -124,6 +124,8 @@ func runPatch(iso,dlc,out string,update Update)(result string,err error){
  if m.FontBase==nil{return "",errors.New("Falta la corrección tipográfica.")}
  update("Corrigiendo fuente v/z y dos puntos...",76)
  if e=applyFontISO(dest,*m.FontBase);e!=nil{return "",e}
+ update("Integrando gráficos de capítulos...",78)
+ if e=applyChapterISO(dest);e!=nil{return "",e}
  if len(files)>0{
   d:=filepath.Join(stage,"ULJS00183");if e=os.Mkdir(d,0700);e!=nil{return "",e}
   if e=copyVerified(pb,filepath.Join(d,"PARAM.PBP"));e!=nil{return "",e}
