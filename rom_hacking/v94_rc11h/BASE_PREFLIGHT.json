@@ -1,0 +1,4065 @@
+{
+  "version": "V94-RC11H-preflight",
+  "base_commit": "1c9a7275908d220041e43659405f9da3b8bb07ed",
+  "prior_iso_sha256": "02e43177b5431f80996fc066eeb7df197164a2de60ab6e46abe5e825a7b12058",
+  "original_iso_sha256": "afe3475c3754cf1fc4170798ee36213b4434d5c4c2e585b91e3917962a6ddc55",
+  "inventory_blob": "f75b28222ea2428262dbe8dcb820ee34c525a0d9",
+  "master_blob": "95feb2905f2f15e8c5ab4dd67d56ef2b9c945a45",
+  "base_static_unchanged": 1290,
+  "base_total": 1584,
+  "base_pending": 294,
+  "new_installed": 0,
+  "release_allowed": false,
+  "dynamic": {
+    "keys": 73,
+    "tokens": {
+      "＃": 97,
+      "＄": 72,
+      "§": 72
+    },
+    "patterns": [
+      {
+        "row": "ワシは「＃」がほしいのぅ。",
+        "count": 1
+      },
+      {
+        "row": "「＄」を称え……",
+        "count": 60
+      },
+      {
+        "row": "なんじ、被告人「＃」に",
+        "count": 30
+      },
+      {
+        "row": "栄えある「前科§犯」を授けるッス！",
+        "count": 8
+      },
+      {
+        "row": "なんじ、被告人「＃」らに",
+        "count": 30
+      },
+      {
+        "row": "みんなに自慢できる「前科§犯」を",
+        "count": 12
+      },
+      {
+        "row": "由緒正しき「前科§犯」を",
+        "count": 12
+      },
+      {
+        "row": "魔界犯罪史上まれに見る「前科§犯」を",
+        "count": 12
+      },
+      {
+        "row": "「＄」をお称えし……",
+        "count": 12
+      },
+      {
+        "row": "あなた様、お被告人「＃」に",
+        "count": 6
+      },
+      {
+        "row": "絶対最強無敵のあなた様に「前科§犯」を",
+        "count": 12
+      },
+      {
+        "row": "「＃」様サイコーっス！",
+        "count": 4
+      },
+      {
+        "row": "「＃」様ステキーっス！！",
+        "count": 4
+      },
+      {
+        "row": "あなた様、お被告人「＃」御一行に",
+        "count": 6
+      },
+      {
+        "row": "栄えある「前科§犯」を授けるニャ！",
+        "count": 8
+      },
+      {
+        "row": "「＃」様サイコーニャ！",
+        "count": 4
+      },
+      {
+        "row": "「＃」様ステキーニャ！！",
+        "count": 4
+      },
+      {
+        "row": "栄えある「前科§犯」を授けるみャ！",
+        "count": 8
+      },
+      {
+        "row": "「＃」様サイコーみャ！",
+        "count": 4
+      },
+      {
+        "row": "「＃」様ステキーみャ！！",
+        "count": 4
+      }
+    ],
+    "native_token_bytes": {
+      "＃": "8194",
+      "＄": "8190",
+      "§": "8198"
+    },
+    "original_native_digest": "590149f8b284bbc2b3486bd3a9adefd1ea921773cd5c819b1d5893dafb9816fc",
+    "member": "talk00.dat",
+    "entries": [
+      {
+        "key": [
+          "EXTRA",
+          "2690001",
+          "talk00.dat",
+          "907",
+          "0x15C44"
+        ],
+        "sequence": "＃"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2800001",
+          "talk00.dat",
+          "1032",
+          "0x19C76"
+        ],
+        "sequence": "＄＃§"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2800002",
+          "talk00.dat",
+          "1033",
+          "0x19E14"
+        ],
+        "sequence": "＄＃§"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2801001",
+          "talk00.dat",
+          "1034",
+          "0x19FB9"
+        ],
+        "sequence": "＄＃§"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2801002",
+          "talk00.dat",
+          "1035",
+          "0x1A1C3"
+        ],
+        "sequence": "＄＃§"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2802001",
+          "talk00.dat",
+          "1036",
+          "0x1A3D4"
+        ],
+        "sequence": "＄＃§"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2802002",
+          "talk00.dat",
+          "1037",
+          "0x1A5E6"
+        ],
+        "sequence": "＄＃§"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2803001",
+          "talk00.dat",
+          "1038",
+          "0x1A7FF"
+        ],
+        "sequence": "＄＃§"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2803002",
+          "talk00.dat",
+          "1039",
+          "0x1AA52"
+        ],
+        "sequence": "＄＃§"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2810001",
+          "talk00.dat",
+          "1040",
+          "0x1ACAC"
+        ],
+        "sequence": "＄＃§"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2811001",
+          "talk00.dat",
+          "1041",
+          "0x1AEDA"
+        ],
+        "sequence": "＄＃§"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2812001",
+          "talk00.dat",
+          "1042",
+          "0x1B174"
+        ],
+        "sequence": "＄＃§"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2813001",
+          "talk00.dat",
+          "1043",
+          "0x1B41C"
+        ],
+        "sequence": "＄＃§"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2820001",
+          "talk00.dat",
+          "1044",
+          "0x1B705"
+        ],
+        "sequence": "＄＃§"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2821001",
+          "talk00.dat",
+          "1045",
+          "0x1B946"
+        ],
+        "sequence": "＄＃§"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2822001",
+          "talk00.dat",
+          "1046",
+          "0x1BBF3"
+        ],
+        "sequence": "＄＃§"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2823001",
+          "talk00.dat",
+          "1047",
+          "0x1BEAC"
+        ],
+        "sequence": "＄＃§"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2830001",
+          "talk00.dat",
+          "1048",
+          "0x1C1A6"
+        ],
+        "sequence": "＄＃§"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2831001",
+          "talk00.dat",
+          "1049",
+          "0x1C43F"
+        ],
+        "sequence": "＄＃§"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2832001",
+          "talk00.dat",
+          "1050",
+          "0x1C744"
+        ],
+        "sequence": "＄＃§"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2833001",
+          "talk00.dat",
+          "1051",
+          "0x1CA55"
+        ],
+        "sequence": "＄＃§"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2840001",
+          "talk00.dat",
+          "1052",
+          "0x1CDA7"
+        ],
+        "sequence": "＄＃§＃＃"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2841001",
+          "talk00.dat",
+          "1053",
+          "0x1CFF1"
+        ],
+        "sequence": "＄＃§＃＃"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2842001",
+          "talk00.dat",
+          "1054",
+          "0x1D294"
+        ],
+        "sequence": "＄＃§＃＃"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2843001",
+          "talk00.dat",
+          "1055",
+          "0x1D551"
+        ],
+        "sequence": "＄＃§＃＃"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2900001",
+          "talk00.dat",
+          "1080",
+          "0x1D938"
+        ],
+        "sequence": "＄＃§"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2900002",
+          "talk00.dat",
+          "1081",
+          "0x1DADF"
+        ],
+        "sequence": "＄＃§"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2901001",
+          "talk00.dat",
+          "1082",
+          "0x1DC8D"
+        ],
+        "sequence": "＄＃§"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2901002",
+          "talk00.dat",
+          "1083",
+          "0x1DE94"
+        ],
+        "sequence": "＄＃§"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2902001",
+          "talk00.dat",
+          "1084",
+          "0x1E0A2"
+        ],
+        "sequence": "＄＃§"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2902002",
+          "talk00.dat",
+          "1085",
+          "0x1E2B1"
+        ],
+        "sequence": "＄＃§"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2903001",
+          "talk00.dat",
+          "1086",
+          "0x1E4C7"
+        ],
+        "sequence": "＄＃§"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2903002",
+          "talk00.dat",
+          "1087",
+          "0x1E711"
+        ],
+        "sequence": "＄＃§"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2910001",
+          "talk00.dat",
+          "1088",
+          "0x1E962"
+        ],
+        "sequence": "＄＃§"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2911001",
+          "talk00.dat",
+          "1089",
+          "0x1EBA2"
+        ],
+        "sequence": "＄＃§"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2912001",
+          "talk00.dat",
+          "1090",
+          "0x1EE42"
+        ],
+        "sequence": "＄＃§"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2913001",
+          "talk00.dat",
+          "1091",
+          "0x1F0F0"
+        ],
+        "sequence": "＄＃§"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2920001",
+          "talk00.dat",
+          "1092",
+          "0x1F3D9"
+        ],
+        "sequence": "＄＃§"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2921001",
+          "talk00.dat",
+          "1093",
+          "0x1F620"
+        ],
+        "sequence": "＄＃§"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2922001",
+          "talk00.dat",
+          "1094",
+          "0x1F8C7"
+        ],
+        "sequence": "＄＃§"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2923001",
+          "talk00.dat",
+          "1095",
+          "0x1FB7A"
+        ],
+        "sequence": "＄＃§"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2930001",
+          "talk00.dat",
+          "1096",
+          "0x1FE68"
+        ],
+        "sequence": "＄＃§"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2931001",
+          "talk00.dat",
+          "1097",
+          "0x20107"
+        ],
+        "sequence": "＄＃§"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2932001",
+          "talk00.dat",
+          "1098",
+          "0x20406"
+        ],
+        "sequence": "＄＃§"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2933001",
+          "talk00.dat",
+          "1099",
+          "0x20711"
+        ],
+        "sequence": "＄＃§"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2940001",
+          "talk00.dat",
+          "1100",
+          "0x20A57"
+        ],
+        "sequence": "＄＃§＃＃"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2941001",
+          "talk00.dat",
+          "1101",
+          "0x20CED"
+        ],
+        "sequence": "＄＃§＃＃"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2942001",
+          "talk00.dat",
+          "1102",
+          "0x20FD6"
+        ],
+        "sequence": "＄＃§＃＃"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2943001",
+          "talk00.dat",
+          "1103",
+          "0x212D9"
+        ],
+        "sequence": "＄＃§＃＃"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2904001",
+          "talk00.dat",
+          "1128",
+          "0x21706"
+        ],
+        "sequence": "＄＃§"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2904002",
+          "talk00.dat",
+          "1129",
+          "0x218AD"
+        ],
+        "sequence": "＄＃§"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2905001",
+          "talk00.dat",
+          "1130",
+          "0x21A5B"
+        ],
+        "sequence": "＄＃§"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2905002",
+          "talk00.dat",
+          "1131",
+          "0x21C62"
+        ],
+        "sequence": "＄＃§"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2906001",
+          "talk00.dat",
+          "1132",
+          "0x21E70"
+        ],
+        "sequence": "＄＃§"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2906002",
+          "talk00.dat",
+          "1133",
+          "0x2207F"
+        ],
+        "sequence": "＄＃§"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2907001",
+          "talk00.dat",
+          "1134",
+          "0x22295"
+        ],
+        "sequence": "＄＃§"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2907002",
+          "talk00.dat",
+          "1135",
+          "0x224DF"
+        ],
+        "sequence": "＄＃§"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2914001",
+          "talk00.dat",
+          "1136",
+          "0x22730"
+        ],
+        "sequence": "＄＃§"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2915001",
+          "talk00.dat",
+          "1137",
+          "0x22970"
+        ],
+        "sequence": "＄＃§"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2916001",
+          "talk00.dat",
+          "1138",
+          "0x22C10"
+        ],
+        "sequence": "＄＃§"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2917001",
+          "talk00.dat",
+          "1139",
+          "0x22EBE"
+        ],
+        "sequence": "＄＃§"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2924001",
+          "talk00.dat",
+          "1140",
+          "0x231A7"
+        ],
+        "sequence": "＄＃§"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2925001",
+          "talk00.dat",
+          "1141",
+          "0x233EE"
+        ],
+        "sequence": "＄＃§"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2926001",
+          "talk00.dat",
+          "1142",
+          "0x23695"
+        ],
+        "sequence": "＄＃§"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2927001",
+          "talk00.dat",
+          "1143",
+          "0x23948"
+        ],
+        "sequence": "＄＃§"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2934001",
+          "talk00.dat",
+          "1144",
+          "0x23C36"
+        ],
+        "sequence": "＄＃§"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2935001",
+          "talk00.dat",
+          "1145",
+          "0x23ED5"
+        ],
+        "sequence": "＄＃§"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2936001",
+          "talk00.dat",
+          "1146",
+          "0x241D4"
+        ],
+        "sequence": "＄＃§"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2937001",
+          "talk00.dat",
+          "1147",
+          "0x244DF"
+        ],
+        "sequence": "＄＃§"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2944001",
+          "talk00.dat",
+          "1148",
+          "0x24825"
+        ],
+        "sequence": "＄＃§＃＃"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2945001",
+          "talk00.dat",
+          "1149",
+          "0x24AB9"
+        ],
+        "sequence": "＄＃§＃＃"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2946001",
+          "talk00.dat",
+          "1150",
+          "0x24DA0"
+        ],
+        "sequence": "＄＃§＃＃"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2947001",
+          "talk00.dat",
+          "1151",
+          "0x250A1"
+        ],
+        "sequence": "＄＃§＃＃"
+      }
+    ],
+    "notes": "73 records physically inspected in original TALK00, all sequences agree with both editorial languages; no runtime expansion or installation."
+  },
+  "static": {
+    "keys": 221,
+    "pack_only": 188,
+    "talk00": 33,
+    "ranked": [
+      {
+        "key": [
+          "CM324",
+          "309",
+          "talk03_jp.dat",
+          "938",
+          "0x2D4AB"
+        ],
+        "jp_rows": 124,
+        "jp_chars": 2413,
+        "previous_reason": "opaque native boundary",
+        "member": "talk03_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CM1305",
+          "1309",
+          "talk13_jp.dat",
+          "936",
+          "0x2C1DF"
+        ],
+        "jp_rows": 121,
+        "jp_chars": 2378,
+        "previous_reason": "opaque native boundary",
+        "member": "talk13_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "PSP",
+          "2006",
+          "talk20_jp.dat",
+          "457",
+          "0x1C8FD"
+        ],
+        "jp_rows": 118,
+        "jp_chars": 1754,
+        "previous_reason": "dynamic controls",
+        "member": "talk20_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "PSP",
+          "2007",
+          "talk20_jp.dat",
+          "459",
+          "0x1D646"
+        ],
+        "jp_rows": 109,
+        "jp_chars": 1682,
+        "previous_reason": "dynamic controls",
+        "member": "talk20_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "PSP",
+          "1725",
+          "talk17_jp.dat",
+          "462",
+          "0x1C798"
+        ],
+        "jp_rows": 106,
+        "jp_chars": 1792,
+        "previous_reason": "dynamic controls",
+        "member": "talk17_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CM723",
+          "709",
+          "talk07_jp.dat",
+          "936",
+          "0x2DDBC"
+        ],
+        "jp_rows": 91,
+        "jp_chars": 1668,
+        "previous_reason": "opaque native boundary",
+        "member": "talk07_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CM810",
+          "803",
+          "talk08_jp.dat",
+          "924",
+          "0x2AF4C"
+        ],
+        "jp_rows": 91,
+        "jp_chars": 1599,
+        "previous_reason": "opaque native boundary",
+        "member": "talk08_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CM810",
+          "802",
+          "talk08_jp.dat",
+          "922",
+          "0x2A05D"
+        ],
+        "jp_rows": 89,
+        "jp_chars": 1664,
+        "previous_reason": "full native row inventory mismatch",
+        "member": "talk08_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CM121",
+          "121",
+          "talk01_jp.dat",
+          "951",
+          "0x2ED7A"
+        ],
+        "jp_rows": 86,
+        "jp_chars": 1587,
+        "previous_reason": "dynamic controls",
+        "member": "talk01_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CM522",
+          "505",
+          "talk05_jp.dat",
+          "928",
+          "0x2AE05"
+        ],
+        "jp_rows": 86,
+        "jp_chars": 1572,
+        "previous_reason": "dynamic controls",
+        "member": "talk05_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CM620",
+          "602",
+          "talk06_jp.dat",
+          "922",
+          "0x2A0A4"
+        ],
+        "jp_rows": 85,
+        "jp_chars": 1617,
+        "previous_reason": "full native row inventory mismatch",
+        "member": "talk06_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "PSP",
+          "2004",
+          "talk20_jp.dat",
+          "453",
+          "0x1B696"
+        ],
+        "jp_rows": 84,
+        "jp_chars": 1287,
+        "previous_reason": "dynamic controls",
+        "member": "talk20_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CMKD2",
+          "1421",
+          "talk00.dat",
+          "1622",
+          "0x35B59"
+        ],
+        "jp_rows": 83,
+        "jp_chars": 1653,
+        "previous_reason": "opaque native boundary",
+        "member": "talk00.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CMTBE",
+          "1431",
+          "talk00.dat",
+          "1644",
+          "0x39D4F"
+        ],
+        "jp_rows": 82,
+        "jp_chars": 1521,
+        "previous_reason": "opaque native boundary",
+        "member": "talk00.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CM423",
+          "407",
+          "talk04_jp.dat",
+          "932",
+          "0x2C0F2"
+        ],
+        "jp_rows": 78,
+        "jp_chars": 1452,
+        "previous_reason": "dynamic controls",
+        "member": "talk04_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CM900",
+          "901",
+          "talk09_jp.dat",
+          "920",
+          "0x2996B"
+        ],
+        "jp_rows": 77,
+        "jp_chars": 1482,
+        "previous_reason": "opaque native boundary",
+        "member": "talk09_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CMTWE",
+          "1407",
+          "talk00.dat",
+          "1590",
+          "0x323E0"
+        ],
+        "jp_rows": 75,
+        "jp_chars": 1378,
+        "previous_reason": "opaque native boundary",
+        "member": "talk00.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CM710",
+          "702",
+          "talk07_jp.dat",
+          "922",
+          "0x29E86"
+        ],
+        "jp_rows": 75,
+        "jp_chars": 1321,
+        "previous_reason": "opaque native boundary",
+        "member": "talk07_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CM524",
+          "509",
+          "talk05_jp.dat",
+          "936",
+          "0x2D582"
+        ],
+        "jp_rows": 74,
+        "jp_chars": 1372,
+        "previous_reason": "opaque native boundary",
+        "member": "talk05_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CM622",
+          "607",
+          "talk06_jp.dat",
+          "932",
+          "0x2D363"
+        ],
+        "jp_rows": 71,
+        "jp_chars": 1383,
+        "previous_reason": "dynamic controls",
+        "member": "talk06_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "PSP",
+          "1701",
+          "talk17_jp.dat",
+          "447",
+          "0x1A5D5"
+        ],
+        "jp_rows": 69,
+        "jp_chars": 1134,
+        "previous_reason": "full native row inventory mismatch",
+        "member": "talk17_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CMKD2",
+          "1422",
+          "talk00.dat",
+          "1624",
+          "0x367D3"
+        ],
+        "jp_rows": 66,
+        "jp_chars": 1327,
+        "previous_reason": "opaque native boundary",
+        "member": "talk00.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CM1000",
+          "1001",
+          "talk10_jp.dat",
+          "920",
+          "0x2996B"
+        ],
+        "jp_rows": 66,
+        "jp_chars": 1233,
+        "previous_reason": "opaque native boundary",
+        "member": "talk10_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "PSP",
+          "1709",
+          "talk17_jp.dat",
+          "473",
+          "0x1E340"
+        ],
+        "jp_rows": 66,
+        "jp_chars": 1125,
+        "previous_reason": "full native row inventory mismatch",
+        "member": "talk17_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "PSP",
+          "2001",
+          "talk20_jp.dat",
+          "447",
+          "0x1A475"
+        ],
+        "jp_rows": 65,
+        "jp_chars": 1113,
+        "previous_reason": "opaque native boundary",
+        "member": "talk20_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "1443",
+          "talk00.dat",
+          "1662",
+          "0x3BEBB"
+        ],
+        "jp_rows": 64,
+        "jp_chars": 984,
+        "previous_reason": "native blank filler",
+        "member": "talk00.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CM1226",
+          "1215",
+          "talk12_jp.dat",
+          "948",
+          "0x2D0D3"
+        ],
+        "jp_rows": 63,
+        "jp_chars": 1224,
+        "previous_reason": "opaque native boundary",
+        "member": "talk12_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CM621",
+          "604",
+          "talk06_jp.dat",
+          "926",
+          "0x2BE07"
+        ],
+        "jp_rows": 62,
+        "jp_chars": 1206,
+        "previous_reason": "opaque native boundary",
+        "member": "talk06_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "1445",
+          "talk00.dat",
+          "1667",
+          "0x3C9FE"
+        ],
+        "jp_rows": 62,
+        "jp_chars": 885,
+        "previous_reason": "native blank filler",
+        "member": "talk00.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CM132",
+          "108",
+          "talk01_jp.dat",
+          "942",
+          "0x2D01D"
+        ],
+        "jp_rows": 60,
+        "jp_chars": 1111,
+        "previous_reason": "opaque native boundary",
+        "member": "talk01_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "PSP",
+          "2005",
+          "talk20_jp.dat",
+          "455",
+          "0x1C04C"
+        ],
+        "jp_rows": 59,
+        "jp_chars": 1156,
+        "previous_reason": "dynamic controls",
+        "member": "talk20_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CM424",
+          "409",
+          "talk04_jp.dat",
+          "936",
+          "0x2D1FE"
+        ],
+        "jp_rows": 59,
+        "jp_chars": 1148,
+        "previous_reason": "opaque native boundary",
+        "member": "talk04_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CM524",
+          "508",
+          "talk05_jp.dat",
+          "934",
+          "0x2CC3F"
+        ],
+        "jp_rows": 58,
+        "jp_chars": 1107,
+        "previous_reason": "opaque native boundary",
+        "member": "talk05_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "PSP",
+          "1703",
+          "talk17_jp.dat",
+          "451",
+          "0x1B53C"
+        ],
+        "jp_rows": 58,
+        "jp_chars": 959,
+        "previous_reason": "opaque native boundary",
+        "member": "talk17_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CM224",
+          "209",
+          "talk02_jp.dat",
+          "936",
+          "0x2C58D"
+        ],
+        "jp_rows": 57,
+        "jp_chars": 1182,
+        "previous_reason": "opaque native boundary",
+        "member": "talk02_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CM721",
+          "705",
+          "talk07_jp.dat",
+          "928",
+          "0x2BA10"
+        ],
+        "jp_rows": 57,
+        "jp_chars": 1102,
+        "previous_reason": "opaque native boundary",
+        "member": "talk07_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CM523",
+          "507",
+          "talk05_jp.dat",
+          "932",
+          "0x2C336"
+        ],
+        "jp_rows": 57,
+        "jp_chars": 1095,
+        "previous_reason": "opaque native boundary",
+        "member": "talk05_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CM721",
+          "704",
+          "talk07_jp.dat",
+          "926",
+          "0x2B112"
+        ],
+        "jp_rows": 56,
+        "jp_chars": 1116,
+        "previous_reason": "opaque native boundary",
+        "member": "talk07_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CM124",
+          "124",
+          "talk01_jp.dat",
+          "968",
+          "0x30F5B"
+        ],
+        "jp_rows": 55,
+        "jp_chars": 1060,
+        "previous_reason": "dynamic controls",
+        "member": "talk01_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CM722",
+          "706",
+          "talk07_jp.dat",
+          "930",
+          "0x2C4CF"
+        ],
+        "jp_rows": 55,
+        "jp_chars": 977,
+        "previous_reason": "opaque native boundary",
+        "member": "talk07_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CMKD1",
+          "1412",
+          "talk00.dat",
+          "1604",
+          "0x33B17"
+        ],
+        "jp_rows": 54,
+        "jp_chars": 1076,
+        "previous_reason": "opaque native boundary",
+        "member": "talk00.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CMLA3",
+          "1428",
+          "talk00.dat",
+          "1638",
+          "0x391C5"
+        ],
+        "jp_rows": 54,
+        "jp_chars": 1001,
+        "previous_reason": "dynamic controls",
+        "member": "talk00.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CM323",
+          "307",
+          "talk03_jp.dat",
+          "932",
+          "0x2C3D8"
+        ],
+        "jp_rows": 54,
+        "jp_chars": 997,
+        "previous_reason": "full native row inventory mismatch",
+        "member": "talk03_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "PSP",
+          "1805",
+          "talk18_jp.dat",
+          "455",
+          "0x1B419"
+        ],
+        "jp_rows": 53,
+        "jp_chars": 1051,
+        "previous_reason": "dynamic controls",
+        "member": "talk18_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CM222",
+          "205",
+          "talk02_jp.dat",
+          "928",
+          "0x2B001"
+        ],
+        "jp_rows": 53,
+        "jp_chars": 1032,
+        "previous_reason": "opaque native boundary",
+        "member": "talk02_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2002805",
+          "talk17_jp.dat",
+          "196",
+          "0x8887"
+        ],
+        "jp_rows": 53,
+        "jp_chars": 968,
+        "previous_reason": "editorial turn mismatch",
+        "member": "talk17_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CM921",
+          "904",
+          "talk09_jp.dat",
+          "926",
+          "0x2ACA6"
+        ],
+        "jp_rows": 52,
+        "jp_chars": 1006,
+        "previous_reason": "dynamic controls",
+        "member": "talk09_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CM300",
+          "301",
+          "talk03_jp.dat",
+          "920",
+          "0x299EB"
+        ],
+        "jp_rows": 52,
+        "jp_chars": 1001,
+        "previous_reason": "full native row inventory mismatch",
+        "member": "talk03_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CM924",
+          "910",
+          "talk09_jp.dat",
+          "938",
+          "0x2CC34"
+        ],
+        "jp_rows": 52,
+        "jp_chars": 994,
+        "previous_reason": "opaque native boundary",
+        "member": "talk09_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CM1303",
+          "1305",
+          "talk13_jp.dat",
+          "928",
+          "0x2AB4F"
+        ],
+        "jp_rows": 52,
+        "jp_chars": 987,
+        "previous_reason": "opaque native boundary",
+        "member": "talk13_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CM722",
+          "707",
+          "talk07_jp.dat",
+          "932",
+          "0x2CEA5"
+        ],
+        "jp_rows": 52,
+        "jp_chars": 942,
+        "previous_reason": "opaque native boundary",
+        "member": "talk07_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2002805",
+          "talk01_jp.dat",
+          "44",
+          "0x7F12"
+        ],
+        "jp_rows": 52,
+        "jp_chars": 940,
+        "previous_reason": "editorial turn mismatch",
+        "member": "talk01_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "PSP",
+          "1901",
+          "talk19_jp.dat",
+          "447",
+          "0x1A455"
+        ],
+        "jp_rows": 52,
+        "jp_chars": 776,
+        "previous_reason": "full native row inventory mismatch",
+        "member": "talk19_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CM133",
+          "109",
+          "talk01_jp.dat",
+          "944",
+          "0x2D9EB"
+        ],
+        "jp_rows": 51,
+        "jp_chars": 939,
+        "previous_reason": "opaque native boundary",
+        "member": "talk01_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CM523",
+          "506",
+          "talk05_jp.dat",
+          "930",
+          "0x2BB31"
+        ],
+        "jp_rows": 50,
+        "jp_chars": 958,
+        "previous_reason": "opaque native boundary",
+        "member": "talk05_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CM1024",
+          "1009",
+          "talk10_jp.dat",
+          "936",
+          "0x2C3DC"
+        ],
+        "jp_rows": 50,
+        "jp_chars": 947,
+        "previous_reason": "opaque native boundary",
+        "member": "talk10_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CM1121",
+          "1105",
+          "talk11_jp.dat",
+          "928",
+          "0x2AA78"
+        ],
+        "jp_rows": 50,
+        "jp_chars": 923,
+        "previous_reason": "opaque native boundary",
+        "member": "talk11_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CM420",
+          "402",
+          "talk04_jp.dat",
+          "922",
+          "0x2A32B"
+        ],
+        "jp_rows": 50,
+        "jp_chars": 920,
+        "previous_reason": "full native row inventory mismatch",
+        "member": "talk04_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CM400",
+          "401",
+          "talk04_jp.dat",
+          "920",
+          "0x2996B"
+        ],
+        "jp_rows": 50,
+        "jp_chars": 828,
+        "previous_reason": "opaque native boundary",
+        "member": "talk04_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2003741",
+          "talk17_jp.dat",
+          "426",
+          "0x16F8E"
+        ],
+        "jp_rows": 50,
+        "jp_chars": 776,
+        "previous_reason": "dynamic controls",
+        "member": "talk17_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CMKD1",
+          "1413",
+          "talk00.dat",
+          "1606",
+          "0x3432E"
+        ],
+        "jp_rows": 49,
+        "jp_chars": 1010,
+        "previous_reason": "opaque native boundary",
+        "member": "talk00.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "PSP",
+          "1902",
+          "talk19_jp.dat",
+          "449",
+          "0x1AAC7"
+        ],
+        "jp_rows": 49,
+        "jp_chars": 974,
+        "previous_reason": "opaque native boundary",
+        "member": "talk19_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CM1130",
+          "1113",
+          "talk11_jp.dat",
+          "940",
+          "0x2D2DC"
+        ],
+        "jp_rows": 49,
+        "jp_chars": 948,
+        "previous_reason": "opaque native boundary",
+        "member": "talk11_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CM620",
+          "603",
+          "talk06_jp.dat",
+          "924",
+          "0x2B316"
+        ],
+        "jp_rows": 49,
+        "jp_chars": 903,
+        "previous_reason": "opaque native boundary",
+        "member": "talk06_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CMFLO",
+          "1426",
+          "talk00.dat",
+          "1632",
+          "0x37E3A"
+        ],
+        "jp_rows": 48,
+        "jp_chars": 942,
+        "previous_reason": "opaque native boundary",
+        "member": "talk00.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CM500",
+          "501",
+          "talk05_jp.dat",
+          "920",
+          "0x2992B"
+        ],
+        "jp_rows": 48,
+        "jp_chars": 842,
+        "previous_reason": "dynamic controls",
+        "member": "talk05_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CM321",
+          "304",
+          "talk03_jp.dat",
+          "926",
+          "0x2AEF3"
+        ],
+        "jp_rows": 47,
+        "jp_chars": 903,
+        "previous_reason": "opaque native boundary",
+        "member": "talk03_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CM200",
+          "201",
+          "talk02_jp.dat",
+          "920",
+          "0x2996B"
+        ],
+        "jp_rows": 47,
+        "jp_chars": 885,
+        "previous_reason": "opaque native boundary",
+        "member": "talk02_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "PSP",
+          "1806",
+          "talk18_jp.dat",
+          "457",
+          "0x1BBC9"
+        ],
+        "jp_rows": 47,
+        "jp_chars": 871,
+        "previous_reason": "native blank filler",
+        "member": "talk18_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2002741",
+          "talk01_jp.dat",
+          "914",
+          "0x2835E"
+        ],
+        "jp_rows": 47,
+        "jp_chars": 710,
+        "previous_reason": "dynamic controls",
+        "member": "talk01_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CM624",
+          "611",
+          "talk06_jp.dat",
+          "940",
+          "0x2F09F"
+        ],
+        "jp_rows": 46,
+        "jp_chars": 831,
+        "previous_reason": "full native row inventory mismatch",
+        "member": "talk06_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "PSP",
+          "1908",
+          "talk19_jp.dat",
+          "461",
+          "0x1C5C2"
+        ],
+        "jp_rows": 46,
+        "jp_chars": 823,
+        "previous_reason": "full native row inventory mismatch",
+        "member": "talk19_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2003733",
+          "talk17_jp.dat",
+          "422",
+          "0x16025"
+        ],
+        "jp_rows": 46,
+        "jp_chars": 814,
+        "previous_reason": "editorial turn mismatch",
+        "member": "talk17_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2002733",
+          "talk01_jp.dat",
+          "910",
+          "0x2740B"
+        ],
+        "jp_rows": 46,
+        "jp_chars": 811,
+        "previous_reason": "editorial turn mismatch",
+        "member": "talk01_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CM1127",
+          "1110",
+          "talk11_jp.dat",
+          "934",
+          "0x2BD01"
+        ],
+        "jp_rows": 45,
+        "jp_chars": 902,
+        "previous_reason": "opaque native boundary",
+        "member": "talk11_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CMFLO",
+          "1425",
+          "talk00.dat",
+          "1630",
+          "0x376AA"
+        ],
+        "jp_rows": 45,
+        "jp_chars": 877,
+        "previous_reason": "opaque native boundary",
+        "member": "talk00.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "1441",
+          "talk00.dat",
+          "1657",
+          "0x3B600"
+        ],
+        "jp_rows": 45,
+        "jp_chars": 697,
+        "previous_reason": "full native row inventory mismatch",
+        "member": "talk00.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "PSP",
+          "1808",
+          "talk18_jp.dat",
+          "461",
+          "0x1C596"
+        ],
+        "jp_rows": 43,
+        "jp_chars": 841,
+        "previous_reason": "full native row inventory mismatch",
+        "member": "talk18_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CM323",
+          "308",
+          "talk03_jp.dat",
+          "934",
+          "0x2CC82"
+        ],
+        "jp_rows": 43,
+        "jp_chars": 805,
+        "previous_reason": "opaque native boundary",
+        "member": "talk03_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CM324",
+          "310",
+          "talk03_jp.dat",
+          "940",
+          "0x2E906"
+        ],
+        "jp_rows": 42,
+        "jp_chars": 814,
+        "previous_reason": "opaque native boundary",
+        "member": "talk03_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CM133",
+          "110",
+          "talk01_jp.dat",
+          "946",
+          "0x2E217"
+        ],
+        "jp_rows": 42,
+        "jp_chars": 797,
+        "previous_reason": "full native row inventory mismatch",
+        "member": "talk01_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CM322",
+          "306",
+          "talk03_jp.dat",
+          "930",
+          "0x2BCCA"
+        ],
+        "jp_rows": 42,
+        "jp_chars": 786,
+        "previous_reason": "opaque native boundary",
+        "member": "talk03_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CM422",
+          "405",
+          "talk04_jp.dat",
+          "928",
+          "0x2B760"
+        ],
+        "jp_rows": 42,
+        "jp_chars": 761,
+        "previous_reason": "dynamic controls",
+        "member": "talk04_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CM1226",
+          "1214",
+          "talk12_jp.dat",
+          "946",
+          "0x2C97E"
+        ],
+        "jp_rows": 41,
+        "jp_chars": 780,
+        "previous_reason": "opaque native boundary",
+        "member": "talk12_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2003719",
+          "talk17_jp.dat",
+          "429",
+          "0x17E8C"
+        ],
+        "jp_rows": 41,
+        "jp_chars": 766,
+        "previous_reason": "editorial turn mismatch",
+        "member": "talk17_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2002719",
+          "talk01_jp.dat",
+          "917",
+          "0x291D4"
+        ],
+        "jp_rows": 41,
+        "jp_chars": 734,
+        "previous_reason": "editorial turn mismatch",
+        "member": "talk01_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CM1127",
+          "1112",
+          "talk11_jp.dat",
+          "938",
+          "0x2CBEB"
+        ],
+        "jp_rows": 40,
+        "jp_chars": 792,
+        "previous_reason": "opaque native boundary",
+        "member": "talk11_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CM1127",
+          "1111",
+          "talk11_jp.dat",
+          "936",
+          "0x2C4F4"
+        ],
+        "jp_rows": 40,
+        "jp_chars": 791,
+        "previous_reason": "opaque native boundary",
+        "member": "talk11_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CM223",
+          "207",
+          "talk02_jp.dat",
+          "932",
+          "0x2BC18"
+        ],
+        "jp_rows": 40,
+        "jp_chars": 791,
+        "previous_reason": "opaque native boundary",
+        "member": "talk02_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2003718",
+          "talk17_jp.dat",
+          "428",
+          "0x178DF"
+        ],
+        "jp_rows": 40,
+        "jp_chars": 708,
+        "previous_reason": "editorial turn mismatch",
+        "member": "talk17_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2002718",
+          "talk01_jp.dat",
+          "916",
+          "0x28C3D"
+        ],
+        "jp_rows": 40,
+        "jp_chars": 706,
+        "previous_reason": "editorial turn mismatch",
+        "member": "talk01_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2003889",
+          "talk17_jp.dat",
+          "446",
+          "0x1A2F3"
+        ],
+        "jp_rows": 39,
+        "jp_chars": 849,
+        "previous_reason": "full native row inventory mismatch",
+        "member": "talk17_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CM430",
+          "411",
+          "talk04_jp.dat",
+          "940",
+          "0x2DEE6"
+        ],
+        "jp_rows": 39,
+        "jp_chars": 787,
+        "previous_reason": "opaque native boundary",
+        "member": "talk04_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CM421",
+          "404",
+          "talk04_jp.dat",
+          "926",
+          "0x2B12F"
+        ],
+        "jp_rows": 39,
+        "jp_chars": 729,
+        "previous_reason": "opaque native boundary",
+        "member": "talk04_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CM723",
+          "708",
+          "talk07_jp.dat",
+          "934",
+          "0x2D70B"
+        ],
+        "jp_rows": 38,
+        "jp_chars": 782,
+        "previous_reason": "opaque native boundary",
+        "member": "talk07_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CM1301",
+          "1302",
+          "talk13_jp.dat",
+          "922",
+          "0x29C88"
+        ],
+        "jp_rows": 38,
+        "jp_chars": 738,
+        "previous_reason": "opaque native boundary",
+        "member": "talk13_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2003715",
+          "talk17_jp.dat",
+          "423",
+          "0x166A7"
+        ],
+        "jp_rows": 38,
+        "jp_chars": 725,
+        "previous_reason": "editorial turn mismatch",
+        "member": "talk17_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CM1305",
+          "1308",
+          "talk13_jp.dat",
+          "934",
+          "0x2BB9C"
+        ],
+        "jp_rows": 38,
+        "jp_chars": 724,
+        "previous_reason": "opaque native boundary",
+        "member": "talk13_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2002717",
+          "talk01_jp.dat",
+          "911",
+          "0x27A8B"
+        ],
+        "jp_rows": 38,
+        "jp_chars": 723,
+        "previous_reason": "editorial turn mismatch",
+        "member": "talk01_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CM830",
+          "806",
+          "talk08_jp.dat",
+          "934",
+          "0x2CB1D"
+        ],
+        "jp_rows": 38,
+        "jp_chars": 710,
+        "previous_reason": "full native row inventory mismatch",
+        "member": "talk08_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CM824",
+          "805",
+          "talk08_jp.dat",
+          "932",
+          "0x2C272"
+        ],
+        "jp_rows": 38,
+        "jp_chars": 690,
+        "previous_reason": "full native row inventory mismatch",
+        "member": "talk08_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CM224",
+          "210",
+          "talk02_jp.dat",
+          "938",
+          "0x2CF59"
+        ],
+        "jp_rows": 37,
+        "jp_chars": 709,
+        "previous_reason": "dynamic controls",
+        "member": "talk02_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "PSP",
+          "1906",
+          "talk19_jp.dat",
+          "457",
+          "0x1BC9C"
+        ],
+        "jp_rows": 37,
+        "jp_chars": 633,
+        "previous_reason": "dynamic controls",
+        "member": "talk19_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "PSP",
+          "1702",
+          "talk17_jp.dat",
+          "449",
+          "0x1AFCA"
+        ],
+        "jp_rows": 37,
+        "jp_chars": 612,
+        "previous_reason": "dynamic controls",
+        "member": "talk17_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "PSP",
+          "1802",
+          "talk18_jp.dat",
+          "449",
+          "0x1A7E5"
+        ],
+        "jp_rows": 36,
+        "jp_chars": 648,
+        "previous_reason": "dynamic controls",
+        "member": "talk18_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CM623",
+          "608",
+          "talk06_jp.dat",
+          "934",
+          "0x2E17E"
+        ],
+        "jp_rows": 35,
+        "jp_chars": 729,
+        "previous_reason": "opaque native boundary",
+        "member": "talk06_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CM1301",
+          "1303",
+          "talk13_jp.dat",
+          "924",
+          "0x2A2D8"
+        ],
+        "jp_rows": 35,
+        "jp_chars": 666,
+        "previous_reason": "dynamic controls",
+        "member": "talk13_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CMRPR",
+          "1401",
+          "talk00.dat",
+          "1578",
+          "0x305DA"
+        ],
+        "jp_rows": 34,
+        "jp_chars": 744,
+        "previous_reason": "opaque native boundary",
+        "member": "talk00.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CM330",
+          "311",
+          "talk03_jp.dat",
+          "942",
+          "0x2F036"
+        ],
+        "jp_rows": 34,
+        "jp_chars": 682,
+        "previous_reason": "opaque native boundary",
+        "member": "talk03_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2002091",
+          "talk17_jp.dat",
+          "242",
+          "0xBE2B"
+        ],
+        "jp_rows": 34,
+        "jp_chars": 682,
+        "previous_reason": "opaque native boundary",
+        "member": "talk17_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2002091",
+          "talk01_jp.dat",
+          "89",
+          "0xB404"
+        ],
+        "jp_rows": 34,
+        "jp_chars": 678,
+        "previous_reason": "opaque native boundary",
+        "member": "talk01_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CM1023",
+          "1008",
+          "talk10_jp.dat",
+          "934",
+          "0x2BDF0"
+        ],
+        "jp_rows": 34,
+        "jp_chars": 673,
+        "previous_reason": "dynamic controls",
+        "member": "talk10_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CM924",
+          "909",
+          "talk09_jp.dat",
+          "936",
+          "0x2C693"
+        ],
+        "jp_rows": 34,
+        "jp_chars": 665,
+        "previous_reason": "opaque native boundary",
+        "member": "talk09_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CMFLO",
+          "1434",
+          "talk00.dat",
+          "1634",
+          "0x3866D"
+        ],
+        "jp_rows": 34,
+        "jp_chars": 648,
+        "previous_reason": "native blank filler",
+        "member": "talk00.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "1447",
+          "talk00.dat",
+          "1671",
+          "0x3D562"
+        ],
+        "jp_rows": 34,
+        "jp_chars": 627,
+        "previous_reason": "dynamic controls",
+        "member": "talk00.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CMHFG",
+          "1403",
+          "talk00.dat",
+          "1582",
+          "0x31032"
+        ],
+        "jp_rows": 33,
+        "jp_chars": 671,
+        "previous_reason": "opaque native boundary",
+        "member": "talk00.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CM621",
+          "605",
+          "talk06_jp.dat",
+          "928",
+          "0x2C828"
+        ],
+        "jp_rows": 33,
+        "jp_chars": 655,
+        "previous_reason": "opaque native boundary",
+        "member": "talk06_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2002028",
+          "talk17_jp.dat",
+          "213",
+          "0x9FB3"
+        ],
+        "jp_rows": 33,
+        "jp_chars": 615,
+        "previous_reason": "editorial turn mismatch",
+        "member": "talk17_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CM800",
+          "801",
+          "talk08_jp.dat",
+          "920",
+          "0x298AB"
+        ],
+        "jp_rows": 33,
+        "jp_chars": 604,
+        "previous_reason": "full native row inventory mismatch",
+        "member": "talk08_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "1446",
+          "talk00.dat",
+          "1669",
+          "0x3D162"
+        ],
+        "jp_rows": 33,
+        "jp_chars": 451,
+        "previous_reason": "native blank filler",
+        "member": "talk00.dat",
+        "state": "deferred_capacity"
+      },
+      {
+        "key": [
+          "PSP",
+          "1905",
+          "talk19_jp.dat",
+          "455",
+          "0x1B7C6"
+        ],
+        "jp_rows": 32,
+        "jp_chars": 613,
+        "previous_reason": "dynamic controls",
+        "member": "talk19_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CM121",
+          "104",
+          "talk01_jp.dat",
+          "928",
+          "0x2BF6E"
+        ],
+        "jp_rows": 32,
+        "jp_chars": 587,
+        "previous_reason": "opaque native boundary",
+        "member": "talk01_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2002028",
+          "talk01_jp.dat",
+          "65",
+          "0x9689"
+        ],
+        "jp_rows": 32,
+        "jp_chars": 582,
+        "previous_reason": "editorial turn mismatch",
+        "member": "talk01_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CM622",
+          "606",
+          "talk06_jp.dat",
+          "930",
+          "0x2CE4D"
+        ],
+        "jp_rows": 31,
+        "jp_chars": 602,
+        "previous_reason": "opaque native boundary",
+        "member": "talk06_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CM624",
+          "610",
+          "talk06_jp.dat",
+          "938",
+          "0x2EB3E"
+        ],
+        "jp_rows": 31,
+        "jp_chars": 597,
+        "previous_reason": "opaque native boundary",
+        "member": "talk06_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "PSP",
+          "2002",
+          "talk20_jp.dat",
+          "449",
+          "0x1AD40"
+        ],
+        "jp_rows": 31,
+        "jp_chars": 586,
+        "previous_reason": "dynamic controls",
+        "member": "talk20_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CM1020",
+          "1002",
+          "talk10_jp.dat",
+          "922",
+          "0x2A449"
+        ],
+        "jp_rows": 30,
+        "jp_chars": 609,
+        "previous_reason": "opaque native boundary",
+        "member": "talk10_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CM230",
+          "211",
+          "talk02_jp.dat",
+          "940",
+          "0x2D56A"
+        ],
+        "jp_rows": 30,
+        "jp_chars": 578,
+        "previous_reason": "opaque native boundary",
+        "member": "talk02_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CMTSO",
+          "1406",
+          "talk00.dat",
+          "1588",
+          "0x31ED8"
+        ],
+        "jp_rows": 30,
+        "jp_chars": 568,
+        "previous_reason": "opaque native boundary",
+        "member": "talk00.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2002731",
+          "talk01_jp.dat",
+          "908",
+          "0x26E0A"
+        ],
+        "jp_rows": 30,
+        "jp_chars": 566,
+        "previous_reason": "editorial turn mismatch",
+        "member": "talk01_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "PSP",
+          "1907",
+          "talk19_jp.dat",
+          "459",
+          "0x1C188"
+        ],
+        "jp_rows": 30,
+        "jp_chars": 489,
+        "previous_reason": "dynamic controls",
+        "member": "talk19_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "PSP",
+          "1720",
+          "talk17_jp.dat",
+          "455",
+          "0x1C127"
+        ],
+        "jp_rows": 29,
+        "jp_chars": 529,
+        "previous_reason": "dynamic controls",
+        "member": "talk17_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2003721",
+          "talk17_jp.dat",
+          "409",
+          "0x136BF"
+        ],
+        "jp_rows": 28,
+        "jp_chars": 515,
+        "previous_reason": "dynamic controls",
+        "member": "talk17_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CM710",
+          "703",
+          "talk07_jp.dat",
+          "924",
+          "0x2AB95"
+        ],
+        "jp_rows": 28,
+        "jp_chars": 475,
+        "previous_reason": "opaque native boundary",
+        "member": "talk07_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CM530",
+          "510",
+          "talk05_jp.dat",
+          "938",
+          "0x2E15E"
+        ],
+        "jp_rows": 27,
+        "jp_chars": 536,
+        "previous_reason": "opaque native boundary",
+        "member": "talk05_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "PSP",
+          "1803",
+          "talk18_jp.dat",
+          "451",
+          "0x1AD2D"
+        ],
+        "jp_rows": 27,
+        "jp_chars": 499,
+        "previous_reason": "dynamic controls",
+        "member": "talk18_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2002712",
+          "talk01_jp.dat",
+          "904",
+          "0x264BB"
+        ],
+        "jp_rows": 27,
+        "jp_chars": 479,
+        "previous_reason": "editorial turn mismatch",
+        "member": "talk01_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CM110",
+          "115",
+          "talk01_jp.dat",
+          "956",
+          "0x2FF64"
+        ],
+        "jp_rows": 26,
+        "jp_chars": 498,
+        "previous_reason": "dynamic controls",
+        "member": "talk01_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2003731",
+          "talk17_jp.dat",
+          "420",
+          "0x15AF2"
+        ],
+        "jp_rows": 26,
+        "jp_chars": 489,
+        "previous_reason": "editorial turn mismatch",
+        "member": "talk17_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CM123",
+          "123",
+          "talk01_jp.dat",
+          "965",
+          "0x30AEF"
+        ],
+        "jp_rows": 26,
+        "jp_chars": 481,
+        "previous_reason": "dynamic controls",
+        "member": "talk01_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2002721",
+          "talk01_jp.dat",
+          "897",
+          "0x249BB"
+        ],
+        "jp_rows": 26,
+        "jp_chars": 478,
+        "previous_reason": "dynamic controls",
+        "member": "talk01_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CM1121",
+          "1104",
+          "talk11_jp.dat",
+          "926",
+          "0x2A575"
+        ],
+        "jp_rows": 25,
+        "jp_chars": 520,
+        "previous_reason": "opaque native boundary",
+        "member": "talk11_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "PSP",
+          "1704",
+          "talk17_jp.dat",
+          "453",
+          "0x1BCEC"
+        ],
+        "jp_rows": 25,
+        "jp_chars": 511,
+        "previous_reason": "dynamic controls",
+        "member": "talk17_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CM1122",
+          "1107",
+          "talk11_jp.dat",
+          "930",
+          "0x2B35C"
+        ],
+        "jp_rows": 25,
+        "jp_chars": 467,
+        "previous_reason": "opaque native boundary",
+        "member": "talk11_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CM522",
+          "504",
+          "talk05_jp.dat",
+          "926",
+          "0x2AA0A"
+        ],
+        "jp_rows": 25,
+        "jp_chars": 467,
+        "previous_reason": "opaque native boundary",
+        "member": "talk05_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CM630",
+          "612",
+          "talk06_jp.dat",
+          "942",
+          "0x2FA42"
+        ],
+        "jp_rows": 24,
+        "jp_chars": 498,
+        "previous_reason": "opaque native boundary",
+        "member": "talk06_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2003712",
+          "talk17_jp.dat",
+          "416",
+          "0x1520E"
+        ],
+        "jp_rows": 24,
+        "jp_chars": 437,
+        "previous_reason": "editorial turn mismatch",
+        "member": "talk17_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CM140",
+          "111",
+          "talk01_jp.dat",
+          "948",
+          "0x2E8EA"
+        ],
+        "jp_rows": 23,
+        "jp_chars": 454,
+        "previous_reason": "opaque native boundary",
+        "member": "talk01_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CM520",
+          "502",
+          "talk05_jp.dat",
+          "922",
+          "0x2A126"
+        ],
+        "jp_rows": 23,
+        "jp_chars": 445,
+        "previous_reason": "opaque native boundary",
+        "member": "talk05_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2003725",
+          "talk17_jp.dat",
+          "413",
+          "0x1478C"
+        ],
+        "jp_rows": 23,
+        "jp_chars": 414,
+        "previous_reason": "editorial turn mismatch",
+        "member": "talk17_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2002725",
+          "talk01_jp.dat",
+          "901",
+          "0x259A7"
+        ],
+        "jp_rows": 23,
+        "jp_chars": 409,
+        "previous_reason": "editorial turn mismatch",
+        "member": "talk01_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "PSP",
+          "1807",
+          "talk18_jp.dat",
+          "459",
+          "0x1C248"
+        ],
+        "jp_rows": 21,
+        "jp_chars": 408,
+        "previous_reason": "dynamic controls",
+        "member": "talk18_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CM1310",
+          "1310",
+          "talk13_jp.dat",
+          "941",
+          "0x2D582"
+        ],
+        "jp_rows": 21,
+        "jp_chars": 382,
+        "previous_reason": "dynamic controls",
+        "member": "talk13_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "1442",
+          "talk00.dat",
+          "1659",
+          "0x3BBBE"
+        ],
+        "jp_rows": 21,
+        "jp_chars": 320,
+        "previous_reason": "opaque native boundary",
+        "member": "talk00.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2002433",
+          "talk01_jp.dat",
+          "849",
+          "0x2183C"
+        ],
+        "jp_rows": 18,
+        "jp_chars": 382,
+        "previous_reason": "opaque native boundary",
+        "member": "talk01_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CM730",
+          "710",
+          "talk07_jp.dat",
+          "938",
+          "0x2EC22"
+        ],
+        "jp_rows": 18,
+        "jp_chars": 374,
+        "previous_reason": "opaque native boundary",
+        "member": "talk07_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2003720",
+          "talk17_jp.dat",
+          "431",
+          "0x187D0"
+        ],
+        "jp_rows": 17,
+        "jp_chars": 319,
+        "previous_reason": "editorial turn mismatch",
+        "member": "talk17_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2002720",
+          "talk01_jp.dat",
+          "919",
+          "0x29A6C"
+        ],
+        "jp_rows": 17,
+        "jp_chars": 315,
+        "previous_reason": "editorial turn mismatch",
+        "member": "talk01_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2002446",
+          "talk01_jp.dat",
+          "858",
+          "0x21D97"
+        ],
+        "jp_rows": 17,
+        "jp_chars": 283,
+        "previous_reason": "opaque native boundary",
+        "member": "talk01_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "1440",
+          "talk00.dat",
+          "1652",
+          "0x3B309"
+        ],
+        "jp_rows": 17,
+        "jp_chars": 263,
+        "previous_reason": "full native row inventory mismatch",
+        "member": "talk00.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "PSP",
+          "1804",
+          "talk18_jp.dat",
+          "453",
+          "0x1B151"
+        ],
+        "jp_rows": 16,
+        "jp_chars": 300,
+        "previous_reason": "dynamic controls",
+        "member": "talk18_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2002686",
+          "talk01_jp.dat",
+          "263",
+          "0x12841"
+        ],
+        "jp_rows": 13,
+        "jp_chars": 261,
+        "previous_reason": "editorial turn mismatch",
+        "member": "talk01_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2003202",
+          "talk17_jp.dat",
+          "147",
+          "0x712A"
+        ],
+        "jp_rows": 13,
+        "jp_chars": 261,
+        "previous_reason": "unsupported native terminal -1",
+        "member": "talk17_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2003710",
+          "talk17_jp.dat",
+          "405",
+          "0x132E3"
+        ],
+        "jp_rows": 12,
+        "jp_chars": 118,
+        "previous_reason": "unsupported native terminal 20",
+        "member": "talk17_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2002707",
+          "talk01_jp.dat",
+          "890",
+          "0x2446C"
+        ],
+        "jp_rows": 12,
+        "jp_chars": 116,
+        "previous_reason": "unsupported native terminal 20",
+        "member": "talk01_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2003710",
+          "talk17_jp.dat",
+          "403",
+          "0x13089"
+        ],
+        "jp_rows": 11,
+        "jp_chars": 111,
+        "previous_reason": "unsupported native terminal 20",
+        "member": "talk17_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2003710",
+          "talk17_jp.dat",
+          "404",
+          "0x131B7"
+        ],
+        "jp_rows": 11,
+        "jp_chars": 110,
+        "previous_reason": "unsupported native terminal 20",
+        "member": "talk17_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2002705",
+          "talk01_jp.dat",
+          "888",
+          "0x24214"
+        ],
+        "jp_rows": 11,
+        "jp_chars": 108,
+        "previous_reason": "unsupported native terminal 20",
+        "member": "talk01_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2002708",
+          "talk01_jp.dat",
+          "889",
+          "0x24340"
+        ],
+        "jp_rows": 11,
+        "jp_chars": 108,
+        "previous_reason": "unsupported native terminal 20",
+        "member": "talk01_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2002056",
+          "talk01_jp.dat",
+          "187",
+          "0x1088C"
+        ],
+        "jp_rows": 10,
+        "jp_chars": 188,
+        "previous_reason": "dynamic controls",
+        "member": "talk01_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2003710",
+          "talk17_jp.dat",
+          "402",
+          "0x12F75"
+        ],
+        "jp_rows": 10,
+        "jp_chars": 103,
+        "previous_reason": "unsupported native terminal 20",
+        "member": "talk17_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2002704",
+          "talk01_jp.dat",
+          "886",
+          "0x23FF0"
+        ],
+        "jp_rows": 10,
+        "jp_chars": 100,
+        "previous_reason": "unsupported native terminal 20",
+        "member": "talk01_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2002706",
+          "talk01_jp.dat",
+          "887",
+          "0x24102"
+        ],
+        "jp_rows": 10,
+        "jp_chars": 100,
+        "previous_reason": "unsupported native terminal 20",
+        "member": "talk01_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2002024",
+          "talk01_jp.dat",
+          "61",
+          "0x8F77"
+        ],
+        "jp_rows": 9,
+        "jp_chars": 112,
+        "previous_reason": "unsupported native terminal 20",
+        "member": "talk01_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2002560",
+          "talk01_jp.dat",
+          "71",
+          "0xAA3C"
+        ],
+        "jp_rows": 9,
+        "jp_chars": 106,
+        "previous_reason": "unsupported native terminal 20",
+        "member": "talk01_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2002703",
+          "talk01_jp.dat",
+          "885",
+          "0x23EFA"
+        ],
+        "jp_rows": 9,
+        "jp_chars": 91,
+        "previous_reason": "unsupported native terminal 20",
+        "member": "talk01_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "CMTDW",
+          "1436",
+          "talk00.dat",
+          "1650",
+          "0x3B169"
+        ],
+        "jp_rows": 8,
+        "jp_chars": 135,
+        "previous_reason": "opaque native boundary",
+        "member": "talk00.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2002701",
+          "talk01_jp.dat",
+          "883",
+          "0x23D4E"
+        ],
+        "jp_rows": 8,
+        "jp_chars": 80,
+        "previous_reason": "unsupported native terminal 20",
+        "member": "talk01_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2002702",
+          "talk01_jp.dat",
+          "884",
+          "0x23E24"
+        ],
+        "jp_rows": 8,
+        "jp_chars": 80,
+        "previous_reason": "unsupported native terminal 20",
+        "member": "talk01_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2002441",
+          "talk01_jp.dat",
+          "854",
+          "0x21BF1"
+        ],
+        "jp_rows": 7,
+        "jp_chars": 136,
+        "previous_reason": "opaque native boundary",
+        "member": "talk01_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2003714",
+          "talk17_jp.dat",
+          "418",
+          "0x1594C"
+        ],
+        "jp_rows": 7,
+        "jp_chars": 125,
+        "previous_reason": "editorial turn mismatch",
+        "member": "talk17_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2002714",
+          "talk01_jp.dat",
+          "906",
+          "0x26C63"
+        ],
+        "jp_rows": 7,
+        "jp_chars": 123,
+        "previous_reason": "editorial turn mismatch",
+        "member": "talk01_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2003875",
+          "talk17_jp.dat",
+          "436",
+          "0x18B3D"
+        ],
+        "jp_rows": 7,
+        "jp_chars": 115,
+        "previous_reason": "opaque native boundary",
+        "member": "talk17_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2002880",
+          "talk01_jp.dat",
+          "861",
+          "0x220AB"
+        ],
+        "jp_rows": 7,
+        "jp_chars": 102,
+        "previous_reason": "opaque native boundary",
+        "member": "talk01_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2003728",
+          "talk17_jp.dat",
+          "408",
+          "0x135F9"
+        ],
+        "jp_rows": 7,
+        "jp_chars": 78,
+        "previous_reason": "unsupported native terminal 20",
+        "member": "talk17_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2002709",
+          "talk01_jp.dat",
+          "893",
+          "0x24665"
+        ],
+        "jp_rows": 7,
+        "jp_chars": 75,
+        "previous_reason": "unsupported native terminal 20",
+        "member": "talk01_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2002710",
+          "talk01_jp.dat",
+          "895",
+          "0x247D3"
+        ],
+        "jp_rows": 7,
+        "jp_chars": 75,
+        "previous_reason": "unsupported native terminal 20",
+        "member": "talk01_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "4800002",
+          "talk00.dat",
+          "1463",
+          "0x2E154"
+        ],
+        "jp_rows": 6,
+        "jp_chars": 115,
+        "previous_reason": "editorial turn mismatch",
+        "member": "talk00.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "4800004",
+          "talk00.dat",
+          "1465",
+          "0x2E376"
+        ],
+        "jp_rows": 6,
+        "jp_chars": 112,
+        "previous_reason": "editorial turn mismatch",
+        "member": "talk00.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "4800005",
+          "talk00.dat",
+          "1466",
+          "0x2E485"
+        ],
+        "jp_rows": 6,
+        "jp_chars": 112,
+        "previous_reason": "editorial turn mismatch",
+        "member": "talk00.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "4800001",
+          "talk00.dat",
+          "1462",
+          "0x2E047"
+        ],
+        "jp_rows": 6,
+        "jp_chars": 111,
+        "previous_reason": "editorial turn mismatch",
+        "member": "talk00.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "4800003",
+          "talk00.dat",
+          "1464",
+          "0x2E269"
+        ],
+        "jp_rows": 6,
+        "jp_chars": 111,
+        "previous_reason": "editorial turn mismatch",
+        "member": "talk00.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "4800006",
+          "talk00.dat",
+          "1467",
+          "0x2E594"
+        ],
+        "jp_rows": 6,
+        "jp_chars": 110,
+        "previous_reason": "editorial turn mismatch",
+        "member": "talk00.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "4800007",
+          "talk00.dat",
+          "1468",
+          "0x2E69F"
+        ],
+        "jp_rows": 6,
+        "jp_chars": 110,
+        "previous_reason": "editorial turn mismatch",
+        "member": "talk00.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "4800009",
+          "talk00.dat",
+          "1470",
+          "0x2E89F"
+        ],
+        "jp_rows": 6,
+        "jp_chars": 100,
+        "previous_reason": "editorial turn mismatch",
+        "member": "talk00.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "4800008",
+          "talk00.dat",
+          "1469",
+          "0x2E7AA"
+        ],
+        "jp_rows": 6,
+        "jp_chars": 99,
+        "previous_reason": "editorial turn mismatch",
+        "member": "talk00.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2002490",
+          "talk01_jp.dat",
+          "106",
+          "0xC15B"
+        ],
+        "jp_rows": 6,
+        "jp_chars": 96,
+        "previous_reason": "unsupported native terminal 20",
+        "member": "talk01_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2002532",
+          "talk01_jp.dat",
+          "122",
+          "0xDCB3"
+        ],
+        "jp_rows": 6,
+        "jp_chars": 85,
+        "previous_reason": "unsupported native terminal 20",
+        "member": "talk01_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2002530",
+          "talk01_jp.dat",
+          "105",
+          "0xC08D"
+        ],
+        "jp_rows": 6,
+        "jp_chars": 80,
+        "previous_reason": "full native row inventory mismatch",
+        "member": "talk01_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2002521",
+          "talk01_jp.dat",
+          "173",
+          "0xF995"
+        ],
+        "jp_rows": 6,
+        "jp_chars": 79,
+        "previous_reason": "unsupported native terminal 20",
+        "member": "talk01_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2002074",
+          "talk01_jp.dat",
+          "205",
+          "0x10FE9"
+        ],
+        "jp_rows": 6,
+        "jp_chars": 78,
+        "previous_reason": "unsupported native terminal 20",
+        "member": "talk01_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2002531",
+          "talk01_jp.dat",
+          "121",
+          "0xDBD9"
+        ],
+        "jp_rows": 6,
+        "jp_chars": 75,
+        "previous_reason": "full native row inventory mismatch",
+        "member": "talk01_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2002550",
+          "talk01_jp.dat",
+          "211",
+          "0x11757"
+        ],
+        "jp_rows": 6,
+        "jp_chars": 73,
+        "previous_reason": "unsupported native terminal 20",
+        "member": "talk01_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2002640",
+          "talk01_jp.dat",
+          "178",
+          "0xFC47"
+        ],
+        "jp_rows": 6,
+        "jp_chars": 73,
+        "previous_reason": "unsupported native terminal 20",
+        "member": "talk01_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2003728",
+          "talk17_jp.dat",
+          "407",
+          "0x1354D"
+        ],
+        "jp_rows": 6,
+        "jp_chars": 70,
+        "previous_reason": "unsupported native terminal 20",
+        "member": "talk17_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2002709",
+          "talk01_jp.dat",
+          "892",
+          "0x245BB"
+        ],
+        "jp_rows": 6,
+        "jp_chars": 67,
+        "previous_reason": "unsupported native terminal 20",
+        "member": "talk01_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2002710",
+          "talk01_jp.dat",
+          "894",
+          "0x24729"
+        ],
+        "jp_rows": 6,
+        "jp_chars": 67,
+        "previous_reason": "unsupported native terminal 20",
+        "member": "talk01_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2002520",
+          "talk01_jp.dat",
+          "168",
+          "0xEDD4"
+        ],
+        "jp_rows": 6,
+        "jp_chars": 66,
+        "previous_reason": "opaque native boundary",
+        "member": "talk01_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2002558",
+          "talk01_jp.dat",
+          "280",
+          "0x1384B"
+        ],
+        "jp_rows": 5,
+        "jp_chars": 81,
+        "previous_reason": "unsupported native terminal 20",
+        "member": "talk01_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2685011",
+          "talk00.dat",
+          "969",
+          "0x1847F"
+        ],
+        "jp_rows": 5,
+        "jp_chars": 74,
+        "previous_reason": "opaque native boundary",
+        "member": "talk00.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2003730",
+          "talk17_jp.dat",
+          "419",
+          "0x15A5E"
+        ],
+        "jp_rows": 5,
+        "jp_chars": 57,
+        "previous_reason": "unsupported native terminal 20",
+        "member": "talk17_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2002730",
+          "talk01_jp.dat",
+          "907",
+          "0x26D76"
+        ],
+        "jp_rows": 5,
+        "jp_chars": 55,
+        "previous_reason": "unsupported native terminal 20",
+        "member": "talk01_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2002638",
+          "talk01_jp.dat",
+          "42",
+          "0x7E2A"
+        ],
+        "jp_rows": 4,
+        "jp_chars": 76,
+        "previous_reason": "unsupported native terminal 20",
+        "member": "talk01_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2003605",
+          "talk17_jp.dat",
+          "194",
+          "0x879B"
+        ],
+        "jp_rows": 4,
+        "jp_chars": 76,
+        "previous_reason": "unsupported native terminal 20",
+        "member": "talk17_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "4100001",
+          "talk00.dat",
+          "1386",
+          "0x2B9C0"
+        ],
+        "jp_rows": 4,
+        "jp_chars": 73,
+        "previous_reason": "unsupported native terminal 20",
+        "member": "talk00.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2002079",
+          "talk01_jp.dat",
+          "224",
+          "0x11B5D"
+        ],
+        "jp_rows": 4,
+        "jp_chars": 65,
+        "previous_reason": "opaque native boundary",
+        "member": "talk01_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "3000001",
+          "talk00.dat",
+          "1250",
+          "0x271F8"
+        ],
+        "jp_rows": 3,
+        "jp_chars": 60,
+        "previous_reason": "unsupported native terminal 20",
+        "member": "talk00.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "PSP",
+          "1721",
+          "talk17_jp.dat",
+          "457",
+          "0x1C53A"
+        ],
+        "jp_rows": 3,
+        "jp_chars": 56,
+        "previous_reason": "unsupported native terminal 11",
+        "member": "talk17_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2003740",
+          "talk17_jp.dat",
+          "425",
+          "0x16F12"
+        ],
+        "jp_rows": 3,
+        "jp_chars": 55,
+        "previous_reason": "unsupported native terminal 20",
+        "member": "talk17_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2002076",
+          "talk01_jp.dat",
+          "221",
+          "0x11A28"
+        ],
+        "jp_rows": 3,
+        "jp_chars": 43,
+        "previous_reason": "opaque native boundary",
+        "member": "talk01_jp.dat",
+        "state": "pending_base"
+      },
+      {
+        "key": [
+          "EXTRA",
+          "2002077",
+          "talk01_jp.dat",
+          "222",
+          "0x11A9B"
+        ],
+        "jp_rows": 3,
+        "jp_chars": 43,
+        "previous_reason": "opaque native boundary",
+        "member": "talk01_jp.dat",
+        "state": "pending_base"
+      }
+    ]
+  },
+  "reviewed_scenes": [
+    {
+      "key": [
+        "CM324",
+        "309",
+        "talk03_jp.dat",
+        "938",
+        "0x2D4AB"
+      ],
+      "jp_rows": 124,
+      "source_row_fnv32": "e0ea3c87",
+      "source_record_sha256": "1a9b099773ed57234f71fe3e6d582665fad6435049fdc98cfbb59e23bcb30871",
+      "cuts": {
+        "0": [
+          "¿De verdad está"
+        ],
+        "1": [
+          "Y nosotros encontramos"
+        ],
+        "3": [
+          "pero con ellas"
+        ],
+        "12": [
+          "¡Eh, vosotros!",
+          "Mi nombre es"
+        ],
+        "22": [
+          "Me cuesta creer"
+        ],
+        "30": [
+          "Venga, dímelo",
+          "Si no me lo dices"
+        ],
+        "40": [
+          "¡Por eso"
+        ],
+        "45": [
+          "¡Allá tú"
+        ],
+        "46": [
+          "¡No moriré"
+        ],
+        "49": [
+          "Te reconozco"
+        ]
+      },
+      "newly_reviewed_cuts": 12
+    },
+    {
+      "key": [
+        "CM1305",
+        "1309",
+        "talk13_jp.dat",
+        "936",
+        "0x2C1DF"
+      ],
+      "jp_rows": 121,
+      "source_row_fnv32": "23b67eae",
+      "source_record_sha256": "6744891ff5462d02e9871ef35e886d3e061a5d27bd5ff91513202a6291a48b05",
+      "cuts": {
+        "0": [
+          "¡Mocoso!"
+        ],
+        "1": [
+          "¡Vas a caer"
+        ],
+        "2": [
+          "¡¡El verdadero"
+        ],
+        "11": [
+          "Me perteneces"
+        ],
+        "14": [
+          "¿Q-qué es esto",
+          "¡O-otra vez",
+          "N-necesito"
+        ],
+        "17": [
+          "Por más que",
+          "Soy el ser solitario"
+        ],
+        "21": [
+          "Desde que fui",
+          "Mas tu poder",
+          "Fue entonces",
+          "Te rapté",
+          "¡Para tenerte",
+          "¡Contemplar"
+        ],
+        "24": [
+          "Necio sin nombre"
+        ],
+        "25": [
+          "¡Siendo así",
+          "¡¡MUERE"
+        ],
+        "28": [
+          "Soy el ser solitario"
+        ],
+        "29": [
+          "...Si quieres matarme"
+        ],
+        "37": [
+          "Nosotras..."
+        ],
+        "46": [
+          "¿P-por qué"
+        ],
+        "47": [
+          "Te lo repito"
+        ]
+      },
+      "newly_reviewed_cuts": 23
+    }
+  ],
+  "limitations": [
+    "RC11G ISO not available in this runtime; no cumulative binary build or PPSSPP execution.",
+    "Reviewed cuts validated against original native group divisions and master text, not yet compiled with the font codec.",
+    "TALK00 at original decoded extent. Keep all TALK00 candidates deferred until a separately verified capacity or disk-bank route is available.",
+    "Historical reason fields are not new binary audit results."
+  ]
+}
