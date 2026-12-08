@@ -75,7 +75,23 @@ func draw(dc uintptr,w,h int){
  if w<=0||h<=0{return}
  mem:=call(g,"CreateCompatibleDC",dc);bmp:=call(g,"CreateCompatibleBitmap",dc,uintptr(w),uintptr(h));old:=call(g,"SelectObject",mem,bmp)
  info:=bmi{Hdr:bmiHeader{Size:40,Width:int32(bgWidth),Height:-int32(bgHeight),Planes:1,Bits:32}}
- call(g,"StretchDIBits",mem,0,0,uintptr(w),uintptr(h),0,0,uintptr(bgWidth),uintptr(bgHeight),uintptr(unsafe.Pointer(&bgPixels[0])),ptr(&info),0,0xcc0020)
+ // Use an owned DIB section rather than passing Go-managed pixels to StretchDIBits.
+ bgBrush:=call(g,"CreateSolidBrush",pink); rr:=rect{0,0,int32(w),int32(h)}
+ call(u,"FillRect",mem,ptr(&rr),bgBrush);call(g,"DeleteObject",bgBrush)
+ var pixels uintptr
+ srcBmp:=call(g,"CreateDIBSection",mem,ptr(&info),0,uintptr(unsafe.Pointer(&pixels)),0,0)
+ runtime.KeepAlive(&info)
+ if srcBmp!=0&&pixels!=0{
+  copy(unsafe.Slice((*byte)(unsafe.Pointer(pixels)),len(bgPixels)),bgPixels)
+  srcDC:=call(g,"CreateCompatibleDC",mem)
+  if srcDC!=0{
+   oldSrc:=call(g,"SelectObject",srcDC,srcBmp)
+   call(g,"SetStretchBltMode",mem,4)
+   call(g,"StretchBlt",mem,0,0,uintptr(w),uintptr(h),srcDC,0,0,uintptr(bgWidth),uintptr(bgHeight),0xcc0020)
+   call(g,"SelectObject",srcDC,oldSrc);call(g,"DeleteDC",srcDC)
+  }
+  call(g,"DeleteObject",srcBmp)
+ }
  c:=canvas{mem,w,h}
  mu.Lock();p:=paths;status:=message;b:=busy;progress:=pct;f:=focus;mu.Unlock()
  labels:=[]string{"Ruta del juego japonés:","Ruta de DLC (opcional):","Ruta de salida:"}
@@ -164,7 +180,7 @@ func main(){
  aw,ah:=int(area.R-area.L)-30,int(area.B-area.T)-65;cw,ch:=bw,bh;if cw>aw{cw=aw;ch=cw*bh/bw};if ch>ah{ch=ah;cw=ch*bw/bh}
  const style=0x00ca0000
  wr:=rect{0,0,int32(cw),int32(ch)};call(u,"AdjustWindowRectEx",ptr(&wr),style,0,0);ww,hh:=int(wr.R-wr.L),int(wr.B-wr.T)
- hwnd=call(u,"CreateWindowExW",0,ptr(class),ptr(wide("Disgaea 2 — Parcheador español (Beta)")),style,uintptr(int(area.L)+(int(area.R-area.L)-ww)/2),uintptr(int(area.T)+(int(area.B-area.T)-hh)/2),uintptr(ww),uintptr(hh),0,0,instance,0)
+ hwnd=call(u,"CreateWindowExW",0,ptr(class),ptr(wide("Disgaea 2 — Parcheador español (RC11S Beta)")),style,uintptr(int(area.L)+(int(area.R-area.L)-ww)/2),uintptr(int(area.T)+(int(area.B-area.T)-hh)/2),uintptr(ww),uintptr(hh),0,0,instance,0)
  if hwnd==0{panic(fmt.Sprintf("CreateWindowExW failed"))}
  call(u,"ShowWindow",hwnd,5);call(u,"UpdateWindow",hwnd)
  var m msg;for{v:=call(u,"GetMessageW",ptr(&m),0,0,0);if int32(v)<=0{break};call(u,"TranslateMessage",ptr(&m));call(u,"DispatchMessageW",ptr(&m))}
