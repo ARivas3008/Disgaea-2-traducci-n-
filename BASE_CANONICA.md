@@ -29,3 +29,7 @@ Ver rom_hacking/v94_canonical/QA_CANONICAL.json. El inventario NARRATIVE_INTEGRA
 ## Continuación RC08
 
 [Avance RC08](rom_hacking/v94_rc08/README.md): 1035/1704 bloques estáticos, banco en disco, 18 EDAT reconstruidos. La rama base-canonica-v94 conserva el punto original.
+
+## Punto de recuperación vigente RC12F
+
+La rama [`base-canonica-acumulativa-rc12f`](https://github.com/ARivas3008/Disgaea-2-traducci-n-/tree/base-canonica-acumulativa-rc12f) reúne las fuentes históricas, los recursos gráficos acumulativos, el prólogo aprobado y el ejecutable gráfico disponible. Consultar su [inventario y estado de recuperación](https://github.com/ARivas3008/Disgaea-2-traducci-n-/blob/base-canonica-acumulativa-rc12f/recovery/RC12F/README.md). Utilizarla como base de desarrollo, no como release acumulativa certificada. El EXE completo sigue pendiente de reconstrucción de los deltas anteriores.
