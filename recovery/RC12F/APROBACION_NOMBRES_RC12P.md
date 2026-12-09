@@ -1,0 +1,7 @@
+# Revisión visual de nombres — RC12P
+
+El usuario confirmó que la corrección de Papá quedó bien y señaló como único defecto restante la separación de Axel. Se conserva el estilo bitmap JP de RC12O y la posición aprobada de la p minúscula. Axel se ha ajustado en RC12P (−1 px entre A–x y −1 px entre x–e, sin escalar); su revisión visual queda pendiente.
+
+La candidata y sus fuentes se conservan en [rc12p-nombres-integracion](https://github.com/ARivas3008/Disgaea-2-traducci-n-/tree/rc12p-nombres-integracion/rom_hacking/v94_rc12p_names_integration), con delta de textura, tabla de 22 IDs, helper de integración y prueba estática. Se registra la aprobación de Papá aquí sin introducir el atlas experimental en chapter_overlay.json. Los otros veinte rótulos no fueron modificados. No declarar aprobada la integración en PPSSPP ni sustituir recursos canónicos antes de comprobar los 22 nombres en juego.
+
+El acumulativo aún requiere recuperar los deltas faltantes. El futuro instalador Windows debe aplicar una capa de nombres después de applyChapterISO (o reemplazar de forma coordinada el rango provisional y la rutina del ELF), no reinstalar un EBOOT original ni superponer la textura provisional sobre RC12P. Se exige preflight de hashes, verificación de los 19 gráficos restantes y protección de la narrativa y FontB. No se escalará ningún rótulo para solucionar una colisión con un retrato o cuadro de diálogo. release_allowed=false.
