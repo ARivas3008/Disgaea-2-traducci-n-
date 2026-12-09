@@ -1,0 +1,11 @@
+# RC12F — Estado de compilación acumulativa
+
+Requisito: único EXE Windows x64 autónomo, ISO japonesa original, 18 DLC opcionales, GUI RC11T y salida nueva. No se distribuye el actualizador gráfico como sustituto. La rama conserva el motor RC11T, las dos capas gráficas verificadas y la GUI original identificada como RC12F.
+
+En GitHub, assets contiene chapter_overlay.json y approved_prologue.json. Faltan manifest.json, base.d2p.gz, los cinco deltas DLC, las correcciones tipográficas de base y DLC y background.png. No se halló una release ni un artefacto Actions con el EXE o estos binarios. Los seis artefactos Actions disponibles son bundles de fuentes. El RC11T de Library (12835840 bytes) se localizó, pero la materialización falló por falta de autorización de acceso a los bytes. Tampoco está en el contenedor local. No se sustituye por RC11R ni por un manifiesto sintético.
+
+recover_rc11t.py permite al desarrollador recuperar los archivos de embed.FS de un RC11T real sin ejecutar el EXE, validando sus huellas notsha256 de Go, los hashes históricos del delta base y cinco deltas DLC, la cobertura de los 18 EDAT, las operaciones D2DP1, correcciones de fuente y los manifiestos de gráficos. Compilación opcional Windows GUI con Go, sin runtime externo. Las huellas de las correcciones tipográficas recuperadas deben cotejarse con el resultado RC11T real; las validaciones estructurales no prueban identidad de todos sus destinos históricos.
+
+Prueba local: EXE PE32+ AMD64 Go, sin símbolos, con tres archivos embebidos sintéticos; recuperación exacta de los tres. Inventario incompleto rechazado. D2DP1 válido aceptado; gzip truncado y copia fuera de límites rechazados. SHA256 del generador local 6888724d88d555144efe735690834afd7c97191a0f4eef2734914560111c838b. No se ejecutó recuperación sobre RC11T real ni se compiló el acumulativo. Falta Windows/PPSSPP y validación completa del juego. No se considera release.
+
+Entrada necesaria para completar la compilación: copia accesible del Disgaea2_Parcheador_Beta_RC11T.exe original (o todos sus assets de compilación auténticos). Las herramientas de desarrollo no son requisitos del usuario final.
