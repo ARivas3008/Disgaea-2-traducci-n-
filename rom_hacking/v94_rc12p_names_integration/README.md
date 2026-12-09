@@ -1,0 +1,16 @@
+# RC12P — corrección de Papá y Axel e integración
+
+El usuario aprobó visualmente la revisión de Papá; señaló únicamente la separación de Axel. RC12P conserva esa p minúscula desplazada 1 px hacia abajo y reduce los espacios A–x y x–e 1 px cada uno. No cambia dimensiones de glifos ni el resto de rótulos. 20 rótulos sin cambios de píxeles o UV; 411 píxeles modificados, 242 bytes TXP distintos. TXP 32848 bytes, SHA-256 e6d75cafd2c788c439b30fe1c0b930d7760adc820720eac6336f885053f50026.
+
+revision.json contiene XOR reproducible desde RC12O y rutina MIPS revisada. Cambian únicamente los bytes 55 y 58 de la tabla dentro de la rutina de 236 bytes: alto ID8 20→21 y ancho ID9 41→39. Los 22 IDs conservan su correspondencia (3 Rozy, 4 Rozalin; 20 y 21 comparten UV Zenon). 88 combinaciones ID/posición y 4 IDs inválidos PASS en simulador de instrucciones. El ELF original con RC12P da SHA-256 b65c0a03c77650282bdd5fe728344432c7f4d5d16ec683e34b6559affce40fcd. Reproducción TXP exacta; se probó el helper local sobre ELF auténtico: preserva una modificación externa, rechaza conflicto de contexto, es idempotente. Lectura de directorios ISO y NISPACK recupera los offsets esperados sin fijarlos en el código de reinserción.
+
+## Integración acumulativa
+
+1. Recuperar el acumulativo RC12F íntegro (delta narrativo, renderer, fuente RC11T, gráficos RC12F), conservar DLC y sus variantes.
+2. Ejecutar compose_names.py de RC12O con los recursos de entrada auténticos. Aplicar integrate.py texture para reproducir la revisión RC12P.
+3. integrate.py cumulative acepta una ISO recuperada con hash de entrada verificado por la cadena de reconstrucción; exige los otros 19 recursos gráficos históricos incluyendo el prólogo RC12F exacto y que los dos recursos de audio estén completos. Busca EBOOT y name.txp en los directorios del archivo; comprueba contextos y preimagen del renderer y reemplaza solo la rutina y textura. No sobreescribe la ISO de entrada. La textura provisional puede reemplazarse, no debe aplicarse nuevamente después de RC12P. No instalar el ELF original completo sobre un acumulativo.
+4. Para integrar en el EXE Windows autónomo, incorporar la capa equivalente después de applyChapterISO y antes de publicar la salida; verificar conflicto y preservar los recursos. Esta adaptación Go aún no está realizada; el helper es una implementación experimental Python, no el instalador final. Si la ubicación de las otras 19 capas cambia por reconstrucción, rechazar y resolver el manifiesto antes de escribir.
+5. QA visual: posiciones.tsv inventaría todas las UV y anclajes de pantalla (88,176,304,392), Y=178, línea base relativa 13. Los anchos de los nombres largos son 145,181,163,163,163 px incluidos márgenes. Se conserva 1:1 y se limita a 480 px. Falta comprobar colisiones con retratos/cuadros y transiciones; probar cada ID en su evento JP→ES real, diálogos de Adell/Axel y DLC, especialmente variantes y desconocido. Si hay colisión, mover el rótulo o reservar espacio, no reducir letras. No cambiar el texto del maestro.
+
+## Límites
+No se ejecutó RC12P en PPSSPP ni se aplicó a un acumulativo completo (faltan manifest.json y base.d2p.gz; ISO montada incompleta). No se hizo bypass de audio ni se publica ISO/ELF original. Axel revisado pendiente de aprobación visual. El resto conserva su revisión. release_allowed=false.
