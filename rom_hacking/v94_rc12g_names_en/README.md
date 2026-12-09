@@ -1,0 +1,9 @@
+# RC12G — nombres ingleses y banco donante (desarrollo)
+
+Extracción de solo lectura ejecutada el 2026-12-09. TXPPACK.DAT US, NISPACK offset 351666176, entrada 7, name.txp offset 352112640, 33808 bytes, SHA-256 7f07816d510c9c013901446882311e6544372b1429d2d283ce7c300656c8c77e. TXP 256×256, 4bpp, swizzled, primer banco de 16 colores RGBA, plano al final del miembro desde byte 1040. Reconstrucción byte a byte PASS; PNG RGBA y PNG indexado verificados. PNG RGBA SHA-256 c8acd5a1b99b75783906b475ce4675ef72ce14b69fa3e9a278b641785f740875.
+
+22 celdas ocupadas de 128×16 (incluye ???? y variantes duplicadas), 10 vacías. 37 recortes candidatos: 15 mayúsculas, 20 minúsculas y 2 signos. Las coordenadas conservan los píxeles de la textura; algunos contornos de letras contiguas se tocan y requieren aislamiento antes de composición. No se certifica que cada candidato sea un glifo independiente terminado. No se inventaron caracteres ausentes.
+
+Faltan BCGIJKNQUVX y fgjpqw, vocales acentuadas, ñ, ü y signos invertidos. El atlas permite conservar nombres sin cambios mediante sus celdas completas. Para nombres traducidos, cotejar maestro JP→ES y construir únicamente los caracteres ausentes con donantes compatibles, sin sustituir por FontB ni la fuente del prólogo. No hay propuesta editorial nueva aprobada. No se modificó name.txp JP ni el parcheador.
+
+ZIP USA local truncado (306184192 de 497504878 bytes), prefijo auténtico ISO recuperado de 600496010 de 793870336 bytes. Miembro completo recuperado; no se certifica ISO USA completa. Los archivos gráficos extraídos se entregan localmente al usuario, no se publican los originales del juego en GitHub. Se publica manifest.json y extract_names.py para reproducir los 22 PNG de nombres, 37 recortes, atlas RGBA/indexado, paleta y hojas de contacto. Ejecutado con NumPy/Pillow. Uso: python extract_names.py original_USA.iso carpeta_salida. Sin reinserción ni prueba PPSSPP en este lote. release_allowed=false.
