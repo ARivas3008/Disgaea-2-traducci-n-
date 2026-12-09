@@ -116,7 +116,7 @@ func runPatch(iso,dlc,out string,update Update)(result string,err error){
   for _,ok:=range seen{if !ok{return "",errors.New("Inventario DLC incompleto")}}
  }
  stage,e:=os.MkdirTemp(out,".disgaea2-");if e!=nil{return "",e};defer func(){if err!=nil{os.RemoveAll(stage)}}()
- name:="Disgaea 2 - Espanol (RC12F Desarrollo)"
+ name:="Disgaea 2 - Espanol (RC12P Desarrollo)"
  if len(files)>0{name+=" + DLC"}
  dest:=filepath.Join(stage,"Disgaea 2 - Espanol.iso")
  update("Parcheando juego base...",12)
@@ -124,12 +124,14 @@ func runPatch(iso,dlc,out string,update Update)(result string,err error){
  if m.FontBase==nil{return "",errors.New("Falta la corrección tipográfica.")}
  update("Corrigiendo fuente v/z y dos puntos...",76)
  if e=applyFontISO(dest,*m.FontBase);e!=nil{return "",e}
- update("Integrando capítulos, prólogo y nombres...",78)
- if e=applyChapterISO(dest);e!=nil{return "",e}
+ update("Integrando capítulos y prólogo aprobados...",78)
+ if e=applyChapterISOWithoutNames(dest);e!=nil{return "",e}
+ update("Integrando los 22 rótulos completos RC12P...",80)
+ if e=applyNamesISO(dest);e!=nil{return "",e}
  if len(files)>0{
   d:=filepath.Join(stage,"ULJS00183");if e=os.Mkdir(d,0700);e!=nil{return "",e}
   if e=copyVerified(pb,filepath.Join(d,"PARAM.PBP"));e!=nil{return "",e}
-  for i,v:=range files{update(fmt.Sprintf("Parcheando DLC %d/18...",i+1),75+i*23/18);if e=applyDelta(v.file,filepath.Join(d,v.name),v.patch,nil);e!=nil{return "",e};if e=applyFontDLC(filepath.Join(d,v.name),v.patch,m.FontDLC);e!=nil{return "",e}}
+  for i,v:=range files{update(fmt.Sprintf("Parcheando DLC %d/18...",i+1),81+i*17/18);if e=applyDelta(v.file,filepath.Join(d,v.name),v.patch,nil);e!=nil{return "",e};if e=applyFontDLC(filepath.Join(d,v.name),v.patch,m.FontDLC);e!=nil{return "",e}}
  }
  // Never replace an existing output folder.
  for n:=0;n<10000;n++{
