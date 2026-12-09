@@ -24,7 +24,7 @@ Se leyó íntegramente el ZIP japonés aportado en el proyecto, no una reconstru
 | Créditos finales | Decisión expresa de dejarlos como estaban | AGENTS.md; conversación 05/12 |
 | 17 carátulas (13 Adell, 4 Axel) y FIN compartido | Integración solicitada; deltas conservados; no consta aprobación visual individual de las 17 ni prueba de todos los cierres | RC11U README, 08–09/12 |
 | Prólogo y z de «vez» RC12F | Aprobación registrada, delta exacto protegido; no reemplazar por RC12E o anteriores | rom_hacking/v94_rc12f_prologue/README.md; approved_prologue.json |
-| v/z de FontB y dos puntos RC11S/T | Correcciones solicitadas y código preservado; RC11S visual inconclusa, falta delta final y verificación de diálogos reales | RC11S QA_NATIVE y QA_PPSSPP_VISUAL_01; normalize_vz_colon.py |
+| v/z de FontB y dos puntos RC11S/T | Recuperación obligatoria del ajuste RC11T. Pruebas de v/z en diálogo diagnóstico reportadas en el antecedente aportado por el usuario; dos puntos comprobados estáticamente, captura en diálogo pendiente. No consta aprobación visual definitiva ni prueba sin omitir audio; faltan deltas finales. | RC11S QA_NATIVE, QA_PPSSPP_VISUAL_01, normalize_vz_colon.py y antecedente histórico aportado en conversación |
 | Etiquetas de interlocutores | Edición solicitada, name.txp provisional; no aprobada definitivamente | RC12F README; AGENTS.md |
 | GUI de RC11T, diseño visual acordado, EXE x64 autónomo | Requisito obligatorio; usuario rechazó un diseño previo distinto del acordado; conservar flujo y apariencia, no sustituir por actualizador incremental | AGENTS.md; conversaciones 08–09/12 |
 | ISO japonesa, 18 DLC opcionales, una ejecución, salida nueva, hashes y versiones recuperables | Requisitos permanentes de entrega | AGENTS.md; conversación 09/12 |
@@ -55,3 +55,21 @@ Comparación GitHub con la base canónica: V91-P02, V92-P06, cuatro ramas parale
 7. Compilar el EXE x64 GUI autónomo, probar Windows y PPSSPP con la ISO completa y con/sin DLC; publicar versión reproducible y sus hashes. No liberar antes de completar esas comprobaciones.
 
 Estado: **preflight original y rangos de origen verificados; deltas narrativos/fuente y compilación todavía pendientes.** No se inventó un manifiesto, no se marcó ninguna nueva aprobación ni se alteró una rama histórica. `release_allowed=false`.
+
+## Adenda — pruebas tipográficas RC11S/RC11T recuperadas del antecedente histórico
+
+El usuario aportó un informe histórico que complementa la primera prueba inconclusa registrada en QA_PPSSPP_VISUAL_01.json. El informe describe una ejecución posterior en PPSSPP 1.20.4 con una copia diagnóstica que omitía la inicialización del recurso de sonido ausente. No se disponen aquí de las capturas, hashes de esa copia ni del EXE RC11T para reproducir esa ejecución. Clasificación: evidencia histórica reportada, no prueba nueva ni aprobación explícita.
+
+| Componente | Resultado reportado | Contraste con el código RC11T |
+|---|---|---|
+| v | RC11S y RC11T: «verdad» y «vas» en «Oye, ¿de verdad vas a hacerlo?»; sin desbordamiento apreciable en RC11S | Caja de tinta 8×10 a 7×9 px; celdas 2519 y 2543 |
+| z | RC11T: «carbonizado» | Caja de tinta 7×10 a 7×9 px; celdas 2520 y 2544 |
+| : | Corrección comprobada en fuente nativa; captura en diálogo pendiente | Celda 2521: desplazamiento de 2 px hacia abajo, caja de tinta 3×9 px conservada |
+| Minúsculas de referencia | a, e, n, o, s, u | La rutina también coteja c, m, w, x; caja nativa (0,4,6,12) |
+| Resto de atlas | 2587 glifos conservados | 2592 celdas totales menos cinco modificadas; igualdad de las restantes exigida por el código |
+
+Fuente inspeccionada: rom_hacking/v94_rc11t_font/normalize_vz_colon.py, blob cd15de4f558d5892e5c7fb5c27f2b49af91fd035. El código conserva las tablas fontB.fnt y fontB.ftd y demás recursos START, modifica únicamente FontB0001.txp y exige roundtrip de compresión. La normalización se refiere a la caja visible de tinta, no a convertir la fuente proporcional en monoespaciada. Los valores de métrica nativa permanecen intactos. Las pruebas visuales de la copia diagnóstica no sustituyen el arranque normal con sonido, las pruebas de los cinco grupos DLC ni la comprobación de los dos puntos en juego.
+
+Acción de recuperación: aplicar primero fix_vz.py de RC11S y después normalize_vz_colon.py de RC11T, con los recursos RC11O y DLC combinados auténticos. No retroceder a las dimensiones RC11S. Regenerar y verificar los deltas de fuente base y DLC, sin cambiar maestro, renderer, espaciado ni paginación. No incorporar el bypass de audio al EXE final. Mantener separado el glifo z gráfico del prólogo RC12F del glifo z de FontB RC11T.
+
+Nota de trazabilidad: el informe histórico aportado no incluye las imágenes ni los binarios referidos; no se afirma haberlos inspeccionado o ejecutado en esta sesión. Tampoco se ha vuelto a ejecutar aquí la verificación de la ISO y los rangos consignada en la entrada previa; sus afirmaciones quedan como antecedente pendiente de corroboración con registros de ejecución accesibles. release_allowed=false.
