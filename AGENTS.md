@@ -39,3 +39,15 @@ Conservar la base canónica original y continuar desde `rom_hacking/v94_rc08/REA
 ### Continuidad RC09: sustitución por intervención
 
 Usar `rom_hacking/v94_rc09/runtime_overlay.py` como modelo de referencia del despacho por identidad del registro y cursor exacto. Los 33 planes de referencia y 248 enlaces de controles no son integración nativa; no incrementar la cobertura de 1035 hasta instalar y probar el hook MIPS y validar sus resultados. Conservar bytes opacos, acciones de menú, paginación proporcional, banco en disco y maestro completo. Mantener la rama canónica original intacta.
+
+
+## Publicación y recuperación obligatorias de cada parcheador acumulativo
+
+Instrucción permanente del usuario (2026-12-09): cada petición de parcheador implica una nueva compilación acumulativa autónoma, siguiendo la interfaz y el flujo de RC11T. No entregar un actualizador incremental como sustituto.
+
+- Antes de modificar nada, recuperar la última versión acumulativa auténtica desde GitHub, comprobar su SHA-256, su manifiesto y sus recursos de compilación. No reiniciar desde una base anterior ni perder cambios aprobados.
+- Cada entrega debe incluir un único EXE Windows x64 autónomo, que tome la ISO japonesa original y, opcionalmente, los 18 DLC originales, sin dependencias ni pasos adicionales.
+- Publicar el código fuente y las instrucciones reproducibles en GitHub. Conservar el EXE de cada versión mediante una release versionada (marcar prerelease si es candidata) y los recursos de compilación necesarios para recuperar el mismo acumulado: manifiestos, deltas propios y hashes, o un procedimiento de reconstrucción verificado a partir de originales aportados por el usuario. No publicar ISO, EDAT originales ni otros recursos comerciales completos. Respetar permisos y licencias; si un recurso no puede publicarse, conservar una ruta de recuperación autorizada y documentada.
+- Registrar SHA-256 y tamaño del EXE, commit de origen, inventario de recursos, resultados de compilación y pruebas, y enlace de descarga permanente. Comprobar que el archivo publicado es descargable y coincide con el hash local antes de declarar una entrega completada. No usar un artefacto temporal de Actions como única copia de recuperación.
+- Mantener todas las versiones anteriores recuperables. Actualizar el índice de versiones y el estado de la última compilación acumulativa al publicar cada nueva candidata. No mover una etiqueta o sustituir una release histórica.
+- Si faltan recursos, no se puede recuperar el acumulado o no se puede publicar el binario, indicar el bloqueo concreto y no fingir una compilación ni una publicación. Si faltan pruebas de ejecución, distinguir compilación experimental de release definitiva y respetar los requisitos de QA anteriores.
