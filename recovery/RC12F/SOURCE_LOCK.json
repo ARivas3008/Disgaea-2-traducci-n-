@@ -1,0 +1,4168 @@
+{
+  "version": "RC12F",
+  "role": "canonical development recovery checkpoint, not certified cumulative EXE",
+  "source_commit": "df1f1f00a5efa676575e988f4b34371be26559fe",
+  "source_tree": "df1f1f00a5efa676575e988f4b34371be26559fe",
+  "files": [
+    {
+      "path": ".github/workflows/dialogue-layout-regression.yml",
+      "git_blob": "4d45efe7a7727c8012a2cf72e071445fc0d1f76b",
+      "bytes": 387
+    },
+    {
+      "path": ".github/workflows/rc10-source-bundle.yml",
+      "git_blob": "9854fdc100e4ce03de85de0f555c173d0904a1df",
+      "bytes": 1780
+    },
+    {
+      "path": ".github/workflows/rc11-source-bundle.yml",
+      "git_blob": "6615b4dd8e07fc4400e7caf2c389b0f95b756635",
+      "bytes": 1740
+    },
+    {
+      "path": "AGENTS.md",
+      "git_blob": "b5eb12e074949f6bd745ce7c96dc9910010a1fc0",
+      "bytes": 9897
+    },
+    {
+      "path": "BASE_CANONICA.md",
+      "git_blob": "32022485e5470f8b4c4ddec1b080892f6780ceac",
+      "bytes": 2881
+    },
+    {
+      "path": "README.md",
+      "git_blob": "d4677db05c44f63fbb3abadcf65f13b8fbc616fa",
+      "bytes": 7444
+    },
+    {
+      "path": "audits/ANM_ATLAS_ESTATICO_20261204.md",
+      "git_blob": "e7a2cac408a3bb9fcea2d954d8e8d821bda9f560",
+      "bytes": 3037
+    },
+    {
+      "path": "audits/AVANCE_ANM_02_20261204.tsv",
+      "git_blob": "e9561e445e69271491862c41ce720daeea8a0173",
+      "bytes": 1146
+    },
+    {
+      "path": "audits/AVANCE_ANM_03_20261204.tsv",
+      "git_blob": "e4545bc212a936c1b67c369de719076400b92ec4",
+      "bytes": 1592
+    },
+    {
+      "path": "audits/AVANCE_ANM_04_20261204.tsv",
+      "git_blob": "8dc494867f4543755176bf61ed3121f8c1ad496d",
+      "bytes": 1079
+    },
+    {
+      "path": "audits/AVANCE_ANM_05_20261204.tsv",
+      "git_blob": "df4f1e36b9c2afa6caecaa1ed125dcf6da863a1f",
+      "bytes": 1250
+    },
+    {
+      "path": "audits/AVANCE_ANM_06_20261204.tsv",
+      "git_blob": "5d2768b8d195d8de3504e8c7640d7319e01ed3d6",
+      "bytes": 992
+    },
+    {
+      "path": "audits/AVANCE_ANM_07_20261204.tsv",
+      "git_blob": "341f22bc460d6b4edb0d2723b0d1aeadbfe436cb",
+      "bytes": 1377
+    },
+    {
+      "path": "audits/AVANCE_ANM_20261204.tsv",
+      "git_blob": "f330197cfb583f027d68c571d34c63b5dde5f5f0",
+      "bytes": 1595
+    },
+    {
+      "path": "audits/DLC_VISUAL_01.md",
+      "git_blob": "242c07e18e7fb760e43b6e9608ce64c1811fd04f",
+      "bytes": 2251
+    },
+    {
+      "path": "audits/EDICION_VISUAL_NATIVA_01.md",
+      "git_blob": "d303da51ea1e9d10225bfd2331a91759af6fc99d",
+      "bytes": 2308
+    },
+    {
+      "path": "audits/EDICION_VISUAL_NATIVA_02.md",
+      "git_blob": "a5a7c2e3f4bf7304601c9127a6bc9be6d53e1a26",
+      "bytes": 2391
+    },
+    {
+      "path": "audits/EDICION_VISUAL_NATIVA_03.md",
+      "git_blob": "ac4775f5b5cb41b1b8e32feabcf2a7332d348819",
+      "bytes": 1658
+    },
+    {
+      "path": "audits/EDICION_VISUAL_NATIVA_04.md",
+      "git_blob": "4646e02c27cc1c1ecbb338d2400c022b9137feee",
+      "bytes": 1754
+    },
+    {
+      "path": "audits/MANIFIESTO_PENDIENTES_V91_P02.tsv",
+      "git_blob": "9e85afaeced8d36be7649df0b96f30a1ef9bc362",
+      "bytes": 2205
+    },
+    {
+      "path": "audits/PUBLICACION_PENDIENTE_V91_P02.md",
+      "git_blob": "1c832855c97655dfba8744339c6886ebd9e525f0",
+      "bytes": 1139
+    },
+    {
+      "path": "audits/RECUPERACION_ISO_ULJS00183_20261204.md",
+      "git_blob": "c39bbf9c6e2e08bfa3afc9dcfc3ddf2eb244cd64",
+      "bytes": 3914
+    },
+    {
+      "path": "audits/recuperacion/AVANCE.tsv",
+      "git_blob": "655220df66f893b8a0117647139db61ab526671e",
+      "bytes": 1594
+    },
+    {
+      "path": "audits/recuperacion/INSCRIPCIONES.tsv",
+      "git_blob": "648d386a987508fb31f6477d1082b77a4e48d412",
+      "bytes": 983
+    },
+    {
+      "path": "audits/recuperacion/PMF.tsv",
+      "git_blob": "b9f2031cc60945ad0dc3384edb7176b287cac322",
+      "bytes": 637
+    },
+    {
+      "path": "audits/recuperacion/README.md",
+      "git_blob": "ed619b106775da1103c6eba6e914c2429e753da8",
+      "bytes": 1009
+    },
+    {
+      "path": "audits/recuperacion/SONIDO_EXTENTS.tsv",
+      "git_blob": "b339c45f70df57bdab9b7d4bf770528de5339daf",
+      "bytes": 397
+    },
+    {
+      "path": "docs/PROMPT_CONTINUIDAD_V91_P02.md",
+      "git_blob": "6b9b449672c60087ba896b44037e458a48c81836",
+      "bytes": 5346
+    },
+    {
+      "path": "mapping/ACTIVACION_DLC_V14.tsv",
+      "git_blob": "a43e08895eeab362773c3b4970582b4371496886",
+      "bytes": 41943
+    },
+    {
+      "path": "mapping/ACTIVACION_DOCUMENTAL_V14.tsv",
+      "git_blob": "c6a620252c7f14c54360b1bb3cfc45c47bc643ae",
+      "bytes": 498899
+    },
+    {
+      "path": "mapping/ACTIVACION_PENDIENTES_V14.tsv",
+      "git_blob": "11a589a125aee70deaf6b065922f006339d12af7",
+      "bytes": 228230
+    },
+    {
+      "path": "mapping/ACTIVACION_RESUMEN_V14.json",
+      "git_blob": "e6bf3c0dcd5b6321e542c34b19a83bb5c6fd9105",
+      "bytes": 597
+    },
+    {
+      "path": "mapping/ATRIBUCIONES_HEREDADAS_V19.tsv",
+      "git_blob": "a0fad8d13834504bfba10973f51e2900b8584698",
+      "bytes": 332781
+    },
+    {
+      "path": "mapping/ATRIBUCIONES_HEREDADAS_V20.tsv",
+      "git_blob": "034df8b2a72d1066fb84fbbe0d02fa8bfbc97719",
+      "bytes": 578450
+    },
+    {
+      "path": "mapping/DISGAEA2_DLC_section_map.csv",
+      "git_blob": "8652611540d33c5614281a28d79d77b122b293d4",
+      "bytes": 3803
+    },
+    {
+      "path": "mapping/DISGAEA2_EXTRA_clasificacion_narrativa_V5.tsv",
+      "git_blob": "9c3a17578d16c004cfcc95e0075e77dcb509232e",
+      "bytes": 193962
+    },
+    {
+      "path": "mapping/DISGAEA2_EXTRA_clasificacion_narrativa_V6.tsv",
+      "git_blob": "31282784c568a9db982c06d11ccbf85267510a52",
+      "bytes": 227042
+    },
+    {
+      "path": "mapping/DISGAEA2_EXTRA_clasificacion_narrativa_V7.tsv",
+      "git_blob": "08443e9a75ceeceeb4313626b1255047f42659f0",
+      "bytes": 414230
+    },
+    {
+      "path": "mapping/DISGAEA2_EXTRA_clasificacion_narrativa_V8.tsv",
+      "git_blob": "0113564d0557409907d1bc3a4dc6155aed85952c",
+      "bytes": 454756
+    },
+    {
+      "path": "mapping/DISGAEA2_EXTRA_clasificacion_narrativa_V9.tsv",
+      "git_blob": "32ba00d129946f34f499fd943040ebd5a374797e",
+      "bytes": 473176
+    },
+    {
+      "path": "mapping/DISGAEA2_catalogo_identificadores_V10.tsv",
+      "git_blob": "919c7131e0e5daee5db48f6ac9ed10b9a6b777e3",
+      "bytes": 28448
+    },
+    {
+      "path": "mapping/DISGAEA2_correspondencias_globales_V4.tsv",
+      "git_blob": "a42151851e40845424ee4b202370790180d94ecb",
+      "bytes": 113157
+    },
+    {
+      "path": "mapping/DISGAEA2_interlocutores_V10.tsv",
+      "git_blob": "d9a5692139da4f43574491997107fbd5796af40d",
+      "bytes": 1011687
+    },
+    {
+      "path": "mapping/DISGAEA2_interlocutores_V12.tsv",
+      "git_blob": "6963f71f995f9180c6c5d6ab6672159a416ec49b",
+      "bytes": 1043594
+    },
+    {
+      "path": "mapping/DISGAEA2_section_map.csv",
+      "git_blob": "38cd6052e303b0b63c476b13a8174d7ca0bb9b9d",
+      "bytes": 46239
+    },
+    {
+      "path": "mapping/DISGAEA2_section_map_V31.tsv",
+      "git_blob": "6e549f93c219f5dc60e0506f24d3f108b955f8ae",
+      "bytes": 142213
+    },
+    {
+      "path": "mapping/DLC_COBERTURA_PENDIENTES_V15.tsv",
+      "git_blob": "a306f0c29b0bf41db4dcdac41e2f7a5cae55b9df",
+      "bytes": 8469
+    },
+    {
+      "path": "mapping/DLC_COBERTURA_RESUMEN_V15.json",
+      "git_blob": "a37a7aeef105bdca05664f0a4d0c8ba3471b363f",
+      "bytes": 316
+    },
+    {
+      "path": "mapping/DLC_INTERLOCUTORES_V18.tsv",
+      "git_blob": "a535d3fe69760bdb1e15bb3cabeed7a99651e35c",
+      "bytes": 8877
+    },
+    {
+      "path": "mapping/EJEMPLOS_ACTIVACION_V13.tsv",
+      "git_blob": "d07183398e301c0d980daaff6ba5b4460e9fc58a",
+      "bytes": 649
+    },
+    {
+      "path": "mapping/INFORME_ACTIVACION_V13.md",
+      "git_blob": "91d65927ca2a14d73b549cc937bd76344d1e5969",
+      "bytes": 2815
+    },
+    {
+      "path": "mapping/INFORME_ACTIVACION_V14.md",
+      "git_blob": "e9bfd4b4e15e00ae900587b80bf9f206114969ba",
+      "bytes": 3030
+    },
+    {
+      "path": "mapping/INFORME_ATRIBUCIONES_HEREDADAS_V19.md",
+      "git_blob": "2f3676480f2f47748765ef1278bdf910deabafee",
+      "bytes": 2883
+    },
+    {
+      "path": "mapping/INFORME_ATRIBUCIONES_HEREDADAS_V20.md",
+      "git_blob": "7871c1ff65eebb60416b505d98b3dc4cbeabc734",
+      "bytes": 3303
+    },
+    {
+      "path": "mapping/INFORME_CERTIFICACION_V21.md",
+      "git_blob": "b52d283f475269b2e9a5fc77e038a1cae3590592",
+      "bytes": 3347
+    },
+    {
+      "path": "mapping/INFORME_CLASIFICACION_NARRATIVA_V5.md",
+      "git_blob": "816fa24e2407695502bc2b5a849be38091921406",
+      "bytes": 2624
+    },
+    {
+      "path": "mapping/INFORME_CLASIFICACION_NARRATIVA_V6.md",
+      "git_blob": "d5e22947b75d2ad8f83ee4d1ac8c7aebbb08e790",
+      "bytes": 3015
+    },
+    {
+      "path": "mapping/INFORME_CLASIFICACION_NARRATIVA_V7.md",
+      "git_blob": "9364f0342629aa32ec670e4b36916004f6445b18",
+      "bytes": 2444
+    },
+    {
+      "path": "mapping/INFORME_CLASIFICACION_NARRATIVA_V8.md",
+      "git_blob": "cd9a809ecb5bb2861c49360fe179bc0d56b715fc",
+      "bytes": 2767
+    },
+    {
+      "path": "mapping/INFORME_CLASIFICACION_NARRATIVA_V9.md",
+      "git_blob": "202f7d42216efe78d2b3315bec76344f7334b242",
+      "bytes": 3912
+    },
+    {
+      "path": "mapping/INFORME_COBERTURA_DLC_V15.md",
+      "git_blob": "13d4ba291ba18f9eb0f13b58575b5b628f75340f",
+      "bytes": 1696
+    },
+    {
+      "path": "mapping/INFORME_INTERLOCUTORES_V10.md",
+      "git_blob": "a7c50d906d6de61b0f270a041009429c3db7aa1f",
+      "bytes": 3798
+    },
+    {
+      "path": "mapping/INFORME_INTERLOCUTORES_V11.md",
+      "git_blob": "c6bb74c23f8afb79cb183a6cb2526d5d4386f5a5",
+      "bytes": 2220
+    },
+    {
+      "path": "mapping/INFORME_INTERLOCUTORES_V12.md",
+      "git_blob": "01a1397a180c1cecee180f7af9de4f11abbaaedf",
+      "bytes": 3216
+    },
+    {
+      "path": "mapping/INFORME_INTERLOCUTORES_V18.md",
+      "git_blob": "9670779c45d2a5dbcf27a5340dbbba41f454c880",
+      "bytes": 2632
+    },
+    {
+      "path": "mapping/INFORME_INTERLOCUTORES_V75.md",
+      "git_blob": "cd15462139dfaddcaa25a6b3bc67cfef3424c72e",
+      "bytes": 4200
+    },
+    {
+      "path": "mapping/INFORME_INTERLOCUTORES_V76.md",
+      "git_blob": "0565e5fa243099c8a93618867732281670aaa24c",
+      "bytes": 3311
+    },
+    {
+      "path": "mapping/INTERLOCUTORES_ANCLAS_05_V18.tsv",
+      "git_blob": "5cb244f3d46272abf044b39ed6cb5da06f4d5407",
+      "bytes": 59589
+    },
+    {
+      "path": "mapping/INTERLOCUTORES_PENDIENTES_V10.tsv",
+      "git_blob": "ecf811d4d806bb465c5c84da0ec4a4b5b1ff23ab",
+      "bytes": 68254
+    },
+    {
+      "path": "mapping/INTERLOCUTORES_PENDIENTES_V11.tsv",
+      "git_blob": "99bb5983edac717f5960b8a5695ea6a65e5d336c",
+      "bytes": 12585
+    },
+    {
+      "path": "mapping/INTERLOCUTORES_PENDIENTES_V12.tsv",
+      "git_blob": "d246c6fb07c54d4e8a936a9caf3859e0321e28b3",
+      "bytes": 198
+    },
+    {
+      "path": "mapping/INTERLOCUTORES_REVISION_V11.tsv",
+      "git_blob": "19eca55605c85d2d3d6ecd79b446831d92cd46d5",
+      "bytes": 133962
+    },
+    {
+      "path": "mapping/INTERLOCUTORES_REVISION_V12.tsv",
+      "git_blob": "635bbf7bed3b151eb55b9bd99cf338350d33ef35",
+      "bytes": 141666
+    },
+    {
+      "path": "mapping/INTERLOCUTORES_SEGMENTOS_V11.tsv",
+      "git_blob": "91641cfc69aa3d0213b45be41cf3073a7d8a52dc",
+      "bytes": 3734
+    },
+    {
+      "path": "mapping/JUECES_Y_PANTALLA_V21.tsv",
+      "git_blob": "2dbaf5431135420b40b71248f716f207a18c561a",
+      "bytes": 5573
+    },
+    {
+      "path": "mapping/RESOLUCION_12_V21.tsv",
+      "git_blob": "9b4c800918704f0610376af7d870981a59acb6b4",
+      "bytes": 1862
+    },
+    {
+      "path": "mapping/REVISION_BINARIA_V8.tsv",
+      "git_blob": "d6cdd1f0a745f845473af3136a2e56232d93080b",
+      "bytes": 16022
+    },
+    {
+      "path": "mapping/REVISION_NARRATIVA_V6.tsv",
+      "git_blob": "361ce1599fa6e6abdb27f1296482aed279072862",
+      "bytes": 72009
+    },
+    {
+      "path": "mapping/REVISION_NARRATIVA_V7.tsv",
+      "git_blob": "9266956bf2d9ecb9cf36d4accccfa6e71b3a9763",
+      "bytes": 10688
+    },
+    {
+      "path": "mapping/SELECTORES_RESTANTES_V21.tsv",
+      "git_blob": "c4c888afb8b1ef01efc37f2b76ab403e97f6bb9e",
+      "bytes": 130658
+    },
+    {
+      "path": "mapping/V71_COLA_INTERLOCUTORES_ACTIVACION.tsv",
+      "git_blob": "ca40e3d0d93c77142778c2bfac269c8c7f84de42",
+      "bytes": 136348
+    },
+    {
+      "path": "mapping/V72_ACTIVACION_FINALES.tsv",
+      "git_blob": "6b8040a814747ff6e9b3b7db0395e5f5131cbf1c",
+      "bytes": 983
+    },
+    {
+      "path": "mapping/V72_INTERLOCUTORES_CANDIDATOS.tsv",
+      "git_blob": "1043f2b1f7e570e8721f481f7aba0e19e26ef920",
+      "bytes": 41110
+    },
+    {
+      "path": "mapping/V73_ACTIVACION_PROTAGONISTAS.tsv",
+      "git_blob": "484bd10d8a680c1630079ddc09b50f43e96ed94b",
+      "bytes": 3374
+    },
+    {
+      "path": "mapping/V73_INTERLOCUTORES_RESIDUALES.tsv",
+      "git_blob": "401ad2f10c69711284e770030584cf24f6f0735e",
+      "bytes": 77253
+    },
+    {
+      "path": "mapping/V74_INTERLOCUTORES_CHAR_NATIVO.tsv",
+      "git_blob": "7d7d8e50dbba5f8bdfb165f75e96e24a19b7dfba",
+      "bytes": 70948
+    },
+    {
+      "path": "mapping/V74_SEIS_REFERENCIAS_0C.tsv",
+      "git_blob": "889dac3ca7fab9d35507d4ba30bb8d5c6c42c210",
+      "bytes": 962
+    },
+    {
+      "path": "mapping/V75_INTERLOCUTORES_164.tsv",
+      "git_blob": "a54922c6fa6e385e847bc86ab85951911ff97c0d",
+      "bytes": 79276
+    },
+    {
+      "path": "mapping/V75_INTERLOCUTORES_CONSOLIDADO_1038.tsv",
+      "git_blob": "95d8c8f53c16d3a3553ceed469de1c0694e94ec2",
+      "bytes": 162750
+    },
+    {
+      "path": "mapping/V76_CORROBORACION_1038.tsv",
+      "git_blob": "cb73a50439f821eb78ee2fa9ca906bc192cac5d0",
+      "bytes": 264385
+    },
+    {
+      "path": "patcher/rc12f_graphics_updater/README.md",
+      "git_blob": "65ba50efd822a560dae0fc9f885b0a602fde624c",
+      "bytes": 2669
+    },
+    {
+      "path": "patcher/rc12f_graphics_updater/core.go",
+      "git_blob": "6118f28fc290f1524c30666546be9b425f13cc58",
+      "bytes": 3811
+    },
+    {
+      "path": "patcher/rc12f_graphics_updater/core_test.go",
+      "git_blob": "5d8e02358a73715a7510bd6c86a9ba1d52e2dae9",
+      "bytes": 1319
+    },
+    {
+      "path": "patcher/rc12f_graphics_updater/go.mod",
+      "git_blob": "032af698fa61cbf2ef67c234edd58808d842eacc",
+      "bytes": 40
+    },
+    {
+      "path": "patcher/rc12f_graphics_updater/graphics.json",
+      "git_blob": "29c3631e369c97861009737212ca746fbe445436",
+      "bytes": 218035
+    },
+    {
+      "path": "patcher/rc12f_graphics_updater/main_windows.go",
+      "git_blob": "f49ae4cd55cb07edcedbe4d1ad5b59a3e7a5d3bd",
+      "bytes": 2107
+    },
+    {
+      "path": "patcher/rc12f_graphics_updater/publish_nonwindows.go",
+      "git_blob": "9a1c9b66224b43a09e3795cbef91ec902dfd3188",
+      "bytes": 152
+    },
+    {
+      "path": "patcher/windows/BUILD_RC12F_STATUS.md",
+      "git_blob": "3093bf3489bde6d4b35ea7291e966b067e803629",
+      "bytes": 2187
+    },
+    {
+      "path": "patcher/windows/QA_BETA.json",
+      "git_blob": "25a0650caff1ffda7d0dd30f8182ad3aa094e54c",
+      "bytes": 4374
+    },
+    {
+      "path": "patcher/windows/assets/approved_prologue.json",
+      "git_blob": "22eb70aa119a55751edc4b840bcbee7c392efcb7",
+      "bytes": 56464
+    },
+    {
+      "path": "patcher/windows/assets/chapter_overlay.json",
+      "git_blob": "e22cd4dbb5510da887af06bdd0945ea25df0c110",
+      "bytes": 219503
+    },
+    {
+      "path": "patcher/windows/chapter_overlay.go",
+      "git_blob": "3bf1a529da83df31a2ea7ed67c8353d17f43f558",
+      "bytes": 4240
+    },
+    {
+      "path": "patcher/windows/engine.go",
+      "git_blob": "47ed31c04faae8db48d1123f3d63f1af170ec710",
+      "bytes": 7232
+    },
+    {
+      "path": "patcher/windows/engine_test.go",
+      "git_blob": "3e8d241a69661882cea4adf534d0a7e979e41fd1",
+      "bytes": 2334
+    },
+    {
+      "path": "patcher/windows/font_overlay.go",
+      "git_blob": "1e5f78bcc94f7442b21a4832e7210e8e647dafc8",
+      "bytes": 3324
+    },
+    {
+      "path": "patcher/windows/font_overlay_test.go",
+      "git_blob": "b82d6e4d4fd77fac067c5fc6c7927f6a33dccf9b",
+      "bytes": 877
+    },
+    {
+      "path": "patcher/windows/main_windows.go",
+      "git_blob": "15047bdbc37a224e9ac28420a5ef1237dc929350",
+      "bytes": 11285
+    },
+    {
+      "path": "patcher/windows/make_delta.py",
+      "git_blob": "39e7b83b7a2943f16e52bd2c8b7aa40ba8e69ea4",
+      "bytes": 3953
+    },
+    {
+      "path": "patcher/windows/merge_dlc.py",
+      "git_blob": "cd9c1a350f9fa61762dc5de12c8e7a690bd46918",
+      "bytes": 5439
+    },
+    {
+      "path": "patcher/windows/recover_rc11t.py",
+      "git_blob": "3821ac150086b21104831a1f1c142c4b870b8287",
+      "bytes": 7654
+    },
+    {
+      "path": "releases/QA_CARATULAS_V93_U07.json",
+      "git_blob": "2f37b8c01fd7f7ce5b3a0ca772af254432e56730",
+      "bytes": 3497
+    },
+    {
+      "path": "releases/QA_RECUPERACION_V93_U05.json",
+      "git_blob": "2607c552729c0a3f108646025cd54f1064358636",
+      "bytes": 2178
+    },
+    {
+      "path": "releases/QA_V94_RC02_RUNTIME.json",
+      "git_blob": "5c09feb13ef451cf0ff48564bdc598894511c88b",
+      "bytes": 1830
+    },
+    {
+      "path": "releases/consolidar_v93_u04.py",
+      "git_blob": "2347c2e3fc92ee42c3242360b51878e7a1d7e3a4",
+      "bytes": 70318
+    },
+    {
+      "path": "rom_hacking/start_jp/.gitignore",
+      "git_blob": "a7e6bdad86646e9f83b06bedbe3f88ba2527a545",
+      "bytes": 81
+    },
+    {
+      "path": "rom_hacking/start_jp/README.md",
+      "git_blob": "6c37fbab2d288841064c0baa5a64db0f91014108",
+      "bytes": 6170
+    },
+    {
+      "path": "rom_hacking/start_jp/apply_probe.py",
+      "git_blob": "6d9cc0941c3ca13953bfbeb9a90fc7ab1eccb5b5",
+      "bytes": 1479
+    },
+    {
+      "path": "rom_hacking/start_jp/probe_delta.json",
+      "git_blob": "ab7f242fbcadab7732d499b773971c2358a0ce3d",
+      "bytes": 2236
+    },
+    {
+      "path": "rom_hacking/start_jp/start_jp_tool.py",
+      "git_blob": "374b7923c06cb05fd672e0527442fd33ecb3d74f",
+      "bytes": 8212
+    },
+    {
+      "path": "rom_hacking/start_jp/validacion.json",
+      "git_blob": "e75ba82db006d3b97d34a3f05533a9da7935cb2f",
+      "bytes": 29444
+    },
+    {
+      "path": "rom_hacking/v92_c01/QA.json",
+      "git_blob": "7e67b99a1447281f7e2cf5c844d07e2fa509d519",
+      "bytes": 1764
+    },
+    {
+      "path": "rom_hacking/v92_c01/README.md",
+      "git_blob": "13ee280ab7f7148cfb24eb2520dc1b6f5f233c07",
+      "bytes": 2264
+    },
+    {
+      "path": "rom_hacking/v92_c01/consolidate.py",
+      "git_blob": "071a4f7113e62b9a8da247ffcc6b93f28bad85f9",
+      "bytes": 3318
+    },
+    {
+      "path": "rom_hacking/v92_c02/COVERAGE.json",
+      "git_blob": "f6c080f32e47defc6a411f0f625a6e32021696ca",
+      "bytes": 371832
+    },
+    {
+      "path": "rom_hacking/v92_c02/PLAN.json",
+      "git_blob": "4953ce851bc09393586efb7447ea69750f12194a",
+      "bytes": 48349
+    },
+    {
+      "path": "rom_hacking/v92_c02/QA.json",
+      "git_blob": "ec3e210f5e202c80dba6a0b7d4a20233a962eedd",
+      "bytes": 3378
+    },
+    {
+      "path": "rom_hacking/v92_c02/README.md",
+      "git_blob": "4cd860807ba7f413d1ac6d2d30863ad98342902f",
+      "bytes": 2145
+    },
+    {
+      "path": "rom_hacking/v92_c02/rebuild_c02.py",
+      "git_blob": "b69470e32b59e842909655f2d79e3f5f02ac9a68",
+      "bytes": 6137
+    },
+    {
+      "path": "rom_hacking/v92_c03/COVERAGE.json",
+      "git_blob": "de430ba898438a95347fb756055ab11a8786e3c5",
+      "bytes": 370491
+    },
+    {
+      "path": "rom_hacking/v92_c03/PLAN.json",
+      "git_blob": "2495502ff711df8e03c3d12ed936a11a10a7eec8",
+      "bytes": 52421
+    },
+    {
+      "path": "rom_hacking/v92_c03/QA.json",
+      "git_blob": "3585c57d63e174119092f291422a547d5723f01c",
+      "bytes": 1659
+    },
+    {
+      "path": "rom_hacking/v92_c03/README.md",
+      "git_blob": "d5ce3e173fa8ce96527ebdd123fd4ee662ed2f02",
+      "bytes": 1710
+    },
+    {
+      "path": "rom_hacking/v92_c04_b/COVERAGE.json",
+      "git_blob": "c48af2d8ab0769050427e8588fa7aa36aa0bcb55",
+      "bytes": 394979
+    },
+    {
+      "path": "rom_hacking/v92_c04_b/QA.json",
+      "git_blob": "317a7590a28e3a830d00b79ef0f33aee2e7ebad7",
+      "bytes": 1720
+    },
+    {
+      "path": "rom_hacking/v92_c04_b/README.md",
+      "git_blob": "2a4b28998d944d99fdf4b54bb7e2df22e7bb2170",
+      "bytes": 1918
+    },
+    {
+      "path": "rom_hacking/v92_c05/EDITORIAL_CANDIDATES.json",
+      "git_blob": "d53c392bfab84b84e68313af6ffe357de5debe7d",
+      "bytes": 671781
+    },
+    {
+      "path": "rom_hacking/v92_c05/QA.json",
+      "git_blob": "f43f9cead4e8eebbc1a4360e7a45b1aa81b76042",
+      "bytes": 1631
+    },
+    {
+      "path": "rom_hacking/v92_c06/INVENTORY.json",
+      "git_blob": "6c6db71a5ded30fde1da2f473835ff21c8d0cb33",
+      "bytes": 146210
+    },
+    {
+      "path": "rom_hacking/v92_c06/MANIFEST_MODIFIED.json",
+      "git_blob": "9907793ac4d6900b2d4fd65c62041a6a08e98782",
+      "bytes": 74
+    },
+    {
+      "path": "rom_hacking/v92_c06/QA.json",
+      "git_blob": "ab495557409a0bffe90a4bb93f7451e8b714ae5c",
+      "bytes": 2150
+    },
+    {
+      "path": "rom_hacking/v92_c06/README.md",
+      "git_blob": "1964b65ae2b6c19459668868e195872b2ab599e8",
+      "bytes": 1334
+    },
+    {
+      "path": "rom_hacking/v92_c06/scope_guard.py",
+      "git_blob": "dae6a1234a4c39f497f963b0ae49c3c3e4135aa8",
+      "bytes": 1897
+    },
+    {
+      "path": "rom_hacking/v92_c08/DICTIONARY.json",
+      "git_blob": "3e5d7552370728e45a8c21787dbae7ec277970e3",
+      "bytes": 2026
+    },
+    {
+      "path": "rom_hacking/v92_c08/PLAN_SIMPLE.json",
+      "git_blob": "95afa8209370b1abeab8536bda3234b36d66d16e",
+      "bytes": 25897
+    },
+    {
+      "path": "rom_hacking/v92_c08/QA.json",
+      "git_blob": "f3b01de016465034e4ed84cc74e51193cb9652e3",
+      "bytes": 1565
+    },
+    {
+      "path": "rom_hacking/v92_c08/README.md",
+      "git_blob": "8673a771a2f5377294d131d7f6b3a0b62b383481",
+      "bytes": 1605
+    },
+    {
+      "path": "rom_hacking/v92_c08/SCOPE.json",
+      "git_blob": "550bf9cf7f9f90e02c10b830f87190a83d8abf76",
+      "bytes": 106408
+    },
+    {
+      "path": "rom_hacking/v92_c08/regenerate_raw.py",
+      "git_blob": "54150b8307803e4c9b4aeea638fb868f7c88b0d8",
+      "bytes": 8143
+    },
+    {
+      "path": "rom_hacking/v92_c09_c10/INVENTORY.json",
+      "git_blob": "9a497942dcdd640b17e36b6a50d86f17f75eb1f4",
+      "bytes": 274391
+    },
+    {
+      "path": "rom_hacking/v92_c09_c10/PLAN.json",
+      "git_blob": "e241cbcf3b6bd1598f36730f0c87995cbcc3b902",
+      "bytes": 30928
+    },
+    {
+      "path": "rom_hacking/v92_c09_c10/QA.json",
+      "git_blob": "c71961cdf211fdaf04650497097bc28bdc9a5808",
+      "bytes": 3721
+    },
+    {
+      "path": "rom_hacking/v92_c09_c10/README.md",
+      "git_blob": "7617a76bc36c2dddd1150fa1e52948039f031f08",
+      "bytes": 1795
+    },
+    {
+      "path": "rom_hacking/v92_c09_c10/START_PLAN.json",
+      "git_blob": "931b8020a5c6b4e30ee91d73e37963e9310777b8",
+      "bytes": 14200
+    },
+    {
+      "path": "rom_hacking/v92_c09_c10/apply_start_delta.py",
+      "git_blob": "7ea5fc7416229f11aefcbf75123d71224578388f",
+      "bytes": 4022
+    },
+    {
+      "path": "rom_hacking/v92_c09_c10/reinsert_complex.py",
+      "git_blob": "23fe84c970e54229024d24017884cfd5dd2d049a",
+      "bytes": 8634
+    },
+    {
+      "path": "rom_hacking/v92_c11_c13/ANALYZE_MENU.py",
+      "git_blob": "8ae06ac0f42925a2ab396f3e8bc935767ae5c439",
+      "bytes": 997
+    },
+    {
+      "path": "rom_hacking/v92_c11_c13/CONFLICTS.json",
+      "git_blob": "51c74bcc9efda3c9dc84461ef4750a5ab1e4bf9d",
+      "bytes": 1043
+    },
+    {
+      "path": "rom_hacking/v92_c11_c13/EVENT102.json",
+      "git_blob": "56bb635653a5dff5476b1300e711c6d6007e5e0e",
+      "bytes": 860
+    },
+    {
+      "path": "rom_hacking/v92_c11_c13/QA.json",
+      "git_blob": "955d2b30130ca5c25a6f6524256e1a89f0643772",
+      "bytes": 1528
+    },
+    {
+      "path": "rom_hacking/v92_c11_c13/README.md",
+      "git_blob": "c691c6d391cac79f5052abb2d7a4a0f2fc8ad592",
+      "bytes": 1930
+    },
+    {
+      "path": "rom_hacking/v92_c11_c13/SCOPE.json",
+      "git_blob": "6154d3321915ad4c5f2b267d32e6c4b79bbbad6a",
+      "bytes": 33175
+    },
+    {
+      "path": "rom_hacking/v92_p01/GAME_SCRIPT_ES_V92_P01.bin",
+      "git_blob": "68b65531c87d47b79f0414ca5f038a790bf81a87",
+      "bytes": 1100867
+    },
+    {
+      "path": "rom_hacking/v92_p01/NATIVE_PROBE_QA.json",
+      "git_blob": "dd115b9b835865d4cb5b173dc43a8d2d02723856",
+      "bytes": 1371
+    },
+    {
+      "path": "rom_hacking/v92_p01/QA_BINARY.json",
+      "git_blob": "de70ccfdc4ee37435032372cc9ca414c170e9822",
+      "bytes": 620
+    },
+    {
+      "path": "rom_hacking/v92_p01/README.md",
+      "git_blob": "dc6c5415035856cf22c0218c87e4eb62d39890ba",
+      "bytes": 2543
+    },
+    {
+      "path": "rom_hacking/v92_p01/compile_master.py",
+      "git_blob": "51c6b59d8779be6aeb6bd41453277436bef9d576",
+      "bytes": 9037
+    },
+    {
+      "path": "rom_hacking/v92_p02/InProgramTxtDB.dat",
+      "git_blob": "2fc4c2ae83471a660398d71f26a18c2698ce2a8f",
+      "bytes": 25600
+    },
+    {
+      "path": "rom_hacking/v92_p02/PATCH_PLAN.json",
+      "git_blob": "7b2daa644b2e5667c4baf9a97fec295e23b54eb4",
+      "bytes": 405051
+    },
+    {
+      "path": "rom_hacking/v92_p02/QA_LAYOUTS.json",
+      "git_blob": "4f2fc3d7d698e6df1bc6e791ada7524335a95f32",
+      "bytes": 2522
+    },
+    {
+      "path": "rom_hacking/v92_p02/QA_STATIC.json",
+      "git_blob": "69b51e11d499f3472f8bfb4bce3f655c04ed46ba",
+      "bytes": 1693
+    },
+    {
+      "path": "rom_hacking/v92_p02/README.md",
+      "git_blob": "eb274c2cf375119878f732a5dd583a802abe1840",
+      "bytes": 4703
+    },
+    {
+      "path": "rom_hacking/v92_p02/apply_native.py",
+      "git_blob": "01975dfa21829a73d28c58796fbd990f0b8b69a9",
+      "bytes": 7175
+    },
+    {
+      "path": "rom_hacking/v92_p02/reinsert_fixed.py",
+      "git_blob": "c3a0e6c0db6f576bebe91dc01aecaa0ba75d2ae9",
+      "bytes": 6304
+    },
+    {
+      "path": "rom_hacking/v92_p03/PAGE_PLAN.json",
+      "git_blob": "bbb11bc0c92789e6b96f31af24658c64e5a596a4",
+      "bytes": 3689
+    },
+    {
+      "path": "rom_hacking/v92_p03/PIXEL_PLAN.json",
+      "git_blob": "e9e96f5a61bc89c3aef30435e6dd5ee1a59adec7",
+      "bytes": 6806
+    },
+    {
+      "path": "rom_hacking/v92_p03/QA_PAGINATION.json",
+      "git_blob": "7a450003ed882612dd7e3db4d182e9192755a7cd",
+      "bytes": 1515
+    },
+    {
+      "path": "rom_hacking/v92_p03/QA_PIXEL.json",
+      "git_blob": "65fa87421eb26efa48ff2a59091b1690e88efce3",
+      "bytes": 1684
+    },
+    {
+      "path": "rom_hacking/v92_p03/QA_PROBE.json",
+      "git_blob": "58c5f9ea88a7b56755b77b53cd09d164c586ccb4",
+      "bytes": 1863
+    },
+    {
+      "path": "rom_hacking/v92_p03/README.md",
+      "git_blob": "2faf974b0faf65665999011a6f5265f5cceea880",
+      "bytes": 9388
+    },
+    {
+      "path": "rom_hacking/v92_p03/paginate_native.py",
+      "git_blob": "cf70c0800d863d8d2fbbc8e184889d41fa5b637f",
+      "bytes": 6866
+    },
+    {
+      "path": "rom_hacking/v92_p03/paginate_pixels.py",
+      "git_blob": "c5134f8066c5f16e11375fb97350a1fa05f373a9",
+      "bytes": 3002
+    },
+    {
+      "path": "rom_hacking/v92_p03/pagination_probe.py",
+      "git_blob": "c158d19aeb12ec64139de453873f1e98af8c95e9",
+      "bytes": 3389
+    },
+    {
+      "path": "rom_hacking/v92_p04/QA.json",
+      "git_blob": "428e1c955c27f8f2facc4b2175f327e2f80987f6",
+      "bytes": 3527
+    },
+    {
+      "path": "rom_hacking/v92_p04/README.md",
+      "git_blob": "0095213577a38d75194fa7b591a8cb17df4ddb78",
+      "bytes": 2313
+    },
+    {
+      "path": "rom_hacking/v92_p04/apply_layout.py",
+      "git_blob": "181ab8d2f3d9744a58fde6d66d386546ba9e6c00",
+      "bytes": 4681
+    },
+    {
+      "path": "rom_hacking/v92_p05/QA.json",
+      "git_blob": "11c297ab056725fee4dfeab5f8b656d41ffbc35b",
+      "bytes": 1487
+    },
+    {
+      "path": "rom_hacking/v92_p05/README.md",
+      "git_blob": "6c23128a9a33536d9e5e35bdf822355f0a552543",
+      "bytes": 2889
+    },
+    {
+      "path": "rom_hacking/v92_p05/batch_npc.py",
+      "git_blob": "2cf6a41041e7a733390116b4d9e830d2cd2230fe",
+      "bytes": 8674
+    },
+    {
+      "path": "rom_hacking/v92_p05_event101/EVENT101_PLAN.json",
+      "git_blob": "7f701d7b97b9bde0630e3bd44d7778bb98e424f1",
+      "bytes": 10282
+    },
+    {
+      "path": "rom_hacking/v92_p05_event101/QA_EVENT101.json",
+      "git_blob": "0397de016b73cf6cea4ee1d0d71d83a83022e7c5",
+      "bytes": 1821
+    },
+    {
+      "path": "rom_hacking/v92_p05_event101/README.md",
+      "git_blob": "e7bd1e7f2c7dc0adaf1a72bcfa85db1aa6c3c520",
+      "bytes": 2541
+    },
+    {
+      "path": "rom_hacking/v92_p05_event101/apply_event101.py",
+      "git_blob": "a16f3b3d2682002d7ab7d919a3f5462cb8d7977f",
+      "bytes": 5125
+    },
+    {
+      "path": "rom_hacking/v92_p05_event101_layout/EVENT101_PLAN.json",
+      "git_blob": "7f701d7b97b9bde0630e3bd44d7778bb98e424f1",
+      "bytes": 10282
+    },
+    {
+      "path": "rom_hacking/v92_p05_event101_layout/QA_EVENT101.json",
+      "git_blob": "0397de016b73cf6cea4ee1d0d71d83a83022e7c5",
+      "bytes": 1821
+    },
+    {
+      "path": "rom_hacking/v92_p05_event101_layout/README.md",
+      "git_blob": "f0382eb48f9e27a22c96e0916fc234ebaacb1b97",
+      "bytes": 2532
+    },
+    {
+      "path": "rom_hacking/v92_p05_event101_layout/apply_event101.py",
+      "git_blob": "a16f3b3d2682002d7ab7d919a3f5462cb8d7977f",
+      "bytes": 5125
+    },
+    {
+      "path": "rom_hacking/v92_p06/COVERAGE.json",
+      "git_blob": "03667891e692f93564618b77660ef7201dc65072",
+      "bytes": 374354
+    },
+    {
+      "path": "rom_hacking/v92_p06/PLAN.json",
+      "git_blob": "32f192325f3b0ac5173f8173d4f49cc55899bb25",
+      "bytes": 24100
+    },
+    {
+      "path": "rom_hacking/v92_p06/QA.json",
+      "git_blob": "ba2e44abb1c5b9f04157681d883d18fe771945e2",
+      "bytes": 1692
+    },
+    {
+      "path": "rom_hacking/v92_p06/README.md",
+      "git_blob": "8722555cc155d19867ad0749a0d78157ba6de3b3",
+      "bytes": 2480
+    },
+    {
+      "path": "rom_hacking/v92_p06/reinsert_simple.py",
+      "git_blob": "ca5935a0671bd76ff1936244c3357d02fc2f0f54",
+      "bytes": 4500
+    },
+    {
+      "path": "rom_hacking/v92_p06_b/COVERAGE.json",
+      "git_blob": "310523f2ccc974792f921b10e68a5b36ec60a00d",
+      "bytes": 374276
+    },
+    {
+      "path": "rom_hacking/v92_p06_b/QA.json",
+      "git_blob": "92fcac1121aac3d755f83d6d7d15dea4fa1fdaba",
+      "bytes": 1156
+    },
+    {
+      "path": "rom_hacking/v92_p06_b/README.md",
+      "git_blob": "7a8dcf957a7d2ee4d38f26a66cee398d556f9d96",
+      "bytes": 1650
+    },
+    {
+      "path": "rom_hacking/v92_p06_b/RECOVERED_NATIVE_DELTA.json",
+      "git_blob": "45826a31516a638614d5fd9b702d238a34d1601a",
+      "bytes": 7498
+    },
+    {
+      "path": "rom_hacking/v92_p06_b/apply_recovered.py",
+      "git_blob": "d4c5be32c6bb2e94e3b0302a8421a247d6762e36",
+      "bytes": 3630
+    },
+    {
+      "path": "rom_hacking/v92_p06_b/reinsert_environment.py",
+      "git_blob": "b4cba01a0d2bc1073b71326d0597240193c59276",
+      "bytes": 3993
+    },
+    {
+      "path": "rom_hacking/v92_p07_a/QA.json",
+      "git_blob": "02e3079be93d982a7214bf6e8cd2bc21ad14aa86",
+      "bytes": 6907
+    },
+    {
+      "path": "rom_hacking/v92_p07_a/README.md",
+      "git_blob": "baf07a080f1de36493c741512705aebff8670a5b",
+      "bytes": 1954
+    },
+    {
+      "path": "rom_hacking/v92_p07_a/reinsert_scenes.py",
+      "git_blob": "73d8d15258206cdb7d2a4a0bd9e0bb43ab2b4b0f",
+      "bytes": 4647
+    },
+    {
+      "path": "rom_hacking/v93_n01/COVERAGE.json",
+      "git_blob": "78c5ec0d598ed6df21867e1c9e544c409a093de7",
+      "bytes": 563443
+    },
+    {
+      "path": "rom_hacking/v93_n01/NARRATIVE_QA.json",
+      "git_blob": "f060029e31e93272bacc30a1f1329c2a6ee2b4d4",
+      "bytes": 24734
+    },
+    {
+      "path": "rom_hacking/v93_n01/PLAN.json",
+      "git_blob": "9a2ac5c1334c68e856b8c85d2b0546256bc3f348",
+      "bytes": 10799
+    },
+    {
+      "path": "rom_hacking/v93_n01/QA_SUMMARY.json",
+      "git_blob": "05e603596e1e466342d54e452565f2df4aac6cd4",
+      "bytes": 3047
+    },
+    {
+      "path": "rom_hacking/v93_n01/README.md",
+      "git_blob": "cc103d998fdb87d91b5c7558f4ef6f5fdcc0de68",
+      "bytes": 1615
+    },
+    {
+      "path": "rom_hacking/v93_n01/RECORD_DELTAS.json",
+      "git_blob": "e706df3412bcd233e6d6bed0853566157d9cc692",
+      "bytes": 59191
+    },
+    {
+      "path": "rom_hacking/v93_n01/SPLITS.json",
+      "git_blob": "4660ed92f8e6d74708fce9650d6f40040f49c5e8",
+      "bytes": 2865
+    },
+    {
+      "path": "rom_hacking/v93_n01/apply_narrative.py",
+      "git_blob": "3bc5c7da0f57ef55f91a40bc3f5a5658e1068474",
+      "bytes": 13838
+    },
+    {
+      "path": "rom_hacking/v93_s01/OVERFLOW.json",
+      "git_blob": "cf270bef6eb98d34d8999fcb8218af563ba22c45",
+      "bytes": 137899
+    },
+    {
+      "path": "rom_hacking/v93_s01/QA_SUMMARY.json",
+      "git_blob": "bad8a0cc7bd4cf84841eb0dcac72bd9c45e060a8",
+      "bytes": 10095
+    },
+    {
+      "path": "rom_hacking/v93_s01/README.md",
+      "git_blob": "d2992b9ab38560723ca20c52cc6da408d215c675",
+      "bytes": 3242
+    },
+    {
+      "path": "rom_hacking/v93_s01/RUNTIME_QA.json",
+      "git_blob": "9413e5621c401cd6d7934e787bb4e16516b3de87",
+      "bytes": 908
+    },
+    {
+      "path": "rom_hacking/v93_s01/apply_system.py",
+      "git_blob": "e2457787a7b70e7d2b8fcc24ff1c0b6675beac91",
+      "bytes": 13528
+    },
+    {
+      "path": "rom_hacking/v93_s01/compress.cpp",
+      "git_blob": "77279ff131ad97f081412cf407db2b5c2c541ef7",
+      "bytes": 1194
+    },
+    {
+      "path": "rom_hacking/v93_s01/font_recipe.json",
+      "git_blob": "469704559d457ee046ec40176316b58b525574ce",
+      "bytes": 3454
+    },
+    {
+      "path": "rom_hacking/v93_s01/system_plan.json",
+      "git_blob": "8b49ca9bd113f01b437a02946f4ba504c3f64f34",
+      "bytes": 279217
+    },
+    {
+      "path": "rom_hacking/v93_s02/QA_SUMMARY.json",
+      "git_blob": "270b32e48593fc25bb2a08010cd967fe6f3196d8",
+      "bytes": 3782
+    },
+    {
+      "path": "rom_hacking/v93_s02/README.md",
+      "git_blob": "b57797946dedab4d23dfaa2db63708dfa9e0bd4e",
+      "bytes": 2061
+    },
+    {
+      "path": "rom_hacking/v93_s02/RUNTIME_QA.json",
+      "git_blob": "000a17ebb6f596b83827ecbaa1ce6d9b26850703",
+      "bytes": 892
+    },
+    {
+      "path": "rom_hacking/v93_s02/apply_native.py",
+      "git_blob": "8eda91c58b93d8d9c90aa92219a99c58cf3acad7",
+      "bytes": 4788
+    },
+    {
+      "path": "rom_hacking/v93_s02/compress.cpp",
+      "git_blob": "f8526f605f466aef20565dd538b2e6fb4c7e52aa",
+      "bytes": 1244
+    },
+    {
+      "path": "rom_hacking/v93_u01/README.md",
+      "git_blob": "ad4aa8ea1aa43e3c4090df7a6cac79e1ab23a48f",
+      "bytes": 2870
+    },
+    {
+      "path": "rom_hacking/v93_u01/merge_cumulative.py",
+      "git_blob": "baa5f57cc9f18052125c2a2ee2c3345e2512edc4",
+      "bytes": 13386
+    },
+    {
+      "path": "rom_hacking/v93_u01/test_merge_cumulative.py",
+      "git_blob": "07a583fadbefed01de1e0b63f9df4f203a51201f",
+      "bytes": 2759
+    },
+    {
+      "path": "rom_hacking/v93_u02/ORIGINALS_QA.json",
+      "git_blob": "71889573a149c8b4192059728d80af9ca7be403b",
+      "bytes": 3751
+    },
+    {
+      "path": "rom_hacking/v93_u02/README.md",
+      "git_blob": "2fc76b909c20a48a0700ede4bd0ccc688484699f",
+      "bytes": 2267
+    },
+    {
+      "path": "rom_hacking/v93_u03/PARTIAL_QA.json",
+      "git_blob": "1c147a077d4da906837ec5096208797be9daff25",
+      "bytes": 3141
+    },
+    {
+      "path": "rom_hacking/v93_u03/README.md",
+      "git_blob": "39123ba786d2b5ea136811cb06bb4f97d421141e",
+      "bytes": 2807
+    },
+    {
+      "path": "rom_hacking/v93_u03/compress_opt.cpp",
+      "git_blob": "09a91da55ca63a7f998594a3faa04f81c2248712",
+      "bytes": 2215
+    },
+    {
+      "path": "rom_hacking/v93_u03/rebuild_partial.py",
+      "git_blob": "1dd7584cb7a46fbfd16cb296f743959b2ffd5e6d",
+      "bytes": 6887
+    },
+    {
+      "path": "rom_hacking/v94_canonical/BANK_TEMPLATE.hex",
+      "git_blob": "abdff5092b8f862dd4965ad295c848861db0ea5d",
+      "bytes": 2225
+    },
+    {
+      "path": "rom_hacking/v94_canonical/NARRATIVE_INTEGRATION_INVENTORY.json",
+      "git_blob": "c1328f3b80eb8c9f797bc7504da6c7f041ffe7cc",
+      "bytes": 444842
+    },
+    {
+      "path": "rom_hacking/v94_canonical/QA_CANONICAL.json",
+      "git_blob": "486df9c448648335d83206a4945d984a210b0b7c",
+      "bytes": 5446
+    },
+    {
+      "path": "rom_hacking/v94_canonical/bank_engine.py",
+      "git_blob": "ea4b19d20f48b641cae6be10cb910b15279f30ab",
+      "bytes": 2766
+    },
+    {
+      "path": "rom_hacking/v94_canonical/build_mass_narrative.py",
+      "git_blob": "285c866f7b23cd711fabb9f71b1809820c397221",
+      "bytes": 8956
+    },
+    {
+      "path": "rom_hacking/v94_canonical/narrative_plan.py",
+      "git_blob": "48071d3a4f7965ce2ae1314427cf8c2e60e80571",
+      "bytes": 7189
+    },
+    {
+      "path": "rom_hacking/v94_canonical/rebuild_checkpoint.py",
+      "git_blob": "f5379433ac05d8838f1fd36a56c1f984a2eaa0ba",
+      "bytes": 3791
+    },
+    {
+      "path": "rom_hacking/v94_rc03/QA_PROPORTIONAL_RUNTIME.json",
+      "git_blob": "e2ec88452f8b6cf04e986f33e383dcb3c6d46598",
+      "bytes": 2971
+    },
+    {
+      "path": "rom_hacking/v94_rc03/QA_RENDER_PAGINATION.json",
+      "git_blob": "704f8122edf46b730aac065ee357d9bba4b27587",
+      "bytes": 2564
+    },
+    {
+      "path": "rom_hacking/v94_rc03/audit_glyph_bearings.py",
+      "git_blob": "882fae0d03feac1f390674fd7937d7c8ad2c3f5c",
+      "bytes": 4062
+    },
+    {
+      "path": "rom_hacking/v94_rc03/audit_proportional_event101.py",
+      "git_blob": "afd262f98cc0397612962f4f04fce8e665e96976",
+      "bytes": 5507
+    },
+    {
+      "path": "rom_hacking/v94_rc03/bearing_variant.py",
+      "git_blob": "3736d9f870fda99952ba86ec1ab3c26856595550",
+      "bytes": 2764
+    },
+    {
+      "path": "rom_hacking/v94_rc03/layout_bounded.py",
+      "git_blob": "f81c366c7ccf8bae6f1b7ef696f7c97474e2e45d",
+      "bytes": 1507
+    },
+    {
+      "path": "rom_hacking/v94_rc03/prepare_native_elf.py",
+      "git_blob": "154f13529adf26dfb4941fda633f5835449b0e91",
+      "bytes": 4634
+    },
+    {
+      "path": "rom_hacking/v94_rc03/probe_doublebyte.py",
+      "git_blob": "a11f58df50d0b89395efd479406727f997ba2bc8",
+      "bytes": 5286
+    },
+    {
+      "path": "rom_hacking/v94_rc03/probe_proportional_runtime.py",
+      "git_blob": "b57d2ae5a793557745e9bfd2092c183a8d2dcef9",
+      "bytes": 3287
+    },
+    {
+      "path": "rom_hacking/v94_rc04/ISSUE_HORIZONTAL_LAYOUT.md",
+      "git_blob": "f40fc50e6dce07120ef5105f8142d4b3df2face0",
+      "bytes": 1842
+    },
+    {
+      "path": "rom_hacking/v94_rc04/QA_BETA_RUNTIME_01.json",
+      "git_blob": "455707390e72f3ae0b6271608ed940eb7fa1ac11",
+      "bytes": 4144
+    },
+    {
+      "path": "rom_hacking/v94_rc04/QA_STATIC.json",
+      "git_blob": "d550a7668040d4d655c9551f5fc47a4836882584",
+      "bytes": 3026
+    },
+    {
+      "path": "rom_hacking/v94_rc04/reconstruct_diagnostic.py",
+      "git_blob": "49fb941a4d5c854bb9c148d5a8fae91a49a20a1e",
+      "bytes": 6927
+    },
+    {
+      "path": "rom_hacking/v94_rc05/EVIDENCE_MANIFEST.json",
+      "git_blob": "a23a2a9eaa3c790d907254a356284c5872bcb169",
+      "bytes": 1449
+    },
+    {
+      "path": "rom_hacking/v94_rc05/QA_BETA_NATIVE_02.json",
+      "git_blob": "40e9a0631f9101bcc3b652c8c5d146747e243285",
+      "bytes": 6576
+    },
+    {
+      "path": "rom_hacking/v94_rc05/QA_STATIC.json",
+      "git_blob": "a547722dad59d06debbe9459c75c5d2552eb2102",
+      "bytes": 2259
+    },
+    {
+      "path": "rom_hacking/v94_rc05/build_native_stride112.py",
+      "git_blob": "477e5904ca1ede9b522564303f155b5da55b103d",
+      "bytes": 5234
+    },
+    {
+      "path": "rom_hacking/v94_rc05/extend_probe.py",
+      "git_blob": "86b109740087ddeb028c20353fc7bff04e684430",
+      "bytes": 1974
+    },
+    {
+      "path": "rom_hacking/v94_rc05/persistent_layout.py",
+      "git_blob": "b08531b40fae0ba3a1d032d9b63dbc1a327db872",
+      "bytes": 5685
+    },
+    {
+      "path": "rom_hacking/v94_rc05/test_layout.py",
+      "git_blob": "3bcc1b740fde1eaedee3f161995db7d66e3730dd",
+      "bytes": 2198
+    },
+    {
+      "path": "rom_hacking/v94_rc06/EDITORIAL_OVERRIDE.json",
+      "git_blob": "f7dd4119a5dd4ffb5ac24f67ab4443dd007d7faf",
+      "bytes": 645
+    },
+    {
+      "path": "rom_hacking/v94_rc06/NARRATIVE_INTEGRATION_INVENTORY.json",
+      "git_blob": "d5fe88e82832dd63f8ef27e2db5582dd5eff9bdf",
+      "bytes": 499667
+    },
+    {
+      "path": "rom_hacking/v94_rc06/QA_STATIC.json",
+      "git_blob": "0fd7bbe90ff52adaf4f9889a2a82c1cabb0721d8",
+      "bytes": 2585
+    },
+    {
+      "path": "rom_hacking/v94_rc06/rebuild_and_audit.py",
+      "git_blob": "8acb21d81ae568bee000a2ddd35a2f7d5cb5b3d5",
+      "bytes": 4249
+    },
+    {
+      "path": "rom_hacking/v94_rc07/NARRATIVE_INTEGRATION_INVENTORY.json",
+      "git_blob": "3ab321cf35accf407c85200b0195417fe55ff564",
+      "bytes": 597203
+    },
+    {
+      "path": "rom_hacking/v94_rc07/NPC_CANDIDATES.json",
+      "git_blob": "d9e3892c9a0a99fdf5b23bb5051dd11197a00b8c",
+      "bytes": 9378
+    },
+    {
+      "path": "rom_hacking/v94_rc07/QA_BETA_RUNTIME_01.json",
+      "git_blob": "0b1722d56548d25016e901197a72c14e81c55a55",
+      "bytes": 1916
+    },
+    {
+      "path": "rom_hacking/v94_rc07/QA_STATIC.json",
+      "git_blob": "d1fd89d172f1833d687d7f7ccf8bbfc8acd54ef7",
+      "bytes": 2765
+    },
+    {
+      "path": "rom_hacking/v94_rc07/compact_event101.py",
+      "git_blob": "57543abd77bd19a9b41bdf00a6c2683c5cc2e849",
+      "bytes": 9122
+    },
+    {
+      "path": "rom_hacking/v94_rc07/merge_npc_fixed.py",
+      "git_blob": "351ae2578642ba23d599ac47ea9daa08943f281e",
+      "bytes": 5921
+    },
+    {
+      "path": "rom_hacking/v94_rc08/NARRATIVE_INTEGRATION_INVENTORY.json",
+      "git_blob": "e1ab80ca88e830d39f982fa47ae3da0b88348eb5",
+      "bytes": 564916
+    },
+    {
+      "path": "rom_hacking/v94_rc08/QA_RC08.json",
+      "git_blob": "23f72ee7cbf2f09ac100029c317679743581650d",
+      "bytes": 5998
+    },
+    {
+      "path": "rom_hacking/v94_rc08/README.md",
+      "git_blob": "3432c390b797d9113872c1b2d1bf617b4254a89b",
+      "bytes": 2073
+    },
+    {
+      "path": "rom_hacking/v94_rc08/align_start.py",
+      "git_blob": "d8c7870162822902cb2e0d747ff9769917c2aab0",
+      "bytes": 2212
+    },
+    {
+      "path": "rom_hacking/v94_rc08/disk_bank.py",
+      "git_blob": "b63df2cdcc065f34e9cfb8a724c6ccdf4a602279",
+      "bytes": 7211
+    },
+    {
+      "path": "rom_hacking/v94_rc08/disk_bank_910.py",
+      "git_blob": "a12c528fc99a2a94302f8ef1080dd20e3cd9fa1c",
+      "bytes": 6869
+    },
+    {
+      "path": "rom_hacking/v94_rc08/extend_narrative.py",
+      "git_blob": "055d9ffe37b4c1b88b25517079871cb4521c129e",
+      "bytes": 10869
+    },
+    {
+      "path": "rom_hacking/v94_rc08/extend_narrative_local_reference.py",
+      "git_blob": "f0d29739196d7bc62eb79123793e4a914e241ba1",
+      "bytes": 10943
+    },
+    {
+      "path": "rom_hacking/v94_rc09/NARRATIVE_INTEGRATION_INVENTORY.json",
+      "git_blob": "d7169bee54f383a6602f8c8fd3ae0fb105dd4f9d",
+      "bytes": 638219
+    },
+    {
+      "path": "rom_hacking/v94_rc09/QA_RC09.json",
+      "git_blob": "408769925065d0180510102d2a9aa73fa35b77ed",
+      "bytes": 1939
+    },
+    {
+      "path": "rom_hacking/v94_rc09/README.md",
+      "git_blob": "7b2be3c51ff308c65c253263bf9fea9dc855c63e",
+      "bytes": 2212
+    },
+    {
+      "path": "rom_hacking/v94_rc09/runtime_overlay.py",
+      "git_blob": "15383374debe0e4e92a833048ce29f469736e894",
+      "bytes": 13569
+    },
+    {
+      "path": "rom_hacking/v94_rc09/test_runtime_overlay.py",
+      "git_blob": "566d2a8aca126b22b4c3b066f8e8b18ed57664a4",
+      "bytes": 2856
+    },
+    {
+      "path": "rom_hacking/v94_rc09b/QA_OPCODE_TRACE.json",
+      "git_blob": "64f50a44131c83a02c23e7d8c43066fe84943dd2",
+      "bytes": 3838
+    },
+    {
+      "path": "rom_hacking/v94_rc09b/README.md",
+      "git_blob": "e1ea02c40a32e037867a8cfcfa61d43835c627d0",
+      "bytes": 2235
+    },
+    {
+      "path": "rom_hacking/v94_rc09b/opcode_trace.py",
+      "git_blob": "07a2c671e5e9dc13849ed74fd34282f734e98307",
+      "bytes": 3471
+    },
+    {
+      "path": "rom_hacking/v94_rc10a/QA_RUNTIME.json",
+      "git_blob": "5d4522d80b4cf6f3a132ede1b505797330e337e2",
+      "bytes": 993
+    },
+    {
+      "path": "rom_hacking/v94_rc10a/README.md",
+      "git_blob": "9c61aedecc6eb3fa6fabe5f4578c3379d5c6ecc3",
+      "bytes": 1698
+    },
+    {
+      "path": "rom_hacking/v94_rc10a/cursor_probe.py",
+      "git_blob": "57aec6ecb282a7da4bf1e3e2bedd6002341a4f0f",
+      "bytes": 6278
+    },
+    {
+      "path": "rom_hacking/v94_rc10b/QA_DISK_RUNTIME.json",
+      "git_blob": "bdafce61be698f8af62aa5131beb6f6ab9edfe43",
+      "bytes": 3271
+    },
+    {
+      "path": "rom_hacking/v94_rc10b/README.md",
+      "git_blob": "ab6360be12446fd724ae1009a4b1eeaede15102b",
+      "bytes": 2119
+    },
+    {
+      "path": "rom_hacking/v94_rc10b/disk_cursor_probe.py",
+      "git_blob": "25a4b93d72df5041ea64387b56fde7eb9f35eee6",
+      "bytes": 8292
+    },
+    {
+      "path": "rom_hacking/v94_rc10c/QA_RUNTIME.json",
+      "git_blob": "32c57eff47e4ef0093bf166351cde36905c2108f",
+      "bytes": 1305
+    },
+    {
+      "path": "rom_hacking/v94_rc10c/QA_STATIC.json",
+      "git_blob": "f3dd904c6e0b1caeaf7a4a16d3417dd65a66e811",
+      "bytes": 2777
+    },
+    {
+      "path": "rom_hacking/v94_rc10c/README.md",
+      "git_blob": "1f4655d7448fef1939d596b52becda4522a39080",
+      "bytes": 1690
+    },
+    {
+      "path": "rom_hacking/v94_rc10c/build_spanish_probe.py",
+      "git_blob": "5fb309d371cf94863fff9436eabdfb0935fe1b81",
+      "bytes": 4791
+    },
+    {
+      "path": "rom_hacking/v94_rc10c/overlay_elf.py",
+      "git_blob": "3382042c8de1cea46312b3f894e1a8f0f88cbb9d",
+      "bytes": 7102
+    },
+    {
+      "path": "rom_hacking/v94_rc10d/QA_STATIC.json",
+      "git_blob": "f485c5700adfe975ac64fc7885905d0ac57fab49",
+      "bytes": 2069
+    },
+    {
+      "path": "rom_hacking/v94_rc10d/build_multi_probe.py",
+      "git_blob": "8d951c2384c1b1fb2ce75c2f900e1f03297d316a",
+      "bytes": 4886
+    },
+    {
+      "path": "rom_hacking/v94_rc10d/multi_overlay.py",
+      "git_blob": "b3b3a73158baca5ac5d5daf82260942edc2db7db",
+      "bytes": 8090
+    },
+    {
+      "path": "rom_hacking/v94_rc10e/QA_STATIC_AND_MIPS.json",
+      "git_blob": "2436863fbd94fc52880693f6167a0c7210038a6a",
+      "bytes": 3077
+    },
+    {
+      "path": "rom_hacking/v94_rc10e/README.md",
+      "git_blob": "962b0972bbd975a36d30826c00589596ad97f727",
+      "bytes": 2721
+    },
+    {
+      "path": "rom_hacking/v94_rc10e/build_cross_probe.py",
+      "git_blob": "bac807c34c71e91dab5e0d97a5a0d1c6b1540a04",
+      "bytes": 8704
+    },
+    {
+      "path": "rom_hacking/v94_rc10e/cross_overlay.py",
+      "git_blob": "c15b5a16bb32ba4b2b7afcac9ad6ada99811deed",
+      "bytes": 8608
+    },
+    {
+      "path": "rom_hacking/v94_rc10f/QA_INDEX.json",
+      "git_blob": "79811775b75506b4f09794558e78c9e8b2dc3e20",
+      "bytes": 2173
+    },
+    {
+      "path": "rom_hacking/v94_rc10f/build_indexed_probe.py",
+      "git_blob": "aa774f1d79bc7714a712a2e250cbe7480e39689b",
+      "bytes": 8709
+    },
+    {
+      "path": "rom_hacking/v94_rc10f/indexed_overlay.py",
+      "git_blob": "32209a798314e4359c184cf7398657bda6f0efff",
+      "bytes": 9438
+    },
+    {
+      "path": "rom_hacking/v94_rc10f/merge_rc08.py",
+      "git_blob": "e211f508821dcca3e95bfb53a1bc91079c29e3fb",
+      "bytes": 4409
+    },
+    {
+      "path": "rom_hacking/v94_rc10g/QA_COEXISTENCE.json",
+      "git_blob": "e5efcfbcc7511e6da44802293f6971f42928427b",
+      "bytes": 3078
+    },
+    {
+      "path": "rom_hacking/v94_rc10g/audit_coexistence.py",
+      "git_blob": "a81f1d581aefbef5fc4dc72caf13286527297f47",
+      "bytes": 11560
+    },
+    {
+      "path": "rom_hacking/v94_rc10h/QA_RECOVERY.json",
+      "git_blob": "538b46005221bf0da4bde7ab8a62f01613e57d83",
+      "bytes": 1962
+    },
+    {
+      "path": "rom_hacking/v94_rc10h/SOURCE_LOCK.json",
+      "git_blob": "f74ea3f4d7f00928daad0576fd53170a1d0b1a88",
+      "bytes": 4494
+    },
+    {
+      "path": "rom_hacking/v94_rc10h/rebuild_all.py",
+      "git_blob": "869021d168ac1f44cdfb9b9b5fadc4390b0c4926",
+      "bytes": 7448
+    },
+    {
+      "path": "rom_hacking/v94_rc10i/NARRATIVE_INTEGRATION_INVENTORY.json",
+      "git_blob": "f464c8f591f60abc052d94849f169fff3f4a870b",
+      "bytes": 699995
+    },
+    {
+      "path": "rom_hacking/v94_rc10i/QA_CUMULATIVE.json",
+      "git_blob": "223bb3174c3ccc65142d3ff5d1b0059225d4e8d7",
+      "bytes": 4852
+    },
+    {
+      "path": "rom_hacking/v94_rc10i/QA_CUMULATIVE_RUNTIME.json",
+      "git_blob": "e09352f791d92c39196e3f2d9fae69c702aa1a4c",
+      "bytes": 1826
+    },
+    {
+      "path": "rom_hacking/v94_rc10i/QA_DLC_ALIGNMENT.json",
+      "git_blob": "7425733397307a25a4dc58aeaa173d023e571500",
+      "bytes": 2978
+    },
+    {
+      "path": "rom_hacking/v94_rc10i/README.md",
+      "git_blob": "883ee43ccab565b31664ebb20ddf1c30fe342d1a",
+      "bytes": 2238
+    },
+    {
+      "path": "rom_hacking/v94_rc10i/align_dlc.py",
+      "git_blob": "c70898c3895b5701f6927b96a2448a09bfcca374",
+      "bytes": 3859
+    },
+    {
+      "path": "rom_hacking/v94_rc10i/build_alignment_fixture.py",
+      "git_blob": "7e068063a05bc59da43060c48709e535aa2fedaa",
+      "bytes": 6656
+    },
+    {
+      "path": "rom_hacking/v94_rc10i/fixture_overlay.py",
+      "git_blob": "09c2978f92ea1f1e3476ab2f9ed62deef5de7350",
+      "bytes": 5488
+    },
+    {
+      "path": "rom_hacking/v94_rc11a/NARRATIVE_INTEGRATION_INVENTORY.json",
+      "git_blob": "6bdc492438e1e7dbc9c0e75591aa1dc6ef9eca53",
+      "bytes": 762870
+    },
+    {
+      "path": "rom_hacking/v94_rc11a/QA_CHOICES.json",
+      "git_blob": "3c4408aa44f5931743d72c8e4a0adbda57572d82",
+      "bytes": 3090
+    },
+    {
+      "path": "rom_hacking/v94_rc11a/QA_CUMULATIVE.json",
+      "git_blob": "8e1ec4d898bfb2834c79e3f61e498fbd3c6cfe79",
+      "bytes": 3632
+    },
+    {
+      "path": "rom_hacking/v94_rc11a/audit_choices.py",
+      "git_blob": "472fac70f8ea06d8b8427335cdd1d2da4f577496",
+      "bytes": 6191
+    },
+    {
+      "path": "rom_hacking/v94_rc11a/extend_reviewed.py",
+      "git_blob": "8131d290c33ef0cf29330c8dd79f7e67ef04c758",
+      "bytes": 7138
+    },
+    {
+      "path": "rom_hacking/v94_rc11b/NARRATIVE_INTEGRATION_INVENTORY.json",
+      "git_blob": "9ba4ea8f04adecf01b297000b97c2cf577f68d46",
+      "bytes": 826196
+    },
+    {
+      "path": "rom_hacking/v94_rc11b/QA_CUMULATIVE.json",
+      "git_blob": "883e408ee47f7cce6c5ea5bf473a223816699ece",
+      "bytes": 2089
+    },
+    {
+      "path": "rom_hacking/v94_rc11b/install_choices.py",
+      "git_blob": "15bb815a03454461918b23e2d947cad34d90e9b0",
+      "bytes": 7944
+    },
+    {
+      "path": "rom_hacking/v94_rc11b/propagate_dlc_choices.py",
+      "git_blob": "bf7e425152903e5c06141b513751cc3816b6c949",
+      "bytes": 3916
+    },
+    {
+      "path": "rom_hacking/v94_rc11c/NARRATIVE_INTEGRATION_INVENTORY.json",
+      "git_blob": "d7df40b177edca2a274544377713835b9ebf24ed",
+      "bytes": 891021
+    },
+    {
+      "path": "rom_hacking/v94_rc11c/QA_CUMULATIVE.json",
+      "git_blob": "a3d087af296e5e233b09790769adc34988933af3",
+      "bytes": 3180
+    },
+    {
+      "path": "rom_hacking/v94_rc11c/install_fixed.py",
+      "git_blob": "8d596efbb0f631f20bba4b5e916baeb3b5de0086",
+      "bytes": 12401
+    },
+    {
+      "path": "rom_hacking/v94_rc11d/NARRATIVE_INTEGRATION_INVENTORY.json",
+      "git_blob": "358e2ceaa7f7035d37fe7369194be63081029757",
+      "bytes": 955725
+    },
+    {
+      "path": "rom_hacking/v94_rc11d/QA_CUMULATIVE.json",
+      "git_blob": "0d9a938d44e2b91c9baf3405a40252b8dc2632ce",
+      "bytes": 2834
+    },
+    {
+      "path": "rom_hacking/v94_rc11d/REVIEWED_CUTS.json",
+      "git_blob": "c8712e577e381494a380376a659bf95670018d63",
+      "bytes": 8151
+    },
+    {
+      "path": "rom_hacking/v94_rc11d/mass_reinsert.py",
+      "git_blob": "4157e4844325d2cc04ff530eeea3eb8a9ed44ce9",
+      "bytes": 11835
+    },
+    {
+      "path": "rom_hacking/v94_rc11e/NARRATIVE_INTEGRATION_INVENTORY.json",
+      "git_blob": "2a816e2f70206009c99cc5c1ab014e2f369ec910",
+      "bytes": 1020027
+    },
+    {
+      "path": "rom_hacking/v94_rc11e/QA_CUMULATIVE.json",
+      "git_blob": "6e86c22449618835527c04c7219c20cea3f06f06",
+      "bytes": 2091
+    },
+    {
+      "path": "rom_hacking/v94_rc11e/install_more_choices.py",
+      "git_blob": "dac30cd833cf5c7e844e729d1c8feaf54d14dadf",
+      "bytes": 7292
+    },
+    {
+      "path": "rom_hacking/v94_rc11f/NARRATIVE_INTEGRATION_INVENTORY.json",
+      "git_blob": "25470d620b42699e5ecb141d1c635580b4a34a24",
+      "bytes": 1079544
+    },
+    {
+      "path": "rom_hacking/v94_rc11f/QA_CUMULATIVE.json",
+      "git_blob": "00807e132226ff81897f0c517893134a172b3452",
+      "bytes": 3272
+    },
+    {
+      "path": "rom_hacking/v94_rc11f/base_batch.py",
+      "git_blob": "56aa2d8fb3322faef3ff3c85b6c25924adc7ecac",
+      "bytes": 10444
+    },
+    {
+      "path": "rom_hacking/v94_rc11g/NARRATIVE_INTEGRATION_INVENTORY.json",
+      "git_blob": "f75b28222ea2428262dbe8dcb820ee34c525a0d9",
+      "bytes": 1138992
+    },
+    {
+      "path": "rom_hacking/v94_rc11g/QA_CUMULATIVE.json",
+      "git_blob": "e2c4233bb6a2474ea1f32296e776a8c26ae78b55",
+      "bytes": 3817
+    },
+    {
+      "path": "rom_hacking/v94_rc11g/REVIEWED_CUTS.json",
+      "git_blob": "67fa55b17fabe162bcee97ca1838a111c6aad511",
+      "bytes": 3919
+    },
+    {
+      "path": "rom_hacking/v94_rc11g/base_scene_batch.py",
+      "git_blob": "cd307aecd39c423c4d6c6ff5001f2b82a4919478",
+      "bytes": 6133
+    },
+    {
+      "path": "rom_hacking/v94_rc11h/BASE_PREFLIGHT.json",
+      "git_blob": "3411d05c0531167603da25388674320ef89289d3",
+      "bytes": 88538
+    },
+    {
+      "path": "rom_hacking/v94_rc11h/base_preflight.py",
+      "git_blob": "c901e4ece987124bb0e25b047b84df5094fc990d",
+      "bytes": 11460
+    },
+    {
+      "path": "rom_hacking/v94_rc11i/MENU_DISPLAY_REVIEW.json",
+      "git_blob": "9ab15d7c7701ce381fb05ce390c35f225af5aca1",
+      "bytes": 27570
+    },
+    {
+      "path": "rom_hacking/v94_rc11i/PACK_NATIVE_INDEX.json",
+      "git_blob": "bc67d34b958db76e596b2819aebed76382cfac38",
+      "bytes": 69558
+    },
+    {
+      "path": "rom_hacking/v94_rc11i/QA_LOCAL.json",
+      "git_blob": "fae26f47e362d122eed26dc0148638ffef16951d",
+      "bytes": 3047
+    },
+    {
+      "path": "rom_hacking/v94_rc11i/menu_batch.py",
+      "git_blob": "838f5d27d765030ad33e05eec33760c000045cc1",
+      "bytes": 8804
+    },
+    {
+      "path": "rom_hacking/v94_rc11j/QA_NATIVE.json",
+      "git_blob": "e1799804eaf5cc305f351673afa9f2bec0cd389d",
+      "bytes": 9905
+    },
+    {
+      "path": "rom_hacking/v94_rc11j/REVIEWED_CUTS.json",
+      "git_blob": "6e2daafbf469953ce7287116056acc77e80d87e6",
+      "bytes": 7597
+    },
+    {
+      "path": "rom_hacking/v94_rc11j/audit_dialogues.py",
+      "git_blob": "f99647211e2c91f0ece1b7b8d362c07d5a5f7f52",
+      "bytes": 6830
+    },
+    {
+      "path": "rom_hacking/v94_rc11k/QA_NATIVE.json",
+      "git_blob": "ccfe26618402e6ae96034bb8eb758fb3bce1d668",
+      "bytes": 11233
+    },
+    {
+      "path": "rom_hacking/v94_rc11k/RC11K_CUTS.tsv",
+      "git_blob": "cb42aac2b79f25178b0341ef924f2d7c00b8367c",
+      "bytes": 4775
+    },
+    {
+      "path": "rom_hacking/v94_rc11k/audit_batch.py",
+      "git_blob": "4e92228208039f8c8fd5b0e48837c7344836f449",
+      "bytes": 2797
+    },
+    {
+      "path": "rom_hacking/v94_rc11l/CUTS.tsv",
+      "git_blob": "2ebe0c7cad8a77c90a5b9b95e3635b625c6e72bc",
+      "bytes": 2463
+    },
+    {
+      "path": "rom_hacking/v94_rc11l/QA_NATIVE.json",
+      "git_blob": "e3b5e929d1dd62a96af9de8ab75b0cd9ccb58714",
+      "bytes": 9482
+    },
+    {
+      "path": "rom_hacking/v94_rc11l/audit.py",
+      "git_blob": "9a6f305bf9d254bd0cb7b5339bd041525b36a555",
+      "bytes": 1339
+    },
+    {
+      "path": "rom_hacking/v94_rc11l/talk00_probe.py",
+      "git_blob": "ab3d4eae8e9ce0db6aa13092f0f0049460c51381",
+      "bytes": 3510
+    },
+    {
+      "path": "rom_hacking/v94_rc11m/QA_NATIVE.json",
+      "git_blob": "3bbffac64ff8d98ba446540c797934761b40b41e",
+      "bytes": 4111
+    },
+    {
+      "path": "rom_hacking/v94_rc11m/dynamic_probe.py",
+      "git_blob": "f6ecd3941859070cb8cdaa27f06845b32f497d12",
+      "bytes": 7064
+    },
+    {
+      "path": "rom_hacking/v94_rc11m/test_start.py",
+      "git_blob": "79f52f0ff6ce0d976573ed387f9c4db2fa9c7379",
+      "bytes": 2510
+    },
+    {
+      "path": "rom_hacking/v94_rc11n/CUTS.tsv",
+      "git_blob": "44f07f65bf2041d6dc26722741f9d357a9b6bf3e",
+      "bytes": 8627
+    },
+    {
+      "path": "rom_hacking/v94_rc11n/QA_NATIVE.json",
+      "git_blob": "f3eb134994445bb7b112c851839dd9a562774892",
+      "bytes": 3767
+    },
+    {
+      "path": "rom_hacking/v94_rc11n/TARGETS.tsv",
+      "git_blob": "0bc7775b4165b6ef78b18af559102d5cde14dd70",
+      "bytes": 7505
+    },
+    {
+      "path": "rom_hacking/v94_rc11n/replay.py",
+      "git_blob": "8fdd048a8c8451c67f5ac5100a62e7d8e8216bb6",
+      "bytes": 15379
+    },
+    {
+      "path": "rom_hacking/v94_rc11o/QA_CUMULATIVE_RUNTIME.json",
+      "git_blob": "34e12a5aba0ffb0e3ae1dd8d2ea4671207de6d36",
+      "bytes": 34722
+    },
+    {
+      "path": "rom_hacking/v94_rc11o/beta/QA_SESSION_01.json",
+      "git_blob": "2090cf0eade06f4cd268758e49453acc668e38ee",
+      "bytes": 3878
+    },
+    {
+      "path": "rom_hacking/v94_rc11o/beta/recover_base.py",
+      "git_blob": "6bc52c16f8de93a3a592bd82565a9f95ed4e567e",
+      "bytes": 4535
+    },
+    {
+      "path": "rom_hacking/v94_rc11o/collect_payloads.py",
+      "git_blob": "96728af605413d0170ca90897db015808cc078e1",
+      "bytes": 4476
+    },
+    {
+      "path": "rom_hacking/v94_rc11o/install_bank.py",
+      "git_blob": "28d7bb08bdccf32f97c5b37cfb1347d928285f1b",
+      "bytes": 11730
+    },
+    {
+      "path": "rom_hacking/v94_rc11o/relocate_diagnostic.py",
+      "git_blob": "17be24da20792939593e26bd287820d04be00a86",
+      "bytes": 4902
+    },
+    {
+      "path": "rom_hacking/v94_rc11q_dlc/QA_NATIVE.json",
+      "git_blob": "75796b835cb6b810116935c97c2b8854c17a61fc",
+      "bytes": 18500
+    },
+    {
+      "path": "rom_hacking/v94_rc11q_dlc/rebuild_japanese_start.py",
+      "git_blob": "352a39ee4f375ce7e66c631eaac48b7dd024c905",
+      "bytes": 9369
+    },
+    {
+      "path": "rom_hacking/v94_rc11r_dlc/QA_NATIVE.json",
+      "git_blob": "5ed3cc1e485ae2f914ed88c3ea964fd9f38fa8b2",
+      "bytes": 33015
+    },
+    {
+      "path": "rom_hacking/v94_rc11r_dlc/REVIEWED_CUTS.json",
+      "git_blob": "536274df74fa527865d56a9a3d351456c5e30149",
+      "bytes": 5618
+    },
+    {
+      "path": "rom_hacking/v94_rc11r_dlc/rebuild_all_dlc.py",
+      "git_blob": "8d4ffdd8efcba5d4002f82d572bb67c8726adc2d",
+      "bytes": 8392
+    },
+    {
+      "path": "rom_hacking/v94_rc11s_font/QA_NATIVE.json",
+      "git_blob": "c0cf6e94ed0ec69a4bfb88030b6443290c091218",
+      "bytes": 4880
+    },
+    {
+      "path": "rom_hacking/v94_rc11s_font/QA_PPSSPP_VISUAL_01.json",
+      "git_blob": "febbcff78ad71a78ff9972aabba19534479a6222",
+      "bytes": 1646
+    },
+    {
+      "path": "rom_hacking/v94_rc11s_font/fix_vz.py",
+      "git_blob": "0edd1a5e36f9883a58258113be6e2ba28dc2217f",
+      "bytes": 3485
+    },
+    {
+      "path": "rom_hacking/v94_rc11t_font/normalize_vz_colon.py",
+      "git_blob": "cd15de4f558d5892e5c7fb5c27f2b49af91fd035",
+      "bytes": 3332
+    },
+    {
+      "path": "rom_hacking/v94_rc11u_chapters/README.md",
+      "git_blob": "99e9f4f7acb9c254c8e08c25e419614958db91fd",
+      "bytes": 2849
+    },
+    {
+      "path": "rom_hacking/v94_rc11u_chapters/chapter_overlay.py",
+      "git_blob": "729f6cb6fd46b5add41b6404b1c6f6c6484bfe98",
+      "bytes": 6665
+    },
+    {
+      "path": "rom_hacking/v94_rc11v_graphics/generate_overlay.py",
+      "git_blob": "eab59ec7e650bc4e1b5f177cfb76d14fc96a9857",
+      "bytes": 4293
+    },
+    {
+      "path": "rom_hacking/v94_rc11v_graphics/intro_overlay.json",
+      "git_blob": "57d271de89bb79d60d26e69f5c24b0229105307f",
+      "bytes": 57932
+    },
+    {
+      "path": "rom_hacking/v94_rc11w_graphics/README.md",
+      "git_blob": "963bfe9537ac4cee1d0d824d40795468cadc809c",
+      "bytes": 2451
+    },
+    {
+      "path": "rom_hacking/v94_rc11w_graphics/extract_prologue.py",
+      "git_blob": "91ee63f9820c7b85eb2433c5ff8923d268858d6e",
+      "bytes": 3452
+    },
+    {
+      "path": "rom_hacking/v94_rc11x_prologue/README.md",
+      "git_blob": "747f9d4390c09c184c265ae14c3b093e5ea3e549",
+      "bytes": 1759
+    },
+    {
+      "path": "rom_hacking/v94_rc11x_prologue/generate_native_prologue.py",
+      "git_blob": "7cd69aee6e19c5d0231858e734b939e9fc67f33e",
+      "bytes": 6706
+    },
+    {
+      "path": "rom_hacking/v94_rc11y_prologue/AUDITORIA_DONANTES.md",
+      "git_blob": "e5981ccfc8c4cfe5f57ca5db0fc41dad1d3e935b",
+      "bytes": 1610
+    },
+    {
+      "path": "rom_hacking/v94_rc11y_prologue/README.md",
+      "git_blob": "16559b021030620fb2d7502945cfc55bbe587127",
+      "bytes": 1238
+    },
+    {
+      "path": "rom_hacking/v94_rc11y_prologue/generate_prologue.py",
+      "git_blob": "3cf2ced3407a2b0be7df854bc938aa1bc690e29b",
+      "bytes": 6853
+    },
+    {
+      "path": "rom_hacking/v94_rc12a_lowercase/ANALISIS_TIPOGRAFICO_RC12B.md",
+      "git_blob": "59180d6aa207b04066c26c7683365e4395186c7a",
+      "bytes": 4250
+    },
+    {
+      "path": "rom_hacking/v94_rc12a_lowercase/README.md",
+      "git_blob": "ccd89a1e6545986cf179a95f6eeebf4bcf2fb581",
+      "bytes": 2920
+    },
+    {
+      "path": "rom_hacking/v94_rc12c_prologue/generate_prologue.py",
+      "git_blob": "e729f2233539affec5597faf48927eac3b859d31",
+      "bytes": 8208
+    },
+    {
+      "path": "rom_hacking/v94_rc12d_prologue/README.md",
+      "git_blob": "f62c7b9f9348a7a750f5461748f4562e401bb4ab",
+      "bytes": 2290
+    },
+    {
+      "path": "rom_hacking/v94_rc12d_prologue/generate_prologue.py",
+      "git_blob": "1ca9eb10c27719b7eb68775610327f84c5f16f7a",
+      "bytes": 9226
+    },
+    {
+      "path": "rom_hacking/v94_rc12e_prologue/widen_z.py",
+      "git_blob": "72c99c1a849092fcb4a7fda31379f8fb39eac3e5",
+      "bytes": 2438
+    },
+    {
+      "path": "rom_hacking/v94_rc12f_prologue/README.md",
+      "git_blob": "7b67d7cceb347e0f29b9ea235e06480dee248c13",
+      "bytes": 3088
+    },
+    {
+      "path": "script/DISGAEA2_Game_Script_JP_DLC.txt",
+      "git_blob": "432745937bc609b6cb23f56b2adc2e2eda58ac2f",
+      "bytes": 1174536
+    },
+    {
+      "path": "script/DISGAEA2_System_JP_V3.txt",
+      "git_blob": "490e6acc1ca946bec4dc8a8361a022d405623542",
+      "bytes": 377729
+    },
+    {
+      "path": "script/candidates/DISGAEA2_DLC_system_candidates_JP.txt",
+      "git_blob": "9002ed5eeb455f7b36553c2cdbdea1f20ad75022",
+      "bytes": 1970
+    },
+    {
+      "path": "script/candidates/DISGAEA2_system_text_candidates_JP.txt",
+      "git_blob": "79901daca2b0cc4612160a7c656a1daaaf6a46b5",
+      "bytes": 548541
+    },
+    {
+      "path": "script/master/GAME_SCRIPT_ES_MASTER.txt",
+      "git_blob": "2969d31214562de4859fc92698d26b7dea845eaa",
+      "bytes": 1638069
+    },
+    {
+      "path": "script/master/GAME_SCRIPT_JP_MASTER.txt",
+      "git_blob": "bbf3ea1c4f6bae92b41e1146cc57478394badaec",
+      "bytes": 1906238
+    },
+    {
+      "path": "script/master/GAME_SCRIPT_MASTER.json",
+      "git_blob": "95feb2905f2f15e8c5ab4dd67d56ef2b9c945a45",
+      "bytes": 2739628
+    },
+    {
+      "path": "script/master/QA_MASTER.json",
+      "git_blob": "10052e8a0986166c11cedd65ca315dbefb5c0f48",
+      "bytes": 1935
+    },
+    {
+      "path": "script/master/README.md",
+      "git_blob": "e73a06962bbf9f9ca27e0d2a2d3390a3492610e8",
+      "bytes": 1533
+    },
+    {
+      "path": "script/master/build_master.mjs",
+      "git_blob": "0b8402b602cc531dc49449e430d3b8df87163ef4",
+      "bytes": 8408
+    },
+    {
+      "path": "tools/anm/ATLAS.tsv",
+      "git_blob": "d01cfb42ab2c157833654adf3fd354d03078e6b9",
+      "bytes": 1178511
+    },
+    {
+      "path": "tools/anm/CANDIDATOS_VISUALES.tsv",
+      "git_blob": "8689270ba29bbcd746bad06a1683d8ccef5d9759",
+      "bytes": 915
+    },
+    {
+      "path": "tools/anm/QA.json",
+      "git_blob": "fe116a6f5898d013f2e4d12c40f69657938489ce",
+      "bytes": 787
+    },
+    {
+      "path": "tools/anm/README.txt",
+      "git_blob": "524e9a561224e0a854faf9a11da159bc9b33fe73",
+      "bytes": 722
+    },
+    {
+      "path": "tools/anm/extraer_atlas.py",
+      "git_blob": "4a26be91693011b9dc608c1a2ef7e1a53c8588fc",
+      "bytes": 6010
+    },
+    {
+      "path": "tools/anm/lote03/CANDIDATOS.tsv",
+      "git_blob": "71f6c0ffa8b31fcb0b12bdb626634db4daf8026f",
+      "bytes": 4938
+    },
+    {
+      "path": "tools/anm/lote03/CRIBADO_ATLAS.tsv",
+      "git_blob": "8e6ac8331b974a469286e6eb8149a9aac25b785a",
+      "bytes": 166028
+    },
+    {
+      "path": "tools/anm/lote03/LEEME.txt",
+      "git_blob": "9080b6cd8a27ed17b4118ed4c32078d4672db2e7",
+      "bytes": 1576
+    },
+    {
+      "path": "tools/anm/lote03/MANIFIESTO.tsv",
+      "git_blob": "58d9e0960c182659c2336efdd6af32aeb9166230",
+      "bytes": 1308
+    },
+    {
+      "path": "tools/anm/lote03/MIEMBROS_QA.tsv",
+      "git_blob": "ef3c7ab9b932b6129dc5694432dbac8551d47700",
+      "bytes": 2032
+    },
+    {
+      "path": "tools/anm/lote03/OCURRENCIAS.tsv",
+      "git_blob": "c0c0fa1fe8377f9ecd3daa2a162e84c44d42ceda",
+      "bytes": 282011
+    },
+    {
+      "path": "tools/anm/lote03/PLANOS.tsv",
+      "git_blob": "3e0753b066f09deffdfb9e3cdbe0e5808bc293dc",
+      "bytes": 1688
+    },
+    {
+      "path": "tools/anm/lote03/QA.json",
+      "git_blob": "b4fddb18487a9e17601066db7b72f11ddd837143",
+      "bytes": 1023
+    },
+    {
+      "path": "tools/anm/lote03/README.md",
+      "git_blob": "f1d6ca40d10a7635b38430fe1086a72bfd902e1f",
+      "bytes": 3804
+    },
+    {
+      "path": "tools/anm/lote03/TEXTOS_EDITADOS.tsv",
+      "git_blob": "1ae82ec0adb1b3a3c39646543406eba8f52c41b5",
+      "bytes": 4063
+    },
+    {
+      "path": "tools/anm/lote03/generar_anm03.py",
+      "git_blob": "48ed2ebaf0449a306bb6a1ef2d984cf07d89af97",
+      "bytes": 7562
+    },
+    {
+      "path": "tools/anm/lote03/parche_ANM03_aislado.json",
+      "git_blob": "93ae6ae855202c28b08be503e1ee8441edd87619",
+      "bytes": 197369
+    },
+    {
+      "path": "tools/anm/lote04/CANDIDATOS_ACTUALIZADOS.tsv",
+      "git_blob": "ba08d73215cacf1c501ae364aa8158ef69cd5fbe",
+      "bytes": 4955
+    },
+    {
+      "path": "tools/anm/lote04/DIMENSIONES.tsv",
+      "git_blob": "969cfe3f39598f4962f64587e7d6f10f34ada5c5",
+      "bytes": 236
+    },
+    {
+      "path": "tools/anm/lote04/MANIFIESTO.tsv",
+      "git_blob": "f029117d6888c62bc270f419ce025031e272af8d",
+      "bytes": 1471
+    },
+    {
+      "path": "tools/anm/lote04/OCURRENCIAS.tsv",
+      "git_blob": "a1f2e3780bbd7ae09753c730afbbcb09ca8c10a6",
+      "bytes": 1565
+    },
+    {
+      "path": "tools/anm/lote04/PLANOS_QA.tsv",
+      "git_blob": "16f761b3f04d99539255026d90d311f595c212dd",
+      "bytes": 7756
+    },
+    {
+      "path": "tools/anm/lote04/QA.json",
+      "git_blob": "6aaf9353082bf019ed8efcdb1d2698c6967b42bc",
+      "bytes": 869
+    },
+    {
+      "path": "tools/anm/lote04/README.md",
+      "git_blob": "806a5aff660a6ba52d7223f28dff623e16c8497d",
+      "bytes": 1597
+    },
+    {
+      "path": "tools/anm/lote04/TEXTOS_EDITADOS.tsv",
+      "git_blob": "d27d47549db42f111d631916db9a3d6ac6172051",
+      "bytes": 2399
+    },
+    {
+      "path": "tools/anm/lote04/generar_anm04.py",
+      "git_blob": "1510cc6a9bede701e329f597298a625f0b4b0b30",
+      "bytes": 6088
+    },
+    {
+      "path": "tools/anm/lote04/parche_ANM03_04_acumulado.json",
+      "git_blob": "95325e45ead91df0f2bc0c9050fa4d612c904723",
+      "bytes": 370038
+    },
+    {
+      "path": "tools/anm/lote04/parche_ANM04_aislado.json",
+      "git_blob": "ea3a1b6532c29a726c9c5df671db7cb6b18e2825",
+      "bytes": 172917
+    },
+    {
+      "path": "tools/anm/lote05/CANDIDATOS_ACTUALIZADOS.tsv",
+      "git_blob": "bfed5cb29644d52906a2fdf9e594fc4bfff4c1f3",
+      "bytes": 6800
+    },
+    {
+      "path": "tools/anm/lote05/CREDITOS_DUPLICADOS.tsv",
+      "git_blob": "ea2e28fb80311e1c99b1139de21e03a3d8685676",
+      "bytes": 11330
+    },
+    {
+      "path": "tools/anm/lote05/DELTA_START69_ACUMULADO.json",
+      "git_blob": "ad8cd8d65f0f73af0d39d241f223c5236b6c411f",
+      "bytes": 2993
+    },
+    {
+      "path": "tools/anm/lote05/MANIFIESTO.tsv",
+      "git_blob": "e132ce4dfb410c4ec9f3b7ad5d4df7e3ead2e973",
+      "bytes": 1890
+    },
+    {
+      "path": "tools/anm/lote05/PLANOS_QA.tsv",
+      "git_blob": "e11c0ab4184caa9fc79aebd97107ee798b4a3d73",
+      "bytes": 1233
+    },
+    {
+      "path": "tools/anm/lote05/QA.json",
+      "git_blob": "e4685a93571e64d138822c6e6b025bf57c9c6c41",
+      "bytes": 1095
+    },
+    {
+      "path": "tools/anm/lote05/README.md",
+      "git_blob": "ed47a2bf4c053539fd90541242e0d1fb55a5117a",
+      "bytes": 3172
+    },
+    {
+      "path": "tools/anm/lote05/RECOMPRESION.tsv",
+      "git_blob": "5d1ed1af05bf2205f88cad15ca4d05f0248e9bc6",
+      "bytes": 348
+    },
+    {
+      "path": "tools/anm/lote05/TEXTOS_EDITADOS.tsv",
+      "git_blob": "469879fa95434167ccec67ea0b72229f7591a5ce",
+      "bytes": 1407
+    },
+    {
+      "path": "tools/anm/lote05/aplicar_start69.py",
+      "git_blob": "25a36f6c46f50a66049180c9afe7433f222a4a62",
+      "bytes": 1334
+    },
+    {
+      "path": "tools/anm/lote05/auditar_rectangulos.py",
+      "git_blob": "9bab55753acf22a0071af27f756727fb5a7bfe49",
+      "bytes": 2465
+    },
+    {
+      "path": "tools/anm/lote05/parche_ANM03_05_acumulado.json",
+      "git_blob": "15871c79f0f3e9185e8bba48f8ed03e242a43ac5",
+      "bytes": 425930
+    },
+    {
+      "path": "tools/anm/lote05/parche_ANM05_aislado.json",
+      "git_blob": "525b2d82b74330ffd7a2e16e1f3a6be53eab8adf",
+      "bytes": 56140
+    },
+    {
+      "path": "tools/anm/lote06/AVANCE_ANM_06.tsv",
+      "git_blob": "5d2768b8d195d8de3504e8c7640d7319e01ed3d6",
+      "bytes": 992
+    },
+    {
+      "path": "tools/anm/lote06/BLOQUES.tsv",
+      "git_blob": "bd26db90fbdcce17a357906e2aa9472666f1360e",
+      "bytes": 63713
+    },
+    {
+      "path": "tools/anm/lote06/COMPOSICIONES_PRIORITARIAS.tsv",
+      "git_blob": "4ac54388bdeb7222b54d32c49ebd453eba25c39b",
+      "bytes": 7674
+    },
+    {
+      "path": "tools/anm/lote06/EXCEPCIONES.tsv",
+      "git_blob": "cb8284353ec0d6dc1383c6b2bb2454081b0fa0ab",
+      "bytes": 294417
+    },
+    {
+      "path": "tools/anm/lote06/MANIFIESTO.tsv",
+      "git_blob": "21cbd023bc16a39b3cad723255091d726bd6b2d2",
+      "bytes": 1596
+    },
+    {
+      "path": "tools/anm/lote06/MIEMBROS_QA.tsv",
+      "git_blob": "3e4ddd3ae714bcead10bc2f741e44c495f981fac",
+      "bytes": 474
+    },
+    {
+      "path": "tools/anm/lote06/QA.json",
+      "git_blob": "ab63fb869dc4f422de386824c2ef22f346f7212c",
+      "bytes": 1505
+    },
+    {
+      "path": "tools/anm/lote06/README.md",
+      "git_blob": "f26c18076c6cabe0b60b41d08ca8ff88a7a342fe",
+      "bytes": 2682
+    },
+    {
+      "path": "tools/anm/lote06/TEXTOS_EDITADOS.tsv",
+      "git_blob": "02d2006fefa772cbaa5fa5d1200976dca429b757",
+      "bytes": 322
+    },
+    {
+      "path": "tools/anm/lote06/auditar_uso.py",
+      "git_blob": "8882f81f838bdf6dcedbfa7a02ad4439e7b09097",
+      "bytes": 3433
+    },
+    {
+      "path": "tools/anm/lote06/parche_ANM03_06_acumulado.json",
+      "git_blob": "d8b3bf5c7bcaf1f3b99f13ae02e1a207f60faa35",
+      "bytes": 453248
+    },
+    {
+      "path": "tools/anm/lote06/parche_ANM06_aislado.json",
+      "git_blob": "eebc144dde571bd51ae06ae6637629acfea55fb2",
+      "bytes": 49470
+    },
+    {
+      "path": "tools/anm/lote07/AVANCE_ANM_07.tsv",
+      "git_blob": "341f22bc460d6b4edb0d2723b0d1aeadbfe436cb",
+      "bytes": 1377
+    },
+    {
+      "path": "tools/anm/lote07/CANDIDATOS_ACTUALIZADOS.tsv",
+      "git_blob": "6b970fe7bb612b1467f02882791ba231b127b15b",
+      "bytes": 7005
+    },
+    {
+      "path": "tools/anm/lote07/DLC02_QA.tsv",
+      "git_blob": "6bc624aadc912d37144763bdd8a8c4f3447d2654",
+      "bytes": 4234
+    },
+    {
+      "path": "tools/anm/lote07/DLC03_PLANOS_QA.tsv",
+      "git_blob": "0b4a38e9184ec602c8a70b5ca6ef2dbc6cba6845",
+      "bytes": 1997
+    },
+    {
+      "path": "tools/anm/lote07/DLC03_QA.tsv",
+      "git_blob": "6e5f047177e31b372f34be234e7d9f357e5595a1",
+      "bytes": 4234
+    },
+    {
+      "path": "tools/anm/lote07/MANIFIESTO.tsv",
+      "git_blob": "1f71dd4b52f25aaf95f41c3a2a4d4748fd0c53e8",
+      "bytes": 2286
+    },
+    {
+      "path": "tools/anm/lote07/PLANOS_QA.tsv",
+      "git_blob": "b9b1859001c9d4a3ec2f9f8a1be794d1bda3fee2",
+      "bytes": 1142
+    },
+    {
+      "path": "tools/anm/lote07/PLANOS_VARIANTES.tsv",
+      "git_blob": "b6d1e776cf945aed079b6462b27ee6ef00cf4171",
+      "bytes": 76469
+    },
+    {
+      "path": "tools/anm/lote07/QA.json",
+      "git_blob": "0ed16d68b1957df10691adffb493ccc87cadf391",
+      "bytes": 1864
+    },
+    {
+      "path": "tools/anm/lote07/README.md",
+      "git_blob": "e8ddde6b04c57ca60e2a59a618210f3139ca4152",
+      "bytes": 4890
+    },
+    {
+      "path": "tools/anm/lote07/START_MIEMBROS_QA.tsv",
+      "git_blob": "fecab463ed2fa67e7948a9641bb88149204e2ff4",
+      "bytes": 3347
+    },
+    {
+      "path": "tools/anm/lote07/TEXTOS_EDITADOS.tsv",
+      "git_blob": "66423f22942dbfd201b4db740b94279f3ac42eb5",
+      "bytes": 855
+    },
+    {
+      "path": "tools/anm/lote07/auditar_paletas.py",
+      "git_blob": "2d29970f309ae0adeb00d67eea235e2285deb8fd",
+      "bytes": 3533
+    },
+    {
+      "path": "tools/anm/lote07/parche_ANM03_07_FontB_OMITIR_acumulado.json",
+      "git_blob": "ee04e4c7c72015c21a40b867f9c7cc0a1d625cab",
+      "bytes": 968029
+    },
+    {
+      "path": "tools/anm/lote07/parche_ANM07_recuperacion_aislado.json",
+      "git_blob": "19331f32c065ea8d218496c725831e72c2ba761a",
+      "bytes": 534249
+    },
+    {
+      "path": "tools/anm/lote07/parche_DLC03_ANM_acumulado.json",
+      "git_blob": "53795a43083a9c89a09f0dd0b963a4d506861ae0",
+      "bytes": 2357589
+    },
+    {
+      "path": "tools/anm/lote07/propagar_start_dlc.py",
+      "git_blob": "c80679043a6458b4faacf67064105ed1d93ca59f",
+      "bytes": 5567
+    },
+    {
+      "path": "tools/anm/lote08/QA.json",
+      "git_blob": "9bb754f7c8ee99ad3301195fbc5e31eaeb3be8f5",
+      "bytes": 1769
+    },
+    {
+      "path": "tools/anm/lote08/README.md",
+      "git_blob": "61dcf2f95665b944f29847096ced07575ac8863e",
+      "bytes": 2177
+    },
+    {
+      "path": "tools/anm/lote08/recuperar_historicos.py",
+      "git_blob": "0c93b0fe4dd541e7bc4473dfe32bea376d05f239",
+      "bytes": 1340
+    },
+    {
+      "path": "tools/anm/paquetes/Disgaea2_ANM_Atlas_Estatico.zip",
+      "git_blob": "cdc8cea60ba905bb9db997409b522adbab5b097a",
+      "bytes": 288182
+    },
+    {
+      "path": "tools/anm/paquetes/Disgaea2_ANM_Lote03.zip",
+      "git_blob": "6712fa03516193e3b7fabfa07f9edcda69785f6e",
+      "bytes": 235184
+    },
+    {
+      "path": "tools/anm/paquetes/Disgaea2_ANM_Lote04.zip",
+      "git_blob": "de41e3e8a30f7f5ced93649476f994e8171330b0",
+      "bytes": 373071
+    },
+    {
+      "path": "tools/anm/paquetes/Disgaea2_ANM_Lote05.zip",
+      "git_blob": "07cafb511a74f4e1ae6caf9e759f90c6d6153577",
+      "bytes": 698856
+    },
+    {
+      "path": "tools/anm/paquetes/Disgaea2_ANM_Lote06.zip",
+      "git_blob": "e84c7f8cd982891f904899f838d43dac531b0619",
+      "bytes": 564519
+    },
+    {
+      "path": "tools/anm/paquetes/Disgaea2_ANM_Lote07_Core.zip",
+      "git_blob": "9d9e282fd246585099e197b6c30c59a4e635ec9b",
+      "bytes": 1133810
+    },
+    {
+      "path": "tools/anm/paquetes/Disgaea2_ANM_Lote07_Paletas.zip",
+      "git_blob": "a4a9dd3e37aa451a7ec16b28c51d5c3b97cc8e48",
+      "bytes": 1678047
+    },
+    {
+      "path": "tools/anm/paquetes/Disgaea2_ANM_Referencias_02.zip",
+      "git_blob": "87b31b17d6c2c98ed9eae248d15d564a6cead8d5",
+      "bytes": 16366
+    },
+    {
+      "path": "tools/anm/paquetes/Disgaea2_DLC01_02_Recuperados.zip",
+      "git_blob": "ee557ed96db43d3265f26f0c2dc96d8feceee959",
+      "bytes": 1634998
+    },
+    {
+      "path": "tools/anm/paquetes/Disgaea2_DLC03_ANM.zip",
+      "git_blob": "9e4b91a5ed5bb96aa847cc79964f7a33c69ffb3b",
+      "bytes": 1772849
+    },
+    {
+      "path": "tools/anm/paquetes/README.md",
+      "git_blob": "099fd09315f64d0c5fbd88f88e99cb37811a1d0d",
+      "bytes": 521
+    },
+    {
+      "path": "tools/anm/paquetes/SHA256.tsv",
+      "git_blob": "8c5aa9b1216da20a4ec1cb5225cae88c6c99c88c",
+      "bytes": 1446
+    },
+    {
+      "path": "tools/anm/referencias02/DELTA_ANM_START69.json",
+      "git_blob": "f31c4ce862d698579072d305110bd60c2d99acdc",
+      "bytes": 2215
+    },
+    {
+      "path": "tools/anm/referencias02/QA.json",
+      "git_blob": "83fc14820dcce264f403d0ba2366d1f2078c3dfd",
+      "bytes": 715
+    },
+    {
+      "path": "tools/anm/referencias02/README.md",
+      "git_blob": "aef6df64c66d486a76164a07acd3d69689ba36ec",
+      "bytes": 2398
+    },
+    {
+      "path": "tools/anm/referencias02/README.txt",
+      "git_blob": "d8aa7090da03fcbaea45aff3321fa1072fcd00d4",
+      "bytes": 367
+    },
+    {
+      "path": "tools/anm/referencias02/REFERENCIAS.tsv",
+      "git_blob": "20b143d13282bfabcefd8068bd3f92364cfcc0fa",
+      "bytes": 74476
+    },
+    {
+      "path": "tools/anm/referencias_anm.py",
+      "git_blob": "04cab0428c7b5ff1cdcc6a480bbca6b05631e8e9",
+      "bytes": 3221
+    },
+    {
+      "path": "tools/aplicar_dlc_visual.py",
+      "git_blob": "0b3173a622a01dab6909a6b2a0034f14eaf526ba",
+      "bytes": 1863
+    },
+    {
+      "path": "tools/aplicar_parche_visual.py",
+      "git_blob": "d6c9862281af161773b9ab664fbc101b2741fa7c",
+      "bytes": 2974
+    },
+    {
+      "path": "tools/auditar_iso.py",
+      "git_blob": "78a269b2e44fd90f0f0ecfa106dfd09dd96da08e",
+      "bytes": 5817
+    },
+    {
+      "path": "tools/dlc_visual_delta.b64",
+      "git_blob": "075a1586d57d09fd34c4b7e7ca41435ee2100de2",
+      "bytes": 3037
+    },
+    {
+      "path": "tools/extraer_activacion_v13.py",
+      "git_blob": "3a5ec53a86f095934f69668fa17295da29b20b9c",
+      "bytes": 4960
+    },
+    {
+      "path": "tools/font/v91_p01/LEEME.txt",
+      "git_blob": "13b5871a191ea1f5256080a9af967e51bab3993c",
+      "bytes": 1355
+    },
+    {
+      "path": "tools/font/v91_p01/README.md",
+      "git_blob": "5283a4405eb5489f3bb186771a02ef84a93beafd",
+      "bytes": 1876
+    },
+    {
+      "path": "tools/font/v91_p01/crear_glifos_v91.py",
+      "git_blob": "bdec51c60a233f7e1339d8f59c2997ed990c34e5",
+      "bytes": 9454
+    },
+    {
+      "path": "tools/font/v91_p01/glyph_manifest.json",
+      "git_blob": "ac362f9d87776a396232e7e620308655dc6277c1",
+      "bytes": 6735
+    },
+    {
+      "path": "tools/font/v91_p01/preview.svg",
+      "git_blob": "8fbd81902fc8f6e3067a895718ece8eb626e5928",
+      "bytes": 85632
+    },
+    {
+      "path": "tools/font/v91_p02/DLC_VARIANTES_QA.tsv",
+      "git_blob": "f7849f4d79997639cbd9a9079ed84f1d4e06e093",
+      "bytes": 1133
+    },
+    {
+      "path": "tools/font/v91_p02/README.md",
+      "git_blob": "7e2b4f03065ea75acf4fd8af02b1ae4447cfd97a",
+      "bytes": 1868
+    },
+    {
+      "path": "tools/font/v91_p02/aplicar_dlc.py",
+      "git_blob": "1746f6190d7f1051002524c00f94318e4a6feeee",
+      "bytes": 1493
+    },
+    {
+      "path": "tools/font/v91_p02/font_recipe.json",
+      "git_blob": "469704559d457ee046ec40176316b58b525574ce",
+      "bytes": 3454
+    },
+    {
+      "path": "tools/font/v91_p02/generar_fuente.py",
+      "git_blob": "6563883cb9e99c29c6e6acb176dfdcfd74d67d95",
+      "bytes": 7505
+    },
+    {
+      "path": "tools/font/v91_p02/glyph_manifest.json",
+      "git_blob": "bf0c6655c8ff0382b868d6a7d31886f42da26e57",
+      "bytes": 7946
+    },
+    {
+      "path": "tools/font/v91_p02/parche_dlc_visual.json",
+      "git_blob": "6d862df22883ea4b2c16165b71dee6c6e28313a4",
+      "bytes": 2133072
+    },
+    {
+      "path": "tools/font/v91_p02/recuperacion_ANM07_README.md",
+      "git_blob": "20689747aa16c52b011c68706b5952097e041ebd",
+      "bytes": 534
+    },
+    {
+      "path": "tools/generar_dlc_visual.py",
+      "git_blob": "b01e577c0b4fa41b1889e9a43a4d694a42c7eecc",
+      "bytes": 4689
+    },
+    {
+      "path": "tools/generar_visual04.py",
+      "git_blob": "3d6958cbc5c483878e66268f06d7ce26628cae14",
+      "bytes": 5943
+    },
+    {
+      "path": "tools/lzs_encoder.cpp",
+      "git_blob": "c83dafed0ccc4cd768502c2748792a6da5665fdc",
+      "bytes": 1628
+    },
+    {
+      "path": "tools/recovery/INVENTORY.json",
+      "git_blob": "b800c477923ed7631af31bef5ac103510fe8049c",
+      "bytes": 15452
+    },
+    {
+      "path": "tools/recovery/README.md",
+      "git_blob": "7838fbaaa2f0d2f234926f47c60991345e56ec2f",
+      "bytes": 4204
+    },
+    {
+      "path": "tools/recovery/verify_recovery.py",
+      "git_blob": "bf20d9c41707395e3ea39d8a121ddc58c9754c15",
+      "bytes": 2411
+    },
+    {
+      "path": "tools/txp_v55.py",
+      "git_blob": "89ab3ca4376b91f222fe36f81fe037cc7f579a6a",
+      "bytes": 3916
+    },
+    {
+      "path": "tools/verificar_dlc_v15.mjs",
+      "git_blob": "97418e310205520518b0f6b0dd2c36a8854b6e58",
+      "bytes": 3719
+    },
+    {
+      "path": "translation/es/AUDITORIA_CORRESPONDENCIAS.tsv",
+      "git_blob": "c3e50311166117777b7df4d55fdaafe3f936a5a2",
+      "bytes": 154167
+    },
+    {
+      "path": "translation/es/CRITERIOS_Y_GLOSARIO.md",
+      "git_blob": "766567a5fbe6f375e53b50be3e66bc65720c22b3",
+      "bytes": 41026
+    },
+    {
+      "path": "translation/es/DISGAEA2_Game_Script_ES_DLC.txt",
+      "git_blob": "864a239afcd362c7add47dd773ced943882a22ad",
+      "bytes": 991404
+    },
+    {
+      "path": "translation/es/ESTADO_AUDITORIA_V4.md",
+      "git_blob": "0212d90056158aa14513663454e2cb4eed967ddf",
+      "bytes": 3541
+    },
+    {
+      "path": "translation/es/graphics/README.md",
+      "git_blob": "eda982cd99afe17f1995a1c5b89ccfe6aef4a8a6",
+      "bytes": 4613
+    },
+    {
+      "path": "translation/es/graphics/dlc01/FACE_REVISION.tsv",
+      "git_blob": "44e2d2360892c0f3fb9e5246f39e3b24b21d2001",
+      "bytes": 552
+    },
+    {
+      "path": "translation/es/graphics/dlc01/README.md",
+      "git_blob": "a76b63550ff5b9b18833d0bb8b4c2f598a00a775",
+      "bytes": 1248
+    },
+    {
+      "path": "translation/es/graphics/dlc01/VARIANTES_QA.tsv",
+      "git_blob": "6da543596f93da3b2260d4837ddf5dc144627d8a",
+      "bytes": 1055
+    },
+    {
+      "path": "translation/es/graphics/dlc01/parche_dlc_visual.json",
+      "git_blob": "1f6fbb1e6e88c145df353ebb21d6bb89c0afa917",
+      "bytes": 24999
+    },
+    {
+      "path": "translation/es/graphics/visual02/NOTICIAS_CATALOGO.tsv",
+      "git_blob": "1116bec8eadaee90bbcb8dc425d348dab863a535",
+      "bytes": 729
+    },
+    {
+      "path": "translation/es/graphics/visual02/README.md",
+      "git_blob": "ca736e8762eed0aceb9f51e8a0320a844afb87d3",
+      "bytes": 1931
+    },
+    {
+      "path": "translation/es/graphics/visual02/ROTULOS_EDITADOS.tsv",
+      "git_blob": "bc78e93bb40426f79dd4e52abcdc25e6878bb805",
+      "bytes": 696
+    },
+    {
+      "path": "translation/es/graphics/visual02/TEXTURAS_QA.tsv",
+      "git_blob": "0734e66f7741e32bbc7208d523c81bca51a7c197",
+      "bytes": 943
+    },
+    {
+      "path": "translation/es/graphics/visual03/README.md",
+      "git_blob": "4873f722c19ac229d14d6c3e2e90a4cff01a3092",
+      "bytes": 1800
+    },
+    {
+      "path": "translation/es/graphics/visual03/ROTULOS_EDITADOS.tsv",
+      "git_blob": "213c91c58bc2ef52fd218b74223d886f4c8b76c3",
+      "bytes": 143
+    },
+    {
+      "path": "translation/es/graphics/visual04/FONDOS_REVISION_DETALLE.tsv",
+      "git_blob": "669a30d92f57633ccdaf9c1a41f0ee04f8efb92e",
+      "bytes": 1875
+    },
+    {
+      "path": "translation/es/graphics/visual04/README.md",
+      "git_blob": "f51c1a1b3632ced33b1edc17dc5f8bcbc7181c49",
+      "bytes": 1395
+    },
+    {
+      "path": "translation/es/graphics/visual04/RECURSOS_QA.tsv",
+      "git_blob": "5161c7b043b7ce685c736942db0c8c723d0e6753",
+      "bytes": 498
+    },
+    {
+      "path": "translation/es/lote001_dlc.txt",
+      "git_blob": "84c5caf4c245dff6fd978cd93a5af1791ef0a064",
+      "bytes": 4995
+    },
+    {
+      "path": "translation/es/lote001_historia.txt",
+      "git_blob": "ae285a25ba394c1577dbc9ff47f91f50ec423f7f",
+      "bytes": 10616
+    },
+    {
+      "path": "translation/es/lote002/01_base_y_tutorial1.txt",
+      "git_blob": "076737b752a967c75424aa29b6e0cbfb3d73e0d6",
+      "bytes": 14941
+    },
+    {
+      "path": "translation/es/lote002/02_tutoriales_y_episodio1.txt",
+      "git_blob": "383012ba8d6e15c034925e555364e0ee63811284",
+      "bytes": 18619
+    },
+    {
+      "path": "translation/es/lote002/03_episodio2.txt",
+      "git_blob": "e5c99bf077db30092ebfad3391948f16674d7c8b",
+      "bytes": 21488
+    },
+    {
+      "path": "translation/es/lote003/01_epilogo2_y_episodio3.txt",
+      "git_blob": "ddd5366a3c656f85ff90886d051f51f6662b5a47",
+      "bytes": 23311
+    },
+    {
+      "path": "translation/es/lote003/02_etna_y_episodio4.txt",
+      "git_blob": "bf764279e8fb00e46299b4bea3d01c454c926c4d",
+      "bytes": 26056
+    },
+    {
+      "path": "translation/es/lote003/03_rescate_de_taro.txt",
+      "git_blob": "0765b6b37ec24a1d630bc0789b659531d14ef005",
+      "bytes": 28736
+    },
+    {
+      "path": "translation/es/lote003/04_torneo_y_yukimaru.txt",
+      "git_blob": "85480cb644007d0964c53fc6dc78039870de623b",
+      "bytes": 24762
+    },
+    {
+      "path": "translation/es/lote003/05_torneo_y_episodio7.txt",
+      "git_blob": "4809407a2e6593627453da8411440aff2c4d1e33",
+      "bytes": 24590
+    },
+    {
+      "path": "translation/es/lote004/01_final_torneo_y_zenon.txt",
+      "git_blob": "8d2101ac8addf432ab56889dac3856416f40ed45",
+      "bytes": 27781
+    },
+    {
+      "path": "translation/es/lote004/02_huida_y_episodio9.txt",
+      "git_blob": "21d7539df5bf48729e3244cea197677e548ebe51",
+      "bytes": 18991
+    },
+    {
+      "path": "translation/es/lote004/03_invocacion_etna_y_fubuki.txt",
+      "git_blob": "6fe5d2216e35b3d2721127ee0b7995257848f9d6",
+      "bytes": 29628
+    },
+    {
+      "path": "translation/es/lote004/04_torre_y_laharl.txt",
+      "git_blob": "3bc8081c6f1974f8f637fdd2c64c509680c61d50",
+      "bytes": 23920
+    },
+    {
+      "path": "translation/es/lote004/05_castillo_y_episodio_final.txt",
+      "git_blob": "68dca4d74d88f24f33ec67e0ddda86272c6fd483",
+      "bytes": 24984
+    },
+    {
+      "path": "translation/es/lote005/01_final_y_variantes.txt",
+      "git_blob": "ba103165c15f5c724e3964b2f96bcd6de3ff0669",
+      "bytes": 25715
+    },
+    {
+      "path": "translation/es/lote005/02_eventos_extra_y_kurtis.txt",
+      "git_blob": "d5b976a9aeea0f6e6f805e17952aff182642e21d",
+      "bytes": 26317
+    },
+    {
+      "path": "translation/es/lote005/03_extras_y_campana_axel.txt",
+      "git_blob": "7475475d767a0c6713a351961b2610d10d079a71",
+      "bytes": 19341
+    },
+    {
+      "path": "translation/es/lote005/04_axel_tutoriales_y_cine.txt",
+      "git_blob": "b1afdbb71f7a5f43d0fd628936fac7c745592239",
+      "bytes": 25797
+    },
+    {
+      "path": "translation/es/lote005/05_axel_espectaculo_y_familia.txt",
+      "git_blob": "8c71bd04627ae9e31d6aedfa12be2aa7572935d2",
+      "bytes": 27018
+    },
+    {
+      "path": "translation/es/lote006/01_fin_axel_y_asamblea.txt",
+      "git_blob": "be6d667650c71275ba94db32938b664759231b2d",
+      "bytes": 19945
+    },
+    {
+      "path": "translation/es/lote006/02_asamblea_y_promociones.txt",
+      "git_blob": "dc04b2d8527f583c831b48f947df99006c7b2baf",
+      "bytes": 19153
+    },
+    {
+      "path": "translation/es/lote006/03_invitados_y_toro_kuro.txt",
+      "git_blob": "bb26911cd770f1aca508610c7f2fb2b8540fe4a3",
+      "bytes": 6508
+    },
+    {
+      "path": "translation/es/lote006/04_tribunal_demoniaco.txt",
+      "git_blob": "5bf43ef8328ab15b7e12d9023e22b965b02f96e2",
+      "bytes": 64842
+    },
+    {
+      "path": "translation/es/lote006/05_telefono_y_mundo_objetos.txt",
+      "git_blob": "9c51ee53e21eee4db2fe6027cd746d6eecaf600b",
+      "bytes": 33289
+    },
+    {
+      "path": "translation/es/lote006/06_magichange_y_eventos_objetos.txt",
+      "git_blob": "531e4ca810fb3986684048645fc2d3878653ecbb",
+      "bytes": 20027
+    },
+    {
+      "path": "translation/es/lote007/01_bodas_inocentes_y_jefes.txt",
+      "git_blob": "890bd421985dd2e55cdbeed97b30bae57bd3efae",
+      "bytes": 27082
+    },
+    {
+      "path": "translation/es/lote007/02_escenas_prueba_iso.txt",
+      "git_blob": "0da6600b9bfe78bd0e6486e854226363e8e6872a",
+      "bytes": 8506
+    },
+    {
+      "path": "translation/es/lote007/03_asamblea_y_tutoriales.txt",
+      "git_blob": "cfbcd282b2dc3cd7c7f42dcdbb839145163e9932",
+      "bytes": 23077
+    },
+    {
+      "path": "translation/es/lote007/04_tutoriales_objetos_comercio.txt",
+      "git_blob": "8a7aa128f9068efb6e092d4fb59b6ef802df5261",
+      "bytes": 26319
+    },
+    {
+      "path": "translation/es/lote007/05_servicios_y_aldeanos.txt",
+      "git_blob": "0d1c126cf014fb84a12ce7a4df29770fcb958e0c",
+      "bytes": 25044
+    },
+    {
+      "path": "translation/es/lote007/06_aldeanos_armas_y_combate.txt",
+      "git_blob": "4ae4ab799fc8c8562294ab60f01175901d53986b",
+      "bytes": 32024
+    },
+    {
+      "path": "translation/es/lote008/01_tutoriales_combate.txt",
+      "git_blob": "6820dca96c9fc0a05ba175b20a6e43a7b571cc18",
+      "bytes": 25078
+    },
+    {
+      "path": "translation/es/lote008/02_familia_y_vecinos_axel.txt",
+      "git_blob": "291541a226037140522e1883605c27d8a229a526",
+      "bytes": 22539
+    },
+    {
+      "path": "translation/es/lote008/03_servicios_axel.txt",
+      "git_blob": "9a6d87221f6a0ce521e7b76b840d6a5e1410c3de",
+      "bytes": 23761
+    },
+    {
+      "path": "translation/es/lote008/04_tutoriales_axel.txt",
+      "git_blob": "6c12f699be7707880aa7d97b6d62d8957710eed5",
+      "bytes": 27196
+    },
+    {
+      "path": "translation/es/lote008/05_armas_axel.txt",
+      "git_blob": "af49bf313381c41906f6af59bac8b556e4bc69c2",
+      "bytes": 9239
+    },
+    {
+      "path": "translation/es/lote008/06_dlc_hanako_pleinair_almaz.txt",
+      "git_blob": "e2debb37a39a2b5b8133e1eab29dbdb9bb39b5dd",
+      "bytes": 14339
+    },
+    {
+      "path": "translation/es/lote008/07_dlc_sapphire_dark_eclair.txt",
+      "git_blob": "d5721b964fd2e1026901d13f94ca353d62eb1051",
+      "bytes": 15607
+    },
+    {
+      "path": "translation/es/lote008/08_dlc_gig.txt",
+      "git_blob": "55ec7f6d43206124292087e7202b9a96ddcdb10a",
+      "bytes": 5528
+    },
+    {
+      "path": "translation/es/lote009/01_dlc_ash_marona.txt",
+      "git_blob": "a264d1ec0a42c5bef730ed76e150bee8577786de",
+      "bytes": 8511
+    },
+    {
+      "path": "translation/es/lote009/02_dlc_miabel_pram_hanako.txt",
+      "git_blob": "c89c8e0f0de776faeee70ae77326ee9d5c9cad2c",
+      "bytes": 13782
+    },
+    {
+      "path": "translation/es/lote009/03_dlc_toro_kuro_armas.txt",
+      "git_blob": "de230ea55bb25852de12af8d2e0f99cc3a9dfed9",
+      "bytes": 8916
+    },
+    {
+      "path": "translation/es/lote009/04_dlc_tribunal_toro.txt",
+      "git_blob": "789771c2419387e712fb093cb3d3728e324dda61",
+      "bytes": 24028
+    },
+    {
+      "path": "translation/es/lote009/05_dlc_tribunal_kuro.txt",
+      "git_blob": "e777a72fc945b814b1b656bbbcd08bbd0ee2ded3",
+      "bytes": 24016
+    },
+    {
+      "path": "translation/es/revision/CAMBIOS_V23.tsv",
+      "git_blob": "63798c7fbb56d14aaf4d7ffe87c995c0b5fbc243",
+      "bytes": 6751
+    },
+    {
+      "path": "translation/es/revision/CAMBIOS_V24_CIERRE.tsv",
+      "git_blob": "aa0c3daa956bab70709e26ef6bb48b51b899d718",
+      "bytes": 13422
+    },
+    {
+      "path": "translation/es/revision/CAMBIOS_V24_PARCIAL.tsv",
+      "git_blob": "457735ec4f90bfadda0972718ce1737b0ca5c536",
+      "bytes": 2283
+    },
+    {
+      "path": "translation/es/revision/CAMBIOS_V25.tsv",
+      "git_blob": "d638385ff4d74f3d5ea9c07efa2853b866fcbd5b",
+      "bytes": 14732
+    },
+    {
+      "path": "translation/es/revision/CAMBIOS_V26.tsv",
+      "git_blob": "531d0f19ea1c7c724963f98982e71db9de051533",
+      "bytes": 13922
+    },
+    {
+      "path": "translation/es/revision/CAMBIOS_V27.tsv",
+      "git_blob": "711816744d85572c95f4b66b0419e14d94fee70e",
+      "bytes": 60786
+    },
+    {
+      "path": "translation/es/revision/CAMBIOS_V28.tsv",
+      "git_blob": "ea56433eba9a2c065598989941d6904b74786389",
+      "bytes": 39782
+    },
+    {
+      "path": "translation/es/revision/CAMBIOS_V29.tsv",
+      "git_blob": "ce3670abcff7d8caa848501d00b54188d54a7014",
+      "bytes": 34676
+    },
+    {
+      "path": "translation/es/revision/CAMBIOS_V30.tsv",
+      "git_blob": "b640fd330f6e2f6b448c249a8ebf29fe327aee58",
+      "bytes": 36121
+    },
+    {
+      "path": "translation/es/revision/CAMBIOS_V32.tsv",
+      "git_blob": "70f8a4ee3d2a6120c5f705b92028b0f3e19c771d",
+      "bytes": 4262
+    },
+    {
+      "path": "translation/es/revision/CAMBIOS_V34.tsv",
+      "git_blob": "c70dd95fdd45897ec0563e5c5884c79c0f0f058a",
+      "bytes": 798
+    },
+    {
+      "path": "translation/es/revision/CAMBIOS_V36.tsv",
+      "git_blob": "5dd9331dc24ee9156cedd5d5b1dc3c3c3e8fb5a7",
+      "bytes": 940
+    },
+    {
+      "path": "translation/es/revision/COTEJO_CULTURAL_V35.tsv",
+      "git_blob": "7316a323fd706acf76f508e583e89d39bcabdb20",
+      "bytes": 7083
+    },
+    {
+      "path": "translation/es/revision/COTEJO_CULTURAL_V36.tsv",
+      "git_blob": "ed5e26a9d21b21c64aec52538ae7ab15c5773b4f",
+      "bytes": 13771
+    },
+    {
+      "path": "translation/es/revision/DISGAEA2_Game_Script_ES_DLC_V77.txt",
+      "git_blob": "331b5597e1d0009e3a7ad65fd4c8f3742338a426",
+      "bytes": 991260
+    },
+    {
+      "path": "translation/es/revision/DISGAEA2_Game_Script_ES_DLC_V79.txt",
+      "git_blob": "b2336e893ef310af620edc5f636b6460330ee8da",
+      "bytes": 991115
+    },
+    {
+      "path": "translation/es/revision/DISGAEA2_Game_Script_ES_DLC_V80.txt",
+      "git_blob": "edb64fb2442eba9f2bd92d07537738c842140d91",
+      "bytes": 991082
+    },
+    {
+      "path": "translation/es/revision/DISGAEA2_Game_Script_ES_DLC_V81.txt",
+      "git_blob": "d8e18ac0704a7f90bd985bb9e7836ac864971b66",
+      "bytes": 991090
+    },
+    {
+      "path": "translation/es/revision/DISGAEA2_Game_Script_ES_DLC_V82.txt",
+      "git_blob": "184dc64b9a9c41d89466c8998333f7f5bd876846",
+      "bytes": 991113
+    },
+    {
+      "path": "translation/es/revision/DISGAEA2_Game_Script_ES_DLC_V83.txt",
+      "git_blob": "e4b65eef5a057cdfc0961e353bbf2cff14927df9",
+      "bytes": 991091
+    },
+    {
+      "path": "translation/es/revision/DISGAEA2_Game_Script_ES_DLC_V84.txt",
+      "git_blob": "bac02888c88b116b5e22b43adaf49751b4afdf91",
+      "bytes": 991066
+    },
+    {
+      "path": "translation/es/revision/DISGAEA2_Game_Script_ES_DLC_V85.txt",
+      "git_blob": "75cd83a9e2c13083845a944d09bdf77113d6100b",
+      "bytes": 991066
+    },
+    {
+      "path": "translation/es/revision/DISGAEA2_Game_Script_ES_DLC_V86.txt",
+      "git_blob": "6643a9668df9b9a3f0b751085b2d3c05880724df",
+      "bytes": 991030
+    },
+    {
+      "path": "translation/es/revision/DISGAEA2_Game_Script_ES_DLC_V87.txt",
+      "git_blob": "5f33bcbc330377941fb60cd5409b10a269fb0569",
+      "bytes": 991098
+    },
+    {
+      "path": "translation/es/revision/DISGAEA2_Game_Script_ES_DLC_V88.txt",
+      "git_blob": "f0de9cf54b6188d1680858441c3484abeb8e433b",
+      "bytes": 991092
+    },
+    {
+      "path": "translation/es/revision/DISGAEA2_Game_Script_ES_DLC_V89.txt",
+      "git_blob": "cccc68e7e7487ecd74544155906a2b2402f3f477",
+      "bytes": 991056
+    },
+    {
+      "path": "translation/es/revision/DISGAEA2_Game_Script_ES_DLC_V90_P01.txt",
+      "git_blob": "d54fc772fde821ace9d7a0bb11f499ee664dbae1",
+      "bytes": 991065
+    },
+    {
+      "path": "translation/es/revision/DISGAEA2_Game_Script_ES_DLC_V90_P02.txt",
+      "git_blob": "7337120f28d38c560f6047cbabe2baa5c833e0f2",
+      "bytes": 991067
+    },
+    {
+      "path": "translation/es/revision/DISGAEA2_Game_Script_ES_DLC_V90_P03.txt",
+      "git_blob": "5a6194eb33c427fcef1953ff1875c8f69b3c4e97",
+      "bytes": 991048
+    },
+    {
+      "path": "translation/es/revision/DISGAEA2_Game_Script_ES_DLC_V90_P04.txt",
+      "git_blob": "4aecb0f126d34a9eed848af5850815f8e13bf8ea",
+      "bytes": 991082
+    },
+    {
+      "path": "translation/es/revision/DISGAEA2_Game_Script_ES_DLC_V90_P05.txt",
+      "git_blob": "22134917f8036bd2e56d92db94ec3c23cd30c595",
+      "bytes": 991096
+    },
+    {
+      "path": "translation/es/revision/DISGAEA2_Game_Script_ES_DLC_V90_P06.txt",
+      "git_blob": "edce8f4c710e7e633f412c9c129a4ff81c0b0c83",
+      "bytes": 991099
+    },
+    {
+      "path": "translation/es/revision/DISGAEA2_Game_Script_ES_DLC_V90_P07.txt",
+      "git_blob": "829a733f7f622a2f48b5ed9dfe2d8cacc69c948c",
+      "bytes": 991159
+    },
+    {
+      "path": "translation/es/revision/DISGAEA2_Game_Script_ES_DLC_V90_P08.txt",
+      "git_blob": "3c0c4365eb9ab6bd3bbdb8e14f096e376dcd2c18",
+      "bytes": 991171
+    },
+    {
+      "path": "translation/es/revision/DISGAEA2_Game_Script_ES_DLC_V90_P09.txt",
+      "git_blob": "0159a327a4d60a71bb2e71126865406daf6220f6",
+      "bytes": 991268
+    },
+    {
+      "path": "translation/es/revision/MAPAS_V22.tsv",
+      "git_blob": "1cca73c8dfecc037bc0787ac841d8b5baf2bd20b",
+      "bytes": 15031
+    },
+    {
+      "path": "translation/es/revision/REFERENCIAS_CULTURALES_V34.tsv",
+      "git_blob": "7d197ae3ea48e4d726126c90ab684ec5d169147c",
+      "bytes": 26252
+    },
+    {
+      "path": "translation/es/revision/REVISION_001.md",
+      "git_blob": "0e7a36135c404495a838772dc39b2e2c6a9306f7",
+      "bytes": 2637
+    },
+    {
+      "path": "translation/es/revision/REVISION_002_V22.md",
+      "git_blob": "30285a8a58d8427a512a62d3632b0787dad46d0a",
+      "bytes": 4533
+    },
+    {
+      "path": "translation/es/revision/REVISION_003_V23.md",
+      "git_blob": "ff14ce11db8a0886b796d7c20650936843d0125f",
+      "bytes": 2268
+    },
+    {
+      "path": "translation/es/revision/REVISION_004_V24.md",
+      "git_blob": "9cb8ca2af8c9eb3b9c11588a548df7bfe70098e8",
+      "bytes": 2536
+    },
+    {
+      "path": "translation/es/revision/REVISION_004_V24_EN_CURSO.md",
+      "git_blob": "ffe760f93b08c5c9aa26a08527efb399f27193bb",
+      "bytes": 412
+    },
+    {
+      "path": "translation/es/revision/REVISION_005_V25.md",
+      "git_blob": "1c0b30fb278f3be8e637e3ffa98c5bb8693f51cf",
+      "bytes": 2498
+    },
+    {
+      "path": "translation/es/revision/REVISION_006_V26.md",
+      "git_blob": "69678e7f8dda34010a616e2dee1bc5e215e72360",
+      "bytes": 2425
+    },
+    {
+      "path": "translation/es/revision/REVISION_007_V27.md",
+      "git_blob": "ed267c260771b3f8314b34b5e63fc37095542937",
+      "bytes": 2444
+    },
+    {
+      "path": "translation/es/revision/REVISION_008_V28.md",
+      "git_blob": "1fd138d46075c496e685724d9e4e804c0049a1d6",
+      "bytes": 2794
+    },
+    {
+      "path": "translation/es/revision/REVISION_009_V29.md",
+      "git_blob": "34a952e78b2082a94f4c1f38e33f7883e5aed39f",
+      "bytes": 2453
+    },
+    {
+      "path": "translation/es/revision/REVISION_010_V30.md",
+      "git_blob": "860807fe21de9c168c98c54113a25af830a5a026",
+      "bytes": 3144
+    },
+    {
+      "path": "translation/es/revision/REVISION_011_V31.md",
+      "git_blob": "dc3ca7a6a85d5d551e197f8c86ca67dc4224cbac",
+      "bytes": 4929
+    },
+    {
+      "path": "translation/es/revision/REVISION_012_V32.md",
+      "git_blob": "e286310fcd30441b07392b833c214faeafff46d8",
+      "bytes": 3755
+    },
+    {
+      "path": "translation/es/revision/REVISION_013_V33.md",
+      "git_blob": "4e58f5cb8c410c220102f9a4efe0754a2ded1f81",
+      "bytes": 2907
+    },
+    {
+      "path": "translation/es/revision/REVISION_014_V34.md",
+      "git_blob": "db45739657e6ed9789c598dce74f35f5e4f77806",
+      "bytes": 3340
+    },
+    {
+      "path": "translation/es/revision/REVISION_015_V35.md",
+      "git_blob": "332edad383a69a5701da40230680dc9a73064621",
+      "bytes": 3138
+    },
+    {
+      "path": "translation/es/revision/REVISION_016_V36.md",
+      "git_blob": "e2058aebcde1206e6d87ec3c38cdf10c0373cddc",
+      "bytes": 3555
+    },
+    {
+      "path": "translation/es/revision/REVISION_017_V37.md",
+      "git_blob": "6bd71e5986e63291a48543f86ab5faa12e460f7b",
+      "bytes": 1791
+    },
+    {
+      "path": "translation/es/revision/REVISION_018_V38_V40.md",
+      "git_blob": "053e4e46826046cd083d99a97f5f1a8ea64a0720",
+      "bytes": 3688
+    },
+    {
+      "path": "translation/es/revision/REVISION_019_V41_V42.md",
+      "git_blob": "f708755a368d32bcb616d13e0b1fbe5ce73290b2",
+      "bytes": 3109
+    },
+    {
+      "path": "translation/es/revision/REVISION_020_V43_V46.md",
+      "git_blob": "ebd5f2cd791a749cc976c793b19be2cd298f1b93",
+      "bytes": 4091
+    },
+    {
+      "path": "translation/es/revision/REVISION_021_V47_V48.md",
+      "git_blob": "3a3bd2668117c1c484a0dcc7143897d196df1077",
+      "bytes": 3937
+    },
+    {
+      "path": "translation/es/revision/REVISION_022_V49.md",
+      "git_blob": "b0df896e25429c3550095e38d4e6493abcc4632a",
+      "bytes": 3956
+    },
+    {
+      "path": "translation/es/revision/REVISION_023_V50_V52.md",
+      "git_blob": "36ca96ce1e81168bc1be01341f561301a491990c",
+      "bytes": 6194
+    },
+    {
+      "path": "translation/es/revision/REVISION_024_V53_AUDIOVISUAL.md",
+      "git_blob": "0f96249ff3337a370e50be9315232bc72002ca02",
+      "bytes": 4902
+    },
+    {
+      "path": "translation/es/revision/REVISION_025_V54_AUDITORIA_CULTURAL.md",
+      "git_blob": "5314aa0462e83d8bd37e169e80de828fa8e4ead5",
+      "bytes": 4750
+    },
+    {
+      "path": "translation/es/revision/REVISION_026_V55_TXP.md",
+      "git_blob": "538249dc6ad4133b2aa5ebf9ca7665913e02f9fd",
+      "bytes": 2385
+    },
+    {
+      "path": "translation/es/revision/REVISION_027_V56_ANIMACIONES.md",
+      "git_blob": "02280a8f9577abaec77106722bdbe776d8569abd",
+      "bytes": 3617
+    },
+    {
+      "path": "translation/es/revision/REVISION_028_V57_HABILIDADES_PERSONAJES.md",
+      "git_blob": "d09edb0b7eddc913fff8fec561a506618b325d9c",
+      "bytes": 2669
+    },
+    {
+      "path": "translation/es/revision/REVISION_029_V60_ANIMACIONES.md",
+      "git_blob": "b480b6574653c198c783ce89ad1b1f75aa84cc6a",
+      "bytes": 3126
+    },
+    {
+      "path": "translation/es/revision/REVISION_030_V61_ID_GRAFICO.md",
+      "git_blob": "47bdf4bb2a5ae7695d1d8144ec9290893767ad0a",
+      "bytes": 2583
+    },
+    {
+      "path": "translation/es/revision/REVISION_031_V62_ID254.md",
+      "git_blob": "4d8fa104ce2e3bd708ea7419e3b5fb7dfc193a13",
+      "bytes": 2167
+    },
+    {
+      "path": "translation/es/revision/REVISION_V71_CULTURA_TERMINOS_ACTIVACION.md",
+      "git_blob": "0a69e3403959d9025e3e2e6667b586dbf48ff9ba",
+      "bytes": 5308
+    },
+    {
+      "path": "translation/es/revision/REVISION_V72_CULTURA_TERMINOS_ACTIVACION.md",
+      "git_blob": "962da120af25d8a974316f20a3a9210d1b6043c1",
+      "bytes": 4304
+    },
+    {
+      "path": "translation/es/revision/REVISION_V73_CULTURA_TERMINOS_ACTIVACION.md",
+      "git_blob": "3721f8de1b364dc476621ed65b7d9c0ffedb01f3",
+      "bytes": 4856
+    },
+    {
+      "path": "translation/es/revision/REVISION_V74_CULTURA_TERMINOS_ACTIVACION.md",
+      "git_blob": "e7fd28203b02dc5c4319fd197a150d2e2418d9d0",
+      "bytes": 6129
+    },
+    {
+      "path": "translation/es/revision/REVISION_V77_CULTURA_TERMINOLOGIA.md",
+      "git_blob": "c92b102ef73dc76d959ff3e6c701368759c9009e",
+      "bytes": 3433
+    },
+    {
+      "path": "translation/es/revision/REVISION_V78_ORIGENES.md",
+      "git_blob": "51ae09e30531d76bc4cc70a9d22999a0179a9a83",
+      "bytes": 5307
+    },
+    {
+      "path": "translation/es/revision/REVISION_V79_TERMINOLOGIA.md",
+      "git_blob": "c59d58b8dff24ec1bfede65b1dea70a68acf7f9d",
+      "bytes": 2611
+    },
+    {
+      "path": "translation/es/revision/REVISION_V80_UNIFICACION_NOMINAL.md",
+      "git_blob": "e2eaf4d48dd98414d1da3d6cd5809ccab8fdc8d5",
+      "bytes": 4773
+    },
+    {
+      "path": "translation/es/revision/REVISION_V81_CONCORDANCIA_SEMANTICA_LOTE01.md",
+      "git_blob": "0b482507900c9497c56818ce307f3f263a326c7f",
+      "bytes": 4783
+    },
+    {
+      "path": "translation/es/revision/REVISION_V82_CONCORDANCIA_SEMANTICA_LOTE02.md",
+      "git_blob": "1c93762cc3573acfbd5f66ee5656e78aa561e83e",
+      "bytes": 4031
+    },
+    {
+      "path": "translation/es/revision/REVISION_V83_CONCORDANCIA_SEMANTICA_LOTE03.md",
+      "git_blob": "152c4ca49b8c94eb3bd851dc20687629f5d3ca4c",
+      "bytes": 2255
+    },
+    {
+      "path": "translation/es/revision/REVISION_V85_CIERRE_ALERTAS_TRANSVERSALES.md",
+      "git_blob": "81834e65721f81b507b7c88f57315407c8680e87",
+      "bytes": 3464
+    },
+    {
+      "path": "translation/es/revision/REVISION_V86_CERTIFICACION_SEMANTICA_LOTE01.md",
+      "git_blob": "0f3ab9c7c43fbb797ad112c5ef8eb5c917b78d93",
+      "bytes": 4498
+    },
+    {
+      "path": "translation/es/revision/REVISION_V87_CERTIFICACION_SEMANTICA_LOTE02.md",
+      "git_blob": "fe8c2e8a7efa40156d4d7d2a1c2e2fa2656277b8",
+      "bytes": 3758
+    },
+    {
+      "path": "translation/es/revision/REVISION_V88_CERTIFICACION_SEMANTICA_LOTE03.md",
+      "git_blob": "57539a4811366cdf704f10503d20220c91ae51f1",
+      "bytes": 3434
+    },
+    {
+      "path": "translation/es/revision/REVISION_V89_CERTIFICACION_SEMANTICA_LOTE04.md",
+      "git_blob": "a9f5930878208638989d77c36ebe8122ad33b73b",
+      "bytes": 3196
+    },
+    {
+      "path": "translation/es/revision/REVISION_V90_P01_LOTE05_PARCIAL.md",
+      "git_blob": "ca560631b1be39328771e641ac1068be42bbb001",
+      "bytes": 1499
+    },
+    {
+      "path": "translation/es/revision/REVISION_V90_P02_LOTE05_PARCIAL.md",
+      "git_blob": "07bb4663ea3576f817c3ca721d2d026ad718c535",
+      "bytes": 1302
+    },
+    {
+      "path": "translation/es/revision/REVISION_V90_P03_LOTE05_PARCIAL.md",
+      "git_blob": "12794d6d6b8c764b632fa71384926ef90739722e",
+      "bytes": 1371
+    },
+    {
+      "path": "translation/es/revision/REVISION_V90_P04_LOTE05_AMPLIADO.md",
+      "git_blob": "71079fc70b63fb73a1b44c37b520776590ece22e",
+      "bytes": 3096
+    },
+    {
+      "path": "translation/es/revision/REVISION_V90_P05_LOTE06_AMPLIADO.md",
+      "git_blob": "4ca1151d55a12902cac65343f756b50a1b6730d2",
+      "bytes": 3393
+    },
+    {
+      "path": "translation/es/revision/REVISION_V90_P06_LOTE07_PARCIAL.md",
+      "git_blob": "19656ccae61d574fa7f77c2cfdbaaf998c9150d5",
+      "bytes": 1293
+    },
+    {
+      "path": "translation/es/revision/REVISION_V90_P07_LOTE08_PARCIAL.md",
+      "git_blob": "7b355c6433b25f1bde8833b7ce4e27a231a54907",
+      "bytes": 1596
+    },
+    {
+      "path": "translation/es/revision/REVISION_V90_P08_LOTE09_PARCIAL.md",
+      "git_blob": "e09fcc125c64732944fa383e551834e27d1ca32b",
+      "bytes": 1312
+    },
+    {
+      "path": "translation/es/revision/REVISION_V90_P09_LOTE10_CIERRE.md",
+      "git_blob": "a901ea5552ba19d8ba195ba62a8cd99fea43bcf3",
+      "bytes": 1785
+    },
+    {
+      "path": "translation/es/revision/TERMINOS_SISTEMA_V22_A.tsv",
+      "git_blob": "1e24a21df984805061699c591e2d951cfdd8de67",
+      "bytes": 2441
+    },
+    {
+      "path": "translation/es/revision/TERMINOS_SISTEMA_V22_B.tsv",
+      "git_blob": "73060f29ee71ff5cbeaa2c6b074b2dd957896b7c",
+      "bytes": 906
+    },
+    {
+      "path": "translation/es/revision/TERMINOS_SISTEMA_V22_C.tsv",
+      "git_blob": "e63edceeab675981bbe0e0c3450f77a677a17516",
+      "bytes": 1873
+    },
+    {
+      "path": "translation/es/revision/V52_INVENTARIO_AUDIOVISUAL_PMF.tsv",
+      "git_blob": "6b0359adf5ef667a0bee95799334ab8f9340d1f5",
+      "bytes": 3023
+    },
+    {
+      "path": "translation/es/revision/V54_COHERENCIA_CULTURAL.tsv",
+      "git_blob": "01941cbb3b430d49b810b15b39589b32dc7e97a5",
+      "bytes": 5334
+    },
+    {
+      "path": "translation/es/revision/V54_COLA_AUDIOVISUAL_NARRATIVA.tsv",
+      "git_blob": "f2062496ed69bb7404ddd34217fc89888dffb271",
+      "bytes": 54082
+    },
+    {
+      "path": "translation/es/revision/V54_REAUDITORIA_ORIGENES_PENDIENTES.tsv",
+      "git_blob": "8c9bfbe0ac39151132b3577b6421519487901cc3",
+      "bytes": 15770
+    },
+    {
+      "path": "translation/es/revision/V71_COTEJO_NARRATIVO.tsv",
+      "git_blob": "58efb9f9fdea66a46986227d6d81b976995bad5f",
+      "bytes": 1846
+    },
+    {
+      "path": "translation/es/revision/V71_PROPUESTAS_TERMINOLOGICAS.tsv",
+      "git_blob": "fe009d654a320f3f8c225a9f1f20d7f43c87ebe5",
+      "bytes": 2789
+    },
+    {
+      "path": "translation/es/revision/V72_ALUSIONES_NUEVAS.tsv",
+      "git_blob": "95d24d8969f6d83f8c0d348e727316665a875563",
+      "bytes": 586
+    },
+    {
+      "path": "translation/es/revision/V72_COTEJO_NARRATIVO.tsv",
+      "git_blob": "08e6d181208bb2114183e5e67a150b6bddffdb4a",
+      "bytes": 6473
+    },
+    {
+      "path": "translation/es/revision/V72_TERMINOS_RESIDUALES.tsv",
+      "git_blob": "f7e0960cfe6086f5f8276d50861b805182f5028b",
+      "bytes": 1960
+    },
+    {
+      "path": "translation/es/revision/V73_COTEJO_NARRATIVO.tsv",
+      "git_blob": "e49f1eea5fdd691267414ac34bb959d2b74c5d03",
+      "bytes": 16658
+    },
+    {
+      "path": "translation/es/revision/V73_PROPUESTAS_NARRATIVAS.tsv",
+      "git_blob": "f694e81deec6c5f1ada01f348276f7be7f1803e4",
+      "bytes": 1152
+    },
+    {
+      "path": "translation/es/revision/V74_PROPUESTAS_TABLILLAS.tsv",
+      "git_blob": "71759c28d69d8b6e412b1b493783735fcc430f59",
+      "bytes": 9190
+    },
+    {
+      "path": "translation/es/revision/V77_COHERENCIA_22.tsv",
+      "git_blob": "2d8b607913dba44b90d0a2dfe52508670a064a01",
+      "bytes": 3040
+    },
+    {
+      "path": "translation/es/revision/V77_CULTURA_43.tsv",
+      "git_blob": "6c205cd25d329a11e6b978e1098d0261fab33fa3",
+      "bytes": 12141
+    },
+    {
+      "path": "translation/es/revision/V77_TERMINOLOGIA_NARRATIVA.tsv",
+      "git_blob": "c06d3d645a9859f598d7308310cad82e86da29fd",
+      "bytes": 1470
+    },
+    {
+      "path": "translation/es/revision/V77_TERMINOLOGIA_SISTEMA.tsv",
+      "git_blob": "c780af7adb099c29e8a8eb2c8ee84a65a33d1b41",
+      "bytes": 8974
+    },
+    {
+      "path": "translation/es/revision/V78_ORIGENES_43.tsv",
+      "git_blob": "18243d92eef704ea761f739edd5c88c4dc15c44e",
+      "bytes": 20126
+    },
+    {
+      "path": "translation/es/revision/V79_GLOSARIO_TRANSVERSAL.tsv",
+      "git_blob": "d74714376ec7ad01c2c5eee4bf9b4cd509d8646d",
+      "bytes": 3870
+    },
+    {
+      "path": "translation/es/revision/V79_TERMINOLOGIA_NARRATIVA.tsv",
+      "git_blob": "7ed8bd995085bbe442f69e90506d007453560e6e",
+      "bytes": 39223
+    },
+    {
+      "path": "translation/es/revision/V79_TERMINOLOGIA_SISTEMA.tsv",
+      "git_blob": "ddfa4a4598e9176202a4204a870fb59aa9c13cf6",
+      "bytes": 3979
+    },
+    {
+      "path": "translation/es/revision/V79_VARIANTES_EXACTAS.tsv",
+      "git_blob": "2d4dad7a81fdca9bf44a93036c8a746934c1377a",
+      "bytes": 2973
+    },
+    {
+      "path": "translation/es/revision/V80_CATALOGO_TERMINOS.tsv",
+      "git_blob": "f0d65c1875fc5b31a2b26e7ec1cf5a5f49f9d174",
+      "bytes": 135434
+    },
+    {
+      "path": "translation/es/revision/V80_CITAS_PENDIENTES.tsv",
+      "git_blob": "c50b5a3de002e8128bb123477f59eded0305adf8",
+      "bytes": 2960
+    },
+    {
+      "path": "translation/es/revision/V80_DELTA_NARRATIVA.tsv",
+      "git_blob": "bf0b19312a045c6d063441c5aabcef6a6ec4d093",
+      "bytes": 7880
+    },
+    {
+      "path": "translation/es/revision/V80_DELTA_SISTEMA.tsv",
+      "git_blob": "1bde180bb4ee9e558c0eaabc69b87095bd70e2b5",
+      "bytes": 6998
+    },
+    {
+      "path": "translation/es/revision/V80_INVENTARIO_NOMBRES.tsv",
+      "git_blob": "25706366ed41c0a0ef2c0127a9473434e4a3f1f1",
+      "bytes": 174915
+    },
+    {
+      "path": "translation/es/revision/V80_RESOLUCION_CITAS.tsv",
+      "git_blob": "a0389df3c23e4d1ce461852759846fa7d471b12a",
+      "bytes": 4056
+    },
+    {
+      "path": "translation/es/revision/V80_RESOLUCION_SUBCADENAS.tsv",
+      "git_blob": "b6ac3f6eba9bc41274279f5e2cd133625f3796c1",
+      "bytes": 52679
+    },
+    {
+      "path": "translation/es/revision/V80_SUBCADENAS_SISTEMA.tsv",
+      "git_blob": "a3c29e0020875e02a7ca0f6037db02e8dd65a64b",
+      "bytes": 35222
+    },
+    {
+      "path": "translation/es/revision/V83_RESOLUCION_ALERTAS_TRANSVERSALES_LOTE03.tsv",
+      "git_blob": "5f2915b4ffcf33ed4d2de8214d6cf7164b94036b",
+      "bytes": 43842
+    },
+    {
+      "path": "translation/es/revision/V83_SEGUIMIENTO_ALERTAS_TRANSVERSALES.tsv",
+      "git_blob": "042f4acbb39560337ae7aac481d0d4c0ec53393d",
+      "bytes": 33168
+    },
+    {
+      "path": "translation/es/revision/V84_RESOLUCION_ALERTAS_TRANSVERSALES_LOTE04.tsv",
+      "git_blob": "0ade4370121ad3d7d8c64b56a448a0d2290d665a",
+      "bytes": 65127
+    },
+    {
+      "path": "translation/es/revision/V85_RESOLUCION_ALERTAS_TRANSVERSALES_FINAL.tsv",
+      "git_blob": "b50bc4c48442bb8fdd2c4177b26de1c4f130e11e",
+      "bytes": 76791
+    },
+    {
+      "path": "translation/es/revision/V87_COBERTURA_CONTEXTUAL.tsv",
+      "git_blob": "e46c05895905e54f9b28747f913b320d28774acd",
+      "bytes": 522433
+    },
+    {
+      "path": "translation/es/revision/V87_CRIBADO_GLOBAL_ALERTAS.tsv",
+      "git_blob": "caa72201ef5a66a6ee05bc11d84be682f2cf921d",
+      "bytes": 18079
+    },
+    {
+      "path": "translation/es/revision/V88_CAMBIOS_CONTEXTUALES.tsv",
+      "git_blob": "22b284ca8e324680adc9eba819603112b452c7e0",
+      "bytes": 7104
+    },
+    {
+      "path": "translation/es/revision/V88_COBERTURA_CONTEXTUAL.tsv",
+      "git_blob": "b2d967b5f300c132d3dc7e83c18c7c02d615fec6",
+      "bytes": 520752
+    },
+    {
+      "path": "translation/es/revision/V89_CAMBIOS_CONTEXTUALES.tsv",
+      "git_blob": "55cd59493f431e79e9b3f86ca97645a98822ac54",
+      "bytes": 10201
+    },
+    {
+      "path": "translation/es/revision/V89_COBERTURA_CONTEXTUAL.tsv",
+      "git_blob": "8ede3982a65b67ed96dc1dc29a020923443ef0ef",
+      "bytes": 519125
+    },
+    {
+      "path": "translation/es/revision/V90_P01_CAMBIOS_CONTEXTUALES.tsv",
+      "git_blob": "c150374c33241a3f636b6a21fe896c4f94f956d3",
+      "bytes": 4636
+    },
+    {
+      "path": "translation/es/revision/V90_P01_COBERTURA_CONTEXTUAL.tsv",
+      "git_blob": "719aec8f4dbff6a27f45b262a603bb586280b8d2",
+      "bytes": 519036
+    },
+    {
+      "path": "translation/es/revision/V90_P02_CAMBIOS_CONTEXTUALES.tsv",
+      "git_blob": "3a27c02e48efe3349be86b3ac4294296f78b9fc9",
+      "bytes": 6612
+    },
+    {
+      "path": "translation/es/revision/V90_P02_COBERTURA_CONTEXTUAL.tsv",
+      "git_blob": "6b0a9a6142c19c9f644d4eefabb3b6bd753cfe3f",
+      "bytes": 518874
+    },
+    {
+      "path": "translation/es/revision/V90_P03_CAMBIOS_CONTEXTUALES.tsv",
+      "git_blob": "d3af732d9451131516323c7611c8d288aa2a867d",
+      "bytes": 7298
+    },
+    {
+      "path": "translation/es/revision/V90_P03_COBERTURA_CONTEXTUAL.tsv",
+      "git_blob": "540e90b0f9929f2a5747a31c7d60271391c30b09",
+      "bytes": 518703
+    },
+    {
+      "path": "translation/es/revision/V90_P04_CAMBIOS_CONTEXTUALES.tsv",
+      "git_blob": "51a5046046611dbc9ef833d24e9f19656a0d43c4",
+      "bytes": 10289
+    },
+    {
+      "path": "translation/es/revision/V90_P04_COBERTURA_CONTEXTUAL.tsv",
+      "git_blob": "b56512c496c4b1960874eabb71a71bef613d3187",
+      "bytes": 517527
+    },
+    {
+      "path": "translation/es/revision/V90_P05_CAMBIOS_CONTEXTUALES.tsv",
+      "git_blob": "0b2e595f1d8a8be220984a90c1e7a4972b22808d",
+      "bytes": 8096
+    },
+    {
+      "path": "translation/es/revision/V90_P05_COBERTURA_CONTEXTUAL.tsv",
+      "git_blob": "a2c32cd8399c91ef1b1fb60f4098bf77b1fbba85",
+      "bytes": 516354
+    },
+    {
+      "path": "translation/es/revision/V90_P06_CAMBIOS_CONTEXTUALES.tsv",
+      "git_blob": "e2fa83a45e34e37b9cd1223b3cde49d959c6cda3",
+      "bytes": 4068
+    },
+    {
+      "path": "translation/es/revision/V90_P06_COBERTURA_CONTEXTUAL.tsv",
+      "git_blob": "b077427621c18e7cc1b73cdc82779e7fe7793eae",
+      "bytes": 515821
+    },
+    {
+      "path": "translation/es/revision/V90_P07_AUDITORIA_ESTRUCTURAL.tsv",
+      "git_blob": "a191330d9c37746543cc1a1b5b32983eaec3ff19",
+      "bytes": 176480
+    },
+    {
+      "path": "translation/es/revision/V90_P07_CAMBIOS_CONTEXTUALES.tsv",
+      "git_blob": "3da844e73ba99c31e6ea586bbca4480ba05e173e",
+      "bytes": 1226
+    },
+    {
+      "path": "translation/es/revision/V90_P07_COBERTURA_CONTEXTUAL.tsv",
+      "git_blob": "f1877eff1fad3ac7a2e2802665623574356abcff",
+      "bytes": 515749
+    },
+    {
+      "path": "translation/es/revision/V90_P08_AUDITORIA_ESTRUCTURAL.tsv",
+      "git_blob": "fb823d3fb4ffcf30ef21087c1dd032190d34e278",
+      "bytes": 176420
+    },
+    {
+      "path": "translation/es/revision/V90_P08_CAMBIOS_CONTEXTUALES.tsv",
+      "git_blob": "c641533a328b958a15f90e50e782335b5fbeced4",
+      "bytes": 1368
+    },
+    {
+      "path": "translation/es/revision/V90_P08_COBERTURA_CONTEXTUAL.tsv",
+      "git_blob": "de7cc14a3913f49d6e8eeff8082eea7030a4b1b0",
+      "bytes": 515689
+    },
+    {
+      "path": "translation/es/revision/V90_P09_AUDITORIA_ESTRUCTURAL.tsv",
+      "git_blob": "4f2dc980680dc50313a6c4a4af4a4296cc62c1b8",
+      "bytes": 176198
+    },
+    {
+      "path": "translation/es/revision/V90_P09_CAMBIOS_CONTEXTUALES.tsv",
+      "git_blob": "f42d443973a70a71ae9c35891e631a7f53957df7",
+      "bytes": 5261
+    },
+    {
+      "path": "translation/es/revision/V90_P09_COBERTURA_CONTEXTUAL.tsv",
+      "git_blob": "bf1588ef4caec5e72bce2930d74f6e3485709e7c",
+      "bytes": 515467
+    },
+    {
+      "path": "translation/es/system/CATALOGO_CULTURAL_HABILIDADES_COMPLETO_V46.tsv",
+      "git_blob": "cf08a4873ed6993ceb01ce8655e42b670015bee9",
+      "bytes": 198253
+    },
+    {
+      "path": "translation/es/system/CATALOGO_CULTURAL_MUSICA_COMPLETO_V49.tsv",
+      "git_blob": "42baa931a085983d6c6af927fbfe9b4d27e9b6de",
+      "bytes": 38610
+    },
+    {
+      "path": "translation/es/system/CATALOGO_CULTURAL_OBJETOS_BASE_V42.tsv",
+      "git_blob": "879a2f3cd8be6ca69a085a5cd035a60bc86b08fc",
+      "bytes": 282506
+    },
+    {
+      "path": "translation/es/system/CATALOGO_CULTURAL_OBJETOS_COMPLETO_V42.tsv",
+      "git_blob": "dfa4c07ae7a8b9003558945c2460fc836ea9139d",
+      "bytes": 285880
+    },
+    {
+      "path": "translation/es/system/CATALOGO_CULTURAL_PERSONAJES_COMPLETO_V48.tsv",
+      "git_blob": "3c7fa29000a3a99f8eb239a05b6e2e935ebd433c",
+      "bytes": 322876
+    },
+    {
+      "path": "translation/es/system/ESTADO_SISTEMA_V2.md",
+      "git_blob": "3bff1806e12f02c58a9c55f7ac949f653ff28d8e",
+      "bytes": 2561
+    },
+    {
+      "path": "translation/es/system/HABIT_ES_V1.tsv",
+      "git_blob": "da2cbc2f05d38943b4c32ca9f7da1d0013a5999c",
+      "bytes": 11150
+    },
+    {
+      "path": "translation/es/system/SISTEMA_ES_V2_lote01.tsv",
+      "git_blob": "3ed668dc736089cbb01351fd3fd39b8473277140",
+      "bytes": 38776
+    },
+    {
+      "path": "translation/es/system/SISTEMA_ES_V2_lote02.tsv",
+      "git_blob": "30f550eb5d6345c09efc84817d15860955c5277d",
+      "bytes": 67813
+    },
+    {
+      "path": "translation/es/system/SISTEMA_ES_V2_lote03.tsv",
+      "git_blob": "8098512c14b67197a0e503fd43f3edc7226b0c1e",
+      "bytes": 79541
+    },
+    {
+      "path": "translation/es/system/SISTEMA_ES_V2_lote04.tsv",
+      "git_blob": "30d07a3dcd742122eafec0c0c88603377c71e7b0",
+      "bytes": 63177
+    },
+    {
+      "path": "translation/es/system/SISTEMA_ES_V2_lote05.tsv",
+      "git_blob": "c409922ee463d33d09cbaee5b2e96937127409e3",
+      "bytes": 51264
+    },
+    {
+      "path": "translation/es/system/SISTEMA_ES_V2_lote06a.tsv",
+      "git_blob": "da8dd1f683998a6ae3139e9ff296bcf89e6eaf90",
+      "bytes": 33034
+    },
+    {
+      "path": "translation/es/system/SISTEMA_ES_V2_lote06b.tsv",
+      "git_blob": "59d8071452938d12a02e05fc43860decd3e397e0",
+      "bytes": 33455
+    },
+    {
+      "path": "translation/es/system/SISTEMA_ES_V2_lote06c.tsv",
+      "git_blob": "d9d727cfcf84a5c461d92a31da8c9f8f5ef65a3b",
+      "bytes": 29089
+    },
+    {
+      "path": "translation/es/system/SISTEMA_ES_V2_lote07a.tsv",
+      "git_blob": "ef83bf97039f41b60c65362e065f305f2fe6020a",
+      "bytes": 29741
+    },
+    {
+      "path": "translation/es/system/SISTEMA_ES_V2_lote07b.tsv",
+      "git_blob": "e1746d4cf5fe2628b8aef0af9c1d84bcedd8dd2d",
+      "bytes": 30143
+    },
+    {
+      "path": "translation/es/system/SISTEMA_ES_V2_lote07c.tsv",
+      "git_blob": "31b19fedb4b3b9e8bd40ad2a1068f001fff91677",
+      "bytes": 31893
+    },
+    {
+      "path": "translation/es/system/SISTEMA_ES_V2_lote07d.tsv",
+      "git_blob": "a9372a6b4c17c60875997e2aa4e1ecdfb8dc1d43",
+      "bytes": 30992
+    },
+    {
+      "path": "translation/es/system/SISTEMA_ES_V2_lote07e.tsv",
+      "git_blob": "5354b47178801894c027cffd0e49fcce2c803428",
+      "bytes": 30337
+    },
+    {
+      "path": "translation/es/system/SISTEMA_ES_V2_lote08a.tsv",
+      "git_blob": "746f4683904abc83c88188a98e86ae3533371f49",
+      "bytes": 19307
+    },
+    {
+      "path": "translation/es/system/SISTEMA_ES_V2_lote08b.tsv",
+      "git_blob": "ada0b35cd9841145d8e1502ac0cca39d06f8f07a",
+      "bytes": 17502
+    },
+    {
+      "path": "translation/es/system/SISTEMA_ES_V2_lote08c.tsv",
+      "git_blob": "2533d05e01e85a152f62b290b18971dd7b102850",
+      "bytes": 17977
+    },
+    {
+      "path": "translation/es/system/SISTEMA_ES_V2_lote08d.tsv",
+      "git_blob": "2b84316ac96fd7386654ef6ac77d8a5fbf16fb46",
+      "bytes": 19433
+    },
+    {
+      "path": "translation/es/system/SISTEMA_ES_V2_lote08e.tsv",
+      "git_blob": "06af2d55217e8154dddf8ee9669ea6f74ef7dd3e",
+      "bytes": 18704
+    },
+    {
+      "path": "translation/es/system/SISTEMA_ES_V2_lote08f.tsv",
+      "git_blob": "5bb9e08a92b1f8d637d166d48e2f10c83b3a9015",
+      "bytes": 20680
+    },
+    {
+      "path": "translation/es/system/V33_DUNGEON.tsv",
+      "git_blob": "6db67d9fc9ec7b0f80fe38173843bc06cd77daa4",
+      "bytes": 22696
+    },
+    {
+      "path": "translation/es/system/V33_HABIT.tsv",
+      "git_blob": "6a133f0d9908a0f1332824cafbdfff3622ceb375",
+      "bytes": 11488
+    },
+    {
+      "path": "translation/es/system/V34_CULTURA.tsv",
+      "git_blob": "f8c8c83543de2fc1620cf1292c22ddd24b73ca05",
+      "bytes": 5262
+    },
+    {
+      "path": "translation/es/system/V37_CULTURA_PUNOS_ESPADAS.tsv",
+      "git_blob": "fcc7f51e15eee9a934debbe1d3398ecd2a8042ab",
+      "bytes": 26052
+    },
+    {
+      "path": "translation/es/system/V38_CULTURA_LANZAS_ARCOS_CUP_HACHAS.tsv",
+      "git_blob": "39b46d6a5a986df473f02831ec083fe445b65a12",
+      "bytes": 51439
+    },
+    {
+      "path": "translation/es/system/V39_CULTURA_BASTONES_MONSTRUOS.tsv",
+      "git_blob": "19a7666c332e7151137d6250ab47958c474ad656",
+      "bytes": 27184
+    },
+    {
+      "path": "translation/es/system/V40_CULTURA_TABLILLAS_ARMADURAS.tsv",
+      "git_blob": "042570e9b68871b44e3e216815e5cc2b71981904",
+      "bytes": 27946
+    },
+    {
+      "path": "translation/es/system/V41_CULTURA_ACCESORIOS_TESOROS.tsv",
+      "git_blob": "83148049db9b5e5218d2b0ae218864a020668103",
+      "bytes": 35848
+    },
+    {
+      "path": "translation/es/system/V42_CULTURA_CONSUMIBLES_MAGICHANGE.tsv",
+      "git_blob": "d715d92ba4ac3e2b50dfb7bda1ebbc7fdf088a4e",
+      "bytes": 32524
+    },
+    {
+      "path": "translation/es/system/V43_CULTURA_HABILIDADES_000_129.tsv",
+      "git_blob": "20da1072bd653b294da7e3e85f5166cd116e8532",
+      "bytes": 64158
+    },
+    {
+      "path": "translation/es/system/V44_CULTURA_HABILIDADES_130_254.tsv",
+      "git_blob": "ea2921118a765ff439b193e50f1f570e97f6f427",
+      "bytes": 61945
+    },
+    {
+      "path": "translation/es/system/V45_CULTURA_HABILIDADES_255_371.tsv",
+      "git_blob": "6b50c0836850fd65ae1f98e381a33b9d75354f61",
+      "bytes": 52413
+    },
+    {
+      "path": "translation/es/system/V46_CULTURA_HABILIDADES_VARIANTES.tsv",
+      "git_blob": "4397c3d01ab1df6c044f91d7d188c071fb73a759",
+      "bytes": 20043
+    },
+    {
+      "path": "translation/es/system/V47_CULTURA_NOMBRES_CLASES.tsv",
+      "git_blob": "e8e671b6c14cf98732a0bee15fcdae0044766e9f",
+      "bytes": 196759
+    },
+    {
+      "path": "translation/es/system/V48_CULTURA_PERFILES_AYUDAS.tsv",
+      "git_blob": "5f1ca283a67c075269a6421007a22f60126614cd",
+      "bytes": 126219
+    },
+    {
+      "path": "translation/es/system/V50_CULTURA_MAPAS_SISTEMAS.tsv",
+      "git_blob": "7dad780891552c3b897b7d2eae7aa040e3c8cd6c",
+      "bytes": 220098
+    },
+    {
+      "path": "translation/es/system/V51_CULTURA_MENSAJES_ENCICLOPEDIA.tsv",
+      "git_blob": "181b303a050248e303366503760f5c18790aef9b",
+      "bytes": 345906
+    },
+    {
+      "path": "translation/es/system/VALIDAR_SISTEMA_V2.py",
+      "git_blob": "d321c91ebc91dd4fd3625b1e730787672be05a4a",
+      "bytes": 2893
+    },
+    {
+      "path": "translation/es/system/v3/SISTEMA_ES_V3_A1.tsv",
+      "git_blob": "d87ca55c3a689404d6ce897dda2f67f81a9e0fa1",
+      "bytes": 197432
+    },
+    {
+      "path": "translation/es/system/v3/SISTEMA_ES_V3_A2.tsv",
+      "git_blob": "0011fffedbdbb95c567cf67f749f1719733dee9f",
+      "bytes": 180743
+    },
+    {
+      "path": "translation/es/system/v3/SISTEMA_ES_V3_B.tsv",
+      "git_blob": "d4b7d694cf4f1f4fde1e98663774ba8288ddbc56",
+      "bytes": 181887
+    },
+    {
+      "path": "translation/es/system/v3/SISTEMA_ES_V3_C.tsv",
+      "git_blob": "8a9061362e0bdefd2e35a86c58cf8be29f6cb1a0",
+      "bytes": 113351
+    },
+    {
+      "path": "translation/es/system/v77/SISTEMA_ES_V77_A1.tsv",
+      "git_blob": "3c60acd3a2673d187b38682d7bdacb15bc4c0616",
+      "bytes": 197446
+    },
+    {
+      "path": "translation/es/system/v77/SISTEMA_ES_V77_A2.tsv",
+      "git_blob": "a529d5f953c0cc905ef363a92de04fa7d22bd7a2",
+      "bytes": 180730
+    },
+    {
+      "path": "translation/es/system/v77/SISTEMA_ES_V77_B.tsv",
+      "git_blob": "dc013f72fda059cd574b0c87bee24a5ecaba8e14",
+      "bytes": 181925
+    },
+    {
+      "path": "translation/es/system/v77/SISTEMA_ES_V77_C.tsv",
+      "git_blob": "0e14f0c154fc4c31b761a1c1347ec77992010743",
+      "bytes": 113367
+    },
+    {
+      "path": "translation/es/system/v79/SISTEMA_ES_V79_A1.tsv",
+      "git_blob": "c19992cabb25a4a7d99d499f39ecb2c7e342a68f",
+      "bytes": 197482
+    },
+    {
+      "path": "translation/es/system/v79/SISTEMA_ES_V79_A2.tsv",
+      "git_blob": "a529d5f953c0cc905ef363a92de04fa7d22bd7a2",
+      "bytes": 180730
+    },
+    {
+      "path": "translation/es/system/v79/SISTEMA_ES_V79_B.tsv",
+      "git_blob": "dc013f72fda059cd574b0c87bee24a5ecaba8e14",
+      "bytes": 181925
+    },
+    {
+      "path": "translation/es/system/v79/SISTEMA_ES_V79_C.tsv",
+      "git_blob": "f566132c23e33a58a13da76220a6a51322de9202",
+      "bytes": 113401
+    },
+    {
+      "path": "translation/es/system/v80/SISTEMA_ES_V80_A1.tsv",
+      "git_blob": "58795c31984bb477d6057a43e242ecdf3825ad13",
+      "bytes": 197499
+    },
+    {
+      "path": "translation/es/system/v80/SISTEMA_ES_V80_A2.tsv",
+      "git_blob": "8a8ffbd6abd8ab4aa5d130256d79a18bc8d4af2a",
+      "bytes": 180814
+    },
+    {
+      "path": "translation/es/system/v80/SISTEMA_ES_V80_B.tsv",
+      "git_blob": "e716bdc0a7086a365962e76ef708c11c4a7ff7e6",
+      "bytes": 181906
+    },
+    {
+      "path": "translation/es/system/v80/SISTEMA_ES_V80_C.tsv",
+      "git_blob": "ea8f8d5de61413ba84ae500c1bbfc3a4b3ab8c12",
+      "bytes": 113423
+    },
+    {
+      "path": "translation/es/system/v85/SISTEMA_ES_V85_C.tsv",
+      "git_blob": "28777fc8581f7b946b98e8248fd24c65012749dd",
+      "bytes": 113423
+    },
+    {
+      "path": "translation/es/system/v87/SISTEMA_ES_V87_C.tsv",
+      "git_blob": "a5740fe7fc4e1e9e1d319836fdb72b4a9f62d6d6",
+      "bytes": 113461
+    },
+    {
+      "path": "translation/es/system/v88/SISTEMA_ES_V88_A1.tsv",
+      "git_blob": "9c9759c64b3d181d24a433eb67fa784a4d8bab8b",
+      "bytes": 197570
+    },
+    {
+      "path": "translation/es/system/v89/SISTEMA_ES_V89_A2.tsv",
+      "git_blob": "d7cf6a679b40a5fa45cae16d623cca06c84992ef",
+      "bytes": 180910
+    },
+    {
+      "path": "translation/es/system/v90/SISTEMA_ES_V90_P01_B.tsv",
+      "git_blob": "c29a083ff0bf2447d163839521742b51fe282dae",
+      "bytes": 181947
+    },
+    {
+      "path": "translation/es/system/v90/SISTEMA_ES_V90_P02_B.tsv",
+      "git_blob": "a16df84ba25f9b785a23fa0f992222828fbeae45",
+      "bytes": 181985
+    },
+    {
+      "path": "translation/es/system/v90/SISTEMA_ES_V90_P03_B.tsv",
+      "git_blob": "d2d73d2c8e035c8a299fff29a52cad53f88ddbb8",
+      "bytes": 182058
+    },
+    {
+      "path": "translation/es/system/v90/SISTEMA_ES_V90_P04_B.tsv",
+      "git_blob": "3a7e4e9a61daf1bc536d4d6c40ca62e4220c31f7",
+      "bytes": 182162
+    },
+    {
+      "path": "translation/es/system/v90/SISTEMA_ES_V90_P05_A1.tsv",
+      "git_blob": "62b8097c70f31252d4384d9d3550d4cf40b1a461",
+      "bytes": 197575
+    },
+    {
+      "path": "translation/es/system/v90/SISTEMA_ES_V90_P05_B.tsv",
+      "git_blob": "28127911ad409076dcec6daae5a417ffecbd0a4f",
+      "bytes": 182189
+    },
+    {
+      "path": "translation/es/system/v90/SISTEMA_ES_V90_P05_C.tsv",
+      "git_blob": "284939f1d495018051472d86cdd69349d47fbf75",
+      "bytes": 113483
+    },
+    {
+      "path": "translation/es/system/v90/SISTEMA_ES_V90_P06_C.tsv",
+      "git_blob": "0f78b55cd6516e0e43a16cfbddcf1f2e8edae256",
+      "bytes": 113605
+    }
+  ],
+  "available_reference_executable": {
+    "path": "recovery/RC12F/Disgaea2_Actualizador_Grafico_RC12F.exe",
+    "git_blob": "848f4ea1281d5e58ebae04e6a5d1cb49d4c3d872",
+    "sha256": "c2838c3f0dfbee9aef4fff5e6831c036937a45d3501691d8e2f36076054863c3",
+    "bytes": 2375168,
+    "scope": "graphics updater only, not cumulative patcher"
+  },
+  "missing_assets": [
+    "patcher/windows/assets/manifest.json",
+    "base.d2p.gz",
+    "five DLC deltas",
+    "font base and DLC deltas",
+    "background.png"
+  ],
+  "release_allowed": false
+}
