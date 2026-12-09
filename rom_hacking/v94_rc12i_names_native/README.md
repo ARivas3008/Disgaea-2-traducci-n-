@@ -1,0 +1,11 @@
+# RC12I — revisión de nombres nativos
+
+RC12H fue rechazado expresamente por el usuario: recortes, letras chuecas y aspecto deficiente. No integrar RC12H ni las imágenes generativas de conversaciones anteriores. En este proyecto se exige edición nativa; no utilizar generadores de imágenes.
+
+Entrada: name_EN_indices.png recuperado de name.txp USA en RC12G. SHA-256 del plano de índices 532d21373679a005c9d0bdb1b9e7ee61e57110217a4668123197e56114746ef2; paleta RGBA de 16 entradas 682309dda4de99a97919cad9995c5c00ba6ff59006adc468019e3098c226b5c8.
+
+Se revisaron los cortes de columnas con el plano nativo. Se copiaron núcleos de glifos sin remuestreo y fragmentos completos Director, Prinny, Zenon y Roz; contorno reconstruido sobre la palabra completa mediante distancias y niveles de la paleta inglesa (aproximación, no contorno original exacto). p derivada por rotación de 180 grados de d y traslación, j y acentos editados manualmente. Se conservan 12 rótulos completos sin cambios de píxeles. Diez recompuestos. Los nombres del maestro se mantienen; no se acortan los tres nombres largos. Se revisó visualmente la comparación antes/después a escala entera sin interpolación.
+
+QA local: 22 celdas, 13 filas de altura variable, 252 de 256 px ocupados incluyendo márgenes. 22/22 márgenes superior e inferior transparentes; 10/10 rótulos nuevos comprobados sin tinta en bordes de su raster de composición. 12/12 rótulos originales idénticos al EN. 256x256, 4bpp lineal, paleta EN, cabecera JP, 32848 bytes. SHA256 plano 53a083c3ec328fbeb84331f7de840c62db3c3ecdb4be2e6365e816e998c645b4, TXP 3709646f8f78979e9fb288869fa1af2179b006110db04fbd8afc02473b6130bf. Reconstrucción local repetida con script autónomo sobre PNG indexado; versión equivalente publicada con verificaciones de hash. No se publican assets originales del juego en GitHub; se entregan imágenes de revisión localmente.
+
+Uso: python compose_names.py name_EN_indices.png salida. El código genera rects.json con las coordenadas nuevas. La altura variable de celdas es una decisión de empaquetado para impedir recortar descendentes y acentos, no un cambio de escala tipográfica. Pendiente aprobación del aspecto, refinar contorno si necesario, remapear el motor y probar PPSSPP. No se modifica el parche acumulativo ni se incorpora la textura experimental. release_allowed=false.
