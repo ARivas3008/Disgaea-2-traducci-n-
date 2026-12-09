@@ -1,0 +1,252 @@
+{
+  "version": "RC12P",
+  "release_allowed": false,
+  "source_texture_sha256": "53d5c3e96621177b909a0eea6fb27ff78e8fdb12eb6c3e3e31b12dfe4348d860",
+  "target_texture_sha256": "e6d75cafd2c788c439b30fe1c0b930d7760adc820720eac6336f885053f50026",
+  "texture_xor_zlib_base64": "eNrt3MFLFHEUwPE381MEE5mZ9g/YTX8I1sLoHkJhaXdndEHBbckY9FKU4KGLYJ0EWYSiQ4QH6xAdZMGjiCyl3qStmxejLh1Cag+1XYwuIh2qW/fAR/D9/APfeQxv5vZEgH/j+ZnAUcwPv3i2N6A4f2s2np41ig8wdN82xxX71ezygqvY/1yycqy5Ac6h6gIa97tqf/v50oJmf+iefaX4AZLb8XT3O71871HzUklv/66mnDtP+/XGT7885/uar78vY1TXr5o4qn1RzgMAAAAAAAAAAAAAAAAAAAAAAAAAAOA/4vuq+dBNB5r92o0TjdMY3gXHE9cPc9HjBzMK+ZHw4kpoT7vKJnmYKPTXcpNXGvt5kcVrKv267bTtT8mHzY11jb4UpqSQ/1r7WUkKKn2v1fE6aHeI3NTpyxPTSH0rd0k6VumfnzDRwZfaj8L1kkp/x7YG379N7K27xd15hf7HarayejQqMher9IPDrUF/803Pfs/Bo8tnnzeLuVTRmLHguB5FVmH+PxchPPf3r9cTo3kZCAAAAAAAAAAAAAAAAAAAAAAAAMBffgFflFOc",
+  "source_renderer_sha256": "68a5879d4c73ab60c4868be83c02f853541fe48f72985a68742ed00a27367077",
+  "target_renderer_sha256": "332bdb195042ce44579cc5d9e56e6637286774331af96d77ada2911dd72114eb",
+  "renderer_byte_changes": [
+    [
+      55,
+      20,
+      21
+    ],
+    [
+      58,
+      41,
+      39
+    ]
+  ],
+  "renderer_target_hex": "ffff62241600412c3800201080100200c33f220a89080c3cb53c471397752b13a3002e1442623d130062421369752e1336753313d1002e1500882713004f5213c2752a13007536137f623a130028911429882813b9623813524f4e13003cb5130000a3140014a3140014a314a04f4313b4fe8c252160820100008b91010082910000a2af020089910400a9af03008a910800aaaf0c00a0af080002241000a2af03008228231082008010020021105d005c00428c42180900233043002c30c000e0010324231869002d30c300cd08043c9708053ccc6c8424e43ea524b200072414ff0834f6cc200e00000000",
+  "rectangles": [
+    {
+      "id": 1,
+      "label": "????",
+      "uv": [
+        181,
+        60,
+        71,
+        19
+      ]
+    },
+    {
+      "id": 2,
+      "label": "Adell",
+      "uv": [
+        151,
+        117,
+        43,
+        19
+      ]
+    },
+    {
+      "id": 3,
+      "label": "Rozy",
+      "uv": [
+        163,
+        0,
+        46,
+        20
+      ]
+    },
+    {
+      "id": 4,
+      "label": "Rozalin",
+      "uv": [
+        66,
+        98,
+        61,
+        19
+      ]
+    },
+    {
+      "id": 5,
+      "label": "Hanako",
+      "uv": [
+        0,
+        98,
+        66,
+        19
+      ]
+    },
+    {
+      "id": 6,
+      "label": "Taro",
+      "uv": [
+        105,
+        117,
+        46,
+        19
+      ]
+    },
+    {
+      "id": 7,
+      "label": "Mamá",
+      "uv": [
+        54,
+        117,
+        51,
+        19
+      ]
+    },
+    {
+      "id": 8,
+      "label": "Papá",
+      "uv": [
+        209,
+        0,
+        46,
+        21
+      ]
+    },
+    {
+      "id": 9,
+      "label": "Axel",
+      "uv": [
+        0,
+        136,
+        39,
+        19
+      ]
+    },
+    {
+      "id": 10,
+      "label": "Directora",
+      "uv": [
+        0,
+        79,
+        82,
+        19
+      ]
+    },
+    {
+      "id": 11,
+      "label": "Etna",
+      "uv": [
+        194,
+        117,
+        42,
+        19
+      ]
+    },
+    {
+      "id": 12,
+      "label": "Laharl",
+      "uv": [
+        0,
+        117,
+        54,
+        19
+      ]
+    },
+    {
+      "id": 13,
+      "label": "Flonne",
+      "uv": [
+        127,
+        98,
+        58,
+        19
+      ]
+    },
+    {
+      "id": 14,
+      "label": "Escuadrón Prinny",
+      "uv": [
+        0,
+        40,
+        145,
+        20
+      ]
+    },
+    {
+      "id": 15,
+      "label": "Tink",
+      "uv": [
+        41,
+        136,
+        40,
+        19
+      ]
+    },
+    {
+      "id": 16,
+      "label": "Fubuki",
+      "uv": [
+        185,
+        98,
+        56,
+        19
+      ]
+    },
+    {
+      "id": 17,
+      "label": "Yukimaru",
+      "uv": [
+        82,
+        79,
+        78,
+        19
+      ]
+    },
+    {
+      "id": 18,
+      "label": "Hombre enmascarado",
+      "uv": [
+        0,
+        60,
+        181,
+        19
+      ]
+    },
+    {
+      "id": 19,
+      "label": "Mujer enmascarada",
+      "uv": [
+        0,
+        0,
+        163,
+        20
+      ]
+    },
+    {
+      "id": 20,
+      "label": "Rey demonio Zenon",
+      "uv": [
+        0,
+        20,
+        163,
+        20
+      ]
+    },
+    {
+      "id": 21,
+      "label": "Rey demonio Zenon",
+      "uv": [
+        0,
+        20,
+        163,
+        20
+      ]
+    },
+    {
+      "id": 22,
+      "label": "Tiburón",
+      "uv": [
+        160,
+        79,
+        67,
+        19
+      ]
+    }
+  ],
+  "changed_pixels": 411,
+  "unchanged_labels": 20,
+  "qa": {
+    "valid_position_cases": 88,
+    "invalid_id_cases": 4,
+    "ppsspp": "not_run_this_revision",
+    "cumulative": "not_available"
+  }
+}
