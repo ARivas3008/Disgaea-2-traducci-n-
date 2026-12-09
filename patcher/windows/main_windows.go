@@ -174,13 +174,13 @@ func main(){
  r:=im.Bounds();bgWidth,bgHeight=r.Dx(),r.Dy();bgPixels=make([]byte,bgWidth*bgHeight*4)
  for y:=0;y<bgHeight;y++{for x:=0;x<bgWidth;x++{r,g,b,_:=im.At(x,y).RGBA();i:=(y*bgWidth+x)*4;bgPixels[i]=byte(b>>8);bgPixels[i+1]=byte(g>>8);bgPixels[i+2]=byte(r>>8)}}
  man,e:=readManifest();if e!=nil||man.Base==nil{message="Motor de parcheo no disponible en esta compilación."}else if man.DLCStatus!=""{message=man.DLCStatus}
- instance:=call(k,"GetModuleHandleW",0);class:=wide("Disgaea2PatcherRC11");wc:=wndclass{Style:3,Proc:syscall.NewCallback(wnd),Inst:instance,Cursor:call(u,"LoadCursorW",0,32512),Name:class};wc.Size=uint32(unsafe.Sizeof(wc))
+ instance:=call(k,"GetModuleHandleW",0);class:=wide("Disgaea2PatcherRC12F");wc:=wndclass{Style:3,Proc:syscall.NewCallback(wnd),Inst:instance,Cursor:call(u,"LoadCursorW",0,32512),Name:class};wc.Size=uint32(unsafe.Sizeof(wc))
  if call(u,"RegisterClassExW",ptr(&wc))==0{panic("RegisterClassExW")}
  var area rect;call(u,"SystemParametersInfoW",0x30,0,ptr(&area),0)
  aw,ah:=int(area.R-area.L)-30,int(area.B-area.T)-65;cw,ch:=bw,bh;if cw>aw{cw=aw;ch=cw*bh/bw};if ch>ah{ch=ah;cw=ch*bw/bh}
  const style=0x00ca0000
  wr:=rect{0,0,int32(cw),int32(ch)};call(u,"AdjustWindowRectEx",ptr(&wr),style,0,0);ww,hh:=int(wr.R-wr.L),int(wr.B-wr.T)
- hwnd=call(u,"CreateWindowExW",0,ptr(class),ptr(wide("Disgaea 2 — Parcheador español (RC11S Beta)")),style,uintptr(int(area.L)+(int(area.R-area.L)-ww)/2),uintptr(int(area.T)+(int(area.B-area.T)-hh)/2),uintptr(ww),uintptr(hh),0,0,instance,0)
+ hwnd=call(u,"CreateWindowExW",0,ptr(class),ptr(wide("Disgaea 2 — Parcheador español (RC12F Beta)")),style,uintptr(int(area.L)+(int(area.R-area.L)-ww)/2),uintptr(int(area.T)+(int(area.B-area.T)-hh)/2),uintptr(ww),uintptr(hh),0,0,instance,0)
  if hwnd==0{panic(fmt.Sprintf("CreateWindowExW failed"))}
  call(u,"ShowWindow",hwnd,5);call(u,"UpdateWindow",hwnd)
  var m msg;for{v:=call(u,"GetMessageW",ptr(&m),0,0,0);if int32(v)<=0{break};call(u,"TranslateMessage",ptr(&m));call(u,"DispatchMessageW",ptr(&m))}
