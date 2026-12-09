@@ -26,18 +26,28 @@ func chapterHash(b []byte) string { h:=sha256.Sum256(b);return hex.EncodeToStrin
 
 // Run only on the patcher's private staging file, after the RC11T font layer.
 // Reject conflicts before writing any resource; idempotent for exact matches.
-func applyChapterISO(path string) error {
- data,e:=bundle.ReadFile("assets/chapter_overlay.json");if e!=nil{return e}
- if chapterHash(data)!=chapterManifestSHA{return fmt.Errorf("Manifiesto de capítulos incorrecto")}
+func loadChapterRanges() ([]chapterRange,error) {
+ data,e:=bundle.ReadFile("assets/chapter_overlay.json");if e!=nil{return nil,e}
+ if chapterHash(data)!=chapterManifestSHA{return nil,fmt.Errorf("Manifiesto de capítulos incorrecto")}
  var m struct {Format string `json:"format"`;Records []chapterRange `json:"records"`}
- if e=json.Unmarshal(data,&m);e!=nil{return e}
- if m.Format!="D2-CHAPTER-1"||len(m.Records)!=20{return fmt.Errorf("Inventario de capítulos inválido")}
- approved,e:=bundle.ReadFile("assets/approved_prologue.json");if e!=nil{return e}
- if e=replaceApprovedPrologue(m.Records,approved);e!=nil{return e}
+ if e=json.Unmarshal(data,&m);e!=nil{return nil,e}
+ if m.Format!="D2-CHAPTER-1"||len(m.Records)!=20{return nil,fmt.Errorf("Inventario de capítulos inválido")}
+ approved,e:=bundle.ReadFile("assets/approved_prologue.json");if e!=nil{return nil,e}
+ if e=replaceApprovedPrologue(m.Records,approved);e!=nil{return nil,e}
+ return m.Records,nil
+}
+
+// Retain the legacy graphic-only updater entry point. The cumulative RC12P
+// engine must skip the provisional name.txp and install texture + MIPS together.
+func applyChapterISO(path string) error {return applyChapterISOFiltered(path,false)}
+func applyChapterISOWithoutNames(path string) error {return applyChapterISOFiltered(path,true)}
+func applyChapterISOFiltered(path string,skipNames bool) error {
+ records,e:=loadChapterRanges();if e!=nil{return e}
  f,e:=os.OpenFile(path,os.O_RDWR,0);if e!=nil{return e};defer f.Close()
  st,e:=f.Stat();if e!=nil{return e}
  type change struct{r chapterRange;b []byte};var pending []change;var end int64
- for _,r:=range m.Records {
+ for _,r:=range records {
+  if r.Name=="name.txp"&&skipNames{continue}
   if r.Offset<end||r.Size<=0||r.Size>131072||r.Offset>st.Size()-int64(r.Size){return fmt.Errorf("Rango inválido: %s",r.Name)};end=r.Offset+int64(r.Size)
   old:=make([]byte,r.Size);if _,e=f.ReadAt(old,r.Offset);e!=nil{return e}
   h:=chapterHash(old);if h==r.NewSHA{continue};if h!=r.OldSHA{return fmt.Errorf("Conflicto de recurso: %s",r.Name)}
@@ -48,7 +58,7 @@ func applyChapterISO(path string) error {
  }
  for _,c:=range pending{if _,e=f.WriteAt(c.b,c.r.Offset);e!=nil{return e}}
  if e=f.Sync();e!=nil{return e}
- for _,r:=range m.Records{b:=make([]byte,r.Size);if _,e=f.ReadAt(b,r.Offset);e!=nil{return e};if chapterHash(b)!=r.NewSHA{return fmt.Errorf("Verificación final incorrecta: %s",r.Name)}}
+ for _,r:=range records{if r.Name=="name.txp"&&skipNames{continue};b:=make([]byte,r.Size);if _,e=f.ReadAt(b,r.Offset);e!=nil{return e};if chapterHash(b)!=r.NewSHA{return fmt.Errorf("Verificación final incorrecta: %s",r.Name)}}
  return nil
 }
 
