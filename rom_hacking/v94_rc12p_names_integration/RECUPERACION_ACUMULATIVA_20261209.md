@@ -33,7 +33,7 @@ Hashes de capturas reales:
 - prólogo vez 4af4e845dfc26e9d6e5dc0c0845b4a76bc226bc0643a2405f8d069748b7c091a
 - Adell primera a39c5f57efacc1d7a1ac82f8e192ee2d793effa52f2daeaa06f98be153d0a43e
 - Adell segunda 562bab5710490bdf95b68c4e20da2e60589e039d943ef619a208b3587edc40d3
-- Mamá 679ff715af3787364d7d52fe225fafb3954c2a716f4a2d2e5dc0c0845b4a76bc
+- Mamá 679ff715af3787364d7d52fe225fafb3954c2a716f4a2cddc9817a8f90264dd6
 
 ## Respaldo y limitaciones
 
