@@ -17,6 +17,7 @@ var bundle embed.FS
 const pSHA="6b2d7f548e167065ec56587ed8beca5ecf3754f9396900008893a052e31d7160"
 const qSHA="4f6693e6c90e1349ae7bd4dc7911829ea03d5bc4d71d31df404378313da5058b"
 const pStart="2e180dce7f34f014692af5a2981f55ebddda74c9f2c1f249be3e8aef599b5135"
+const finalStart="5e91aab7a3b5401a726fcf6c74f6963bc5ab800889003cabb54bcab4df266d72"
 const qStart="bf45076f11f03ec995680e93ffd4271130883ee1ecee5392e81c3e99fc165f87"
 const jpDB="e6789528c9ac5d54f36c5fb2dde44ef435771c58833fd8123bbcbc9e7d00a9fd"
 const qDB="15e6b0185e873e0af524811f69c95b079be5681dd0baa9286890d50f8e604ae1"
@@ -129,10 +130,20 @@ func Apply(iso,reportPath string,update func(string,int))(err error){
  update("Integrando etiquetas de proximidad RC12R...",84)
  outer:=readAt(g,charOff,102176);ni,no:=patchNPC(get(raw,"char.dat"),outer,x)
  newStart:=compress(rebuild(raw,map[string][]byte{"char.dat":ni}),s)
+ must(sum(newStart)==finalStart,"START RC12T no coincide")
+ // Predict full final ISO hash from the verified Q checkpoint, replacing only
+ // directory size, START payload and the external NPC table.
+ header:=make([]byte,8);put(header,len(newStart));binary.BigEndian.PutUint32(header[4:],uint32(len(newStart)))
+ digest:=sha256.New()
+ for _,p:=range []struct{lo,hi int64;b []byte}{
+  {0,sizeOff,header},{sizeOff+8,startOff,newStart},
+  {startOff+int64(len(newStart)),charOff,no},{charOff+int64(len(no)),isoSize,nil},
+ }{_,e:=io.Copy(digest,io.NewSectionReader(g,p.lo,p.hi-p.lo));must(e==nil,"Predicción hash");_,e=digest.Write(p.b);must(e==nil,"Predicción hash")}
+ expected:=fmt.Sprintf("%x",digest.Sum(nil))
  startWrite(g,newStart);writeAt(g,charOff,no)
  must(bytes.Equal(readAt(g,charOff,len(no)),no),"Lectura posterior CHAR")
  must(g.Sync()==nil,"No se pudo sincronizar la salida")
- final,e:=hashFile(g);must(e==nil,"Hash final")
+ final,e:=hashFile(g);must(e==nil&&final==expected,"Hash final / conservación de bytes")
  report:=map[string]any{"version":"RC12T experimental","base_sha256":pSHA,"menus_checkpoint_sha256":qSHA,"output_sha256":final,"start_sha256":sum(newStart),"start_size":len(newStart),"npc_inner_sha256":sum(ni),"npc_outer_sha256":sum(no),"menus":30,"npc_fields":376,"dlc_new_menus":false,"runtime_certified":false,"release_allowed":false}
  b,e:=json.MarshalIndent(report,"","  ");must(e==nil,"Informe QA")
  return os.WriteFile(reportPath,b,0600)
