@@ -1,0 +1,116 @@
+{
+  "version": "RC12P recovered development",
+  "base": {
+    "source_sha256": "afe3475c3754cf1fc4170798ee36213b4434d5c4c2e585b91e3917962a6ddc55",
+    "target_sha256": "0ae0306931827e5a602e6a0f96af42b8ff90163bee20363491c504fa9df400e6",
+    "source_bytes": 854360064,
+    "target_bytes": 862767104,
+    "delta": "base.d2p.gz"
+  },
+  "dlc": [
+    {
+      "source_sha256": "fe96431e2881a3a3166163be46fc3977a78731814e441d775e07d7c2f7ed3aed",
+      "target_sha256": "fa8a2b08b266947a4697116d19687b6bcdd4799f663ac6347594ac24ea1903c6",
+      "source_bytes": 5799354,
+      "target_bytes": 5749521,
+      "delta": "dlc_00.d2p.gz",
+      "first": 0,
+      "last_exclusive": 5
+    },
+    {
+      "source_sha256": "3a43d79e4cc5d2db32f1282eb7c072a39bfd2f8c603b1f8b3a1fa7cd23b26c3d",
+      "target_sha256": "40eb8037be65dcc60db038e48114294d238cb1d45d6e7192fa8cc2f68049c000",
+      "source_bytes": 5871400,
+      "target_bytes": 5820616,
+      "delta": "dlc_05.d2p.gz",
+      "first": 5,
+      "last_exclusive": 9
+    },
+    {
+      "source_sha256": "605abe5f19d02744ef2f17582e2e9009cc490afa513cb0bb9379de643e205fb8",
+      "target_sha256": "e79723e54547407edecb4b50f77f856593ad5336daf2bb78edc2e8653fe6fd2a",
+      "source_bytes": 5909417,
+      "target_bytes": 5858181,
+      "delta": "dlc_09.d2p.gz",
+      "first": 9,
+      "last_exclusive": 13
+    },
+    {
+      "source_sha256": "c93c1b70f8615afccf51e83ea17d99ba4c9a2952986f75d21aae1b22e181e52f",
+      "target_sha256": "d3fa9da439f9f5c6c909e31e7ccf96cc62fbff3f39ca526fbf79ef100628e18f",
+      "source_bytes": 5955827,
+      "target_bytes": 5904182,
+      "delta": "dlc_13.d2p.gz",
+      "first": 13,
+      "last_exclusive": 17
+    },
+    {
+      "source_sha256": "c0fc7185c43fc1d7d307e4afe2f1b518ae95a2f4b5e21cd458b5950c6ec232b0",
+      "target_sha256": "2f5fd325e21d6b9ba97278ec215614928f0841e6b2e9aad0c06d8309059f4a3b",
+      "source_bytes": 5997404,
+      "target_bytes": 5945215,
+      "delta": "dlc_17.d2p.gz",
+      "first": 17,
+      "last_exclusive": 18
+    }
+  ],
+  "param_pbp_sha256": "84f9786496dd920b45c68d8b09be96bfaa4886a768193ee38e6272319dbf60d6",
+  "dlc_status": "18 files / 5 variants; static QA; gameplay not certified",
+  "font_base": {
+    "source_sha256": "b018f6c5e6569e06afc602dee43e6db6da31c8fe7cfbab432cd7ad8b3fb90925",
+    "target_sha256": "2e180dce7f34f014692af5a2981f55ebddda74c9f2c1f249be3e8aef599b5135",
+    "source_bytes": 4886688,
+    "target_bytes": 4886896,
+    "delta": "font_base.d2p.gz",
+    "offset": 511639552,
+    "size_offset": 52920,
+    "capacity": 5012594
+  },
+  "font_dlc": [
+    {
+      "source_sha256": "fa8a2b08b266947a4697116d19687b6bcdd4799f663ac6347594ac24ea1903c6",
+      "target_sha256": "da93d4c1bcf12ac2b7f1a5177c702883d87475ed0b41e3b6c44030f5ddf157a4",
+      "source_bytes": 5749521,
+      "target_bytes": 5749729,
+      "delta": "font_dlc_00.d2p.gz",
+      "first": 0,
+      "last_exclusive": 5
+    },
+    {
+      "source_sha256": "40eb8037be65dcc60db038e48114294d238cb1d45d6e7192fa8cc2f68049c000",
+      "target_sha256": "0f282d8585d967fe15b3e632cf9fa92b4b1b44ad5e1ccc37bf950728a9b2d759",
+      "source_bytes": 5820616,
+      "target_bytes": 5820824,
+      "delta": "font_dlc_05.d2p.gz",
+      "first": 5,
+      "last_exclusive": 9
+    },
+    {
+      "source_sha256": "e79723e54547407edecb4b50f77f856593ad5336daf2bb78edc2e8653fe6fd2a",
+      "target_sha256": "8c7e56dfdc681ff83630068eb3cba0ed7f75ee333d19c91dea82a6e51d64590b",
+      "source_bytes": 5858181,
+      "target_bytes": 5858389,
+      "delta": "font_dlc_09.d2p.gz",
+      "first": 9,
+      "last_exclusive": 13
+    },
+    {
+      "source_sha256": "d3fa9da439f9f5c6c909e31e7ccf96cc62fbff3f39ca526fbf79ef100628e18f",
+      "target_sha256": "e53bdb3d455814cd19f20dbc4feede9b411894814be45f723694bb8c30a4b933",
+      "source_bytes": 5904182,
+      "target_bytes": 5904390,
+      "delta": "font_dlc_13.d2p.gz",
+      "first": 13,
+      "last_exclusive": 17
+    },
+    {
+      "source_sha256": "2f5fd325e21d6b9ba97278ec215614928f0841e6b2e9aad0c06d8309059f4a3b",
+      "target_sha256": "58021973fc565141a612ee7c1c2d94c2b9b73744a68b851c89a6a645e105365c",
+      "source_bytes": 5945215,
+      "target_bytes": 5945423,
+      "delta": "font_dlc_17.d2p.gz",
+      "first": 17,
+      "last_exclusive": 18
+    }
+  ]
+}
