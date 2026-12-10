@@ -117,7 +117,7 @@ func runPatch(iso,dlc,out string,update Update)(result string,err error){
   for _,ok:=range seen{if !ok{return "",errors.New("Inventario DLC incompleto")}}
  }
  stage,e:=os.MkdirTemp(out,".disgaea2-");if e!=nil{return "",e};defer func(){if err!=nil{os.RemoveAll(stage)}}()
- name:="Disgaea 2 - Espanol (RC13A Experimental)"
+ name:="Disgaea 2 - Espanol (RC13D-P02 Experimental)"
  if len(files)>0{name+=" + DLC"}
  dest:=filepath.Join(stage,"Disgaea 2 - Espanol.iso")
  update("Parcheando juego base...",12)
@@ -134,17 +134,21 @@ func runPatch(iso,dlc,out string,update Update)(result string,err error){
  if e=menus.ApplyKerning(dest,filepath.Join(stage,"QA_RC12V.json"),func(s string,p int){update(s,p)});e!=nil{return "",e}
  if e=menus.ApplyOpticalY(dest,filepath.Join(stage,"QA_RC12Y.json"),func(s string,p int){update(s,p)});e!=nil{return "",e}
  if e=menus.ApplySystem13(dest,filepath.Join(stage,"QA_RC13A.json"),func(s string,p int){update(s,p)});e!=nil{return "",e}
+ if e=menus.ApplyBank14(dest,filepath.Join(stage,"QA_RC13B.json"),func(s string,p int){update(s,p)});e!=nil{return "",e}
+ if e=menus.ApplyNames15(dest,filepath.Join(stage,"QA_RC13C.json"),func(s string,p int){update(s,p)});e!=nil{return "",e}
+ if e=menus.ApplyPunctuation16(dest,filepath.Join(stage,"QA_RC13D_P01.json"),func(s string,p int){update(s,p)});e!=nil{return "",e}
+ if e=menus.ApplyLayout16(dest,filepath.Join(stage,"QA_RC13D_P02.json"),func(s string,p int){update(s,p)});e!=nil{return "",e}
  if len(files)>0{
   d:=filepath.Join(stage,"ULJS00183");if e=os.Mkdir(d,0700);e!=nil{return "",e}
   if e=copyVerified(pb,filepath.Join(d,"PARAM.PBP"));e!=nil{return "",e}
-  for i,v:=range files{update(fmt.Sprintf("Parcheando DLC %d/18...",i+1),91+i*8/18);if e=applyDelta(v.file,filepath.Join(d,v.name),v.patch,nil);e!=nil{return "",e};if e=applyFontDLC(filepath.Join(d,v.name),v.patch,m.FontDLC);e!=nil{return "",e};var idx int;if _,e=fmt.Sscanf(v.name,"DL_JP_%02d.EDAT",&idx);e!=nil{return "",e};if e=menus.ApplySystemDLC13(filepath.Join(d,v.name),idx);e!=nil{return "",e}}
+  for i,v:=range files{update(fmt.Sprintf("Parcheando DLC %d/18...",i+1),95+i*4/18);if e=applyDelta(v.file,filepath.Join(d,v.name),v.patch,nil);e!=nil{return "",e};if e=applyFontDLC(filepath.Join(d,v.name),v.patch,m.FontDLC);e!=nil{return "",e};var idx int;if _,e=fmt.Sscanf(v.name,"DL_JP_%02d.EDAT",&idx);e!=nil{return "",e};if e=menus.ApplySystemDLC13(filepath.Join(d,v.name),idx);e!=nil{return "",e};if e=menus.ApplyBankDLC14(filepath.Join(d,v.name),idx);e!=nil{return "",e};if e=menus.ApplyLayoutDLC16(filepath.Join(d,v.name),idx);e!=nil{return "",e}}
  }
  // Never replace an existing output folder.
  for n:=0;n<10000;n++{
   x:=name;if n>0{x=fmt.Sprintf("%s (%d)",name,n)}
   target:=filepath.Join(out,x)
   if _,e=os.Lstat(target);!os.IsNotExist(e){continue}
-  if e=os.Rename(stage,target);e==nil{update("Parche completado. RC13A experimental.",100);return target,nil}
+  if e=os.Rename(stage,target);e==nil{update("Parche completado. RC13D-P02 experimental.",100);return target,nil}
   return "",e
  }
  return "",errors.New("No hay un nombre de salida libre")
