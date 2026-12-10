@@ -1,0 +1,63 @@
+{
+  "version": "RC12Y diagnostic",
+  "source": "RC12X native glyphs; q remains horizontally reflected p",
+  "relative_to_rc12u": {
+    "aj": -3,
+    "pe": -1,
+    "eq": -2,
+    "po": -1,
+    "oc": -1,
+    "co": -1,
+    "op": -1
+  },
+  "changes_relative_to_rc12x": {
+    "aj": -3,
+    "pe": -1,
+    "eq": -2,
+    "oc": -1,
+    "co": -1,
+    "op": -1
+  },
+  "alternative_not_selected": {
+    "aj": -4,
+    "po": -2
+  },
+  "sample_advances_px": {
+    "aj": [
+      12,
+      11,
+      10
+    ],
+    "pequeño": [
+      51,
+      49,
+      49
+    ],
+    "poco": [
+      31,
+      29,
+      28
+    ],
+    "op": [
+      16,
+      15,
+      15
+    ]
+  },
+  "columns": [
+    "RC12X",
+    "RC12Y",
+    "more compact experimental"
+  ],
+  "qa": {
+    "pairs": 5329,
+    "core_overlap_pairs": 0,
+    "fringe_overlap_pairs": 52,
+    "core_adjacency_pairs": 6,
+    "core_alpha_threshold": 8,
+    "po_minus2_core_overlap_pixels": 1
+  },
+  "runtime_certified": false,
+  "integrated": false,
+  "notes": "Native glyph composition, not PPSSPP evidence. -3 aj and -2 eq permit semitransparent edge overlap. po held at -1 to avoid core overlap; oc/co shortened instead. -4 aj and -2 po displayed for visual review. RC12Y includes -3 adjustments; runtime table packing needs explicit support."
+}
