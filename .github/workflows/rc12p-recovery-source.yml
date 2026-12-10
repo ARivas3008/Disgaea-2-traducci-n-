@@ -1,0 +1,38 @@
+name: RC12P recovery source bundle
+on:
+  push:
+    paths:
+      - '.github/workflows/rc12p-recovery-source.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  bundle:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Collect tracked recovery code and manifests only
+        run: |
+          python - <<'PY'
+          import pathlib, subprocess, hashlib, json
+          root=pathlib.Path('source-bundle')
+          manifest={}
+          for name in subprocess.check_output(['git','ls-files','-z','patcher/windows','rom_hacking/v94_rc11s_font','rom_hacking/v94_rc11t_font','rom_hacking/v94_rc12p_names_integration']).decode().split('\0'):
+              if not name: continue
+              p=pathlib.Path(name)
+              if p.suffix.lower() not in ('.go','.py','.json','.md','.txt','.tsv'): continue
+              b=p.read_bytes()
+              assert len(b)<8*1024*1024, name
+              dst=root/p
+              dst.parent.mkdir(parents=True,exist_ok=True)
+              dst.write_bytes(b)
+              manifest[name]=hashlib.sha1(b'blob '+str(len(b)).encode()+b'\0'+b).hexdigest()
+          (root/'SOURCE_MANIFEST_RC12P.json').write_text(json.dumps(manifest,indent=2))
+          print(len(manifest),'tracked text source files')
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rc12p-recovery-source-only
+          path: source-bundle/
+          if-no-files-found: error
+          retention-days: 30
