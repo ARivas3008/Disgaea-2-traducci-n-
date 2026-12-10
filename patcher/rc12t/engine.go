@@ -117,7 +117,7 @@ func runPatch(iso,dlc,out string,update Update)(result string,err error){
   for _,ok:=range seen{if !ok{return "",errors.New("Inventario DLC incompleto")}}
  }
  stage,e:=os.MkdirTemp(out,".disgaea2-");if e!=nil{return "",e};defer func(){if err!=nil{os.RemoveAll(stage)}}()
- name:="Disgaea 2 - Espanol (RC12U Experimental)"
+ name:="Disgaea 2 - Espanol (RC12Y Experimental)"
  if len(files)>0{name+=" + DLC"}
  dest:=filepath.Join(stage,"Disgaea 2 - Espanol.iso")
  update("Parcheando juego base...",12)
@@ -131,17 +131,19 @@ func runPatch(iso,dlc,out string,update Update)(result string,err error){
  if e=applyNamesISO(dest);e!=nil{return "",e}
  if e=menus.Apply(dest,filepath.Join(stage,"QA_RC12T.json"),func(s string,p int){update(s,p)});e!=nil{return "",e}
  if e=menus.ApplySpacing(dest,filepath.Join(stage,"QA_RC12U.json"),func(s string,p int){update(s,p)});e!=nil{return "",e}
+ if e=menus.ApplyKerning(dest,filepath.Join(stage,"QA_RC12V.json"),func(s string,p int){update(s,p)});e!=nil{return "",e}
+ if e=menus.ApplyOpticalY(dest,filepath.Join(stage,"QA_RC12Y.json"),func(s string,p int){update(s,p)});e!=nil{return "",e}
  if len(files)>0{
   d:=filepath.Join(stage,"ULJS00183");if e=os.Mkdir(d,0700);e!=nil{return "",e}
   if e=copyVerified(pb,filepath.Join(d,"PARAM.PBP"));e!=nil{return "",e}
-  for i,v:=range files{update(fmt.Sprintf("Parcheando DLC %d/18...",i+1),88+i*10/18);if e=applyDelta(v.file,filepath.Join(d,v.name),v.patch,nil);e!=nil{return "",e};if e=applyFontDLC(filepath.Join(d,v.name),v.patch,m.FontDLC);e!=nil{return "",e}}
+  for i,v:=range files{update(fmt.Sprintf("Parcheando DLC %d/18...",i+1),90+i*8/18);if e=applyDelta(v.file,filepath.Join(d,v.name),v.patch,nil);e!=nil{return "",e};if e=applyFontDLC(filepath.Join(d,v.name),v.patch,m.FontDLC);e!=nil{return "",e}}
  }
  // Never replace an existing output folder.
  for n:=0;n<10000;n++{
   x:=name;if n>0{x=fmt.Sprintf("%s (%d)",name,n)}
   target:=filepath.Join(out,x)
   if _,e=os.Lstat(target);!os.IsNotExist(e){continue}
-  if e=os.Rename(stage,target);e==nil{update("Parche completado. RC12U experimental.",100);return target,nil}
+  if e=os.Rename(stage,target);e==nil{update("Parche completado. RC12Y experimental.",100);return target,nil}
   return "",e
  }
  return "",errors.New("No hay un nombre de salida libre")
