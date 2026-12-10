@@ -94,8 +94,8 @@ func draw(dc uintptr,w,h int){
  c.round(924,648,218,55,22,btn,stroke,2)
  label:="Parchear";if b{label="Procesando..."};c.text(label,924,648,218,55,22,700,white,0x25)
  c.text("DISGAEA 2",60,125,470,92,56,700,white,0x25)
- c.text("Parcheador acumulativo RC12T",60,220,470,70,28,600,white,0x25)
- c.text("ISO japonesa original. DLC opcionales. Incluye RC12P, menús y etiquetas NPC. Candidata experimental.",70,320,435,215,22,400,white,0x10)
+ c.text("Parcheador acumulativo RC12U",60,220,470,70,28,600,white,0x25)
+ c.text("ISO japonesa original. DLC opcionales. Incluye RC12P, menús, NPC y espaciado. Candidata experimental.",70,320,435,215,22,400,white,0x10)
  c.text(status,550,644,355,62,17,400,white,0x10)
  c.round(550,719,592,9,9,rgb(126,40,68),rgb(126,40,68),1)
  if progress>0{if progress>100{progress=100};c.round(550,719,592*progress/100,9,9,rgb(247,204,124),rgb(247,204,124),1)}
@@ -155,13 +155,13 @@ func wnd(h uintptr,m uint32,w,l uintptr)uintptr{
 func main(){
  runtime.LockOSThread()
  call(u,"SetProcessDPIAware");call(co,"CoInitializeEx",0,2);defer call(co,"CoUninitialize")
- instance:=call(k,"GetModuleHandleW",0);class:=wide("Disgaea2PatcherRC12T");wc:=wndclass{Style:3,Proc:syscall.NewCallback(wnd),Inst:instance,Cursor:call(u,"LoadCursorW",0,32512),Name:class};wc.Size=uint32(unsafe.Sizeof(wc))
+ instance:=call(k,"GetModuleHandleW",0);class:=wide("Disgaea2PatcherRC12U");wc:=wndclass{Style:3,Proc:syscall.NewCallback(wnd),Inst:instance,Cursor:call(u,"LoadCursorW",0,32512),Name:class};wc.Size=uint32(unsafe.Sizeof(wc))
  if call(u,"RegisterClassExW",ptr(&wc))==0{panic("RegisterClassExW")}
  var area rect;call(u,"SystemParametersInfoW",0x30,0,ptr(&area),0)
  aw,ah:=int(area.R-area.L)-30,int(area.B-area.T)-65;cw,ch:=bw,bh;if cw>aw{cw=aw;ch=cw*bh/bw};if ch>ah{ch=ah;cw=ch*bw/bh}
  const style=0x00ca0000
  wr:=rect{0,0,int32(cw),int32(ch)};call(u,"AdjustWindowRectEx",ptr(&wr),style,0,0);ww,hh:=int(wr.R-wr.L),int(wr.B-wr.T)
- hwnd=call(u,"CreateWindowExW",0,ptr(class),ptr(wide("Disgaea 2 — Parcheador español (RC12T experimental)")),style,uintptr(int(area.L)+(int(area.R-area.L)-ww)/2),uintptr(int(area.T)+(int(area.B-area.T)-hh)/2),uintptr(ww),uintptr(hh),0,0,instance,0)
+ hwnd=call(u,"CreateWindowExW",0,ptr(class),ptr(wide("Disgaea 2 — Parcheador español (RC12U experimental)")),style,uintptr(int(area.L)+(int(area.R-area.L)-ww)/2),uintptr(int(area.T)+(int(area.B-area.T)-hh)/2),uintptr(ww),uintptr(hh),0,0,instance,0)
  if hwnd==0{panic(fmt.Sprintf("CreateWindowExW failed"))}
  call(u,"ShowWindow",hwnd,5);call(u,"UpdateWindow",hwnd)
  var m msg;for{v:=call(u,"GetMessageW",ptr(&m),0,0,0);if int32(v)<=0{break};call(u,"TranslateMessage",ptr(&m));call(u,"DispatchMessageW",ptr(&m))}
