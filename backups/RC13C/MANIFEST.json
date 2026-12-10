@@ -1,0 +1,125 @@
+{
+  "version": "RC13C experimental",
+  "branch": "rc12u-espaciado-nativo",
+  "publication_status": "manifest_and_source_only_archives_pending_transfer",
+  "release_allowed": false,
+  "source_backup": {
+    "bytes": 28418044,
+    "sha256": "52f12bf0cd4f675c30a392f4faf6d182e10616d9e9dea0c4f99765d3aacea390"
+  },
+  "target_iso_sha256": "fde23f09a9f30d5f2d997dacd1e8ab4d2126bc9f63924eecff8df71f92b31c65",
+  "exe": {
+    "bytes": 28029952,
+    "sha256": "efb014991dff305d2a4e93b229b873c4898aa369b8c8f93259691f4250a32bdc"
+  },
+  "packages": [
+    {
+      "name": "RC13C_Deltas_Historicos.zip",
+      "bytes": 24435119,
+      "sha256": "1b1340b555dc5e0d7f273a4333810f963ec09a92dcdd65784ee07536308567e4",
+      "members": 12
+    },
+    {
+      "name": "RC13C_Deltas_Recientes_y_Fuentes.zip",
+      "bytes": 991941,
+      "sha256": "bcd3a7f00fcc58c8f4fa8eb2aad82b0e7482d2146d084461af3505779eb3deff",
+      "members": 42
+    }
+  ],
+  "binaries": [
+    {
+      "path": "assets/base.d2p.gz",
+      "bytes": 6186907,
+      "sha256": "7878612e110d8b621311b7fe01dbb5c77e9a44ae8aceb4b80e1028cdc932d164",
+      "git_blob": "c4e70b83c3e6d96a7dd50f9b18715e47a259cd7c"
+    },
+    {
+      "path": "assets/dlc_00.d2p.gz",
+      "bytes": 3356040,
+      "sha256": "7adeb3a2e05219ebcccbe28122c99a5502ec8613d9383058d3d0419664e59118",
+      "git_blob": "dd51867d19367aa376da357de73a96def9b2f2b4"
+    },
+    {
+      "path": "assets/dlc_05.d2p.gz",
+      "bytes": 3400375,
+      "sha256": "c83e71cdba5d0f66bd32c6cbff6fc1846d5638c82891b9c93d4cbe4560656506",
+      "git_blob": "7959e0610b4537be46748ece198de3ac8c27c9f7"
+    },
+    {
+      "path": "assets/dlc_09.d2p.gz",
+      "bytes": 3422292,
+      "sha256": "9eceb70a196b61263122fbc95f6588b5490c59f224b9d3236b055aed3df25c8f",
+      "git_blob": "af3164061d51a5838007be5e03dd42b17c9ab586"
+    },
+    {
+      "path": "assets/dlc_13.d2p.gz",
+      "bytes": 3448280,
+      "sha256": "462b8cb699414f101a7f583278536ede1f74125e3832fc6c01fdc9d0314a6000",
+      "git_blob": "94d8a812365d871cc3480462508b1e6793bc943e"
+    },
+    {
+      "path": "assets/dlc_17.d2p.gz",
+      "bytes": 3466299,
+      "sha256": "4f1f501e88cccd00c9754682086117d871d9a1f6a3539c4f783228858ed1e110",
+      "git_blob": "7567d9ffccfdea88ee3ad1f32e78dfc1064911e7"
+    },
+    {
+      "path": "assets/font_base.d2p.gz",
+      "bytes": 194858,
+      "sha256": "267533e74686f1a7346935b7e0b97244366fdad59969f72e2e5c06f19dfc4848",
+      "git_blob": "821809fccab8a4fbfcd4f2f87e04218ce88b5ff0"
+    },
+    {
+      "path": "assets/font_dlc_00.d2p.gz",
+      "bytes": 196201,
+      "sha256": "11cee6237c6f137a36ed0e96e2dbb7e6dcc94a108f4e16292a6a900bd6b9f2d3",
+      "git_blob": "8ab1c6df17142d620ecdc5f733391d1d2ff9c62c"
+    },
+    {
+      "path": "assets/font_dlc_05.d2p.gz",
+      "bytes": 196670,
+      "sha256": "d1f78afb308686526c2e36f2dbb967345dfb237a6810a2add3f5080051a94ef5",
+      "git_blob": "ce06776caa1fa01dec099b914c2f4de0a2a348db"
+    },
+    {
+      "path": "assets/font_dlc_09.d2p.gz",
+      "bytes": 197591,
+      "sha256": "f04f6f19743b438f3b9bceb98f877d948ae377fa4cc275f95c9ff4f947d2258f",
+      "git_blob": "a61d13113e18a9bf661be80daf86101dcfecbb2d"
+    },
+    {
+      "path": "assets/font_dlc_13.d2p.gz",
+      "bytes": 197932,
+      "sha256": "01dfd832b916a54fe23e10232fb5f83e010c6ee390b93fdcf86067525375bc3b",
+      "git_blob": "ee8a5c6bca0a9ef9ea44af6f76bc37b8ff697621"
+    },
+    {
+      "path": "assets/font_dlc_17.d2p.gz",
+      "bytes": 198129,
+      "sha256": "84d5bbae83949bb459e5dd38b8437f781ae1d813a5fec6a27518f8c4a497b13e",
+      "git_blob": "8cbc3a6d6a4d8d13927f81aeabed697bd659e017"
+    },
+    {
+      "path": "menus/bank14_plan.json.gz",
+      "bytes": 269120,
+      "sha256": "05ff35e46a08269f66100ca698ecce0999e717b198b61c51f282a3e167ef920e",
+      "git_blob": "5648eced10967617609b2fe9c380c1095c8ab2c1"
+    },
+    {
+      "path": "menus/system13_plan.json.gz",
+      "bytes": 442243,
+      "sha256": "6e50286040f9dee6c46dfc62b814fcc97b967c996ff82f521f3de880aeb00d6f",
+      "git_blob": "4d5d9621e35cf7189184fc5c72176047bb456379"
+    }
+  ],
+  "latest_source_delta": [
+    {
+      "path": "rom_hacking/v94_rc13c_names/random_names_es.txt",
+      "git_blob": "12140e12137e61a8caf4370899a01cedd02aa167"
+    },
+    {
+      "path": "rom_hacking/v94_rc13c_names/random_names15.go",
+      "git_blob": "eaed7258477966f885add4305a4597e9ab00d001"
+    }
+  ]
+}
