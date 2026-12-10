@@ -1,0 +1,15 @@
+{
+  "version": "RC12T experimental",
+  "archive": "Disgaea2_RC12T_Respaldo_Acumulativo.zip",
+  "bytes": 24686334,
+  "sha256": "fbb1566274a2ea4f26e951fba1762ad4bf55a4a4967dc54c425b12e070b58096",
+  "exe": {
+    "name": "Disgaea2_RC12T_Parcheador_Acumulativo.exe",
+    "bytes": 27164672,
+    "sha256": "1c8a00dddb3f207ba2a60ecd82dd0bebab9a6fd255a3602dec97cbaf49f6e030"
+  },
+  "delta_count": 12,
+  "archive_location_expected": "backups/RC12T/Disgaea2_RC12T_Respaldo_Acumulativo.zip",
+  "archive_uploaded": false,
+  "notes": "ZIP verified locally. Binary upload pending; connector has no local binary upload action. Source remains in patcher/rc12t. No ISO or complete EDAT files. Candidate not certified."
+}
