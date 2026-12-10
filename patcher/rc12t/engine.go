@@ -117,7 +117,7 @@ func runPatch(iso,dlc,out string,update Update)(result string,err error){
   for _,ok:=range seen{if !ok{return "",errors.New("Inventario DLC incompleto")}}
  }
  stage,e:=os.MkdirTemp(out,".disgaea2-");if e!=nil{return "",e};defer func(){if err!=nil{os.RemoveAll(stage)}}()
- name:="Disgaea 2 - Espanol (RC12T Experimental)"
+ name:="Disgaea 2 - Espanol (RC12U Experimental)"
  if len(files)>0{name+=" + DLC"}
  dest:=filepath.Join(stage,"Disgaea 2 - Espanol.iso")
  update("Parcheando juego base...",12)
@@ -130,17 +130,18 @@ func runPatch(iso,dlc,out string,update Update)(result string,err error){
  update("Integrando los 22 rótulos completos RC12P...",80)
  if e=applyNamesISO(dest);e!=nil{return "",e}
  if e=menus.Apply(dest,filepath.Join(stage,"QA_RC12T.json"),func(s string,p int){update(s,p)});e!=nil{return "",e}
+ if e=menus.ApplySpacing(dest,filepath.Join(stage,"QA_RC12U.json"),func(s string,p int){update(s,p)});e!=nil{return "",e}
  if len(files)>0{
   d:=filepath.Join(stage,"ULJS00183");if e=os.Mkdir(d,0700);e!=nil{return "",e}
   if e=copyVerified(pb,filepath.Join(d,"PARAM.PBP"));e!=nil{return "",e}
-  for i,v:=range files{update(fmt.Sprintf("Parcheando DLC %d/18...",i+1),85+i*13/18);if e=applyDelta(v.file,filepath.Join(d,v.name),v.patch,nil);e!=nil{return "",e};if e=applyFontDLC(filepath.Join(d,v.name),v.patch,m.FontDLC);e!=nil{return "",e}}
+  for i,v:=range files{update(fmt.Sprintf("Parcheando DLC %d/18...",i+1),88+i*10/18);if e=applyDelta(v.file,filepath.Join(d,v.name),v.patch,nil);e!=nil{return "",e};if e=applyFontDLC(filepath.Join(d,v.name),v.patch,m.FontDLC);e!=nil{return "",e}}
  }
  // Never replace an existing output folder.
  for n:=0;n<10000;n++{
   x:=name;if n>0{x=fmt.Sprintf("%s (%d)",name,n)}
   target:=filepath.Join(out,x)
   if _,e=os.Lstat(target);!os.IsNotExist(e){continue}
-  if e=os.Rename(stage,target);e==nil{update("Parche completado. RC12T experimental.",100);return target,nil}
+  if e=os.Rename(stage,target);e==nil{update("Parche completado. RC12U experimental.",100);return target,nil}
   return "",e
  }
  return "",errors.New("No hay un nombre de salida libre")
