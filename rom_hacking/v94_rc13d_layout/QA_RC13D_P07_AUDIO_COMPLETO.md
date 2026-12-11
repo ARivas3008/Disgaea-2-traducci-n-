@@ -1,0 +1,13 @@
+# RC13D-P07 — Prueba con ISO completa y audio habilitado (2026-12-11)
+
+Se recuperó una copia privada íntegra de la ISO japonesa, 854360064 bytes, SHA256 afe3475c3754cf1fc4170798ee36213b4434d5c4c2e585b91e3917962a6ddc55. P06 exacta: 2a1376cfbdceebc5ffd49b1484ceaed917b7869e05364e7186f25f338d6b2dd0. P07 se reconstruyó a partir de P06 exacta con START P07 previamente verificado, sin rellenar ni omitir recursos. ISO P07 completa 862767104 bytes, SHA256 3f0615a28386c9294805eec78f4bf6fb0c9884f6a0aad4057c35a79283c1955e. Comparación integral confirma igualdad de todos los bytes fuera del START modificado y su tamaño en directorio.
+
+## Audio
+SOUND_01_JP.DAT (199557121 bytes): 21ff9ee1c89f2e531fe64a3cfbed55e7dd5fe4c6d3dd208ba4c1147411d5ce6f. SOUND_02_JP.DAT (16385 bytes): b45a109066fe5dc7b9932e0d3be775355f2c9859268878b41971d2204faef33b. Ambos hashes coinciden entre original, P06 y P07. PPSSPP 1.20.4 con Sound Enable=True, backend SDL ALSA, grabación PCM por FIFO con caudal limitado a 176400 bytes/s, sin altavoces físicos. No se usó SDL dummy ni mute del juego. Capturas muestran las cuatro barras de volumen activas. La primera salida ALSA no regulada produjo una grabación excesiva y se descartó; se reinició usando FIFO con registro efectivo de muestras.
+Sesión registrada: 31624192 bytes PCM, 15812096 valores int16, 10090648 no nulos, pico absoluto 11137, RMS 1283.84. Señal registrada durante menú y prólogo. No se certifica audición física ni separación individual BGM/voces/gritos/efectos.
+
+## Pruebas
+PPSSPP: arranque, título, opciones, cursor A→B, nueva partida, prólogo español. Cero coincidencias de Bad memory access, Bad execution, outside ISO, Stopping emulation, ATRAC_NO_DATA, UNKNOWN_FORMAT, failed to allocate, out of memory en ese tramo. TestCompact21 PASS 2.73 s; TestFullDLC21 PASS 6.70 s sobre los 18 DLC completos procedentes de P06; hashes de salida coinciden con manifiesto P07, PARAM.PBP intacto. No se activaron DLC en el emulador. El antiguo bloqueo por audio incompleto no se reproduce con ISO íntegra.
+
+Pendiente: llegar a las ventanas concretas de combate/colección con las cuatro etiquetas P07, reproducir las 16 incidencias, comprobar cada categoría de sonido, activación DLC en juego, instalación acumulativa P07 desde cero y GUI Windows. No se ha generado nuevo instalador en esta tanda. No se publica ISO ni audio comercial. Evidencias locales: RC13D_P07_QA_ISO_Completa_Audio.zip, 2665966 bytes, SHA256 4510bc59271c2b945ebaa183f2b6bdf4da3f86375a8c7fcc7e9052c7c0bdc7ec. Contiene capturas, logs, configuración y métricas de PCM sin audio original.
+runtime_certified=false; release_allowed=false.
