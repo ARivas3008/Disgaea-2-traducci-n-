@@ -9,11 +9,11 @@ Este es el listado vivo y canónico de seguimiento de recursos gráficos no audi
 | Estado | Entradas |
 |---|---:|
 | INTEGRADO_ACREDITADO | 20 |
-| BINARIO_AISLADO_OK | 3 |
-| PENDIENTE_INTEGRACION | 63 |
-| CONSERVAR_PROPUESTO | 9 |
+| BINARIO_AISLADO_OK | 8 |
+| PENDIENTE_INTEGRACION | 58 |
+| CONSERVAR_PROPUESTO | 10 |
 | REVISAR_CORRESPONDENCIA | 0 |
-| REVISAR_LECTURA | 12 |
+| REVISAR_LECTURA | 11 |
 | Total de filas individualizadas (sin fuentes, mapas ni DLC agrupados) | 107 |
 
 El catálogo entregado contiene 80 fichas (19 TXP, 39 ANM y 22 créditos). Este registro parte de las fuentes disponibles en GitHub y también incorpora recursos a conservar fuera del catálogo. Se reabrió INDICE.tsv del ZIP: se conciliaron los 80 identificadores y páginas (3–82), incorporando bg515.txp. Los otros siete candidatos son recursos adicionales de las auditorías históricas. No calcular porcentaje global ni confundir atlas únicos, ocurrencias físicas y rótulos. Los créditos 325/326 no requieren traducción lingüística según el catálogo. Los vídeos se excluyen.
@@ -61,11 +61,11 @@ Los hashes son los destinos documentados en la cadena acumulativa, no mediciones
 | ID | Contenido | Ocurrencias documentadas | Estado actual | Evidencia / observación |
 |---|---|---|---|---|
 | Atlas 22 | Mensaje de espera | 1 comprobada; otras copias por cotejar | BINARIO_AISLADO_OK | Por favor, espere un momento. anm7710.dat bloque 0 plano 0. [Delta, capa y QA](../../../rom_hacking/v94_rc13d_layout/atlas22_native/README.md). 3127 bytes; P14 y PPSSPP pendientes. |
-| Atlas 23 | ウサギ / プレネール; nombres del noticiero | 8 | PENDIENTE_INTEGRACION | EDITADO_NATIVO_ISO_ANM03_04 |
+| Atlas 23 | Usagi / Pleinair | 8/8 documentadas | BINARIO_AISLADO_OK | Rótulos oficiales US reutilizados, no redibujar. [Capa y QA](../../../rom_hacking/v94_rc13d_layout/tv_presenters_native/README.md). P14/PPSSPP pendientes. |
 | Atlas 24 | ニュース速報 / 武闘会、優勝者が決定！！ | 1 | PENDIENTE_INTEGRACION | EDITADO_NATIVO_ISO_ANM03_04 |
 | Atlas 25 | Satelai TV; logo | 14 | CONSERVAR_PROPUESTO | CONSERVACION_PROPUESTA_MARCA — Logotipo Satelai TV; marca no traducida, uso no certificado |
 | Atlas 37 | LIVE → EN VIVO | 4/4 documentadas | BINARIO_AISLADO_OK | p025; edición del usuario, CLUT original, 982 bytes por plano; prueba conjunta 22+142+37 OK. [Delta, capa y QA](../../../rom_hacking/v94_rc13d_layout/atlas37_native/README.md). P14 y PPSSPP pendientes. |
-| Atlas 38 | ウサギ / プレネール; nombres del noticiero | 5 | PENDIENTE_INTEGRACION | EDITADO_NATIVO_ISO_ANM03_04 |
+| Atlas 38 | Usagi / Pleinair | 5/5 documentadas | BINARIO_AISLADO_OK | Rótulos oficiales US reutilizados, no redibujar. [Capa y QA](../../../rom_hacking/v94_rc13d_layout/tv_presenters_native/README.md). P14/PPSSPP pendientes. |
 | Atlas 39 | ニュース速報 / お手柄ヒーロー登場！ | 1 | PENDIENTE_INTEGRACION | EDITADO_NATIVO_ISO_ANM03_04 |
 | Atlas 88 | 有罪 | 2 | PENDIENTE_INTEGRACION | EDITADO_NATIVO_PROVISIONAL_COMPOSICION |
 | Atlas 142 | Símbolo misterioso / Rostro aterrador / Brazo poderoso (100 millones de CV) / Cobarde / Gente que huye despavorida | 1 coincidencia binaria directa; copias comprimidas por cotejar | BINARIO_AISLADO_OK | p029; anm7211.dat bloque 0 plano 0. [Delta, capa y QA](../../../rom_hacking/v94_rc13d_layout/atlas142_native/README.md). 3698 bytes; prueba conjunta con atlas 22 OK; P14 y PPSSPP pendientes. |
@@ -91,8 +91,8 @@ Los hashes son los destinos documentados en la cadena acumulativa, no mediciones
 | Atlas 322 | Créditos, duplicados de anm8312.dat; Visual 01 heredado | 3 | PENDIENTE_INTEGRACION | HEREDADO_DUPLICADO_BINARIO_CONFIRMADO — 3 copias exactas en fuente; delta previo no disponible |
 | Atlas 323 | Créditos, duplicados de anm8312.dat; Visual 01 heredado | 3 | PENDIENTE_INTEGRACION | HEREDADO_DUPLICADO_BINARIO_CONFIRMADO — 3 copias exactas en fuente; delta previo no disponible |
 | Atlas 324 | Créditos, duplicados de anm8312.dat; Visual 01 heredado | 3 | PENDIENTE_INTEGRACION | HEREDADO_DUPLICADO_BINARIO_CONFIRMADO — 3 copias exactas en fuente; delta previo no disponible |
-| Atlas 325 | Créditos, duplicados de anm8312.dat; Visual 01 heredado | 3 | CONSERVAR_PROPUESTO | HEREDADO_DUPLICADO_BINARIO_CONFIRMADO — 3 copias exactas en fuente; delta previo no disponible |
-| Atlas 326 | Créditos, duplicados de anm8312.dat; Visual 01 heredado | 3 | CONSERVAR_PROPUESTO | HEREDADO_DUPLICADO_BINARIO_CONFIRMADO — 3 copias exactas en fuente; delta previo no disponible |
+| Atlas 325 | Créditos, duplicados de anm8312.dat; Visual 01 heredado | 3 | CONSERVAR_PROPUESTO | HEREDADO_DUPLICADO_BINARIO_CONFIRMADO — 3 copias exactas en fuente; delta previo no disponible  Revisión JP/US: solo nombres propios, RGBA idéntico; no requiere traducción. |
+| Atlas 326 | Créditos, duplicados de anm8312.dat; Visual 01 heredado | 3 | CONSERVAR_PROPUESTO | HEREDADO_DUPLICADO_BINARIO_CONFIRMADO — 3 copias exactas en fuente; delta previo no disponible  Revisión JP/US: solo nombres propios, RGBA idéntico; no requiere traducción. |
 | Atlas 327 | Créditos, duplicados de anm8312.dat; Visual 01 heredado | 3 | PENDIENTE_INTEGRACION | HEREDADO_DUPLICADO_BINARIO_CONFIRMADO — 3 copias exactas en fuente; delta previo no disponible |
 | Atlas 328 | Créditos, duplicados de anm8312.dat; Visual 01 heredado | 3 | PENDIENTE_INTEGRACION | HEREDADO_DUPLICADO_BINARIO_CONFIRMADO — 3 copias exactas en fuente; delta previo no disponible |
 | Atlas 329 | Créditos, duplicados de anm8312.dat; Visual 01 heredado | 3 | PENDIENTE_INTEGRACION | HEREDADO_DUPLICADO_BINARIO_CONFIRMADO — 3 copias exactas en fuente; delta previo no disponible |
@@ -104,15 +104,15 @@ Los hashes son los destinos documentados en la cadena acumulativa, no mediciones
 | Atlas 360 | 緊急速報 / 魔王ゼノン倒される！！ | 1 | PENDIENTE_INTEGRACION | EDITADO_NATIVO_ISO_ANM03_04 |
 | Atlas 385 | Claqueta PLASMA HEART; compartida START | 2 | PENDIENTE_INTEGRACION | PARCIAL_CLAQUETA_EDITADA — Campos editados en dos copias base y 18 DLC; firma conservada; lectura de campos ocultos no certificada |
 | Atlas 393 | ニュース速報 / 魔王ゼノン復活！ | 2 | PENDIENTE_INTEGRACION | EDITADO_NATIVO_ISO_ANM03_04 |
-| Atlas 394 | アクターレ / プレネール | 3 | PENDIENTE_INTEGRACION | EDITADO_NATIVO_ISO_ANM03_04 |
+| Atlas 394 | Axel / Pleinair | 3/3 documentadas | BINARIO_AISLADO_OK | Rótulos oficiales US reutilizados, no redibujar. [Capa y QA](../../../rom_hacking/v94_rc13d_layout/tv_presenters_native/README.md). P14/PPSSPP pendientes. |
 | Atlas 469 | Nota manuscrita; ¡U-una cámara! (lectura provisional) | Por cotejar | REVISAR_LECTURA | p043; anm7311.dat bloque 0 plano 0, según INDICE.tsv. |
 | Atlas 470 | 今週のピックアップ / ヴェルダイムが、いま一番熱い！！ | 1 | PENDIENTE_INTEGRACION | EDITADO_NATIVO_ISO_ANM07 — Cabecera y titular editados; fondo restaurado localmente |
 | Atlas 475 | Congratulations! | 1 | PENDIENTE_INTEGRACION | EDITADO_NATIVO_ISO_ANM07 — ANM07 texto editado |
-| Atlas 476 | プレネール | 1 | PENDIENTE_INTEGRACION | EDITADO_NATIVO_ISO_ANM03_04 |
+| Atlas 476 | Pleinair | 1/1 documentadas | BINARIO_AISLADO_OK | Rótulos oficiales US reutilizados, no redibujar. [Capa y QA](../../../rom_hacking/v94_rc13d_layout/tv_presenters_native/README.md). P14/PPSSPP pendientes. |
 | Atlas 477 | ニュース速報 / 裏マップ完全制覇！！ | 1 | PENDIENTE_INTEGRACION | EDITADO_NATIVO_ISO_ANM03_04 |
 | Atlas 479 | ニュース速報 / ヴェルダイムで武闘会開催！ | 1 | PENDIENTE_INTEGRACION | EDITADO_NATIVO_ISO_ANM03_04 |
 | Atlas 507 | ニュース速報 / 食品偽装疑惑、明るみに | 1 | PENDIENTE_INTEGRACION | EDITADO_NATIVO_ISO_ANM03_04 |
-| Atlas 510 | アクターレ / プレネール | 1 | PENDIENTE_INTEGRACION | EDITADO_NATIVO_ISO_ANM03_04 |
+| Atlas 510 | Axel / Pleinair | 1/1 documentadas | BINARIO_AISLADO_OK | Rótulos oficiales US reutilizados, no redibujar. [Capa y QA](../../../rom_hacking/v94_rc13d_layout/tv_presenters_native/README.md). P14/PPSSPP pendientes. |
 | Atlas 518 | 決可否 / 賛成 / 反対 / 暗黒議会 | 1 | PENDIENTE_INTEGRACION | PROVISIONAL_COMPOSICION_ANM06 — Votos, placa, APROB/RECHAZ+ADO; composición sin certificación |
 | Atlas 519 | Símbolos y Z de sueño | 1 | CONSERVAR_PROPUESTO | CONSERVACION_PROPUESTA_SIMBOLOS — Iconos y Z de sueño, sin texto inequívoco |
 | Atlas 523 | Carteles escolares | Por cotejar | REVISAR_LECTURA | p052; anm7111.dat bloque 0 plano 2 según INDICE.tsv; lectura no certificada. |
@@ -121,7 +121,7 @@ Los hashes son los destinos documentados en la cadena acumulativa, no mediciones
 | Atlas 536 | Carta Hanako página 2 | 1 | PENDIENTE_INTEGRACION | EDITADO_NATIVO_ISO_AISLADA |
 | Atlas 552 | Trazos manuscritos amarillos; lectura incierta | 1 | REVISAR_LECTURA | CANDIDATO_REVISION_DETALLE |
 | Atlas 584 | Doce nombres geográficos | 1 | PENDIENTE_INTEGRACION | EDITADO_NATIVO_ISO_AISLADA |
-| Atlas 739 | Marcador rojo NO; lectura parcial | 1 | REVISAR_LECTURA | CANDIDATO_REVISION_DETALLE |
+| Atlas 739 | Marcador rojo NO | 1 | CONSERVAR_PROPUESTO | JP/US idéntico; NO también es español; función técnica pendiente de confirmar. |
 | Atlas 846 | LevelUp / CHECK! / HELP? / NO DATA; edición previa parcial | 1 | PENDIENTE_INTEGRACION | PARCIAL_START_REINSERTADO — NIVEL ↑, ¡MIRA!, ¿AYUDA? integrados base y 18 DLC; NO DATA rect1 tiene 1 referencia; clasificación pendiente |
 | Atlas 847 | Marcas junto a cofres; lectura incierta | 1 | REVISAR_LECTURA | CANDIDATO_REVISION_DETALLE — Cotejo pendiente / conservar si no lingüístico |
 
@@ -165,7 +165,7 @@ Atlas 238 (FIN) y 388 (prólogo) ya figuran en sección 1; no duplicar sus rango
 | Mapas | Extraer y revisar los 287 mapas; inventariar solo recursos lingüísticos | Pendiente |
 | DLC | 18 EDAT, cinco variantes; cotejar gráficos DLC01–03, OMITIR, indicadores y claqueta | Pendiente |
 | PARAM.PBP | Icono DATOS ADICIONALES y título SFO; original conservado por motor P14 | Pendiente |
-| ISO acumulativa P14/P15 | Recuperar binarios, cotejar SHA y aplicar capas de atlas 22, 142 y 37 en staging; PPSSPP | Bloqueado por falta de binarios y error SDL/PulseAudio |
+| ISO acumulativa P14/P15 | Recuperar binarios, cotejar SHA y aplicar capas de atlas 22, 142, 37, 23, 38, 394, 476 y 510 en staging; PPSSPP | Bloqueado por falta de binarios y error SDL/PulseAudio |
 
 ## 5. Historial de avance
 
@@ -178,6 +178,9 @@ Atlas 238 (FIN) y 388 (prólogo) ya figuran en sección 1; no duplicar sus rango
 | 2026-12-14 | Atlas 142 | BINARIO_AISLADO_OK; prueba conjunta 22+142 sin cambios externos; no integrado en P14 | [overlay.json](../../../rom_hacking/v94_rc13d_layout/atlas142_native/overlay.json), [QA](../../../rom_hacking/v94_rc13d_layout/atlas142_native/README.md), commit 1a0826c74853b11cbd4f24ef6ce27213ee8e6319 |
 
 | 2026-12-14 | Atlas 37 | BINARIO_AISLADO_OK; edición del usuario EN VIVO, 4/4 planos, 3928 bytes, prueba conjunta 22+142+37 | [overlay.json](../../../rom_hacking/v94_rc13d_layout/atlas37_native/overlay.json), [QA](../../../rom_hacking/v94_rc13d_layout/atlas37_native/README.md), commit 8148b55490fc76b695ec34906ba70cbbcf41f4e4 |
+
+| 2026-12-14 | Atlas 23, 38, 394, 476 y 510 | BINARIO_AISLADO_OK, 18/18 planos, 38877 bytes; reutilización oficial US; prueba conjunta de ocho atlas | [overlay y QA](../../../rom_hacking/v94_rc13d_layout/tv_presenters_native/README.md) |
+| 2026-12-14 | Revisión 80 fichas JP/EN | 5 reutilizados, 3 editados previamente, 3 conservación lingüística, 7 sin intervenir por incertidumbre, 4 transcripción, 58 traducción pendiente | [Clasificación completa](../../../audits/RC13D_CLASIFICACION_REUTILIZACION_GRAFICA.md) |
 
 ## 6. Correspondencia con las páginas del catálogo original
 
