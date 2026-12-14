@@ -117,7 +117,7 @@ func runPatch(iso,dlc,out string,update Update)(result string,err error){
   for _,ok:=range seen{if !ok{return "",errors.New("Inventario DLC incompleto")}}
  }
  stage,e:=os.MkdirTemp(out,".disgaea2-");if e!=nil{return "",e};defer func(){if err!=nil{os.RemoveAll(stage)}}()
- name:="Disgaea 2 - Espanol (RC13D-P13 Experimental)"
+ name:="Disgaea 2 - Espanol (RC13D-P14 Experimental)"
  if len(files)>0{name+=" + DLC"}
  dest:=filepath.Join(stage,"Disgaea 2 - Espanol.iso")
  update("Parcheando juego base...",12)
@@ -145,6 +145,7 @@ func runPatch(iso,dlc,out string,update Update)(result string,err error){
  if e=menus.ApplyHot22(dest,filepath.Join(stage,"QA_RC13D_P10.json"),func(s string,p int){update(s,p)});e!=nil{return "",e}
  if e=menus.ApplyLifetime23(dest,filepath.Join(stage,"QA_RC13D_P11.json"),func(s string,p int){update(s,p)});e!=nil{return "",e}
  if e=menus.ApplyGeometry24(dest,filepath.Join(stage,"QA_RC13D_P13.json"),func(s string,p int){update(s,p)});e!=nil{return "",e}
+ if e=menus.ApplyPageToggle25(dest,filepath.Join(stage,"QA_RC13D_P14.json"),func(s string,p int){update(s,p)});e!=nil{return "",e}
  if len(files)>0{
   d:=filepath.Join(stage,"ULJS00183");if e=os.Mkdir(d,0700);e!=nil{return "",e}
   if e=copyVerified(pb,filepath.Join(d,"PARAM.PBP"));e!=nil{return "",e}
@@ -155,7 +156,7 @@ func runPatch(iso,dlc,out string,update Update)(result string,err error){
   x:=name;if n>0{x=fmt.Sprintf("%s (%d)",name,n)}
   target:=filepath.Join(out,x)
   if _,e=os.Lstat(target);!os.IsNotExist(e){continue}
-  if e=os.Rename(stage,target);e==nil{update("Parche completado. RC13D-P13 experimental.",100);return target,nil}
+  if e=os.Rename(stage,target);e==nil{update("Parche completado. RC13D-P14 experimental.",100);return target,nil}
   return "",e
  }
  return "",errors.New("No hay un nombre de salida libre")
