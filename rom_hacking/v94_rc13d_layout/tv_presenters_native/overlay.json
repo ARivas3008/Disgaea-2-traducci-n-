@@ -1,0 +1,326 @@
+{
+  "format": "D2-NATIVE-TV-PRESENTERS-1",
+  "source_iso_sha256": "afe3475c3754cf1fc4170798ee36213b4434d5c4c2e585b91e3917962a6ddc55",
+  "control_input_sha256": "54b6919c3b43aa47d369b8931bf2359bdea346cd1ca4e34e034dddcc3f4ce2ca",
+  "control_output_sha256": "8eaac0257f95aa82fd840a32df4f1084c1fa66b9a91e6ff421338f6f6d0856e8",
+  "payload_sha256": "42e734fde644383dd6f467b9fc13db931afa1b14f5fe2e88f58f8aef807afc82",
+  "payload_zlib_base64": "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",
+  "payload_bytes": 12132,
+  "rectangles": [
+    [
+      23,
+      9,
+      52,
+      18,
+      80
+    ],
+    [
+      23,
+      9,
+      500,
+      18,
+      12
+    ],
+    [
+      23,
+      79,
+      0,
+      18,
+      94
+    ],
+    [
+      394,
+      9,
+      47,
+      18,
+      88
+    ],
+    [
+      394,
+      9,
+      500,
+      18,
+      12
+    ],
+    [
+      394,
+      79,
+      0,
+      18,
+      94
+    ],
+    [
+      476,
+      9,
+      500,
+      18,
+      12
+    ],
+    [
+      476,
+      79,
+      0,
+      18,
+      94
+    ],
+    [
+      476,
+      9,
+      512,
+      18,
+      94
+    ],
+    [
+      510,
+      9,
+      512,
+      18,
+      94
+    ]
+  ],
+  "groups": [
+    {
+      "atlas": 23,
+      "width": 512,
+      "height": 128,
+      "swizzle": 1,
+      "rectangle_groups": [
+        23
+      ],
+      "changed_bytes_per_plane": 2070,
+      "palette_sha256": "98a64556b2d23cd7fee0f241528ddd38149d947f44589f3190f069c0570a46e4",
+      "sha256_original": "944e2471933e3c321de9da74a315d134ae84b270a182ebb43c52393fbfd411b7",
+      "sha256_modified": "7c175b126efd091a32c3caa94e39c7ccc6f9df2b80f326fe7a146ef5434c3947",
+      "sha256_en_plane": "b0a95657972927b4f7028f7d250eda19dc3af8163a50894c9ddf3256cfebb93c",
+      "records": [
+        {
+          "member": "anm7710.dat",
+          "block": 0,
+          "plane": 1,
+          "original_member_offset": 580085760,
+          "member_size": 168896,
+          "relative_offset": 37824,
+          "relative_palette": 1984
+        },
+        {
+          "member": "anm7211.dat",
+          "block": 0,
+          "plane": 1,
+          "original_member_offset": 585357312,
+          "member_size": 270784,
+          "relative_offset": 41408,
+          "relative_palette": 2496
+        },
+        {
+          "member": "anm7612.dat",
+          "block": 0,
+          "plane": 1,
+          "original_member_offset": 599074816,
+          "member_size": 575392,
+          "relative_offset": 12192,
+          "relative_palette": 1952
+        },
+        {
+          "member": "anm7411.dat",
+          "block": 7,
+          "plane": 1,
+          "original_member_offset": 600471552,
+          "member_size": 704272,
+          "relative_offset": 400784,
+          "relative_palette": 390544
+        },
+        {
+          "member": "anm7806.dat",
+          "block": 0,
+          "plane": 1,
+          "original_member_offset": 604999680,
+          "member_size": 236752,
+          "relative_offset": 39008,
+          "relative_palette": 2144
+        },
+        {
+          "member": "anm7311.dat",
+          "block": 0,
+          "plane": 1,
+          "original_member_offset": 620791808,
+          "member_size": 568992,
+          "relative_offset": 37824,
+          "relative_palette": 1984
+        },
+        {
+          "member": "anm7510.dat",
+          "block": 0,
+          "plane": 1,
+          "original_member_offset": 622272512,
+          "member_size": 568992,
+          "relative_offset": 37824,
+          "relative_palette": 1984
+        },
+        {
+          "member": "anm8310.dat",
+          "block": 0,
+          "plane": 1,
+          "original_member_offset": 637210624,
+          "member_size": 301664,
+          "relative_offset": 36608,
+          "relative_palette": 1792
+        }
+      ]
+    },
+    {
+      "atlas": 38,
+      "width": 512,
+      "height": 256,
+      "swizzle": 1,
+      "rectangle_groups": [
+        23
+      ],
+      "changed_bytes_per_plane": 2070,
+      "palette_sha256": "98a64556b2d23cd7fee0f241528ddd38149d947f44589f3190f069c0570a46e4",
+      "sha256_original": "b3c63d36dd2ed5a254150318f496ee4f3ece67b9eaa3bb5d897124a16da76b96",
+      "sha256_modified": "c564f1eab5539be9b59c0b535a018a70593cd83ccaf38909cdb713552e248123",
+      "sha256_en_plane": "0f28d77cfdc23d6ffd39b6ce0cabb4f99da3df9b415e82339c7d0769cb8e1f08",
+      "records": [
+        {
+          "member": "anm8709.dat",
+          "block": 6,
+          "plane": 1,
+          "original_member_offset": 580294656,
+          "member_size": 502256,
+          "relative_offset": 305648,
+          "relative_palette": 298480
+        },
+        {
+          "member": "anm8808.dat",
+          "block": 2,
+          "plane": 1,
+          "original_member_offset": 586827776,
+          "member_size": 286208,
+          "relative_offset": 52144,
+          "relative_palette": 44976
+        },
+        {
+          "member": "anm8609.dat",
+          "block": 3,
+          "plane": 1,
+          "original_member_offset": 591411200,
+          "member_size": 319088,
+          "relative_offset": 89712,
+          "relative_palette": 82544
+        },
+        {
+          "member": "anm8908.dat",
+          "block": 2,
+          "plane": 1,
+          "original_member_offset": 627396608,
+          "member_size": 391440,
+          "relative_offset": 148464,
+          "relative_palette": 141296
+        },
+        {
+          "member": "anm7111.dat",
+          "block": 0,
+          "plane": 1,
+          "original_member_offset": 635566080,
+          "member_size": 302368,
+          "relative_offset": 40224,
+          "relative_palette": 2336
+        }
+      ]
+    },
+    {
+      "atlas": 394,
+      "width": 512,
+      "height": 128,
+      "swizzle": 1,
+      "rectangle_groups": [
+        394
+      ],
+      "changed_bytes_per_plane": 2151,
+      "palette_sha256": "3be887fe64f15f8340efba3cc025da70f0b5999a5ecf5e3814f8f63d0369e6fd",
+      "sha256_original": "b006c9f4213851600d8f9ac712b4600721beb9f8c3b78d31058c4c535225c557",
+      "sha256_modified": "9544edf1ae367e2b265aac64d2927db87f42b6d378de796690b9ba06713d8126",
+      "sha256_en_plane": "b0a44cb90f49f0250d6517c541569c33af967b362142c20588a371520fa6abb5",
+      "records": [
+        {
+          "member": "anm8216.dat",
+          "block": 0,
+          "plane": 1,
+          "original_member_offset": 611287040,
+          "member_size": 168896,
+          "relative_offset": 37824,
+          "relative_palette": 1984
+        },
+        {
+          "member": "anm8011.dat",
+          "block": 0,
+          "plane": 1,
+          "original_member_offset": 639973376,
+          "member_size": 134912,
+          "relative_offset": 36608,
+          "relative_palette": 1792
+        },
+        {
+          "member": "anm8113.dat",
+          "block": 2,
+          "plane": 1,
+          "original_member_offset": 642308096,
+          "member_size": 311584,
+          "relative_offset": 180512,
+          "relative_palette": 144672
+        }
+      ]
+    },
+    {
+      "atlas": 476,
+      "width": 640,
+      "height": 128,
+      "swizzle": 0,
+      "rectangle_groups": [
+        476
+      ],
+      "changed_bytes_per_plane": 2202,
+      "palette_sha256": "4d793d7ad307091872ce3d0ab077670059b907eae1d91466b67b38c7c2665228",
+      "sha256_original": "bef4500af686927ec61fa244a7d5a84934b292350f2152e8a902b590c5c0566a",
+      "sha256_modified": "9dc36c40f7bfcb499a274f1c5758a7a1c631d039c119d24e93d24c3c72fcddc1",
+      "sha256_en_plane": "c1c6b92245aaaf34a32be8073068a1a652dfddb794462cd671d10f89812f6f0d",
+      "records": [
+        {
+          "member": "anm8436.dat",
+          "block": 0,
+          "plane": 1,
+          "original_member_offset": 622086144,
+          "member_size": 186320,
+          "relative_offset": 38864,
+          "relative_palette": 2000
+        }
+      ]
+    },
+    {
+      "atlas": 510,
+      "width": 640,
+      "height": 128,
+      "swizzle": 0,
+      "rectangle_groups": [
+        394,
+        510
+      ],
+      "changed_bytes_per_plane": 3312,
+      "palette_sha256": "3be887fe64f15f8340efba3cc025da70f0b5999a5ecf5e3814f8f63d0369e6fd",
+      "sha256_original": "637f06c1ff7d7fecf7e6a359abdb0de131baac100a99c09e338d1987fb1a5af6",
+      "sha256_modified": "ae5a3b8df680699fd242fed9d235493554645689f9b4d0f40d5915bb79238965",
+      "sha256_en_plane": "b0a44cb90f49f0250d6517c541569c33af967b362142c20588a371520fa6abb5",
+      "records": [
+        {
+          "member": "anm7911.dat",
+          "block": 1,
+          "plane": 1,
+          "original_member_offset": 628342784,
+          "member_size": 188752,
+          "relative_offset": 74064,
+          "relative_palette": 39248
+        }
+      ]
+    }
+  ]
+}
