@@ -1,0 +1,33 @@
+{
+  "version": "RC13D-P15G experimental",
+  "exe": {
+    "name": "Disgaea2_RC13D_P15G_Parcheador_Acumulativo_Experimental.exe",
+    "bytes": 31207424,
+    "sha256": "8e947d5db554026d4a35a844a72ba359bb00d1a716e633573ac168443a2c9554",
+    "machine": "Windows AMD64"
+  },
+  "backup": {
+    "name": "Disgaea2_RC13D_P15G_Deltas_y_Fuentes_Acumulativos.zip",
+    "bytes": 29111862,
+    "sha256": "83752e47d1fa1ef2a0970921457fe5ffe76168b7d0437a543a5c7fd86e0f505c",
+    "members": 70,
+    "historical_inputs": 31
+  },
+  "test_results": {
+    "authentic_resource_spans": 26,
+    "p15g_resources": 3,
+    "go_tests": "4/4",
+    "dlc_chain_inventory": 18,
+    "complete_iso_install": false,
+    "ppsspp": false,
+    "windows_runtime": false
+  },
+  "build": "Go 1.23.2, CGO_ENABLED=0; original->RC12P->26 exact P14 spans->SHA P14 gate->3 P15G deltas; optional DLC P14",
+  "release_allowed": false,
+  "github": {
+    "p15g_deltas_published": 3,
+    "full_binary_archive_uploaded": false,
+    "exe_uploaded": false,
+    "reason": "Connector cannot transfer the large locally generated binary archives directly; complete ZIP provided in chat."
+  }
+}
