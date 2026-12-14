@@ -1,0 +1,2 @@
+TestToggle25 PASS; 404 simulated frame cases PASS; 78 bank pages unchanged; 18/18 DLC and PARAM.PBP correct.
+Actual PPSSPP page interaction and audible effect not tested.
