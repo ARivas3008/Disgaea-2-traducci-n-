@@ -1,0 +1,251 @@
+{
+  "schema": 1,
+  "as_of_commit": "5f39303f3dbb872e0f6314e91bba2fc45d64315e",
+  "branch": "rc12u-espaciado-nativo",
+  "original_iso": {
+    "bytes": 854360064,
+    "sha256": "afe3475c3754cf1fc4170798ee36213b4434d5c4c2e585b91e3917962a6ddc55"
+  },
+  "baseline": {
+    "version": "RC13D-P14",
+    "source_commit": "a7a32c80da901727be925d246a467249341f2926",
+    "iso_bytes": 862767104,
+    "iso_sha256": "ab782b4acfaf7070f088848fe0f379c0238de2b7741cb2eaa22a0b1989904813",
+    "exe_sha256": "d753eeab8c1c5d267b8999f61e93079fd5a771c9cdf2b049c20da22626d60295",
+    "exe_bytes": 28184064,
+    "delta_zip_sha256": "c26a7e23463f9cd50900b9497073e3a71f11c477576bf0955e0a58bd16208211",
+    "backup_sha256": "3765f753bac5cfe936adea4f5fe83bc3c12a254cbb9f8f5e3b1dd0ee901332c8"
+  },
+  "historical_payloads": [
+    {
+      "path": "patcher/rc12t/assets/base.d2p.gz",
+      "bytes": 6186907,
+      "sha256": "7878612e110d8b621311b7fe01dbb5c77e9a44ae8aceb4b80e1028cdc932d164",
+      "git_blob": "c4e70b83c3e6d96a7dd50f9b18715e47a259cd7c",
+      "status": "missing"
+    },
+    {
+      "path": "patcher/rc12t/assets/dlc_00.d2p.gz",
+      "bytes": 3356040,
+      "sha256": "7adeb3a2e05219ebcccbe28122c99a5502ec8613d9383058d3d0419664e59118",
+      "git_blob": "dd51867d19367aa376da357de73a96def9b2f2b4",
+      "status": "missing"
+    },
+    {
+      "path": "patcher/rc12t/assets/dlc_05.d2p.gz",
+      "bytes": 3400375,
+      "sha256": "c83e71cdba5d0f66bd32c6cbff6fc1846d5638c82891b9c93d4cbe4560656506",
+      "git_blob": "7959e0610b4537be46748ece198de3ac8c27c9f7",
+      "status": "missing"
+    },
+    {
+      "path": "patcher/rc12t/assets/dlc_09.d2p.gz",
+      "bytes": 3422292,
+      "sha256": "9eceb70a196b61263122fbc95f6588b5490c59f224b9d3236b055aed3df25c8f",
+      "git_blob": "af3164061d51a5838007be5e03dd42b17c9ab586",
+      "status": "missing"
+    },
+    {
+      "path": "patcher/rc12t/assets/dlc_13.d2p.gz",
+      "bytes": 3448280,
+      "sha256": "462b8cb699414f101a7f583278536ede1f74125e3832fc6c01fdc9d0314a6000",
+      "git_blob": "94d8a812365d871cc3480462508b1e6793bc943e",
+      "status": "missing"
+    },
+    {
+      "path": "patcher/rc12t/assets/dlc_17.d2p.gz",
+      "bytes": 3466299,
+      "sha256": "4f1f501e88cccd00c9754682086117d871d9a1f6a3539c4f783228858ed1e110",
+      "git_blob": "7567d9ffccfdea88ee3ad1f32e78dfc1064911e7",
+      "status": "missing"
+    },
+    {
+      "path": "patcher/rc12t/assets/font_base.d2p.gz",
+      "bytes": 194858,
+      "sha256": "267533e74686f1a7346935b7e0b97244366fdad59969f72e2e5c06f19dfc4848",
+      "git_blob": "821809fccab8a4fbfcd4f2f87e04218ce88b5ff0",
+      "status": "missing"
+    },
+    {
+      "path": "patcher/rc12t/assets/font_dlc_00.d2p.gz",
+      "bytes": 196201,
+      "sha256": "11cee6237c6f137a36ed0e96e2dbb7e6dcc94a108f4e16292a6a900bd6b9f2d3",
+      "git_blob": "8ab1c6df17142d620ecdc5f733391d1d2ff9c62c",
+      "status": "missing"
+    },
+    {
+      "path": "patcher/rc12t/assets/font_dlc_05.d2p.gz",
+      "bytes": 196670,
+      "sha256": "d1f78afb308686526c2e36f2dbb967345dfb237a6810a2add3f5080051a94ef5",
+      "git_blob": "ce06776caa1fa01dec099b914c2f4de0a2a348db",
+      "status": "missing"
+    },
+    {
+      "path": "patcher/rc12t/assets/font_dlc_09.d2p.gz",
+      "bytes": 197591,
+      "sha256": "f04f6f19743b438f3b9bceb98f877d948ae377fa4cc275f95c9ff4f947d2258f",
+      "git_blob": "a61d13113e18a9bf661be80daf86101dcfecbb2d",
+      "status": "missing"
+    },
+    {
+      "path": "patcher/rc12t/assets/font_dlc_13.d2p.gz",
+      "bytes": 197932,
+      "sha256": "01dfd832b916a54fe23e10232fb5f83e010c6ee390b93fdcf86067525375bc3b",
+      "git_blob": "ee8a5c6bca0a9ef9ea44af6f76bc37b8ff697621",
+      "status": "missing"
+    },
+    {
+      "path": "patcher/rc12t/assets/font_dlc_17.d2p.gz",
+      "bytes": 198129,
+      "sha256": "84d5bbae83949bb459e5dd38b8437f781ae1d813a5fec6a27518f8c4a497b13e",
+      "git_blob": "8cbc3a6d6a4d8d13927f81aeabed697bd659e017",
+      "status": "missing"
+    },
+    {
+      "path": "patcher/rc12t/menus/bank14_plan.json.gz",
+      "bytes": 269120,
+      "sha256": "05ff35e46a08269f66100ca698ecce0999e717b198b61c51f282a3e167ef920e",
+      "git_blob": "5648eced10967617609b2fe9c380c1095c8ab2c1",
+      "status": "missing"
+    },
+    {
+      "path": "patcher/rc12t/menus/system13_plan.json.gz",
+      "bytes": 442243,
+      "sha256": "6e50286040f9dee6c46dfc62b814fcc97b967c996ff82f521f3de880aeb00d6f",
+      "git_blob": "4d5d9621e35cf7189184fc5c72176047bb456379",
+      "status": "missing"
+    }
+  ],
+  "published_source_and_delta_plans": [
+    {
+      "path": "patcher/rc12t/assets/approved_prologue.json",
+      "git_blob": "22eb70aa119a55751edc4b840bcbee7c392efcb7",
+      "bytes": 56464,
+      "status": "published_source_or_delta_plan"
+    },
+    {
+      "path": "patcher/rc12t/assets/chapter_overlay.json",
+      "git_blob": "e22cd4dbb5510da887af06bdd0945ea25df0c110",
+      "bytes": 219503,
+      "status": "published_source_or_delta_plan"
+    },
+    {
+      "path": "patcher/rc12t/assets/names_rc12p.json",
+      "git_blob": "2b0b353d42e6bc651ee69670e310e1163fea45b5",
+      "bytes": 20689,
+      "status": "published_source_or_delta_plan"
+    },
+    {
+      "path": "patcher/rc12t/menus/compact21_plan.json",
+      "git_blob": "f193efacd2fa8191c15ea535f0c3765109319865",
+      "bytes": 2637,
+      "status": "published_source_or_delta_plan"
+    },
+    {
+      "path": "patcher/rc12t/menus/description_pages19_plan.json",
+      "git_blob": "6439f2d1d2bd95d7e6b0f2aa1f5a12f62992b2c1",
+      "bytes": 37006,
+      "status": "published_source_or_delta_plan"
+    },
+    {
+      "path": "patcher/rc12t/menus/dialogue_reset18.go",
+      "git_blob": "e805965c5f34b8ab5f1eb778cad64464cbd92f5b",
+      "bytes": 2730,
+      "status": "published_source_or_delta_plan"
+    },
+    {
+      "path": "patcher/rc12t/menus/geometry24_plan.json",
+      "git_blob": "6c6b4eba1db93483be83471b899aa9df56709a67",
+      "bytes": 1930,
+      "status": "published_source_or_delta_plan"
+    },
+    {
+      "path": "patcher/rc12t/menus/hot22_plan.json",
+      "git_blob": "f7263b4c2c105eb17441a8b51b9682d1a84e0753",
+      "bytes": 856,
+      "status": "published_source_or_delta_plan"
+    },
+    {
+      "path": "patcher/rc12t/menus/kerning_plan.json",
+      "git_blob": "c362f2471ab7093db6e896f6258e0125a2b8791d",
+      "bytes": 1839,
+      "status": "published_source_or_delta_plan"
+    },
+    {
+      "path": "patcher/rc12t/menus/labels.json",
+      "git_blob": "2b03be882070f933a012aa3aa5c01871294d0d5f",
+      "bytes": 13879,
+      "status": "published_source_or_delta_plan"
+    },
+    {
+      "path": "patcher/rc12t/menus/layout16_plan.json",
+      "git_blob": "75b3ef504c7267da1985e24dcf06f98b74f14962",
+      "bytes": 8318,
+      "status": "published_source_or_delta_plan"
+    },
+    {
+      "path": "patcher/rc12t/menus/lifetime23_plan.json",
+      "git_blob": "d410c600e6c2cee791e8c1eb50fcd4a4e239365f",
+      "bytes": 749,
+      "status": "published_source_or_delta_plan"
+    },
+    {
+      "path": "patcher/rc12t/menus/npc_roles20_plan.json",
+      "git_blob": "8fae78fb01a202118e91eceaa71c50aed8a9ddf3",
+      "bytes": 1553,
+      "status": "published_source_or_delta_plan"
+    },
+    {
+      "path": "patcher/rc12t/menus/optical_y_plan.json",
+      "git_blob": "83a16a41a2048822f30eeccedd7608f496975262",
+      "bytes": 2245,
+      "status": "published_source_or_delta_plan"
+    },
+    {
+      "path": "patcher/rc12t/menus/page_toggle25_plan.json",
+      "git_blob": "455ce2741bdb606c637962555eb8b6742e10effb",
+      "bytes": 1311,
+      "status": "published_source_or_delta_plan"
+    },
+    {
+      "path": "patcher/rc12t/menus/punctuation16.go",
+      "git_blob": "88bf9ae9c6e47b21bc94808c7bc95ace2888cc50",
+      "bytes": 1370,
+      "status": "published_source_or_delta_plan"
+    },
+    {
+      "path": "patcher/rc12t/menus/random_names_es.txt",
+      "git_blob": "12140e12137e61a8caf4370899a01cedd02aa167",
+      "bytes": 7483,
+      "status": "published_source_or_delta_plan"
+    },
+    {
+      "path": "patcher/rc12t/menus/spacing_plan.json",
+      "git_blob": "fb37ffd3f6bbc5d1cabf6015395869698c51ae89",
+      "bytes": 4785,
+      "status": "published_source_or_delta_plan"
+    }
+  ],
+  "new_work": {
+    "version": "RC13D-P15 development",
+    "status": "not_integrated",
+    "missing_native_geometry": true,
+    "dlc_integration_pending": true,
+    "final_deltas_generated": false,
+    "exe_built": false
+  },
+  "distribution": {
+    "input": "original_japanese_iso_only",
+    "dlc_optional_count": 18,
+    "incremental_only_allowed": false,
+    "required_outputs": [
+      "standalone_windows_x64_exe",
+      "complete_cumulative_delta_bundle",
+      "source_and_rebuild_instructions",
+      "hash_manifest",
+      "qa_results"
+    ],
+    "publish_to_github": true,
+    "release_allowed": false
+  }
+}
