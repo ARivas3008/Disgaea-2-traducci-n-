@@ -9,8 +9,8 @@ Este es el listado vivo y canónico de seguimiento de recursos gráficos no audi
 | Estado | Entradas |
 |---|---:|
 | INTEGRADO_ACREDITADO | 20 |
-| BINARIO_AISLADO_OK | 2 |
-| PENDIENTE_INTEGRACION | 64 |
+| BINARIO_AISLADO_OK | 3 |
+| PENDIENTE_INTEGRACION | 63 |
 | CONSERVAR_PROPUESTO | 9 |
 | REVISAR_CORRESPONDENCIA | 0 |
 | REVISAR_LECTURA | 12 |
@@ -64,7 +64,7 @@ Los hashes son los destinos documentados en la cadena acumulativa, no mediciones
 | Atlas 23 | ウサギ / プレネール; nombres del noticiero | 8 | PENDIENTE_INTEGRACION | EDITADO_NATIVO_ISO_ANM03_04 |
 | Atlas 24 | ニュース速報 / 武闘会、優勝者が決定！！ | 1 | PENDIENTE_INTEGRACION | EDITADO_NATIVO_ISO_ANM03_04 |
 | Atlas 25 | Satelai TV; logo | 14 | CONSERVAR_PROPUESTO | CONSERVACION_PROPUESTA_MARCA — Logotipo Satelai TV; marca no traducida, uso no certificado |
-| Atlas 37 | LIVE | 4 | PENDIENTE_INTEGRACION | EDITADO_NATIVO_ISO_ANM03_04 |
+| Atlas 37 | LIVE → EN VIVO | 4/4 documentadas | BINARIO_AISLADO_OK | p025; edición del usuario, CLUT original, 982 bytes por plano; prueba conjunta 22+142+37 OK. [Delta, capa y QA](../../../rom_hacking/v94_rc13d_layout/atlas37_native/README.md). P14 y PPSSPP pendientes. |
 | Atlas 38 | ウサギ / プレネール; nombres del noticiero | 5 | PENDIENTE_INTEGRACION | EDITADO_NATIVO_ISO_ANM03_04 |
 | Atlas 39 | ニュース速報 / お手柄ヒーロー登場！ | 1 | PENDIENTE_INTEGRACION | EDITADO_NATIVO_ISO_ANM03_04 |
 | Atlas 88 | 有罪 | 2 | PENDIENTE_INTEGRACION | EDITADO_NATIVO_PROVISIONAL_COMPOSICION |
@@ -165,7 +165,7 @@ Atlas 238 (FIN) y 388 (prólogo) ya figuran en sección 1; no duplicar sus rango
 | Mapas | Extraer y revisar los 287 mapas; inventariar solo recursos lingüísticos | Pendiente |
 | DLC | 18 EDAT, cinco variantes; cotejar gráficos DLC01–03, OMITIR, indicadores y claqueta | Pendiente |
 | PARAM.PBP | Icono DATOS ADICIONALES y título SFO; original conservado por motor P14 | Pendiente |
-| ISO acumulativa P14/P15 | Recuperar binarios, cotejar SHA y aplicar capas de atlas 22 y 142 en staging; PPSSPP | Bloqueado por falta de binarios y error SDL/PulseAudio |
+| ISO acumulativa P14/P15 | Recuperar binarios, cotejar SHA y aplicar capas de atlas 22, 142 y 37 en staging; PPSSPP | Bloqueado por falta de binarios y error SDL/PulseAudio |
 
 ## 5. Historial de avance
 
@@ -176,6 +176,8 @@ Atlas 238 (FIN) y 388 (prólogo) ya figuran en sección 1; no duplicar sus rango
 | 2026-12-14 | Atlas 22 | BINARIO_AISLADO_OK; no integrado en P14 | [overlay.json](../../../rom_hacking/v94_rc13d_layout/atlas22_native/overlay.json), [QA y método](../../../rom_hacking/v94_rc13d_layout/atlas22_native/README.md), commit b8098c49ba1a8d7f259247096f29c0ee98de0eb3 |
 
 | 2026-12-14 | Atlas 142 | BINARIO_AISLADO_OK; prueba conjunta 22+142 sin cambios externos; no integrado en P14 | [overlay.json](../../../rom_hacking/v94_rc13d_layout/atlas142_native/overlay.json), [QA](../../../rom_hacking/v94_rc13d_layout/atlas142_native/README.md), commit 1a0826c74853b11cbd4f24ef6ce27213ee8e6319 |
+
+| 2026-12-14 | Atlas 37 | BINARIO_AISLADO_OK; edición del usuario EN VIVO, 4/4 planos, 3928 bytes, prueba conjunta 22+142+37 | [overlay.json](../../../rom_hacking/v94_rc13d_layout/atlas37_native/overlay.json), [QA](../../../rom_hacking/v94_rc13d_layout/atlas37_native/README.md), commit 8148b55490fc76b695ec34906ba70cbbcf41f4e4 |
 
 ## 6. Correspondencia con las páginas del catálogo original
 
