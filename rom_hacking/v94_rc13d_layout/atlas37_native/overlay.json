@@ -1,0 +1,60 @@
+{
+  "format": "D2-NATIVE-ATLAS37-1",
+  "label": "EN VIVO",
+  "source_file": "p025_Atlas_37.webp",
+  "source_sha256": "47acd85ea0985a6baa1ccb530b9aab70f3ffff4c74a983a15f3fb4339060989a",
+  "source_iso_sha256": "afe3475c3754cf1fc4170798ee36213b4434d5c4c2e585b91e3917962a6ddc55",
+  "control_input_sha256": "a8e48972c06fc2ab1bf5d96fbd32dbd2f8297e351d88b80815a67b79d6e5cdee",
+  "control_output_sha256": "54b6919c3b43aa47d369b8931bf2359bdea346cd1ca4e34e034dddcc3f4ce2ca",
+  "width": 128,
+  "height": 32,
+  "bits": 8,
+  "swizzle": 1,
+  "rect_xyxy": [
+    16,
+    2,
+    86,
+    17
+  ],
+  "palette_sha256": "e3f1af654be21e748a3e4560d6091474980d8d3162b5c0fa86afe80dbcce07fa",
+  "sha256_original": "e3eeb7a99d26b33c940ae48ac521f86e515ad9987c388c0ee7d09ef59c141d64",
+  "sha256_modified": "dc26d3536a441f25d902d7a5d1a53325eb691250277d2f240d79ace114cb802b",
+  "delta_sha256": "7490fbd36b38d06d96e1d775f4fd28ca3595456498c306670a5beb8cc3dcaa56",
+  "size": 4096,
+  "changed_bytes_per_plane": 982,
+  "xor_zlib_base64": "eNpjYBjcgBkIwAwZGTDJxMzIxsUNhCDAzs3OI83D9v681HlhKSE+Rn7eZzLsnBdXzZg6Y94MT9ENnC/387G+tmuv3uW+ezdzaCqrZSGHPLNvaiU7m4Ssfm22bHAJIfvB1rJJs4EBiMnOyM7DxcNly8RkAwK8bFZsvM/eszFxMrC8e/Gebd9Pfulry/ZySjEw3F2uvYNz2S/+11eK5vH8/sN4pphpkkJe/rtHmhVlbMLfee1a1Ot8CIcA2Faw3SDAxMzOxgWyGBgEbOxcXIycPGzc76VuifAfk+Jn+M4txcD4c8eOr1u33J98VvJBJDMf0we7vgDGgplx7amvD87hfivOlVdmzxFTWlGV98knqYjU6OBiZ2RghwBwFDziZ+Rk4n/O9+HHs2/un29Inf4pw8b4K1Gnf9JMBxkJ064OSQF23gPB8h0OmkwOsZ7Ly10EOV4HevtVSsjblefzShK0EI3PDQx7RkYEX0pY6hmPPILf3LFiGyMSP5yzft6nbwg+u1JShjzDKBgsgJXNKCaxxJKJiT2ooIRFJZGNiS02Ijc7JlknJq/KMjnRks0gPzSyrs4xNSOtyj45kdfeKCwvnZePiTUmoog/KlmMn9k9sUqXm4k9LKVEKjz190dx9/Y8yc//Wc1b8pS3t0nJMJ7obpuyYPvWWr+eSZmqrKxCh3s3bViyZEJBcuf2EpPs9BLRksRiZikO5sgIr9Sq6IhIf5/ECit+Q8aISK+6Cneu6NCUOHcbdjvLyEjnFPcKfv6otLRSax4GtohIZ530Un4+ucCUAmCuYA1JL7UvmMHKJahUmcLMxMBrkZ8tamm84hTDubYpnCwMPGdr0nmfie9fJXd80zp+VmapU1tWS4nJMvPXFfOyWufKZRYzlmYymdnqB9SxcnOWK0ZXmOe78QtY52bIsTEYB1n5OoRmK9m721VW8tmzMZhaa/rV5dszJjqmFDHLsTLwKYuZl3uxyhd2lyr85OXl+VzBKF9jwsve3DHpFxMbAxOnIpNU1wcpqSW9V9hYGbhY2S7pKt2S4mFNr3vBx1+sXu5hwK1RVspnVFHBamVUIZGS76XF6FnIypbhIG1THVCSkl7vnGTmw85mXhxqV5kTG5HKzqyUVMfELOpS5ZgUEVWQx8Kmn1fMLilk01tfY3+wIM/47ZG2GW9YWd639Uz6crFm+qQVNWo6Tv3MEmt773IeiurauL+OwSRut1l4ejELUnowiEnzNkES4EyOq+BGKgTso3LrWHiR8nNBXgazHIL/5XN70s8/CH5vT88kdiTzl+zcuVZiNNsNGsDExMPDDwVMTPz89LYfYiuQgAAe+tsPsRsUCDxAmv7hD7UYzBiI8AcFwGg+GAWjYBSMAnoDAEJfIF0=",
+  "records": [
+    {
+      "pack": "ANMPACK.DAT",
+      "member": "anm8709.dat",
+      "block": 6,
+      "plane": 0,
+      "offset": 580596208,
+      "palette_offset": 580592112
+    },
+    {
+      "pack": "ANMPACK.DAT",
+      "member": "anm8808.dat",
+      "block": 2,
+      "plane": 0,
+      "offset": 586875824,
+      "palette_offset": 586871728
+    },
+    {
+      "pack": "ANMPACK.DAT",
+      "member": "anm8609.dat",
+      "block": 3,
+      "plane": 0,
+      "offset": 591496816,
+      "palette_offset": 591492720
+    },
+    {
+      "pack": "ANMPACK.DAT",
+      "member": "anm8908.dat",
+      "block": 2,
+      "plane": 0,
+      "offset": 627540976,
+      "palette_offset": 627536880
+    }
+  ]
+}
