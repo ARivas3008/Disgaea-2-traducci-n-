@@ -1,0 +1,223 @@
+{
+  "source_exe_sha256": "d753eeab8c1c5d267b8999f61e93079fd5a771c9cdf2b049c20da22626d60295",
+  "source_exe_bytes": 28184064,
+  "files": [
+    {
+      "path": "assets/approved_prologue.json",
+      "offset": 1554720,
+      "bytes": 56464,
+      "sha256": "5840a3beccc25b54fad56654e9392089eba817bc5d48c23afc7aecf8dad8b3a8",
+      "git_blob": "22eb70aa119a55751edc4b840bcbee7c392efcb7"
+    },
+    {
+      "path": "assets/base.d2p.gz",
+      "offset": 20105536,
+      "bytes": 6186907,
+      "sha256": "7878612e110d8b621311b7fe01dbb5c77e9a44ae8aceb4b80e1028cdc932d164",
+      "git_blob": "c4e70b83c3e6d96a7dd50f9b18715e47a259cd7c"
+    },
+    {
+      "path": "assets/chapter_overlay.json",
+      "offset": 2792672,
+      "bytes": 219503,
+      "sha256": "d6c3bc625e64bcd3c2cdd220c68db4de9e0b32c53dece5e8357fea3aa3cd699b",
+      "git_blob": "e22cd4dbb5510da887af06bdd0945ea25df0c110"
+    },
+    {
+      "path": "assets/dlc_00.d2p.gz",
+      "offset": 3012192,
+      "bytes": 3356040,
+      "sha256": "7adeb3a2e05219ebcccbe28122c99a5502ec8613d9383058d3d0419664e59118",
+      "git_blob": "dd51867d19367aa376da357de73a96def9b2f2b4"
+    },
+    {
+      "path": "assets/dlc_05.d2p.gz",
+      "offset": 6368256,
+      "bytes": 3400375,
+      "sha256": "c83e71cdba5d0f66bd32c6cbff6fc1846d5638c82891b9c93d4cbe4560656506",
+      "git_blob": "7959e0610b4537be46748ece198de3ac8c27c9f7"
+    },
+    {
+      "path": "assets/dlc_09.d2p.gz",
+      "offset": 9768640,
+      "bytes": 3422292,
+      "sha256": "9eceb70a196b61263122fbc95f6588b5490c59f224b9d3236b055aed3df25c8f",
+      "git_blob": "af3164061d51a5838007be5e03dd42b17c9ab586"
+    },
+    {
+      "path": "assets/dlc_13.d2p.gz",
+      "offset": 13190944,
+      "bytes": 3448280,
+      "sha256": "462b8cb699414f101a7f583278536ede1f74125e3832fc6c01fdc9d0314a6000",
+      "git_blob": "94d8a812365d871cc3480462508b1e6793bc943e"
+    },
+    {
+      "path": "assets/dlc_17.d2p.gz",
+      "offset": 16639232,
+      "bytes": 3466299,
+      "sha256": "4f1f501e88cccd00c9754682086117d871d9a1f6a3539c4f783228858ed1e110",
+      "git_blob": "7567d9ffccfdea88ee3ad1f32e78dfc1064911e7"
+    },
+    {
+      "path": "assets/font_base.d2p.gz",
+      "offset": 1611200,
+      "bytes": 194858,
+      "sha256": "267533e74686f1a7346935b7e0b97244366fdad59969f72e2e5c06f19dfc4848",
+      "git_blob": "821809fccab8a4fbfcd4f2f87e04218ce88b5ff0"
+    },
+    {
+      "path": "assets/font_dlc_00.d2p.gz",
+      "offset": 1806080,
+      "bytes": 196201,
+      "sha256": "11cee6237c6f137a36ed0e96e2dbb7e6dcc94a108f4e16292a6a900bd6b9f2d3",
+      "git_blob": "8ab1c6df17142d620ecdc5f733391d1d2ff9c62c"
+    },
+    {
+      "path": "assets/font_dlc_05.d2p.gz",
+      "offset": 2002304,
+      "bytes": 196670,
+      "sha256": "d1f78afb308686526c2e36f2dbb967345dfb237a6810a2add3f5080051a94ef5",
+      "git_blob": "ce06776caa1fa01dec099b914c2f4de0a2a348db"
+    },
+    {
+      "path": "assets/font_dlc_09.d2p.gz",
+      "offset": 2198976,
+      "bytes": 197591,
+      "sha256": "f04f6f19743b438f3b9bceb98f877d948ae377fa4cc275f95c9ff4f947d2258f",
+      "git_blob": "a61d13113e18a9bf661be80daf86101dcfecbb2d"
+    },
+    {
+      "path": "assets/font_dlc_13.d2p.gz",
+      "offset": 2396576,
+      "bytes": 197932,
+      "sha256": "01dfd832b916a54fe23e10232fb5f83e010c6ee390b93fdcf86067525375bc3b",
+      "git_blob": "ee8a5c6bca0a9ef9ea44af6f76bc37b8ff697621"
+    },
+    {
+      "path": "assets/font_dlc_17.d2p.gz",
+      "offset": 2594528,
+      "bytes": 198129,
+      "sha256": "84d5bbae83949bb459e5dd38b8437f781ae1d813a5fec6a27518f8c4a497b13e",
+      "git_blob": "8cbc3a6d6a4d8d13927f81aeabed697bd659e017"
+    },
+    {
+      "path": "assets/manifest.json",
+      "offset": 1508352,
+      "bytes": 4262,
+      "sha256": "4915ec6b2af597a599f2264a85815edeadc4d2743f4d3b23bb299afeb7888c8b",
+      "git_blob": "3cf9549389af346a9ac542a7aebffb8a6f72932b"
+    },
+    {
+      "path": "assets/names_rc12p.json",
+      "offset": 1534016,
+      "bytes": 20689,
+      "sha256": "0e34246f2f13a906eb5eea31f97e444963d6b710128084ca93f4dd16fd28c896",
+      "git_blob": "2b0b353d42e6bc651ee69670e310e1163fea45b5"
+    },
+    {
+      "path": "menus/bank14_plan.json.gz",
+      "offset": 27382176,
+      "bytes": 269120,
+      "sha256": "05ff35e46a08269f66100ca698ecce0999e717b198b61c51f282a3e167ef920e",
+      "git_blob": "5648eced10967617609b2fe9c380c1095c8ab2c1"
+    },
+    {
+      "path": "menus/compact21_plan.json",
+      "offset": 27308512,
+      "bytes": 2637,
+      "sha256": "39e6279ea6adf8d0e0a4fef44f05713e652010a0e8562c9a7ef4e72a5533e3b3",
+      "git_blob": "f193efacd2fa8191c15ea535f0c3765109319865"
+    },
+    {
+      "path": "menus/description_pages19_plan.json",
+      "offset": 27345152,
+      "bytes": 37006,
+      "sha256": "28dd507f569b9e406157e6d76740ecf9e7ceefe90ba945fd1ee596ff6645a0d1",
+      "git_blob": "6439f2d1d2bd95d7e6b0f2aa1f5a12f62992b2c1"
+    },
+    {
+      "path": "menus/geometry24_plan.json",
+      "offset": 27298016,
+      "bytes": 1930,
+      "sha256": "e3e7a8622f6c70c0d2fd5ed6baf6b8a01da68235552d9351c19e6b04a5af54e8",
+      "git_blob": "6c6b4eba1db93483be83471b899aa9df56709a67"
+    },
+    {
+      "path": "menus/hot22_plan.json",
+      "offset": 27292416,
+      "bytes": 856,
+      "sha256": "8c763dccd015bd014b392a0127fcd616fc5bf29b7fa05026ec6f94253dc053c0",
+      "git_blob": "f7263b4c2c105eb17441a8b51b9682d1a84e0753"
+    },
+    {
+      "path": "menus/kerning_plan.json",
+      "offset": 27296160,
+      "bytes": 1839,
+      "sha256": "80af5d0b3b65ea7505a58edd3505090330b819da169681ba8e98bcac8073a839",
+      "git_blob": "c362f2471ab7093db6e896f6258e0125a2b8791d"
+    },
+    {
+      "path": "menus/labels.json",
+      "offset": 1520128,
+      "bytes": 13879,
+      "sha256": "83f7cff9b40eb6efe85912f2cdb70b9e415c4026c23a6d9898b68728be415e14",
+      "git_blob": "a7b262cd1975d44af60793071fd9c2296cfc1824"
+    },
+    {
+      "path": "menus/layout16_plan.json",
+      "offset": 27325696,
+      "bytes": 8318,
+      "sha256": "8f22cdeaf3ad6dce07968b5ca8145657085bf6bd060d7747da69e02423882597",
+      "git_blob": "75b3ef504c7267da1985e24dcf06f98b74f14962"
+    },
+    {
+      "path": "menus/lifetime23_plan.json",
+      "offset": 27290784,
+      "bytes": 749,
+      "sha256": "17aa5de57e747aa0eee0385ccc02aa1ec10997f405feba3002bdf119e0d0f640",
+      "git_blob": "d410c600e6c2cee791e8c1eb50fcd4a4e239365f"
+    },
+    {
+      "path": "menus/npc_roles20_plan.json",
+      "offset": 27294592,
+      "bytes": 1553,
+      "sha256": "bce2c189011c88b23b49b325f88230a3823a41ded08baf8402c5d1a67327e9f2",
+      "git_blob": "8fae78fb01a202118e91eceaa71c50aed8a9ddf3"
+    },
+    {
+      "path": "menus/optical_y_plan.json",
+      "offset": 27306240,
+      "bytes": 2245,
+      "sha256": "38f5fe226e0b3681c4e0721f9a53ebf5225d684b410574e9d1004458d4fc3cb3",
+      "git_blob": "83a16a41a2048822f30eeccedd7608f496975262"
+    },
+    {
+      "path": "menus/page_toggle25_plan.json",
+      "offset": 27293280,
+      "bytes": 1311,
+      "sha256": "01f1aeabbda396f24d14b937c8d482e808ad10078b49d164c49850d8aa23cce4",
+      "git_blob": "455ce2741bdb606c637962555eb8b6742e10effb"
+    },
+    {
+      "path": "menus/random_names_es.txt",
+      "offset": 1512640,
+      "bytes": 7483,
+      "sha256": "b93582da987bd22e296e7150f8b04e8d83ff7dd38073c4218a443a2e3348468a",
+      "git_blob": "12140e12137e61a8caf4370899a01cedd02aa167"
+    },
+    {
+      "path": "menus/spacing_plan.json",
+      "offset": 27314336,
+      "bytes": 4785,
+      "sha256": "9059ca3fcc06ef7b7319ac986942069a0a7b74ddc9d58ac1d24f97003aa2a1c5",
+      "git_blob": "fb37ffd3f6bbc5d1cabf6015395869698c51ae89"
+    },
+    {
+      "path": "menus/system13_plan.json.gz",
+      "offset": 27651296,
+      "bytes": 442243,
+      "sha256": "6e50286040f9dee6c46dfc62b814fcc97b967c996ff82f521f3de880aeb00d6f",
+      "git_blob": "4d5d9621e35cf7189184fc5c72176047bb456379"
+    }
+  ]
+}
