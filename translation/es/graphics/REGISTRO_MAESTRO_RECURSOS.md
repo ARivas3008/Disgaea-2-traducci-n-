@@ -1,0 +1,177 @@
+# Registro maestro de localización gráfica — Disgaea 2 Portable (JP → ES)
+
+**Última actualización: 2026-12-14. Rama acumulativa: `rc12u-espaciado-nativo`. Base acreditada: RC13D-P14.**
+
+Este es el listado vivo y canónico de seguimiento de recursos gráficos no audiovisuales. Cada nueva edición debe actualizar esta misma tabla y subir los cambios a la misma rama junto con su delta reversible, código y QA. Solo los recursos con integración acumulativa acreditada cuentan como traducidos. La aprobación del usuario y la comprobación en PPSSPP son estados independientes; no se presume ninguna de ellas. No se permiten imágenes generadas por IA: edición directa de los recursos originales, respetando dimensiones, paleta, transparencia y estructura. No publicar ISO ni arte comercial; conservar deltas y hashes.
+
+## Resumen inicial
+
+| Estado | Entradas |
+|---|---:|
+| INTEGRADO_ACREDITADO | 20 |
+| BINARIO_AISLADO_OK | 1 |
+| PENDIENTE_INTEGRACION | 63 |
+| CONSERVAR_PROPUESTO | 9 |
+| REVISAR_CORRESPONDENCIA | 3 |
+| REVISAR_LECTURA | 10 |
+| Total de filas individualizadas (sin fuentes, mapas ni DLC agrupados) | 106 |
+
+El catálogo entregado contiene 80 fichas (19 TXP, 39 ANM y 22 créditos). Este registro parte de las fuentes disponibles en GitHub y también incorpora recursos a conservar fuera del catálogo. No se ha podido reabrir el ZIP/INDICE.tsv para certificar una correspondencia exacta de las 80 fichas; quedan por conciliar las entradas y páginas. No calcular porcentaje global ni confundir atlas únicos, ocurrencias físicas y rótulos. Los créditos 325/326 no requieren traducción lingüística según el catálogo. Los vídeos se excluyen.
+
+## Estados y flujo obligatorio
+
+- `PENDIENTE_INTEGRACION`: propuesta o edición histórica sin acreditación acumulativa.
+- `REVISAR_LECTURA` / `REVISAR_CORRESPONDENCIA`: texto, uso o equivalencia por confirmar.
+- `CONSERVAR_PROPUESTO`: símbolos, marcas, nombres propios u otros elementos sin traducción lingüística; confirmar si procede.
+- `EDITADO_NATIVO`: PNG editado con método reproducible y verificación de píxeles.
+- `BINARIO_AISLADO_OK`: reinserción en ISO de control comprobada; NO cuenta como traducido.
+- `INTEGRADO_ACREDITADO`: reinserción en acumulativo demostrada por manifiesto y QA; conservar hash y versión. Registrar aparte PPSSPP (pendiente/OK/error) y aprobación (pendiente/aprobado/rechazado).
+
+Para cada actualización: mantener ID estable; comprobar original JP y referencia EN; registrar texto ES, rectángulos y miembro/bloque/plano; registrar SHA-256 original/destino y delta; comprobar todas las copias, lectura posterior, no alteración externa y arranque; probar en escena PPSSPP; actualizar estado, versión, evidencia y fecha en esta tabla; subir a la rama acumulativa. Solo lo aprobado pasa a la rama de integración designada. Si falla alguna prueba, mantener el último estado acreditado y anotar el bloqueo. No cambiar los IDs ni contabilizar copias como nuevas traducciones.
+
+## 1. Integración acumulativa acreditada (P14)
+
+| Recurso | Texto / contenido | Estado | PPSSPP | SHA-256 destino esperado |
+|---|---|---|---|---|
+| anm7101.dat/block1/plane0 | Prólogo RC12F | INTEGRADO_ACREDITADO | Prólogo comprobado históricamente | `b42fcd5829a0f24c9e4143a22cf490d41a1ad746fd3b7cf73eeeff128d086d36` |
+| anm8448.dat/block5/plane0 | FIN | INTEGRADO_ACREDITADO | Pendiente por escena | `7c5d02fd645fc5e3305ce7e37be24bae0f0b8c2b2bbfda2b31b7aa96bc91d6d0` |
+| bg110.txp | La hija única del rey demonio | INTEGRADO_ACREDITADO | Pendiente por escena | `93405d9274b6a03ce430aa099075ea6f0cb170032f1dd259d3b3ab19a7118b04` |
+| bg120.txp | Rozalin, la mentirosa | INTEGRADO_ACREDITADO | Pendiente por escena | `7e79b8765ef3aa3145c74b0548ad6242380a79cf8f16c285498e8d7006320a79` |
+| bg130.txp | Desciende la deidad demoníaca | INTEGRADO_ACREDITADO | Pendiente por escena | `33b879b1e9f9a5029d812b137098d2a9c3a2cce757f08331d202af0008e95724` |
+| bg140.txp | El plan secreto de Axel | INTEGRADO_ACREDITADO | Pendiente por escena | `f7b4f51aaac460659086a51560c4639242c58e6ee282490a8ba1c05e2a22991c` |
+| bg150.txp | Una promesa torpe | INTEGRADO_ACREDITADO | Pendiente por escena | `efd5813fd2e89661b554fd4a55937ce1bc7526118ee6b028267d8ff7f29739be` |
+| bg160.txp | El coliseo | INTEGRADO_ACREDITADO | Pendiente por escena | `aafb8f4341c1cef70c4447cf5bcf2e24e9fe30192a43f5d7c20a4f82a077f0e4` |
+| bg170.txp | El torneo de las dudas | INTEGRADO_ACREDITADO | Pendiente por escena | `4155632e67b473828bdac4ae6469eae880ecf4e42d3910e4c477dc4735940502` |
+| bg180.txp | ¡¡Aparece el rey demonio Zenon!! | INTEGRADO_ACREDITADO | Pendiente por escena | `fba0248ebc0cf6124b1fed7f6bb81ebdca8736660bab22258f10d1bca3202ede` |
+| bg190.txp | Invocación del rey demonio | INTEGRADO_ACREDITADO | Pendiente por escena | `da4e40de550efb444cdea7bc61f002118fff2b4066057a572d89aec8c5ee6f45` |
+| bg200.txp | Dos ninjas | INTEGRADO_ACREDITADO | Pendiente por escena | `8cbe028ad2e92ccd047d6c131dadbd2313aadd5ebbc20961dc93e161d70ca30b` |
+| bg210.txp | El despertar | INTEGRADO_ACREDITADO | Pendiente por escena | `57a7d296a4bab97d39641f738310fd5f272ac2c7771ed3ff89035c05cf96b583` |
+| bg220.txp | La toma del castillo de Zenon | INTEGRADO_ACREDITADO | Pendiente por escena | `d929733d886dbc4479edb4b361b0a6885a5189db4ed8636538a6cdfb72f949c9` |
+| bg230.txp | La verdad | INTEGRADO_ACREDITADO | Pendiente por escena | `043fa507d47cf88cc6a610a7ef6b3c0a802bb828f58b3da67979738d935a55c9` |
+| bg810.txp | Escuadrón Maligno Akuranger | INTEGRADO_ACREDITADO | Pendiente por escena | `4ef7306786515cf50fbd32f9b33ce38d576f0642e193cfce16832e6f894b1c4b` |
+| bg820.txp | Makai Wars | INTEGRADO_ACREDITADO | Pendiente por escena | `1b0c04d326cfd326fee7afceb25f4ba13592f085055b2293cd6d3b60e1bfc359` |
+| bg830.txp | Espectáculo con cena | INTEGRADO_ACREDITADO | Pendiente por escena | `d546ee8212880357be34749714b9b88f47a2a3f477d5d2601d69174499710054` |
+| bg840.txp | ¡Héroe oscuro! | INTEGRADO_ACREDITADO | Pendiente por escena | `e1ae5e8792b21e2ef186bc4dcf0a234298c6370b37301ca40d30b67be56eff8e` |
+| name.txp | 22 IDs de interlocutores | INTEGRADO_ACREDITADO | Adell/Mamá comprobados históricamente; resto pendiente | `e6d75cafd2c788c439b30fe1c0b930d7760adc820720eac6336f885053f50026` |
+
+Los hashes son los destinos documentados en la cadena acumulativa, no mediciones nuevas de la ISO P14. Fuente tipográfica FontB0001.txp, fontB.fnt y fontB.ftd: integrada por motor, seguimiento independiente; no sumar al total de rangos gráficos de arriba.
+
+## 2. Atlas ANM y créditos
+
+| ID | Contenido | Ocurrencias documentadas | Estado actual | Evidencia / observación |
+|---|---|---|---|---|
+| Atlas 22 | Mensaje de espera | 1 comprobada; otras copias por cotejar | BINARIO_AISLADO_OK | Por favor, espere un momento. anm7710.dat bloque 0 plano 0. [Delta, capa y QA](../../../rom_hacking/v94_rc13d_layout/atlas22_native/README.md). 3127 bytes; P14 y PPSSPP pendientes. |
+| Atlas 23 | ウサギ / プレネール; nombres del noticiero | 8 | PENDIENTE_INTEGRACION | EDITADO_NATIVO_ISO_ANM03_04 |
+| Atlas 24 | ニュース速報 / 武闘会、優勝者が決定！！ | 1 | PENDIENTE_INTEGRACION | EDITADO_NATIVO_ISO_ANM03_04 |
+| Atlas 25 | Satelai TV; logo | 14 | CONSERVAR_PROPUESTO | CONSERVACION_PROPUESTA_MARCA — Logotipo Satelai TV; marca no traducida, uso no certificado |
+| Atlas 37 | LIVE | 4 | PENDIENTE_INTEGRACION | EDITADO_NATIVO_ISO_ANM03_04 |
+| Atlas 38 | ウサギ / プレネール; nombres del noticiero | 5 | PENDIENTE_INTEGRACION | EDITADO_NATIVO_ISO_ANM03_04 |
+| Atlas 39 | ニュース速報 / お手柄ヒーロー登場！ | 1 | PENDIENTE_INTEGRACION | EDITADO_NATIVO_ISO_ANM03_04 |
+| Atlas 88 | 有罪 | 2 | PENDIENTE_INTEGRACION | EDITADO_NATIVO_PROVISIONAL_COMPOSICION |
+| Atlas 142 | Copia ANM del catálogo; identificar texto y correspondencia | Por cotejar | REVISAR_CORRESPONDENCIA | Identificador incluido en catálogo; falta cotejar con INDICE.tsv. |
+| Atlas 144 | ニュース速報 / 伝説の魔王ゼノンが実在 / 環境破壊 | 1 | PENDIENTE_INTEGRACION | EDITADO_NATIVO_ISO_ANM03_04 |
+| Atlas 146 | Alfabeto latino; glifos | 2 | CONSERVAR_PROPUESTO | CONSERVACION_PROPUESTA_GLIFOS — Alfabeto latino aislado; no palabras |
+| Atlas 171 | ニュース速報 / 話題の超大作、またしても頓挫 | 1 | PENDIENTE_INTEGRACION | EDITADO_NATIVO_ISO_ANM03_04 |
+| Atlas 213 | 難易度 / estrella | 2 | PENDIENTE_INTEGRACION | EDITADO_PROVISIONAL_COMPOSICION — DIFI/CUL/TAD; 2 copias; estrella preservada |
+| Atlas 223 | 力が欲しいか; tres líneas | 3 | PENDIENTE_INTEGRACION | EDITADO_NATIVO_ISO_AISLADA |
+| Atlas 235 | Confession → Confesión | Por cotejar | PENDIENTE_INTEGRACION | Propuesta documentada en catálogo JP/US/ES; no es atlas 22. |
+| Atlas 239 | 今週のピックアップ / cartel cinematográfico fragmentado | 1 | PENDIENTE_INTEGRACION | EDITADO_NATIVO_ISO_ANM07 — Cabecera y titular editados; fondo restaurado localmente |
+| Atlas 248 | 仮; marcas en panel | 1 | PENDIENTE_INTEGRACION | EDITADO_NATIVO_ISO_ANM07 — ANM07 texto editado |
+| Atlas 297 | FIRE! / LOCK ON / marcas | 1 | PENDIENTE_INTEGRACION | EDITADO_NATIVO_ISO_ANM07 — ANM06 combate |
+| Atlas 309 | ダロス大河 / LIVE | 2 | PENDIENTE_INTEGRACION | EDITADO_NATIVO_ISO_ANM03_04 |
+| Atlas 313 | Créditos, duplicados de anm8312.dat; Visual 01 heredado | 3 | PENDIENTE_INTEGRACION | HEREDADO_DUPLICADO_BINARIO_CONFIRMADO — 3 copias exactas en fuente; delta previo no disponible |
+| Atlas 314 | Créditos, duplicados de anm8312.dat; Visual 01 heredado | 3 | PENDIENTE_INTEGRACION | HEREDADO_DUPLICADO_BINARIO_CONFIRMADO — 3 copias exactas en fuente; delta previo no disponible |
+| Atlas 315 | Créditos, duplicados de anm8312.dat; Visual 01 heredado | 3 | PENDIENTE_INTEGRACION | HEREDADO_DUPLICADO_BINARIO_CONFIRMADO — 3 copias exactas en fuente; delta previo no disponible |
+| Atlas 316 | Créditos, duplicados de anm8312.dat; Visual 01 heredado | 3 | PENDIENTE_INTEGRACION | HEREDADO_DUPLICADO_BINARIO_CONFIRMADO — 3 copias exactas en fuente; delta previo no disponible |
+| Atlas 317 | Créditos, duplicados de anm8312.dat; Visual 01 heredado | 3 | PENDIENTE_INTEGRACION | HEREDADO_DUPLICADO_BINARIO_CONFIRMADO — 3 copias exactas en fuente; delta previo no disponible |
+| Atlas 318 | Créditos, duplicados de anm8312.dat; Visual 01 heredado | 3 | PENDIENTE_INTEGRACION | HEREDADO_DUPLICADO_BINARIO_CONFIRMADO — 3 copias exactas en fuente; delta previo no disponible |
+| Atlas 319 | Créditos, duplicados de anm8312.dat; Visual 01 heredado | 3 | PENDIENTE_INTEGRACION | HEREDADO_DUPLICADO_BINARIO_CONFIRMADO — 3 copias exactas en fuente; delta previo no disponible |
+| Atlas 320 | Créditos, duplicados de anm8312.dat; Visual 01 heredado | 3 | PENDIENTE_INTEGRACION | HEREDADO_DUPLICADO_BINARIO_CONFIRMADO — 3 copias exactas en fuente; delta previo no disponible |
+| Atlas 321 | Créditos, duplicados de anm8312.dat; Visual 01 heredado | 3 | PENDIENTE_INTEGRACION | HEREDADO_DUPLICADO_BINARIO_CONFIRMADO — 3 copias exactas en fuente; delta previo no disponible |
+| Atlas 322 | Créditos, duplicados de anm8312.dat; Visual 01 heredado | 3 | PENDIENTE_INTEGRACION | HEREDADO_DUPLICADO_BINARIO_CONFIRMADO — 3 copias exactas en fuente; delta previo no disponible |
+| Atlas 323 | Créditos, duplicados de anm8312.dat; Visual 01 heredado | 3 | PENDIENTE_INTEGRACION | HEREDADO_DUPLICADO_BINARIO_CONFIRMADO — 3 copias exactas en fuente; delta previo no disponible |
+| Atlas 324 | Créditos, duplicados de anm8312.dat; Visual 01 heredado | 3 | PENDIENTE_INTEGRACION | HEREDADO_DUPLICADO_BINARIO_CONFIRMADO — 3 copias exactas en fuente; delta previo no disponible |
+| Atlas 325 | Créditos, duplicados de anm8312.dat; Visual 01 heredado | 3 | CONSERVAR_PROPUESTO | HEREDADO_DUPLICADO_BINARIO_CONFIRMADO — 3 copias exactas en fuente; delta previo no disponible |
+| Atlas 326 | Créditos, duplicados de anm8312.dat; Visual 01 heredado | 3 | CONSERVAR_PROPUESTO | HEREDADO_DUPLICADO_BINARIO_CONFIRMADO — 3 copias exactas en fuente; delta previo no disponible |
+| Atlas 327 | Créditos, duplicados de anm8312.dat; Visual 01 heredado | 3 | PENDIENTE_INTEGRACION | HEREDADO_DUPLICADO_BINARIO_CONFIRMADO — 3 copias exactas en fuente; delta previo no disponible |
+| Atlas 328 | Créditos, duplicados de anm8312.dat; Visual 01 heredado | 3 | PENDIENTE_INTEGRACION | HEREDADO_DUPLICADO_BINARIO_CONFIRMADO — 3 copias exactas en fuente; delta previo no disponible |
+| Atlas 329 | Créditos, duplicados de anm8312.dat; Visual 01 heredado | 3 | PENDIENTE_INTEGRACION | HEREDADO_DUPLICADO_BINARIO_CONFIRMADO — 3 copias exactas en fuente; delta previo no disponible |
+| Atlas 330 | Créditos, duplicados de anm8312.dat; Visual 01 heredado | 3 | PENDIENTE_INTEGRACION | HEREDADO_DUPLICADO_BINARIO_CONFIRMADO — 3 copias exactas en fuente; delta previo no disponible |
+| Atlas 331 | Créditos, duplicados de anm8312.dat; Visual 01 heredado | 3 | PENDIENTE_INTEGRACION | HEREDADO_DUPLICADO_BINARIO_CONFIRMADO — 3 copias exactas en fuente; delta previo no disponible |
+| Atlas 332 | Créditos, duplicados de anm8312.dat; Visual 01 heredado | 3 | PENDIENTE_INTEGRACION | HEREDADO_DUPLICADO_BINARIO_CONFIRMADO — 3 copias exactas en fuente; delta previo no disponible |
+| Atlas 333 | Créditos, duplicados de anm8312.dat; Visual 01 heredado | 3 | PENDIENTE_INTEGRACION | HEREDADO_DUPLICADO_BINARIO_CONFIRMADO — 3 copias exactas en fuente; delta previo no disponible |
+| Atlas 334 | Créditos, duplicados de anm8312.dat; Visual 01 heredado | 3 | PENDIENTE_INTEGRACION | HEREDADO_DUPLICADO_BINARIO_CONFIRMADO — 3 copias exactas en fuente; delta previo no disponible |
+| Atlas 360 | 緊急速報 / 魔王ゼノン倒される！！ | 1 | PENDIENTE_INTEGRACION | EDITADO_NATIVO_ISO_ANM03_04 |
+| Atlas 385 | Claqueta PLASMA HEART; compartida START | 2 | PENDIENTE_INTEGRACION | PARCIAL_CLAQUETA_EDITADA — Campos editados en dos copias base y 18 DLC; firma conservada; lectura de campos ocultos no certificada |
+| Atlas 393 | ニュース速報 / 魔王ゼノン復活！ | 2 | PENDIENTE_INTEGRACION | EDITADO_NATIVO_ISO_ANM03_04 |
+| Atlas 394 | アクターレ / プレネール | 3 | PENDIENTE_INTEGRACION | EDITADO_NATIVO_ISO_ANM03_04 |
+| Atlas 469 | Copia ANM del catálogo; identificar texto y correspondencia | Por cotejar | REVISAR_CORRESPONDENCIA | Identificador incluido en catálogo; falta cotejar con INDICE.tsv. |
+| Atlas 470 | 今週のピックアップ / ヴェルダイムが、いま一番熱い！！ | 1 | PENDIENTE_INTEGRACION | EDITADO_NATIVO_ISO_ANM07 — Cabecera y titular editados; fondo restaurado localmente |
+| Atlas 475 | Congratulations! | 1 | PENDIENTE_INTEGRACION | EDITADO_NATIVO_ISO_ANM07 — ANM07 texto editado |
+| Atlas 476 | プレネール | 1 | PENDIENTE_INTEGRACION | EDITADO_NATIVO_ISO_ANM03_04 |
+| Atlas 477 | ニュース速報 / 裏マップ完全制覇！！ | 1 | PENDIENTE_INTEGRACION | EDITADO_NATIVO_ISO_ANM03_04 |
+| Atlas 479 | ニュース速報 / ヴェルダイムで武闘会開催！ | 1 | PENDIENTE_INTEGRACION | EDITADO_NATIVO_ISO_ANM03_04 |
+| Atlas 507 | ニュース速報 / 食品偽装疑惑、明るみに | 1 | PENDIENTE_INTEGRACION | EDITADO_NATIVO_ISO_ANM03_04 |
+| Atlas 510 | アクターレ / プレネール | 1 | PENDIENTE_INTEGRACION | EDITADO_NATIVO_ISO_ANM03_04 |
+| Atlas 518 | 決可否 / 賛成 / 反対 / 暗黒議会 | 1 | PENDIENTE_INTEGRACION | PROVISIONAL_COMPOSICION_ANM06 — Votos, placa, APROB/RECHAZ+ADO; composición sin certificación |
+| Atlas 519 | Símbolos y Z de sueño | 1 | CONSERVAR_PROPUESTO | CONSERVACION_PROPUESTA_SIMBOLOS — Iconos y Z de sueño, sin texto inequívoco |
+| Atlas 523 | Copia ANM del catálogo; identificar texto y correspondencia | Por cotejar | REVISAR_CORRESPONDENCIA | Identificador incluido en catálogo; falta cotejar con INDICE.tsv. |
+| Atlas 524 | ニュース速報 / 元・ダークヒーロー殺害される！ / 最近の子供たちの一般常識 | 1 | PENDIENTE_INTEGRACION | EDITADO_NATIVO_ISO_ANM03_04 |
+| Atlas 535 | Carta Hanako página 1 | 1 | PENDIENTE_INTEGRACION | EDITADO_NATIVO_ISO_AISLADA |
+| Atlas 536 | Carta Hanako página 2 | 1 | PENDIENTE_INTEGRACION | EDITADO_NATIVO_ISO_AISLADA |
+| Atlas 552 | Trazos manuscritos amarillos; lectura incierta | 1 | REVISAR_LECTURA | CANDIDATO_REVISION_DETALLE |
+| Atlas 584 | Doce nombres geográficos | 1 | PENDIENTE_INTEGRACION | EDITADO_NATIVO_ISO_AISLADA |
+| Atlas 739 | Marcador rojo NO; lectura parcial | 1 | REVISAR_LECTURA | CANDIDATO_REVISION_DETALLE |
+| Atlas 846 | LevelUp / CHECK! / HELP? / NO DATA; edición previa parcial | 1 | PENDIENTE_INTEGRACION | PARCIAL_START_REINSERTADO — NIVEL ↑, ¡MIRA!, ¿AYUDA? integrados base y 18 DLC; NO DATA rect1 tiene 1 referencia; clasificación pendiente |
+| Atlas 847 | Marcas junto a cofres; lectura incierta | 1 | REVISAR_LECTURA | CANDIDATO_REVISION_DETALLE — Cotejo pendiente / conservar si no lingüístico |
+
+Atlas 238 (FIN) y 388 (prólogo) ya figuran en sección 1; no duplicar sus rangos. Los 22 atlas de créditos 313–334 corresponden a 66 planos en tres copias. Los estados históricos no acreditan integración P14. PPSSPP y aprobación actuales pendientes salvo evidencia indicada.
+
+## 3. Texturas TXP y fondos
+
+| Recurso | Texto / contenido | Estado actual | Observación |
+|---|---|---|---|
+| bg001.txp | PRESENTS → PRESENTA | PENDIENTE_INTEGRACION | Edición histórica; cotejo P14 pendiente. |
+| bg121.txp | Señal distante; no se distingue texto inequívoco. | REVISAR_LECTURA | PENDIENTE_LECTURA; Señal distante; no se distingue texto inequívoco. |
+| bg301.txp | I ♥ AKUTARE → YO ♥ AXEL | PENDIENTE_INTEGRACION | EDITADO; Cartel de admiradores; se conserva el corazón. |
+| bg302.txp | なぞの模様 / 怖い顔 / 強い腕（一億馬力） / ヘタレ / 逃げ惑う人たち → Símbolo misterioso / Rostro aterrador / Brazo poderoso (100 millones de caballos de fuerza) / Cobarde / Gente que huye despavorida | PENDIENTE_INTEGRACION | SUBTITULO_PENDIENTE; Cinco anotaciones con flechas; conservar composición. |
+| bg307.txp | そのまましばらくお待ちください → Por favor, permanezcan a la espera. | PENDIENTE_INTEGRACION | EDITADO; Mensaje de espera; restauración local y banda de contraste. Cotejar relación con atlas 22; no asumir misma textura. |
+| bg311.txp | Flechas y señales iconográficas; sin texto identificable. | CONSERVAR_PROPUESTO | CONSERVAR; Flechas y señales iconográficas; sin texto identificable. |
+| bg312.txp | Carteles escolares: trazos japoneses visibles; lectura íntegra no certificada. | REVISAR_LECTURA | PENDIENTE_LECTURA; Carteles escolares: trazos japoneses visibles; lectura íntegra no certificada. |
+| bg313.txp | Ilustración con detalles diminutos; no se identifica texto inequívoco. | REVISAR_LECTURA | PENDIENTE_LECTURA; Ilustración con detalles diminutos; no se identifica texto inequívoco. |
+| bg314.txp | カ、カメラだ → ¡U-una cámara! | REVISAR_LECTURA | SUBTITULO_PROVISIONAL; Nota manuscrita: lectura compatible, no certificada. |
+| bg315.txp | おさいふいっぱいクイズ アップダウンQ → Concurso del bolsillo lleno: Sube y baja Q | PENDIENTE_INTEGRACION | SUBTITULO_PENDIENTE; Título del concurso legible; marcas de podios pendientes. |
+| bg621.txp | Variante cromática de bg121; misma señal lejana. | REVISAR_LECTURA | PENDIENTE_LECTURA; Variante cromática de bg121; misma señal lejana. |
+| bg801.txp | I ♥ AKUTARE → YO ♥ AXEL | PENDIENTE_INTEGRACION | EDITADO; Variante cromática del cartel de Axel. |
+| bg811.txp | Variante cromática de bg311. | CONSERVAR_PROPUESTO | CONSERVAR; Variante cromática de bg311. |
+| bg813.txp | Variante cromática de bg313; detalles diminutos. | REVISAR_LECTURA | PENDIENTE_LECTURA; Variante cromática de bg313; detalles diminutos. |
+| item.txp | BONUS → BONIF.; SUN → SOL | PENDIENTE_INTEGRACION | Edición histórica; cotejo P14 pendiente. |
+| number.txp | 前科 → ANT.; 犯 → DEL.; 賛成 → A / FAVOR; 反対 → EN / CONTRA; NEXT → SIG.; RARITY → RAREZA; POP. → POB.; POW → POD. | PENDIENTE_INTEGRACION | Edición histórica; cotejo P14 pendiente. |
+| state2.txp | RARITY → RAREZA; POP. → POB.; COUNTER → CONTRA | PENDIENTE_INTEGRACION | Edición histórica; cotejo P14 pendiente. |
+| sys2.txp | スキップ → OMITIR | PENDIENTE_INTEGRACION | Edición histórica; cotejo P14 pendiente. |
+| sys5.txp | ATTACKS → ATAQUES; TOTAL COMBO → COMBO TOTAL; DAMAGE → DAÑO; turn → turno | PENDIENTE_INTEGRACION | Edición histórica; cotejo P14 pendiente. |
+| tcg0003.txp | Trazos muy tenues en pergamino, sin caracteres inequívocos. | REVISAR_LECTURA | PENDIENTE_CLASIFICACION; Trazos muy tenues en pergamino, sin caracteres inequívocos. |
+| tcg0007.txp | …… → …… | CONSERVAR_PROPUESTO | CONSERVAR; Bocadillo con puntos suspensivos verticales, sin palabras. |
+| wbg11.txp | Logotipo oficial, no requiere sustitución según instrucciones. | CONSERVAR_PROPUESTO | CONSERVAR; Logotipo oficial, no requiere sustitución según instrucciones. |
+
+## 4. Cobertura pendiente de inventariar
+
+| Grupo | Próxima acción | Estado |
+|---|---|---|
+| Catálogo original ZIP/INDICE.tsv | Conciliar las 80 fichas y sus nombres exactos con este listado; incorporar cualquier TXP ausente | Pendiente |
+| ANM | Confirmar paletas/fotogramas, 849 atlas JP únicos, localizar todas las copias | Pendiente |
+| START_VM / START_VM2 | 105 y 204 planos por edición; cotejar texto y referencias | Pendiente |
+| Mapas | Extraer y revisar los 287 mapas; inventariar solo recursos lingüísticos | Pendiente |
+| DLC | 18 EDAT, cinco variantes; cotejar gráficos DLC01–03, OMITIR, indicadores y claqueta | Pendiente |
+| PARAM.PBP | Icono DATOS ADICIONALES y título SFO; original conservado por motor P14 | Pendiente |
+| ISO acumulativa P14/P15 | Recuperar binarios, cotejar SHA y aplicar capa del atlas 22 en staging; PPSSPP | Bloqueado por falta de binarios y error SDL/PulseAudio |
+
+## 5. Historial de avance
+
+| Fecha | Recurso | Resultado | Commit / evidencia |
+|---|---|---|---|
+| 2026-12-14 | 20 rangos de P14 | Integración acreditada documentalmente | [Auditoría de hashes](../../../audits/RC13D_P14_INVENTARIO_GRAFICO_HASHES.md) |
+| 2026-12-14 | Catálogo JP/EN/ES | 80 fichas, exportación de 160 PNG nativos | [Catálogo](../../../audits/RC13D_P14_CATALOGO_VISUAL_JP_EN_ES.md), [Exportación](../../../audits/RC13D_P14_EXPORTACION_PNG_JP_EN.md) |
+| 2026-12-14 | Atlas 22 | BINARIO_AISLADO_OK; no integrado en P14 | [overlay.json](../../../rom_hacking/v94_rc13d_layout/atlas22_native/overlay.json), [QA y método](../../../rom_hacking/v94_rc13d_layout/atlas22_native/README.md), commit b8098c49ba1a8d7f259247096f29c0ee98de0eb3 |
+
+Fuentes de inventario: [ANM07](../../../tools/anm/lote07/CANDIDATOS_ACTUALIZADOS.tsv), [Visual02](visual02/ROTULOS_EDITADOS.tsv), [Visual03](visual03/ROTULOS_EDITADOS.tsv), [Visual04](visual04/FONDOS_REVISION_DETALLE.tsv). No reemplazar este registro por listados separados al hacer futuros avances.
