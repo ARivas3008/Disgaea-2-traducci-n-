@@ -1,0 +1,20 @@
+# RC13D-P15B — Avance nativo (no integrado)
+Base P14 intacta. Continúa P15 parcial en la misma rama acumulativa. No constituye una versión jugable ni un parcheador.
+
+## Recuperación
+El ZIP japonés disponible mide 267485184 B; la cabecera local declara 404886462 B de DEFLATE y 854360064 B de ISO. No hay directorio central y la descompresión de su prefijo produce 716182071 B sin EOF. Se recuperó íntegro START_JP.LZS por el directorio ISO9660 (LBA 249824, 5012594 B), SHA256 16ee1a4d54e714a4583db53b88574573f3a11074506fb31f77ee822840860b18. START decodificado SHA256 0b56c023a10daab416adcc0e09f7a9ef65f82aab751df1c4d119cc590d1d3d4a. No se reconstruyó ISO completa. BOOT.BIN no ofrece un ELF utilizable y EBOOT.BIN original es ~PSP. Los binarios privados acumulativos P14 siguen ausentes; búsqueda de Disgaea2_RC13D_P14_Respaldo_Acumulativo.zip y EXE exacto sin resultados.
+
+## Corrección de puntos suspensivos (ID12)
+Se verificó la cadena japonesa de mitem.dat registro 0, campo 1, offset 29, y que la elipsis es 0x8163. FontB: índice 131, glifo 95, métrica 0x0101. Caja original (1,5)-(12,7), línea base de punto ASCII en y=12. Edición nativa: desplazar cinco filas hacia abajo el mismo glifo; caja nueva (1,10)-(12,12). Conservados avance, tabla, 16 niveles de pixel y forma; 32 bytes distintos en 16 intervalos del atlas original. Los otros 1295 glifos de la página son idénticos. Atlas original ac47b974c353b9125d14051fe02f57f0a4ed5aa36e1cf2de310349bd05fea150; tras prueba c74e894bbbf8fb11e94e63c3f551cb92647ef8f209478cd23add89fef638d7c3. No se publica textura completa. Se requiere verificar que P14 y DLC conservan esta preimagen y que no existen renderizadores que usen otra fuente.
+
+## Título de Rozy (ID05)
+P06 documenta límite de copia 19 bytes. El título completo ASCII tiene 20 bytes. Se ha construido una extensión de 100 bytes en offset 0x18ef90, VA 08d45ac0, SHA256 f406c03c4aa87c29979cd05ae0a6c979260cbc062a2b2ca1aa9f8c87a469d699. Compara exactamente los 19 bytes de la forma recortada y NUL. Solo en coincidencia completa llama por tail jump al strcat original 08811560 con título íntegro; cualquier otro caso usa el selector P06 08d44bdc. Reutiliza las tres llamadas de P06 y conserva a0 y ra. Segmento 19136→19236 bytes; quedan 12 bytes hasta el banco 0x18f000. No modifica estructura de guardado, páginas de enciclopedia ni bancos. Preimágenes de las llamadas, código P06 y zona libre deben comprobarse en P14 exacta. No certificado en juego.
+
+## Geometría
+Se implementó un modelo para cuadros anclados al centro/izquierda/derecha, con límite 480 px, margen de 8 y rechazo de desbordamientos en vez de recorte; otro modelo reserva una columna fija y alinea los valores por el extremo derecho. Se añadió escáner de candidatos de medición nominal para IDs de las incidencias usando el patrón verificado en P12/P13. Los cálculos requieren anchuras del renderer y mapeo de cada consumidor nativo; no se han instalado hooks de geometría ni corregido todavía los cuadros de las capturas. No se cambia globalmente el medidor ni se abrevia automáticamente.
+
+## Pruebas ejecutadas
+5/5 tests Python PASS (test_font sobre START original real; test_layout, test_patch, test_scan, test_stub con datos sintéticos). Test_layout cubre 1347 combinaciones de ancho/anclaje y casos de rechazo/alineación. El test de instrucciones ejecuta las delay slots, comprueba el título restaurado y rechaza prefijos, variantes y otras cadenas. No sustituye ejecución PPSSPP. El módulo genera exclusivamente un manifiesto de deltas cuando recibe ISO P14 exacta (no escribe ISO); ese camino no pudo ejecutarse. P15 review26 permanece sin integrar y no se altera el instalador.
+
+## Cierre
+Para integrar se requiere el respaldo acumulativo exacto P14 (35502499 B, SHA256 3765f753bac5cfe936adea4f5fe83bc3c12a254cbb9f8f5e3b1dd0ee901332c8), ISO japonesa completa y revisión de DLC opcionales. Aplicar y probar las correcciones de P15 y P15B, resolver los consumidores restantes, ejecutar todas las 13 regresiones de usuario y la paginación/sonido de P14. No se ha generado EXE nuevo ni se ha publicado ROM. runtime_certified=false; patch_applied=false; release_allowed=false.
