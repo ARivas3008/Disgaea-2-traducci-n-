@@ -9,8 +9,8 @@ Este es el listado vivo y canónico de seguimiento de recursos gráficos no audi
 | Estado | Entradas |
 |---|---:|
 | INTEGRADO_ACREDITADO | 20 |
-| BINARIO_AISLADO_OK | 8 |
-| PENDIENTE_INTEGRACION | 58 |
+| BINARIO_AISLADO_OK | 9 |
+| PENDIENTE_INTEGRACION | 57 |
 | CONSERVAR_PROPUESTO | 10 |
 | REVISAR_CORRESPONDENCIA | 0 |
 | REVISAR_LECTURA | 11 |
@@ -150,7 +150,7 @@ Atlas 238 (FIN) y 388 (prólogo) ya figuran en sección 1; no duplicar sus rango
 | number.txp | 前科 → ANT.; 犯 → DEL.; 賛成 → A / FAVOR; 反対 → EN / CONTRA; NEXT → SIG.; RARITY → RAREZA; POP. → POB.; POW → POD. | PENDIENTE_INTEGRACION | Edición histórica; cotejo P14 pendiente. |
 | state2.txp | RARITY → RAREZA; POP. → POB.; COUNTER → CONTRA | PENDIENTE_INTEGRACION | Edición histórica; cotejo P14 pendiente. |
 | sys2.txp | スキップ → OMITIR | PENDIENTE_INTEGRACION | Edición histórica; cotejo P14 pendiente. |
-| sys5.txp | ATTACKS → ATAQUES; TOTAL COMBO → COMBO TOTAL; DAMAGE → DAÑO; turn → turno | PENDIENTE_INTEGRACION | Edición histórica; cotejo P14 pendiente. |
+| sys5.txp | ATTACKS → ATAQUES; TOTAL COMBO → COMBO TOTAL; DAMAGE → DAÑO; turn → turno | BINARIO_AISLADO_OK | p004; edición del usuario revisada, 16 colores, números/dm conservados, LZS mismo tamaño, 29 miembros intactos, 4895 diferencias ISO por streaming. [Delta y QA](../../../rom_hacking/v94_rc13d_layout/sys5_native_review/README.md). Acumulativo y PPSSPP pendientes. |
 | tcg0003.txp | Trazos muy tenues en pergamino, sin caracteres inequívocos. | REVISAR_LECTURA | PENDIENTE_CLASIFICACION; Trazos muy tenues en pergamino, sin caracteres inequívocos. |
 | tcg0007.txp | …… → …… | CONSERVAR_PROPUESTO | CONSERVAR; Bocadillo con puntos suspensivos verticales, sin palabras. |
 | wbg11.txp | Logotipo oficial, no requiere sustitución según instrucciones. | CONSERVAR_PROPUESTO | CONSERVAR; Logotipo oficial, no requiere sustitución según instrucciones. |
@@ -165,7 +165,7 @@ Atlas 238 (FIN) y 388 (prólogo) ya figuran en sección 1; no duplicar sus rango
 | Mapas | Extraer y revisar los 287 mapas; inventariar solo recursos lingüísticos | Pendiente |
 | DLC | 18 EDAT, cinco variantes; cotejar gráficos DLC01–03, OMITIR, indicadores y claqueta | Pendiente |
 | PARAM.PBP | Icono DATOS ADICIONALES y título SFO; original conservado por motor P14 | Pendiente |
-| ISO acumulativa P14/P15 | Recuperar binarios, cotejar SHA y aplicar capas de atlas 22, 142, 37, 23, 38, 394, 476 y 510 en staging; PPSSPP | Bloqueado por falta de binarios y error SDL/PulseAudio |
+| ISO acumulativa P14/P15 | Recuperar binarios, cotejar SHA y aplicar capas de atlas 22, 142, 37, 23, 38, 394, 476 y 510, y revisar preimagen de sys5.txp en staging; PPSSPP | Bloqueado por falta de binarios y error SDL/PulseAudio |
 
 ## 5. Historial de avance
 
@@ -181,6 +181,8 @@ Atlas 238 (FIN) y 388 (prólogo) ya figuran en sección 1; no duplicar sus rango
 
 | 2026-12-14 | Atlas 23, 38, 394, 476 y 510 | BINARIO_AISLADO_OK, 18/18 planos, 38877 bytes; reutilización oficial US; prueba conjunta de ocho atlas | [overlay y QA](../../../rom_hacking/v94_rc13d_layout/tv_presenters_native/README.md) |
 | 2026-12-14 | Revisión 80 fichas JP/EN | 5 reutilizados, 3 editados previamente, 3 conservación lingüística, 7 sin intervenir por incertidumbre, 4 transcripción, 58 traducción pendiente | [Clasificación completa](../../../audits/RC13D_CLASIFICACION_REUTILIZACION_GRAFICA.md) |
+
+| 2026-12-14 | sys5.txp (p004) | BINARIO_AISLADO_OK; revisión nativa de aporte del usuario, LZS de tamaño idéntico y SHA de flujo ISO verificado; sin prueba conjunta | [Delta, código y QA](../../../rom_hacking/v94_rc13d_layout/sys5_native_review/README.md) |
 
 ## 6. Correspondencia con las páginas del catálogo original
 
