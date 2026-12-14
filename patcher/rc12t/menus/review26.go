@@ -25,7 +25,7 @@ var review26Labels = []review26Edit{
  {815, "y volverás a la pantalla de título", "Volverás a la pantalla de título."},
  {816, "Se perderán los datos de la partida actual", "Perderás el progreso actual."},
  {817, "¿Estás completamente seguro?", "¿Estás seguro?"},
- {871, "Compañía Rosen Queen, sucursal de la aldea de Holt", "Rosen Queen - Sucursal de Holt"},
+ // ID 871: conservar texto completo; geometría de cabecera P15C.
  {933, "Escucha las canciones compradas o configura la música del Mundo de los Objetos", "Escucha tus temas o elige música del Mundo de los Objetos."},
  {941, "BGM del Mundo de los Objetos", "Música del M. Obj."},
  {1010, "Máximo de pisos recorridos en el Mundo de los Objetos", "Máx. de pisos recorridos"},
