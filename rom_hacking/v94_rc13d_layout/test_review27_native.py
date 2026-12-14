@@ -83,5 +83,11 @@ class Tests(unittest.TestCase):
         self.assertEqual(sum(x!=y for x,y in zip(a,z)),32)
         with self.assertRaises(ValueError):n.patch_ellipsis(m["fontB.fnt"],m["fontB.ftd"],z)
 
-ORIGINAL=Path(sys.argv.pop(1)) if len(sys.argv)>1 and not sys.argv[1].startswith("-") else None
-if __name__=="__main__":unittest.main()
+# A fixture can be supplied through the environment for unittest discovery.
+# Preserve direct invocation with an optional positional START file.
+import os
+ORIGINAL=Path(os.environ["D2_ORIGINAL_START"]) if os.environ.get("D2_ORIGINAL_START") else None
+if __name__=="__main__":
+    if len(sys.argv)>1 and not sys.argv[1].startswith("-") and Path(sys.argv[1]).is_file():
+        ORIGINAL=Path(sys.argv.pop(1))
+    unittest.main()
