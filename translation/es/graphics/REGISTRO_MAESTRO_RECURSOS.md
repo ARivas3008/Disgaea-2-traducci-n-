@@ -9,14 +9,14 @@ Este es el listado vivo y canónico de seguimiento de recursos gráficos no audi
 | Estado | Entradas |
 |---|---:|
 | INTEGRADO_ACREDITADO | 20 |
-| BINARIO_AISLADO_OK | 1 |
-| PENDIENTE_INTEGRACION | 63 |
+| BINARIO_AISLADO_OK | 2 |
+| PENDIENTE_INTEGRACION | 64 |
 | CONSERVAR_PROPUESTO | 9 |
-| REVISAR_CORRESPONDENCIA | 3 |
-| REVISAR_LECTURA | 10 |
-| Total de filas individualizadas (sin fuentes, mapas ni DLC agrupados) | 106 |
+| REVISAR_CORRESPONDENCIA | 0 |
+| REVISAR_LECTURA | 12 |
+| Total de filas individualizadas (sin fuentes, mapas ni DLC agrupados) | 107 |
 
-El catálogo entregado contiene 80 fichas (19 TXP, 39 ANM y 22 créditos). Este registro parte de las fuentes disponibles en GitHub y también incorpora recursos a conservar fuera del catálogo. No se ha podido reabrir el ZIP/INDICE.tsv para certificar una correspondencia exacta de las 80 fichas; quedan por conciliar las entradas y páginas. No calcular porcentaje global ni confundir atlas únicos, ocurrencias físicas y rótulos. Los créditos 325/326 no requieren traducción lingüística según el catálogo. Los vídeos se excluyen.
+El catálogo entregado contiene 80 fichas (19 TXP, 39 ANM y 22 créditos). Este registro parte de las fuentes disponibles en GitHub y también incorpora recursos a conservar fuera del catálogo. Se reabrió INDICE.tsv del ZIP: se conciliaron los 80 identificadores y páginas (3–82), incorporando bg515.txp. Los otros siete candidatos son recursos adicionales de las auditorías históricas. No calcular porcentaje global ni confundir atlas únicos, ocurrencias físicas y rótulos. Los créditos 325/326 no requieren traducción lingüística según el catálogo. Los vídeos se excluyen.
 
 ## Estados y flujo obligatorio
 
@@ -68,7 +68,7 @@ Los hashes son los destinos documentados en la cadena acumulativa, no mediciones
 | Atlas 38 | ウサギ / プレネール; nombres del noticiero | 5 | PENDIENTE_INTEGRACION | EDITADO_NATIVO_ISO_ANM03_04 |
 | Atlas 39 | ニュース速報 / お手柄ヒーロー登場！ | 1 | PENDIENTE_INTEGRACION | EDITADO_NATIVO_ISO_ANM03_04 |
 | Atlas 88 | 有罪 | 2 | PENDIENTE_INTEGRACION | EDITADO_NATIVO_PROVISIONAL_COMPOSICION |
-| Atlas 142 | Copia ANM del catálogo; identificar texto y correspondencia | Por cotejar | REVISAR_CORRESPONDENCIA | Identificador incluido en catálogo; falta cotejar con INDICE.tsv. |
+| Atlas 142 | Símbolo misterioso / Rostro aterrador / Brazo poderoso (100 millones de CV) / Cobarde / Gente que huye despavorida | 1 coincidencia binaria directa; copias comprimidas por cotejar | BINARIO_AISLADO_OK | p029; anm7211.dat bloque 0 plano 0. [Delta, capa y QA](../../../rom_hacking/v94_rc13d_layout/atlas142_native/README.md). 3698 bytes; prueba conjunta con atlas 22 OK; P14 y PPSSPP pendientes. |
 | Atlas 144 | ニュース速報 / 伝説の魔王ゼノンが実在 / 環境破壊 | 1 | PENDIENTE_INTEGRACION | EDITADO_NATIVO_ISO_ANM03_04 |
 | Atlas 146 | Alfabeto latino; glifos | 2 | CONSERVAR_PROPUESTO | CONSERVACION_PROPUESTA_GLIFOS — Alfabeto latino aislado; no palabras |
 | Atlas 171 | ニュース速報 / 話題の超大作、またしても頓挫 | 1 | PENDIENTE_INTEGRACION | EDITADO_NATIVO_ISO_ANM03_04 |
@@ -105,7 +105,7 @@ Los hashes son los destinos documentados en la cadena acumulativa, no mediciones
 | Atlas 385 | Claqueta PLASMA HEART; compartida START | 2 | PENDIENTE_INTEGRACION | PARCIAL_CLAQUETA_EDITADA — Campos editados en dos copias base y 18 DLC; firma conservada; lectura de campos ocultos no certificada |
 | Atlas 393 | ニュース速報 / 魔王ゼノン復活！ | 2 | PENDIENTE_INTEGRACION | EDITADO_NATIVO_ISO_ANM03_04 |
 | Atlas 394 | アクターレ / プレネール | 3 | PENDIENTE_INTEGRACION | EDITADO_NATIVO_ISO_ANM03_04 |
-| Atlas 469 | Copia ANM del catálogo; identificar texto y correspondencia | Por cotejar | REVISAR_CORRESPONDENCIA | Identificador incluido en catálogo; falta cotejar con INDICE.tsv. |
+| Atlas 469 | Nota manuscrita; ¡U-una cámara! (lectura provisional) | Por cotejar | REVISAR_LECTURA | p043; anm7311.dat bloque 0 plano 0, según INDICE.tsv. |
 | Atlas 470 | 今週のピックアップ / ヴェルダイムが、いま一番熱い！！ | 1 | PENDIENTE_INTEGRACION | EDITADO_NATIVO_ISO_ANM07 — Cabecera y titular editados; fondo restaurado localmente |
 | Atlas 475 | Congratulations! | 1 | PENDIENTE_INTEGRACION | EDITADO_NATIVO_ISO_ANM07 — ANM07 texto editado |
 | Atlas 476 | プレネール | 1 | PENDIENTE_INTEGRACION | EDITADO_NATIVO_ISO_ANM03_04 |
@@ -115,7 +115,7 @@ Los hashes son los destinos documentados en la cadena acumulativa, no mediciones
 | Atlas 510 | アクターレ / プレネール | 1 | PENDIENTE_INTEGRACION | EDITADO_NATIVO_ISO_ANM03_04 |
 | Atlas 518 | 決可否 / 賛成 / 反対 / 暗黒議会 | 1 | PENDIENTE_INTEGRACION | PROVISIONAL_COMPOSICION_ANM06 — Votos, placa, APROB/RECHAZ+ADO; composición sin certificación |
 | Atlas 519 | Símbolos y Z de sueño | 1 | CONSERVAR_PROPUESTO | CONSERVACION_PROPUESTA_SIMBOLOS — Iconos y Z de sueño, sin texto inequívoco |
-| Atlas 523 | Copia ANM del catálogo; identificar texto y correspondencia | Por cotejar | REVISAR_CORRESPONDENCIA | Identificador incluido en catálogo; falta cotejar con INDICE.tsv. |
+| Atlas 523 | Carteles escolares | Por cotejar | REVISAR_LECTURA | p052; anm7111.dat bloque 0 plano 2 según INDICE.tsv; lectura no certificada. |
 | Atlas 524 | ニュース速報 / 元・ダークヒーロー殺害される！ / 最近の子供たちの一般常識 | 1 | PENDIENTE_INTEGRACION | EDITADO_NATIVO_ISO_ANM03_04 |
 | Atlas 535 | Carta Hanako página 1 | 1 | PENDIENTE_INTEGRACION | EDITADO_NATIVO_ISO_AISLADA |
 | Atlas 536 | Carta Hanako página 2 | 1 | PENDIENTE_INTEGRACION | EDITADO_NATIVO_ISO_AISLADA |
@@ -134,13 +134,14 @@ Atlas 238 (FIN) y 388 (prólogo) ya figuran en sección 1; no duplicar sus rango
 | bg001.txp | PRESENTS → PRESENTA | PENDIENTE_INTEGRACION | Edición histórica; cotejo P14 pendiente. |
 | bg121.txp | Señal distante; no se distingue texto inequívoco. | REVISAR_LECTURA | PENDIENTE_LECTURA; Señal distante; no se distingue texto inequívoco. |
 | bg301.txp | I ♥ AKUTARE → YO ♥ AXEL | PENDIENTE_INTEGRACION | EDITADO; Cartel de admiradores; se conserva el corazón. |
-| bg302.txp | なぞの模様 / 怖い顔 / 強い腕（一億馬力） / ヘタレ / 逃げ惑う人たち → Símbolo misterioso / Rostro aterrador / Brazo poderoso (100 millones de caballos de fuerza) / Cobarde / Gente que huye despavorida | PENDIENTE_INTEGRACION | SUBTITULO_PENDIENTE; Cinco anotaciones con flechas; conservar composición. |
+| bg302.txp | なぞの模様 / 怖い顔 / 強い腕（一億馬力） / ヘタレ / 逃げ惑う人たち → Símbolo misterioso / Rostro aterrador / Brazo poderoso (100 millones de caballos de fuerza) / Cobarde / Gente que huye despavorida | PENDIENTE_INTEGRACION | SUBTITULO_PENDIENTE; Cinco anotaciones con flechas; p011. Misma ilustración que atlas 142, textura independiente aún sin editar. |
 | bg307.txp | そのまましばらくお待ちください → Por favor, permanezcan a la espera. | PENDIENTE_INTEGRACION | EDITADO; Mensaje de espera; restauración local y banda de contraste. Cotejar relación con atlas 22; no asumir misma textura. |
 | bg311.txp | Flechas y señales iconográficas; sin texto identificable. | CONSERVAR_PROPUESTO | CONSERVAR; Flechas y señales iconográficas; sin texto identificable. |
 | bg312.txp | Carteles escolares: trazos japoneses visibles; lectura íntegra no certificada. | REVISAR_LECTURA | PENDIENTE_LECTURA; Carteles escolares: trazos japoneses visibles; lectura íntegra no certificada. |
 | bg313.txp | Ilustración con detalles diminutos; no se identifica texto inequívoco. | REVISAR_LECTURA | PENDIENTE_LECTURA; Ilustración con detalles diminutos; no se identifica texto inequívoco. |
 | bg314.txp | カ、カメラだ → ¡U-una cámara! | REVISAR_LECTURA | SUBTITULO_PROVISIONAL; Nota manuscrita: lectura compatible, no certificada. |
 | bg315.txp | おさいふいっぱいクイズ アップダウンQ → Concurso del bolsillo lleno: Sube y baja Q | PENDIENTE_INTEGRACION | SUBTITULO_PENDIENTE; Título del concurso legible; marcas de podios pendientes. |
+| bg515.txp | ¡Felicidades! | PENDIENTE_INTEGRACION | p015 del catálogo; cotejo P14 pendiente. |
 | bg621.txp | Variante cromática de bg121; misma señal lejana. | REVISAR_LECTURA | PENDIENTE_LECTURA; Variante cromática de bg121; misma señal lejana. |
 | bg801.txp | I ♥ AKUTARE → YO ♥ AXEL | PENDIENTE_INTEGRACION | EDITADO; Variante cromática del cartel de Axel. |
 | bg811.txp | Variante cromática de bg311. | CONSERVAR_PROPUESTO | CONSERVAR; Variante cromática de bg311. |
@@ -158,13 +159,13 @@ Atlas 238 (FIN) y 388 (prólogo) ya figuran en sección 1; no duplicar sus rango
 
 | Grupo | Próxima acción | Estado |
 |---|---|---|
-| Catálogo original ZIP/INDICE.tsv | Conciliar las 80 fichas y sus nombres exactos con este listado; incorporar cualquier TXP ausente | Pendiente |
+| Catálogo original ZIP/INDICE.tsv | 80/80 identificadores cotejados con INDICE.tsv; seguimiento de páginas y nombres | Conciliado |
 | ANM | Confirmar paletas/fotogramas, 849 atlas JP únicos, localizar todas las copias | Pendiente |
 | START_VM / START_VM2 | 105 y 204 planos por edición; cotejar texto y referencias | Pendiente |
 | Mapas | Extraer y revisar los 287 mapas; inventariar solo recursos lingüísticos | Pendiente |
 | DLC | 18 EDAT, cinco variantes; cotejar gráficos DLC01–03, OMITIR, indicadores y claqueta | Pendiente |
 | PARAM.PBP | Icono DATOS ADICIONALES y título SFO; original conservado por motor P14 | Pendiente |
-| ISO acumulativa P14/P15 | Recuperar binarios, cotejar SHA y aplicar capa del atlas 22 en staging; PPSSPP | Bloqueado por falta de binarios y error SDL/PulseAudio |
+| ISO acumulativa P14/P15 | Recuperar binarios, cotejar SHA y aplicar capas de atlas 22 y 142 en staging; PPSSPP | Bloqueado por falta de binarios y error SDL/PulseAudio |
 
 ## 5. Historial de avance
 
@@ -173,5 +174,94 @@ Atlas 238 (FIN) y 388 (prólogo) ya figuran en sección 1; no duplicar sus rango
 | 2026-12-14 | 20 rangos de P14 | Integración acreditada documentalmente | [Auditoría de hashes](../../../audits/RC13D_P14_INVENTARIO_GRAFICO_HASHES.md) |
 | 2026-12-14 | Catálogo JP/EN/ES | 80 fichas, exportación de 160 PNG nativos | [Catálogo](../../../audits/RC13D_P14_CATALOGO_VISUAL_JP_EN_ES.md), [Exportación](../../../audits/RC13D_P14_EXPORTACION_PNG_JP_EN.md) |
 | 2026-12-14 | Atlas 22 | BINARIO_AISLADO_OK; no integrado en P14 | [overlay.json](../../../rom_hacking/v94_rc13d_layout/atlas22_native/overlay.json), [QA y método](../../../rom_hacking/v94_rc13d_layout/atlas22_native/README.md), commit b8098c49ba1a8d7f259247096f29c0ee98de0eb3 |
+
+| 2026-12-14 | Atlas 142 | BINARIO_AISLADO_OK; prueba conjunta 22+142 sin cambios externos; no integrado en P14 | [overlay.json](../../../rom_hacking/v94_rc13d_layout/atlas142_native/overlay.json), [QA](../../../rom_hacking/v94_rc13d_layout/atlas142_native/README.md), commit 1a0826c74853b11cbd4f24ef6ce27213ee8e6319 |
+
+## 6. Correspondencia con las páginas del catálogo original
+
+Verificada contra INDICE.tsv del ZIP original. Cada ficha tiene un PNG JP y otro EN. No equivale a integración.
+
+| Página | Identificador |
+|---:|---|
+| 3 | sys2.txp |
+| 4 | sys5.txp |
+| 5 | number.txp |
+| 6 | state2.txp |
+| 7 | item.txp |
+| 8 | bg001.txp |
+| 9 | bg301.txp |
+| 10 | bg801.txp |
+| 11 | bg302.txp |
+| 12 | bg307.txp |
+| 13 | bg314.txp |
+| 14 | bg315.txp |
+| 15 | bg515.txp |
+| 16 | bg121.txp |
+| 17 | bg621.txp |
+| 18 | bg312.txp |
+| 19 | bg313.txp |
+| 20 | bg813.txp |
+| 21 | tcg0003.txp |
+| 22 | Atlas 22 |
+| 23 | Atlas 23 |
+| 24 | Atlas 24 |
+| 25 | Atlas 37 |
+| 26 | Atlas 38 |
+| 27 | Atlas 39 |
+| 28 | Atlas 88 |
+| 29 | Atlas 142 |
+| 30 | Atlas 144 |
+| 31 | Atlas 171 |
+| 32 | Atlas 213 |
+| 33 | Atlas 223 |
+| 34 | Atlas 235 |
+| 35 | Atlas 239 |
+| 36 | Atlas 248 |
+| 37 | Atlas 297 |
+| 38 | Atlas 309 |
+| 39 | Atlas 360 |
+| 40 | Atlas 385 |
+| 41 | Atlas 393 |
+| 42 | Atlas 394 |
+| 43 | Atlas 469 |
+| 44 | Atlas 470 |
+| 45 | Atlas 475 |
+| 46 | Atlas 476 |
+| 47 | Atlas 477 |
+| 48 | Atlas 479 |
+| 49 | Atlas 507 |
+| 50 | Atlas 510 |
+| 51 | Atlas 518 |
+| 52 | Atlas 523 |
+| 53 | Atlas 524 |
+| 54 | Atlas 535 |
+| 55 | Atlas 536 |
+| 56 | Atlas 552 |
+| 57 | Atlas 584 |
+| 58 | Atlas 739 |
+| 59 | Atlas 846 |
+| 60 | Atlas 847 |
+| 61 | Atlas 313 |
+| 62 | Atlas 314 |
+| 63 | Atlas 315 |
+| 64 | Atlas 316 |
+| 65 | Atlas 317 |
+| 66 | Atlas 318 |
+| 67 | Atlas 319 |
+| 68 | Atlas 320 |
+| 69 | Atlas 321 |
+| 70 | Atlas 322 |
+| 71 | Atlas 323 |
+| 72 | Atlas 324 |
+| 73 | Atlas 325 |
+| 74 | Atlas 326 |
+| 75 | Atlas 327 |
+| 76 | Atlas 328 |
+| 77 | Atlas 329 |
+| 78 | Atlas 330 |
+| 79 | Atlas 331 |
+| 80 | Atlas 332 |
+| 81 | Atlas 333 |
+| 82 | Atlas 334 |
 
 Fuentes de inventario: [ANM07](../../../tools/anm/lote07/CANDIDATOS_ACTUALIZADOS.tsv), [Visual02](visual02/ROTULOS_EDITADOS.tsv), [Visual03](visual03/ROTULOS_EDITADOS.tsv), [Visual04](visual04/FONDOS_REVISION_DETALLE.tsv). No reemplazar este registro por listados separados al hacer futuros avances.
