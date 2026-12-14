@@ -1,0 +1,21 @@
+# RC13D-P15E — Recuperación e integración de desarrollo (2026-12-14)
+
+Base P14: a7a32c80da901727be925d246a467249341f2926, ISO 862767104 B SHA256 ab782b4acfaf7070f088848fe0f379c0238de2b7741cb2eaa22a0b1989904813; ELF 766760f8b445656f5e7f5e25f28b49717f43bbdba44175072d748b4a13a2158f. Conservación de P15, P15B, P15C, P15D.
+
+## Recuperación comprobada
+Se solicitaron por su git_blob exacto los 14 recursos de backups/RC13C/MANIFEST.json: los 12 gzip de assets y system13_plan.json.gz, bank14_plan.json.gz. Los 14 retornaron HTTP 404. Se verificó el commit P14, que conserva código, no esos recursos. La búsqueda en archivos de conversación/biblioteca no devolvió los respaldos. El ZIP JP disponible mide 281018368 B y declara 404886462 B de datos DEFLATE, 854360064 B de ISO; zipfile devuelve BadZipFile. No usar la ISO parcial rellenada como original.
+
+Nueva vía: recover_p14.py extrae los 14 gzip embebidos del EXE propio del usuario usando tamaño y SHA-256 del inventario; también puede extraerlos del ZIP exacto. Verifica además el manifiesto histórico embebido por sus campos base/font/DLC/PBP. No ejecuta el EXE, no descomprime a ciegas, no publica binarios comerciales. P14 EXE 28184064 B SHA256 d753eeab8c1c5d267b8999f61e93079fd5a771c9cdf2b049c20da22626d60295 o ZIP 35502499 B SHA256 3765f753bac5cfe936adea4f5fe83bc3c12a254cbb9f8f5e3b1dd0ee901332c8. Probado solo con archivos sintéticos; no se ha recuperado ningún payload histórico real.
+
+## Preparación unificada
+BuildReview30 (review30_prepare.go) recibe ISO P14 exacta y manifiesto generado por review27_native.py. Lee START una vez, reúne InProgramTxtDB.dat, char.dat, music.dat y FontB0000.txp, reconstruye el archivo y comprime una vez. Valida capacidad y roundtrip, aplica correcciones de CHAR externo y ELF con preimagen, hash, tres callsites y límites de segmento, y verifica que todo el banco desde 0x18f000 sea idéntico. Retorna recursos internos, no escribe ISO. Corrige el límite de referencias de review26 a 1624 filas, confirmado por bank14.go. No es aplicador de release.
+
+## Ruta final
+1. Recuperar el EXE o respaldo del usuario y los 14 payloads; copiar a un checkout privado del P14 exacto en las rutas de patcher/rc12t (incluidos assets/manifest.json y planes gzip), compilar y comprobar la instalación desde original íntegro y SHA P14. No cambiar las versiones aprobadas ni forzar reconstrucción desde RC12F.
+2. Generar plan nativo P15B sobre P14 privada, comprobar preimágenes, ejecutar BuildReview30 y verificar todos los recursos vecinos y bancos. Si una preimagen editorial difiere, revisar ese ID en el original y P14, no silenciar error.
+3. Obtener consumidores nativos de todas las tiendas, Registros, Opciones, HUD, música, avisos y armas a partir del ELF P14. review28/29 son modelos offline; identificar constructor, llamadas a medición, posiciones de texto e iconos, anclajes de valor y selección. No aplicar hooks globales. Solo quedan 12 bytes de margen residente tras el stub P15B: cualquier código nuevo requiere ubicación demostrada o reutilización segura de código; no invadir bancos.
+4. Generar un plan único con deltas propios, hashes de recursos y SHA final, incorporar fase posterior a ApplyPageToggle25 en el instalador Go, e integrar las cinco variantes DLC con verificación de los 18 EDAT. Preservar lógica de P14, audio completo y 78 páginas.
+5. Ejecutar original→P15 completa con/sin DLC, todas las 13 incidencias, todas las tiendas y Opciones/Registros, arranque y guardado, paginación/sonido, y Windows. Publicar EXE autónomo acumulativo y respaldo reproducible, nunca una ISO, EDAT o ELF comerciales completos.
+
+## QA ejecutada
+5/5 unittest Python test_recover_p14 (fixtures sintéticos de EXE/ZIP, corrupción, manifiesto, inventario); Go test -v ./... PASS TestReview26 (3 subpruebas) y TestReview30ELF/TestReview30Members, harness local con I/O y compresión no ejecutados, funciones reales de miembros y spacingEdits copiadas del motor. Se verifica unión de cuatro miembros y conservación de un quinto, y rechazo de cambios al banco. No se ha ejecutado BuildReview30 sobre P14 real. No hay hooks nuevos para P15C/P15D, no hay recompresión real de P15 ni ISO, EXE o prueba PPSSPP. No integrar al instalador todavía. runtime_certified=false; patch_applied=false; release_allowed=false.

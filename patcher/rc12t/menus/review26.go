@@ -48,7 +48,7 @@ func review26Encode(s string) []byte {
 func review26Resolve(b,elf []byte) []byte {
  if len(b)!=8 || !bytes.HasPrefix(b,[]byte("~@")) || !bytes.HasSuffix(b,[]byte("@~")) {return b}
  i,e:=strconv.Atoi(string(b[2:6]))
- must(e==nil&&i>=0&&i<1630,"Referencia P15")
+ must(e==nil&&i>=0&&i<1624,"Referencia P15")
  p:=0x18f000+i*112
  must(p+112<=len(elf),"Banco P15")
  row:=elf[p:p+108]
