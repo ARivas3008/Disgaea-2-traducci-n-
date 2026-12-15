@@ -1,0 +1,60 @@
+{
+  "version": "RC13D-P15J experimental",
+  "source_iso_sha256": "9c06c96e0c4afba907d710833222ac8eb5be2148f3b9ea7a229c93e57df1b5bb",
+  "target_iso_sha256": "174e7e8a24edb9eee9ac16f589936bbbb4d3b32e1398d429e2512c3e1a8ddc7d",
+  "iso_bytes": 862767104,
+  "overlays": [
+    {
+      "source_sha256": "42178d083f9aca21cf968c3da325e41dcce4db53af8756c2fd290da67b924fdb",
+      "target_sha256": "953ebdea2bd904c3ac1b41a37a5ee3999b453719f241cbb4728c58b2bc6b03d6",
+      "source_bytes": 3713152,
+      "target_bytes": 3713152,
+      "delta": "p15j_00.d2p.gz",
+      "name": "EBOOT P15J",
+      "offset": 859052032,
+      "size_offset": 0,
+      "capacity": 0,
+      "source_size_value": 0,
+      "size_value": 0,
+      "delta_sha256": "ee90323853fe70006172105e75a8e75074656a07b71de4047ae705535f152762"
+    }
+  ],
+  "native_measure": {
+    "legacy_entry": "0x8912214",
+    "new_entry": "0x8912280",
+    "original_extent_bytes": 396,
+    "used_bytes": 394,
+    "legacy_equivalence_cases": 33872,
+    "pair_cases": 5329,
+    "fixed_header_cases": 8,
+    "marker_fallback_cases": 4,
+    "literal_item_title_cases": 956,
+    "marker_item_names_pending": 130,
+    "consumer_sites": [
+      "0x8918058",
+      "0x8920c14",
+      "0x89216ec"
+    ],
+    "unsupported_sjis_advance": 15
+  },
+  "music_headers": {
+    "935": {
+      "advance": 186,
+      "box": 202,
+      "x": 139
+    },
+    "939": {
+      "advance": 192,
+      "box": 208,
+      "x": 136
+    }
+  },
+  "status": {
+    "runtime_certified": false,
+    "full_iso_install": true,
+    "go_pass": 10,
+    "go_skip": 1,
+    "acquisition_changed": false,
+    "release_allowed": false
+  }
+}
