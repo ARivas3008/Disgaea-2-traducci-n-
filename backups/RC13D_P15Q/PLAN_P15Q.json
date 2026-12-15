@@ -1,0 +1,122 @@
+{
+  "version": "RC13D-P15Q experimental",
+  "source_iso_sha256": "152869f17b3d119c471a6ce6016898dab70d60f6f2ea9c484d4d9013089a0d35",
+  "target_iso_sha256": "1cdb5ca061443db0c90dcde0ade126f6a6eb888a9df9aeacd2cddcc1482ffc3d",
+  "iso_bytes": 862767104,
+  "overlays": [
+    {
+      "source_sha256": "6f9eff8f15e0c91f2054eef1aa47081ffc6528574be0d8ae7d2be5c01c436007",
+      "target_sha256": "df6e3694d7ae603b4502b74cc449dad74ac9dda8969a77966b05c1ca505bb489",
+      "source_bytes": 3713152,
+      "target_bytes": 3713152,
+      "delta": "p15q_00.d2p.gz",
+      "name": "EBOOT P15Q",
+      "offset": 859052032,
+      "size_offset": 0,
+      "capacity": 0,
+      "source_size_value": 0,
+      "size_value": 0,
+      "delta_sha256": "afad7172061bdda9db4565066aea361470bb133353e5017c7befacac3429427a"
+    }
+  ],
+  "spans": [
+    {
+      "va": "0x08917c50",
+      "before_sha256": "3090a4899de1f37b0f082809410e4f69f52b3a23245718d927b8dc592df10986",
+      "after_hex": "80ffbd27",
+      "length": 4
+    },
+    {
+      "va": "0x08917f1c",
+      "before_sha256": "2c1cdf56e1cf345554de51dc97434179588517c7937bc91dc4963c8f8dafdfcc",
+      "after_hex": "cd08023c171f428016004014080904245ea7220e950c042423004014680304245ea7220e530d0424010003241e004310650304245ea7220e560d04240100032419004310660304245ea7220e570d042401000324140043106b03042412000010670304245ea7220e00000000690304246a0303240b2062005648240e00000000212840006c00a0af2000a427c144200e6c00a627cb08043c4c85240e10368424070000106000a2af5648240e00000000212840009c45200e2000a4276000a0afa048240e2000a4276400a2af6000a38f21384300ab01e82c0700001517000824fdff42246400a2af2a4843000b10690021384000280008246800a8af1000e724e001022423104700438002002120000218000524f8be0634d39c220e080009246800a88f1700032408000426050003111d0005246400a28fe00103242310620043200200a785240e2000a8276000a28f0f0040106800a38f17000824060068142e0005246400a38f0800042621208300040000101d000524e00103242310620043200200cb08083ca785240e10360825000000000000000000000000000000000000000000000000",
+      "length": 424
+    },
+    {
+      "va": "0x08918234",
+      "before_sha256": "24fc84d2a51d09d30ad5c81549082181af13c2df2d6cfc50802facc74dbbdf8e",
+      "after_hex": "8000bd27",
+      "length": 4
+    },
+    {
+      "va": "0x0892169c",
+      "before_sha256": "6db65fd59fd356f6729140571b5bcd6bb3b83492a16e1bf0a3884442fc3c8a0e",
+      "after_hex": "803f023c006082449708073ca7c70634a43fe724466300460800092438a1220a21500000",
+      "length": 36
+    }
+  ],
+  "geometry": {
+    "prefix_ids": [
+      873,
+      874
+    ],
+    "name_va": "0x08cb3610",
+    "name_measure": "0x08921530",
+    "prefix_measure": "0x08912280",
+    "frame": "0x088a734c",
+    "renderer": "0x088a84e0",
+    "render_helper": "0x0892169c",
+    "stack_old": 96,
+    "stack_new": 128,
+    "prefix_buffer_bytes": 64,
+    "scratch_offsets": [
+      96,
+      100,
+      104,
+      108
+    ],
+    "max_content_single_line": 426,
+    "max_frame_width": 442,
+    "margin_each": 8,
+    "y": 24,
+    "heights": [
+      23,
+      40
+    ],
+    "line_y": [
+      29,
+      46
+    ],
+    "next_panel_y": 82,
+    "literal_overflow_cases_old": 89,
+    "longest_literal_bytes_old": 66,
+    "static_branch_cases": 81,
+    "dynamic_cases": 1216,
+    "stats": {
+      "873": {
+        "one_line": 577,
+        "two_lines": 31,
+        "width_min": 285,
+        "width_max": 442
+      },
+      "874": {
+        "one_line": 598,
+        "two_lines": 10,
+        "width_min": 255,
+        "width_max": 441
+      }
+    },
+    "names_checked": 608,
+    "marker_names": 130,
+    "external_call_simulation": "native width routines interpreted; header instructions interpreted with DB/flag/copy/renderer calls stubbed and caller volatile registers clobbered",
+    "code_cave_incoming_direct": 0,
+    "code_cave_aligned_pointer_hits": 0,
+    "original_header_incoming": [
+      {
+        "from": "0x08917ed8",
+        "to": "0x08917f1c"
+      }
+    ]
+  },
+  "qa": {
+    "go_pass": 24,
+    "go_skip": 1,
+    "full_install": true,
+    "windows_cross_build": true,
+    "windows_runtime": false,
+    "ppsspp": false,
+    "dlc_real": false,
+    "changed_elf_bytes": 376,
+    "release_allowed": false
+  }
+}
