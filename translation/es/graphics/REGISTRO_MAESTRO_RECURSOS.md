@@ -301,10 +301,16 @@ Captura aportada por el usuario el 2026-12-14: después de NIPPON ICHI SOFTWARE 
 | US | offset 217907200; 15800320 B; SHA-256 b78f0aecdae5486b8798c39a4820528660944edd3931a8e83d4474514f276191 |
 | Resolución | 480×272 |
 | Texto ES candidato | A los que están ante la pantalla / Jueguen con la habitación iluminada / y más lejos de la pantalla que yo. / ¡Y ahora, a jugar! |
-| Estado | CANDIDATA_VISUAL_VIDEO_V2; segunda pasada de pulido de glifos y contornos, PNG y MP4 sin audio preparados; no integrado |
+| Estado | PARCIAL_AVISO_ES_VERIFICADO_PPSSPP; V2 aprobada visualmente por el usuario, advertencia reinsertada en PMF de tamaño original y observada en PPSSPP; canción y acumulativo pendientes |
 | Tipografía | Glifos US recuperados y caracteres ausentes reconstruidos; no IA generativa |
 | Limitaciones | Fondo bajo texto superpuesto restaurado aproximadamente; falta reconstruir PMF con audio, probar sincronización y presupuesto binario, integrar y verificar PPSSPP |
 
 [Código y auditoría de la advertencia](../../../rom_hacking/v94_rc13d_layout/mov00_warning_native/README.md). Los 107 recursos gráficos individualizados mantienen sus estados y cantidades: los vídeos se registran aparte. No se modifica el parcheador acumulativo en esta intervención.
 
 **Revisión V2 (2026-12-14):** márgenes de extracción ampliados, componentes de letras aislados, espaciado y contorno suavizados; texto sin cambios. [Método y hashes V2](../../../rom_hacking/v94_rc13d_layout/mov00_warning_native/REVISION_V2.md). Aprobación visual, PMF/audio e integración pendientes. Se conserva V1; el fondo bajo texto sigue siendo aproximado. No cambia el total de recursos ni estados binarios.
+
+**Reconstrucción PSMF (2026-12-14):** V2 aprobada por el usuario; 177/3300 fotogramas recodificados, los otros 3123 idénticos; 886 paquetes de audio intactos. Aviso visto en PPSSPP 1.20.4 sobre ISO aislada. [Reconstrucción y QA](../../../rom_hacking/v94_rc13d_layout/mov00_warning_native/RECONSTRUCCION_PSMF.md) · [SRT de referencia](../../../rom_hacking/v94_rc13d_layout/mov00_warning_native/advertencia_es.srt). La película no está totalmente traducida; falta transcribir/sincronizar la canción y comprobar otros textos. No se incorpora al P14/P15 hasta validar el acumulativo.
+
+## 9. Registro audiovisual PMF
+
+[Inventario maestro PMF](REGISTRO_MAESTRO_PMF.tsv): nueve archivos en la ISO JP, verificados por directorio ISO9660 y hashes. 0 totalmente traducidos, 1 parcialmente localizado (MOV00), 8 sin traducir. Separado de los 107 recursos gráficos individualizados. La advertencia MOV00 es la única intervención audiovisual de esta tanda.
