@@ -1,0 +1,11 @@
+# Revisión multicolor de state2 — 2026-12-15
+
+Estado: EDITADO_NATIVO, candidata para aprobación; no integrado en TXP ni ISO. Se localizó la textura manual completa en p14-texturas-manuales-20261214 y se copiaron sus cinco blobs originales sin modificación a rc12u-espaciado-nativo, commit 8b500b4fdbc4127ce230ae07087921f3c7fdf84b. El PNG de entrada exacto es rom_hacking/p14_manual/pendiente/p006_state2.png, blob eae2373d332d8de889a61e20fd7df72d6606a8e5. Contiene los atributos españoles del usuario. Se preserva dicho archivo.
+
+Se descartó la imagen generada por IA de la intervención anterior. No se usa como fuente ni se sube al repositorio. La candidata gris anterior se conserva como historial, no como diseño aprobado. Para la nueva edición se utilizaron sus máscaras de glifos construidas nativamente y se trasladaron los 15 colores de transporte a sus equivalentes exactos del banco 0 multicolor. Correspondencia comprobada por comparación de píxeles coincidentes en las vistas JP de bancos 6 y 0, extraídas de la misma textura original del catálogo revisado. Cada color gris de la región original tiene una correspondencia unívoca observada con el banco 0. No se aplica una recoloración global de CLUT.
+
+Rectángulo exclusivo [256,218,512,256), 256×38. Se mantuvo la disposición CADENA / DE COLOR de la candidata regional. PNG manual decodificado RGBA 512×256, sustitución localizada de los píxeles, 8819 píxeles distintos dentro del rectángulo; cero componentes RGBA distintos fuera. PNG destino indexado con 17 entradas RGBA de transporte (no son índices TXP certificados), 131498 bytes. La vista resultante se inspeccionó y los blobs publicados se verificaron en el árbol Git. El archivo fuente permanece intacto.
+- rom_hacking/p14_manual/pendiente/p006_state2_ES_multicolor.png, blob db22bc14963856a5d32b91faf724d9929b3d52bb.
+- rom_hacking/v94_rc13d_layout/state2_color_chain_native/CADENA_DE_COLOR_multicolor.png, blob daab8b6b09c6572b416c34da21f897970dbac7a0.
+- Commit de PNG: 06ea2245ad69415554e32aec5f9dc2562cc3553b.
+Pendiente: aprobación visual, correspondencia de índices nativos en todos los bancos, comprobación de recortes y reinserción acumulativa, PPSSPP. No se modificó ninguna ISO. No se considera que los 5 archivos manuales estén integrados por el mero respaldo de sus PNG.
