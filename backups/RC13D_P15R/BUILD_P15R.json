@@ -1,0 +1,38 @@
+{
+  "version": "RC13D-P15R experimental",
+  "source_p15q": "1cdb5ca061443db0c90dcde0ade126f6a6eb888a9df9aeacd2cddcc1482ffc3d",
+  "output_iso": "6ec83a5c1966691baaa6e78a050f1821c5d286caf89b7775bf2f9f4875f1de1c",
+  "exe": {
+    "bytes": 31231488,
+    "sha256": "e87c76a301ce2a24531262ff6f7ed77b700d02a250930e8b0f457a41d7a8f977"
+  },
+  "zip": {
+    "bytes": 29209121,
+    "sha256": "8bdc86563182d143ae282903391d6e60c6d5e833c62f8752f0b694b27c86fa52",
+    "members": 139,
+    "deltas": 56
+  },
+  "qa": {
+    "go_pass": 26,
+    "go_skip": 1,
+    "full_install": true,
+    "windows_cross_build": true,
+    "windows_runtime": false,
+    "ppsspp": false,
+    "dlc_real": false,
+    "changed_elf_bytes": 5,
+    "release_allowed": false
+  },
+  "source_pins": {
+    "engine.go": "a0e439f72b6e545c332ed4888f41a0a97464873215a97aab1e36cd34f919ecf8",
+    "main_windows.go": "b3b8e7f085539de703860eaf9101ee68073ecdc35ff2d10d2a7fcd21cea2f786",
+    "full_install_test.go": "07bb4befc0e6ee0b3992441358c3222562bfeab9fd2d2c74161fd054f7a585a9",
+    "p15r_test.go": "b7e0523a34cd72516b255648e7c45fb1b4669b8ff7af9614f3d8f78d04ea8660",
+    "assets/overlay_manifest.json": "fb720fb6854dbb15eb378e2acdafebc776895e4cd71ebcc5613a2b8cf0e55b21"
+  },
+  "github": {
+    "new_delta_published": true,
+    "full_archive_uploaded": false
+  },
+  "release_allowed": false
+}

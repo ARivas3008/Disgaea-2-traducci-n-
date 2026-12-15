@@ -1,0 +1,188 @@
+{
+  "version": "RC13D-P15R experimental",
+  "source_iso_sha256": "1cdb5ca061443db0c90dcde0ade126f6a6eb888a9df9aeacd2cddcc1482ffc3d",
+  "target_iso_sha256": "6ec83a5c1966691baaa6e78a050f1821c5d286caf89b7775bf2f9f4875f1de1c",
+  "iso_bytes": 862767104,
+  "overlays": [
+    {
+      "source_sha256": "df6e3694d7ae603b4502b74cc449dad74ac9dda8969a77966b05c1ca505bb489",
+      "target_sha256": "402ba3eaaa07558e70a71df3816eb83c0bd6b631c6a89c0cbbd31ad2dd3e4e79",
+      "source_bytes": 3713152,
+      "target_bytes": 3713152,
+      "delta": "p15r_00.d2p.gz",
+      "name": "EBOOT P15R",
+      "offset": 859052032,
+      "size_offset": 0,
+      "capacity": 0,
+      "source_size_value": 0,
+      "size_value": 0,
+      "delta_sha256": "60385f0ddd6dc1045048db6755a6edfb692343812893a56c7833eca782255504"
+    }
+  ],
+  "edits": [
+    {
+      "va": "0x088bd76c",
+      "before": "24040050",
+      "after": "24040051"
+    },
+    {
+      "va": "0x088bd778",
+      "before": "0e2448e8",
+      "after": "0e2448a0"
+    },
+    {
+      "va": "0x088bdf18",
+      "before": "0e2448e8",
+      "after": "0e2448a0"
+    },
+    {
+      "va": "0x08926728",
+      "before": "0e2448e8",
+      "after": "0e2448a0"
+    },
+    {
+      "va": "0x08954180",
+      "before": "0e2448e8",
+      "after": "0e2448a0"
+    }
+  ],
+  "panels": [
+    {
+      "context": "Omitir la escena",
+      "measure": "0x088bd778",
+      "frame": "0x088bd7ac",
+      "draw": [
+        "0x088bd7e4",
+        "0x088bd81c",
+        "0x088bd854",
+        "0x088bd88c"
+      ],
+      "db_ids": [
+        80,
+        81,
+        59,
+        60
+      ],
+      "relative_x": [
+        8,
+        8,
+        38,
+        38
+      ],
+      "advances": [
+        93,
+        95,
+        11,
+        16
+      ],
+      "width": 111,
+      "measurement_id": 81,
+      "x": 184,
+      "y": 58,
+      "height": 74
+    },
+    {
+      "context": "Volver al mapa de la base",
+      "measure": "0x088bdf18",
+      "frame": "0x088bdf4c",
+      "draw": [
+        "0x088bdf7c",
+        "0x088bdfac",
+        "0x088bdfe4",
+        "0x088be01c"
+      ],
+      "db_ids": [
+        71,
+        82,
+        59,
+        60
+      ],
+      "relative_x": [
+        8,
+        8,
+        38,
+        38
+      ],
+      "advances": [
+        163,
+        247,
+        11,
+        16
+      ],
+      "width": 263,
+      "measurement_id": 82,
+      "x": 108,
+      "y": 58,
+      "height": 74
+    },
+    {
+      "context": "Modificar personaje",
+      "measure": "0x08926728",
+      "frame": "0x0892675c",
+      "draw": [
+        "0x0892678c"
+      ],
+      "db_ids": [
+        1025
+      ],
+      "relative_x": [
+        8
+      ],
+      "advances": [
+        128
+      ],
+      "width": 144,
+      "measurement_id": 1025,
+      "x": 168,
+      "y": 12,
+      "height": 23
+    }
+  ],
+  "area_header": {
+    "measure": "0x08954180",
+    "frame": "0x089541b4",
+    "draw": "0x08954224",
+    "lookup_table": "0x08981740",
+    "table_entries": 49,
+    "valid": 36,
+    "sentinels": 13,
+    "width_min": 50,
+    "width_max": 326,
+    "y": 24,
+    "height": 23
+  },
+  "lateral_audit": {
+    "calls": 52,
+    "x": [
+      100,
+      380
+    ],
+    "y": [
+      16,
+      32,
+      64,
+      80,
+      112,
+      128,
+      160
+    ],
+    "constructor": "0x088f1788",
+    "x_store": "0x088f1828",
+    "width_store": "0x088f1ad0",
+    "frame_draw": "0x088f12bc",
+    "text_draw": "0x088f1320",
+    "status": "unmodified; concurrency not proven",
+    "reproduction": "audit_laterals_p15r.py"
+  },
+  "qa": {
+    "go_pass": 26,
+    "go_skip": 1,
+    "full_install": true,
+    "windows_cross_build": true,
+    "windows_runtime": false,
+    "ppsspp": false,
+    "dlc_real": false,
+    "changed_elf_bytes": 5,
+    "release_allowed": false
+  }
+}
