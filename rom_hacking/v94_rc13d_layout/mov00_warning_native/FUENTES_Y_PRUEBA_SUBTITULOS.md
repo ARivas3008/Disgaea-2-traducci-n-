@@ -21,3 +21,7 @@ Prueba ejecutada: python subtitular_mov00.py MOV00_ES.pmf prueba_tecnica.srt MOV
 - Captura local MOV00_prueba_subtitulos.png SHA-256 e44cdea924e5d7d5303b03e189229e239e1bda8f4110074ca61fe45b7dc13bdb. Revisada visualmente, texto legible.
 - SHA-256 script local: c9985cf8fb4d51d5f2d7d7845c2398b1c7812c46e1b0aa1d22c12529371a1244; blob Git local: 33c81ed31c0596d688bb560617d68f06490c38d5.
 - No se ha ejecutado esta nueva prueba en PPSSPP ni aplicado al acumulativo. No se publica PMF o capturas propietarias en GitHub. La prueba no sustituye el PMF aprobado; el estado de MOV00 sigue siendo parcial. El presupuesto de todos los GOP aún no se certifica para la letra completa.
+
+## Fuente editorial seleccionada
+
+Por delegación del usuario, se selecciona como referencia primaria de la letra japonesa de 罪な薔薇 la ficha de JOYSOUND, https://www.joysound.com/web/search/song/114080 (intérprete YOKO; composición Tenpei Sato). La entrevista oficial https://nippon1.jp/fun/interview/int_dis2p.html confirma su condición de tema de apertura de PSP. La traducción de Iwakura se conserva solo como contraste interpretativo secundario. No se adopta una traducción inglesa como texto maestro. El título del proyecto sigue siendo Rosa pecadora. Prioridad: letra japonesa, sentido y tono gótico, segmentación por frase cantada y sincronización con el audio de MOV00, no con la canción completa de álbum. No se reproduce la letra externa en este registro ni se declara integrado el subtitulado musical. Se mantiene el PMF con la advertencia V2 aprobada.
