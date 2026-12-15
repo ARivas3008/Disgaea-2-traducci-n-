@@ -1,0 +1,104 @@
+{
+  "version": "RC13D-P15H experimental",
+  "source_iso_sha256": "d594a7c2425874f00d82b18702063d370ef5ce0bea731592219a483bf91ff3c9",
+  "target_iso_sha256": "9f224fe8c0c501b2b10b15a11769b7828f4535cf5a2794c824ab803150e09c1d",
+  "iso_bytes": 862767104,
+  "overlays": [
+    {
+      "source_sha256": "b9de01e3e851b3a7a3025339c874dbe5e96cd692b79100b346052802e3b7c562",
+      "target_sha256": "868cd446e82806c6c027957f7b50336eadeb06f8c15e79b98f6d49486f28849a",
+      "source_bytes": 4954638,
+      "target_bytes": 4954653,
+      "delta": "p15h_00.d2p.gz",
+      "name": "START P15H",
+      "offset": 511639552,
+      "size_offset": 52920,
+      "capacity": 5012594,
+      "source_size_value": 4954638,
+      "size_value": 4954653,
+      "delta_sha256": "1f0abb12d74eb5845a20644f77ea561b8e629208c889ffeb69b5b69d3ec1aab0"
+    },
+    {
+      "source_sha256": "869b45ac1ab738809f39a6b7a17f115102d5ce9a0f80306dcbf4f4732179e773",
+      "target_sha256": "b42a7606cbe0e469bcdb781a82397a1aac9e205dc66ad600630e78717b28ce9d",
+      "source_bytes": 3713152,
+      "target_bytes": 3713152,
+      "delta": "p15h_01.d2p.gz",
+      "name": "EBOOT P15H",
+      "offset": 859052032,
+      "size_offset": 0,
+      "capacity": 0,
+      "source_size_value": 0,
+      "size_value": 0,
+      "delta_sha256": "76dae1207f7be04d95b7fcc59f62951c5ff093fa99769e8f2c2eb0be2ba07f47"
+    }
+  ],
+  "record_values": {
+    "call_sites": [
+      "08924af4",
+      "08924b74",
+      "08924bfc",
+      "08924c84",
+      "08924d00",
+      "08924d7c",
+      "08924e18",
+      "08924e94",
+      "08924f10",
+      "08924f8c",
+      "08925008",
+      "08925084",
+      "0892510c",
+      "08925198"
+    ],
+    "helper_islands": [
+      "08924b04",
+      "08924b84",
+      "08924c0c",
+      "08924c94",
+      "08924d10",
+      "08924d8c",
+      "08924e28",
+      "08924ea4"
+    ],
+    "panel_x": 20,
+    "panel_width": 440,
+    "label_x": 28,
+    "value_advance_edge": 452,
+    "numeric_advances": {
+      "digit_1": 5,
+      "digits_other": 8,
+      "space": 3,
+      "colon_sjis": 9,
+      "percent_sjis": 14
+    },
+    "native_format_floor": "%3d",
+    "mips_cases": 2212,
+    "min_gap_full_floor_label": 19
+  },
+  "collection": {
+    "categories": 18,
+    "old_x": 370,
+    "old_width": 91,
+    "new_x": 306,
+    "new_width": 155,
+    "text_x": 314,
+    "right": 461,
+    "cursor_moved": true
+  },
+  "combat": {
+    "triangle_measure_site": "08909d5c",
+    "triangle_width": 59,
+    "movement_hint_measure_site": "088da72c",
+    "movement_hint_width": 84,
+    "combo_box_complete": false
+  },
+  "db": {
+    "restored_ids": [
+      1010,
+      1011
+    ],
+    "members_unchanged": 20
+  },
+  "runtime_certified": false,
+  "release_allowed": false
+}
