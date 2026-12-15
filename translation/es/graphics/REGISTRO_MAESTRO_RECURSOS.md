@@ -131,7 +131,7 @@ Atlas 238 (FIN) y 388 (prólogo) ya figuran en sección 1; no duplicar sus rango
 
 | Recurso | Texto / contenido | Estado actual | Observación |
 |---|---|---|---|
-| bg001.txp | PRESENTS → PRESENTA | PENDIENTE_INTEGRACION | Edición histórica; cotejo P14 pendiente. |
+| bg001.txp | PRESENTS → PRESENTA | PENDIENTE_INTEGRACION | Edición histórica; cotejo P14 pendiente.  Aporte manual terminado y registrado; bytes y reinserción aún no acreditados. |
 | bg121.txp | Señal distante; no se distingue texto inequívoco. | REVISAR_LECTURA | PENDIENTE_LECTURA; Señal distante; no se distingue texto inequívoco. |
 | bg301.txp | I ♥ AKUTARE → YO ♥ AXEL | PENDIENTE_INTEGRACION | EDITADO; Cartel de admiradores; se conserva el corazón. |
 | bg302.txp | なぞの模様 / 怖い顔 / 強い腕（一億馬力） / ヘタレ / 逃げ惑う人たち → Símbolo misterioso / Rostro aterrador / Brazo poderoso (100 millones de caballos de fuerza) / Cobarde / Gente que huye despavorida | PENDIENTE_INTEGRACION | SUBTITULO_PENDIENTE; Cinco anotaciones con flechas; p011. Misma ilustración que atlas 142, textura independiente aún sin editar. |
@@ -146,11 +146,11 @@ Atlas 238 (FIN) y 388 (prólogo) ya figuran en sección 1; no duplicar sus rango
 | bg801.txp | I ♥ AKUTARE → YO ♥ AXEL | PENDIENTE_INTEGRACION | EDITADO; Variante cromática del cartel de Axel. |
 | bg811.txp | Variante cromática de bg311. | CONSERVAR_PROPUESTO | CONSERVAR; Variante cromática de bg311. |
 | bg813.txp | Variante cromática de bg313; detalles diminutos. | REVISAR_LECTURA | PENDIENTE_LECTURA; Variante cromática de bg313; detalles diminutos. |
-| item.txp | BONUS → BONIF.; SUN → SOL | PENDIENTE_INTEGRACION | Edición histórica; cotejo P14 pendiente. |
+| item.txp | BONUS → BONIF.; SUN → SOL | PENDIENTE_INTEGRACION | Edición histórica; cotejo P14 pendiente.  Aporte manual terminado y registrado; bytes y reinserción aún no acreditados. |
 | number.txp | 前科 → ANT.; 犯 → DEL.; 賛成 → A / FAVOR; 反対 → EN / CONTRA; NEXT → SIG.; RARITY → RAREZA; POP. → POB.; POW → POD. | PENDIENTE_INTEGRACION | Edición histórica; cotejo P14 pendiente. |
-| state2.txp | RARITY → RAREZA; POP. → POB.; COUNTER → CONTRA | PENDIENTE_INTEGRACION | Edición histórica; cotejo P14 pendiente. |
-| sys2.txp | スキップ → OMITIR | PENDIENTE_INTEGRACION | Edición histórica; cotejo P14 pendiente. |
-| sys5.txp | ATTACKS → ATAQUES; TOTAL COMBO → COMBO TOTAL; DAMAGE → DAÑO; turn → turno | BINARIO_AISLADO_OK | p004; edición del usuario revisada, 16 colores, números/dm conservados, LZS mismo tamaño, 29 miembros intactos, 4895 diferencias ISO por streaming. [Delta y QA](../../../rom_hacking/v94_rc13d_layout/sys5_native_review/README.md). Acumulativo y PPSSPP pendientes. |
+| state2.txp | RARITY → RAREZA; POP. → POB.; COUNTER → CONTRA | PENDIENTE_INTEGRACION | Edición histórica; cotejo P14 pendiente.  Aporte manual: atributos aprobados; COLOR CHAIN → CADENA DE COLOR pendiente; recuperar CLUT nativo. |
+| sys2.txp | スキップ → OMITIR | PENDIENTE_INTEGRACION | Edición histórica; cotejo P14 pendiente.  Aporte manual terminado y registrado; bytes y reinserción aún no acreditados. |
+| sys5.txp | ATTACKS → ATAQUES; TOTAL COMBO → COMBO TOTAL; DAMAGE → DAÑO; turn → turno | BINARIO_AISLADO_OK | p004; edición del usuario revisada, 16 colores, números/dm conservados, LZS mismo tamaño, 29 miembros intactos, 4895 diferencias ISO por streaming. [Delta y QA](../../../rom_hacking/v94_rc13d_layout/sys5_native_review/README.md). Acumulativo y PPSSPP pendientes.  Aporte manual terminado; hash del PNG registrado en la otra rama difiere del PNG de entrada de la revisión binaria: no se acredita identidad de ambos archivos. Preservar ambas referencias. |
 | tcg0003.txp | Trazos muy tenues en pergamino, sin caracteres inequívocos. | REVISAR_LECTURA | PENDIENTE_CLASIFICACION; Trazos muy tenues en pergamino, sin caracteres inequívocos. |
 | tcg0007.txp | …… → …… | CONSERVAR_PROPUESTO | CONSERVAR; Bocadillo con puntos suspensivos verticales, sin palabras. |
 | wbg11.txp | Logotipo oficial, no requiere sustitución según instrucciones. | CONSERVAR_PROPUESTO | CONSERVAR; Logotipo oficial, no requiere sustitución según instrucciones. |
@@ -183,6 +183,8 @@ Atlas 238 (FIN) y 388 (prólogo) ya figuran en sección 1; no duplicar sus rango
 | 2026-12-14 | Revisión 80 fichas JP/EN | 5 reutilizados, 3 editados previamente, 3 conservación lingüística, 7 sin intervenir por incertidumbre, 4 transcripción, 58 traducción pendiente | [Clasificación completa](../../../audits/RC13D_CLASIFICACION_REUTILIZACION_GRAFICA.md) |
 
 | 2026-12-14 | sys5.txp (p004) | BINARIO_AISLADO_OK; revisión nativa de aporte del usuario, LZS de tamaño idéntico y SHA de flujo ISO verificado; sin prueba conjunta | [Delta, código y QA](../../../rom_hacking/v94_rc13d_layout/sys5_native_review/README.md) |
+
+| 2026-12-14 | Cinco aportes manuales | Conciliación editorial 4/5; estados binarios sin cambios | [Registro original](https://github.com/ARivas3008/Disgaea-2-traducci-n-/blob/1245fb89ab05452e9b6a6890c1af1cacf86306c2/rom_hacking/p14_manual/REGISTRO_20261214.md) |
 
 ## 6. Correspondencia con las páginas del catálogo original
 
@@ -272,3 +274,17 @@ Verificada contra INDICE.tsv del ZIP original. Cada ficha tiene un PNG JP y otro
 | 82 | Atlas 334 |
 
 Fuentes de inventario: [ANM07](../../../tools/anm/lote07/CANDIDATOS_ACTUALIZADOS.tsv), [Visual02](visual02/ROTULOS_EDITADOS.tsv), [Visual03](visual03/ROTULOS_EDITADOS.tsv), [Visual04](visual04/FONDOS_REVISION_DETALLE.tsv). No reemplazar este registro por listados separados al hacer futuros avances.
+
+
+## 7. Conciliación del registro de texturas manuales
+
+Fuente: [registro editorial de la rama p14-texturas-manuales-20261214](https://github.com/ARivas3008/Disgaea-2-traducci-n-/blob/1245fb89ab05452e9b6a6890c1af1cacf86306c2/rom_hacking/p14_manual/REGISTRO_20261214.md), commit `1245fb89ab05452e9b6a6890c1af1cacf86306c2` (único archivo añadido: REGISTRO_20261214.md). Se registran cuatro texturas terminadas editorialmente y una parcial (4/5, 80% editorial del lote). No se modifican los estados ni totales binarios del maestro. Los hashes siguientes se transcriben del registro, no se han recalculado sobre los adjuntos en esta verificación.
+
+| Archivo aportado | Dimensiones y modo | Bytes | SHA-256 | Estado editorial |
+| p003_sys2.png | 256×128 RGBA | 4719 | 90c43d771895cda025fac4163cce0b61f9d58f82de8cb822a386c6996c003474 | Corregido por el usuario |
+| p004_sys5.png | 256×128 RGBA | 8816 | bece7a20ef23197bfc4aca1bff078ca079afc2473363ed7072e86e871277b157 | Corregido por el usuario |
+| p006_state2.png | 512×256 RGBA | 13017 | dd3f6eb68e890bf25e395fb0d228e69df719ad9c8f4bde3d0f880900e399db53 | Atributos aprobados; COLOR CHAIN pendiente |
+| p007_item.png | 256×128 RGBA | 9819 | 9bee9e783227144502eec04fad255cf0c73d2f5448cc1747151d7a643b6eb1d7 | Corregido por el usuario |
+| p008_bg001(1).webp | 480×170 RGB | 2858 | 0164344a9a70f54099ddfb51e2af392884d22f6a235a236f3d5ebc256f170c85 | Corregido por el usuario |
+
+**Discrepancia sys5:** el registro editorial fija SHA-256 `bece7a20ef23197bfc4aca1bff078ca079afc2473363ed7072e86e871277b157`, mientras que [overlay.json de sys5_native_review](../../../rom_hacking/v94_rc13d_layout/sys5_native_review/overlay.json) fija como PNG de entrada `ac90dc5947f6f4ba583640c67c4f25db76c3b7a3f555f5ded8a87ef76a04d459`. No se puede afirmar que sean la misma revisión sin cotejar los archivos reales. El delta ya publicado permanece intacto. No se fusiona la rama antigua ni se alteran las cuatro texturas terminadas. Toda edición futura será nativa y respetará los aportes aprobados; para state2 solo completar el texto pendiente tras recuperar CLUT y verificar UV. No hay PNG ni binarios nuevos en esta conciliación.
