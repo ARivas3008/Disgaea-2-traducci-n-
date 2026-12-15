@@ -1,0 +1,75 @@
+{
+  "version": "RC13D-P15I experimental",
+  "source_iso_sha256": "9f224fe8c0c501b2b10b15a11769b7828f4535cf5a2794c824ab803150e09c1d",
+  "target_iso_sha256": "9c06c96e0c4afba907d710833222ac8eb5be2148f3b9ea7a229c93e57df1b5bb",
+  "iso_bytes": 862767104,
+  "overlays": [
+    {
+      "source_sha256": "868cd446e82806c6c027957f7b50336eadeb06f8c15e79b98f6d49486f28849a",
+      "target_sha256": "2d48f6f8ffa301751a123ba82ef147acaa9c3435e5a67639bf54f8748d3261ac",
+      "source_bytes": 4954653,
+      "target_bytes": 4954670,
+      "delta": "p15i_00.d2p.gz",
+      "name": "START P15I",
+      "offset": 511639552,
+      "size_offset": 52920,
+      "capacity": 5012594,
+      "source_size_value": 4954653,
+      "size_value": 4954670,
+      "delta_sha256": "79c92f8d97e0085fbaf7e30787b7a7ef9fab8bfb54b86035fd27826381268fb3"
+    },
+    {
+      "source_sha256": "b42a7606cbe0e469bcdb781a82397a1aac9e205dc66ad600630e78717b28ce9d",
+      "target_sha256": "42178d083f9aca21cf968c3da325e41dcce4db53af8756c2fd290da67b924fdb",
+      "source_bytes": 3713152,
+      "target_bytes": 3713152,
+      "delta": "p15i_01.d2p.gz",
+      "name": "EBOOT P15I",
+      "offset": 859052032,
+      "size_offset": 0,
+      "capacity": 0,
+      "source_size_value": 0,
+      "size_value": 0,
+      "delta_sha256": "e47ec5f661d887c0080a5e44c8382d699c8ea9122c664e51f4efc640b34c2067"
+    }
+  ],
+  "db": {
+    "id": 175,
+    "before": "81a056657220616c63616e6365",
+    "after": "81a04d6f737472617220616c63616e6365206465206d6f76696d69656e746f",
+    "unchanged_members": 20
+  },
+  "mips": [
+    {
+      "va": "088da72c",
+      "before": "24020054",
+      "after": "240200c2"
+    },
+    {
+      "va": "0890a474",
+      "before": "24470008",
+      "after": "2447ffc3"
+    }
+  ],
+  "geometry": {
+    "right_edge": 461,
+    "hint_advance": 194,
+    "hint_box_x": 251,
+    "hint_box_width": 210,
+    "hint_text_x": 259,
+    "combo_left": 15,
+    "combo_box_max": 171,
+    "min_gap": 65,
+    "combo_cases": 255,
+    "combo_min_internal_margin": 14
+  },
+  "qa": {
+    "clean_install": true,
+    "go_pass": 8,
+    "go_skip": 1,
+    "ppsspp_target_screen": false,
+    "dlc_runtime": false,
+    "windows_runtime": false
+  },
+  "release_allowed": false
+}

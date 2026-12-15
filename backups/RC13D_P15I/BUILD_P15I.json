@@ -1,0 +1,40 @@
+{
+  "version": "RC13D-P15I experimental",
+  "exe": {
+    "bytes": 31213568,
+    "sha256": "a05948eb35561f3d091aeda5be0f703035c0738d4ee180f70fda0f1982c1ffdd"
+  },
+  "zip": {
+    "bytes": 29124318,
+    "sha256": "4375910c39b74e8f4b665f2381dba8a7a01b8298caab3aa3dbe754bde59eaea3",
+    "members": 82,
+    "deltas": 45
+  },
+  "qa": {
+    "clean_install": true,
+    "go_pass": 8,
+    "go_skip": 1,
+    "ppsspp_target_screen": false,
+    "dlc_runtime": false,
+    "windows_runtime": false
+  },
+  "geometry": {
+    "right_edge": 461,
+    "hint_advance": 194,
+    "hint_box_x": 251,
+    "hint_box_width": 210,
+    "hint_text_x": 259,
+    "combo_left": 15,
+    "combo_box_max": 171,
+    "min_gap": 65,
+    "combo_cases": 255,
+    "combo_min_internal_margin": 14
+  },
+  "source_p15h": "9f224fe8c0c501b2b10b15a11769b7828f4535cf5a2794c824ab803150e09c1d",
+  "output_iso": "9c06c96e0c4afba907d710833222ac8eb5be2148f3b9ea7a229c93e57df1b5bb",
+  "github": {
+    "new_deltas_published": 2,
+    "complete_archive_uploaded": false
+  },
+  "release_allowed": false
+}
