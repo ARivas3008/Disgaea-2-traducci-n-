@@ -1,0 +1,228 @@
+{
+  "version": "RC13D-P15N experimental",
+  "source_iso_sha256": "97de8b679cba7cec4a0f8b666d205d631f209dd6afadd3eff3caade14e033cd0",
+  "target_iso_sha256": "17bcb4e90fc230ad3d98b5a0f060519174ac4b29783fd15aa22212620abffb91",
+  "iso_bytes": 862767104,
+  "overlays": [
+    {
+      "source_sha256": "78ab3d5ef19ffaaf0c2dd7d8f3d855c14a4a83cf7fe46c52bf776f69b38a5554",
+      "target_sha256": "4b06feb7cff326c61842e8fd60952e010b0d7b7e643facc3867489fa1284363c",
+      "source_bytes": 4954663,
+      "target_bytes": 4954676,
+      "delta": "p15n_00.d2p.gz",
+      "name": "START P15N",
+      "offset": 511639552,
+      "size_offset": 52920,
+      "capacity": 5012594,
+      "source_size_value": 4954663,
+      "size_value": 4954676,
+      "delta_sha256": "3e6b53c5ebbb9805a1fb42b291e052f2d63905b93d57819a0e9fa55f3cd1fde8"
+    },
+    {
+      "source_sha256": "2859e04a94a1ac2ee3d8dc8f9409e680e8dee8d3b6b2a386689241d3c29899fd",
+      "target_sha256": "ae20d096296a92326278d580efa27d9946ed9bcf4b038245296733131aa72544",
+      "source_bytes": 3713152,
+      "target_bytes": 3713152,
+      "delta": "p15n_01.d2p.gz",
+      "name": "EBOOT P15N",
+      "offset": 859052032,
+      "size_offset": 0,
+      "capacity": 0,
+      "source_size_value": 0,
+      "size_value": 0,
+      "delta_sha256": "2b9c7aa268b1d5a41e5976f5d7db194d3e0aca2452afd67a654f5cc20a6f7ce0"
+    }
+  ],
+  "db_changes": [
+    {
+      "id": 40,
+      "before": "20636f6e7365677569646f2121",
+      "after": "20f054456e20747520706f64657221",
+      "before_bytes": 13,
+      "after_bytes": 15
+    },
+    {
+      "id": 226,
+      "before": "20636f6e7365677569646f2121",
+      "after": "20f054456e20747520706f64657221",
+      "before_bytes": 13,
+      "after_bytes": 15
+    },
+    {
+      "id": 68,
+      "before": "206861206c6c656761646f2c20f0547065726f206e6f207469656e6573206573706163696f2121",
+      "after": "206861206c6c656761646f2e20f0544e6f207469656e657320736974696f21",
+      "before_bytes": 39,
+      "after_bytes": 31
+    }
+  ],
+  "shared_marker_table": {
+    "address": "0x88f187c",
+    "count": 215,
+    "attack_unique": 85,
+    "item_unique": 130,
+    "bytes": 430,
+    "first_base": 283,
+    "format": "uint8 ID delta; uint8 width minus 100",
+    "old_attack_widths_preserved": true
+  },
+  "copy_compaction": {
+    "start": "0x88f1848",
+    "end_exclusive": "0x88f1aa4",
+    "copy_bytes": 225,
+    "copy_words": 56,
+    "copy_tail_bytes": 1,
+    "external_direct_incoming": 0,
+    "aligned_pointer_hits": 0,
+    "helper": "0x88f1a2c",
+    "copy_words_hex": [
+      "26060040",
+      "02403821",
+      "24050038",
+      "8ce40000",
+      "acc40000",
+      "24e70004",
+      "24a5ffff",
+      "1ca0fffb",
+      "24c60004",
+      "90e30000",
+      "a0c30000",
+      "0a23c6a9",
+      "00000000"
+    ],
+    "helper_words_hex": [
+      "27bdfff0",
+      "afbf000c",
+      "06a1000d",
+      "02602021",
+      "10800004",
+      "24110000",
+      "0e24854c",
+      "00000000",
+      "00408821",
+      "0e24854c",
+      "264400b8",
+      "24420011",
+      "0222082a",
+      "0041880b",
+      "10000007",
+      "26220010",
+      "0e2448e8",
+      "00000000",
+      "24420010",
+      "284100a4",
+      "240300a4",
+      "0061100b",
+      "8fbf000c",
+      "03e00008",
+      "27bd0010"
+    ]
+  },
+  "edits": [
+    {
+      "va": "0x89215b4",
+      "before": "3c090892",
+      "after": "3c09088f"
+    },
+    {
+      "va": "0x89215b8",
+      "before": "352915f0",
+      "after": "3529187c"
+    },
+    {
+      "va": "0x89215bc",
+      "before": "240a0055",
+      "after": "240a00d7"
+    },
+    {
+      "va": "0x88f17fc",
+      "before": "02602021",
+      "after": "0e23c68b"
+    },
+    {
+      "va": "0x88f1800",
+      "before": "0e2448e8",
+      "after": "00000000"
+    },
+    {
+      "va": "0x88f1804",
+      "before": "241100a4",
+      "after": "00408821"
+    },
+    {
+      "va": "0x88f1808",
+      "before": "24430010",
+      "after": "0a23c607"
+    },
+    {
+      "va": "0x88f180c",
+      "before": "286100a5",
+      "after": "00000000"
+    },
+    {
+      "va": "0x88f1810",
+      "before": "14200002",
+      "after": "00000000"
+    },
+    {
+      "va": "0x88f1814",
+      "before": "00000000",
+      "after": "00000000"
+    },
+    {
+      "va": "0x88f1818",
+      "before": "00608821",
+      "after": "00000000"
+    },
+    {
+      "va": "0x88f1424",
+      "before": "0e2448e8",
+      "after": "0e24854c"
+    },
+    {
+      "va": "0x88f1434",
+      "before": "0e2448e8",
+      "after": "0e2448a0"
+    },
+    {
+      "va": "0x88f143c",
+      "before": "26e4000e",
+      "after": "26e40011"
+    },
+    {
+      "va": "0x88f1470",
+      "before": "26e3000e",
+      "after": "26e30011"
+    }
+  ],
+  "geometry": {
+    "two_line_centered_calls": 44,
+    "two_line_fixed_position_calls": 52,
+    "single_line_calls": 3,
+    "icon_allowance_max_px": 17,
+    "frame_padding_total": 16,
+    "all_item_name_advance_min": 24,
+    "all_item_name_advance_max": 249,
+    "single_line_max_widths": {
+      "51": 331,
+      "68": 447,
+      "69": 353
+    },
+    "unknown_marker_fallback": "nominal",
+    "dynamic_shop_embedded_marker_pending": true
+  },
+  "qa": {
+    "go_pass": 18,
+    "go_skip": 1,
+    "name_measure_cases": 980,
+    "centered_measure_cases": 1824,
+    "copy_cases": 32,
+    "marker_edges": 9,
+    "fixed_fallback_cases": 4,
+    "full_install": true,
+    "ppsspp": false,
+    "windows_runtime": false,
+    "dlc_real": false,
+    "release_allowed": false
+  }
+}
