@@ -1,0 +1,29 @@
+{
+  "version": "RC13D-P15L experimental",
+  "exe": {
+    "bytes": 31220224,
+    "sha256": "e1320f80b2d6aa47dc09f70d01926892dbcb7285c210a0d2add4e17b71b70a04"
+  },
+  "zip": {
+    "bytes": 29154015,
+    "sha256": "712f2ff299907646b83daf7bd3bd5b1033188d669b60fd36bff0c50972cd3fea",
+    "members": 100,
+    "deltas": 49
+  },
+  "source_p15k": "c5fa5e4112621572ac666ff8ece98f6b1142b4305e12465cc590da5a19fb8245",
+  "output_iso": "0016dc08ceacfe16597a12187a3d3f707e9612ab381951b83e29ef206e994d25",
+  "qa": {
+    "full_install": true,
+    "runtime_certified": false,
+    "release_allowed": false,
+    "go_pass": 14,
+    "go_skip": 1,
+    "output_hash_verified": true,
+    "windows_cross_build": true
+  },
+  "github": {
+    "new_delta_published": true,
+    "full_archive_uploaded": false
+  },
+  "release_allowed": false
+}

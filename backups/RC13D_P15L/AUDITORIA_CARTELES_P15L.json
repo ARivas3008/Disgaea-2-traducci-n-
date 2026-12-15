@@ -1,0 +1,120 @@
+{
+  "base": "c5fa5e4112621572ac666ff8ece98f6b1142b4305e12465cc590da5a19fb8245",
+  "elf_sha256": "9d06ae819b5d920fcc162e6bc17c1baaa4e84cfee6f85dfb14cf52356c775df9",
+  "resources": {
+    "frame": {
+      "file": "START_JP.LZS/waku.txp",
+      "dimensions": [
+        256,
+        256
+      ],
+      "bytes": 33808,
+      "unchanged_from_jp": true,
+      "filename_va": "0x0897208c",
+      "loader_call": "0x0882924c",
+      "loader": "0x08914520",
+      "descriptor": "0x08cd6ea8",
+      "initialize_call": "0x08829260",
+      "nine_piece_draw": "0x088341a4"
+    },
+    "background": {
+      "file": "START_VM_JP.LZS/wbg.txp",
+      "descriptor": "0x08cd6e70"
+    },
+    "shop_background": {
+      "file": "START_VM_JP.LZS/wbg06.txp",
+      "descriptor": "0x08cd6b7c"
+    },
+    "hud": {
+      "descriptor": "0x08cd6dc8",
+      "exact_texture_file": "not proven",
+      "low_level_draw": [
+        "0x08833ba0",
+        "0x08833e5c"
+      ]
+    },
+    "skill_text": {
+      "file": "START_JP.LZS/magic.dat",
+      "records": 372,
+      "stride": 112,
+      "name_offset": 10,
+      "name_capacity": 23,
+      "lookup": "0x088f4c10",
+      "copy": "0x088d37c4",
+      "buffer": "0x08cd717c",
+      "measure": "0x088c19e4",
+      "frame_draw": "0x088c1a1c",
+      "text_draw": "0x088c1a50"
+    },
+    "db": {
+      "file": "START_JP.LZS/InProgramTxtDB.dat",
+      "lookup": "0x08912158"
+    },
+    "font": {
+      "metrics": "fontB.ftd",
+      "mapping": "fontB.fnt",
+      "atlases": [
+        "FontB0000.txp",
+        "FontB0001.txp"
+      ],
+      "proportional": "0x08912280"
+    }
+  },
+  "constructors": [
+    {
+      "va": "0x088a734c",
+      "family": "waku_principal",
+      "direct_calls": 283
+    },
+    {
+      "va": "0x088a76d0",
+      "family": "waku_variante_8px",
+      "direct_calls": 1
+    },
+    {
+      "va": "0x088a7a60",
+      "family": "waku_variante_3_piezas",
+      "direct_calls": 27
+    },
+    {
+      "va": "0x088a7bec",
+      "family": "hud_08cd6dc8",
+      "direct_calls": 55
+    },
+    {
+      "va": "0x088a7c90",
+      "family": "hud_08cd6dc8_variante",
+      "direct_calls": 1
+    }
+  ],
+  "confirmed_and_candidate_examples": {
+    "143399452": "Cartel superior de ataque: magic.dat, buffer 08cd717c",
+    "143450284": "Panel de habilidad/objetivo: requiere verificación de pantalla",
+    "143501140": "Aviso de alcance, rama A",
+    "143697032": "Bonificación de combo",
+    "143753356": "Cabecera dinámica de tienda",
+    "143791336": "Ayuda musical: helper P15K"
+  },
+  "inventory": {
+    "calls": 367,
+    "other_calls_not_classified": 361,
+    "tsv_sha256": "834cb16eac7efb534219a36578dd40f0752678e43d1940960ebff58402fccbf7",
+    "scan_reproduced_locally": true
+  },
+  "attack": {
+    "literal": 285,
+    "marker": 87,
+    "unique_marker_ids": 85,
+    "widths": [
+      28,
+      263
+    ],
+    "box_widths": [
+      44,
+      279
+    ],
+    "mips_combined": 372,
+    "marker_dispatch": 10010
+  },
+  "limitations": "Static direct calls only; nearby lookups do not prove dataflow. Unknown texture name and indirect entry references require runtime confirmation."
+}

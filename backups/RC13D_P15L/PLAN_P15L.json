@@ -1,0 +1,52 @@
+{
+  "version": "RC13D-P15L experimental",
+  "source_iso_sha256": "c5fa5e4112621572ac666ff8ece98f6b1142b4305e12465cc590da5a19fb8245",
+  "target_iso_sha256": "0016dc08ceacfe16597a12187a3d3f707e9612ab381951b83e29ef206e994d25",
+  "iso_bytes": 862767104,
+  "overlays": [
+    {
+      "source_sha256": "9d06ae819b5d920fcc162e6bc17c1baaa4e84cfee6f85dfb14cf52356c775df9",
+      "target_sha256": "87962c6212fb1741c69e97aff75feee9d7ec77c849fffe646353d4abcd04820f",
+      "source_bytes": 3713152,
+      "target_bytes": 3713152,
+      "delta": "p15l_00.d2p.gz",
+      "name": "EBOOT P15L",
+      "offset": 859052032,
+      "size_offset": 0,
+      "capacity": 0,
+      "source_size_value": 0,
+      "size_value": 0,
+      "delta_sha256": "69b8e2c52e78b7e9a857dd284804e3a8c01a6eb08987ff277ae9bbf2fbf2bb0c"
+    }
+  ],
+  "attack_measure": {
+    "site": "0x088c19e4",
+    "before": "0e2448e8",
+    "after": "0e24854c",
+    "helper": "0x08921530",
+    "exclusive_end": "0x089216c0",
+    "table": "0x089215f0",
+    "code_bytes": 192,
+    "table_bytes": 170,
+    "payload_bytes": 362,
+    "available_bytes": 400,
+    "external_direct_incoming": 0,
+    "aligned_raw_pointer_hits": 0,
+    "mips_records": 372,
+    "all_marker_ids": 10000,
+    "malformed_markers": 10,
+    "min_width": 44,
+    "max_width": 279,
+    "legacy_unknown_marker_fallback": true,
+    "marker_width_table_format": "85 sorted pairs of uint8 ID delta from 283, uint8 width-100"
+  },
+  "qa": {
+    "full_install": true,
+    "runtime_certified": false,
+    "release_allowed": false,
+    "go_pass": 14,
+    "go_skip": 1,
+    "output_hash_verified": true,
+    "windows_cross_build": true
+  }
+}
