@@ -1,0 +1,101 @@
+{
+  "version": "RC13D-P15V experimental",
+  "source_iso_sha256": "e259e31ab9561102168dd0684f38937e50d6aa0f5d331c051a52db7948aa9e4a",
+  "target_iso_sha256": "6747f00ebeb41449669f350ad2641ec0ad1d1fddfcfa93dac38e19295a810f13",
+  "iso_bytes": 862767104,
+  "overlays": [
+    {
+      "source_sha256": "f688e309849278e51aff653b8a962e6c47a81e177f6865c74d75bfd54314ec81",
+      "target_sha256": "26e79d69342eeb9d37d9d15027917026840fb1714bedfdcf028a4cd6df604b3a",
+      "source_bytes": 3713152,
+      "target_bytes": 3713152,
+      "delta": "p15v_00.d2p.gz",
+      "name": "EBOOT P15V",
+      "offset": 859052032,
+      "size_offset": 0,
+      "capacity": 0,
+      "source_size_value": 0,
+      "size_value": 0,
+      "delta_sha256": "6de7d27302768c29621d5c1d5e258aab7bb3efa601cf2db25ff8be213511b51d"
+    }
+  ],
+  "marker_table": {
+    "address": "0x088f1874",
+    "count": 220,
+    "old_count": 215,
+    "first_base": 0,
+    "new_widths": {
+      "6": 147,
+      "7": 150,
+      "27": 138,
+      "28": 169,
+      "31": 169
+    },
+    "preserved_old_widths": true
+  },
+  "copy": {
+    "start": "0x088f1848",
+    "words": [
+      "26060040",
+      "24050038",
+      "8e440000",
+      "acc40000",
+      "26520004",
+      "24a5ffff",
+      "1ca0fffb",
+      "24c60004",
+      "92430000",
+      "0a23c6a9",
+      "a0c30000"
+    ],
+    "copied_bytes": 225,
+    "interpreter_cases": 32,
+    "uses_s2_as_source_cursor": true,
+    "s2_restored_at": "0x088f1b40"
+  },
+  "geometry": {
+    "measure_sites": [
+      "0x08926934",
+      "0x08926948"
+    ],
+    "frame": "0x08926980",
+    "draw": [
+      "0x089269b0",
+      "0x089269e8",
+      "0x08926a20",
+      "0x08926a58"
+    ],
+    "db_ids": [
+      1028,
+      59,
+      60
+    ],
+    "minimum_content_width": 72,
+    "original_minimum": 90,
+    "padding": 16,
+    "width_min": 88,
+    "width_max": 185,
+    "records": 896,
+    "marker_cases": 233,
+    "malformed_cases": 6,
+    "changed_bytes": 413
+  },
+  "qa": {
+    "go_pass": 20,
+    "go_skip": 15,
+    "full_install": true,
+    "independent_hash": true,
+    "windows_cross_build": true,
+    "windows_runtime": false,
+    "ppsspp": false,
+    "dlc_real": false,
+    "release_allowed": false
+  },
+  "source_pins": {
+    "engine.go": "8a5e9cc4fa8140f3a9b649741d8d87d5fb569fd2f590ccbdb1234245920b7192",
+    "main_windows.go": "b3bfc0206966efa792a2c9f0ded91aac223ee03f1a20c0d524c908e49a6ea89d",
+    "full_install_test.go": "c581142a30823a995877d2e0291969418c11fcef0eebd949ea659f51f50acb2e",
+    "p15v_test.go": "c6104b666634415678e56dfe492e50e5f8997b6b7c8d2619120f83e8c2651d60",
+    "assets/overlay_manifest.json": "9780775d1b2e01431d840684897f2616ecc8cf93bd0756dc24f46f1feb83c6ea"
+  }
+}
