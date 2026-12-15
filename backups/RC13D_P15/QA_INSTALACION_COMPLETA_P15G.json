@@ -1,0 +1,21 @@
+{
+  "version": "RC13D-P15G experimental",
+  "test": "TestFullOriginalInstall",
+  "result": "PASS",
+  "original_iso": {
+    "bytes": 854360064,
+    "sha256": "afe3475c3754cf1fc4170798ee36213b4434d5c4c2e585b91e3917962a6ddc55"
+  },
+  "p14_sha256_verified": "ab782b4acfaf7070f088848fe0f379c0238de2b7741cb2eaa22a0b1989904813",
+  "output_iso": {
+    "bytes": 862767104,
+    "sha256": "d594a7c2425874f00d82b18702063d370ef5ce0bea731592219a483bf91ff3c9"
+  },
+  "go_test_elapsed_seconds": 3.244,
+  "source_archive_sha256": "83752e47d1fa1ef2a0970921457fe5ffe76168b7d0437a543a5c7fd86e0f505c",
+  "actual_dlc_install": false,
+  "windows_exe_executed": false,
+  "ppsspp": false,
+  "runtime_certified": false,
+  "release_allowed": false
+}

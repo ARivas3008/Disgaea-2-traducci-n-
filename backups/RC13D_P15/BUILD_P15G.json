@@ -18,9 +18,13 @@
     "p15g_resources": 3,
     "go_tests": "4/4",
     "dlc_chain_inventory": 18,
-    "complete_iso_install": false,
+    "complete_iso_install": true,
     "ppsspp": false,
-    "windows_runtime": false
+    "windows_runtime": false,
+    "original_iso_sha256": "afe3475c3754cf1fc4170798ee36213b4434d5c4c2e585b91e3917962a6ddc55",
+    "p14_exact_sha256": "ab782b4acfaf7070f088848fe0f379c0238de2b7741cb2eaa22a0b1989904813",
+    "p15g_output_iso_sha256": "d594a7c2425874f00d82b18702063d370ef5ce0bea731592219a483bf91ff3c9",
+    "full_install_test": "PASS via Go source engine on Linux; no DLC"
   },
   "build": "Go 1.23.2, CGO_ENABLED=0; original->RC12P->26 exact P14 spans->SHA P14 gate->3 P15G deltas; optional DLC P14",
   "release_allowed": false,
@@ -28,6 +32,8 @@
     "p15g_deltas_published": 3,
     "full_binary_archive_uploaded": false,
     "exe_uploaded": false,
-    "reason": "Connector cannot transfer the large locally generated binary archives directly; complete ZIP provided in chat."
+    "reason": "Connector cannot transfer the large locally generated binary archives directly; complete ZIP provided in chat.",
+    "binary_deltas_published": 5,
+    "binary_deltas_expected": 41
   }
 }
