@@ -1,0 +1,590 @@
+{
+  "version": "RC13D-P15K experimental",
+  "source_iso_sha256": "174e7e8a24edb9eee9ac16f589936bbbb4d3b32e1398d429e2512c3e1a8ddc7d",
+  "target_iso_sha256": "c5fa5e4112621572ac666ff8ece98f6b1142b4305e12465cc590da5a19fb8245",
+  "iso_bytes": 862767104,
+  "overlays": [
+    {
+      "source_sha256": "2d48f6f8ffa301751a123ba82ef147acaa9c3435e5a67639bf54f8748d3261ac",
+      "target_sha256": "78ab3d5ef19ffaaf0c2dd7d8f3d855c14a4a83cf7fe46c52bf776f69b38a5554",
+      "source_bytes": 4954670,
+      "target_bytes": 4954663,
+      "delta": "p15k_00.d2p.gz",
+      "name": "START P15K",
+      "offset": 511639552,
+      "size_offset": 52920,
+      "capacity": 5012594,
+      "source_size_value": 4954670,
+      "size_value": 4954663,
+      "delta_sha256": "94290884c0a55e0213fdc9c296d06e706ce21e7cd38d75563c729a85061eb851"
+    },
+    {
+      "source_sha256": "953ebdea2bd904c3ac1b41a37a5ee3999b453719f241cbb4728c58b2bc6b03d6",
+      "target_sha256": "9d06ae819b5d920fcc162e6bc17c1baaa4e84cfee6f85dfb14cf52356c775df9",
+      "source_bytes": 3713152,
+      "target_bytes": 3713152,
+      "delta": "p15k_01.d2p.gz",
+      "name": "EBOOT P15K",
+      "offset": 859052032,
+      "size_offset": 0,
+      "capacity": 0,
+      "source_size_value": 0,
+      "size_value": 0,
+      "delta_sha256": "35e08322886ef1ae325bddd1a7016b0d003e97010bdcda7f52373131707b0149"
+    }
+  ],
+  "db_changes": [
+    {
+      "id": 933,
+      "before": "45736375636861207475732074656d6173206f20656c696765206df044736963612064656c204d756e646f206465206c6f73204f626a65746f732e",
+      "after": "457363756368612074656d617320636f6d707261646f73206f20616a75737461206c61206df044736963612064656c204d756e646f206465206c6f73204f626a65746f732e"
+    },
+    {
+      "id": 941,
+      "before": "4df044736963612064656c204d2e204f626a2e",
+      "after": "42474d2064656c204d756e646f206465206c6f73204f626a65746f73"
+    }
+  ],
+  "music": {
+    "offset": 24,
+    "capacity": 24,
+    "before": "416c20617a61720000000000000000000000000000000000",
+    "after": "526570726f6475636369f0436e20616c6561746f72696100",
+    "records": 86
+  },
+  "unchanged_start_members": 19,
+  "changed_elf_bytes": 266,
+  "mips_edits": [
+    {
+      "va": "0x8920538",
+      "before": "0e2448e8",
+      "after": "00402021"
+    },
+    {
+      "va": "0x892053c",
+      "before": "00402021",
+      "after": "2402007c"
+    },
+    {
+      "va": "0x8920700",
+      "before": "0e2448e8",
+      "after": "0e2448a0"
+    },
+    {
+      "va": "0x8921788",
+      "before": "24070087",
+      "after": "240700a6"
+    },
+    {
+      "va": "0x892184c",
+      "before": "24060087",
+      "after": "240600a6"
+    },
+    {
+      "va": "0x8921850",
+      "before": "240400a0",
+      "after": "240400be"
+    },
+    {
+      "va": "0x892186c",
+      "before": "240400a0",
+      "after": "240400be"
+    },
+    {
+      "va": "0x8921890",
+      "before": "240400a0",
+      "after": "240400be"
+    },
+    {
+      "va": "0x8921a58",
+      "before": "240400a0",
+      "after": "240400be"
+    },
+    {
+      "va": "0x8921a78",
+      "before": "240400a0",
+      "after": "240400be"
+    },
+    {
+      "va": "0x892185c",
+      "before": "2407012d",
+      "after": "2407010f"
+    },
+    {
+      "va": "0x8921878",
+      "before": "2407012d",
+      "after": "2407010f"
+    },
+    {
+      "va": "0x8921a64",
+      "before": "2407012d",
+      "after": "2407010f"
+    },
+    {
+      "va": "0x8921a84",
+      "before": "2407012d",
+      "after": "2407010f"
+    },
+    {
+      "va": "0x89218ac",
+      "before": "240400a8",
+      "after": "240400c6"
+    },
+    {
+      "va": "0x8921abc",
+      "before": "240400a8",
+      "after": "240400c6"
+    },
+    {
+      "va": "0x8921afc",
+      "before": "240400a8",
+      "after": "240400c6"
+    },
+    {
+      "va": "0x8921c94",
+      "before": "240400a8",
+      "after": "240400c6"
+    },
+    {
+      "va": "0x8921860",
+      "before": "2408002c",
+      "after": "24080037"
+    },
+    {
+      "va": "0x8921870",
+      "before": "2405004f",
+      "after": "2405005e"
+    },
+    {
+      "va": "0x892190c",
+      "before": "24050111",
+      "after": "240500c6"
+    },
+    {
+      "va": "0x8921910",
+      "before": "24060040",
+      "after": "24060050"
+    },
+    {
+      "va": "0x8921948",
+      "before": "240600ae",
+      "after": "240600c6"
+    },
+    {
+      "va": "0x892194c",
+      "before": "24070055",
+      "after": "24070062"
+    },
+    {
+      "va": "0x8921960",
+      "before": "24090113",
+      "after": "24090100"
+    },
+    {
+      "va": "0x89219fc",
+      "before": "0e20d069",
+      "after": "00000000"
+    },
+    {
+      "va": "0x8921a50",
+      "before": "0e20d069",
+      "after": "00000000"
+    },
+    {
+      "va": "0x8921a5c",
+      "before": "2405006c",
+      "after": "24050075"
+    },
+    {
+      "va": "0x8921a68",
+      "before": "2408002c",
+      "after": "24080037"
+    },
+    {
+      "va": "0x8921a7c",
+      "before": "24050080",
+      "after": "24050098"
+    },
+    {
+      "va": "0x8921ac0",
+      "before": "24050071",
+      "after": "2405007a"
+    },
+    {
+      "va": "0x8921b00",
+      "before": "24050071",
+      "after": "2405007a"
+    },
+    {
+      "va": "0x8921ba4",
+      "before": "2405012f",
+      "after": "240500c6"
+    },
+    {
+      "va": "0x8921bc0",
+      "before": "2405014d",
+      "after": "240500c6"
+    },
+    {
+      "va": "0x8921ba8",
+      "before": "24060071",
+      "after": "2406008a"
+    },
+    {
+      "va": "0x8921bc4",
+      "before": "24060071",
+      "after": "2406008a"
+    },
+    {
+      "va": "0x8921c98",
+      "before": "24050086",
+      "after": "2405009c"
+    },
+    {
+      "va": "0x8921c44",
+      "before": "2c410027",
+      "after": "2c410041"
+    },
+    {
+      "va": "0x8921cc0",
+      "before": "0e2448e8",
+      "after": "0e2448a0"
+    },
+    {
+      "va": "0x8921444",
+      "before": "27bdffa0",
+      "after": "00045040"
+    },
+    {
+      "va": "0x8921448",
+      "before": "afbf001c",
+      "after": "01445021"
+    },
+    {
+      "va": "0x892144c",
+      "before": "afb50018",
+      "after": "000a5080"
+    },
+    {
+      "va": "0x8921450",
+      "before": "afb40014",
+      "after": "01445021"
+    },
+    {
+      "va": "0x8921454",
+      "before": "afb30010",
+      "after": "000a50c0"
+    },
+    {
+      "va": "0x8921458",
+      "before": "afb2000c",
+      "after": "3c0208ce"
+    },
+    {
+      "va": "0x892145c",
+      "before": "afb10008",
+      "after": "8c4251c0"
+    },
+    {
+      "va": "0x8921460",
+      "before": "00041040",
+      "after": "004a5021"
+    },
+    {
+      "va": "0x8921464",
+      "before": "00441021",
+      "after": "254a0028"
+    },
+    {
+      "va": "0x8921468",
+      "before": "00021080",
+      "after": "00c02021"
+    },
+    {
+      "va": "0x892146c",
+      "before": "00441021",
+      "after": "00e02821"
+    },
+    {
+      "va": "0x8921470",
+      "before": "000220c0",
+      "after": "01003021"
+    },
+    {
+      "va": "0x8921474",
+      "before": "01208821",
+      "after": "3c070897"
+    },
+    {
+      "va": "0x8921478",
+      "before": "afb00004",
+      "after": "24e73fa4"
+    },
+    {
+      "va": "0x892147c",
+      "before": "3c0208ce",
+      "after": "01404021"
+    },
+    {
+      "va": "0x8921480",
+      "before": "8c4251c0",
+      "after": "24090008"
+    },
+    {
+      "va": "0x8921484",
+      "before": "00a0a821",
+      "after": "00005021"
+    },
+    {
+      "va": "0x8921488",
+      "before": "2623000f",
+      "after": "3c023f80"
+    },
+    {
+      "va": "0x892148c",
+      "before": "00441021",
+      "after": "44826000"
+    },
+    {
+      "va": "0x8921490",
+      "before": "0075082a",
+      "after": "46006346"
+    },
+    {
+      "va": "0x8921494",
+      "before": "00c0a021",
+      "after": "0a22a138"
+    },
+    {
+      "va": "0x8921498",
+      "before": "00e09821",
+      "after": "00000000"
+    },
+    {
+      "va": "0x89214b0",
+      "before": "34638889",
+      "after": "27bdfff0"
+    },
+    {
+      "va": "0x89214b4",
+      "before": "00690018",
+      "after": "afbf000c"
+    },
+    {
+      "va": "0x89214b8",
+      "before": "3c070897",
+      "after": "afb00008"
+    },
+    {
+      "va": "0x89214bc",
+      "before": "000947c2",
+      "after": "00808021"
+    },
+    {
+      "va": "0x89214c0",
+      "before": "02912021",
+      "after": "0e2448a0"
+    },
+    {
+      "va": "0x89214c4",
+      "before": "02602821",
+      "after": "00000000"
+    },
+    {
+      "va": "0x89214c8",
+      "before": "3c033f80",
+      "after": "2c4801ab"
+    },
+    {
+      "va": "0x89214cc",
+      "before": "44836000",
+      "after": "15000002"
+    },
+    {
+      "va": "0x89214d0",
+      "before": "00001810",
+      "after": "24470010"
+    },
+    {
+      "va": "0x89214d4",
+      "before": "00691821",
+      "after": "240701ba"
+    },
+    {
+      "va": "0x89214d8",
+      "before": "000318c3",
+      "after": "24040013"
+    },
+    {
+      "va": "0x89214dc",
+      "before": "00684021",
+      "after": "240500ed"
+    },
+    {
+      "va": "0x89214e0",
+      "before": "00081900",
+      "after": "3406bef8"
+    },
+    {
+      "va": "0x89214e4",
+      "before": "00681823",
+      "after": "24080017"
+    },
+    {
+      "va": "0x89214e8",
+      "before": "02a31823",
+      "after": "0e229cd3"
+    },
+    {
+      "va": "0x89214ec",
+      "before": "00832023",
+      "after": "24090008"
+    },
+    {
+      "va": "0x89214f0",
+      "before": "00081840",
+      "after": "3c023f80"
+    },
+    {
+      "va": "0x89214f4",
+      "before": "00431021",
+      "after": "44826000"
+    },
+    {
+      "va": "0x89214f8",
+      "before": "02403021",
+      "after": "3c0708c5"
+    },
+    {
+      "va": "0x89214fc",
+      "before": "24e73fa4",
+      "after": "02004021"
+    },
+    {
+      "va": "0x8921500",
+      "before": "24480028",
+      "after": "2404001b"
+    },
+    {
+      "va": "0x8921504",
+      "before": "46006346",
+      "after": "240500f2"
+    },
+    {
+      "va": "0x8921508",
+      "before": "24090008",
+      "after": "3406bf5c"
+    },
+    {
+      "va": "0x892150c",
+      "before": "0e22a138",
+      "after": "24e75bd0"
+    },
+    {
+      "va": "0x8921510",
+      "before": "00005021",
+      "after": "46006346"
+    },
+    {
+      "va": "0x8921514",
+      "before": "10000062",
+      "after": "24090008"
+    },
+    {
+      "va": "0x8921518",
+      "before": "8fbf001c",
+      "after": "0e22a138"
+    },
+    {
+      "va": "0x892151c",
+      "before": "0e2045be",
+      "after": "00005021"
+    },
+    {
+      "va": "0x8921520",
+      "before": "02002021",
+      "after": "8fbf000c"
+    },
+    {
+      "va": "0x8921524",
+      "before": "00021900",
+      "after": "8fb00008"
+    },
+    {
+      "va": "0x8921528",
+      "before": "00621823",
+      "after": "03e00008"
+    },
+    {
+      "va": "0x892152c",
+      "before": "00151023",
+      "after": "27bd0010"
+    },
+    {
+      "va": "0x89207d0",
+      "before": "0e244579",
+      "after": "0e24852c"
+    },
+    {
+      "va": "0x89207f0",
+      "before": "0e244579",
+      "after": "0e24852c"
+    },
+    {
+      "va": "0x8920808",
+      "before": "0e244579",
+      "after": "0e24852c"
+    },
+    {
+      "va": "0x892102c",
+      "before": "0e244579",
+      "after": "0e24852c"
+    },
+    {
+      "va": "0x8921e04",
+      "before": "0e244579",
+      "after": "0e24852c"
+    }
+  ],
+  "geometry": {
+    "list_x": 19,
+    "list_width": 166,
+    "list_right": 185,
+    "details_x": 190,
+    "details_width": 271,
+    "details_right": 461,
+    "body_text_x": 198,
+    "top_y": 59,
+    "lower_y": 117,
+    "panel_height": 55,
+    "top_rows": [
+      64,
+      80,
+      98
+    ],
+    "lower_rows": [
+      122,
+      138,
+      156
+    ],
+    "max_title_advance": 256,
+    "max_list_name_advance": 138,
+    "shura_label_advance": 247,
+    "control_box_y_min": 175,
+    "menu_width": 140,
+    "tooltip_advance": 416,
+    "tooltip_box_width": 432,
+    "tooltip_origin": 19,
+    "tip_helper": "0x89214b0",
+    "title_helper": "0x8921444"
+  },
+  "status": {
+    "full_install": true,
+    "go_pass": 12,
+    "go_skip": 1,
+    "runtime_certified": false,
+    "ppsspp_music": false,
+    "dlc_test": false,
+    "release_allowed": false
+  }
+}

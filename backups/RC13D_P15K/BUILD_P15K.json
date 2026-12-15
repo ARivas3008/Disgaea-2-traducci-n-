@@ -1,0 +1,30 @@
+{
+  "version": "RC13D-P15K experimental",
+  "exe": {
+    "bytes": 31218176,
+    "sha256": "f80b9b948b55486a28b6eb5d14a37541c4bc3e699d2a2f31a12047499af69bce"
+  },
+  "zip": {
+    "bytes": 29133896,
+    "sha256": "a0fe1ff9f4ae7d888659ea0694855233bf04608f1af985800253cd86bc3c2d32",
+    "members": 91,
+    "deltas": 48
+  },
+  "source_p15j": "174e7e8a24edb9eee9ac16f589936bbbb4d3b32e1398d429e2512c3e1a8ddc7d",
+  "output_iso": "c5fa5e4112621572ac666ff8ece98f6b1142b4305e12465cc590da5a19fb8245",
+  "qa": {
+    "full_install": true,
+    "go_pass": 12,
+    "go_skip": 1,
+    "runtime_certified": false,
+    "ppsspp_music": false,
+    "dlc_test": false,
+    "release_allowed": false
+  },
+  "rebuild_script_sha256": "a494372e1d86b5f8defc0032699c75e28efc9c48a9ec3176ca578d45718cd3f2",
+  "github": {
+    "new_deltas_published": 2,
+    "full_archive_uploaded": false
+  },
+  "release_allowed": false
+}
