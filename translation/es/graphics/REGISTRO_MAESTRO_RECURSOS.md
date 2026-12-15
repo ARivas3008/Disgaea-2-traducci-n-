@@ -288,3 +288,17 @@ Fuente: [registro editorial de la rama p14-texturas-manuales-20261214](https://g
 | p008_bg001(1).webp | 480×170 RGB | 2858 | 0164344a9a70f54099ddfb51e2af392884d22f6a235a236f3d5ebc256f170c85 | Corregido por el usuario |
 
 **Discrepancia sys5:** el registro editorial fija SHA-256 `bece7a20ef23197bfc4aca1bff078ca079afc2473363ed7072e86e871277b157`, mientras que [overlay.json de sys5_native_review](../../../rom_hacking/v94_rc13d_layout/sys5_native_review/overlay.json) fija como PNG de entrada `ac90dc5947f6f4ba583640c67c4f25db76c3b7a3f555f5ded8a87ef76a04d459`. No se puede afirmar que sean la misma revisión sin cotejar los archivos reales. El delta ya publicado permanece intacto. No se fusiona la rama antigua ni se alteran las cuatro texturas terminadas. Toda edición futura será nativa y respetará los aportes aprobados; para state2 solo completar el texto pendiente tras recuperar CLUT y verificar UV. No hay PNG ni binarios nuevos en esta conciliación.
+
+
+## 8. Pantalla de advertencia inicial — pendiente de identificación binaria
+
+Captura aportada por el usuario el 2026-12-14: después de NIPPON ICHI SOFTWARE PRESENTA y antes de los menús; fondo pergamino con emblema triangular y tres círculos. El texto aparece encima del fondo según el usuario. No confundir con bg001.txp ni con el prólogo ya acreditado.
+
+| Línea japonesa visible | Propuesta ES (tono arrogante) |
+|---|---|
+| テレビの前の者達へ | A quienes están frente al televisor |
+| ゲームをする時は 部屋を明るくして | Cuando jueguen, iluminen bien la habitación |
+| オレ様より テレビから離れて | y manténganse más lejos del televisor que yo. |
+| プレイするのだ！ では、いくぞ！ | ¡Jueguen así! ¡Y ahora, empecemos! |
+
+Estado: PENDIENTE_LOCALIZACION. Búsqueda literal en script/DISGAEA2_System_JP_V3.txt, script/candidates/DISGAEA2_system_text_candidates_JP.txt, rom_hacking/v93_s01/system_plan.json y translation/es/graphics/visual02/ROTULOS_EDITADOS.tsv: sin coincidencias para los fragmentos distintivos. Esto no prueba que sea una textura: puede ser texto rasterizado, recurso de animación, texto en otro banco o contenido de otra versión. Pendiente verificar la pantalla en PSP original JP, contrastar US, localizar fondo y capa textual en START/ANM/TXP u otro contenedor y certificar paleta, coordenadas y hashes. No se ha accedido a las ISO en esta intervención ni se ha editado imagen o binario. No sumar a los 107 recursos individualizados hasta identificar un recurso distinto sin duplicación.
