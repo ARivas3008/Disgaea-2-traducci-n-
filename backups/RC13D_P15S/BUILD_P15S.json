@@ -1,0 +1,40 @@
+{
+  "version": "RC13D-P15S experimental",
+  "source_p15r": "6ec83a5c1966691baaa6e78a050f1821c5d286caf89b7775bf2f9f4875f1de1c",
+  "output_iso": "de0ceb5348a3a29802328c1933ea4cb0ecab4e9f9a6c869b2e41f7bbea66f7d7",
+  "exe": {
+    "bytes": 31234560,
+    "sha256": "691a61cfe340c15668a2305aad14660b5c31c027d10924ad781552086f920795"
+  },
+  "zip": {
+    "bytes": 29225764,
+    "sha256": "f0804c8c47a272a8f5459a49cf23020fe0cb5d0b98c60ae862264db11c7bb695",
+    "members": 148,
+    "deltas": 58
+  },
+  "source_pins": {
+    "engine.go": "557b0c7cad0dad7cf89d8f7f2cfe085ce21e4fd0c73836a0f955b14a1ba38745",
+    "main_windows.go": "0d1eeb0bd9e26e242f3c89e6841ff54ce59a9c3133263b8a62ab2406ba16d78e",
+    "full_install_test.go": "b7604d2885f839c42bee99b7b7577a3926220539fa278f78ee462d051b53ee6f",
+    "p15s_test.go": "1b74aed6051cc49ee5d8f1a56aaa4e4299ff176a2a6908eb575cf13e9d3210f8",
+    "assets/overlay_manifest.json": "0541f0d436feb7e47222e05d40453a1e3545ed7309668a7bea53b7a2c928d132"
+  },
+  "qa": {
+    "go_pass": 28,
+    "go_skip": 1,
+    "full_install": true,
+    "windows_cross_build": true,
+    "windows_runtime": false,
+    "ppsspp": false,
+    "dlc_real": false,
+    "geometry_pairs": 413343,
+    "delayed_pairs": 57792,
+    "timing_cases": 256,
+    "release_allowed": false
+  },
+  "github": {
+    "new_deltas_published": 2,
+    "full_archive_uploaded": false
+  },
+  "release_allowed": false
+}

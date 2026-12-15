@@ -1,0 +1,101 @@
+{
+  "version": "RC13D-P15S experimental",
+  "source_iso_sha256": "6ec83a5c1966691baaa6e78a050f1821c5d286caf89b7775bf2f9f4875f1de1c",
+  "target_iso_sha256": "de0ceb5348a3a29802328c1933ea4cb0ecab4e9f9a6c869b2e41f7bbea66f7d7",
+  "iso_bytes": 862767104,
+  "overlays": [
+    {
+      "source_sha256": "4b06feb7cff326c61842e8fd60952e010b0d7b7e643facc3867489fa1284363c",
+      "target_sha256": "f6bd9d39ac7a74671fbe852a5bca81d1cc008fb4aae9b42b968f4b3a1bcaec2b",
+      "source_bytes": 4954676,
+      "target_bytes": 4954658,
+      "delta": "p15s_00.d2p.gz",
+      "name": "START P15S",
+      "offset": 511639552,
+      "size_offset": 52920,
+      "capacity": 5012594,
+      "source_size_value": 4954676,
+      "size_value": 4954658,
+      "delta_sha256": "4b8ad7adfd720dc2146889d23397f86fa3c02079e379d919dcfdba2b59793c32"
+    },
+    {
+      "source_sha256": "402ba3eaaa07558e70a71df3816eb83c0bd6b631c6a89c0cbbd31ad2dd3e4e79",
+      "target_sha256": "34cb8f60dd4b373b0fbf065d7621e739caf94e2e521de44f4e894b1a56806ed5",
+      "source_bytes": 3713152,
+      "target_bytes": 3713152,
+      "delta": "p15s_01.d2p.gz",
+      "name": "EBOOT P15S",
+      "offset": 859052032,
+      "size_offset": 0,
+      "capacity": 0,
+      "source_size_value": 0,
+      "size_value": 0,
+      "delta_sha256": "d4630398062c43fb9bd52be64d177b195e0fda18a098951b83a9b38ce64aef16"
+    }
+  ],
+  "geometry": {
+    "dispatcher": "0x088e6e2c",
+    "item_constructor": "0x088f1788",
+    "text_constructor": "0x088f0da4",
+    "groups": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "item_calls": 52,
+    "text_calls": 52,
+    "private_sentinels": [
+      32766,
+      32767
+    ],
+    "stack_before": 32,
+    "stack_after": 64,
+    "row_width_slots": [
+      32,
+      36,
+      40,
+      44
+    ],
+    "left_x": 19,
+    "right_edge": 461,
+    "min_gap": 6,
+    "simultaneous_max_sum": 436,
+    "right_delay_extra_ticks": 164,
+    "exposure_ticks": 90,
+    "original_delays": [
+      0,
+      10
+    ],
+    "height": 40,
+    "row_step": 48,
+    "centered_item_calls_preserved": 44,
+    "changed_words": 184,
+    "changed_elf_bytes": 466
+  },
+  "db_changes": [
+    {
+      "id": 224,
+      "before": " enviado al almacén!!",
+      "after": " ¡En el almacén!"
+    },
+    {
+      "id": 225,
+      "before": " conseguido, ¡pero no tienes espacio!!",
+      "after": " ¡Lo obtuviste, pero no cabe!"
+    }
+  ],
+  "qa": {
+    "go_pass": 28,
+    "go_skip": 1,
+    "full_install": true,
+    "windows_cross_build": true,
+    "windows_runtime": false,
+    "ppsspp": false,
+    "dlc_real": false,
+    "geometry_pairs": 413343,
+    "delayed_pairs": 57792,
+    "timing_cases": 256,
+    "release_allowed": false
+  }
+}
