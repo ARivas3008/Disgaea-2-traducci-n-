@@ -1,0 +1,398 @@
+{
+  "version": "RC13D-P15O experimental",
+  "source_iso_sha256": "17bcb4e90fc230ad3d98b5a0f060519174ac4b29783fd15aa22212620abffb91",
+  "target_iso_sha256": "1aa0e5004c75e12fbf8b64d0b9f4e640ccd258ca2677f84a673fb665b3ceb0a8",
+  "iso_bytes": 862767104,
+  "overlays": [
+    {
+      "source_sha256": "ae20d096296a92326278d580efa27d9946ed9bcf4b038245296733131aa72544",
+      "target_sha256": "6b6ae3b48b672dce60a27e7d77ff78b0180603b97f79f91cbdb7f6621cfda795",
+      "source_bytes": 3713152,
+      "target_bytes": 3713152,
+      "delta": "p15o_00.d2p.gz",
+      "name": "EBOOT P15O",
+      "offset": 859052032,
+      "size_offset": 0,
+      "capacity": 0,
+      "source_size_value": 0,
+      "size_value": 0,
+      "delta_sha256": "85c2d0963df4571879687762f7ed664dc894a0bd7d7070e1d3de167f003991aa"
+    }
+  ],
+  "edits": [
+    {
+      "va": "0x088be4a8",
+      "before": "0e2448e8",
+      "after": "0e2448a0"
+    },
+    {
+      "va": "0x089294cc",
+      "before": "0e2448e8",
+      "after": "0e2448a0"
+    },
+    {
+      "va": "0x089295e4",
+      "before": "0e2448e8",
+      "after": "0e2448a0"
+    },
+    {
+      "va": "0x08929930",
+      "before": "0e2448e8",
+      "after": "0e2448a0"
+    },
+    {
+      "va": "0x08929a80",
+      "before": "0e2448e8",
+      "after": "0e2448a0"
+    },
+    {
+      "va": "0x08929cb4",
+      "before": "0e2448e8",
+      "after": "0e2448a0"
+    },
+    {
+      "va": "0x08953c8c",
+      "before": "0e2448e8",
+      "after": "0e2448a0"
+    },
+    {
+      "va": "0x08953c80",
+      "before": "24040199",
+      "after": "2404019a"
+    },
+    {
+      "va": "0x08955988",
+      "before": "0e2448e8",
+      "after": "0e2448a0"
+    }
+  ],
+  "carteles": [
+    {
+      "measure_va": "0x088be4a8",
+      "frame_va": "0x088be4dc",
+      "lines": [
+        {
+          "db_id": 83,
+          "x_relative": 8,
+          "draw_va": "0x088be514",
+          "advance": 188
+        },
+        {
+          "db_id": 59,
+          "x_relative": 38,
+          "draw_va": "0x088be54c",
+          "advance": 11
+        },
+        {
+          "db_id": 60,
+          "x_relative": 38,
+          "draw_va": "0x088be584",
+          "advance": 16
+        }
+      ],
+      "measurement_id": 83,
+      "old_width": 449,
+      "new_width": 204,
+      "x": 138,
+      "y": 58,
+      "height": 57,
+      "min_right_margin": 8
+    },
+    {
+      "measure_va": "0x089294cc",
+      "frame_va": "0x08929500",
+      "lines": [
+        {
+          "db_id": 923,
+          "x_relative": 8,
+          "draw_va": "0x08929538",
+          "advance": 109
+        },
+        {
+          "db_id": 59,
+          "x_relative": 38,
+          "draw_va": "0x08929570",
+          "advance": 11
+        },
+        {
+          "db_id": 60,
+          "x_relative": 38,
+          "draw_va": "0x089295a8",
+          "advance": 16
+        }
+      ],
+      "measurement_id": 923,
+      "old_width": 263,
+      "new_width": 125,
+      "x": 177,
+      "y": 58,
+      "height": 57,
+      "min_right_margin": 8
+    },
+    {
+      "measure_va": "0x089295e4",
+      "frame_va": "0x08929618",
+      "lines": [
+        {
+          "db_id": 924,
+          "x_relative": 8,
+          "draw_va": "0x08929650",
+          "advance": 164
+        },
+        {
+          "db_id": 925,
+          "x_relative": 8,
+          "draw_va": "0x08929688",
+          "advance": 109
+        },
+        {
+          "db_id": 59,
+          "x_relative": 38,
+          "draw_va": "0x089296c0",
+          "advance": 11
+        },
+        {
+          "db_id": 60,
+          "x_relative": 38,
+          "draw_va": "0x089296f8",
+          "advance": 16
+        }
+      ],
+      "measurement_id": 924,
+      "old_width": 397,
+      "new_width": 180,
+      "x": 150,
+      "y": 58,
+      "height": 74,
+      "min_right_margin": 8
+    },
+    {
+      "measure_va": "0x08929930",
+      "frame_va": "0x08929964",
+      "lines": [
+        {
+          "db_id": 926,
+          "x_relative": 8,
+          "draw_va": "0x0892999c",
+          "advance": 105
+        },
+        {
+          "db_id": 927,
+          "x_relative": 8,
+          "draw_va": "0x089299d4",
+          "advance": 95
+        },
+        {
+          "db_id": 59,
+          "x_relative": 38,
+          "draw_va": "0x08929a0c",
+          "advance": 11
+        },
+        {
+          "db_id": 60,
+          "x_relative": 38,
+          "draw_va": "0x08929a44",
+          "advance": 16
+        }
+      ],
+      "measurement_id": 926,
+      "old_width": 270,
+      "new_width": 121,
+      "x": 179,
+      "y": 48,
+      "height": 74,
+      "min_right_margin": 8
+    },
+    {
+      "measure_va": "0x08929a80",
+      "frame_va": "0x08929ab4",
+      "lines": [
+        {
+          "db_id": 926,
+          "x_relative": 8,
+          "draw_va": "0x08929aec",
+          "advance": 105
+        },
+        {
+          "db_id": 927,
+          "x_relative": 8,
+          "draw_va": "0x08929b24",
+          "advance": 95
+        },
+        {
+          "db_id": 59,
+          "x_relative": 38,
+          "draw_va": "0x08929b5c",
+          "advance": 11
+        },
+        {
+          "db_id": 60,
+          "x_relative": 38,
+          "draw_va": "0x08929b94",
+          "advance": 16
+        }
+      ],
+      "measurement_id": 926,
+      "old_width": 270,
+      "new_width": 121,
+      "x": 179,
+      "y": 48,
+      "height": 74,
+      "min_right_margin": 8
+    },
+    {
+      "measure_va": "0x08929cb4",
+      "frame_va": "0x08929ce8",
+      "lines": [
+        {
+          "db_id": 1033,
+          "x_relative": 8,
+          "draw_va": "0x08929d20",
+          "advance": 283
+        },
+        {
+          "db_id": 1034,
+          "x_relative": 38,
+          "draw_va": "0x08929d58",
+          "advance": 131
+        },
+        {
+          "db_id": 1035,
+          "x_relative": 38,
+          "draw_va": "0x08929d90",
+          "advance": 134
+        }
+      ],
+      "measurement_id": 1033,
+      "old_width": 673,
+      "new_width": 299,
+      "x": 90,
+      "y": 58,
+      "height": 57,
+      "min_right_margin": 8
+    },
+    {
+      "measure_va": "0x08953c8c",
+      "frame_va": "0x08953cc0",
+      "lines": [
+        {
+          "db_id": 409,
+          "x_relative": 8,
+          "draw_va": "0x08953cf8",
+          "advance": 93
+        },
+        {
+          "db_id": 410,
+          "x_relative": 8,
+          "draw_va": "0x08953d30",
+          "advance": 95
+        },
+        {
+          "db_id": 59,
+          "x_relative": 38,
+          "draw_va": "0x08953d68",
+          "advance": 11
+        },
+        {
+          "db_id": 60,
+          "x_relative": 38,
+          "draw_va": "0x08953da0",
+          "advance": 16
+        }
+      ],
+      "measurement_id": 410,
+      "old_width": 240,
+      "new_width": 111,
+      "x": 184,
+      "y": 58,
+      "height": 74,
+      "min_right_margin": 8
+    },
+    {
+      "measure_va": "0x08955988",
+      "frame_va": "0x089559bc",
+      "lines": [
+        {
+          "db_id": 424,
+          "x_relative": 8,
+          "draw_va": "0x089559f4",
+          "advance": 95
+        },
+        {
+          "db_id": 425,
+          "x_relative": 38,
+          "draw_va": "0x08955a2c",
+          "advance": 26
+        },
+        {
+          "db_id": 426,
+          "x_relative": 38,
+          "draw_va": "0x08955a64",
+          "advance": 31
+        }
+      ],
+      "measurement_id": 424,
+      "old_width": 218,
+      "new_width": 111,
+      "x": 184,
+      "y": 58,
+      "height": 57,
+      "min_right_margin": 8
+    }
+  ],
+  "shop_composition_audit": [
+    {
+      "db_id": 873,
+      "count": 608,
+      "max_width": 537,
+      "over_480": 7,
+      "over_442": 31,
+      "marker_over_480": 7,
+      "worst_ids": [
+        519
+      ]
+    },
+    {
+      "db_id": 874,
+      "count": 608,
+      "max_width": 507,
+      "over_480": 1,
+      "over_442": 10,
+      "marker_over_480": 1,
+      "worst_ids": [
+        519
+      ]
+    }
+  ],
+  "lateral_audit": {
+    "fixed_x": [
+      100,
+      380
+    ],
+    "observed_y": [
+      16,
+      32,
+      64,
+      80,
+      112,
+      128,
+      160
+    ],
+    "fixed_call_count": 52,
+    "max_name_advance": 249,
+    "max_box_name_icon_padding": 282,
+    "available_two_columns_with_19px_outer_margin_and_6px_gap": 218,
+    "modified": false,
+    "reason": "No se ha demostrado qué grupos coexisten; no aplicar una ampliación global que pueda invadir la otra columna."
+  },
+  "qa": {
+    "go_pass": 20,
+    "go_skip": 1,
+    "full_install": true,
+    "windows_cross_build": true,
+    "windows_runtime": false,
+    "ppsspp": false,
+    "dlc_real": false,
+    "release_allowed": false
+  }
+}
