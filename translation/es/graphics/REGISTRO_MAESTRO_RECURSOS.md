@@ -301,8 +301,10 @@ Captura aportada por el usuario el 2026-12-14: después de NIPPON ICHI SOFTWARE 
 | US | offset 217907200; 15800320 B; SHA-256 b78f0aecdae5486b8798c39a4820528660944edd3931a8e83d4474514f276191 |
 | Resolución | 480×272 |
 | Texto ES candidato | A los que están ante la pantalla / Jueguen con la habitación iluminada / y más lejos de la pantalla que yo. / ¡Y ahora, a jugar! |
-| Estado | CANDIDATA_VISUAL_VIDEO; PNG y fragmento MP4 sin audio preparados mediante edición nativa; no integrado |
+| Estado | CANDIDATA_VISUAL_VIDEO_V2; segunda pasada de pulido de glifos y contornos, PNG y MP4 sin audio preparados; no integrado |
 | Tipografía | Glifos US recuperados y caracteres ausentes reconstruidos; no IA generativa |
 | Limitaciones | Fondo bajo texto superpuesto restaurado aproximadamente; falta reconstruir PMF con audio, probar sincronización y presupuesto binario, integrar y verificar PPSSPP |
 
 [Código y auditoría de la advertencia](../../../rom_hacking/v94_rc13d_layout/mov00_warning_native/README.md). Los 107 recursos gráficos individualizados mantienen sus estados y cantidades: los vídeos se registran aparte. No se modifica el parcheador acumulativo en esta intervención.
+
+**Revisión V2 (2026-12-14):** márgenes de extracción ampliados, componentes de letras aislados, espaciado y contorno suavizados; texto sin cambios. [Método y hashes V2](../../../rom_hacking/v94_rc13d_layout/mov00_warning_native/REVISION_V2.md). Aprobación visual, PMF/audio e integración pendientes. Se conserva V1; el fondo bajo texto sigue siendo aproximado. No cambia el total de recursos ni estados binarios.
