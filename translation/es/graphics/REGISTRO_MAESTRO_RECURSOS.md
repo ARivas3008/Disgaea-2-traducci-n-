@@ -314,3 +314,5 @@ Captura aportada por el usuario el 2026-12-14: después de NIPPON ICHI SOFTWARE 
 ## 9. Registro audiovisual PMF
 
 [Inventario maestro PMF](REGISTRO_MAESTRO_PMF.tsv): nueve archivos en la ISO JP, verificados por directorio ISO9660 y hashes. 0 totalmente traducidos, 1 parcialmente localizado (MOV00), 8 sin traducir. Separado de los 107 recursos gráficos individualizados. La advertencia MOV00 es la única intervención audiovisual de esta tanda.
+
+**MOV00 — fuentes y prueba SRT:** se identificó oficialmente 罪な薔薇 y se localizaron referencias subtituladas ES/EN y Steam. El script nuevo incorpora subtítulos SRT en GOP de PSMF con presupuesto exacto por AU; prueba con el título Rosa pecadora, 55 fotogramas con texto y 57 recodificados, 3243 restantes idénticos, audio y advertencia intactos. [Fuentes y QA](../../../rom_hacking/v94_rc13d_layout/mov00_warning_native/FUENTES_Y_PRUEBA_SUBTITULOS.md). No sustituye el PMF aprobado. Pendiente letra aportada/autorizada, sincronización exacta, QA completa y PPSSPP. Inventario PMF: 0 completos, 1 parcial, 8 sin traducir.
