@@ -10,15 +10,30 @@ function glyph(l,u){return trim(src.map((row,y)=>row.map((v,x)=>x>=(Array.isArra
 const G={C:glyph(150,S.ch),A:glyph(S.ha,S.ai),N:glyph(S.in,256),I:glyph(S.ai,S.in),L:glyph(S.ol,S.lo),O:glyph(S.co,S.ol),R:glyph(S.or,115),H:glyph(S.ch,S.ha)};
 const H=38;
 function bbox(a){let lo=H,hi=-1;for(let y=0;y<H;y++)if(a[y].some(Boolean)){lo=Math.min(lo,y);hi=y}return [lo,hi]}
-// Replace only the left part of O by the actual original vertical stem of I.
-// The top/bottom connecting material is sampled from R/L, row by row, with native tones.
-let O=G.O,I=G.I,R=G.R,L=G.L,ow=O[0].length,iw=I[0].length;
-let mid=Math.floor(ow*.48), top=bbox(O)[0],bottom=bbox(O)[1];
-G.D=Array.from({length:H},(_,y)=>{let row=O[y].slice(),stem=I[y],k=stem.filter(v=>v>=4);let fill=k[Math.floor(k.length/2)]||0;for(let x=0;x<mid;x++)row[x]=x<iw?stem[x]:0;if(y>=top+2&&y<=top+8||y>=bottom-8&&y<=bottom-2){let rr=y<19?R[y]:L[y],valid=rr.filter(v=>v>=4);let a=Math.max(0,iw-3);for(let x=a;x<mid+3&&x<ow;x++){if(!row[x]||row[x]<=3)row[x]=valid.length?valid[Math.min(valid.length-1,Math.floor((x-a)*valid.length/Math.max(1,mid+3-a)))]:fill}}
-return row});
-// E uses the original L body, top bar of R, and the actual H crossbar.
-let lw=L[0].length,ew=Math.max(lw,19);
-G.E=Array.from({length:H},(_,y)=>{let row=Array(ew).fill(0);row.splice(0,lw,...L[y]);if(y>=1&&y<=9){let rr=R[y];for(let x=0;x<Math.min(ew,rr.length);x++)if(rr[x])row[x]=rr[x];if(y>=6){for(let x=12;x<ew;x++)row[x]=0;}}if(y>=14&&y<=23){let h=G.H[y],w=h.length,center=Math.floor(w/2),off=7;for(let x=off;x<Math.min(ew-3,off+10);x++){let z=center-4+x-off,v=h[z]||0;if(v)row[x]=v} }return row});
+// Reconstruct only D and E. Preserve the original row-wise bevel/ink sequence.
+let O=G.O,R=G.R,L=G.L,ow=O[0].length;
+const rowInk=y=>{let count=new Map();for(let v of src[y])if(v>=4)count.set(v,(count.get(v)||0)+1);return [...count].sort((a,b)=>b[1]-a[1])[0]?.[0]||3};
+// A single continuous D stem: the outer edge and inner edge of L, the right bowl of O.
+G.D=Array.from({length:H},(_,y)=>{
+ let row=Array(ow).fill(0);if(y<=0||y>=37)return row;
+ if(y<=8){let rr=R[y];for(let x=0;x<ow;x++)row[x]=rr[Math.min(rr.length-1,Math.floor(x*rr.length/ow))];return row;}
+ if(y>=30){let oo=O[y],l=oo.findIndex(Boolean),h=oo.findLastIndex(Boolean);if(l<0)return row;let a=y===36?5:y===35?2:1;let leftEdge=L[Math.min(y,35)].slice(0,4).filter(Boolean);for(let x=a;x<=h;x++)row[x]=x<l?(leftEdge[x-a]||oo[l+Math.min(x-a,Math.max(0,h-l))]):oo[x];return row;}
+ for(let x=0;x<Math.min(11,ow);x++)row[x]=L[y][x]||0;
+ for(let x=12;x<ow;x++)row[x]=O[y][x];
+ if(y===9||y===10||y>=27){let k=rowInk(y);let hi=row.findLastIndex(Boolean);for(let x=7;x<hi;x++)if(x<12||!row[x])row[x]=k; }
+ return row;
+});
+// E: same stem and bottom as L; construct upper and middle terminals with
+// native R and H horizontal profiles, preserving their row-specific contrast.
+const ew=22;
+G.E=Array.from({length:H},(_,y)=>{
+ let row=Array(ew).fill(0),l=L[y];
+ for(let x=0;x<l.length;x++)row[x]=l[x];
+ if(y>=1&&y<=9){let rr=R[y];let desired=[0,17,20,21,22,22,21,20,18,15][y];for(let x=0;x<desired;x++)row[x]=rr[Math.floor(x*rr.length/desired)]||0;for(let x=desired;x<ew;x++)row[x]=0;}
+ if(y>=14&&y<=22){let hh=G.H[y],desired=[13,16,17,18,18,18,17,16,13][y-14],k=rowInk(y);for(let x=7;x<desired;x++){let v=hh[12+Math.floor((x-7)*8/Math.max(1,desired-7))];row[x]=v||k}if(desired<ew){row[desired-1]=3;if(desired<ew-1)row[desired]=1}}
+ if(y>=26&&y<=35){let old=l.slice(9),n=ew-9;for(let x=0;x<n;x++)row[9+x]=old[Math.min(old.length-1,Math.floor(x*old.length/n))]||0}
+ return row;
+});
 // Retain native borders instead of drawing a second outline. Repair isolated edge gaps on new D/E only.
 function repair(a){let o=a.map(row=>row.slice());for(let y=1;y<H-1;y++)for(let x=1;x<a[y].length-1;x++)if(!a[y][x]&&a[y][x-1]&&a[y][x+1]&&a[y-1][x]&&a[y+1][x])o[y][x]=a[y][x-1]===a[y][x+1]?a[y][x-1]:3;return trim(o)}
 G.D=repair(G.D);G.E=repair(G.E);
