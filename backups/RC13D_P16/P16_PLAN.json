@@ -1,0 +1,144 @@
+{
+  "version": "RC13D-P16 experimental",
+  "base_iso_sha256": "420edf5e21d20fd80088eb46d8250eda093738e9fa0e35ef99749262c2b8ff4f",
+  "target_iso_sha256": "7b11f5fa4003f58b8e5234f290e05df528b24388a1340aeaee81f8d2320cf020",
+  "iso_bytes": 862767104,
+  "eboot_offset": 859052032,
+  "eboot_size_field": 49314,
+  "eboot_before_bytes": 3713152,
+  "eboot_after_bytes": 3714832,
+  "eboot_before_sha256": "40c8c0d5c0c86b38884fec79f5312677a3140d80f1d3e2501c8a9d1a7cc169c4",
+  "eboot_after_sha256": "148afe2aba98833ffb47f0f0dec6530192813fa591754dbd900dec8008c2e75a",
+  "ranges": [
+    {
+      "offset": 28,
+      "before": "00cb18",
+      "after": "90ae38"
+    },
+    {
+      "offset": 44,
+      "before": "03",
+      "after": "04"
+    },
+    {
+      "offset": 1320020,
+      "before": "e848240e90",
+      "after": "9000a42700"
+    },
+    {
+      "offset": 1320026,
+      "before": "a42721804000b400012a0300205010001026b40010",
+      "after": "05240017350e253020022580400025906000e00102"
+    },
+    {
+      "offset": 1320048,
+      "before": "10001026e001",
+      "after": "231050004398"
+    },
+    {
+      "offset": 1320055,
+      "before": "242310500003",
+      "after": "002219250a00"
+    },
+    {
+      "offset": 1320062,
+      "before": "4104",
+      "after": "0000"
+    },
+    {
+      "offset": 1320184,
+      "before": "50",
+      "after": "16"
+    },
+    {
+      "offset": 1320186,
+      "before": "0524",
+      "after": "4526"
+    },
+    {
+      "offset": 1320440,
+      "before": "e848240e00",
+      "after": "9000a42701"
+    },
+    {
+      "offset": 1320446,
+      "before": "000021804000b400012a0300205010001026b40010",
+      "after": "05240017350e253020022580400025906000e00102"
+    },
+    {
+      "offset": 1320468,
+      "before": "10001026e001",
+      "after": "231050004398"
+    },
+    {
+      "offset": 1320475,
+      "before": "242310500003",
+      "after": "008b19250a00"
+    },
+    {
+      "offset": 1320482,
+      "before": "4104",
+      "after": "0000"
+    },
+    {
+      "offset": 1320644,
+      "before": "50",
+      "after": "16"
+    },
+    {
+      "offset": 1320646,
+      "before": "0524",
+      "after": "4526"
+    },
+    {
+      "offset": 1320708,
+      "before": "50",
+      "after": "16"
+    },
+    {
+      "offset": 1320710,
+      "before": "0524",
+      "after": "4526"
+    },
+    {
+      "offset": 1320772,
+      "before": "50",
+      "after": "16"
+    },
+    {
+      "offset": 1320774,
+      "before": "0524",
+      "after": "4526"
+    },
+    {
+      "offset": 1320860,
+      "before": "50",
+      "after": "16"
+    },
+    {
+      "offset": 1320862,
+      "before": "0524",
+      "after": "4526"
+    },
+    {
+      "offset": 1320932,
+      "before": "50",
+      "after": "16"
+    },
+    {
+      "offset": 1320934,
+      "before": "0524",
+      "after": "4526"
+    }
+  ],
+  "append_base64": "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",
+  "helper_va": "08d45c00",
+  "qa": {
+    "mips_stub_pass": 717,
+    "multiline_cases": 10,
+    "max_width": 450,
+    "actual_assembly_visual": false,
+    "windows_runtime": false,
+    "release_allowed": false
+  }
+}
