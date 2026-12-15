@@ -1,0 +1,29 @@
+{
+  "version": "RC13D-P15M experimental",
+  "exe": {
+    "bytes": 31221760,
+    "sha256": "c263f119a3dde41a25a8c6a554ca88a7b76d23d21b980149d441584b1760a3a1"
+  },
+  "zip": {
+    "bytes": 29164650,
+    "sha256": "f162bfadc4b9bb231cbee3e4c9490126a92d33994aef9fcb47061b2d0eb0fd9a",
+    "members": 107,
+    "deltas": 50
+  },
+  "source_p15l": "0016dc08ceacfe16597a12187a3d3f707e9612ab381951b83e29ef206e994d25",
+  "output_iso": "97de8b679cba7cec4a0f8b666d205d631f209dd6afadd3eff3caade14e033cd0",
+  "qa": {
+    "full_install": true,
+    "go_pass": 16,
+    "go_skip": 1,
+    "changed_elf_bytes": 22,
+    "runtime_certified": false,
+    "release_allowed": false
+  },
+  "rebuild_script_sha256": "e78f6d4a23e473ea8339a48e48c78743e71ea20406e3d32fab77694f1e474db1",
+  "github": {
+    "new_delta_published": true,
+    "full_archive_uploaded": false
+  },
+  "release_allowed": false
+}

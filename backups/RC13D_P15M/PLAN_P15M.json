@@ -1,0 +1,484 @@
+{
+  "version": "RC13D-P15M experimental",
+  "source_iso_sha256": "0016dc08ceacfe16597a12187a3d3f707e9612ab381951b83e29ef206e994d25",
+  "target_iso_sha256": "97de8b679cba7cec4a0f8b666d205d631f209dd6afadd3eff3caade14e033cd0",
+  "iso_bytes": 862767104,
+  "overlays": [
+    {
+      "source_sha256": "87962c6212fb1741c69e97aff75feee9d7ec77c849fffe646353d4abcd04820f",
+      "target_sha256": "2859e04a94a1ac2ee3d8dc8f9409e680e8dee8d3b6b2a386689241d3c29899fd",
+      "source_bytes": 3713152,
+      "target_bytes": 3713152,
+      "delta": "p15m_00.d2p.gz",
+      "name": "EBOOT P15M",
+      "offset": 859052032,
+      "size_offset": 0,
+      "capacity": 0,
+      "source_size_value": 0,
+      "size_value": 0,
+      "delta_sha256": "6ffc8faf433e9b724f982d79df3bb89dc80cbb249a922307dc4e985000c14b61"
+    }
+  ],
+  "edits": [
+    {
+      "va": "0x088b3360",
+      "before": "0e2448e8",
+      "after": "0e2448a0"
+    },
+    {
+      "va": "0x088c9458",
+      "before": "0e2448e8",
+      "after": "0e2448a0"
+    },
+    {
+      "va": "0x0891f4e0",
+      "before": "0e2448e8",
+      "after": "0e2448a0"
+    },
+    {
+      "va": "0x0891f8f4",
+      "before": "0e2448e8",
+      "after": "0e2448a0"
+    },
+    {
+      "va": "0x0891fab8",
+      "before": "0e2448e8",
+      "after": "0e2448a0"
+    },
+    {
+      "va": "0x089264d4",
+      "before": "0e2448e8",
+      "after": "0e2448a0"
+    },
+    {
+      "va": "0x0892fae0",
+      "before": "0e2448e8",
+      "after": "0e2448a0"
+    },
+    {
+      "va": "0x089327a8",
+      "before": "0e2448e8",
+      "after": "0e2448a0"
+    },
+    {
+      "va": "0x0893afe4",
+      "before": "0e2448e8",
+      "after": "0e2448a0"
+    },
+    {
+      "va": "0x0893b064",
+      "before": "0e2448e8",
+      "after": "0e2448a0"
+    },
+    {
+      "va": "0x089536ec",
+      "before": "0e2448e8",
+      "after": "0e2448a0"
+    },
+    {
+      "va": "0x0890c444",
+      "before": "0e2448e8",
+      "after": "0e2448a0"
+    },
+    {
+      "va": "0x0890e0e8",
+      "before": "0e2448e8",
+      "after": "0e2448a0"
+    },
+    {
+      "va": "0x0890e7e4",
+      "before": "0e2448e8",
+      "after": "0e2448a0"
+    },
+    {
+      "va": "0x0890ee2c",
+      "before": "0e2448e8",
+      "after": "0e2448a0"
+    },
+    {
+      "va": "0x0890e174",
+      "before": "0e2448e8",
+      "after": "0e2448a0"
+    },
+    {
+      "va": "0x0890e1e0",
+      "before": "0e2448e8",
+      "after": "0e2448a0"
+    },
+    {
+      "va": "0x08953680",
+      "before": "0e2448e8",
+      "after": "0e2448a0"
+    },
+    {
+      "va": "0x08953688",
+      "before": "24470010",
+      "after": "2447000e"
+    },
+    {
+      "va": "0x08954828",
+      "before": "0e2448e8",
+      "after": "0e2448a0"
+    },
+    {
+      "va": "0x08954830",
+      "before": "24470010",
+      "after": "2447000e"
+    },
+    {
+      "va": "0x088d05d0",
+      "before": "0e2448e8",
+      "after": "0e2448a0"
+    }
+  ],
+  "carteles": [
+    {
+      "measurement_va": "0x088b3360",
+      "frame_va": "0x088b3384",
+      "text_draw_va": "0x088b33bc",
+      "db_id": 25,
+      "context": "Aviso de aliado dentro del alcance",
+      "anchor": "right",
+      "x": 298,
+      "y": 147,
+      "height": 23,
+      "text_advance": 147,
+      "native_padding_total": 16,
+      "old_nominal_width": 367,
+      "new_width": 163,
+      "correction_for_817e": 0,
+      "offline_geometry_verified": true
+    },
+    {
+      "measurement_va": "0x088c9458",
+      "frame_va": "0x088c9474",
+      "text_draw_va": "0x088c94ac",
+      "db_id": 1074,
+      "context": "Ordenar al desplegar personajes",
+      "anchor": "left",
+      "x": 19,
+      "y": 154,
+      "height": 23,
+      "text_advance": 62,
+      "native_padding_total": 16,
+      "old_nominal_width": 135,
+      "new_width": 78,
+      "correction_for_817e": 0,
+      "offline_geometry_verified": true
+    },
+    {
+      "measurement_va": "0x0891f4e0",
+      "frame_va": "0x0891f514",
+      "text_draw_va": "0x0891f544",
+      "db_id": 908,
+      "context": "Consulta de acusaciones",
+      "anchor": "center",
+      "x": 95,
+      "y": 12,
+      "height": 23,
+      "text_advance": 273,
+      "native_padding_total": 16,
+      "old_nominal_width": 636,
+      "new_width": 289,
+      "correction_for_817e": 0,
+      "offline_geometry_verified": true
+    },
+    {
+      "measurement_va": "0x0891f8f4",
+      "frame_va": "0x0891f928",
+      "text_draw_va": "0x0891f958",
+      "db_id": 911,
+      "context": "Seleccionar acusación (A)",
+      "anchor": "center",
+      "x": 137,
+      "y": 12,
+      "height": 23,
+      "text_advance": 189,
+      "native_padding_total": 16,
+      "old_nominal_width": 457,
+      "new_width": 205,
+      "correction_for_817e": 0,
+      "offline_geometry_verified": true
+    },
+    {
+      "measurement_va": "0x0891fab8",
+      "frame_va": "0x0891faec",
+      "text_draw_va": "0x0891fb1c",
+      "db_id": 911,
+      "context": "Seleccionar acusación (B)",
+      "anchor": "center",
+      "x": 137,
+      "y": 12,
+      "height": 23,
+      "text_advance": 189,
+      "native_padding_total": 16,
+      "old_nominal_width": 457,
+      "new_width": 205,
+      "correction_for_817e": 0,
+      "offline_geometry_verified": true
+    },
+    {
+      "measurement_va": "0x089264d4",
+      "frame_va": "0x08926508",
+      "text_draw_va": "0x08926538",
+      "db_id": 1023,
+      "context": "Selección de personaje para modificación",
+      "anchor": "center",
+      "x": 150,
+      "y": 12,
+      "height": 23,
+      "text_advance": 164,
+      "native_padding_total": 16,
+      "old_nominal_width": 397,
+      "new_width": 180,
+      "correction_for_817e": 0,
+      "offline_geometry_verified": true
+    },
+    {
+      "measurement_va": "0x0892fae0",
+      "frame_va": "0x0892fb14",
+      "text_draw_va": "0x0892fb4c",
+      "db_id": 549,
+      "context": "Convocar Asamblea Oscura",
+      "anchor": "center",
+      "x": 140,
+      "y": 12,
+      "height": 23,
+      "text_advance": 184,
+      "native_padding_total": 16,
+      "old_nominal_width": 427,
+      "new_width": 200,
+      "correction_for_817e": 0,
+      "offline_geometry_verified": true
+    },
+    {
+      "measurement_va": "0x089327a8",
+      "frame_va": "0x089327dc",
+      "text_draw_va": "0x08932814",
+      "db_id": 567,
+      "context": "Elegir propuesta de Asamblea",
+      "anchor": "center",
+      "x": 173,
+      "y": 12,
+      "height": 23,
+      "text_advance": 117,
+      "native_padding_total": 16,
+      "old_nominal_width": 285,
+      "new_width": 133,
+      "correction_for_817e": 0,
+      "offline_geometry_verified": true
+    },
+    {
+      "measurement_va": "0x0893afe4",
+      "frame_va": "0x0893b004",
+      "text_draw_va": "0x0893b034",
+      "db_id": 632,
+      "context": "Estado de senador: durmiendo",
+      "anchor": "left",
+      "x": 19,
+      "y": 153,
+      "height": 21,
+      "text_advance": 90,
+      "native_padding_total": 8,
+      "old_nominal_width": 210,
+      "new_width": 98,
+      "correction_for_817e": 0,
+      "offline_geometry_verified": true
+    },
+    {
+      "measurement_va": "0x0893b064",
+      "frame_va": "0x0893b084",
+      "text_draw_va": "0x0893b0b4",
+      "db_id": 633,
+      "context": "Estado de senador: borracho",
+      "anchor": "left",
+      "x": 19,
+      "y": 153,
+      "height": 21,
+      "text_advance": 86,
+      "native_padding_total": 8,
+      "old_nominal_width": 195,
+      "new_width": 94,
+      "correction_for_817e": 0,
+      "offline_geometry_verified": true
+    },
+    {
+      "measurement_va": "0x089536ec",
+      "frame_va": "0x08953720",
+      "text_draw_va": "0x08953758",
+      "db_id": 407,
+      "context": "Seleccionar área",
+      "anchor": "center",
+      "x": 182,
+      "y": 24,
+      "height": 23,
+      "text_advance": 99,
+      "native_padding_total": 16,
+      "old_nominal_width": 248,
+      "new_width": 115,
+      "correction_for_817e": 0,
+      "offline_geometry_verified": true
+    },
+    {
+      "measurement_va": "0x0890c444",
+      "frame_va": "0x0890c468",
+      "text_draw_va": "0x0890c4a0",
+      "db_id": 793,
+      "context": "Control página A",
+      "anchor": "right",
+      "x": 405,
+      "y": 209,
+      "height": 23,
+      "text_advance": 40,
+      "native_padding_total": 16,
+      "old_nominal_width": 90,
+      "new_width": 56,
+      "correction_for_817e": 0,
+      "offline_geometry_verified": true
+    },
+    {
+      "measurement_va": "0x0890e0e8",
+      "frame_va": "0x0890e10c",
+      "text_draw_va": "0x0890e144",
+      "db_id": 793,
+      "context": "Control página B",
+      "anchor": "right",
+      "x": 405,
+      "y": 209,
+      "height": 23,
+      "text_advance": 40,
+      "native_padding_total": 16,
+      "old_nominal_width": 90,
+      "new_width": 56,
+      "correction_for_817e": 0,
+      "offline_geometry_verified": true
+    },
+    {
+      "measurement_va": "0x0890e7e4",
+      "frame_va": "0x0890e808",
+      "text_draw_va": "0x0890e840",
+      "db_id": 793,
+      "context": "Control página C",
+      "anchor": "right",
+      "x": 405,
+      "y": 209,
+      "height": 23,
+      "text_advance": 40,
+      "native_padding_total": 16,
+      "old_nominal_width": 90,
+      "new_width": 56,
+      "correction_for_817e": 0,
+      "offline_geometry_verified": true
+    },
+    {
+      "measurement_va": "0x0890ee2c",
+      "frame_va": "0x0890ee50",
+      "text_draw_va": "0x0890ee88",
+      "db_id": 793,
+      "context": "Control página D",
+      "anchor": "right",
+      "x": 405,
+      "y": 209,
+      "height": 23,
+      "text_advance": 40,
+      "native_padding_total": 16,
+      "old_nominal_width": 90,
+      "new_width": 56,
+      "correction_for_817e": 0,
+      "offline_geometry_verified": true
+    },
+    {
+      "measurement_va": "0x0890e174",
+      "frame_va": "0x0890e198",
+      "text_draw_va": "0x0890e1d0",
+      "db_id": 1045,
+      "context": "Control de ordenación (ID1045)",
+      "anchor": "right",
+      "x": 383,
+      "y": 181,
+      "height": 23,
+      "text_advance": 62,
+      "native_padding_total": 16,
+      "old_nominal_width": 135,
+      "new_width": 78,
+      "correction_for_817e": 0,
+      "offline_geometry_verified": true
+    },
+    {
+      "measurement_va": "0x0890e1e0",
+      "frame_va": "0x0890e204",
+      "text_draw_va": "0x0890e23c",
+      "db_id": 159,
+      "context": "Ordenar por botón",
+      "anchor": "right",
+      "x": 406,
+      "y": 153,
+      "height": 23,
+      "text_advance": 39,
+      "native_padding_total": 16,
+      "old_nominal_width": 90,
+      "new_width": 55,
+      "correction_for_817e": 0,
+      "offline_geometry_verified": true
+    },
+    {
+      "measurement_va": "0x08953680",
+      "frame_va": "0x089536a4",
+      "text_draw_va": "0x089536dc",
+      "db_id": 406,
+      "context": "Volver del mapa de áreas",
+      "anchor": "right",
+      "x": 395,
+      "y": 209,
+      "height": 23,
+      "text_advance": 50,
+      "native_padding_total": 16,
+      "old_nominal_width": 120,
+      "new_width": 66,
+      "correction_for_817e": 2,
+      "offline_geometry_verified": true
+    },
+    {
+      "measurement_va": "0x08954828",
+      "frame_va": "0x0895484c",
+      "text_draw_va": "0x08954884",
+      "db_id": 406,
+      "context": "Volver variante de mapa",
+      "anchor": "right",
+      "x": 395,
+      "y": 209,
+      "height": 23,
+      "text_advance": 50,
+      "native_padding_total": 16,
+      "old_nominal_width": 120,
+      "new_width": 66,
+      "correction_for_817e": 2,
+      "offline_geometry_verified": true
+    },
+    {
+      "measurement_va": "0x088d05d0",
+      "frame_va": "0x088d05f4",
+      "text_draw_va": "0x088d0664",
+      "db_id": 160,
+      "context": "Cartel de almacén con dos controles e icono",
+      "anchor": "right",
+      "x": 370,
+      "y": 112,
+      "height": 40,
+      "text_advance": 75,
+      "native_padding_total": 16,
+      "old_nominal_width": 172,
+      "new_width": 91,
+      "correction_for_817e": 0,
+      "offline_geometry_verified": true
+    }
+  ],
+  "qa": {
+    "full_install": true,
+    "go_pass": 16,
+    "go_skip": 1,
+    "changed_elf_bytes": 22,
+    "runtime_certified": false,
+    "release_allowed": false
+  }
+}
