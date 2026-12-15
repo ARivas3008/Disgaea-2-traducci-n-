@@ -1,0 +1,243 @@
+{
+  "version": "RC13D-P15P experimental",
+  "source_iso_sha256": "1aa0e5004c75e12fbf8b64d0b9f4e640ccd258ca2677f84a673fb665b3ceb0a8",
+  "target_iso_sha256": "152869f17b3d119c471a6ce6016898dab70d60f6f2ea9c484d4d9013089a0d35",
+  "iso_bytes": 862767104,
+  "overlays": [
+    {
+      "source_sha256": "6b6ae3b48b672dce60a27e7d77ff78b0180603b97f79f91cbdb7f6621cfda795",
+      "target_sha256": "6f9eff8f15e0c91f2054eef1aa47081ffc6528574be0d8ae7d2be5c01c436007",
+      "source_bytes": 3713152,
+      "target_bytes": 3713152,
+      "delta": "p15p_00.d2p.gz",
+      "name": "EBOOT P15P",
+      "offset": 859052032,
+      "size_offset": 0,
+      "capacity": 0,
+      "source_size_value": 0,
+      "size_value": 0,
+      "delta_sha256": "16c4b439cbcdb8678c7132a19a3d65fd7aa2ba989b98acfbb757762854eb803a"
+    }
+  ],
+  "edits": [
+    {
+      "va": "0x0890a468",
+      "before": "0e2448e8",
+      "after": "0e24857c"
+    },
+    {
+      "va": "0x0890a558",
+      "before": "0e2448e8",
+      "after": "0e24857c"
+    },
+    {
+      "va": "0x0890a630",
+      "before": "0e2448e8",
+      "after": "0e24857c"
+    },
+    {
+      "va": "0x0890a718",
+      "before": "0e2448e8",
+      "after": "0e24857c"
+    },
+    {
+      "va": "0x0893af5c",
+      "before": "0e2448e8",
+      "after": "0e24857c"
+    },
+    {
+      "va": "0x0890a474",
+      "before": "2447ffc3",
+      "after": "24470008"
+    },
+    {
+      "va": "0x08928458",
+      "before": "0e2448e8",
+      "after": "0e2448a0"
+    },
+    {
+      "va": "0x08946aec",
+      "before": "0e2448e8",
+      "after": "0e2448a0"
+    },
+    {
+      "va": "0x089589bc",
+      "before": "0e2448e8",
+      "after": "0e2448a0"
+    },
+    {
+      "va": "0x089589d0",
+      "before": "0e2448e8",
+      "after": "0e2448a0"
+    }
+  ],
+  "numeric_measure": {
+    "entry": "0x089215f0",
+    "range_end_exclusive": "0x089216c0",
+    "code_bytes": 172,
+    "code_hex": "f0ffbd270c00bfaf0800a4afa048240e000000000800a88f00000991200020110100082580002a2dfbff40150000000000000a910100082582000b240b002b1500000000b1ff4b250a006b2df2ff601100000000feff422450000b24eeff4b1500000000ecff0010fdff422481000b24e9ff2b150000000040000b2406004b110000000093000b24e3ff4b1500000000e1ff0010ffff4224dfff0010f3ff42240c00bf8f0800e0031000bd27",
+    "available_bytes": 208,
+    "old_table_moved_in": "P15N",
+    "direct_external_incoming": 0,
+    "aligned_pointer_hits": 0,
+    "font_resource": "START_JP.LZS/fontB.ftd",
+    "corrections": {
+      "8140": -13,
+      "8193": -1,
+      "8250": -5,
+      "824f": -2,
+      "8251..8258": -2
+    },
+    "cases": [
+      {
+        "prefix_id": 780,
+        "infix_id": 781,
+        "cases": 3072,
+        "width_min": 101,
+        "width_max": 172,
+        "max_bytes_tested": 26
+      },
+      {
+        "prefix_id": 135,
+        "infix_id": 783,
+        "cases": 3072,
+        "width_min": 144,
+        "width_max": 215,
+        "max_bytes_tested": 35
+      },
+      {
+        "prefix_id": 784,
+        "infix_id": 781,
+        "cases": 3072,
+        "width_min": 123,
+        "width_max": 194,
+        "max_bytes_tested": 31
+      },
+      {
+        "prefix_id": 786,
+        "infix_id": 787,
+        "cases": 3072,
+        "width_min": 232,
+        "width_max": 303,
+        "max_bytes_tested": 49
+      }
+    ],
+    "influence_cases": 265,
+    "retained_attack_cases": 372,
+    "retained_item_cases": 608,
+    "note": "Widths offline; samples of numeric inputs do not prove all values attainable or all simultaneous layouts. Unknown SJIS glyphs retain conservative P15J behavior. No global font modifications."
+  },
+  "fixed_panels": [
+    {
+      "name": "Taller de color de personajes",
+      "measure_sites": [
+        "0x08928458"
+      ],
+      "frame": "0x0892848c",
+      "draw": [
+        "0x089284bc"
+      ],
+      "rows": [
+        {
+          "id": 1046,
+          "x_relative": 8,
+          "advance": 170
+        }
+      ],
+      "width": 186,
+      "y": 24,
+      "height": 23,
+      "x": 147
+    },
+    {
+      "name": "Decisión tras Asamblea",
+      "measure_sites": [
+        "0x08946aec"
+      ],
+      "frame": "0x08946b20",
+      "draw": [
+        "0x08946b58",
+        "0x08946b90",
+        "0x08946bc8"
+      ],
+      "rows": [
+        {
+          "id": 720,
+          "x_relative": 8,
+          "advance": 75
+        },
+        {
+          "id": 721,
+          "x_relative": 23,
+          "advance": 46
+        },
+        {
+          "id": 722,
+          "x_relative": 23,
+          "advance": 138
+        }
+      ],
+      "width": 169,
+      "y": 96,
+      "height": 57,
+      "x": 155
+    },
+    {
+      "name": "Confirmación de fusión de habitantes",
+      "measure_sites": [
+        "0x089589bc",
+        "0x089589d0"
+      ],
+      "frame": "0x08958a18",
+      "draw": [
+        "0x08958a50",
+        "0x08958a88",
+        "0x08958ac0",
+        "0x08958af8",
+        "0x08958b30"
+      ],
+      "rows": [
+        {
+          "id": 445,
+          "x_relative": 8,
+          "advance": 183
+        },
+        {
+          "id": 446,
+          "x_relative": 8,
+          "advance": 154
+        },
+        {
+          "id": 424,
+          "x_relative": 8,
+          "advance": 95
+        },
+        {
+          "id": 425,
+          "x_relative": 38,
+          "advance": 26
+        },
+        {
+          "id": 426,
+          "x_relative": 38,
+          "advance": 31
+        }
+      ],
+      "width": 199,
+      "y": 58,
+      "height": 91,
+      "x": 140
+    }
+  ],
+  "qa": {
+    "go_pass": 22,
+    "go_skip": 1,
+    "full_install": true,
+    "windows_cross_build": true,
+    "windows_runtime": false,
+    "ppsspp": false,
+    "dlc_real": false,
+    "changed_elf_bytes": 186,
+    "release_allowed": false
+  }
+}
