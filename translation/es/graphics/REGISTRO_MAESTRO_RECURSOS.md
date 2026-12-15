@@ -290,15 +290,19 @@ Fuente: [registro editorial de la rama p14-texturas-manuales-20261214](https://g
 **Discrepancia sys5:** el registro editorial fija SHA-256 `bece7a20ef23197bfc4aca1bff078ca079afc2473363ed7072e86e871277b157`, mientras que [overlay.json de sys5_native_review](../../../rom_hacking/v94_rc13d_layout/sys5_native_review/overlay.json) fija como PNG de entrada `ac90dc5947f6f4ba583640c67c4f25db76c3b7a3f555f5ded8a87ef76a04d459`. No se puede afirmar que sean la misma revisión sin cotejar los archivos reales. El delta ya publicado permanece intacto. No se fusiona la rama antigua ni se alteran las cuatro texturas terminadas. Toda edición futura será nativa y respetará los aportes aprobados; para state2 solo completar el texto pendiente tras recuperar CLUT y verificar UV. No hay PNG ni binarios nuevos en esta conciliación.
 
 
-## 8. Pantalla de advertencia inicial — pendiente de identificación binaria
+## 8. Pantalla de advertencia inicial — MOV00.PMF localizado
 
-Captura aportada por el usuario el 2026-12-14: después de NIPPON ICHI SOFTWARE PRESENTA y antes de los menús; fondo pergamino con emblema triangular y tres círculos. El texto aparece encima del fondo según el usuario. No confundir con bg001.txp ni con el prólogo ya acreditado.
+Captura aportada por el usuario el 2026-12-14: después de NIPPON ICHI SOFTWARE PRESENTA y antes de los menús. No es un TXP independiente: texto incrustado en el vídeo de apertura de ambas ISO PSP, verificado por decodificación de los primeros fotogramas.
 
-| Línea japonesa visible | Propuesta ES (tono arrogante) |
+| Campo | Resultado |
 |---|---|
-| テレビの前の者達へ | A quienes están frente al televisor |
-| ゲームをする時は 部屋を明るくして | Cuando jueguen, iluminen bien la habitación |
-| オレ様より テレビから離れて | y manténganse más lejos del televisor que yo. |
-| プレイするのだ！ では、いくぞ！ | ¡Jueguen así! ¡Y ahora, empecemos! |
+| Recurso | /PSP_GAME/USRDIR/MOV00.PMF |
+| JP | offset 375390208; 15771648 B; SHA-256 e0abe4bb6f8070268dd89eed2a86d2efd171f751db60e936b9731e6a93183752 |
+| US | offset 217907200; 15800320 B; SHA-256 b78f0aecdae5486b8798c39a4820528660944edd3931a8e83d4474514f276191 |
+| Resolución | 480×272 |
+| Texto ES candidato | A los que están ante la pantalla / Jueguen con la habitación iluminada / y más lejos de la pantalla que yo. / ¡Y ahora, a jugar! |
+| Estado | CANDIDATA_VISUAL_VIDEO; PNG y fragmento MP4 sin audio preparados mediante edición nativa; no integrado |
+| Tipografía | Glifos US recuperados y caracteres ausentes reconstruidos; no IA generativa |
+| Limitaciones | Fondo bajo texto superpuesto restaurado aproximadamente; falta reconstruir PMF con audio, probar sincronización y presupuesto binario, integrar y verificar PPSSPP |
 
-Estado: PENDIENTE_LOCALIZACION. Búsqueda literal en script/DISGAEA2_System_JP_V3.txt, script/candidates/DISGAEA2_system_text_candidates_JP.txt, rom_hacking/v93_s01/system_plan.json y translation/es/graphics/visual02/ROTULOS_EDITADOS.tsv: sin coincidencias para los fragmentos distintivos. Esto no prueba que sea una textura: puede ser texto rasterizado, recurso de animación, texto en otro banco o contenido de otra versión. Pendiente verificar la pantalla en PSP original JP, contrastar US, localizar fondo y capa textual en START/ANM/TXP u otro contenedor y certificar paleta, coordenadas y hashes. No se ha accedido a las ISO en esta intervención ni se ha editado imagen o binario. No sumar a los 107 recursos individualizados hasta identificar un recurso distinto sin duplicación.
+[Código y auditoría de la advertencia](../../../rom_hacking/v94_rc13d_layout/mov00_warning_native/README.md). Los 107 recursos gráficos individualizados mantienen sus estados y cantidades: los vídeos se registran aparte. No se modifica el parcheador acumulativo en esta intervención.
