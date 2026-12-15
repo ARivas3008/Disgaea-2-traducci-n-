@@ -1,6 +1,6 @@
 # Registro maestro de localización gráfica — Disgaea 2 Portable (JP → ES)
 
-**Última actualización: 2026-12-14. Rama acumulativa: `rc12u-espaciado-nativo`. Base acreditada: RC13D-P14.**
+**Última actualización: 2026-12-15. Rama acumulativa: `rc12u-espaciado-nativo`. Base acreditada: RC13D-P14.**
 
 Este es el listado vivo y canónico de seguimiento de recursos gráficos no audiovisuales. Cada nueva edición debe actualizar esta misma tabla y subir los cambios a la misma rama junto con su delta reversible, código y QA. Solo los recursos con integración acumulativa acreditada cuentan como traducidos. La aprobación del usuario y la comprobación en PPSSPP son estados independientes; no se presume ninguna de ellas. No se permiten imágenes generadas por IA: edición directa de los recursos originales, respetando dimensiones, paleta, transparencia y estructura. No publicar ISO ni arte comercial; conservar deltas y hashes.
 
@@ -61,17 +61,17 @@ Los hashes son los destinos documentados en la cadena acumulativa, no mediciones
 | ID | Contenido | Ocurrencias documentadas | Estado actual | Evidencia / observación |
 |---|---|---|---|---|
 | Atlas 22 | Mensaje de espera | 1 comprobada; otras copias por cotejar | BINARIO_AISLADO_OK | Por favor, espere un momento. anm7710.dat bloque 0 plano 0. [Delta, capa y QA](../../../rom_hacking/v94_rc13d_layout/atlas22_native/README.md). 3127 bytes; P14 y PPSSPP pendientes. |
-| Atlas 23 | Usagi / Pleinair | 8/8 documentadas | BINARIO_AISLADO_OK | Rótulos oficiales US reutilizados, no redibujar. [Capa y QA](../../../rom_hacking/v94_rc13d_layout/tv_presenters_native/README.md). P14/PPSSPP pendientes. |
-| Atlas 24 | ニュース速報 / 武闘会、優勝者が決定！！ | 1 | PENDIENTE_INTEGRACION | EDITADO_NATIVO_ISO_ANM03_04 |
+| Atlas 23 | Usagi / Pleinair | 8/8 documentadas | BINARIO_AISLADO_OK | Rótulos oficiales US reutilizados, no redibujar. [Capa y QA](../../../rom_hacking/v94_rc13d_layout/tv_presenters_native/README.md). P14/PPSSPP pendientes.  Auditoría CLUT 15/12: Tabla 1 para mesa y placas, ya usada en el delta anterior. |
+| Atlas 24 | ニュース速報 / 武闘会、優勝者が決定！！ | 1 | PENDIENTE_INTEGRACION | EDITADO_NATIVO_ISO_ANM03_04  Auditoría CLUT 15/12: Tabla 2 recomendada para titular. |
 | Atlas 25 | Satelai TV; logo | 14 | CONSERVAR_PROPUESTO | CONSERVACION_PROPUESTA_MARCA — Logotipo Satelai TV; marca no traducida, uso no certificado |
 | Atlas 37 | LIVE → EN VIVO | 4/4 documentadas | BINARIO_AISLADO_OK | p025; edición del usuario, CLUT original, 982 bytes por plano; prueba conjunta 22+142+37 OK. [Delta, capa y QA](../../../rom_hacking/v94_rc13d_layout/atlas37_native/README.md). P14 y PPSSPP pendientes. |
-| Atlas 38 | Usagi / Pleinair | 5/5 documentadas | BINARIO_AISLADO_OK | Rótulos oficiales US reutilizados, no redibujar. [Capa y QA](../../../rom_hacking/v94_rc13d_layout/tv_presenters_native/README.md). P14/PPSSPP pendientes. |
-| Atlas 39 | ニュース速報 / お手柄ヒーロー登場！ | 1 | PENDIENTE_INTEGRACION | EDITADO_NATIVO_ISO_ANM03_04 |
+| Atlas 38 | Usagi / Pleinair | 5/5 documentadas | BINARIO_AISLADO_OK | Rótulos oficiales US reutilizados, no redibujar. [Capa y QA](../../../rom_hacking/v94_rc13d_layout/tv_presenters_native/README.md). P14/PPSSPP pendientes.  Auditoría CLUT 15/12: Tabla 1 recomendada para mesa y placas. |
+| Atlas 39 | ニュース速報 / お手柄ヒーロー登場！ | 1 | PENDIENTE_INTEGRACION | EDITADO_NATIVO_ISO_ANM03_04  Auditoría CLUT 15/12: Tabla 3 recomendada para titular. |
 | Atlas 88 | 有罪 | 2 | PENDIENTE_INTEGRACION | EDITADO_NATIVO_PROVISIONAL_COMPOSICION |
 | Atlas 142 | Símbolo misterioso / Rostro aterrador / Brazo poderoso (100 millones de CV) / Cobarde / Gente que huye despavorida | 1 coincidencia binaria directa; copias comprimidas por cotejar | BINARIO_AISLADO_OK | p029; anm7211.dat bloque 0 plano 0. [Delta, capa y QA](../../../rom_hacking/v94_rc13d_layout/atlas142_native/README.md). 3698 bytes; prueba conjunta con atlas 22 OK; P14 y PPSSPP pendientes. |
-| Atlas 144 | ニュース速報 / 伝説の魔王ゼノンが実在 / 環境破壊 | 1 | PENDIENTE_INTEGRACION | EDITADO_NATIVO_ISO_ANM03_04 |
+| Atlas 144 | ニュース速報 / 伝説の魔王ゼノンが実在 / 環境破壊 | 1 | PENDIENTE_INTEGRACION | EDITADO_NATIVO_ISO_ANM03_04  Auditoría CLUT 15/12: Tablas 3 y 4 para los dos titulares. |
 | Atlas 146 | Alfabeto latino; glifos | 2 | CONSERVAR_PROPUESTO | CONSERVACION_PROPUESTA_GLIFOS — Alfabeto latino aislado; no palabras |
-| Atlas 171 | ニュース速報 / 話題の超大作、またしても頓挫 | 1 | PENDIENTE_INTEGRACION | EDITADO_NATIVO_ISO_ANM03_04 |
+| Atlas 171 | ニュース速報 / 話題の超大作、またしても頓挫 | 1 | PENDIENTE_INTEGRACION | EDITADO_NATIVO_ISO_ANM03_04  Auditoría CLUT 15/12: Tabla 3 recomendada para titular. |
 | Atlas 213 | 難易度 / estrella | 2 | PENDIENTE_INTEGRACION | EDITADO_PROVISIONAL_COMPOSICION — DIFI/CUL/TAD; 2 copias; estrella preservada |
 | Atlas 223 | 力が欲しいか; tres líneas | 3 | PENDIENTE_INTEGRACION | EDITADO_NATIVO_ISO_AISLADA |
 | Atlas 235 | Confession → Confesión | Por cotejar | PENDIENTE_INTEGRACION | Propuesta documentada en catálogo JP/US/ES; no es atlas 22. |
@@ -101,22 +101,22 @@ Los hashes son los destinos documentados en la cadena acumulativa, no mediciones
 | Atlas 332 | Créditos, duplicados de anm8312.dat; Visual 01 heredado | 3 | PENDIENTE_INTEGRACION | HEREDADO_DUPLICADO_BINARIO_CONFIRMADO — 3 copias exactas en fuente; delta previo no disponible |
 | Atlas 333 | Créditos, duplicados de anm8312.dat; Visual 01 heredado | 3 | PENDIENTE_INTEGRACION | HEREDADO_DUPLICADO_BINARIO_CONFIRMADO — 3 copias exactas en fuente; delta previo no disponible |
 | Atlas 334 | Créditos, duplicados de anm8312.dat; Visual 01 heredado | 3 | PENDIENTE_INTEGRACION | HEREDADO_DUPLICADO_BINARIO_CONFIRMADO — 3 copias exactas en fuente; delta previo no disponible |
-| Atlas 360 | 緊急速報 / 魔王ゼノン倒される！！ | 1 | PENDIENTE_INTEGRACION | EDITADO_NATIVO_ISO_ANM03_04 |
-| Atlas 385 | Claqueta PLASMA HEART; compartida START | 2 | PENDIENTE_INTEGRACION | PARCIAL_CLAQUETA_EDITADA — Campos editados en dos copias base y 18 DLC; firma conservada; lectura de campos ocultos no certificada |
+| Atlas 360 | 緊急速報 / 魔王ゼノン倒される！！ | 1 | PENDIENTE_INTEGRACION | EDITADO_NATIVO_ISO_ANM03_04  Auditoría CLUT 15/12: Tabla 3 recomendada para titular. |
+| Atlas 385 | Claqueta PLASMA HEART; compartida START | 2 | PENDIENTE_INTEGRACION | PARCIAL_CLAQUETA_EDITADA — Campos editados en dos copias base y 18 DLC; firma conservada; lectura de campos ocultos no certificada  Auditoría CLUT 15/12: Tabla 0, banco 2 para claqueta legible; preservar variantes. |
 | Atlas 393 | ニュース速報 / 魔王ゼノン復活！ | 2 | PENDIENTE_INTEGRACION | EDITADO_NATIVO_ISO_ANM03_04 |
-| Atlas 394 | Axel / Pleinair | 3/3 documentadas | BINARIO_AISLADO_OK | Rótulos oficiales US reutilizados, no redibujar. [Capa y QA](../../../rom_hacking/v94_rc13d_layout/tv_presenters_native/README.md). P14/PPSSPP pendientes. |
+| Atlas 394 | Axel / Pleinair | 3/3 documentadas | BINARIO_AISLADO_OK | Rótulos oficiales US reutilizados, no redibujar. [Capa y QA](../../../rom_hacking/v94_rc13d_layout/tv_presenters_native/README.md). P14/PPSSPP pendientes.  Auditoría CLUT 15/12: Tabla 1 recomendada para mesa y placas. |
 | Atlas 469 | Nota manuscrita; ¡U-una cámara! (lectura provisional) | Por cotejar | REVISAR_LECTURA | p043; anm7311.dat bloque 0 plano 0, según INDICE.tsv. |
 | Atlas 470 | 今週のピックアップ / ヴェルダイムが、いま一番熱い！！ | 1 | PENDIENTE_INTEGRACION | EDITADO_NATIVO_ISO_ANM07 — Cabecera y titular editados; fondo restaurado localmente |
 | Atlas 475 | Congratulations! | 1 | PENDIENTE_INTEGRACION | EDITADO_NATIVO_ISO_ANM07 — ANM07 texto editado |
-| Atlas 476 | Pleinair | 1/1 documentadas | BINARIO_AISLADO_OK | Rótulos oficiales US reutilizados, no redibujar. [Capa y QA](../../../rom_hacking/v94_rc13d_layout/tv_presenters_native/README.md). P14/PPSSPP pendientes. |
-| Atlas 477 | ニュース速報 / 裏マップ完全制覇！！ | 1 | PENDIENTE_INTEGRACION | EDITADO_NATIVO_ISO_ANM03_04 |
-| Atlas 479 | ニュース速報 / ヴェルダイムで武闘会開催！ | 1 | PENDIENTE_INTEGRACION | EDITADO_NATIVO_ISO_ANM03_04 |
-| Atlas 507 | ニュース速報 / 食品偽装疑惑、明るみに | 1 | PENDIENTE_INTEGRACION | EDITADO_NATIVO_ISO_ANM03_04 |
-| Atlas 510 | Axel / Pleinair | 1/1 documentadas | BINARIO_AISLADO_OK | Rótulos oficiales US reutilizados, no redibujar. [Capa y QA](../../../rom_hacking/v94_rc13d_layout/tv_presenters_native/README.md). P14/PPSSPP pendientes. |
+| Atlas 476 | Pleinair | 1/1 documentadas | BINARIO_AISLADO_OK | Rótulos oficiales US reutilizados, no redibujar. [Capa y QA](../../../rom_hacking/v94_rc13d_layout/tv_presenters_native/README.md). P14/PPSSPP pendientes.  Auditoría CLUT 15/12: Tabla 1 recomendada para mesa y placas. |
+| Atlas 477 | ニュース速報 / 裏マップ完全制覇！！ | 1 | PENDIENTE_INTEGRACION | EDITADO_NATIVO_ISO_ANM03_04  Auditoría CLUT 15/12: Tabla 2 recomendada para titular. |
+| Atlas 479 | ニュース速報 / ヴェルダイムで武闘会開催！ | 1 | PENDIENTE_INTEGRACION | EDITADO_NATIVO_ISO_ANM03_04  Auditoría CLUT 15/12: Tabla 2 recomendada para titular. |
+| Atlas 507 | ニュース速報 / 食品偽装疑惑、明るみに | 1 | PENDIENTE_INTEGRACION | EDITADO_NATIVO_ISO_ANM03_04  Auditoría CLUT 15/12: Tabla 3 recomendada para titular. |
+| Atlas 510 | Axel / Pleinair | 1/1 documentadas | BINARIO_AISLADO_OK | Rótulos oficiales US reutilizados, no redibujar. [Capa y QA](../../../rom_hacking/v94_rc13d_layout/tv_presenters_native/README.md). P14/PPSSPP pendientes.  Auditoría CLUT 15/12: Tabla 1 recomendada para mesa y placas. |
 | Atlas 518 | 決可否 / 賛成 / 反対 / 暗黒議会 | 1 | PENDIENTE_INTEGRACION | PROVISIONAL_COMPOSICION_ANM06 — Votos, placa, APROB/RECHAZ+ADO; composición sin certificación |
 | Atlas 519 | Símbolos y Z de sueño | 1 | CONSERVAR_PROPUESTO | CONSERVACION_PROPUESTA_SIMBOLOS — Iconos y Z de sueño, sin texto inequívoco |
-| Atlas 523 | Carteles escolares | Por cotejar | REVISAR_LECTURA | p052; anm7111.dat bloque 0 plano 2 según INDICE.tsv; lectura no certificada. |
-| Atlas 524 | ニュース速報 / 元・ダークヒーロー殺害される！ / 最近の子供たちの一般常識 | 1 | PENDIENTE_INTEGRACION | EDITADO_NATIVO_ISO_ANM03_04 |
+| Atlas 523 | Carteles escolares | Por cotejar | REVISAR_LECTURA | p052; anm7111.dat bloque 0 plano 2 según INDICE.tsv; lectura no certificada.  Auditoría CLUT 15/12: Tabla 2: ilustración de colores naturales; catálogo anterior tabla 0. |
+| Atlas 524 | ニュース速報 / 元・ダークヒーロー殺害される！ / 最近の子供たちの一般常識 | 1 | PENDIENTE_INTEGRACION | EDITADO_NATIVO_ISO_ANM03_04  Auditoría CLUT 15/12: Tablas 3 y 4 para los dos titulares. |
 | Atlas 535 | Carta Hanako página 1 | 1 | PENDIENTE_INTEGRACION | EDITADO_NATIVO_ISO_AISLADA |
 | Atlas 536 | Carta Hanako página 2 | 1 | PENDIENTE_INTEGRACION | EDITADO_NATIVO_ISO_AISLADA |
 | Atlas 552 | Trazos manuscritos amarillos; lectura incierta | 1 | REVISAR_LECTURA | CANDIDATO_REVISION_DETALLE |
@@ -146,9 +146,9 @@ Atlas 238 (FIN) y 388 (prólogo) ya figuran en sección 1; no duplicar sus rango
 | bg801.txp | I ♥ AKUTARE → YO ♥ AXEL | PENDIENTE_INTEGRACION | EDITADO; Variante cromática del cartel de Axel. |
 | bg811.txp | Variante cromática de bg311. | CONSERVAR_PROPUESTO | CONSERVAR; Variante cromática de bg311. |
 | bg813.txp | Variante cromática de bg313; detalles diminutos. | REVISAR_LECTURA | PENDIENTE_LECTURA; Variante cromática de bg313; detalles diminutos. |
-| item.txp | BONUS → BONIF.; SUN → SOL | PENDIENTE_INTEGRACION | Edición histórica; cotejo P14 pendiente.  Aporte manual terminado y registrado; bytes y reinserción aún no acreditados. |
+| item.txp | BONUS → BONIF.; SUN → SOL | PENDIENTE_INTEGRACION | Edición histórica; cotejo P14 pendiente.  Aporte manual terminado y registrado; bytes y reinserción aún no acreditados.  Auditoría CLUT 15/12: Banco 2 para BONUS/SUN; banco 0 para iconos. No alterar el aporte manual aprobado. |
 | number.txp | 前科 → ANT.; 犯 → DEL.; 賛成 → A / FAVOR; 反対 → EN / CONTRA; NEXT → SIG.; RARITY → RAREZA; POP. → POB.; POW → POD. | PENDIENTE_INTEGRACION | Edición histórica; cotejo P14 pendiente. |
-| state2.txp | RARITY → RAREZA; POP. → POB.; COUNTER → CONTRA | PENDIENTE_INTEGRACION | Edición histórica; cotejo P14 pendiente.  Aporte manual: atributos aprobados; COLOR CHAIN → CADENA DE COLOR pendiente; recuperar CLUT nativo. |
+| state2.txp | RARITY → RAREZA; POP. → POB.; COUNTER → CONTRA | PENDIENTE_INTEGRACION | Edición histórica; cotejo P14 pendiente.  Aporte manual: atributos aprobados; COLOR CHAIN → CADENA DE COLOR pendiente; recuperar CLUT nativo.  Auditoría CLUT 15/12: CLUT nativa localizada: banco 6 para COLOR CHAIN/cifras; banco 0 para atributos. Vista por zonas disponible. Pendiente CADENA DE COLOR e integración. |
 | sys2.txp | スキップ → OMITIR | PENDIENTE_INTEGRACION | Edición histórica; cotejo P14 pendiente.  Aporte manual terminado y registrado; bytes y reinserción aún no acreditados. |
 | sys5.txp | ATTACKS → ATAQUES; TOTAL COMBO → COMBO TOTAL; DAMAGE → DAÑO; turn → turno | BINARIO_AISLADO_OK | p004; edición del usuario revisada, 16 colores, números/dm conservados, LZS mismo tamaño, 29 miembros intactos, 4895 diferencias ISO por streaming. [Delta y QA](../../../rom_hacking/v94_rc13d_layout/sys5_native_review/README.md). Acumulativo y PPSSPP pendientes.  Aporte manual terminado; hash del PNG registrado en la otra rama difiere del PNG de entrada de la revisión binaria: no se acredita identidad de ambos archivos. Preservar ambas referencias. |
 | tcg0003.txp | Trazos muy tenues en pergamino, sin caracteres inequívocos. | REVISAR_LECTURA | PENDIENTE_CLASIFICACION; Trazos muy tenues en pergamino, sin caracteres inequívocos. |
@@ -322,3 +322,7 @@ Captura aportada por el usuario el 2026-12-14: después de NIPPON ICHI SOFTWARE 
 **MOV00 — preparación de sincronización:** PCM medido: música aprox. 16.8–107 s, sin atribuir tiempos a versos. Editor HTML y validador de marcas SRT; 1 prueba válida y 6 rechazos comprobados en validador. Node verifica sintaxis del editor; prueba de navegador bloqueada por política file://. Comparación JP/US a 28 s confirma variante del logotipo oficial, conservado por ahora. [QA y método](../../../rom_hacking/v94_rc13d_layout/mov00_warning_native/SINCRONIZACION_QA.md). No se modificó el PMF; 0 intervalos vocales acreditados. Inventario PMF: 0 completos, 1 parcial, 8 sin traducir.
 
 **MOV00 — sincronización de referencia PS2 (2026-12-15):** ASS de Karaoke Mugen localizado y leído; 9 eventos con marcas silábicas, convertidos a 11 subtítulos ES (L01–L11) entre 34.870 y 95.310 s. 23 líneas restantes no figuran en ASS. Previa MP4 con subtítulos seleccionables, 3300/3300 paquetes vídeo y 4744/4744 audio idénticos a la referencia privada. [Fuente, SRT y QA](../../../rom_hacking/v94_rc13d_layout/mov00_warning_native/SINCRONIZACION_REFERENCIA_PS2.md). El desfase y las omisiones en PSP aún no se han acreditado por escucha/comparación; no se alteró el PMF aprobado ni el acumulativo. Inventario PMF: 0 completos, 1 parcial, 8 sin traducir.
+
+## 10. Auditoría de paletas nativas (2026-12-15)
+
+[Informe de revisión CLUT](../../../audits/RC13D_P14_AUDITORIA_CLUT_20261215.md). 80 fichas JP/US, 160/160 hashes de recursos y PNG verificados contra las dos ISO y catálogo; 1276 ocurrencias de bancos; 647 variantes visibles exportadas. 18 referencias con CLUT alternativa recomendada, 13 con variantes a preservar, 49 sin defecto de paleta identificado. state2.txp: tabla 0 banco 6 para COLOR CHAIN y cifras, banco 0 para atributos. item.txp: banco 2 para BONUS/SUN. Atlas 523: tabla 2. Las referencias recomendadas no prueban el banco efectivo en todas las escenas. No se modificaron ISO, CLUT, planos ni aportes aprobados. Se conserva la clasificación binaria de los 107 recursos. ZIP local Disgaea2_P14_Paletas_Nativas_Revisadas.zip, SHA-256 69a02ca8130f7bd7631b75aa62c8e40af1a973ede9490c6b60734975667bbd1d.
