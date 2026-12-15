@@ -1,0 +1,12 @@
+# RC13D-P15X — Avisos de Asamblea y auditoría NPC
+Base P15W 05e198d3ee5095793ce686f09b17e0bcc3df72968a21d65b47d78b0bc8964eb8; salida 7c87d71e9821eca6dd332fd2e175d4c8a8fcfe082609ae1bfc0b1729699d569a; 862767104 bytes.
+
+Ocho consumidores de waku.txp: seis variantes de entrega de Lingote de oro, Mucosidad de slime y Gungnir (resultado negativo/positivo, DB708..712). Primera fila medida con 08912280; mínimo de segunda fila con sangría 23 px y margen derecho 8. Anchos 188/143/188/144/188/143 px. Variante 08945f7c: margen total 8->16. Extorsión DB706/707 y fondos militares DB713/714 reutilizan helper numérico P15P. Extorsión: 4183 muestras de enteros con signo, 229..312 px, métricas offline, no ejecución MIPS de esos casos. Fondos militares: 219 px, ambas filas x23, segunda 188 px, primera <=149 para diez dígitos positivos de ancho completo y sufijo. 27 instrucciones, 29 bytes ELF distintos; texto, atlas, altura y control intactos.
+
+De los 13 pares medida-marco de P15W: ocho ajustados y cinco documentados pendientes, confirmación con ID variable, acusación, dos variantes de propuestas compuestas y envío con nombre/icono. Restan 44 llamadas nominales directas, no todas corresponden a cuadros.
+
+896 títulos verificados (500 START y 396 CHAR): 84 campos de referencia, 36 IDs válidos, avance máximo interno 238 px y externo 229 px. Búsqueda de términos inequívocos: dos coincidencias masculinas en código 2 corresponden a Hija del rey demonio (correcto), ninguna femenina en código 1. No se modifican títulos ni se afirma concordancia narrativa exhaustiva. Códigos 11/12/13 no se interpretan como sexo. Falta probar espacio y renderización real.
+
+Instalación desde JP original y hashes intermedios PASS, hash independiente final coincide. Go 23 PASS, 16 SKIP (fixtures históricos/intermedios), 0 FAIL. Cross-build Windows x64 correcto. Reconstrucción local de cinco fuentes críticas PASS. No ejecución Windows, PPSSPP ni DLC reales; DLC conservan P14. Candidata experimental. No se distribuye ISO ni ELF completos. Se preservan dos commits paralelos de auditoría gráfica; no se afirma que sus cambios estén integrados en el EXE. Respaldo histórico completo pendiente de publicación.
+
+Descomprimir PLAN_P15X.json.gz, p15x_test.go.gz y rebuild_p15x.py.gz en esta carpeta, conservar deltas/. Ejecutar python rebuild_p15x.py <ZIP P15W exacto> <directorio nuevo>. Verificar cinco SHA críticos. QA_P15X_TESTS.txt.gz contiene log de pruebas.
