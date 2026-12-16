@@ -1,0 +1,15 @@
+# P20 FULL — incidencias de betatesting del usuario (15-12-2026)
+
+Estado: P20 no aprobada. Evidencias aportadas por el usuario en PPSSPP Android, ISO parcheada mediante XDELTA. No se ha cotejado el SHA de la ISO del teléfono. Este registro no implica una corrección implementada.
+
+## INC-001 — Crítica, reportada
+Desaparición de los carteles de combate: inicio de fase, cambios de turno, Game Over y Stage Clear. Investigar ANM 9001 de P19/P20 frente a original y P18A. Causa no demostrada. Criterio: aparición, animación, legibilidad, desaparición correctas en los cinco eventos reales de combate; preservar el resto de avances.
+
+## INC-002 — Alta, confirmada visualmente
+Registros páginas 3/4 y 4/4: el contador de enemigos derrotados rebasa el borde derecho del cuadro aun con numerador cero. Capturas 1000034396.jpg y 1000034397.jpg, 1536×691. Revisar coordenadas de texto y contador, anclaje y margen interior; no alterar datos. Criterio: contador completo dentro del cuadro en ambas páginas, con 0 y máximo posible; evitar solapamiento con etiqueta y listado.
+
+## INC-003 — Riesgo de maquetación, pendiente de reproducción con valores grandes
+Registros páginas 1/4 y 2/4: valores numéricos muy próximos al borde derecho. Capturas 1000034391.jpg y 1000034395.jpg, 1536×691. Comprobar alineación y dirección de crecimiento, ancho de cada campo y valores máximos reales: tiempo, vueltas, daño, bajas, nivel, reencarnaciones, porcentajes y Mundo de los Objetos. Usar partidas avanzadas sin modificar originales; si es necesario usar copia de prueba con valores límite válidos. Criterio: márgenes internos consistentes, números completos sin invadir etiquetas ni recuadros, conservar datos y formato numérico.
+
+## Observaciones
+Los ???? de enemigos desconocidos no se clasifican como defecto sin evidencia adicional. Los nombres de las capturas son referencias a archivos entregados en la conversación; no se han subido los JPEG al repositorio. No se ha modificado la ISO en esta tanda de registro.
