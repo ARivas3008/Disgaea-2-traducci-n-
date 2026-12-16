@@ -1,0 +1,79 @@
+{
+  "source": "Disgaea2_P14_Paletas_Nativas_Revisadas.zip",
+  "date": "2026-12-15",
+  "status": "PNG original EN de referencia, sin edición; no certifica sustitución íntegra ni integración ISO",
+  "entries": [
+    {
+      "path": "reutilizables_EN/p023_Atlas_23_CLUT1_B0.png",
+      "source": "RECOMENDADAS/EN/p023_Atlas_23_CLUT1_B0.png",
+      "width": 512,
+      "height": 128,
+      "bytes": 33810,
+      "sha256": "0709e49c30ec61faed5331bb456bc163174bfd915faeaea995c1d3facf1cffe4",
+      "git_blob": "cccceb55220bd34f133cd07c899fc80def85fccb"
+    },
+    {
+      "path": "reutilizables_EN/p026_Atlas_38_CLUT1_B0.png",
+      "source": "RECOMENDADAS/EN/p026_Atlas_38_CLUT1_B0.png",
+      "width": 512,
+      "height": 256,
+      "bytes": 34392,
+      "sha256": "cb50e6c7a77e3d4cd356a074278e1a0fb9f791edc77922863d3d40909667ace2",
+      "git_blob": "9985307cd148debcc60ebc9c65fe028a556c0aea"
+    },
+    {
+      "path": "reutilizables_EN/p042_Atlas_394_CLUT1_B0.png",
+      "source": "RECOMENDADAS/EN/p042_Atlas_394_CLUT1_B0.png",
+      "width": 512,
+      "height": 128,
+      "bytes": 33404,
+      "sha256": "a5a33655b6696649cade67183e5ead75d6b2404d683db676e187913685acc352",
+      "git_blob": "c411158ae361decb4b2e2fca916300673bf5f17a"
+    },
+    {
+      "path": "reutilizables_EN/p046_Atlas_476_CLUT1_B0.png",
+      "source": "RECOMENDADAS/EN/p046_Atlas_476_CLUT1_B0.png",
+      "width": 512,
+      "height": 128,
+      "bytes": 31067,
+      "sha256": "3b098f364a4a373cea4d0745fea7f94218077839b4d10129ad80b15de37046a2",
+      "git_blob": "e62e9e212317dc5e5ee300d947e3b9ebca8d3c57"
+    },
+    {
+      "path": "reutilizables_EN/p050_Atlas_510_CLUT1_B0.png",
+      "source": "RECOMENDADAS/EN/p050_Atlas_510_CLUT1_B0.png",
+      "width": 512,
+      "height": 128,
+      "bytes": 33404,
+      "sha256": "a5a33655b6696649cade67183e5ead75d6b2404d683db676e187913685acc352",
+      "git_blob": "c411158ae361decb4b2e2fca916300673bf5f17a"
+    },
+    {
+      "path": "conservar_sin_edicion/p058_Atlas_739.png",
+      "source": "RECOMENDADAS/EN/p058_Atlas_739.png",
+      "width": 16,
+      "height": 16,
+      "bytes": 172,
+      "sha256": "474eff65e5a2c20ec685a90e82c21c69237bcfec6f998d4793b37a766342109f",
+      "git_blob": "1da04f8637b7f2178b0f6350846f4ba3cdcf8118"
+    },
+    {
+      "path": "conservar_sin_edicion/p073_Atlas_325.png",
+      "source": "RECOMENDADAS/EN/p073_Atlas_325.png",
+      "width": 256,
+      "height": 256,
+      "bytes": 18051,
+      "sha256": "3ade99b2b4dc760b05fd825f360f1b0714f1edcfa66f8767024e9080cc14eadb",
+      "git_blob": "9ef098d76320674eba9d03fb8693398ef2726202"
+    },
+    {
+      "path": "conservar_sin_edicion/p074_Atlas_326.png",
+      "source": "RECOMENDADAS/EN/p074_Atlas_326.png",
+      "width": 256,
+      "height": 256,
+      "bytes": 16828,
+      "sha256": "5d0e26a0d79f918f315e20788d36d20886728eabe7e00d6d410fe670d531e4ca",
+      "git_blob": "b0e88dbe1824ef48425f8bf8457476cdef4b978a"
+    }
+  ]
+}
