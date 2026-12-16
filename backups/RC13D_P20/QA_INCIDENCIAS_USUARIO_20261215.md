@@ -26,5 +26,9 @@ Tienda, captura 1000034406.jpg: la descripción inferior del objeto rebasa el cu
 ## INC-008 — Alta, posible corrupción dinámica
 Captura 1000034407.jpg, hospital: título de Rozy se muestra truncado («Hija del rey demoni…») seguido de carácter japonés residual. El usuario reporta que en combate el título se corrompe y aparecen números. El segundo síntoma no está documentado visualmente todavía. Auditar títulos de personajes y clases, especialmente límites de campos, codificación, terminación, relleno, referencias y lectura en las distintas interfaces; comparar original, P17/P17A/P17B y P20. No atribuir causa definitiva sin prueba. Criterio: títulos completos y estables, sin residuos ni números espurios, en hospital, estado y combate, también al cambiar de personaje o clase. No modificar estadísticas ni nombres de armas.
 
+
+### INC-008 — Evidencia adicional de combate
+Captura 1000034409.jpg: el panel de Rozy en batalla muestra el título truncado, carácter japonés residual y caracteres alfanuméricos espurios posteriores (se distinguen C y BD). El síntoma dinámico queda confirmado visualmente. El usuario observa que Adell no presenta el problema pese a tener un título más largo; tomarlo como control positivo, sin asumir que ambos campos tengan capacidad o implementación idénticas. Priorizar comparación de registros, terminadores, relleno, codificación, punteros y lecturas contiguas; no limitar la reparación a acortar títulos o ampliar cuadros. Causa raíz aún no demostrada. Captura referenciada, no transferida al repositorio.
+
 ## Observaciones
 Los ???? de enemigos desconocidos no se clasifican como defecto sin evidencia adicional. Los nombres de las capturas son referencias a archivos entregados en la conversación; no se han subido los JPEG al repositorio. No se ha modificado la ISO en esta tanda de registro.
