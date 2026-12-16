@@ -1,0 +1,15 @@
+# P21-A05 — sala de música, INC-005
+
+## Base recuperada
+ISO japonesa completa extraída del ZIP: SHA-256 afe3475c3754cf1fc4170798ee36213b4434d5c4c2e585b91e3917962a6ddc55. P20 reconstruida aplicando el delta VCDIFF con el decodificador independiente: fc7d6eca345e6932ad6ff3f3172977c04994186cf67f476908156849a486a824. Reaplicadas las modificaciones A01–A04 localmente; SHA final exacta 7547b121460745b451483e1f42b71e9b48e0d1c815ae06595264564d260cc6f1. Se recupera la posibilidad de comparar contra el original completo.
+
+## Corrección
+music.dat contiene 86 títulos, registros de 104 B, título en +40. Los IDs 1077 y 1078 del banco largo se expanden a títulos de 325 y 316 px respectivamente, según la tabla de medida proporcional. La rutina original 0x08912280 desvía texto que contiene marcador a la medida antigua y no resuelve el ancho de la expansión. El cartel inferior (función 0x089214b0) usa esa medida para determinar el ancho de caja. Se sustituye la llamada en 0x089214c0 por helper específico de música, que reconoce exclusivamente los dos marcadores completos y devuelve sus anchos; para otras cadenas mantiene la función nativa. Caja inferior x19, margen 8, ancho título+16 (máximo auditado 341).
+
+El campo derecho tiene x198 y borde x461, ancho útil 255. Se interceptan dos rutas de título (tail jump 0x08921494 y llamada 0x08921cb0), no el renderer global. El helper conserva argumentos a0-a3/t0-t2, f12/f13, RA y pila, mide y aplica escala horizontal 0.75 si avance >=246; altura conservada. 5/86 títulos superan el umbral (índices 0,48,50,80,83, anchos 246,255,325,316,256). Modelo máximo ajustado 243.75 px. La semántica de la escala con el renderer real sigue pendiente de confirmar. El comando Detener pasa x407 a x382 (avance nominal 63, margen derecho 16). No se alteran music.dat, textos, ni nombres de armas. El ajuste de la escala es decisión técnica de esta candidata y requiere revisión visual.
+
+## Integridad
+Helper 308 B, SHA 317a6db3c33b2505897398d6df39b8df51d2e7c9d997cafa0c3f6a22abb7aae5, alineado con relleno de 8 B en cuarto PT_LOAD. music_width VA 0x08d46720, music_fit VA 0x08d467dc. Compilación clang/ld.lld y extracción .text ejecutadas localmente. Cuatro palabras MIPS parcheadas con preimagen verificada; tamaño ELF 3716128 -> 3716448 B, SHA d4f1c8423eb30b5ecc641c0e536af97e55a86991aaeb065cba64cede825f5478. Se actualiza longitud ISO9660. A05 SHA ef15875777fb1bd072e275b56ba25a7417f7c2538b0e1df36b068cc56655f5c3. Tamaño y LBA del volumen conservados, únicamente EBOOT y entrada de longitud modificados mediante escrituras dirigidas. El inventario ISO confirma los otros 46 tamaños y LBA intactos.
+
+## Estado
+INC-005 implementada en A05, modelo de 86 títulos auditado, sin prueba visual ni ejecución MIPS de helper en PPSSPP en esta tanda. No se ha reproducido copia remota del script. Permanecen abiertas INC-001,004,007; otras ocho tienen modificaciones binarias candidatas. 0/11 cerradas visualmente. No se trasladan aún a DLC ni se publica nuevo FULL. Conservar nombres largos de armas por decisión del usuario.
