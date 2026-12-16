@@ -14,5 +14,17 @@ Registros páginas 1/4 y 2/4: valores numéricos muy próximos al borde derecho.
 ## INC-004 — Baja, propuesta editorial del usuario
 Menú del NPC del periódico de Veldime (captura 1000034398.jpg): cambiar «Escuchar la explicación» por «Escuchar el tutorial» si el contenido y japonés original respaldan esa función. Revisar opciones equivalentes de otros NPC para mantener coherencia sin sustituir indiscriminadamente explicaciones que no sean tutoriales. Criterio: texto natural, fiel al original, visible íntegramente y opción funcional. Pendiente de integración y prueba.
 
+## INC-005 — Alta, confirmada visualmente
+Sala de música, captura 1000034404.jpg: el título largo «Susurros del mundo demoníaco (versión de caja musical)» desborda el cuadro inferior y también el campo de título a la derecha. Revisar además el margen del comando Detener. Adaptar ancho/anclaje de cuadros o presentación nativa sin perder títulos completos.
+
+## INC-006 — Media, confirmada visualmente
+Tienda, captura 1000034406.jpg: ampliar cuadro lateral Probar / Comprar / Cancelar y sus márgenes, manteniendo iconos, funciones y posición dentro de pantalla.
+
+## INC-007 — Alta, confirmada visualmente
+Tienda, captura 1000034406.jpg: la descripción inferior del objeto rebasa el cuadro. Adaptar presentación nativa para mantener descripción completa dentro del área. El usuario excluye expresamente de corrección los nombres largos de armas que se superponen a HL: conservar los nombres completos y aceptar esa superposición, sin acortarlos ni modificar esa lista por este motivo.
+
+## INC-008 — Alta, posible corrupción dinámica
+Captura 1000034407.jpg, hospital: título de Rozy se muestra truncado («Hija del rey demoni…») seguido de carácter japonés residual. El usuario reporta que en combate el título se corrompe y aparecen números. El segundo síntoma no está documentado visualmente todavía. Auditar títulos de personajes y clases, especialmente límites de campos, codificación, terminación, relleno, referencias y lectura en las distintas interfaces; comparar original, P17/P17A/P17B y P20. No atribuir causa definitiva sin prueba. Criterio: títulos completos y estables, sin residuos ni números espurios, en hospital, estado y combate, también al cambiar de personaje o clase. No modificar estadísticas ni nombres de armas.
+
 ## Observaciones
 Los ???? de enemigos desconocidos no se clasifican como defecto sin evidencia adicional. Los nombres de las capturas son referencias a archivos entregados en la conversación; no se han subido los JPEG al repositorio. No se ha modificado la ISO en esta tanda de registro.
