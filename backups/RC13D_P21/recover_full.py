@@ -11,6 +11,7 @@ import shutil
 import subprocess
 import sys
 import tempfile
+from p20_vcdiff import decode
 
 JP = "afe3475c3754cf1fc4170798ee36213b4434d5c4c2e585b91e3917962a6ddc55"
 STAGES = [
@@ -47,7 +48,7 @@ def recover(jp, delta, output):
     require(not output.exists(), "Output already exists")
     require(output.parent.is_dir(), "Output directory does not exist")
     require(delta.is_file(), "Missing historical P20 VCDIFF")
-    for tool in ("xdelta3", "c++", "clang", "ld.lld", "llvm-objcopy"):
+    for tool in ("c++", "clang", "ld.lld", "llvm-objcopy"):
         require(shutil.which(tool), f"Missing development dependency: {tool}")
     require(shutil.disk_usage(output.parent).free >= 3 * SIZE, "Need at least 3 ISO sizes free")
     with tempfile.TemporaryDirectory(prefix="p21_recovery_", dir=output.parent) as td:
@@ -55,7 +56,7 @@ def recover(jp, delta, output):
         compressor = w / "compress"
         run(["c++", "-O2", "-std=c++17", HERE.parent.parent / "rom_hacking/v93_s02/compress.cpp", "-o", compressor])
         previous = w / "P20.iso"
-        run(["xdelta3", "-d", "-s", jp, delta, previous])
+        decode(jp, delta, previous, SIZE)
         check(previous, SIZE, STAGES[0][1])
         for stage, digest in STAGES[1:]:
             target = w / (stage + ".iso")
