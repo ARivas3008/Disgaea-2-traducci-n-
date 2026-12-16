@@ -11,5 +11,8 @@ Registros páginas 3/4 y 4/4: el contador de enemigos derrotados rebasa el borde
 ## INC-003 — Riesgo de maquetación, pendiente de reproducción con valores grandes
 Registros páginas 1/4 y 2/4: valores numéricos muy próximos al borde derecho. Capturas 1000034391.jpg y 1000034395.jpg, 1536×691. Comprobar alineación y dirección de crecimiento, ancho de cada campo y valores máximos reales: tiempo, vueltas, daño, bajas, nivel, reencarnaciones, porcentajes y Mundo de los Objetos. Usar partidas avanzadas sin modificar originales; si es necesario usar copia de prueba con valores límite válidos. Criterio: márgenes internos consistentes, números completos sin invadir etiquetas ni recuadros, conservar datos y formato numérico.
 
+## INC-004 — Baja, propuesta editorial del usuario
+Menú del NPC del periódico de Veldime (captura 1000034398.jpg): cambiar «Escuchar la explicación» por «Escuchar el tutorial» si el contenido y japonés original respaldan esa función. Revisar opciones equivalentes de otros NPC para mantener coherencia sin sustituir indiscriminadamente explicaciones que no sean tutoriales. Criterio: texto natural, fiel al original, visible íntegramente y opción funcional. Pendiente de integración y prueba.
+
 ## Observaciones
 Los ???? de enemigos desconocidos no se clasifican como defecto sin evidencia adicional. Los nombres de las capturas son referencias a archivos entregados en la conversación; no se han subido los JPEG al repositorio. No se ha modificado la ISO en esta tanda de registro.
