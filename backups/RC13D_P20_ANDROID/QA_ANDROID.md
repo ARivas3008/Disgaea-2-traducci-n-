@@ -1,0 +1,13 @@
+# RC13D-P20 FULL — edición Android excepcional
+
+Se conserva la rama acumulativa Windows como línea principal; esta variante Android es una entrega puntual solicitada por el usuario. Se parte del ZIP P20 FULL exacto (SHA-256 f2675756b36ef4fa57736ff4c5d6fb83ce89b4bbb73e0822f00dc97bf055d197). Los 103 recursos de assets se conservan byte por byte dentro del motor nativo ARM64. No se modifica ningún recurso del juego. Se añade --dlczip a main_linux.go (también compilado para GOOS=android) y dlczip.go para empaquetar el resultado verificado del instalador DLC como ULJS00183/*. Se utiliza el Storage Access Framework para seleccionar ISO o carpeta DLC y exportar una ISO o ZIP, con almacenamiento temporal privado. Android API mínima 26, target 32, ARM64. No se solicita acceso de red ni root. Se recomienda 3 GB libres. Si falla, el documento de destino creado por el selector puede quedar vacío.
+
+## QA
+- Motor equivalente Linux recompilado desde las mismas fuentes: instalación completa desde la ISO JP original, 25 capas PASS, SHA-256 final fc7d6eca345e6932ad6ff3f3172977c04994186cf67f476908156849a486a824.
+- Exportación ZIP de DLC desde los originales JP: 18 EDAT + PARAM.PBP, 19/19 entradas SHA-256 exactas de P20 y CRC PASS.
+- GOOS=android GOARCH=arm64 CGO_ENABLED=0 go build con Go 1.23.2: PASS. Motor PIE ELF ARM64 SHA-256 951d40d07949b3bf68d2628b09ea908db4988c62bcbf6a38ccfe389bcbf36876. Se localizaron los 103 recursos originales íntegros en el ELF.
+- Sin SDK disponible: se construyen DEX y AXML con generador Python y firma APK v2 RSA-SHA256. Verificación independiente del bloque de firma, certificado, digest de contenido, CRC ZIP y checksum/hash DEX: PASS. No se dispone de apksigner oficial, verificador ART, emulador Android ni dispositivo físico. No se afirma que la instalación, interfaz, SAF o ejecución del ELF en Android hayan sido probados. APK experimental.
+- APK: 30 056 156 B, SHA-256 c14078b3566766149a2008b2677688761ea9a8c913b40807da0df06e63cc507a.
+- ZIP de fuentes y deltas Android: 29 134 453 B, SHA-256 3d7d1f8a8c9586def72e9d0771f952ea196f4d9520d0e798f46a9fe5748f192d, CRC PASS. Incluye el generador build_apk.py exacto (SHA-256 dd56b85198a5df1a7c6bc0d9a0a8ac430829d14e1051d7b2ac4e0e60fd3e6d50) y todos los 103 assets, sin clave privada.
+- APK y respaldo completo entregados en conversación. No se han transferido los archivos de distribución al repositorio; se publica wrapper DLC y este informe. Para reproducir, usar ZIP de fuentes y sus instrucciones, conservar firma propia y compilar con GOOS=android GOARCH=arm64 CGO_ENABLED=0. El APK no incluye una ISO ni DLC completos.
+- El betatesting visual pendiente de P20 (animaciones de combate) permanece pendiente; no se altera el estado de aprobación general.
