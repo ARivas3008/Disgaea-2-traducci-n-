@@ -1,0 +1,21 @@
+# P21-A04 — maquetación nativa de Registros, compra y lanzamiento
+
+Base acumulativa A03: e70b608b42196194ae972081e707bca3c4950052af31eb2612f4f8865e531a5d, 862769152 bytes, hash verificado. Candidata A04: 7547b121460745b451483e1f42b71e9b48e0d1c815ae06595264564d260cc6f1, mismo tamaño. Solo cambia EBOOT.BIN de 47 archivos ISO; todos los demás archivos, sus LBA y tamaños son idénticos. EBOOT crece 3715952 -> 3716128 B, SHA 13c1890c80a87075f41259d4b5c6dcacb4ac3e6686a614230e2f0f6c2ddf9cdf. Cuarto PT_LOAD extendido en 180 bytes, tabla de program headers reubicada y longitud ISO9660 ajustada. 21 instrucciones con preimagen verificada. Conserva A01 paneles, A02 compactación experimental ANM y A03 títulos. No hay modificación de nombres de armas, textos o paletas.
+
+## INC-002
+En ambas rutas de Registros p3/4 y p4/4, el formato nativo de contador es %s seguido de espacio SJIS, %2d, barra SJIS y %02d. Denominador 26. Caja x53..426. Se desplaza el origen de x247 a x205 (42 px). Simulación de la tabla de anchuras y kerning para numeradores 0..26: máximo avance 184 px, extremo 389, margen 37 px. No implica comprobación de píxeles reales.
+
+## INC-003
+Las páginas 1/4 y 2/4 comparten rutina que mide caracteres (bucle de subtracción de anchos) y usa ancla x452. Se cambia a x444, dentro de la caja x20..460. No se modifica formateo ni valores. Las dos etiquetas de pisos más largas tienen avance nominal 317 y 307 px desde x28. Modelo conservador de 11 caracteres numéricos de 8 px: inicio x356; separaciones 11/21 px. Los daños usan formatos 64-bit y etiquetas mucho más cortas. Falta comprobar valores límite válidos de cada campo y ajuste de la medida nativa con los glifos reales; el riesgo inicial no fue reproducido con valores grandes.
+
+## INC-006
+Las dos variantes del menú lateral de compra, con y sin opción Probar, tenían x386 y ancho 75, texto x394. Ahora x354, ancho 107, texto x362, mismo borde derecho x461 y alturas originales. Modelo de avances de icono+texto: Probar 55, Comprar 65, Cancelar 66; margen derecho mínimo 33 px. No se modifica la lista ni los nombres de las armas; la descripción inferior es INC-007 y permanece abierta.
+
+## INC-009 / INC-010
+Caja de lanzamiento pasa de x355, ancho 106 a x269, ancho 192, conservando borde derecho x461, altura y posición vertical. Origen de Distancia/Altura pasa de x363 a x277; tramo de alineación derecha 90 ->176, extremo de valor x453. La función común 0x08912438 empleaba medida de caracteres de 15 px para ASCII (0x08912214). Se copia su cuerpo de 180 B a VA 0x08d46664, se sustituye únicamente su llamada de medida por la proporcional 0x08912280 y se redirigen las dos llamadas de lanzamiento (VA 0x088b4b00 y 0x088b4b50). Otras rutas conservan el helper original. Se preservan registros, pila, delay slots y llamadas absolutas. No cambia lógica de distancia/altura ni sus formatos DB 774 y 149. Simulación con muestras de extremos signed16 de distancia y altura calculada 3*d+17: avance máximo observado 95/78 px; etiquetas 53/37 px, separaciones 28/61 px con tramo 176. Prueba estática, no prueba exhaustiva de mecánica ni render. Helper SHA a1730f8e93b5c70c16fb09214371af8e63cb90f89a1694fa01840cffad3b5afe.
+
+## INC-004 — localización
+Identificadas dos cadenas de InProgramTxtDB, IDs 415 y 878, original japonés 説明を聞く y traducción actual Escuchar explicación. No coinciden exactamente con Escuchar la explicación de la captura del periódico; no se modifica ninguna hasta localizar ese consumidor y contexto. Hay cuatro apariciones del japonés en talk00.dat original asociadas a modificación de personajes/color; no se sustituyen indiscriminadamente.
+
+## Estado y límites
+A04 construida localmente y cotejada binariamente con A03; código de reproducción publicado con hashes fijos y preimágenes, copia GitHub no reejecutada. No se ha ejecutado A04 en PPSSPP en esta tanda; la instancia D01 seguía en el prólogo, sin llegar a combate. INC-001 no resuelta. INC-004/005/007 abiertas. INC-002/003/006/009/010 candidatas de geometría integradas, pendientes de validación visual. INC-008/011 anteriores conservadas y pendientes de validación visual. 0/11 cerradas. No se emite FULL definitivo ni se trasladan aún cambios a DLC; no se distribuye ISO/ELF. El original JP completo continúa indisponible en el entorno.
