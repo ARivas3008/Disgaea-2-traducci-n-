@@ -30,5 +30,14 @@ Captura 1000034407.jpg, hospital: título de Rozy se muestra truncado («Hija de
 ### INC-008 — Evidencia adicional de combate
 Captura 1000034409.jpg: el panel de Rozy en batalla muestra el título truncado, carácter japonés residual y caracteres alfanuméricos espurios posteriores (se distinguen C y BD). El síntoma dinámico queda confirmado visualmente. El usuario observa que Adell no presenta el problema pese a tener un título más largo; tomarlo como control positivo, sin asumir que ambos campos tengan capacidad o implementación idénticas. Priorizar comparación de registros, terminadores, relleno, codificación, punteros y lecturas contiguas; no limitar la reparación a acortar títulos o ampliar cuadros. Causa raíz aún no demostrada. Captura referenciada, no transferida al repositorio.
 
+## INC-009 — Alta, superposición en indicador de lanzamiento
+Evidencia de combate/tutorial de lanzamiento aportada en la tanda de capturas 1000034408.jpg, 1000034410.jpg, 1000034411.jpg. Las etiquetas Distancia y Altura se solapan con sus valores/unidades en el cuadro superior derecho. Revisar coordenadas, anclajes, ancho de etiquetas y campos numéricos. Criterio: dos filas legibles, sin solapamiento con números o unidades en todos los valores válidos.
+
+## INC-010 — Alta, desbordamiento del indicador de lanzamiento
+En la misma tanda se observa el valor de distancia parcialmente fuera del cuadro por la izquierda. Ampliar o adaptar el cuadro y recolocar sus elementos internos sin invadir pantalla ni modificar la lógica de lanzamiento, alturas, distancias o unidades. Criterio: todos los elementos dentro del cuadro con margen suficiente, incluido el máximo valor válido. INC-009 e INC-010 pueden compartir causa y reparación, aún no demostradas.
+
+## INC-011 — Baja, traducción/composición de paneles Geo
+Capturas de la misma tanda muestran AzulPanel y RojoPanel. Corrección solicitada: Panel Azul y Panel Rojo. Auditar todos los colores y variantes; determinar si se trata de cadenas independientes o concatenación dinámica color+Panel. Corregir orden y separación al español, mantener colores, efectos y mecánicas originales. No modificar los porcentajes de los efectos Geo por esta incidencia.
+
 ## Observaciones
 Los ???? de enemigos desconocidos no se clasifican como defecto sin evidencia adicional. Los nombres de las capturas son referencias a archivos entregados en la conversación; no se han subido los JPEG al repositorio. No se ha modificado la ISO en esta tanda de registro.
