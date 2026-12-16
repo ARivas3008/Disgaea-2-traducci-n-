@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """A08 experimental; apply fixed-graph ANM to exact A07 only.
-Requires original JP ISO and compiled V93-S02 compressor. No DLC edits.
+Requires original JP ISO or exact JP START, and compiled native LZS compressor.
+Use compress_opt.cpp for A08B. No DLC edits.
 """
 import argparse, pathlib, struct, runpy, hashlib, shutil, os
 from anm9001_fixed_graph import compose, require
@@ -38,9 +39,13 @@ def main():
     a=p.parse_args()
     require(not os.environ.get("PYTHONOPTIMIZE") and __debug__,"assertions required")
     require(not a.output.exists(),"output exists")
-    require(a.jp.stat().st_size==854360064 and R["file_sha"](a.jp)==JP,"JP mismatch")
     require(a.a07.stat().st_size==862769152 and R["file_sha"](a.a07)==A07,"A07 mismatch")
-    original=read(a.jp,START,5012594)
+    if a.jp.stat().st_size==854360064:
+        require(R["file_sha"](a.jp)==JP,"JP mismatch")
+        original=read(a.jp,START,5012594)
+    else:
+        require(a.jp.stat().st_size==5012594,"input is neither JP ISO nor exact-size START")
+        original=a.jp.read_bytes()
     require(R["sha"](original)=="16ee1a4d54e714a4583db53b88574573f3a11074506fb31f77ee822840860b18","JP START mismatch")
     native=find(R["inner"](R["decode"](original))["anm0000.dat"])[2]
     new=compose(native)
