@@ -1,5 +1,7 @@
 # State2 — aporte final del usuario, cadena corregida.png
 
+**Estado editorial: COMPLETO — APROBADO POR EL USUARIO (2026-12-15).** El usuario confirmó expresamente la composición final: «Ahora si esta bien, documenta que ya esta completo eso». El PNG completo aprobado es la referencia gráfica definitiva de state2.txp. Las versiones V1–V5 quedan como historial, no como alternativas pendientes. No modificar nuevamente el arte aprobado sin solicitud expresa. La reinserción TXP/ISO y QA en PPSSPP siguen pendientes como fase técnica independiente.
+
 Fuente exacta de main: cadena corregida.png, blob 5a7e1b2dff1b304905a1e4e958e5728c6e95877b (996×114). Copia íntegra del mismo blob y nombre a la rama acumulativa. Se usa este aporte, no las candidatas V1–V5. Base manual: p006_state2.png, blob eae2373d332d8de889a61e20fd7df72d6606a8e5.
 
 El archivo aportado es una ampliación ×3. Se recupera la resolución nativa por color mayoritario por bloque 3×3 (desempate con el centro; 103 bloques no uniformes), sin interpolación ni redibujo. RGB oculto normalizado al fondo transparente del atlas. Se recorta el margen horizontal transparente (x=9–317 inclusive a resolución nativa), obteniendo 309×38. Se coloca en x=202, y=218, usando la franja libre a la izquierda del rótulo anterior. No se estrechan las letras. Se elimina únicamente el rótulo antiguo en [256,218,512,256). Cero colisiones con otros elementos visibles; 7894 píxeles RGBA distintos, cero fuera de [202,218,512,256). PNG completo 512×256.
