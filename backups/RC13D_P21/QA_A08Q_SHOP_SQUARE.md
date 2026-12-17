@@ -1,0 +1,14 @@
+# P21-A08Q — base A08P aprobada por usuario; compra y botón Cuadrado
+
+El usuario confirma el 17-12-2026 que A08P funciona bien y ordena continuar desde esa versión. Se congela su START/ANM como base aprobada de carteles; no se cambia ninguna textura ni animación. Captura 1000034571.jpg evidencia desbordamiento de Cancelar en confirmación de compra. El usuario confirma Cuadrado libre en tienda y solicita reemplazar L+R por ese botón.
+
+## Cambios ejecutados
+EBOOT A08P autenticado SHA 1f5d32759807335e8b4e64f6ddd664e8853c0ce30c548ad51ff7e3e07374b680 (3745216 bytes).
+- 089198c8: x del marco 308→290; 089198d8: ancho 153→171, borde derecho 461 intacto.
+- 08919914: x nombre 316→298; 08919944: x comprarás 346→343; 08919978: x confirmación 316→298. Texto nativo ID 888: 81 9b Confirmar 81 5e 81 7e Cancelar, ancho modelado 153 px por tablas de glifo y kerning, margen derecho nominal 10 px. Altura y fuente intactas. Separación nominal del marco con lista izquierda ~2 px; debe verificarse visualmente.
+- 08d46d7c: máscara física 0300→8000 (PSP_CTRL_SQUARE); 08d46d90: addiu 0300→ori 8000; 08d46d88: latch sostenido deriva a 08d46df0; 08d46db0/4: salto a navegación normal y NOP en vez de congelarla. L/R no se interceptan. Cuadrado alterna una vez por pulsación en descripciones largas de lista principal de compra. No se altera Triángulo ni SELECT. Se conserva reinicio de página al cambiar ítem y lectura bajo demanda. No se añade alcance a otros consumidores.
+- Banco no residente 0x38d000: 196 registros de 112 bytes conservan su texto y sustituyen L+R SW por 81 a0 (□) SW. Relleno ajustado con medición nativa modelada: 398–400 px. 196/196.
+- 2271 bytes distintos, 203 rangos agrupados, mismo tamaño de EBOOT. SHA nuevo 7b2b494b9304aceb6781caf41ea8bc96efcede39c3dabd06476b44ad37ebb19c. Delta D2DP1 gzip 1123 bytes SHA de8d00f5a7e0df05d7c20678929bd82bb3547b2f730669bef7d1601a547e906c, replay exacto.
+
+## QA
+512 casos de ejecución interpretada de instrucciones MIPS entre 08d46d5c y 08d46df0, con combinaciones de máscaras de botones, latch, página y entrada deshabilitada: PASS. Comprueba alternancia y llegada a ruta de navegación normal, no ejecuta el motor completo. VCDIFF A08P SHA c3de8d2d5b922888077cd8128ece1f072d09fccabf0ca9756e09b353040ea69d. Se modificaron exclusivamente literales ADD del tramo EBOOT y se releyeron las 206 ventanas; mapeo fuera de EBOOT idéntico byte a byte, START intacto. VCDIFF A08Q 17181479 bytes SHA 9b0d6088e578df90ef2c75a5e2c0db4f3f80348aa44adb2802298e580d822de4, destino 862797824 bytes. No se realizó aplicación íntegra a ISO ni prueba PPSSPP en esta revisión. El generador remoto se publica para reproducibilidad, no ejecutado independientemente. Binario completo entregado en conversación, delta específico publicado aquí. No se afirma aprobación visual de A08Q. DLC sin cambios.
