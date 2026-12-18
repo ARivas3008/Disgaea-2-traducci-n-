@@ -1,0 +1,366 @@
+{
+  "iso": "716d1918cdbbfe3631b6a689c52f4314ea39ed59b36c78f7495bf1461e61a2c0",
+  "groups": [
+    {
+      "group_first": 0,
+      "original": "fe96431e2881a3a3166163be46fc3977a78731814e441d775e07d7c2f7ed3aed",
+      "p21": "0693f8413bfd77954d1accf36d0b4eaf0f6fbf4feed7ff5675dac7d2b6495657",
+      "output": "dee7de47c2f29f97d24ef2def9772d5f60ad0c10d49b817db714bf9770eb7662",
+      "start_sha256": "aa58b74acf24e03f0532ef27e760b3d06348209ab1e2bafe56e1dc13a7d68de9",
+      "bytes": 5824367,
+      "audit": {
+        "anm0000.dat": {
+          "updated_native_blocks": [
+            [
+              68,
+              70
+            ],
+            [
+              69,
+              71
+            ],
+            [
+              72,
+              74
+            ]
+          ],
+          "preserved_nonidentical_blocks": []
+        },
+        "InProgramTxtDB.dat": "A09D exact common original",
+        "FontB0000.txp": "A09D exact common original",
+        "sys2.txp": "A09D exact common original",
+        "char.dat": {
+          "updated_exact_shared_records": 73,
+          "preserved_dlc_records": 9
+        },
+        "magic.dat": {
+          "updated_exact_shared_records": 0,
+          "preserved_dlc_records": 31
+        },
+        "charhelp.dat": {
+          "updated_exact_shared_records": 0,
+          "preserved_dlc_records": 7
+        },
+        "dungeon.dat": {
+          "updated_exact_shared_records": 0,
+          "preserved_dlc_records": 5
+        },
+        "mitem.dat": {
+          "updated_exact_shared_records": 0,
+          "preserved_dlc_records": 7
+        },
+        "WISH2.dat": "A09D exact common original"
+      }
+    },
+    {
+      "group_first": 5,
+      "original": "3a43d79e4cc5d2db32f1282eb7c072a39bfd2f8c603b1f8b3a1fa7cd23b26c3d",
+      "p21": "fda62d13d9211479e7df25536a5f69bee2177995b2fe307005aed60952112cd4",
+      "output": "f9ea76a67858958255d0b5814185d1ba75fb038ffb75c41de8e74ca34f185a94",
+      "start_sha256": "a708346bdf6f330f21723bee7d80ebe65998b3dda6fff44d9dcc86b02bcd5a9a",
+      "bytes": 5896264,
+      "audit": {
+        "anm0000.dat": {
+          "updated_native_blocks": [
+            [
+              68,
+              70
+            ],
+            [
+              69,
+              71
+            ],
+            [
+              72,
+              74
+            ]
+          ],
+          "preserved_nonidentical_blocks": []
+        },
+        "InProgramTxtDB.dat": "A09D exact common original",
+        "FontB0000.txp": "A09D exact common original",
+        "sys2.txp": "A09D exact common original",
+        "char.dat": {
+          "updated_exact_shared_records": 73,
+          "preserved_dlc_records": 9
+        },
+        "magic.dat": {
+          "updated_exact_shared_records": 0,
+          "preserved_dlc_records": 31
+        },
+        "charhelp.dat": {
+          "updated_exact_shared_records": 0,
+          "preserved_dlc_records": 5
+        },
+        "dungeon.dat": {
+          "updated_exact_shared_records": 0,
+          "preserved_dlc_records": 5
+        },
+        "mitem.dat": {
+          "updated_exact_shared_records": 0,
+          "preserved_dlc_records": 7
+        },
+        "WISH2.dat": "A09D exact common original"
+      }
+    },
+    {
+      "group_first": 9,
+      "original": "605abe5f19d02744ef2f17582e2e9009cc490afa513cb0bb9379de643e205fb8",
+      "p21": "05e85112a2d671409ceae1e29079de18d5013780401e9d10aa7e2b1486effc9f",
+      "output": "998b44dce5147307429e0172f57f420047a012e1e50c5594dc0b84fce60bcb9a",
+      "start_sha256": "551ec3946d28d54249a445bd88b565f1094a4b4bd95f866abdcd6af091e6aa8a",
+      "bytes": 5934078,
+      "audit": {
+        "anm0000.dat": {
+          "updated_native_blocks": [
+            [
+              68,
+              70
+            ],
+            [
+              69,
+              71
+            ],
+            [
+              72,
+              74
+            ]
+          ],
+          "preserved_nonidentical_blocks": []
+        },
+        "InProgramTxtDB.dat": "A09D exact common original",
+        "FontB0000.txp": "A09D exact common original",
+        "sys2.txp": "A09D exact common original",
+        "char.dat": {
+          "updated_exact_shared_records": 73,
+          "preserved_dlc_records": 9
+        },
+        "magic.dat": {
+          "updated_exact_shared_records": 0,
+          "preserved_dlc_records": 31
+        },
+        "charhelp.dat": {
+          "updated_exact_shared_records": 0,
+          "preserved_dlc_records": 3
+        },
+        "dungeon.dat": {
+          "updated_exact_shared_records": 0,
+          "preserved_dlc_records": 9
+        },
+        "mitem.dat": {
+          "updated_exact_shared_records": 0,
+          "preserved_dlc_records": 7
+        },
+        "WISH2.dat": "A09D exact common original"
+      }
+    },
+    {
+      "group_first": 13,
+      "original": "c93c1b70f8615afccf51e83ea17d99ba4c9a2952986f75d21aae1b22e181e52f",
+      "p21": "6b850ac98f2ed0ea3ad12775ff2995ca14c9a639ad1d5d7ff53ded0368526ab7",
+      "output": "68198e0f4d2b32e4829a50bc637ebe1310f1859876fcbe606b265a8d18785931",
+      "start_sha256": "2479ed39478f09df6b0e8e148d84705c2920efa658b5b7bb818717fe1004b807",
+      "bytes": 5980599,
+      "audit": {
+        "anm0000.dat": {
+          "updated_native_blocks": [
+            [
+              68,
+              70
+            ],
+            [
+              69,
+              71
+            ],
+            [
+              72,
+              74
+            ]
+          ],
+          "preserved_nonidentical_blocks": []
+        },
+        "InProgramTxtDB.dat": "A09D exact common original",
+        "FontB0000.txp": "A09D exact common original",
+        "sys2.txp": "A09D exact common original",
+        "char.dat": {
+          "updated_exact_shared_records": 73,
+          "preserved_dlc_records": 9
+        },
+        "magic.dat": {
+          "updated_exact_shared_records": 0,
+          "preserved_dlc_records": 31
+        },
+        "charhelp.dat": {
+          "updated_exact_shared_records": 0,
+          "preserved_dlc_records": 1
+        },
+        "dungeon.dat": {
+          "updated_exact_shared_records": 0,
+          "preserved_dlc_records": 9
+        },
+        "mitem.dat": {
+          "updated_exact_shared_records": 0,
+          "preserved_dlc_records": 7
+        },
+        "WISH2.dat": "A09D exact common original"
+      }
+    },
+    {
+      "group_first": 17,
+      "original": "c0fc7185c43fc1d7d307e4afe2f1b518ae95a2f4b5e21cd458b5950c6ec232b0",
+      "p21": "d360463adededdc5f2cbf3711fb283f1ad273dbd03d796e22702376ca263471c",
+      "output": "ddca02fc100923f8e2b6a1774152f282b99aebc7a2f9d8706191f3ed38654f74",
+      "start_sha256": "0d742cb45f80c2d674b2de12df3b284a8c6ce04b8ede3209d47b784658c17758",
+      "bytes": 6022058,
+      "audit": {
+        "anm0000.dat": {
+          "updated_native_blocks": [
+            [
+              68,
+              70
+            ],
+            [
+              69,
+              71
+            ],
+            [
+              72,
+              74
+            ]
+          ],
+          "preserved_nonidentical_blocks": []
+        },
+        "InProgramTxtDB.dat": "A09D exact common original",
+        "FontB0000.txp": "A09D exact common original",
+        "sys2.txp": "A09D exact common original",
+        "char.dat": {
+          "updated_exact_shared_records": 73,
+          "preserved_dlc_records": 9
+        },
+        "magic.dat": {
+          "updated_exact_shared_records": 0,
+          "preserved_dlc_records": 31
+        },
+        "dungeon.dat": {
+          "updated_exact_shared_records": 0,
+          "preserved_dlc_records": 10
+        },
+        "mitem.dat": {
+          "updated_exact_shared_records": 0,
+          "preserved_dlc_records": 7
+        },
+        "WISH2.dat": "A09D exact common original"
+      }
+    }
+  ],
+  "files": [
+    {
+      "filename": "DL_JP_00.EDAT",
+      "sha256": "dee7de47c2f29f97d24ef2def9772d5f60ad0c10d49b817db714bf9770eb7662",
+      "source_sha256": "fe96431e2881a3a3166163be46fc3977a78731814e441d775e07d7c2f7ed3aed",
+      "size": 5824367
+    },
+    {
+      "filename": "DL_JP_01.EDAT",
+      "sha256": "dee7de47c2f29f97d24ef2def9772d5f60ad0c10d49b817db714bf9770eb7662",
+      "source_sha256": "fe96431e2881a3a3166163be46fc3977a78731814e441d775e07d7c2f7ed3aed",
+      "size": 5824367
+    },
+    {
+      "filename": "DL_JP_02.EDAT",
+      "sha256": "dee7de47c2f29f97d24ef2def9772d5f60ad0c10d49b817db714bf9770eb7662",
+      "source_sha256": "fe96431e2881a3a3166163be46fc3977a78731814e441d775e07d7c2f7ed3aed",
+      "size": 5824367
+    },
+    {
+      "filename": "DL_JP_03.EDAT",
+      "sha256": "dee7de47c2f29f97d24ef2def9772d5f60ad0c10d49b817db714bf9770eb7662",
+      "source_sha256": "fe96431e2881a3a3166163be46fc3977a78731814e441d775e07d7c2f7ed3aed",
+      "size": 5824367
+    },
+    {
+      "filename": "DL_JP_04.EDAT",
+      "sha256": "dee7de47c2f29f97d24ef2def9772d5f60ad0c10d49b817db714bf9770eb7662",
+      "source_sha256": "fe96431e2881a3a3166163be46fc3977a78731814e441d775e07d7c2f7ed3aed",
+      "size": 5824367
+    },
+    {
+      "filename": "DL_JP_05.EDAT",
+      "sha256": "f9ea76a67858958255d0b5814185d1ba75fb038ffb75c41de8e74ca34f185a94",
+      "source_sha256": "3a43d79e4cc5d2db32f1282eb7c072a39bfd2f8c603b1f8b3a1fa7cd23b26c3d",
+      "size": 5896264
+    },
+    {
+      "filename": "DL_JP_06.EDAT",
+      "sha256": "f9ea76a67858958255d0b5814185d1ba75fb038ffb75c41de8e74ca34f185a94",
+      "source_sha256": "3a43d79e4cc5d2db32f1282eb7c072a39bfd2f8c603b1f8b3a1fa7cd23b26c3d",
+      "size": 5896264
+    },
+    {
+      "filename": "DL_JP_07.EDAT",
+      "sha256": "f9ea76a67858958255d0b5814185d1ba75fb038ffb75c41de8e74ca34f185a94",
+      "source_sha256": "3a43d79e4cc5d2db32f1282eb7c072a39bfd2f8c603b1f8b3a1fa7cd23b26c3d",
+      "size": 5896264
+    },
+    {
+      "filename": "DL_JP_08.EDAT",
+      "sha256": "f9ea76a67858958255d0b5814185d1ba75fb038ffb75c41de8e74ca34f185a94",
+      "source_sha256": "3a43d79e4cc5d2db32f1282eb7c072a39bfd2f8c603b1f8b3a1fa7cd23b26c3d",
+      "size": 5896264
+    },
+    {
+      "filename": "DL_JP_09.EDAT",
+      "sha256": "998b44dce5147307429e0172f57f420047a012e1e50c5594dc0b84fce60bcb9a",
+      "source_sha256": "605abe5f19d02744ef2f17582e2e9009cc490afa513cb0bb9379de643e205fb8",
+      "size": 5934078
+    },
+    {
+      "filename": "DL_JP_10.EDAT",
+      "sha256": "998b44dce5147307429e0172f57f420047a012e1e50c5594dc0b84fce60bcb9a",
+      "source_sha256": "605abe5f19d02744ef2f17582e2e9009cc490afa513cb0bb9379de643e205fb8",
+      "size": 5934078
+    },
+    {
+      "filename": "DL_JP_11.EDAT",
+      "sha256": "998b44dce5147307429e0172f57f420047a012e1e50c5594dc0b84fce60bcb9a",
+      "source_sha256": "605abe5f19d02744ef2f17582e2e9009cc490afa513cb0bb9379de643e205fb8",
+      "size": 5934078
+    },
+    {
+      "filename": "DL_JP_12.EDAT",
+      "sha256": "998b44dce5147307429e0172f57f420047a012e1e50c5594dc0b84fce60bcb9a",
+      "source_sha256": "605abe5f19d02744ef2f17582e2e9009cc490afa513cb0bb9379de643e205fb8",
+      "size": 5934078
+    },
+    {
+      "filename": "DL_JP_13.EDAT",
+      "sha256": "68198e0f4d2b32e4829a50bc637ebe1310f1859876fcbe606b265a8d18785931",
+      "source_sha256": "c93c1b70f8615afccf51e83ea17d99ba4c9a2952986f75d21aae1b22e181e52f",
+      "size": 5980599
+    },
+    {
+      "filename": "DL_JP_14.EDAT",
+      "sha256": "68198e0f4d2b32e4829a50bc637ebe1310f1859876fcbe606b265a8d18785931",
+      "source_sha256": "c93c1b70f8615afccf51e83ea17d99ba4c9a2952986f75d21aae1b22e181e52f",
+      "size": 5980599
+    },
+    {
+      "filename": "DL_JP_15.EDAT",
+      "sha256": "68198e0f4d2b32e4829a50bc637ebe1310f1859876fcbe606b265a8d18785931",
+      "source_sha256": "c93c1b70f8615afccf51e83ea17d99ba4c9a2952986f75d21aae1b22e181e52f",
+      "size": 5980599
+    },
+    {
+      "filename": "DL_JP_16.EDAT",
+      "sha256": "68198e0f4d2b32e4829a50bc637ebe1310f1859876fcbe606b265a8d18785931",
+      "source_sha256": "c93c1b70f8615afccf51e83ea17d99ba4c9a2952986f75d21aae1b22e181e52f",
+      "size": 5980599
+    },
+    {
+      "filename": "DL_JP_17.EDAT",
+      "sha256": "ddca02fc100923f8e2b6a1774152f282b99aebc7a2f9d8706191f3ed38654f74",
+      "source_sha256": "c0fc7185c43fc1d7d307e4afe2f1b518ae95a2f4b5e21cd458b5950c6ec232b0",
+      "size": 6022058
+    }
+  ]
+}
