@@ -1,0 +1,424 @@
+{
+  "eboot": "f770710f282e6a90ef2721941a8a0b7d16847e571367e622d52ccd59264724cf",
+  "xdelta": "e523d87137dc7f58e854d4dbcfde70aee072ab33e3140a20eb34e0454ce9db42",
+  "helper_va": "0x8d47ab8",
+  "helper_size": 588,
+  "labels": {
+    "fit_list": "0x8d47ab8",
+    "fit_detail": "0x8d47ac0",
+    "common": "0x8d47ac8",
+    "direct": "0x8d47bf4",
+    "scale": "0x8d47c00",
+    "restore": "0x8d47c24",
+    "table": "0x8d47c50",
+    "confirm": "0x8d47cf8"
+  },
+  "map_widths": [
+    153,
+    223,
+    118,
+    143,
+    182,
+    134,
+    173,
+    122,
+    184,
+    138,
+    191,
+    215,
+    146,
+    223,
+    163,
+    152,
+    192,
+    185,
+    188,
+    181,
+    196,
+    129,
+    150,
+    178,
+    169,
+    200,
+    184,
+    225,
+    152,
+    172,
+    158,
+    244,
+    137,
+    145,
+    116,
+    137,
+    159,
+    194,
+    145,
+    170,
+    201,
+    135,
+    143,
+    165,
+    282,
+    209,
+    232,
+    138,
+    180,
+    220,
+    146,
+    205,
+    204,
+    163,
+    217,
+    256,
+    163,
+    149,
+    179,
+    147,
+    166,
+    126,
+    163,
+    236,
+    181,
+    191,
+    229,
+    183,
+    136,
+    190,
+    144,
+    150,
+    149,
+    152,
+    152,
+    152,
+    152,
+    221,
+    139,
+    132,
+    135,
+    130,
+    183,
+    179
+  ],
+  "changes": [
+    [
+      "0x1293c0",
+      "0x24070157",
+      "0x24070177",
+      "keyboard legend"
+    ],
+    [
+      "0x129570",
+      "0x24070151",
+      "0x24070171",
+      "keyboard legend"
+    ],
+    [
+      "0x129758",
+      "0x24040052",
+      "0x24040060",
+      "keyboard legend"
+    ],
+    [
+      "0x1297c0",
+      "0x24040059",
+      "0x24040060",
+      "keyboard legend"
+    ],
+    [
+      "0x129804",
+      "0x24040059",
+      "0x24040060",
+      "keyboard legend"
+    ],
+    [
+      "0x12982c",
+      "0x240400a1",
+      "0x240400a9",
+      "keyboard legend"
+    ],
+    [
+      "0x12986c",
+      "0x240400ba",
+      "0x240400c2",
+      "keyboard legend"
+    ],
+    [
+      "0x1298ac",
+      "0x240400ba",
+      "0x240400c2",
+      "keyboard legend"
+    ],
+    [
+      "0x12970c",
+      "0x240400f6",
+      "0x240400ff",
+      "keyboard legend"
+    ],
+    [
+      "0x1295c0",
+      "0x24040133",
+      "0x2404013d",
+      "keyboard legend"
+    ],
+    [
+      "0x129628",
+      "0x24040141",
+      "0x2404014b",
+      "keyboard legend"
+    ],
+    [
+      "0x129678",
+      "0x24040141",
+      "0x2404014b",
+      "keyboard legend"
+    ],
+    [
+      "0x1296dc",
+      "0x24040141",
+      "0x2404014b",
+      "keyboard legend"
+    ],
+    [
+      "0x146b38",
+      "0x2407006a",
+      "0x2407009a",
+      "sort criteria"
+    ],
+    [
+      "0x146d4c",
+      "0x2407006a",
+      "0x2407009a",
+      "sort optional lower menu"
+    ],
+    [
+      "0x1467bc",
+      "0x24040087",
+      "0x240400b7",
+      "sort right frame/hit geometry"
+    ],
+    [
+      "0x1469ec",
+      "0x24040087",
+      "0x240400b7",
+      "sort right frame/hit geometry"
+    ],
+    [
+      "0x146afc",
+      "0x24040087",
+      "0x240400b7",
+      "sort right frame/hit geometry"
+    ],
+    [
+      "0x1467c8",
+      "0x24070115",
+      "0x240700e5",
+      "sort right frame/hit width"
+    ],
+    [
+      "0x1469fc",
+      "0x24060115",
+      "0x240600e5",
+      "sort right frame/hit width"
+    ],
+    [
+      "0x146b08",
+      "0x24060115",
+      "0x240600e5",
+      "sort right frame/hit width"
+    ],
+    [
+      "0x1467dc",
+      "0x24040089",
+      "0x240400b9",
+      "sort header"
+    ],
+    [
+      "0x1467e8",
+      "0x2407010f",
+      "0x240700df",
+      "sort header width"
+    ],
+    [
+      "0x14689c",
+      "0x24060123",
+      "0x24060153",
+      "sort header, portrait/name/LV row, HP or selection cursor"
+    ],
+    [
+      "0x1468ec",
+      "0x24060147",
+      "0x24060177",
+      "sort header, portrait/name/LV row, HP or selection cursor"
+    ],
+    [
+      "0x14694c",
+      "0x2404008d",
+      "0x240400bd",
+      "sort header, portrait/name/LV row, HP or selection cursor"
+    ],
+    [
+      "0x146980",
+      "0x24040147",
+      "0x24040177",
+      "sort header, portrait/name/LV row, HP or selection cursor"
+    ],
+    [
+      "0x1469c8",
+      "0x2404008f",
+      "0x240400bf",
+      "sort header, portrait/name/LV row, HP or selection cursor"
+    ],
+    [
+      "0x146aa0",
+      "0x2404008f",
+      "0x240400bf",
+      "sort header, portrait/name/LV row, HP or selection cursor"
+    ],
+    [
+      "0x146ac8",
+      "0x2404008f",
+      "0x240400bf",
+      "sort header, portrait/name/LV row, HP or selection cursor"
+    ],
+    [
+      "0x146a78",
+      "0x24040097",
+      "0x240400c7",
+      "sort header, portrait/name/LV row, HP or selection cursor"
+    ],
+    [
+      "0x14f5f0",
+      "0x240700b5",
+      "0x240700e9",
+      "map list width"
+    ],
+    [
+      "0x14f6a8",
+      "0x240600b5",
+      "0x240600e9",
+      "map list width"
+    ],
+    [
+      "0x14fefc",
+      "0x240700a6",
+      "0x240700e9",
+      "map list width"
+    ],
+    [
+      "0x14ffbc",
+      "0x240600a6",
+      "0x240600e9",
+      "map list width"
+    ],
+    [
+      "0x150018",
+      "0x24050127",
+      "0x2405010a",
+      "map details x"
+    ],
+    [
+      "0x10dee4",
+      "0x240700a6",
+      "0x240700c3",
+      "map details background/header"
+    ],
+    [
+      "0x10df04",
+      "0x240700a6",
+      "0x240700c3",
+      "map details background/header"
+    ],
+    [
+      "0x10e028",
+      "0x240700a6",
+      "0x240700c3",
+      "map details background/header"
+    ],
+    [
+      "0x10e048",
+      "0x240700a6",
+      "0x240700c3",
+      "map details background/header"
+    ],
+    [
+      "0x10df74",
+      "0x24070096",
+      "0x240700b3",
+      "map details data width"
+    ],
+    [
+      "0x10dfb4",
+      "0x24070096",
+      "0x240700b3",
+      "map details data width"
+    ],
+    [
+      "0x10dff0",
+      "0x24070096",
+      "0x240700b3",
+      "map details data width"
+    ],
+    [
+      "0x10e0b8",
+      "0x24070096",
+      "0x240700b3",
+      "map details data width"
+    ],
+    [
+      "0x10e0f8",
+      "0x24070096",
+      "0x240700b3",
+      "map details data width"
+    ],
+    [
+      "0x10e138",
+      "0x24070096",
+      "0x240700b3",
+      "map details data width"
+    ],
+    [
+      "0x10e174",
+      "0x24070096",
+      "0x240700b3",
+      "map details data width"
+    ],
+    [
+      "0x129580",
+      "0xe244856",
+      "0x3c0208d4",
+      "keyboard confirm pointer high"
+    ],
+    [
+      "0x129584",
+      "0x24040220",
+      "0x34427cf8",
+      "keyboard confirm pointer low"
+    ],
+    [
+      "0x14f66c",
+      "0xe22a138",
+      "0xe351eae",
+      "fit map list text"
+    ],
+    [
+      "0x14ff80",
+      "0xe22a138",
+      "0xe351eae",
+      "fit map list text"
+    ],
+    [
+      "0x10df3c",
+      "0xe22a138",
+      "0xe351eb0",
+      "fit map detail title"
+    ],
+    [
+      "0x10e080",
+      "0xe22a138",
+      "0xe351eb0",
+      "fit map detail title"
+    ]
+  ],
+  "new_phoff": "0x38c990",
+  "max_width": 282
+}
