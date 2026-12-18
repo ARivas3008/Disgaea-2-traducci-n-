@@ -1,0 +1,164 @@
+{
+  "iso_sha": "716d1918cdbbfe3631b6a689c52f4314ea39ed59b36c78f7495bf1461e61a2c0",
+  "unchanged_outside_authorized_intervals": true,
+  "intervals": 11,
+  "db_records": 1105,
+  "db_changes": 5,
+  "mips_changes": 14,
+  "prior_mips_BCD": 58,
+  "prior_U_preserved": 47,
+  "prior_U_superseded": [
+    {
+      "offset": "0x1467c8",
+      "reason": "sort right frame/hit width",
+      "final": "0x24070111",
+      "superseded": "a09c"
+    },
+    {
+      "offset": "0x1469fc",
+      "reason": "sort right frame/hit width",
+      "final": "0x24060111",
+      "superseded": "a09c"
+    },
+    {
+      "offset": "0x146b08",
+      "reason": "sort right frame/hit width",
+      "final": "0x24060111",
+      "superseded": "a09c"
+    },
+    {
+      "offset": "0x1467e8",
+      "reason": "sort header width",
+      "final": "0x2407010b",
+      "superseded": "a09c"
+    },
+    {
+      "offset": "0x1468ec",
+      "reason": "sort header, portrait/name/LV row, HP or selection cursor",
+      "final": "0x24060176",
+      "superseded": "a09c"
+    },
+    {
+      "offset": "0x146980",
+      "reason": "sort header, portrait/name/LV row, HP or selection cursor",
+      "final": "0x24040176",
+      "superseded": "a09c"
+    }
+  ],
+  "prior_Q": [
+    {
+      "offset": "0x11591c",
+      "before": "34010424",
+      "after": "22010424",
+      "final": "22010424",
+      "preserved": true
+    },
+    {
+      "offset": "0x11592c",
+      "before": "99000724",
+      "after": "ab000724",
+      "final": "ab000724",
+      "preserved": true
+    },
+    {
+      "offset": "0x115968",
+      "before": "3c010524",
+      "after": "2a010524",
+      "final": "2a010524",
+      "preserved": true
+    },
+    {
+      "offset": "0x115998",
+      "before": "5a010424",
+      "after": "57010424",
+      "final": "57010424",
+      "preserved": true
+    },
+    {
+      "offset": "0x1159cc",
+      "before": "3c010424",
+      "after": "2a010424",
+      "final": "2a010424",
+      "preserved": true
+    }
+  ],
+  "cache_bytes_identical": 2120,
+  "cache_16_slots_preserved": true,
+  "approved_assets": {
+    "fontB.fnt": "e6e6767b0f87e3e785b8e66b035622c978dbb966d3ab55d47bcdeccfd823b8d5",
+    "fontB.ftd": "80107527760cd0b4bf06bc4922279f8111cf99648e0db23596e70ff62df77eda",
+    "FontB0000.txp": "c74e894bbbf8fb11e94e63c3f551cb92647ef8f209478cd23add89fef638d7c3",
+    "FontB0001.txp": "57f7de9e258694ddf85830256051c9e571f86cb50b873acc39ad08e4d04044da",
+    "sys2.txp": "905d26fc3b983509682ddb558ded366801ccff6c0dd541fd46095b82a500465b",
+    "WISH2.dat": "a3bc5eab0bc3be5bde64b44f6ae22627ea8f0a3a077289f9a6d0079caab4affa",
+    "sys5.txp": "7d081a210edf05ba920a7a60a4a0f1a3905e21e2bdbe257b29dd09f02a22ef69",
+    "item.txp": "761a79c034fc02a914a049ec4df0153cedebd9c89c6fc9413b01e66f73ae512c",
+    "state2.txp": "7e8492157e13742f19e565fbd101ae7051f71d55195ca6397873fd944e41bdda",
+    "charmake.txp": "7ae6a736bf6ca4929a57f154174a1729fbe8bfcb200a1c6137d3adb3e68e6bcb"
+  },
+  "external_members": 337,
+  "external_changed": [
+    "anm8808.dat",
+    "anm8609.dat",
+    "anm8608.dat",
+    "anm8908.dat",
+    "anm9004.dat",
+    "anm8429.dat",
+    "anm9007.dat",
+    "anm8113.dat"
+  ],
+  "affected_visual_planes": 51,
+  "pmf": [
+    {
+      "name": "/PSP_GAME/ICON1.PMF",
+      "bytes": 503808,
+      "sha256": "fc04ae32a3bf6d57027d063294ffc227e5fd19e7ef8699021df1e3cb57cc4a2c"
+    },
+    {
+      "name": "/PSP_GAME/USRDIR/MOV00.PMF",
+      "bytes": 15771648,
+      "sha256": "0ef9e5773d5a102cee7753216af654de7b88f22798b083940d0243832b050b93"
+    },
+    {
+      "name": "/PSP_GAME/USRDIR/MOV01.PMF",
+      "bytes": 14282752,
+      "sha256": "50c9cdad912118a3ea648d30eff64c86531757ec110cc6505f577208ec57b7a5"
+    },
+    {
+      "name": "/PSP_GAME/USRDIR/MOV02.PMF",
+      "bytes": 23867392,
+      "sha256": "c2298efd7f11c9d77347535e31b0a4be0430b050fce88e6ec3d73a702703f0ff"
+    },
+    {
+      "name": "/PSP_GAME/USRDIR/MOV03.PMF",
+      "bytes": 13719552,
+      "sha256": "88853dad323581c6b0e93bdc01644ce3b1eef81e15713d9e4b5abfd4e7d98bcc"
+    },
+    {
+      "name": "/PSP_GAME/USRDIR/MOV04.PMF",
+      "bytes": 16605184,
+      "sha256": "befed36f24b4752a388d523eaa162065484ac254cdd8a9ec495cbd77b22a6d24"
+    },
+    {
+      "name": "/PSP_GAME/USRDIR/MOV05.PMF",
+      "bytes": 4194304,
+      "sha256": "474b3d3ffbdf74a8935104d3c08e2b6a90c727920e1990d5fceb0bd4680c8641"
+    },
+    {
+      "name": "/PSP_GAME/USRDIR/MOV06.PMF",
+      "bytes": 42323968,
+      "sha256": "8981e09fc742f1d31f73ea291e033fbc7f7c4c4f7a61c7f2bdf13189d050c9c9"
+    },
+    {
+      "name": "/PSP_GAME/USRDIR/MOV07.PMF",
+      "bytes": 1830912,
+      "sha256": "19f4cdc62b710be4c1a51a48224889625a48eae58ed6ac5827fd073fc8c07e09"
+    }
+  ],
+  "duplicate_planes": 3486,
+  "duplicate_candidates_remaining": 0,
+  "menu_consumers": 271,
+  "menu_width_candidates": 0,
+  "render_font": "exact",
+  "performance_physical_device": "not tested"
+}
