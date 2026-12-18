@@ -1,0 +1,111 @@
+{
+  "assets": [
+    {
+      "id": "Atlas88",
+      "same_headers_palettes_uvs": true
+    },
+    {
+      "id": "Atlas213",
+      "same_headers_palettes_uvs": true
+    },
+    {
+      "id": "Atlas235",
+      "same_headers_palettes_uvs": true
+    },
+    {
+      "id": "Atlas239",
+      "same_headers_palettes_uvs": true
+    },
+    {
+      "id": "Atlas248",
+      "same_headers_palettes_uvs": true
+    },
+    {
+      "id": "Atlas297",
+      "same_headers_palettes_uvs": true
+    },
+    {
+      "id": "Atlas385",
+      "same_headers_palettes_uvs": true
+    },
+    {
+      "id": "Atlas469",
+      "same_headers_palettes_uvs": true
+    },
+    {
+      "id": "Atlas470",
+      "same_headers_palettes_uvs": true
+    },
+    {
+      "id": "Atlas475",
+      "same_headers_palettes_uvs": true
+    },
+    {
+      "id": "Atlas518",
+      "same_headers_palettes_uvs": true
+    },
+    {
+      "id": "bg302.txp",
+      "same_headers_palettes_uvs": true
+    },
+    {
+      "id": "bg314.txp",
+      "same_headers_palettes_uvs": true
+    },
+    {
+      "id": "bg315.txp",
+      "same_headers_palettes_uvs": true
+    }
+  ],
+  "patches": 15,
+  "pmfs_unchanged": [
+    {
+      "name": "/PSP_GAME/ICON1.PMF",
+      "sha256": "fc04ae32a3bf6d57027d063294ffc227e5fd19e7ef8699021df1e3cb57cc4a2c",
+      "bytes": 503808
+    },
+    {
+      "name": "/PSP_GAME/USRDIR/MOV00.PMF",
+      "sha256": "eb0c27ca1cc79130fe85210ed6b3914c133c9db821c45a5ead71bfd1a5b1bfe8",
+      "bytes": 15771648
+    },
+    {
+      "name": "/PSP_GAME/USRDIR/MOV01.PMF",
+      "sha256": "50c9cdad912118a3ea648d30eff64c86531757ec110cc6505f577208ec57b7a5",
+      "bytes": 14282752
+    },
+    {
+      "name": "/PSP_GAME/USRDIR/MOV02.PMF",
+      "sha256": "c2298efd7f11c9d77347535e31b0a4be0430b050fce88e6ec3d73a702703f0ff",
+      "bytes": 23867392
+    },
+    {
+      "name": "/PSP_GAME/USRDIR/MOV03.PMF",
+      "sha256": "88853dad323581c6b0e93bdc01644ce3b1eef81e15713d9e4b5abfd4e7d98bcc",
+      "bytes": 13719552
+    },
+    {
+      "name": "/PSP_GAME/USRDIR/MOV04.PMF",
+      "sha256": "befed36f24b4752a388d523eaa162065484ac254cdd8a9ec495cbd77b22a6d24",
+      "bytes": 16605184
+    },
+    {
+      "name": "/PSP_GAME/USRDIR/MOV05.PMF",
+      "sha256": "474b3d3ffbdf74a8935104d3c08e2b6a90c727920e1990d5fceb0bd4680c8641",
+      "bytes": 4194304
+    },
+    {
+      "name": "/PSP_GAME/USRDIR/MOV06.PMF",
+      "sha256": "8981e09fc742f1d31f73ea291e033fbc7f7c4c4f7a61c7f2bdf13189d050c9c9",
+      "bytes": 42323968
+    },
+    {
+      "name": "/PSP_GAME/USRDIR/MOV07.PMF",
+      "sha256": "19f4cdc62b710be4c1a51a48224889625a48eae58ed6ac5827fd073fc8c07e09",
+      "bytes": 1830912
+    }
+  ],
+  "iso_sha256": "68a7718fd559b221ac430642d50bf1eb1279cc859a61489fbf17dcd32f4aabf5",
+  "outside_patches_identical": true,
+  "start_unchanged": true
+}

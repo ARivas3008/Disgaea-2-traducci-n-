@@ -1,0 +1,546 @@
+{
+  "jp": {
+    "/PSP_GAME": [
+      47104,
+      2048,
+      45162
+    ],
+    "/PSP_GAME/ICON0.PNG": [
+      110788608,
+      9818,
+      47210
+    ],
+    "/PSP_GAME/ICON1.PMF": [
+      111050752,
+      503808,
+      47266
+    ],
+    "/PSP_GAME/PARAM.SFO": [
+      111017984,
+      472,
+      47322
+    ],
+    "/PSP_GAME/PIC0.PNG": [
+      110821376,
+      58483,
+      47378
+    ],
+    "/PSP_GAME/PIC1.PNG": [
+      110886912,
+      108815,
+      47434
+    ],
+    "/PSP_GAME/SYSDIR": [
+      49152,
+      2048,
+      47490
+    ],
+    "/PSP_GAME/SYSDIR/BOOT.BIN": [
+      111575040,
+      1610788,
+      49258
+    ],
+    "/PSP_GAME/SYSDIR/EBOOT.BIN": [
+      65536,
+      1611136,
+      49314
+    ],
+    "/PSP_GAME/SYSDIR/UPDATE": [
+      53248,
+      2048,
+      49370
+    ],
+    "/PSP_GAME/SYSDIR/UPDATE/DATA.BIN": [
+      10125312,
+      21602544,
+      53354
+    ],
+    "/PSP_GAME/SYSDIR/UPDATE/EBOOT.BIN": [
+      1736704,
+      5476608,
+      53410
+    ],
+    "/PSP_GAME/SYSDIR/UPDATE/PARAM.SFO": [
+      1703936,
+      2080,
+      53466
+    ],
+    "/PSP_GAME/USRDIR": [
+      51200,
+      2048,
+      47544
+    ],
+    "/PSP_GAME/USRDIR/ANMPACK.DAT": [
+      579371008,
+      68324111,
+      51306
+    ],
+    "/PSP_GAME/USRDIR/CHAR.DAT": [
+      533397504,
+      102176,
+      51364
+    ],
+    "/PSP_GAME/USRDIR/CUTINPACK.DAT": [
+      533528576,
+      441217,
+      51420
+    ],
+    "/PSP_GAME/USRDIR/DEBUG.DAT": [
+      533987328,
+      4624,
+      51480
+    ],
+    "/PSP_GAME/USRDIR/DEBUG": [
+      55296,
+      2048,
+      51536
+    ],
+    "/PSP_GAME/USRDIR/DEBUG/ANIME_DEBUG.DAT": [
+      533200896,
+      2576,
+      55402
+    ],
+    "/PSP_GAME/USRDIR/DIS2_PSP_DATA": [
+      113213440,
+      262144000,
+      51588
+    ],
+    "/PSP_GAME/USRDIR/DUNGEON.DAT": [
+      579338240,
+      13208,
+      51648
+    ],
+    "/PSP_GAME/USRDIR/MAPPACK.DAT": [
+      534020096,
+      45315469,
+      51706
+    ],
+    "/PSP_GAME/USRDIR/MODULE.DAT": [
+      375357440,
+      17008,
+      51764
+    ],
+    "/PSP_GAME/USRDIR/MODULE": [
+      57344,
+      2048,
+      51822
+    ],
+    "/PSP_GAME/USRDIR/MODULE/USBPSPCM.PRX": [
+      533233664,
+      14960,
+      57450
+    ],
+    "/PSP_GAME/USRDIR/MOV00.PMF": [
+      375390208,
+      15771648,
+      51876
+    ],
+    "/PSP_GAME/USRDIR/MOV01.PMF": [
+      391184384,
+      14282752,
+      51932
+    ],
+    "/PSP_GAME/USRDIR/MOV02.PMF": [
+      405471232,
+      23867392,
+      51988
+    ],
+    "/PSP_GAME/USRDIR/MOV03.PMF": [
+      429359104,
+      13719552,
+      52044
+    ],
+    "/PSP_GAME/USRDIR/MOV04.PMF": [
+      443088896,
+      16605184,
+      52100
+    ],
+    "/PSP_GAME/USRDIR/MOV05.PMF": [
+      459702272,
+      4194304,
+      52156
+    ],
+    "/PSP_GAME/USRDIR/MOV06.PMF": [
+      463896576,
+      42323968,
+      52212
+    ],
+    "/PSP_GAME/USRDIR/MOV07.PMF": [
+      506232832,
+      1830912,
+      52268
+    ],
+    "/PSP_GAME/USRDIR/NAME.DAT": [
+      508067840,
+      11324,
+      52324
+    ],
+    "/PSP_GAME/USRDIR/NISGFX.DAT": [
+      508100608,
+      34896,
+      52380
+    ],
+    "/PSP_GAME/USRDIR/NISGFX": [
+      59392,
+      2048,
+      52438
+    ],
+    "/PSP_GAME/USRDIR/NISGFX/COMMONCOLOR.TXP": [
+      533299200,
+      1108,
+      59498
+    ],
+    "/PSP_GAME/USRDIR/NISGFX/NISANMSHADOW.TXP": [
+      533331968,
+      2064,
+      59560
+    ],
+    "/PSP_GAME/USRDIR/NISGFX/PARTICLE.TXP": [
+      533266432,
+      17424,
+      59624
+    ],
+    "/PSP_GAME/USRDIR/NISGFX/TOONSHADE.TXP": [
+      533364736,
+      8272,
+      59684
+    ],
+    "/PSP_GAME/USRDIR/NSAVEICON.PNG": [
+      508166144,
+      5864,
+      52492
+    ],
+    "/PSP_GAME/USRDIR/SAVE000.PNG": [
+      508198912,
+      6672,
+      52552
+    ],
+    "/PSP_GAME/USRDIR/SAVE001.PNG": [
+      508231680,
+      7279,
+      52610
+    ],
+    "/PSP_GAME/USRDIR/SCRIPTPACK.DAT": [
+      508264448,
+      3362798,
+      52668
+    ],
+    "/PSP_GAME/USRDIR/SHORTANIMEPACK.DAT": [
+      647725056,
+      6988559,
+      52730
+    ],
+    "/PSP_GAME/USRDIR/SOUND_01_JP.DAT": [
+      654737408,
+      199557121,
+      52796
+    ],
+    "/PSP_GAME/USRDIR/SOUND_02_JP.DAT": [
+      854327296,
+      16385,
+      52858
+    ],
+    "/PSP_GAME/USRDIR/START_JP.LZS": [
+      511639552,
+      5012594,
+      52920
+    ],
+    "/PSP_GAME/USRDIR/START_VM2_JP.DAT": [
+      516653056,
+      1071408,
+      52980
+    ],
+    "/PSP_GAME/USRDIR/START_VM2_JP.LZS": [
+      517734400,
+      454498,
+      53044
+    ],
+    "/PSP_GAME/USRDIR/START_VM_JP.LZS": [
+      518193152,
+      1399871,
+      53108
+    ],
+    "/PSP_GAME/USRDIR/TXPPACK.DAT": [
+      519602176,
+      13589200,
+      53170
+    ],
+    "/UMD_DATA.BIN": [
+      61440,
+      48,
+      45218
+    ]
+  },
+  "v": {
+    "/PSP_GAME": [
+      47104,
+      2048,
+      45162
+    ],
+    "/PSP_GAME/ICON0.PNG": [
+      110788608,
+      9818,
+      47210
+    ],
+    "/PSP_GAME/ICON1.PMF": [
+      111050752,
+      503808,
+      47266
+    ],
+    "/PSP_GAME/PARAM.SFO": [
+      111017984,
+      472,
+      47322
+    ],
+    "/PSP_GAME/PIC0.PNG": [
+      110821376,
+      58483,
+      47378
+    ],
+    "/PSP_GAME/PIC1.PNG": [
+      110886912,
+      108815,
+      47434
+    ],
+    "/PSP_GAME/SYSDIR": [
+      49152,
+      2048,
+      47490
+    ],
+    "/PSP_GAME/SYSDIR/BOOT.BIN": [
+      111575040,
+      1610788,
+      49258
+    ],
+    "/PSP_GAME/SYSDIR/EBOOT.BIN": [
+      859052032,
+      3745216,
+      49314
+    ],
+    "/PSP_GAME/SYSDIR/UPDATE": [
+      53248,
+      2048,
+      49370
+    ],
+    "/PSP_GAME/SYSDIR/UPDATE/DATA.BIN": [
+      10125312,
+      21602544,
+      53354
+    ],
+    "/PSP_GAME/SYSDIR/UPDATE/EBOOT.BIN": [
+      1736704,
+      5476608,
+      53410
+    ],
+    "/PSP_GAME/SYSDIR/UPDATE/PARAM.SFO": [
+      1703936,
+      2080,
+      53466
+    ],
+    "/PSP_GAME/USRDIR": [
+      51200,
+      2048,
+      47544
+    ],
+    "/PSP_GAME/USRDIR/ANMPACK.DAT": [
+      579371008,
+      68324111,
+      51306
+    ],
+    "/PSP_GAME/USRDIR/CHAR.DAT": [
+      533397504,
+      102176,
+      51364
+    ],
+    "/PSP_GAME/USRDIR/CUTINPACK.DAT": [
+      533528576,
+      441217,
+      51420
+    ],
+    "/PSP_GAME/USRDIR/DEBUG.DAT": [
+      533987328,
+      4624,
+      51480
+    ],
+    "/PSP_GAME/USRDIR/DEBUG": [
+      55296,
+      2048,
+      51536
+    ],
+    "/PSP_GAME/USRDIR/DEBUG/ANIME_DEBUG.DAT": [
+      533200896,
+      2576,
+      55402
+    ],
+    "/PSP_GAME/USRDIR/DIS2_PSP_DATA": [
+      113213440,
+      262144000,
+      51588
+    ],
+    "/PSP_GAME/USRDIR/DUNGEON.DAT": [
+      579338240,
+      13208,
+      51648
+    ],
+    "/PSP_GAME/USRDIR/MAPPACK.DAT": [
+      534020096,
+      45315469,
+      51706
+    ],
+    "/PSP_GAME/USRDIR/MODULE.DAT": [
+      375357440,
+      17008,
+      51764
+    ],
+    "/PSP_GAME/USRDIR/MODULE": [
+      57344,
+      2048,
+      51822
+    ],
+    "/PSP_GAME/USRDIR/MODULE/USBPSPCM.PRX": [
+      533233664,
+      14960,
+      57450
+    ],
+    "/PSP_GAME/USRDIR/MOV00.PMF": [
+      375390208,
+      15771648,
+      51876
+    ],
+    "/PSP_GAME/USRDIR/MOV01.PMF": [
+      391184384,
+      14282752,
+      51932
+    ],
+    "/PSP_GAME/USRDIR/MOV02.PMF": [
+      405471232,
+      23867392,
+      51988
+    ],
+    "/PSP_GAME/USRDIR/MOV03.PMF": [
+      429359104,
+      13719552,
+      52044
+    ],
+    "/PSP_GAME/USRDIR/MOV04.PMF": [
+      443088896,
+      16605184,
+      52100
+    ],
+    "/PSP_GAME/USRDIR/MOV05.PMF": [
+      459702272,
+      4194304,
+      52156
+    ],
+    "/PSP_GAME/USRDIR/MOV06.PMF": [
+      463896576,
+      42323968,
+      52212
+    ],
+    "/PSP_GAME/USRDIR/MOV07.PMF": [
+      506232832,
+      1830912,
+      52268
+    ],
+    "/PSP_GAME/USRDIR/NAME.DAT": [
+      508067840,
+      11324,
+      52324
+    ],
+    "/PSP_GAME/USRDIR/NISGFX.DAT": [
+      508100608,
+      34896,
+      52380
+    ],
+    "/PSP_GAME/USRDIR/NISGFX": [
+      59392,
+      2048,
+      52438
+    ],
+    "/PSP_GAME/USRDIR/NISGFX/COMMONCOLOR.TXP": [
+      533299200,
+      1108,
+      59498
+    ],
+    "/PSP_GAME/USRDIR/NISGFX/NISANMSHADOW.TXP": [
+      533331968,
+      2064,
+      59560
+    ],
+    "/PSP_GAME/USRDIR/NISGFX/PARTICLE.TXP": [
+      533266432,
+      17424,
+      59624
+    ],
+    "/PSP_GAME/USRDIR/NISGFX/TOONSHADE.TXP": [
+      533364736,
+      8272,
+      59684
+    ],
+    "/PSP_GAME/USRDIR/NSAVEICON.PNG": [
+      508166144,
+      5864,
+      52492
+    ],
+    "/PSP_GAME/USRDIR/SAVE000.PNG": [
+      508198912,
+      6672,
+      52552
+    ],
+    "/PSP_GAME/USRDIR/SAVE001.PNG": [
+      508231680,
+      7279,
+      52610
+    ],
+    "/PSP_GAME/USRDIR/SCRIPTPACK.DAT": [
+      508264448,
+      3362798,
+      52668
+    ],
+    "/PSP_GAME/USRDIR/SHORTANIMEPACK.DAT": [
+      647725056,
+      6988559,
+      52730
+    ],
+    "/PSP_GAME/USRDIR/SOUND_01_JP.DAT": [
+      654737408,
+      199557121,
+      52796
+    ],
+    "/PSP_GAME/USRDIR/SOUND_02_JP.DAT": [
+      854327296,
+      16385,
+      52858
+    ],
+    "/PSP_GAME/USRDIR/START_JP.LZS": [
+      511639552,
+      4878305,
+      52920
+    ],
+    "/PSP_GAME/USRDIR/START_VM2_JP.DAT": [
+      516653056,
+      1071408,
+      52980
+    ],
+    "/PSP_GAME/USRDIR/START_VM2_JP.LZS": [
+      517734400,
+      454498,
+      53044
+    ],
+    "/PSP_GAME/USRDIR/START_VM_JP.LZS": [
+      518193152,
+      1393210,
+      53108
+    ],
+    "/PSP_GAME/USRDIR/TXPPACK.DAT": [
+      519602176,
+      13589200,
+      53170
+    ],
+    "/UMD_DATA.BIN": [
+      61440,
+      48,
+      45218
+    ]
+  }
+}
