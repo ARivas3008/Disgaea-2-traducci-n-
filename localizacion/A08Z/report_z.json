@@ -1,0 +1,17 @@
+{
+  "mov00": {
+    "offset": 375390208,
+    "length": 15771648,
+    "sha_before": "6441a629b92a48c3d1e3929ff6dda1eb673cb290fa6ede52f2868ea8f7d81f4a",
+    "sha_after": "eb0c27ca1cc79130fe85210ed6b3914c133c9db821c45a5ead71bfd1a5b1bfe8",
+    "changed_sectors": 4039
+  },
+  "sole_changed_file": "PSP_GAME/USRDIR/MOV00.PMF",
+  "output": {
+    "sha256": "389991e3bc4bbf9e994d1d7ef9f5120212fd00d4ad8e9b2add1b7121c7820a73",
+    "target_sha256": "1b36d43b39f9b73ef4cd8a1c4a9147244e20b5f4c2a80ced67ce430970153c78",
+    "target_bytes": 862797824,
+    "patch_bytes": 76975811,
+    "base": "7f05cf67e9f60ce124a22a3c168985fe737a115cc9747757cdeaa50e51593dd2"
+  }
+}

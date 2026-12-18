@@ -1,0 +1,722 @@
+[
+  {
+    "file": "0000.ppm",
+    "reference_seconds": 5.5,
+    "rmse": 44.75
+  },
+  {
+    "file": "0001.ppm",
+    "reference_seconds": 5.5,
+    "rmse": 44.75
+  },
+  {
+    "file": "0002.ppm",
+    "reference_seconds": 5.5,
+    "rmse": 44.75
+  },
+  {
+    "file": "0003.ppm",
+    "reference_seconds": 80.75,
+    "rmse": 49.04
+  },
+  {
+    "file": "0004.ppm",
+    "reference_seconds": 6.5,
+    "rmse": 10.89
+  },
+  {
+    "file": "0005.ppm",
+    "reference_seconds": 109.5,
+    "rmse": 11.33
+  },
+  {
+    "file": "0006.ppm",
+    "reference_seconds": 5.75,
+    "rmse": 18.02
+  },
+  {
+    "file": "0007.ppm",
+    "reference_seconds": 5.75,
+    "rmse": 18.02
+  },
+  {
+    "file": "0008.ppm",
+    "reference_seconds": 5.75,
+    "rmse": 18.02
+  },
+  {
+    "file": "0009.ppm",
+    "reference_seconds": 109.5,
+    "rmse": 17.47
+  },
+  {
+    "file": "0010.ppm",
+    "reference_seconds": 0.25,
+    "rmse": 3.83
+  },
+  {
+    "file": "0011.ppm",
+    "reference_seconds": 0.75,
+    "rmse": 1.67
+  },
+  {
+    "file": "0012.ppm",
+    "reference_seconds": 2.0,
+    "rmse": 1.74
+  },
+  {
+    "file": "0013.ppm",
+    "reference_seconds": 2.0,
+    "rmse": 1.74
+  },
+  {
+    "file": "0014.ppm",
+    "reference_seconds": 4.0,
+    "rmse": 1.7
+  },
+  {
+    "file": "0015.ppm",
+    "reference_seconds": 5.25,
+    "rmse": 5.11
+  },
+  {
+    "file": "0016.ppm",
+    "reference_seconds": 6.25,
+    "rmse": 1.05
+  },
+  {
+    "file": "0017.ppm",
+    "reference_seconds": 7.25,
+    "rmse": 1.18
+  },
+  {
+    "file": "0018.ppm",
+    "reference_seconds": 8.25,
+    "rmse": 2.64
+  },
+  {
+    "file": "0019.ppm",
+    "reference_seconds": 9.5,
+    "rmse": 11.82
+  },
+  {
+    "file": "0020.ppm",
+    "reference_seconds": 10.25,
+    "rmse": 5.97
+  },
+  {
+    "file": "0021.ppm",
+    "reference_seconds": 11.25,
+    "rmse": 13.98
+  },
+  {
+    "file": "0022.ppm",
+    "reference_seconds": 100.75,
+    "rmse": 13.0
+  },
+  {
+    "file": "0023.ppm",
+    "reference_seconds": 14.25,
+    "rmse": 1.65
+  },
+  {
+    "file": "0024.ppm",
+    "reference_seconds": 14.25,
+    "rmse": 1.65
+  },
+  {
+    "file": "0025.ppm",
+    "reference_seconds": 15.25,
+    "rmse": 24.67
+  },
+  {
+    "file": "0026.ppm",
+    "reference_seconds": 16.25,
+    "rmse": 8.68
+  },
+  {
+    "file": "0027.ppm",
+    "reference_seconds": 17.25,
+    "rmse": 5.26
+  },
+  {
+    "file": "0028.ppm",
+    "reference_seconds": 76.25,
+    "rmse": 29.08
+  },
+  {
+    "file": "0029.ppm",
+    "reference_seconds": 100.75,
+    "rmse": 56.36
+  },
+  {
+    "file": "0030.ppm",
+    "reference_seconds": 23.0,
+    "rmse": 33.94
+  },
+  {
+    "file": "0031.ppm",
+    "reference_seconds": 21.25,
+    "rmse": 4.6
+  },
+  {
+    "file": "0032.ppm",
+    "reference_seconds": 23.25,
+    "rmse": 39.46
+  },
+  {
+    "file": "0033.ppm",
+    "reference_seconds": 23.0,
+    "rmse": 5.81
+  },
+  {
+    "file": "0034.ppm",
+    "reference_seconds": 24.25,
+    "rmse": 40.55
+  },
+  {
+    "file": "0035.ppm",
+    "reference_seconds": 25.25,
+    "rmse": 3.89
+  },
+  {
+    "file": "0036.ppm",
+    "reference_seconds": 26.25,
+    "rmse": 5.39
+  },
+  {
+    "file": "0037.ppm",
+    "reference_seconds": 27.5,
+    "rmse": 9.91
+  },
+  {
+    "file": "0038.ppm",
+    "reference_seconds": 32.25,
+    "rmse": 1.69
+  },
+  {
+    "file": "0039.ppm",
+    "reference_seconds": 32.25,
+    "rmse": 1.7
+  },
+  {
+    "file": "0040.ppm",
+    "reference_seconds": 32.25,
+    "rmse": 1.69
+  },
+  {
+    "file": "0041.ppm",
+    "reference_seconds": 32.25,
+    "rmse": 1.69
+  },
+  {
+    "file": "0042.ppm",
+    "reference_seconds": 32.25,
+    "rmse": 1.7
+  },
+  {
+    "file": "0043.ppm",
+    "reference_seconds": 33.25,
+    "rmse": 1.84
+  },
+  {
+    "file": "0044.ppm",
+    "reference_seconds": 34.0,
+    "rmse": 1.55
+  },
+  {
+    "file": "0045.ppm",
+    "reference_seconds": 63.75,
+    "rmse": 31.91
+  },
+  {
+    "file": "0046.ppm",
+    "reference_seconds": 36.25,
+    "rmse": 14.09
+  },
+  {
+    "file": "0047.ppm",
+    "reference_seconds": 36.25,
+    "rmse": 27.32
+  },
+  {
+    "file": "0048.ppm",
+    "reference_seconds": 38.25,
+    "rmse": 1.82
+  },
+  {
+    "file": "0049.ppm",
+    "reference_seconds": 39.25,
+    "rmse": 1.74
+  },
+  {
+    "file": "0050.ppm",
+    "reference_seconds": 39.75,
+    "rmse": 1.75
+  },
+  {
+    "file": "0051.ppm",
+    "reference_seconds": 41.25,
+    "rmse": 2.23
+  },
+  {
+    "file": "0052.ppm",
+    "reference_seconds": 42.25,
+    "rmse": 1.74
+  },
+  {
+    "file": "0053.ppm",
+    "reference_seconds": 43.25,
+    "rmse": 1.86
+  },
+  {
+    "file": "0054.ppm",
+    "reference_seconds": 44.25,
+    "rmse": 1.84
+  },
+  {
+    "file": "0055.ppm",
+    "reference_seconds": 45.25,
+    "rmse": 17.1
+  },
+  {
+    "file": "0056.ppm",
+    "reference_seconds": 46.25,
+    "rmse": 2.29
+  },
+  {
+    "file": "0057.ppm",
+    "reference_seconds": 47.25,
+    "rmse": 3.79
+  },
+  {
+    "file": "0058.ppm",
+    "reference_seconds": 48.25,
+    "rmse": 12.13
+  },
+  {
+    "file": "0059.ppm",
+    "reference_seconds": 49.25,
+    "rmse": 6.38
+  },
+  {
+    "file": "0060.ppm",
+    "reference_seconds": 50.25,
+    "rmse": 4.89
+  },
+  {
+    "file": "0061.ppm",
+    "reference_seconds": 51.25,
+    "rmse": 8.91
+  },
+  {
+    "file": "0062.ppm",
+    "reference_seconds": 52.25,
+    "rmse": 27.76
+  },
+  {
+    "file": "0063.ppm",
+    "reference_seconds": 53.25,
+    "rmse": 16.93
+  },
+  {
+    "file": "0064.ppm",
+    "reference_seconds": 54.25,
+    "rmse": 2.05
+  },
+  {
+    "file": "0065.ppm",
+    "reference_seconds": 55.25,
+    "rmse": 15.89
+  },
+  {
+    "file": "0066.ppm",
+    "reference_seconds": 56.25,
+    "rmse": 4.35
+  },
+  {
+    "file": "0067.ppm",
+    "reference_seconds": 36.0,
+    "rmse": 34.17
+  },
+  {
+    "file": "0068.ppm",
+    "reference_seconds": 58.25,
+    "rmse": 19.36
+  },
+  {
+    "file": "0069.ppm",
+    "reference_seconds": 59.25,
+    "rmse": 21.39
+  },
+  {
+    "file": "0070.ppm",
+    "reference_seconds": 100.5,
+    "rmse": 25.75
+  },
+  {
+    "file": "0071.ppm",
+    "reference_seconds": 100.75,
+    "rmse": 39.09
+  },
+  {
+    "file": "0072.ppm",
+    "reference_seconds": 62.25,
+    "rmse": 35.95
+  },
+  {
+    "file": "0073.ppm",
+    "reference_seconds": 63.25,
+    "rmse": 1.76
+  },
+  {
+    "file": "0074.ppm",
+    "reference_seconds": 64.25,
+    "rmse": 1.83
+  },
+  {
+    "file": "0075.ppm",
+    "reference_seconds": 84.25,
+    "rmse": 35.83
+  },
+  {
+    "file": "0076.ppm",
+    "reference_seconds": 66.25,
+    "rmse": 24.67
+  },
+  {
+    "file": "0077.ppm",
+    "reference_seconds": 67.25,
+    "rmse": 30.04
+  },
+  {
+    "file": "0078.ppm",
+    "reference_seconds": 68.25,
+    "rmse": 8.04
+  },
+  {
+    "file": "0079.ppm",
+    "reference_seconds": 69.25,
+    "rmse": 8.24
+  },
+  {
+    "file": "0080.ppm",
+    "reference_seconds": 70.25,
+    "rmse": 2.58
+  },
+  {
+    "file": "0081.ppm",
+    "reference_seconds": 71.25,
+    "rmse": 2.41
+  },
+  {
+    "file": "0082.ppm",
+    "reference_seconds": 72.0,
+    "rmse": 1.62
+  },
+  {
+    "file": "0083.ppm",
+    "reference_seconds": 73.25,
+    "rmse": 1.86
+  },
+  {
+    "file": "0084.ppm",
+    "reference_seconds": 74.25,
+    "rmse": 13.14
+  },
+  {
+    "file": "0085.ppm",
+    "reference_seconds": 75.25,
+    "rmse": 32.91
+  },
+  {
+    "file": "0086.ppm",
+    "reference_seconds": 76.25,
+    "rmse": 6.19
+  },
+  {
+    "file": "0087.ppm",
+    "reference_seconds": 35.75,
+    "rmse": 41.52
+  },
+  {
+    "file": "0088.ppm",
+    "reference_seconds": 78.25,
+    "rmse": 14.28
+  },
+  {
+    "file": "0089.ppm",
+    "reference_seconds": 79.5,
+    "rmse": 2.32
+  },
+  {
+    "file": "0090.ppm",
+    "reference_seconds": 80.25,
+    "rmse": 7.56
+  },
+  {
+    "file": "0091.ppm",
+    "reference_seconds": 81.25,
+    "rmse": 1.56
+  },
+  {
+    "file": "0092.ppm",
+    "reference_seconds": 82.25,
+    "rmse": 1.61
+  },
+  {
+    "file": "0093.ppm",
+    "reference_seconds": 83.25,
+    "rmse": 8.03
+  },
+  {
+    "file": "0094.ppm",
+    "reference_seconds": 84.25,
+    "rmse": 2.14
+  },
+  {
+    "file": "0095.ppm",
+    "reference_seconds": 85.25,
+    "rmse": 1.52
+  },
+  {
+    "file": "0096.ppm",
+    "reference_seconds": 86.25,
+    "rmse": 35.98
+  },
+  {
+    "file": "0097.ppm",
+    "reference_seconds": 87.25,
+    "rmse": 19.32
+  },
+  {
+    "file": "0098.ppm",
+    "reference_seconds": 88.25,
+    "rmse": 14.86
+  },
+  {
+    "file": "0099.ppm",
+    "reference_seconds": 89.25,
+    "rmse": 13.54
+  },
+  {
+    "file": "0100.ppm",
+    "reference_seconds": 90.25,
+    "rmse": 8.94
+  },
+  {
+    "file": "0101.ppm",
+    "reference_seconds": 91.25,
+    "rmse": 10.33
+  },
+  {
+    "file": "0102.ppm",
+    "reference_seconds": 92.25,
+    "rmse": 11.25
+  },
+  {
+    "file": "0103.ppm",
+    "reference_seconds": 93.25,
+    "rmse": 1.83
+  },
+  {
+    "file": "0104.ppm",
+    "reference_seconds": 94.25,
+    "rmse": 18.02
+  },
+  {
+    "file": "0105.ppm",
+    "reference_seconds": 95.25,
+    "rmse": 12.55
+  },
+  {
+    "file": "0106.ppm",
+    "reference_seconds": 96.5,
+    "rmse": 28.42
+  },
+  {
+    "file": "0107.ppm",
+    "reference_seconds": 97.75,
+    "rmse": 13.1
+  },
+  {
+    "file": "0108.ppm",
+    "reference_seconds": 98.25,
+    "rmse": 19.42
+  },
+  {
+    "file": "0109.ppm",
+    "reference_seconds": 99.25,
+    "rmse": 18.58
+  },
+  {
+    "file": "0110.ppm",
+    "reference_seconds": 100.25,
+    "rmse": 15.26
+  },
+  {
+    "file": "0111.ppm",
+    "reference_seconds": 101.5,
+    "rmse": 2.31
+  },
+  {
+    "file": "0112.ppm",
+    "reference_seconds": 101.75,
+    "rmse": 1.52
+  },
+  {
+    "file": "0113.ppm",
+    "reference_seconds": 103.25,
+    "rmse": 1.73
+  },
+  {
+    "file": "0114.ppm",
+    "reference_seconds": 107.75,
+    "rmse": 1.87
+  },
+  {
+    "file": "0115.ppm",
+    "reference_seconds": 107.75,
+    "rmse": 1.87
+  },
+  {
+    "file": "0116.ppm",
+    "reference_seconds": 107.75,
+    "rmse": 1.86
+  },
+  {
+    "file": "0117.ppm",
+    "reference_seconds": 107.75,
+    "rmse": 1.86
+  },
+  {
+    "file": "0118.ppm",
+    "reference_seconds": 107.75,
+    "rmse": 1.87
+  },
+  {
+    "file": "0119.ppm",
+    "reference_seconds": 109.25,
+    "rmse": 4.48
+  },
+  {
+    "file": "0120.ppm",
+    "reference_seconds": 109.5,
+    "rmse": 0.97
+  },
+  {
+    "file": "0121.ppm",
+    "reference_seconds": 23.0,
+    "rmse": 42.46
+  },
+  {
+    "file": "0122.ppm",
+    "reference_seconds": 23.0,
+    "rmse": 42.46
+  },
+  {
+    "file": "0123.ppm",
+    "reference_seconds": 23.0,
+    "rmse": 42.46
+  },
+  {
+    "file": "0124.ppm",
+    "reference_seconds": 23.0,
+    "rmse": 42.46
+  },
+  {
+    "file": "0125.ppm",
+    "reference_seconds": 23.0,
+    "rmse": 42.46
+  },
+  {
+    "file": "0126.ppm",
+    "reference_seconds": 23.0,
+    "rmse": 42.46
+  },
+  {
+    "file": "0127.ppm",
+    "reference_seconds": 23.0,
+    "rmse": 42.46
+  },
+  {
+    "file": "0128.ppm",
+    "reference_seconds": 23.0,
+    "rmse": 42.46
+  },
+  {
+    "file": "0129.ppm",
+    "reference_seconds": 23.0,
+    "rmse": 42.46
+  },
+  {
+    "file": "0130.ppm",
+    "reference_seconds": 23.0,
+    "rmse": 42.46
+  },
+  {
+    "file": "0131.ppm",
+    "reference_seconds": 23.0,
+    "rmse": 42.46
+  },
+  {
+    "file": "0132.ppm",
+    "reference_seconds": 23.0,
+    "rmse": 42.46
+  },
+  {
+    "file": "0133.ppm",
+    "reference_seconds": 23.0,
+    "rmse": 42.46
+  },
+  {
+    "file": "0134.ppm",
+    "reference_seconds": 23.0,
+    "rmse": 42.46
+  },
+  {
+    "file": "0135.ppm",
+    "reference_seconds": 23.0,
+    "rmse": 42.46
+  },
+  {
+    "file": "0136.ppm",
+    "reference_seconds": 23.0,
+    "rmse": 42.46
+  },
+  {
+    "file": "0137.ppm",
+    "reference_seconds": 23.0,
+    "rmse": 42.46
+  },
+  {
+    "file": "0138.ppm",
+    "reference_seconds": 23.0,
+    "rmse": 42.46
+  },
+  {
+    "file": "0139.ppm",
+    "reference_seconds": 23.0,
+    "rmse": 42.46
+  },
+  {
+    "file": "0140.ppm",
+    "reference_seconds": 23.0,
+    "rmse": 42.46
+  },
+  {
+    "file": "0141.ppm",
+    "reference_seconds": 23.0,
+    "rmse": 42.46
+  },
+  {
+    "file": "0142.ppm",
+    "reference_seconds": 23.0,
+    "rmse": 42.46
+  },
+  {
+    "file": "0143.ppm",
+    "reference_seconds": 23.0,
+    "rmse": 42.46
+  }
+]

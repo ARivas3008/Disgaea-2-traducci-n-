@@ -1,0 +1,863 @@
+{
+  "sha256_original": "e0abe4bb6f8070268dd89eed2a86d2efd171f751db60e936b9731e6a93183752",
+  "sha256_before": "6441a629b92a48c3d1e3929ff6dda1eb673cb290fa6ede52f2868ea8f7d81f4a",
+  "sha256_after": "034937abd3910c156880b8130d078ab7b12e26bb4bedeab0ea54a964e6325319",
+  "edited_gops": [
+    {
+      "frame": 1020,
+      "frames": 47,
+      "original_pes": 89,
+      "original_pes_anchors": [
+        [
+          0,
+          17
+        ],
+        [
+          17,
+          33
+        ],
+        [
+          33,
+          47
+        ]
+      ],
+      "crf": "A08Y",
+      "filler_bytes": 72101
+    },
+    {
+      "frame": 1067,
+      "frames": 55,
+      "original_pes": 120,
+      "original_pes_anchors": [
+        [
+          0,
+          16
+        ],
+        [
+          16,
+          32
+        ],
+        [
+          32,
+          48
+        ],
+        [
+          48,
+          55
+        ]
+      ],
+      "crf": "A08Y",
+      "filler_bytes": 116843
+    },
+    {
+      "frame": 1122,
+      "frames": 10,
+      "original_pes": 31,
+      "original_pes_anchors": [
+        [
+          0,
+          10
+        ]
+      ],
+      "crf": "A08Y",
+      "filler_bytes": 18893
+    },
+    {
+      "frame": 1132,
+      "frames": 59,
+      "original_pes": 124,
+      "original_pes_anchors": [
+        [
+          0,
+          16
+        ],
+        [
+          16,
+          32
+        ],
+        [
+          32,
+          48
+        ],
+        [
+          48,
+          59
+        ]
+      ],
+      "crf": "A08Y",
+      "filler_bytes": 79977
+    },
+    {
+      "frame": 1191,
+      "frames": 45,
+      "original_pes": 61,
+      "original_pes_anchors": [
+        [
+          0,
+          18
+        ],
+        [
+          18,
+          34
+        ],
+        [
+          34,
+          45
+        ]
+      ],
+      "crf": 20,
+      "filler_bytes": 61565
+    },
+    {
+      "frame": 1236,
+      "frames": 57,
+      "original_pes": 191,
+      "original_pes_anchors": [
+        [
+          0,
+          16
+        ],
+        [
+          16,
+          32
+        ],
+        [
+          32,
+          48
+        ],
+        [
+          48,
+          57
+        ]
+      ],
+      "crf": "A08Y",
+      "filler_bytes": 74459
+    },
+    {
+      "frame": 1293,
+      "frames": 41,
+      "original_pes": 135,
+      "original_pes_anchors": [
+        [
+          0,
+          16
+        ],
+        [
+          16,
+          32
+        ],
+        [
+          32,
+          41
+        ]
+      ],
+      "crf": "A08Y",
+      "filler_bytes": 64164
+    },
+    {
+      "frame": 1334,
+      "frames": 54,
+      "original_pes": 111,
+      "original_pes_anchors": [
+        [
+          0,
+          16
+        ],
+        [
+          16,
+          32
+        ],
+        [
+          32,
+          48
+        ],
+        [
+          48,
+          54
+        ]
+      ],
+      "crf": "A08Y",
+      "filler_bytes": 62596
+    },
+    {
+      "frame": 1388,
+      "frames": 58,
+      "original_pes": 127,
+      "original_pes_anchors": [
+        [
+          0,
+          17
+        ],
+        [
+          17,
+          33
+        ],
+        [
+          33,
+          49
+        ],
+        [
+          49,
+          58
+        ]
+      ],
+      "crf": "A08Y",
+      "filler_bytes": 43592
+    },
+    {
+      "frame": 1446,
+      "frames": 46,
+      "original_pes": 116,
+      "original_pes_anchors": [
+        [
+          0,
+          16
+        ],
+        [
+          16,
+          34
+        ],
+        [
+          34,
+          46
+        ]
+      ],
+      "crf": "A08Y",
+      "filler_bytes": 36459
+    },
+    {
+      "frame": 1492,
+      "frames": 57,
+      "original_pes": 161,
+      "original_pes_anchors": [
+        [
+          0,
+          16
+        ],
+        [
+          16,
+          32
+        ],
+        [
+          32,
+          48
+        ],
+        [
+          48,
+          57
+        ]
+      ],
+      "crf": 20,
+      "filler_bytes": 145400
+    },
+    {
+      "frame": 1549,
+      "frames": 56,
+      "original_pes": 193,
+      "original_pes_anchors": [
+        [
+          0,
+          16
+        ],
+        [
+          16,
+          32
+        ],
+        [
+          32,
+          48
+        ],
+        [
+          48,
+          56
+        ]
+      ],
+      "crf": "A08Y",
+      "filler_bytes": 33959
+    },
+    {
+      "frame": 1605,
+      "frames": 39,
+      "original_pes": 104,
+      "original_pes_anchors": [
+        [
+          0,
+          16
+        ],
+        [
+          16,
+          32
+        ],
+        [
+          32,
+          39
+        ]
+      ],
+      "crf": "A08Y",
+      "filler_bytes": 17775
+    },
+    {
+      "frame": 1644,
+      "frames": 56,
+      "original_pes": 125,
+      "original_pes_anchors": [
+        [
+          0,
+          16
+        ],
+        [
+          16,
+          32
+        ],
+        [
+          32,
+          48
+        ],
+        [
+          48,
+          56
+        ]
+      ],
+      "crf": "A08Y",
+      "filler_bytes": 63906
+    },
+    {
+      "frame": 1700,
+      "frames": 48,
+      "original_pes": 107,
+      "original_pes_anchors": [
+        [
+          0,
+          16
+        ],
+        [
+          16,
+          32
+        ],
+        [
+          32,
+          48
+        ]
+      ],
+      "crf": "A08Y",
+      "filler_bytes": 32267
+    },
+    {
+      "frame": 1748,
+      "frames": 52,
+      "original_pes": 173,
+      "original_pes_anchors": [
+        [
+          0,
+          16
+        ],
+        [
+          16,
+          32
+        ],
+        [
+          32,
+          48
+        ],
+        [
+          48,
+          52
+        ]
+      ],
+      "crf": "A08Y",
+      "filler_bytes": 56187
+    },
+    {
+      "frame": 1800,
+      "frames": 58,
+      "original_pes": 199,
+      "original_pes_anchors": [
+        [
+          0,
+          16
+        ],
+        [
+          16,
+          32
+        ],
+        [
+          32,
+          48
+        ],
+        [
+          48,
+          58
+        ]
+      ],
+      "crf": "A08Y",
+      "filler_bytes": 106559
+    },
+    {
+      "frame": 1858,
+      "frames": 56,
+      "original_pes": 165,
+      "original_pes_anchors": [
+        [
+          0,
+          16
+        ],
+        [
+          16,
+          32
+        ],
+        [
+          32,
+          48
+        ],
+        [
+          48,
+          56
+        ]
+      ],
+      "crf": 20,
+      "filler_bytes": 64880
+    },
+    {
+      "frame": 1914,
+      "frames": 46,
+      "original_pes": 81,
+      "original_pes_anchors": [
+        [
+          0,
+          16
+        ],
+        [
+          16,
+          32
+        ],
+        [
+          32,
+          46
+        ]
+      ],
+      "crf": "A08Y",
+      "filler_bytes": 30149
+    },
+    {
+      "frame": 1960,
+      "frames": 59,
+      "original_pes": 168,
+      "original_pes_anchors": [
+        [
+          0,
+          16
+        ],
+        [
+          16,
+          32
+        ],
+        [
+          32,
+          48
+        ],
+        [
+          48,
+          59
+        ]
+      ],
+      "crf": "A08Y",
+      "filler_bytes": 63879
+    },
+    {
+      "frame": 2019,
+      "frames": 43,
+      "original_pes": 91,
+      "original_pes_anchors": [
+        [
+          0,
+          16
+        ],
+        [
+          16,
+          32
+        ],
+        [
+          32,
+          43
+        ]
+      ],
+      "crf": 20,
+      "filler_bytes": 59392
+    },
+    {
+      "frame": 2062,
+      "frames": 47,
+      "original_pes": 86,
+      "original_pes_anchors": [
+        [
+          0,
+          16
+        ],
+        [
+          16,
+          32
+        ],
+        [
+          32,
+          47
+        ]
+      ],
+      "crf": "A08Y",
+      "filler_bytes": 23516
+    },
+    {
+      "frame": 2109,
+      "frames": 51,
+      "original_pes": 127,
+      "original_pes_anchors": [
+        [
+          0,
+          16
+        ],
+        [
+          16,
+          32
+        ],
+        [
+          32,
+          48
+        ],
+        [
+          48,
+          51
+        ]
+      ],
+      "crf": "A08Y",
+      "filler_bytes": 70818
+    },
+    {
+      "frame": 2160,
+      "frames": 59,
+      "original_pes": 52,
+      "original_pes_anchors": [
+        [
+          0,
+          16
+        ],
+        [
+          16,
+          34
+        ],
+        [
+          34,
+          50
+        ],
+        [
+          50,
+          59
+        ]
+      ],
+      "crf": "A08Y",
+      "filler_bytes": 41314
+    },
+    {
+      "frame": 2219,
+      "frames": 54,
+      "original_pes": 186,
+      "original_pes_anchors": [
+        [
+          0,
+          16
+        ],
+        [
+          16,
+          34
+        ],
+        [
+          34,
+          50
+        ],
+        [
+          50,
+          54
+        ]
+      ],
+      "crf": "A08Y",
+      "filler_bytes": 133468
+    },
+    {
+      "frame": 2273,
+      "frames": 46,
+      "original_pes": 93,
+      "original_pes_anchors": [
+        [
+          0,
+          16
+        ],
+        [
+          16,
+          33
+        ],
+        [
+          33,
+          46
+        ]
+      ],
+      "crf": 20,
+      "filler_bytes": 53874
+    },
+    {
+      "frame": 2319,
+      "frames": 36,
+      "original_pes": 92,
+      "original_pes_anchors": [
+        [
+          0,
+          16
+        ],
+        [
+          16,
+          32
+        ],
+        [
+          32,
+          36
+        ]
+      ],
+      "crf": "A08Y",
+      "filler_bytes": 33856
+    },
+    {
+      "frame": 2355,
+      "frames": 59,
+      "original_pes": 89,
+      "original_pes_anchors": [
+        [
+          0,
+          18
+        ],
+        [
+          18,
+          34
+        ],
+        [
+          34,
+          50
+        ],
+        [
+          50,
+          59
+        ]
+      ],
+      "crf": "A08Y",
+      "filler_bytes": 35158
+    },
+    {
+      "frame": 2414,
+      "frames": 53,
+      "original_pes": 138,
+      "original_pes_anchors": [
+        [
+          0,
+          16
+        ],
+        [
+          16,
+          33
+        ],
+        [
+          33,
+          49
+        ],
+        [
+          49,
+          53
+        ]
+      ],
+      "crf": "A08Y",
+      "filler_bytes": 74221
+    },
+    {
+      "frame": 2467,
+      "frames": 59,
+      "original_pes": 83,
+      "original_pes_anchors": [
+        [
+          0,
+          16
+        ],
+        [
+          16,
+          33
+        ],
+        [
+          33,
+          50
+        ],
+        [
+          50,
+          59
+        ]
+      ],
+      "crf": "A08Y",
+      "filler_bytes": 69714
+    },
+    {
+      "frame": 2526,
+      "frames": 40,
+      "original_pes": 111,
+      "original_pes_anchors": [
+        [
+          0,
+          16
+        ],
+        [
+          16,
+          32
+        ],
+        [
+          32,
+          40
+        ]
+      ],
+      "crf": "A08Y",
+      "filler_bytes": 55960
+    },
+    {
+      "frame": 2566,
+      "frames": 59,
+      "original_pes": 114,
+      "original_pes_anchors": [
+        [
+          0,
+          17
+        ],
+        [
+          17,
+          33
+        ],
+        [
+          33,
+          50
+        ],
+        [
+          50,
+          59
+        ]
+      ],
+      "crf": "A08Y",
+      "filler_bytes": 30868
+    },
+    {
+      "frame": 2625,
+      "frames": 31,
+      "original_pes": 48,
+      "original_pes_anchors": [
+        [
+          0,
+          16
+        ],
+        [
+          16,
+          31
+        ]
+      ],
+      "crf": "A08Y",
+      "filler_bytes": 10120
+    },
+    {
+      "frame": 2656,
+      "frames": 58,
+      "original_pes": 108,
+      "original_pes_anchors": [
+        [
+          0,
+          16
+        ],
+        [
+          16,
+          32
+        ],
+        [
+          32,
+          49
+        ],
+        [
+          49,
+          58
+        ]
+      ],
+      "crf": "A08Y",
+      "filler_bytes": 72463
+    },
+    {
+      "frame": 2714,
+      "frames": 37,
+      "original_pes": 51,
+      "original_pes_anchors": [
+        [
+          0,
+          16
+        ],
+        [
+          16,
+          33
+        ],
+        [
+          33,
+          37
+        ]
+      ],
+      "crf": "A08Y",
+      "filler_bytes": 28026
+    },
+    {
+      "frame": 2751,
+      "frames": 59,
+      "original_pes": 127,
+      "original_pes_anchors": [
+        [
+          0,
+          16
+        ],
+        [
+          16,
+          32
+        ],
+        [
+          32,
+          48
+        ],
+        [
+          48,
+          59
+        ]
+      ],
+      "crf": "A08Y",
+      "filler_bytes": 95094
+    },
+    {
+      "frame": 2810,
+      "frames": 57,
+      "original_pes": 108,
+      "original_pes_anchors": [
+        [
+          0,
+          16
+        ],
+        [
+          16,
+          32
+        ],
+        [
+          32,
+          48
+        ],
+        [
+          48,
+          57
+        ]
+      ],
+      "crf": "A08Y",
+      "filler_bytes": 58640
+    }
+  ],
+  "frames": 3300,
+  "video_bytes": 15771648,
+  "warning_preserved": true
+}
