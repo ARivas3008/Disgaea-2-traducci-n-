@@ -1,0 +1,776 @@
+{
+  "mips": [
+    {
+      "va": "0x8932cc8",
+      "before": "0x24490010",
+      "after": "0x404821",
+      "reason": "Assembly: use full Aprobaci\u00f3n string, not lowercase suffix"
+    },
+    {
+      "va": "0x891bd2c",
+      "before": "0x24040134",
+      "after": "0x24040128",
+      "reason": "Purchase dialog: left edge and text anchor; right edge unchanged"
+    },
+    {
+      "va": "0x891bd38",
+      "before": "0x24070099",
+      "after": "0x240700a5",
+      "reason": "Purchase dialog: left edge and text anchor; right edge unchanged"
+    },
+    {
+      "va": "0x891bd4c",
+      "before": "0x2405013c",
+      "after": "0x24050130",
+      "reason": "Purchase dialog: left edge and text anchor; right edge unchanged"
+    },
+    {
+      "va": "0x891bdb0",
+      "before": "0x2404013c",
+      "after": "0x24040130",
+      "reason": "Purchase dialog: left edge and text anchor; right edge unchanged"
+    },
+    {
+      "va": "0x891bf3c",
+      "before": "0x24040198",
+      "after": "0x24040194",
+      "reason": "Almac\u00e9n label: add 4 px right margin"
+    },
+    {
+      "va": "0x891bf7c",
+      "before": "0x24040198",
+      "after": "0x24040194",
+      "reason": "Almac\u00e9n label: add 4 px right margin"
+    },
+    {
+      "va": "0x894d5dc",
+      "before": "0x24040198",
+      "after": "0x24040194",
+      "reason": "Almac\u00e9n label: add 4 px right margin"
+    },
+    {
+      "va": "0x894d8b0",
+      "before": "0x24040198",
+      "after": "0x24040194",
+      "reason": "Almac\u00e9n label: add 4 px right margin"
+    },
+    {
+      "va": "0x894da64",
+      "before": "0x24040198",
+      "after": "0x24040194",
+      "reason": "Almac\u00e9n label: add 4 px right margin"
+    },
+    {
+      "va": "0x8955908",
+      "before": "0x24040198",
+      "after": "0x24040194",
+      "reason": "Almac\u00e9n label: add 4 px right margin"
+    },
+    {
+      "va": "0x8956f78",
+      "before": "0x24040198",
+      "after": "0x24040194",
+      "reason": "Almac\u00e9n label: add 4 px right margin"
+    },
+    {
+      "va": "0x895893c",
+      "before": "0x24040198",
+      "after": "0x24040194",
+      "reason": "Almac\u00e9n label: add 4 px right margin"
+    },
+    {
+      "va": "0x894d5a4",
+      "before": "0x2404017a",
+      "after": "0x24040176",
+      "reason": "Al almac\u00e9n: add 4 px right margin"
+    }
+  ],
+  "db": [
+    {
+      "id": 458,
+      "old": "506f72204850",
+      "new": "506f72205056"
+    },
+    {
+      "id": 569,
+      "old": "50726f626162696c69646164206465206170726f62616369f0436e",
+      "new": "4170726f62616369f0436e"
+    },
+    {
+      "id": 607,
+      "old": "456e656d69676f7320646572726f7461646f73",
+      "new": "456e656d2e20646572726f742e"
+    },
+    {
+      "id": 888,
+      "old": "819b436f6e6669726d6172815e817e43616e63656c6172",
+      "new": "819b436f6e6669726d617220817e43616e63656c6172"
+    },
+    {
+      "id": 889,
+      "old": "20636f6d70726172f0407320792065717569706172f04073",
+      "new": "436f6d7072617220792065717569706172"
+    }
+  ],
+  "visual": [
+    {
+      "asset": "START/anm0000.dat/72/1",
+      "source": "ANM/anm9998.lzs/0/1",
+      "before": "6f08ca03fbcad7a6473f98c33040000d012efa598e33efb01ff3a436399cb9a6",
+      "after": "bb36f1126eaf10713834041a80dc160a291ca7d6b8362f20ee0315876297a187",
+      "dimensions": [
+        256,
+        256
+      ],
+      "uv_count": 6,
+      "palette_unchanged": true,
+      "all_source_palettes_equal": true
+    },
+    {
+      "asset": "ANM/anm8808.dat/2/1",
+      "source": "ANM/anm8709.dat/6/1",
+      "before": "b3c63d36dd2ed5a254150318f496ee4f3ece67b9eaa3bb5d897124a16da76b96",
+      "after": "6c63aa57499a3f386244252d199c47911f7de568d2523935169b1796e5c0f2ea",
+      "dimensions": [
+        512,
+        256
+      ],
+      "uv_count": 3,
+      "palette_unchanged": true,
+      "all_source_palettes_equal": false
+    },
+    {
+      "asset": "ANM/anm8609.dat/3/1",
+      "source": "ANM/anm8709.dat/6/1",
+      "before": "b3c63d36dd2ed5a254150318f496ee4f3ece67b9eaa3bb5d897124a16da76b96",
+      "after": "6c63aa57499a3f386244252d199c47911f7de568d2523935169b1796e5c0f2ea",
+      "dimensions": [
+        512,
+        256
+      ],
+      "uv_count": 3,
+      "palette_unchanged": true,
+      "all_source_palettes_equal": false
+    },
+    {
+      "asset": "ANM/anm8908.dat/2/1",
+      "source": "ANM/anm8709.dat/6/1",
+      "before": "b3c63d36dd2ed5a254150318f496ee4f3ece67b9eaa3bb5d897124a16da76b96",
+      "after": "6c63aa57499a3f386244252d199c47911f7de568d2523935169b1796e5c0f2ea",
+      "dimensions": [
+        512,
+        256
+      ],
+      "uv_count": 3,
+      "palette_unchanged": true,
+      "all_source_palettes_equal": false
+    },
+    {
+      "asset": "ANM/anm8608.dat/0/0",
+      "source": "ANM/anm8312.dat/0/0",
+      "before": "62ea6c5a37ea699a79129a7c1a9c2c23e93c95d620c189b72dde88edca5d8fcc",
+      "after": "51c22161637725ccd98a4d28d9d3ab431723d9e009682ce3562d7571969ecf97",
+      "dimensions": [
+        256,
+        256
+      ],
+      "uv_count": 20,
+      "palette_unchanged": true,
+      "all_source_palettes_equal": true
+    },
+    {
+      "asset": "ANM/anm8429.dat/0/0",
+      "source": "ANM/anm8312.dat/0/0",
+      "before": "62ea6c5a37ea699a79129a7c1a9c2c23e93c95d620c189b72dde88edca5d8fcc",
+      "after": "51c22161637725ccd98a4d28d9d3ab431723d9e009682ce3562d7571969ecf97",
+      "dimensions": [
+        256,
+        256
+      ],
+      "uv_count": 20,
+      "palette_unchanged": true,
+      "all_source_palettes_equal": true
+    },
+    {
+      "asset": "ANM/anm8608.dat/0/1",
+      "source": "ANM/anm8312.dat/0/1",
+      "before": "fb424a6ba18025be23dc7a8bca0565103e21a908691cfd0df76b9ca1b430f52a",
+      "after": "1f46a5cf72fa58364c327c626a36679d8b669411ff74cf4c2c94b5b4c5e460c3",
+      "dimensions": [
+        256,
+        256
+      ],
+      "uv_count": 17,
+      "palette_unchanged": true,
+      "all_source_palettes_equal": true
+    },
+    {
+      "asset": "ANM/anm8429.dat/0/1",
+      "source": "ANM/anm8312.dat/0/1",
+      "before": "fb424a6ba18025be23dc7a8bca0565103e21a908691cfd0df76b9ca1b430f52a",
+      "after": "1f46a5cf72fa58364c327c626a36679d8b669411ff74cf4c2c94b5b4c5e460c3",
+      "dimensions": [
+        256,
+        256
+      ],
+      "uv_count": 17,
+      "palette_unchanged": true,
+      "all_source_palettes_equal": true
+    },
+    {
+      "asset": "ANM/anm8608.dat/0/2",
+      "source": "ANM/anm8312.dat/0/2",
+      "before": "681ebeb01d659320bab47505c73ec35ee99046116201085070855268f1d0a699",
+      "after": "49de1c2c8d9cdcc306af4a7f6b0cf1876ae6b3683c643e993c8426fcceb931bd",
+      "dimensions": [
+        256,
+        256
+      ],
+      "uv_count": 23,
+      "palette_unchanged": true,
+      "all_source_palettes_equal": true
+    },
+    {
+      "asset": "ANM/anm8429.dat/0/2",
+      "source": "ANM/anm8312.dat/0/2",
+      "before": "681ebeb01d659320bab47505c73ec35ee99046116201085070855268f1d0a699",
+      "after": "49de1c2c8d9cdcc306af4a7f6b0cf1876ae6b3683c643e993c8426fcceb931bd",
+      "dimensions": [
+        256,
+        256
+      ],
+      "uv_count": 23,
+      "palette_unchanged": true,
+      "all_source_palettes_equal": true
+    },
+    {
+      "asset": "ANM/anm8608.dat/0/3",
+      "source": "ANM/anm8312.dat/0/3",
+      "before": "bc1687cdfb43b823b6e103a6278294a0ae191205b7eddc7cc90d134b3d98c52a",
+      "after": "4f7fb310c6d77a627a1b7db526b4ed8d93211251d6d027fb1e3c10b21a67bec9",
+      "dimensions": [
+        256,
+        256
+      ],
+      "uv_count": 20,
+      "palette_unchanged": true,
+      "all_source_palettes_equal": true
+    },
+    {
+      "asset": "ANM/anm8429.dat/0/3",
+      "source": "ANM/anm8312.dat/0/3",
+      "before": "bc1687cdfb43b823b6e103a6278294a0ae191205b7eddc7cc90d134b3d98c52a",
+      "after": "4f7fb310c6d77a627a1b7db526b4ed8d93211251d6d027fb1e3c10b21a67bec9",
+      "dimensions": [
+        256,
+        256
+      ],
+      "uv_count": 20,
+      "palette_unchanged": true,
+      "all_source_palettes_equal": true
+    },
+    {
+      "asset": "ANM/anm8608.dat/0/4",
+      "source": "ANM/anm8312.dat/0/4",
+      "before": "c3f1fbbff277984cb93659d0a483343dae78105ee87f87d40d8f500886551e44",
+      "after": "716152284f33a696621ce0b9624f97430e399b24afecd9bd0ec82731e96d776d",
+      "dimensions": [
+        256,
+        256
+      ],
+      "uv_count": 18,
+      "palette_unchanged": true,
+      "all_source_palettes_equal": true
+    },
+    {
+      "asset": "ANM/anm8429.dat/0/4",
+      "source": "ANM/anm8312.dat/0/4",
+      "before": "c3f1fbbff277984cb93659d0a483343dae78105ee87f87d40d8f500886551e44",
+      "after": "716152284f33a696621ce0b9624f97430e399b24afecd9bd0ec82731e96d776d",
+      "dimensions": [
+        256,
+        256
+      ],
+      "uv_count": 18,
+      "palette_unchanged": true,
+      "all_source_palettes_equal": true
+    },
+    {
+      "asset": "ANM/anm8608.dat/1/0",
+      "source": "ANM/anm8312.dat/1/0",
+      "before": "5ee75e42806273a119a01b61cea5ce6ef59345904bee8283fb84aff1d164421e",
+      "after": "2a81d2c8a63c152d9d84980b80da013c5ca33f2e9261287201c584067631fc08",
+      "dimensions": [
+        256,
+        256
+      ],
+      "uv_count": 26,
+      "palette_unchanged": true,
+      "all_source_palettes_equal": true
+    },
+    {
+      "asset": "ANM/anm8429.dat/1/0",
+      "source": "ANM/anm8312.dat/1/0",
+      "before": "5ee75e42806273a119a01b61cea5ce6ef59345904bee8283fb84aff1d164421e",
+      "after": "2a81d2c8a63c152d9d84980b80da013c5ca33f2e9261287201c584067631fc08",
+      "dimensions": [
+        256,
+        256
+      ],
+      "uv_count": 26,
+      "palette_unchanged": true,
+      "all_source_palettes_equal": true
+    },
+    {
+      "asset": "ANM/anm8608.dat/1/1",
+      "source": "ANM/anm8312.dat/1/1",
+      "before": "2fa825c6f9bb5c7bd30c0e363134ba444ada0ff5315e027261f134a4a84e595e",
+      "after": "cf343e427df783ded27ae84180ea6fe5f85e8b0ab7adbc5ce5934091ee4c963e",
+      "dimensions": [
+        256,
+        256
+      ],
+      "uv_count": 24,
+      "palette_unchanged": true,
+      "all_source_palettes_equal": true
+    },
+    {
+      "asset": "ANM/anm8429.dat/1/1",
+      "source": "ANM/anm8312.dat/1/1",
+      "before": "2fa825c6f9bb5c7bd30c0e363134ba444ada0ff5315e027261f134a4a84e595e",
+      "after": "cf343e427df783ded27ae84180ea6fe5f85e8b0ab7adbc5ce5934091ee4c963e",
+      "dimensions": [
+        256,
+        256
+      ],
+      "uv_count": 24,
+      "palette_unchanged": true,
+      "all_source_palettes_equal": true
+    },
+    {
+      "asset": "ANM/anm8608.dat/1/2",
+      "source": "ANM/anm8312.dat/1/2",
+      "before": "9ed7102b0e0de7118940a7a2be366b89a65dd08ca4a22f94eaf445b4c952fd4a",
+      "after": "51a61b5d9edf01abb3c2872cdfc9634b705b52e6b554ca3c303c3143b0d4ab8d",
+      "dimensions": [
+        256,
+        256
+      ],
+      "uv_count": 28,
+      "palette_unchanged": true,
+      "all_source_palettes_equal": true
+    },
+    {
+      "asset": "ANM/anm8429.dat/1/2",
+      "source": "ANM/anm8312.dat/1/2",
+      "before": "9ed7102b0e0de7118940a7a2be366b89a65dd08ca4a22f94eaf445b4c952fd4a",
+      "after": "51a61b5d9edf01abb3c2872cdfc9634b705b52e6b554ca3c303c3143b0d4ab8d",
+      "dimensions": [
+        256,
+        256
+      ],
+      "uv_count": 28,
+      "palette_unchanged": true,
+      "all_source_palettes_equal": true
+    },
+    {
+      "asset": "ANM/anm8608.dat/1/3",
+      "source": "ANM/anm8312.dat/1/3",
+      "before": "b715d80b86c97ada5c4d752426cd48beeb3a5819192e073aeecc0b819c00e465",
+      "after": "c8bf2dcc817fb69fad4a56acf2cf5caa21eb3ec25c7b271d957a7c027397c866",
+      "dimensions": [
+        256,
+        256
+      ],
+      "uv_count": 22,
+      "palette_unchanged": true,
+      "all_source_palettes_equal": true
+    },
+    {
+      "asset": "ANM/anm8429.dat/1/3",
+      "source": "ANM/anm8312.dat/1/3",
+      "before": "b715d80b86c97ada5c4d752426cd48beeb3a5819192e073aeecc0b819c00e465",
+      "after": "c8bf2dcc817fb69fad4a56acf2cf5caa21eb3ec25c7b271d957a7c027397c866",
+      "dimensions": [
+        256,
+        256
+      ],
+      "uv_count": 22,
+      "palette_unchanged": true,
+      "all_source_palettes_equal": true
+    },
+    {
+      "asset": "ANM/anm8608.dat/1/4",
+      "source": "ANM/anm8312.dat/1/4",
+      "before": "d2b327edb69388f93a2e825b46d47d0b77e49d4d872b11c8576643ee89008eb9",
+      "after": "3d850804b83e0eda5ee9638de1ba7243836f5b30ab01f98b3c80a1a67a6359da",
+      "dimensions": [
+        256,
+        256
+      ],
+      "uv_count": 21,
+      "palette_unchanged": true,
+      "all_source_palettes_equal": true
+    },
+    {
+      "asset": "ANM/anm8429.dat/1/4",
+      "source": "ANM/anm8312.dat/1/4",
+      "before": "d2b327edb69388f93a2e825b46d47d0b77e49d4d872b11c8576643ee89008eb9",
+      "after": "3d850804b83e0eda5ee9638de1ba7243836f5b30ab01f98b3c80a1a67a6359da",
+      "dimensions": [
+        256,
+        256
+      ],
+      "uv_count": 21,
+      "palette_unchanged": true,
+      "all_source_palettes_equal": true
+    },
+    {
+      "asset": "ANM/anm8608.dat/1/5",
+      "source": "ANM/anm8312.dat/1/5",
+      "before": "1e0bcd0a48a1904edac40ae0e534bd0a693be161ed450db5f05dde1b13274c36",
+      "after": "c23fa0741148a3d0f87f178d44547af6a4def7e46679a968f657ec56beb89b70",
+      "dimensions": [
+        256,
+        256
+      ],
+      "uv_count": 17,
+      "palette_unchanged": true,
+      "all_source_palettes_equal": true
+    },
+    {
+      "asset": "ANM/anm8429.dat/1/5",
+      "source": "ANM/anm8312.dat/1/5",
+      "before": "1e0bcd0a48a1904edac40ae0e534bd0a693be161ed450db5f05dde1b13274c36",
+      "after": "c23fa0741148a3d0f87f178d44547af6a4def7e46679a968f657ec56beb89b70",
+      "dimensions": [
+        256,
+        256
+      ],
+      "uv_count": 17,
+      "palette_unchanged": true,
+      "all_source_palettes_equal": true
+    },
+    {
+      "asset": "ANM/anm8608.dat/1/6",
+      "source": "ANM/anm8312.dat/1/6",
+      "before": "d665f61e18b578a021fe98f74323325bd610970e5c3a4d08e4cca9c36b4e7c4b",
+      "after": "08abedd394829deb31ed0e0f3c27d41ef95aacf5dab2fab4535e9a0e8178a67a",
+      "dimensions": [
+        256,
+        256
+      ],
+      "uv_count": 18,
+      "palette_unchanged": true,
+      "all_source_palettes_equal": true
+    },
+    {
+      "asset": "ANM/anm8429.dat/1/6",
+      "source": "ANM/anm8312.dat/1/6",
+      "before": "d665f61e18b578a021fe98f74323325bd610970e5c3a4d08e4cca9c36b4e7c4b",
+      "after": "08abedd394829deb31ed0e0f3c27d41ef95aacf5dab2fab4535e9a0e8178a67a",
+      "dimensions": [
+        256,
+        256
+      ],
+      "uv_count": 18,
+      "palette_unchanged": true,
+      "all_source_palettes_equal": true
+    },
+    {
+      "asset": "ANM/anm8608.dat/1/9",
+      "source": "ANM/anm8312.dat/1/9",
+      "before": "8af5e196e785fddb1861e87b624044442e9d3c1eec143f245dc777b53a51b777",
+      "after": "317ecf784ce452139eaa31b5363dd11ce40e42395844b02691a0c8ab5d0c0855",
+      "dimensions": [
+        256,
+        256
+      ],
+      "uv_count": 17,
+      "palette_unchanged": true,
+      "all_source_palettes_equal": true
+    },
+    {
+      "asset": "ANM/anm8429.dat/1/9",
+      "source": "ANM/anm8312.dat/1/9",
+      "before": "8af5e196e785fddb1861e87b624044442e9d3c1eec143f245dc777b53a51b777",
+      "after": "317ecf784ce452139eaa31b5363dd11ce40e42395844b02691a0c8ab5d0c0855",
+      "dimensions": [
+        256,
+        256
+      ],
+      "uv_count": 17,
+      "palette_unchanged": true,
+      "all_source_palettes_equal": true
+    },
+    {
+      "asset": "ANM/anm8608.dat/1/10",
+      "source": "ANM/anm8312.dat/1/10",
+      "before": "a30ea6e0319ccd2fa6db644cebb4992edec60d8c8fc7e3879ea48a8f15422aaa",
+      "after": "21b2192039d368c55aa1acaca5534d4eb7f9aab0885de5c4b43fcdb756e9f9e0",
+      "dimensions": [
+        256,
+        256
+      ],
+      "uv_count": 16,
+      "palette_unchanged": true,
+      "all_source_palettes_equal": true
+    },
+    {
+      "asset": "ANM/anm8429.dat/1/10",
+      "source": "ANM/anm8312.dat/1/10",
+      "before": "a30ea6e0319ccd2fa6db644cebb4992edec60d8c8fc7e3879ea48a8f15422aaa",
+      "after": "21b2192039d368c55aa1acaca5534d4eb7f9aab0885de5c4b43fcdb756e9f9e0",
+      "dimensions": [
+        256,
+        256
+      ],
+      "uv_count": 16,
+      "palette_unchanged": true,
+      "all_source_palettes_equal": true
+    },
+    {
+      "asset": "ANM/anm8608.dat/1/11",
+      "source": "ANM/anm8312.dat/1/11",
+      "before": "7aef969ae47e3661990faa70431982150f6ef27fad75a12697233e0e4ea2425a",
+      "after": "95961d55538e9cabf3e1655c893073e70abd201220bbb921283a68d2b8b9901d",
+      "dimensions": [
+        256,
+        256
+      ],
+      "uv_count": 24,
+      "palette_unchanged": true,
+      "all_source_palettes_equal": true
+    },
+    {
+      "asset": "ANM/anm8429.dat/1/11",
+      "source": "ANM/anm8312.dat/1/11",
+      "before": "7aef969ae47e3661990faa70431982150f6ef27fad75a12697233e0e4ea2425a",
+      "after": "95961d55538e9cabf3e1655c893073e70abd201220bbb921283a68d2b8b9901d",
+      "dimensions": [
+        256,
+        256
+      ],
+      "uv_count": 24,
+      "palette_unchanged": true,
+      "all_source_palettes_equal": true
+    },
+    {
+      "asset": "ANM/anm8608.dat/1/12",
+      "source": "ANM/anm8312.dat/1/12",
+      "before": "e3a86e97ca0704024febc40379976a6b8190d309efc03abc33056317ee3a83bc",
+      "after": "5578dbb62d6c4678d2c738a239462f8282880d36c7338aa7384efcaf7a1da1b2",
+      "dimensions": [
+        256,
+        256
+      ],
+      "uv_count": 25,
+      "palette_unchanged": true,
+      "all_source_palettes_equal": true
+    },
+    {
+      "asset": "ANM/anm8429.dat/1/12",
+      "source": "ANM/anm8312.dat/1/12",
+      "before": "e3a86e97ca0704024febc40379976a6b8190d309efc03abc33056317ee3a83bc",
+      "after": "5578dbb62d6c4678d2c738a239462f8282880d36c7338aa7384efcaf7a1da1b2",
+      "dimensions": [
+        256,
+        256
+      ],
+      "uv_count": 25,
+      "palette_unchanged": true,
+      "all_source_palettes_equal": true
+    },
+    {
+      "asset": "ANM/anm8608.dat/1/13",
+      "source": "ANM/anm8312.dat/1/13",
+      "before": "ca34f67d4ab9912b60bef304e0c9be06f925c8efaee1e4103b0df655b326b823",
+      "after": "30fb8932df46f2d473972ee015aef4b7b6d58328eeef749ff58829bd6e9a5948",
+      "dimensions": [
+        256,
+        256
+      ],
+      "uv_count": 35,
+      "palette_unchanged": true,
+      "all_source_palettes_equal": true
+    },
+    {
+      "asset": "ANM/anm8429.dat/1/13",
+      "source": "ANM/anm8312.dat/1/13",
+      "before": "ca34f67d4ab9912b60bef304e0c9be06f925c8efaee1e4103b0df655b326b823",
+      "after": "30fb8932df46f2d473972ee015aef4b7b6d58328eeef749ff58829bd6e9a5948",
+      "dimensions": [
+        256,
+        256
+      ],
+      "uv_count": 35,
+      "palette_unchanged": true,
+      "all_source_palettes_equal": true
+    },
+    {
+      "asset": "ANM/anm8608.dat/1/14",
+      "source": "ANM/anm8312.dat/1/14",
+      "before": "2caacf95ff903da4544230cc6d7399206471fcce5e52a02e3cd52a32988c5d26",
+      "after": "3b1d597fe939a8845af5064ba2faab3b4ca4646b7a35cf068d3ece0f02ef1072",
+      "dimensions": [
+        256,
+        256
+      ],
+      "uv_count": 21,
+      "palette_unchanged": true,
+      "all_source_palettes_equal": true
+    },
+    {
+      "asset": "ANM/anm8429.dat/1/14",
+      "source": "ANM/anm8312.dat/1/14",
+      "before": "2caacf95ff903da4544230cc6d7399206471fcce5e52a02e3cd52a32988c5d26",
+      "after": "3b1d597fe939a8845af5064ba2faab3b4ca4646b7a35cf068d3ece0f02ef1072",
+      "dimensions": [
+        256,
+        256
+      ],
+      "uv_count": 21,
+      "palette_unchanged": true,
+      "all_source_palettes_equal": true
+    },
+    {
+      "asset": "ANM/anm8608.dat/1/15",
+      "source": "ANM/anm8312.dat/1/15",
+      "before": "96dbdcd0d0c4d265dc89174fe3f3404e774ba98f198e82b738b59c34412fa207",
+      "after": "33ef4a66a3c1a65f0c3352cab879d50db946c2d9aef28313db546bb9f92ed83a",
+      "dimensions": [
+        256,
+        256
+      ],
+      "uv_count": 27,
+      "palette_unchanged": true,
+      "all_source_palettes_equal": true
+    },
+    {
+      "asset": "ANM/anm8429.dat/1/15",
+      "source": "ANM/anm8312.dat/1/15",
+      "before": "96dbdcd0d0c4d265dc89174fe3f3404e774ba98f198e82b738b59c34412fa207",
+      "after": "33ef4a66a3c1a65f0c3352cab879d50db946c2d9aef28313db546bb9f92ed83a",
+      "dimensions": [
+        256,
+        256
+      ],
+      "uv_count": 27,
+      "palette_unchanged": true,
+      "all_source_palettes_equal": true
+    },
+    {
+      "asset": "ANM/anm8608.dat/1/16",
+      "source": "ANM/anm8312.dat/1/16",
+      "before": "3c73d354534d6c91f4c45c403710eebaa1a52f74263ea9be282f0680291969ce",
+      "after": "50d8cceabc146e64beead7371a3e1b1f83b9d75cc07565e297be84853334c00e",
+      "dimensions": [
+        256,
+        256
+      ],
+      "uv_count": 22,
+      "palette_unchanged": true,
+      "all_source_palettes_equal": true
+    },
+    {
+      "asset": "ANM/anm8429.dat/1/16",
+      "source": "ANM/anm8312.dat/1/16",
+      "before": "3c73d354534d6c91f4c45c403710eebaa1a52f74263ea9be282f0680291969ce",
+      "after": "50d8cceabc146e64beead7371a3e1b1f83b9d75cc07565e297be84853334c00e",
+      "dimensions": [
+        256,
+        256
+      ],
+      "uv_count": 22,
+      "palette_unchanged": true,
+      "all_source_palettes_equal": true
+    },
+    {
+      "asset": "ANM/anm8113.dat/2/0",
+      "source": "ANM/anm8216.dat/0/0",
+      "before": "e427b660d6ced1a5142567041eda401493c2e9b7929f4fb731f9e5ef954d48a1",
+      "after": "cfb0b0e43d71738d8a96670d0eac9ff777dfb4ee3f83ebf33df6b56ef4fd9e71",
+      "dimensions": [
+        512,
+        64
+      ],
+      "uv_count": 2,
+      "palette_unchanged": true,
+      "all_source_palettes_equal": true
+    },
+    {
+      "asset": "ANM/anm8113.dat/2/1",
+      "source": "ANM/anm8216.dat/0/1",
+      "before": "b006c9f4213851600d8f9ac712b4600721beb9f8c3b78d31058c4c535225c557",
+      "after": "525e555e39afdb989cd1ba6331a6c9220b51ecdb5f5681a3d2869d802544b367",
+      "dimensions": [
+        512,
+        128
+      ],
+      "uv_count": 3,
+      "palette_unchanged": true,
+      "all_source_palettes_equal": true
+    },
+    {
+      "asset": "Assembly_preload_vote",
+      "before": "9595dbeb627d643c1cd9b1bd7cdccfb40f1c60220339ab087d5acce305c6e9a6",
+      "after": "01bd0086f3633bd0af93483f11098bca651c30b1ff012ccdf8ab2fefc6284e68",
+      "dimensions": [
+        256,
+        256
+      ],
+      "uv_count": 19,
+      "palette_unchanged": true
+    },
+    {
+      "asset": "Assembly_preload_guilty",
+      "before": "fa8a2e782ed97734d9b55b9bc37d78d620baf01778d39bbf5d816dd69b7bf410",
+      "after": "2cc90f3aa6e64c967950cd84b73c9dce4d1d280e61f7dfeca67738e060044a21",
+      "dimensions": [
+        256,
+        96
+      ],
+      "uv_count": 4,
+      "palette_unchanged": true
+    },
+    {
+      "asset": "number.txp",
+      "before": "0d9544f19145dc60443842e96cc419c1d79be9c1c95f5adc7fe7b564ba956792",
+      "after": "a00015246534fb8ed59a086858cfb6c7f6df6dc952bac47f4948c23805e03007",
+      "palette_unchanged": true,
+      "rows": [
+        "NV",
+        "PV",
+        "PH",
+        "ATQ",
+        "PRE",
+        "VEL",
+        "SL",
+        "NVO",
+        "MAN\u00c1"
+      ]
+    },
+    {
+      "asset": "anm9004_uncompressed",
+      "before": "fa8a2e782ed97734d9b55b9bc37d78d620baf01778d39bbf5d816dd69b7bf410",
+      "after": "2cc90f3aa6e64c967950cd84b73c9dce4d1d280e61f7dfeca67738e060044a21",
+      "dimensions": [
+        256,
+        96
+      ],
+      "uv_count": 4,
+      "palette_unchanged": true
+    },
+    {
+      "asset": "anm9007_uncompressed",
+      "before": "9f71d86636615e3d9892c39e17cf6aff3e676bab7a20537ea02d09186cc79854",
+      "after": "4760a2d03d6ec60e343da112e8005e3820771d369bd6afa29a5eeda6d08791b8",
+      "dimensions": [
+        128,
+        128
+      ],
+      "uv_count": 6,
+      "palette_unchanged": true
+    }
+  ]
+}
