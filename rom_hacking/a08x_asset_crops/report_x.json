@@ -1,0 +1,121 @@
+{
+  "state2.txp": {
+    "before": "bd0e3ac955dd7e24fa3c660a6300b5569ed9fa76b0ed7475bdd279458a1c2632",
+    "after": "6006ab584e1b0fcb379ca8557203f87f92d0d7aea7bddeef5b365401d580c18f",
+    "chain_uv": [
+      261,
+      216,
+      112,
+      40
+    ],
+    "de_color_uv": [
+      400,
+      216,
+      112,
+      40
+    ],
+    "runtime_palette": 6,
+    "shift_px": 2,
+    "previous_visible_pixels_outside_uv": 3
+  },
+  "sys5.txp": {
+    "before": "fce0281380628125bae8b0373469fdbb59c2aae8cd243efd6e4fef23b9c2691f",
+    "after": "126a8791c72375f9fec94c8b8f070bbb6296f1d15306818917c8ce44ae3c93d3",
+    "restored_rows": [
+      36,
+      54
+    ],
+    "total_uv": [
+      0,
+      36,
+      120,
+      18
+    ],
+    "combo_uv": [
+      120,
+      36,
+      136,
+      18
+    ],
+    "damage_uv": [
+      0,
+      54,
+      104,
+      18
+    ],
+    "attacks_uv": [
+      60,
+      18,
+      196,
+      18
+    ],
+    "dm_uv": [
+      158,
+      64,
+      44,
+      32
+    ]
+  },
+  "START_VM": {
+    "before_size": 1393442,
+    "after_size": 1393502,
+    "unchanged_members": 28,
+    "capacity": 1409024
+  },
+  "EBOOT": {
+    "before": "f770710f282e6a90ef2721941a8a0b7d16847e571367e622d52ccd59264724cf",
+    "after": "ec269fe980a70a7954d639b0c11f579d0d2cc30059905e01682b4fd3c0ded983",
+    "instructions": [
+      {
+        "va": "0x88d6118",
+        "before": "0x24060018",
+        "after": "0x24060066",
+        "reason": "TOTAL screen X 24 -> 102"
+      },
+      {
+        "va": "0x88d6150",
+        "before": "0x240200a0",
+        "after": "0x24020068",
+        "reason": "DANO crop W 160 -> 104"
+      },
+      {
+        "va": "0x88d617c",
+        "before": "0x24060072",
+        "after": "0x24060018",
+        "reason": "DANO screen X 114 -> 24"
+      },
+      {
+        "va": "0x88d6188",
+        "before": "0x24090078",
+        "after": "0x2409004e",
+        "reason": "DANO output W 120 -> 78"
+      }
+    ],
+    "damage_screen": [
+      24,
+      236,
+      78,
+      24
+    ],
+    "total_screen": [
+      102,
+      236,
+      90,
+      24
+    ],
+    "right_edge": 192,
+    "combo_screen": [
+      26,
+      210,
+      102,
+      24
+    ]
+  },
+  "output": {
+    "sha256": "7a844624cbe3ce889749e4d101fc4043d8382985f44db6b841ee61d7d9921254",
+    "target_sha256": "998343f9c520a4147764d040d25510e014360f9d0e44c120943b5ce93e18a721",
+    "target_bytes": 862797824,
+    "patch_bytes": 28892672,
+    "base": "57649f029287e388d6d867e50def59c3f53953610b06bb1a7f51f9d23fe9d279"
+  }
+}
