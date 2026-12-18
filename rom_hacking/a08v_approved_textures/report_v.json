@@ -1,0 +1,105 @@
+{
+  "sys2.txp": {
+    "non_exact_visible_pixels": 0,
+    "changed_visible_pixels": 2612,
+    "texture_bytes": 17424,
+    "native_palette_preserved": true,
+    "palette_colors": 16,
+    "source_colors": 16,
+    "asset": "p003_sys2.png",
+    "before": "0b0d1d59e28b384c21680466cb6692b518bd11e4c1f268a1578046e49ca2a2e3",
+    "after": "905d26fc3b983509682ddb558ded366801ccff6c0dd541fd46095b82a500465b",
+    "archive": "START"
+  },
+  "START": {
+    "old_bytes": 4877879,
+    "new_bytes": 4878305,
+    "capacity": 5013504
+  },
+  "item.txp": {
+    "non_exact_visible_pixels": 0,
+    "changed_visible_pixels": 209,
+    "texture_bytes": 17424,
+    "native_palette_preserved": true,
+    "palette_colors": 16,
+    "source_colors": 15,
+    "asset": "p007_item.png",
+    "before": "e8e03ce4e82132c8cf4cc8e30844d26942bf1b9325cfb420901ce0a9f28a2d02",
+    "after": "761a79c034fc02a914a049ec4df0153cedebd9c89c6fc9413b01e66f73ae512c",
+    "archive": "START_VM"
+  },
+  "state2.txp": {
+    "non_exact_visible_pixels": 0,
+    "changed_visible_pixels": 7608,
+    "texture_bytes": 66576,
+    "native_palette_preserved": true,
+    "palette_colors": 16,
+    "source_colors": 16,
+    "asset": "p006_state2.png",
+    "before": "14851ed01b71433fe367e4d133b8e68a6576a7e53b9cea19b162216fd087ffac",
+    "after": "bd0e3ac955dd7e24fa3c660a6300b5569ed9fa76b0ed7475bdd279458a1c2632",
+    "archive": "START_VM"
+  },
+  "sys5.txp": {
+    "non_exact_visible_pixels": 63,
+    "changed_visible_pixels": 7858,
+    "texture_bytes": 16464,
+    "native_palette_preserved": true,
+    "palette_colors": 16,
+    "source_colors": 40,
+    "asset": "p004_sys5.png",
+    "before": "dfa415995b4db70010641489d66c137ffed30c4ae17a059aa22292003295be7a",
+    "after": "fce0281380628125bae8b0373469fdbb59c2aae8cd243efd6e4fef23b9c2691f",
+    "archive": "START_VM"
+  },
+  "START_VM": {
+    "old_bytes": 1391448,
+    "new_bytes": 1393210,
+    "capacity": 1409024
+  },
+  "bg001.txp": {
+    "non_exact_visible_pixels": 0,
+    "changed_visible_pixels": 4760,
+    "texture_bytes": 82640,
+    "native_palette_preserved": false,
+    "palette_colors": 256,
+    "source_colors": 216,
+    "asset": "p008_bg001(1).webp",
+    "before": "114930ca55c93af9082e11276748f4148fc2247b4c3062d0bbfaf89415f5ac43",
+    "after": "ac168a007fb6da94d7b101dc7c94bd19a0d879b015c783728064753fd6b88d43"
+  },
+  "output": {
+    "sha256": "13ed69b26509f3f701682e56b81d8d6cd90c525fafa02e7f04642df1ed60f9f1",
+    "target_sha256": "e7f41940c59f9bc875b054be626b6251eff24852aaa9e7f5f6d0bed5d7caf4bc",
+    "target_bytes": 862797824,
+    "patch_bytes": 18511053,
+    "base": "e523d87137dc7f58e854d4dbcfde70aee072ab33e3140a20eb34e0454ce9db42"
+  },
+  "patches": [
+    {
+      "offset": 52920,
+      "length": 8,
+      "sha256": "1f15e5dea9aa910e8d79e5d438ccbd2465bfe84b305240101f23ea2b4f99f66d"
+    },
+    {
+      "offset": 53108,
+      "length": 8,
+      "sha256": "5d7b69ef9e42309ceeac8d63e98f3b039356afbbcff23d3a590f75e721c548c3"
+    },
+    {
+      "offset": 511639552,
+      "length": 4878305,
+      "sha256": "07d5ee56af94e3b0bbbdeb350e6e6a79f5c8d36823f5d99f4b119d959bf3ee00"
+    },
+    {
+      "offset": 518193152,
+      "length": 1393210,
+      "sha256": "7cff42b0be399a9c4570107e93e22d65ce2dfcfc4c5b346f0daaad99398fddd8"
+    },
+    {
+      "offset": 530933760,
+      "length": 82640,
+      "sha256": "ac168a007fb6da94d7b101dc7c94bd19a0d879b015c783728064753fd6b88d43"
+    }
+  ]
+}
