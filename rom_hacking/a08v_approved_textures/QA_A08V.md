@@ -1,0 +1,22 @@
+# A08V — Integración de gráficos aprobados
+Base A08U autenticada; ISO japonesa original ULJS00183. Parche completo acumulativo.
+## Recursos
+Se cotejó el registro P14_texturas_manuales.zip del usuario y la imagen "cadena corregida.png" de main, commit afc7ae37e6f09f79d9fd8a08c23ff525f616f46c, blob 5a7e1b2dff1b304905a1e4e958e5728c6e95877b.
+* p003_sys2.png → START/sys2.txp (256×128, CLUT de 16 colores, lineal). Botones y estadísticas; paleta exacta, 2612 píxeles visibles modificados.
+* p004_sys5.png → START_VM/sys5.txp (256×128, 4 bpp, lineal): ATAQUES / COMBO TOTAL en bandas originales. DAÑO se extrae de su posición nueva y se ajusta a 18 px de alto en el espacio DAMAGE; turno se ajusta a 77×22 dentro del lugar turn; dm y números preservados. 63 píxeles visibles aproximados a la CLUT de 16 tonos (original aprobado contiene más colores). No se modifican las zonas de números ni la lógica de las animaciones.
+* p007_item.png → START_VM/item.txp (256×128, 4 bpp, swizzle 16 bytes × 8 filas). Conserva 16 CLUT; se usa la primera para codificar los índices, colores visibles exactos, 209 píxeles modificados.
+* p006_state2.png → START_VM/state2.txp (512×256, 4 bpp, swizzle). Las etiquetas ya traducidas se incorporan; condición pendiente del registro P14 (CADENA DE COLOR y CLUT) subsanada usando cadena corregida aportada por usuario. Se recorta CADENA y DE COLOR por separado y se adaptan a las dos regiones originales (110×36 y 104×36; 27 px de alto), con interpolación nearest-neighbor; se mantiene la CLUT original, colores visibles exactos. Se conserva animación nativa, pero la apariencia dentro del combate todavía requiere verificación.
+* p008_bg001(1).webp → TXPPACK/bg001.txp (480×170, 8 bpp, lineal): NIPPON ICHI SOFTWARE PRESENTA. Nueva CLUT única de 256 entradas contiene exactamente los 216 colores del WebP aprobado. Sin cambiar tamaño o resolución.
+* El logotipo de 2170×725 no se inserta: no consta atlas de destino ni aprobación específica de recorte/uso en juego. No se altera.
+* 23 de 26 elementos previos de P14 coincidían con el hash del manifiesto antes de A08V: START_VM, DUNGEON, NAME, name.txp, 17 fondos y 2 planos ANM. Las tres diferencias son START, CHAR y EBOOT, modificados en las otras etapas. No sobrescribir etapas acumulativas.
+## Salir
+El ID118 de InProgramTxtDB es único y compartido por menús. A08U ya lo sustituyó por Salir seguido de tres espacios. Se comprobó nuevamente el miembro descomprimido de START y los tres archivos START/VM/VM2 completos; ninguna aparición del literal Rendirse ni rendirte como opción. En EBOOT hay 2 apariciones de rendirse y 1 de rendirte en diálogos narrativos, se conservan porque no son etiquetas de salida. Búsqueda de literal Rendirse en toda la ISO no devuelve coincidencias en bytes no cifrados/comprimidos. No afirmar cobertura absoluta de DLC externo no insertado.
+## QA
+* Ajuste de LZS por reproducción de tokens válidos y recodificación local. START: 4,878,305 de capacidad 5,013,504. START_VM: 1,393,210 de 1,409,024. Se actualizaron ambos tamaños ISO9660, LE y BE.
+* Reextracción independiente: START 21 miembros, sólo sys2.txp; START_VM 30 miembros, sólo sys5.txp, state2.txp, item.txp. bg001 único miembro TXPPACK que cambia. Todos los miembros mantienen longitud; resto de bytes de ISO idénticos a A08U salvo cinco rangos autorizados (2 campos de tamaño, 3 contenidos). Se descodificaron los TXP resultantes y se inspeccionaron visualmente fuera del juego.
+* Confirmada reconstrucción reproducible byte a byte. ISO final 862797824 bytes, SHA-256 e7f41940c59f9bc875b054be626b6251eff24852aaa9e7f5f6d0bed5d7caf4bc. Delta SHA-256 13ed69b26509f3f701682e56b81d8d6cd90c525fafa02e7f04642df1ed60f9f1.
+* PPSSPP 1.20.4 no arrancó (SDL/audio/socket fallidos). Sin certificar aspecto in-game, rendimiento o activación específica. A08U EBOOT, código, fuente, carteles y optimizaciones quedan intactos. Prueba necesaria: intro, combate (ATAQUES/COMBO TOTAL/DAÑO/turno/Cadena de color), objetos, estado y menú Salir.
+## Reproducir
+Python 3 con Pillow y numpy. Poner build_v.py y approved_assets.json juntos. Ejecutar:
+`python build_v.py A08U_FULL_ISO.xdelta original_JP.iso A08V_FULL_ISO.xdelta`
+La ISO JP debe tener SHA-256 afe3475c3754cf1fc4170798ee36213b4434d5c4c2e585b91e3917962a6ddc55. La A08U debe tener SHA-256 e523d87137dc7f58e854d4dbcfde70aee072ab33e3140a20eb34e0454ce9db42. No se incluye ISO ni recursos originales.
