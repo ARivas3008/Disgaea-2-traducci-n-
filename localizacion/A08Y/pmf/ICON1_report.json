@@ -1,0 +1,31 @@
+{
+  "name": "ICON1",
+  "original": "53ac001d42a38d965264ac3473e3b195b19ed2cbb422ed7a3c5a43bfeccf95cd",
+  "modified": "fc04ae32a3bf6d57027d063294ffc227e5fd19e7ef8699021df1e3cb57cc4a2c",
+  "groups": 9,
+  "edited_groups": [
+    {
+      "frame": 387,
+      "frames": 47,
+      "crf": 22,
+      "original_video_bytes": 17287,
+      "encoded_video_bytes": 17314
+    }
+  ],
+  "original_audio_sectors": 118,
+  "frame_count": 434,
+  "exact_pts": true,
+  "decoded_without_error": true,
+  "subtitle_count": 1,
+  "subtitle_qa": [
+    {
+      "start": 13.0,
+      "end": 14.481,
+      "lines": [
+        "Disgaea 2 Portable"
+      ],
+      "max_width": 84.94,
+      "chars_per_second": 12.2
+    }
+  ]
+}

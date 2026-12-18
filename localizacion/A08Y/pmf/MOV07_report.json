@@ -1,0 +1,71 @@
+{
+  "name": "MOV07",
+  "original": "07f5165e4701f7194584140db649e2bc2a03c467e0fa8b9db32d76e0fac1a9de",
+  "modified": "19f4cdc62b710be4c1a51a48224889625a48eae58ed6ac5827fd073fc8c07e09",
+  "groups": 7,
+  "edited_groups": [
+    {
+      "frame": 59,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 232855,
+      "encoded_video_bytes": 149885
+    },
+    {
+      "frame": 118,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 137518,
+      "encoded_video_bytes": 108902
+    },
+    {
+      "frame": 236,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 403049,
+      "encoded_video_bytes": 313207
+    },
+    {
+      "frame": 295,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 54298,
+      "encoded_video_bytes": 45124
+    },
+    {
+      "frame": 354,
+      "frames": 51,
+      "crf": 22,
+      "original_video_bytes": 108393,
+      "encoded_video_bytes": 71435
+    }
+  ],
+  "original_audio_sectors": 110,
+  "frame_count": 405,
+  "exact_pts": true,
+  "decoded_without_error": true,
+  "subtitle_count": 2,
+  "subtitle_qa": [
+    {
+      "start": 3.5,
+      "end": 5.5,
+      "lines": [
+        "Hayarigami 2 Expedientes de casos",
+        "paranormales de la Policía Metropolitana."
+      ],
+      "max_width": 373.38,
+      "chars_per_second": 37.5
+    },
+    {
+      "start": 9.5,
+      "end": 13.0,
+      "lines": [
+        "Hayarigami 2: Expedientes de casos",
+        "paranormales de la Policía Metropolitana. Para",
+        "PSP y PlayStation 2. Ya a la venta."
+      ],
+      "max_width": 418.61,
+      "chars_per_second": 33.4
+    }
+  ]
+}

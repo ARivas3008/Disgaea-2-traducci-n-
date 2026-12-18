@@ -1,0 +1,3547 @@
+[
+  {
+    "pagina_pdf": "22",
+    "identificador": "Atlas 22",
+    "elemento": "Mensaje de espera (copia ANM)",
+    "contenedor_referencia": "ANMPACK.DAT/anm7710.dat/0/0",
+    "edicion": "JP",
+    "archivo_png": "JP/02_ANM/p022_Atlas_22.png",
+    "ancho": "256",
+    "alto": "128",
+    "sha256_recurso": "4906045744995c4bf7e10d87fdb1a15085dccef4f3c1e6618b9a57cdb520e6e4",
+    "sha256_png": "789741d56d916d022a33c03f9f6ad2ad616163d54644b7f5662509b2449cc829",
+    "sha256_rgba": "15197ab5d98a31ba04cef4b1e728b2de83fa8169dcba4362047d05aad6be25e2",
+    "texto_es": "Por favor, espere un momento.",
+    "id": 22,
+    "member": "anm7710.dat",
+    "block": 0,
+    "texture": 0,
+    "block_offset": 580085776,
+    "plane_offset": 580090816,
+    "w": 256,
+    "h": 128,
+    "nb": 8,
+    "pal_offsets": [
+      580086720,
+      580087744,
+      580088768,
+      580089792
+    ],
+    "tex": [
+      [
+        5040,
+        256,
+        128,
+        8,
+        16,
+        16,
+        1
+      ],
+      [
+        37808,
+        512,
+        128,
+        8,
+        16,
+        16,
+        1
+      ],
+      [
+        103344,
+        512,
+        64,
+        8,
+        16,
+        16,
+        1
+      ],
+      [
+        136112,
+        256,
+        128,
+        8,
+        16,
+        16,
+        1
+      ]
+    ],
+    "rect": [
+      [
+        0,
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        4,
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          256,
+          122
+        ]
+      ]
+    ],
+    "header": [
+      9307,
+      4,
+      17,
+      27,
+      4,
+      4,
+      7,
+      7,
+      1,
+      0
+    ]
+  },
+  {
+    "pagina_pdf": "23",
+    "identificador": "Atlas 23",
+    "elemento": "Nombres del noticiero",
+    "contenedor_referencia": "ANMPACK.DAT/anm7710.dat/0/1",
+    "edicion": "JP",
+    "archivo_png": "JP/02_ANM/p023_Atlas_23.png",
+    "ancho": "512",
+    "alto": "128",
+    "sha256_recurso": "944e2471933e3c321de9da74a315d134ae84b270a182ebb43c52393fbfd411b7",
+    "sha256_png": "3a2cd080c230c38561351c3e04f5a16784d7ee4e7fe8950739f9d9caefeef132",
+    "sha256_rgba": "5b83d7500c8710267729d2f5e57b724775b143cc05cae71839058d59fd049b79",
+    "texto_es": "Usagi · Pleinair",
+    "id": 23,
+    "member": "anm7710.dat",
+    "block": 0,
+    "texture": 1,
+    "block_offset": 580085776,
+    "plane_offset": 580123584,
+    "w": 512,
+    "h": 128,
+    "nb": 8,
+    "pal_offsets": [
+      580086720,
+      580087744,
+      580088768,
+      580089792
+    ],
+    "tex": [
+      [
+        5040,
+        256,
+        128,
+        8,
+        16,
+        16,
+        1
+      ],
+      [
+        37808,
+        512,
+        128,
+        8,
+        16,
+        16,
+        1
+      ],
+      [
+        103344,
+        512,
+        64,
+        8,
+        16,
+        16,
+        1
+      ],
+      [
+        136112,
+        256,
+        128,
+        8,
+        16,
+        16,
+        1
+      ]
+    ],
+    "rect": [
+      [
+        1,
+        [
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          512,
+          57
+        ]
+      ],
+      [
+        2,
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      [
+        3,
+        [
+          1,
+          1,
+          0,
+          0,
+          1,
+          70,
+          128,
+          58
+        ]
+      ]
+    ],
+    "header": [
+      9307,
+      4,
+      17,
+      27,
+      4,
+      4,
+      7,
+      7,
+      1,
+      0
+    ]
+  },
+  {
+    "pagina_pdf": "24",
+    "identificador": "Atlas 24",
+    "elemento": "Campeón del torneo",
+    "contenedor_referencia": "ANMPACK.DAT/anm7710.dat/0/2",
+    "edicion": "JP",
+    "archivo_png": "JP/02_ANM/p024_Atlas_24.png",
+    "ancho": "512",
+    "alto": "64",
+    "sha256_recurso": "516e25c75b1ca13e8e3624ba191b7912194d6a3c646e53b3a35cc6cfb504e27d",
+    "sha256_png": "387351ad881f9ead29c6e045211e626b5d34d5521c13f3f77b024c1aee871a27",
+    "sha256_rgba": "8637a5e838dc81ac3451804c86dc96b9d9c2edd97aac2483474a366fecbd81ba",
+    "texto_es": "NOTICIAS / ¡Ya hay campeón del torneo!",
+    "id": 24,
+    "member": "anm7710.dat",
+    "block": 0,
+    "texture": 2,
+    "block_offset": 580085776,
+    "plane_offset": 580189120,
+    "w": 512,
+    "h": 64,
+    "nb": 8,
+    "pal_offsets": [
+      580086720,
+      580087744,
+      580088768,
+      580089792
+    ],
+    "tex": [
+      [
+        5040,
+        256,
+        128,
+        8,
+        16,
+        16,
+        1
+      ],
+      [
+        37808,
+        512,
+        128,
+        8,
+        16,
+        16,
+        1
+      ],
+      [
+        103344,
+        512,
+        64,
+        8,
+        16,
+        16,
+        1
+      ],
+      [
+        136112,
+        256,
+        128,
+        8,
+        16,
+        16,
+        1
+      ]
+    ],
+    "rect": [
+      [
+        6,
+        [
+          2,
+          2,
+          0,
+          0,
+          0,
+          0,
+          315,
+          64
+        ]
+      ]
+    ],
+    "header": [
+      9307,
+      4,
+      17,
+      27,
+      4,
+      4,
+      7,
+      7,
+      1,
+      0
+    ]
+  },
+  {
+    "pagina_pdf": "25",
+    "identificador": "Atlas 37",
+    "elemento": "Emisión en directo",
+    "contenedor_referencia": "ANMPACK.DAT/anm8709.dat/6/0",
+    "edicion": "JP",
+    "archivo_png": "JP/02_ANM/p025_Atlas_37.png",
+    "ancho": "128",
+    "alto": "32",
+    "sha256_recurso": "e3eeb7a99d26b33c940ae48ac521f86e515ad9987c388c0ee7d09ef59c141d64",
+    "sha256_png": "90e3adb29d072c7cc3b6dadce51a8739b16a040fd374520fb32eb4db01d91c7e",
+    "sha256_rgba": "64cc75f07575502a549bb8c0b4241c07962e03d54c55608c0d291f72d4980a9f",
+    "texto_es": "EN VIVO",
+    "id": 37,
+    "member": "anm8709.dat",
+    "block": 6,
+    "texture": 0,
+    "block_offset": 580590992,
+    "plane_offset": 580596208,
+    "w": 128,
+    "h": 32,
+    "nb": 8,
+    "pal_offsets": [
+      580592112,
+      580593136,
+      580594160,
+      580595184
+    ],
+    "tex": [
+      [
+        5216,
+        128,
+        32,
+        8,
+        16,
+        16,
+        1
+      ],
+      [
+        9312,
+        512,
+        256,
+        8,
+        16,
+        16,
+        1
+      ],
+      [
+        140384,
+        256,
+        128,
+        8,
+        16,
+        16,
+        1
+      ],
+      [
+        173152,
+        512,
+        64,
+        8,
+        16,
+        16,
+        1
+      ]
+    ],
+    "rect": [
+      [
+        0,
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        6,
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          104,
+          24
+        ]
+      ],
+      [
+        7,
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ]
+      ]
+    ],
+    "header": [
+      9315,
+      5,
+      21,
+      33,
+      4,
+      4,
+      8,
+      8,
+      2,
+      0
+    ]
+  },
+  {
+    "pagina_pdf": "26",
+    "identificador": "Atlas 38",
+    "elemento": "Nombres del noticiero (variante)",
+    "contenedor_referencia": "ANMPACK.DAT/anm8709.dat/6/1",
+    "edicion": "JP",
+    "archivo_png": "JP/02_ANM/p026_Atlas_38.png",
+    "ancho": "512",
+    "alto": "256",
+    "sha256_recurso": "b3c63d36dd2ed5a254150318f496ee4f3ece67b9eaa3bb5d897124a16da76b96",
+    "sha256_png": "92e2ee52cbab16e6f715bc40417bc0d93cd12faa064bd665be02d59638661ec0",
+    "sha256_rgba": "6864e2f820fff27dfbc4eb2a5eb43cd96502de2aaf626dc473131d966758ecd2",
+    "texto_es": "Usagi · Pleinair",
+    "id": 38,
+    "member": "anm8709.dat",
+    "block": 6,
+    "texture": 1,
+    "block_offset": 580590992,
+    "plane_offset": 580600304,
+    "w": 512,
+    "h": 256,
+    "nb": 8,
+    "pal_offsets": [
+      580592112,
+      580593136,
+      580594160,
+      580595184
+    ],
+    "tex": [
+      [
+        5216,
+        128,
+        32,
+        8,
+        16,
+        16,
+        1
+      ],
+      [
+        9312,
+        512,
+        256,
+        8,
+        16,
+        16,
+        1
+      ],
+      [
+        140384,
+        256,
+        128,
+        8,
+        16,
+        16,
+        1
+      ],
+      [
+        173152,
+        512,
+        64,
+        8,
+        16,
+        16,
+        1
+      ]
+    ],
+    "rect": [
+      [
+        1,
+        [
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          512,
+          57
+        ]
+      ],
+      [
+        2,
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      [
+        3,
+        [
+          1,
+          1,
+          0,
+          0,
+          1,
+          70,
+          128,
+          58
+        ]
+      ]
+    ],
+    "header": [
+      9315,
+      5,
+      21,
+      33,
+      4,
+      4,
+      8,
+      8,
+      2,
+      0
+    ]
+  },
+  {
+    "pagina_pdf": "27",
+    "identificador": "Atlas 39",
+    "elemento": "Aparición del héroe",
+    "contenedor_referencia": "ANMPACK.DAT/anm8709.dat/6/3",
+    "edicion": "JP",
+    "archivo_png": "JP/02_ANM/p027_Atlas_39.png",
+    "ancho": "512",
+    "alto": "64",
+    "sha256_recurso": "02fda5b53dc3742d64c8df65be2b38e4aa3fc27a6f92e6c06d3fe27221cf2170",
+    "sha256_png": "fbe7b8bdff0054684354ccd641c184ed88e2de4e638920919b2726590e093990",
+    "sha256_rgba": "0f76264fd64c7fe10a67d7fb3a39dada323a407c46e76f7b2df07702fedfa8c9",
+    "texto_es": "NOTICIAS / ¡Aparece un héroe ejemplar!",
+    "id": 39,
+    "member": "anm8709.dat",
+    "block": 6,
+    "texture": 3,
+    "block_offset": 580590992,
+    "plane_offset": 580764144,
+    "w": 512,
+    "h": 64,
+    "nb": 8,
+    "pal_offsets": [
+      580592112,
+      580593136,
+      580594160,
+      580595184
+    ],
+    "tex": [
+      [
+        5216,
+        128,
+        32,
+        8,
+        16,
+        16,
+        1
+      ],
+      [
+        9312,
+        512,
+        256,
+        8,
+        16,
+        16,
+        1
+      ],
+      [
+        140384,
+        256,
+        128,
+        8,
+        16,
+        16,
+        1
+      ],
+      [
+        173152,
+        512,
+        64,
+        8,
+        16,
+        16,
+        1
+      ]
+    ],
+    "rect": [
+      [
+        5,
+        [
+          3,
+          3,
+          0,
+          0,
+          0,
+          0,
+          320,
+          64
+        ]
+      ]
+    ],
+    "header": [
+      9315,
+      5,
+      21,
+      33,
+      4,
+      4,
+      8,
+      8,
+      2,
+      0
+    ]
+  },
+  {
+    "pagina_pdf": "29",
+    "identificador": "Atlas 142",
+    "elemento": "Anotaciones del noticiero (copia ANM)",
+    "contenedor_referencia": "ANMPACK.DAT/anm7211.dat/0/0",
+    "edicion": "JP",
+    "archivo_png": "JP/02_ANM/p029_Atlas_142.png",
+    "ancho": "256",
+    "alto": "128",
+    "sha256_recurso": "5018b724a1359ce35684d61fc2ad85ae6f316b41a4018b60bdc4d096247ef2b9",
+    "sha256_png": "3475d87788c1366d10dbc96d992a241241a2a900c9da514d91ebe1621482a7e6",
+    "sha256_rgba": "9f32d05b6e28642eb9023bfb9447d795e7ba641dffa200ce261f96fdebc263ab",
+    "texto_es": "Símbolo misterioso / Rostro aterrador / Brazo poderoso (100 millones de caballos de fuerza) / Cobarde / Gente que huye despavorida.",
+    "id": 142,
+    "member": "anm7211.dat",
+    "block": 0,
+    "texture": 0,
+    "block_offset": 585357328,
+    "plane_offset": 585365952,
+    "w": 256,
+    "h": 128,
+    "nb": 8,
+    "pal_offsets": [
+      585358784,
+      585359808,
+      585360832,
+      585361856,
+      585362880,
+      585363904,
+      585364928
+    ],
+    "tex": [
+      [
+        8624,
+        256,
+        128,
+        8,
+        16,
+        16,
+        1
+      ],
+      [
+        41392,
+        512,
+        128,
+        8,
+        16,
+        16,
+        1
+      ],
+      [
+        106928,
+        256,
+        128,
+        8,
+        16,
+        16,
+        1
+      ],
+      [
+        139696,
+        512,
+        128,
+        8,
+        16,
+        16,
+        1
+      ],
+      [
+        205232,
+        256,
+        128,
+        8,
+        16,
+        16,
+        1
+      ],
+      [
+        238000,
+        256,
+        128,
+        8,
+        16,
+        16,
+        1
+      ]
+    ],
+    "rect": [
+      [
+        0,
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        4,
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          256,
+          122
+        ]
+      ]
+    ],
+    "header": [
+      9302,
+      7,
+      29,
+      45,
+      7,
+      6,
+      10,
+      9,
+      1,
+      0
+    ]
+  },
+  {
+    "pagina_pdf": "30",
+    "identificador": "Atlas 144",
+    "elemento": "Existencia de Zenon",
+    "contenedor_referencia": "ANMPACK.DAT/anm7211.dat/0/3",
+    "edicion": "JP",
+    "archivo_png": "JP/02_ANM/p030_Atlas_144.png",
+    "ancho": "512",
+    "alto": "128",
+    "sha256_recurso": "31d775a2cfbe29cc31d9e3fbf899e2da8c26736b0201359280e46f5e20ba6a53",
+    "sha256_png": "82124c030466f443073657019fb2bcfd545a9fa36070c22eb10308c9b0d44cad",
+    "sha256_rgba": "ab6df820e97edfcdae477eb28bd9f83b95ec2ce391c9d593b524e1e0d79f4498",
+    "texto_es": "NOTICIAS / El legendario rey demonio Zenon existe / TEMA DE HOY / Destrucción ambiental",
+    "id": 144,
+    "member": "anm7211.dat",
+    "block": 0,
+    "texture": 3,
+    "block_offset": 585357328,
+    "plane_offset": 585497024,
+    "w": 512,
+    "h": 128,
+    "nb": 8,
+    "pal_offsets": [
+      585358784,
+      585359808,
+      585360832,
+      585361856,
+      585362880,
+      585363904,
+      585364928
+    ],
+    "tex": [
+      [
+        8624,
+        256,
+        128,
+        8,
+        16,
+        16,
+        1
+      ],
+      [
+        41392,
+        512,
+        128,
+        8,
+        16,
+        16,
+        1
+      ],
+      [
+        106928,
+        256,
+        128,
+        8,
+        16,
+        16,
+        1
+      ],
+      [
+        139696,
+        512,
+        128,
+        8,
+        16,
+        16,
+        1
+      ],
+      [
+        205232,
+        256,
+        128,
+        8,
+        16,
+        16,
+        1
+      ],
+      [
+        238000,
+        256,
+        128,
+        8,
+        16,
+        16,
+        1
+      ]
+    ],
+    "rect": [
+      [
+        8,
+        [
+          3,
+          3,
+          0,
+          0,
+          0,
+          0,
+          315,
+          64
+        ]
+      ],
+      [
+        9,
+        [
+          3,
+          4,
+          0,
+          0,
+          0,
+          64,
+          320,
+          64
+        ]
+      ]
+    ],
+    "header": [
+      9302,
+      7,
+      29,
+      45,
+      7,
+      6,
+      10,
+      9,
+      1,
+      0
+    ]
+  },
+  {
+    "pagina_pdf": "31",
+    "identificador": "Atlas 171",
+    "elemento": "Noticia cinematográfica",
+    "contenedor_referencia": "ANMPACK.DAT/anm8808.dat/2/3",
+    "edicion": "JP",
+    "archivo_png": "JP/02_ANM/p031_Atlas_171.png",
+    "ancho": "512",
+    "alto": "64",
+    "sha256_recurso": "1a55b7e24335f3cb69e8934756c159e6c778ee6e515385cbafe4596f4ee35d8d",
+    "sha256_png": "948f5b8f4002994f3cde002742c6e83454c7d36c811e6f6d84f9102ada3a0d25",
+    "sha256_rgba": "a44a323829f7de0e25acecf751e9345efab25e5feea7d849f065cd2db60af784",
+    "texto_es": "NOTICIAS / Otra vez fracasa la gran superproducción",
+    "id": 171,
+    "member": "anm8808.dat",
+    "block": 2,
+    "texture": 3,
+    "block_offset": 586870608,
+    "plane_offset": 587043760,
+    "w": 512,
+    "h": 64,
+    "nb": 8,
+    "pal_offsets": [
+      586871728,
+      586872752,
+      586873776,
+      586874800
+    ],
+    "tex": [
+      [
+        5216,
+        128,
+        32,
+        8,
+        16,
+        16,
+        1
+      ],
+      [
+        9312,
+        512,
+        256,
+        8,
+        16,
+        16,
+        1
+      ],
+      [
+        140384,
+        256,
+        128,
+        8,
+        16,
+        16,
+        1
+      ],
+      [
+        173152,
+        512,
+        64,
+        8,
+        16,
+        16,
+        1
+      ]
+    ],
+    "rect": [
+      [
+        5,
+        [
+          3,
+          3,
+          0,
+          0,
+          0,
+          0,
+          320,
+          64
+        ]
+      ]
+    ],
+    "header": [
+      9316,
+      5,
+      21,
+      33,
+      4,
+      4,
+      8,
+      8,
+      2,
+      0
+    ]
+  },
+  {
+    "pagina_pdf": "33",
+    "identificador": "Atlas 223",
+    "elemento": "¿Deseas poder?",
+    "contenedor_referencia": "ANMPACK.DAT/anm8407.dat/6/0",
+    "edicion": "JP",
+    "archivo_png": "JP/02_ANM/p033_Atlas_223.png",
+    "ancho": "512",
+    "alto": "128",
+    "sha256_recurso": "2be55508ee2a95154fd1984181fc49e2f9a7b4bd52c8a76887dd88b364905a6d",
+    "sha256_png": "880ac2413c39a0f33fd1b4965d82c22d28bcbc8b991b752e8c4d81775390a06f",
+    "sha256_rgba": "58851ca9aea7523b3c3b801b83146d45afe1feb2d079420debce4360ecaaffdc",
+    "texto_es": "¿Deseas poder…? / Si deseas poder, búscame… / Responde… ¿Deseas poder?",
+    "id": 223,
+    "member": "anm8407.dat",
+    "block": 6,
+    "texture": 0,
+    "block_offset": 590064496,
+    "plane_offset": 590064992,
+    "w": 512,
+    "h": 128,
+    "nb": 4,
+    "pal_offsets": [
+      590064928
+    ],
+    "tex": [
+      [
+        496,
+        512,
+        128,
+        4,
+        16,
+        16,
+        1
+      ]
+    ],
+    "rect": [
+      [
+        0,
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        1,
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          512,
+          24
+        ]
+      ],
+      [
+        2,
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          24,
+          512,
+          24
+        ]
+      ],
+      [
+        3,
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          48,
+          512,
+          24
+        ]
+      ]
+    ],
+    "header": [
+      6270,
+      3,
+      12,
+      6,
+      1,
+      1,
+      4,
+      2,
+      1,
+      0
+    ]
+  },
+  {
+    "pagina_pdf": "35",
+    "identificador": "Atlas 239",
+    "elemento": "Cine: récord de taquilla",
+    "contenedor_referencia": "ANMPACK.DAT/anm8609.dat/3/3",
+    "edicion": "JP",
+    "archivo_png": "JP/02_ANM/p035_Atlas_239.png",
+    "ancho": "512",
+    "alto": "128",
+    "sha256_recurso": "4ae705df5e624e698a1b052ef77f3a1544521b68e0ae0a598070850d7a2cccd0",
+    "sha256_png": "47540292da1640acc266c96266d6aaf55642f0c6d1a236ccd1ab1832267b43b0",
+    "sha256_rgba": "69be6de26e665ec72c99488ab161a10ffc50cc6815bc1e505a99ed2ad1dbf85a",
+    "texto_es": "DESTACADO SEMANAL / Récord histórico de taquilla: Makai Wars, episodio 2",
+    "id": 239,
+    "member": "anm8609.dat",
+    "block": 3,
+    "texture": 3,
+    "block_offset": 591491488,
+    "plane_offset": 591664752,
+    "w": 512,
+    "h": 128,
+    "nb": 8,
+    "pal_offsets": [
+      591492720,
+      591493744,
+      591494768,
+      591495792
+    ],
+    "tex": [
+      [
+        5328,
+        128,
+        32,
+        8,
+        16,
+        16,
+        1
+      ],
+      [
+        9424,
+        512,
+        256,
+        8,
+        16,
+        16,
+        1
+      ],
+      [
+        140496,
+        256,
+        128,
+        8,
+        16,
+        16,
+        1
+      ],
+      [
+        173264,
+        512,
+        128,
+        8,
+        16,
+        16,
+        1
+      ]
+    ],
+    "rect": [
+      [
+        5,
+        [
+          3,
+          3,
+          0,
+          0,
+          0,
+          0,
+          512,
+          56
+        ]
+      ],
+      [
+        7,
+        [
+          3,
+          3,
+          0,
+          0,
+          0,
+          56,
+          128,
+          48
+        ]
+      ]
+    ],
+    "header": [
+      9318,
+      5,
+      22,
+      36,
+      4,
+      4,
+      10,
+      10,
+      2,
+      0
+    ]
+  },
+  {
+    "pagina_pdf": "36",
+    "identificador": "Atlas 248",
+    "elemento": "Panel provisional",
+    "contenedor_referencia": "ANMPACK.DAT/anm7708.dat/8/0",
+    "edicion": "JP",
+    "archivo_png": "JP/02_ANM/p036_Atlas_248.png",
+    "ancho": "128",
+    "alto": "128",
+    "sha256_recurso": "281da5dc985d245eabb8a7e8edbd3f2f22507004e28b6ee87ac1f18b40acfbfe",
+    "sha256_png": "8ae417b9795e2c6f143b7bc5ade08527452d3baa41888912b888135f8f4addf5",
+    "sha256_rgba": "6f5a680e6fb968d87ae314d9c43104af87ee82c525f36288492817471b4a8a6c",
+    "texto_es": "PROV. (marca de provisionalidad); conservar los símbolos.",
+    "id": 248,
+    "member": "anm7708.dat",
+    "block": 8,
+    "texture": 0,
+    "block_offset": 592764896,
+    "plane_offset": 592765808,
+    "w": 128,
+    "h": 128,
+    "nb": 4,
+    "pal_offsets": [
+      592765552
+    ],
+    "tex": [
+      [
+        912,
+        128,
+        128,
+        4,
+        16,
+        16,
+        1
+      ],
+      [
+        9104,
+        128,
+        128,
+        4,
+        16,
+        16,
+        1
+      ]
+    ],
+    "rect": [
+      [
+        0,
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        1,
+        [
+          0,
+          0,
+          1,
+          0,
+          112,
+          112,
+          16,
+          16
+        ]
+      ],
+      [
+        2,
+        [
+          0,
+          0,
+          0,
+          0,
+          72,
+          0,
+          32,
+          48
+        ]
+      ],
+      [
+        3,
+        [
+          0,
+          0,
+          1,
+          0,
+          72,
+          48,
+          32,
+          48
+        ]
+      ],
+      [
+        5,
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          72,
+          96
+        ]
+      ]
+    ],
+    "header": [
+      6260,
+      2,
+      13,
+      9,
+      1,
+      2,
+      7,
+      8,
+      2,
+      0
+    ]
+  },
+  {
+    "pagina_pdf": "38",
+    "identificador": "Atlas 309",
+    "elemento": "Río y emisión",
+    "contenedor_referencia": "ANMPACK.DAT/anm7612.dat/0/0",
+    "edicion": "JP",
+    "archivo_png": "JP/02_ANM/p038_Atlas_309.png",
+    "ancho": "128",
+    "alto": "64",
+    "sha256_recurso": "34a47789b1b0f962b24e6c0ee1f7223fc18981605dd500f8cc77b1386cff83ec",
+    "sha256_png": "37f34f76da9c92ec4474abd3f62c34d2d22a8d687b3612bda5e2cfd689bb4ae8",
+    "sha256_rgba": "57f73444570ee94dad6332f8ead5ed885f242c3b79cb2438ce167d8c0e97e93b",
+    "texto_es": "Gran río Daros / EN VIVO",
+    "id": 309,
+    "member": "anm7612.dat",
+    "block": 0,
+    "texture": 0,
+    "block_offset": 599074832,
+    "plane_offset": 599078816,
+    "w": 128,
+    "h": 64,
+    "nb": 8,
+    "pal_offsets": [
+      599075744,
+      599076768,
+      599077792
+    ],
+    "tex": [
+      [
+        3984,
+        128,
+        64,
+        8,
+        16,
+        16,
+        1
+      ],
+      [
+        12176,
+        512,
+        128,
+        8,
+        16,
+        16,
+        1
+      ],
+      [
+        77712,
+        256,
+        128,
+        8,
+        16,
+        16,
+        1
+      ]
+    ],
+    "rect": [
+      [
+        0,
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        5,
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          104,
+          48
+        ]
+      ]
+    ],
+    "header": [
+      9304,
+      4,
+      17,
+      27,
+      3,
+      3,
+      6,
+      6,
+      2,
+      0
+    ]
+  },
+  {
+    "pagina_pdf": "39",
+    "identificador": "Atlas 360",
+    "elemento": "Derrota de Zenon",
+    "contenedor_referencia": "ANMPACK.DAT/anm7806.dat/0/3",
+    "edicion": "JP",
+    "archivo_png": "JP/02_ANM/p039_Atlas_360.png",
+    "ancho": "512",
+    "alto": "64",
+    "sha256_recurso": "1e22589c7fc7c14bff8c55ffd1aa310036624788d4f70b93f561bf4b526fc47a",
+    "sha256_png": "c7233591e6c9c1179e839d74b0d3b9a920f1387113bf930004133c9fe6c58c1f",
+    "sha256_rgba": "08f5f03c4167f761a1c88960b7c510e3f5506758da6858d1784799527a8c99cd",
+    "texto_es": "URGENTE / ¡Derrotado el rey demonio Zenon!",
+    "id": 360,
+    "member": "anm7806.dat",
+    "block": 0,
+    "texture": 3,
+    "block_offset": 604999696,
+    "plane_offset": 605136992,
+    "w": 512,
+    "h": 64,
+    "nb": 8,
+    "pal_offsets": [
+      605000800,
+      605001824,
+      605002848,
+      605003872,
+      605004896
+    ],
+    "tex": [
+      [
+        6224,
+        256,
+        128,
+        8,
+        16,
+        16,
+        1
+      ],
+      [
+        38992,
+        512,
+        128,
+        8,
+        16,
+        16,
+        1
+      ],
+      [
+        104528,
+        256,
+        128,
+        8,
+        16,
+        16,
+        1
+      ],
+      [
+        137296,
+        512,
+        64,
+        8,
+        16,
+        16,
+        1
+      ],
+      [
+        170064,
+        256,
+        128,
+        8,
+        16,
+        16,
+        1
+      ]
+    ],
+    "rect": [
+      [
+        7,
+        [
+          3,
+          3,
+          0,
+          0,
+          0,
+          0,
+          320,
+          64
+        ]
+      ]
+    ],
+    "header": [
+      9308,
+      5,
+      21,
+      33,
+      5,
+      5,
+      8,
+      7,
+      1,
+      0
+    ]
+  },
+  {
+    "pagina_pdf": "41",
+    "identificador": "Atlas 393",
+    "elemento": "Resurrección de Zenon",
+    "contenedor_referencia": "ANMPACK.DAT/anm8216.dat/0/0",
+    "edicion": "JP",
+    "archivo_png": "JP/02_ANM/p041_Atlas_393.png",
+    "ancho": "512",
+    "alto": "64",
+    "sha256_recurso": "e427b660d6ced1a5142567041eda401493c2e9b7929f4fb731f9e5ef954d48a1",
+    "sha256_png": "d3948dd8f5f6eb119c7a3fb9a0a99746ae099873c46a0847f8d71325e250b425",
+    "sha256_rgba": "f793ad82b5d31b0e44c3d7fb4514624c91c2f4de91b59ace41b7be87f50acef2",
+    "texto_es": "NOTICIAS / ¡Resucita el rey demonio Zenon!",
+    "id": 393,
+    "member": "anm8216.dat",
+    "block": 0,
+    "texture": 0,
+    "block_offset": 611287056,
+    "plane_offset": 611292096,
+    "w": 512,
+    "h": 64,
+    "nb": 8,
+    "pal_offsets": [
+      611288000,
+      611289024,
+      611290048,
+      611291072
+    ],
+    "tex": [
+      [
+        5040,
+        512,
+        64,
+        8,
+        16,
+        16,
+        1
+      ],
+      [
+        37808,
+        512,
+        128,
+        8,
+        16,
+        16,
+        1
+      ],
+      [
+        103344,
+        256,
+        128,
+        8,
+        16,
+        16,
+        1
+      ],
+      [
+        136112,
+        256,
+        128,
+        8,
+        16,
+        16,
+        1
+      ]
+    ],
+    "rect": [
+      [
+        0,
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        6,
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          315,
+          64
+        ]
+      ]
+    ],
+    "header": [
+      9311,
+      4,
+      17,
+      27,
+      4,
+      4,
+      7,
+      7,
+      1,
+      0
+    ]
+  },
+  {
+    "pagina_pdf": "42",
+    "identificador": "Atlas 394",
+    "elemento": "Presentadores",
+    "contenedor_referencia": "ANMPACK.DAT/anm8216.dat/0/1",
+    "edicion": "JP",
+    "archivo_png": "JP/02_ANM/p042_Atlas_394.png",
+    "ancho": "512",
+    "alto": "128",
+    "sha256_recurso": "b006c9f4213851600d8f9ac712b4600721beb9f8c3b78d31058c4c535225c557",
+    "sha256_png": "e32a1c5dac729eb526b94a178b03ecdf83ff6e5299d84f44159eedd736ff799b",
+    "sha256_rgba": "7c638ba7fa2a8bb6c6c93a1c4fdbc61b9d99b61d71df5d64a043e128f1db73b6",
+    "texto_es": "Axel / Pleinair",
+    "id": 394,
+    "member": "anm8216.dat",
+    "block": 0,
+    "texture": 1,
+    "block_offset": 611287056,
+    "plane_offset": 611324864,
+    "w": 512,
+    "h": 128,
+    "nb": 8,
+    "pal_offsets": [
+      611288000,
+      611289024,
+      611290048,
+      611291072
+    ],
+    "tex": [
+      [
+        5040,
+        512,
+        64,
+        8,
+        16,
+        16,
+        1
+      ],
+      [
+        37808,
+        512,
+        128,
+        8,
+        16,
+        16,
+        1
+      ],
+      [
+        103344,
+        256,
+        128,
+        8,
+        16,
+        16,
+        1
+      ],
+      [
+        136112,
+        256,
+        128,
+        8,
+        16,
+        16,
+        1
+      ]
+    ],
+    "rect": [
+      [
+        1,
+        [
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          512,
+          57
+        ]
+      ],
+      [
+        2,
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      [
+        3,
+        [
+          1,
+          1,
+          0,
+          0,
+          1,
+          70,
+          128,
+          58
+        ]
+      ]
+    ],
+    "header": [
+      9311,
+      4,
+      17,
+      27,
+      4,
+      4,
+      7,
+      7,
+      1,
+      0
+    ]
+  },
+  {
+    "pagina_pdf": "43",
+    "identificador": "Atlas 469",
+    "elemento": "Nota manuscrita (copia ANM)",
+    "contenedor_referencia": "ANMPACK.DAT/anm7311.dat/0/0",
+    "edicion": "JP",
+    "archivo_png": "JP/02_ANM/p043_Atlas_469.png",
+    "ancho": "256",
+    "alto": "128",
+    "sha256_recurso": "9fece35bd4f91828b7f592e4c562cff040210d5d760e61de0f80f2fd4daa26e5",
+    "sha256_png": "e4b7c691c31bb70f57fb3505aef9a171512edb225130ee5e18b5294e9fe76672",
+    "sha256_rgba": "2e57d11f3efa97affaaf3dd161fe32e8e83f40f221f040b5c8045f6ceae87f2f",
+    "texto_es": "¡U-una cámara! (lectura provisional).",
+    "id": 469,
+    "member": "anm7311.dat",
+    "block": 0,
+    "texture": 0,
+    "block_offset": 620791824,
+    "plane_offset": 620796864,
+    "w": 256,
+    "h": 128,
+    "nb": 8,
+    "pal_offsets": [
+      620792768,
+      620793792,
+      620794816,
+      620795840
+    ],
+    "tex": [
+      [
+        5040,
+        256,
+        128,
+        8,
+        16,
+        16,
+        1
+      ],
+      [
+        37808,
+        512,
+        128,
+        8,
+        16,
+        16,
+        1
+      ],
+      [
+        103344,
+        512,
+        64,
+        8,
+        16,
+        16,
+        1
+      ],
+      [
+        136112,
+        256,
+        128,
+        8,
+        16,
+        16,
+        1
+      ]
+    ],
+    "rect": [
+      [
+        0,
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        4,
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          256,
+          122
+        ]
+      ]
+    ],
+    "header": [
+      9303,
+      4,
+      17,
+      27,
+      4,
+      4,
+      7,
+      7,
+      1,
+      0
+    ]
+  },
+  {
+    "pagina_pdf": "44",
+    "identificador": "Atlas 470",
+    "elemento": "Noticias de Veldime",
+    "contenedor_referencia": "ANMPACK.DAT/anm7311.dat/0/2",
+    "edicion": "JP",
+    "archivo_png": "JP/02_ANM/p044_Atlas_470.png",
+    "ancho": "512",
+    "alto": "64",
+    "sha256_recurso": "4bd32d4f106fcae24ff5e860d041a7762c7c555eeb99f4090eafa79131db7fdd",
+    "sha256_png": "6f161c225207d875800c7799c975160f4fa31b441cd865637f60c8d0ca7689f4",
+    "sha256_rgba": "b694748b4b7dfd7de2d810b9a370ac01d49e95982ef9a44e1f82b674109e8b60",
+    "texto_es": "DESTACADO SEMANAL / ¡Veldime está de moda!",
+    "id": 470,
+    "member": "anm7311.dat",
+    "block": 0,
+    "texture": 2,
+    "block_offset": 620791824,
+    "plane_offset": 620895168,
+    "w": 512,
+    "h": 64,
+    "nb": 8,
+    "pal_offsets": [
+      620792768,
+      620793792,
+      620794816,
+      620795840
+    ],
+    "tex": [
+      [
+        5040,
+        256,
+        128,
+        8,
+        16,
+        16,
+        1
+      ],
+      [
+        37808,
+        512,
+        128,
+        8,
+        16,
+        16,
+        1
+      ],
+      [
+        103344,
+        512,
+        64,
+        8,
+        16,
+        16,
+        1
+      ],
+      [
+        136112,
+        256,
+        128,
+        8,
+        16,
+        16,
+        1
+      ]
+    ],
+    "rect": [
+      [
+        6,
+        [
+          2,
+          2,
+          0,
+          0,
+          0,
+          0,
+          512,
+          48
+        ]
+      ]
+    ],
+    "header": [
+      9303,
+      4,
+      17,
+      27,
+      4,
+      4,
+      7,
+      7,
+      1,
+      0
+    ]
+  },
+  {
+    "pagina_pdf": "45",
+    "identificador": "Atlas 475",
+    "elemento": "Felicitación",
+    "contenedor_referencia": "ANMPACK.DAT/anm8436.dat/0/0",
+    "edicion": "JP",
+    "archivo_png": "JP/02_ANM/p045_Atlas_475.png",
+    "ancho": "256",
+    "alto": "128",
+    "sha256_recurso": "9e0b96d8f704d07598d838fda77bc8405a35979d9c5a757b6dd8c96011c21c47",
+    "sha256_png": "4592026b824de03b8d1ae242a9ab3333e0cc4a7a2f3b8e2bce72eace37b92e68",
+    "sha256_rgba": "5fc6fc2c82b523eb750ef5277d3fba54527116bc1a5235cc7e8d3f3d5e822e8a",
+    "texto_es": "¡Felicidades!",
+    "id": 475,
+    "member": "anm8436.dat",
+    "block": 0,
+    "texture": 0,
+    "block_offset": 622086160,
+    "plane_offset": 622092240,
+    "w": 256,
+    "h": 128,
+    "nb": 8,
+    "pal_offsets": [
+      622087120,
+      622088144,
+      622089168,
+      622090192,
+      622091216
+    ],
+    "tex": [
+      [
+        6080,
+        256,
+        128,
+        8,
+        16,
+        16,
+        1
+      ],
+      [
+        38848,
+        640,
+        128,
+        8,
+        16,
+        16,
+        0
+      ],
+      [
+        120768,
+        512,
+        64,
+        8,
+        16,
+        16,
+        1
+      ],
+      [
+        153536,
+        256,
+        128,
+        8,
+        16,
+        16,
+        1
+      ]
+    ],
+    "rect": [
+      [
+        0,
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        4,
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          256,
+          122
+        ]
+      ]
+    ],
+    "header": [
+      9314,
+      4,
+      17,
+      27,
+      5,
+      4,
+      7,
+      7,
+      1,
+      0
+    ]
+  },
+  {
+    "pagina_pdf": "46",
+    "identificador": "Atlas 476",
+    "elemento": "Presentadora",
+    "contenedor_referencia": "ANMPACK.DAT/anm8436.dat/0/1",
+    "edicion": "JP",
+    "archivo_png": "JP/02_ANM/p046_Atlas_476.png",
+    "ancho": "640",
+    "alto": "128",
+    "sha256_recurso": "bef4500af686927ec61fa244a7d5a84934b292350f2152e8a902b590c5c0566a",
+    "sha256_png": "9db8e83708950392f349d356b6c4dc8d1eedd088b4222aabca122c746cf17975",
+    "sha256_rgba": "f261ab9e2b51955a0d0d022b324279ea8cc5fca89bc00579c91271e89001e9f0",
+    "texto_es": "Pleinair",
+    "id": 476,
+    "member": "anm8436.dat",
+    "block": 0,
+    "texture": 1,
+    "block_offset": 622086160,
+    "plane_offset": 622125008,
+    "w": 640,
+    "h": 128,
+    "nb": 8,
+    "pal_offsets": [
+      622087120,
+      622088144,
+      622089168,
+      622090192,
+      622091216
+    ],
+    "tex": [
+      [
+        6080,
+        256,
+        128,
+        8,
+        16,
+        16,
+        1
+      ],
+      [
+        38848,
+        640,
+        128,
+        8,
+        16,
+        16,
+        0
+      ],
+      [
+        120768,
+        512,
+        64,
+        8,
+        16,
+        16,
+        1
+      ],
+      [
+        153536,
+        256,
+        128,
+        8,
+        16,
+        16,
+        1
+      ]
+    ],
+    "rect": [
+      [
+        1,
+        [
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          512,
+          57
+        ]
+      ],
+      [
+        2,
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      [
+        3,
+        [
+          1,
+          1,
+          0,
+          0,
+          1,
+          70,
+          128,
+          58
+        ]
+      ]
+    ],
+    "header": [
+      9314,
+      4,
+      17,
+      27,
+      5,
+      4,
+      7,
+      7,
+      1,
+      0
+    ]
+  },
+  {
+    "pagina_pdf": "47",
+    "identificador": "Atlas 477",
+    "elemento": "Mapas alternativos",
+    "contenedor_referencia": "ANMPACK.DAT/anm8436.dat/0/2",
+    "edicion": "JP",
+    "archivo_png": "JP/02_ANM/p047_Atlas_477.png",
+    "ancho": "512",
+    "alto": "64",
+    "sha256_recurso": "97b54aa1f50baeb37a6073b5e2e71629458d7a2e40dfa3bd8a8b7195d56b55a7",
+    "sha256_png": "33d6c8d975a14475f2ade18cceae0c9991eb4d83c4f00f88914f38837ff3a6a2",
+    "sha256_rgba": "67a2830d2493fd2dfcb8b87e33afcae7d9d094d92577decf3a5a6be086e88700",
+    "texto_es": "NOTICIAS / ¡Conquistados todos los mapas alternativos!",
+    "id": 477,
+    "member": "anm8436.dat",
+    "block": 0,
+    "texture": 2,
+    "block_offset": 622086160,
+    "plane_offset": 622206928,
+    "w": 512,
+    "h": 64,
+    "nb": 8,
+    "pal_offsets": [
+      622087120,
+      622088144,
+      622089168,
+      622090192,
+      622091216
+    ],
+    "tex": [
+      [
+        6080,
+        256,
+        128,
+        8,
+        16,
+        16,
+        1
+      ],
+      [
+        38848,
+        640,
+        128,
+        8,
+        16,
+        16,
+        0
+      ],
+      [
+        120768,
+        512,
+        64,
+        8,
+        16,
+        16,
+        1
+      ],
+      [
+        153536,
+        256,
+        128,
+        8,
+        16,
+        16,
+        1
+      ]
+    ],
+    "rect": [
+      [
+        6,
+        [
+          2,
+          2,
+          0,
+          0,
+          0,
+          0,
+          315,
+          64
+        ]
+      ]
+    ],
+    "header": [
+      9314,
+      4,
+      17,
+      27,
+      5,
+      4,
+      7,
+      7,
+      1,
+      0
+    ]
+  },
+  {
+    "pagina_pdf": "48",
+    "identificador": "Atlas 479",
+    "elemento": "Torneo de Veldime",
+    "contenedor_referencia": "ANMPACK.DAT/anm7510.dat/0/2",
+    "edicion": "JP",
+    "archivo_png": "JP/02_ANM/p048_Atlas_479.png",
+    "ancho": "512",
+    "alto": "64",
+    "sha256_recurso": "1e9e26033a156187059e42edb8940f1ae7f18daa63d9b6ea3e8da26a1114a8d9",
+    "sha256_png": "6da8341ae5f9b4d6a443f1b11e713b54b85c8a803cb34c61d0dba1477fdb1b4f",
+    "sha256_rgba": "7b6dbd724e7e153cdcbf650b2ba761ad68794e865e4dcb9ff7fbe1ab2d01499c",
+    "texto_es": "NOTICIAS / ¡Torneo de artes marciales en Veldime!",
+    "id": 479,
+    "member": "anm7510.dat",
+    "block": 0,
+    "texture": 2,
+    "block_offset": 622272528,
+    "plane_offset": 622375872,
+    "w": 512,
+    "h": 64,
+    "nb": 8,
+    "pal_offsets": [
+      622273472,
+      622274496,
+      622275520,
+      622276544
+    ],
+    "tex": [
+      [
+        5040,
+        256,
+        128,
+        8,
+        16,
+        16,
+        1
+      ],
+      [
+        37808,
+        512,
+        128,
+        8,
+        16,
+        16,
+        1
+      ],
+      [
+        103344,
+        512,
+        64,
+        8,
+        16,
+        16,
+        1
+      ],
+      [
+        136112,
+        256,
+        128,
+        8,
+        16,
+        16,
+        1
+      ]
+    ],
+    "rect": [
+      [
+        6,
+        [
+          2,
+          2,
+          0,
+          0,
+          0,
+          0,
+          315,
+          64
+        ]
+      ]
+    ],
+    "header": [
+      9305,
+      4,
+      17,
+      27,
+      4,
+      4,
+      7,
+      7,
+      1,
+      0
+    ]
+  },
+  {
+    "pagina_pdf": "49",
+    "identificador": "Atlas 507",
+    "elemento": "Fraude alimentario",
+    "contenedor_referencia": "ANMPACK.DAT/anm8908.dat/2/3",
+    "edicion": "JP",
+    "archivo_png": "JP/02_ANM/p049_Atlas_507.png",
+    "ancho": "512",
+    "alto": "64",
+    "sha256_recurso": "9f15e88ebcfb87e1801b5ea04aad8b1c1ae2d22525fc65ecdae09377345e63a7",
+    "sha256_png": "0a8a282e5888e16db188f9e3f7fbc82a8d59a5a73bdfb2338769f104ed079249",
+    "sha256_rgba": "916bdbd9bc0f2d92b8c5270de12f6dc3a5cc264e4059606654b10a28e5390d2f",
+    "texto_es": "NOTICIAS / Sale a la luz un posible fraude alimentario",
+    "id": 507,
+    "member": "anm8908.dat",
+    "block": 2,
+    "texture": 3,
+    "block_offset": 627535760,
+    "plane_offset": 627708912,
+    "w": 512,
+    "h": 64,
+    "nb": 8,
+    "pal_offsets": [
+      627536880,
+      627537904,
+      627538928,
+      627539952
+    ],
+    "tex": [
+      [
+        5216,
+        128,
+        32,
+        8,
+        16,
+        16,
+        1
+      ],
+      [
+        9312,
+        512,
+        256,
+        8,
+        16,
+        16,
+        1
+      ],
+      [
+        140384,
+        256,
+        128,
+        8,
+        16,
+        16,
+        1
+      ],
+      [
+        173152,
+        512,
+        64,
+        8,
+        16,
+        16,
+        1
+      ]
+    ],
+    "rect": [
+      [
+        5,
+        [
+          3,
+          3,
+          0,
+          0,
+          0,
+          0,
+          320,
+          64
+        ]
+      ]
+    ],
+    "header": [
+      9317,
+      5,
+      21,
+      33,
+      4,
+      4,
+      8,
+      8,
+      2,
+      0
+    ]
+  },
+  {
+    "pagina_pdf": "50",
+    "identificador": "Atlas 510",
+    "elemento": "Presentadores (variante)",
+    "contenedor_referencia": "ANMPACK.DAT/anm7911.dat/1/1",
+    "edicion": "JP",
+    "archivo_png": "JP/02_ANM/p050_Atlas_510.png",
+    "ancho": "640",
+    "alto": "128",
+    "sha256_recurso": "637f06c1ff7d7fecf7e6a359abdb0de131baac100a99c09e338d1987fb1a5af6",
+    "sha256_png": "0f954e095fd748e849bf94b7cd9821f1783455609fba497ffdab2c0a14bf96b6",
+    "sha256_rgba": "cd475ee1538d51b901a44f24c12c108251dc1e93ad5d9a518db4857352f1a0ab",
+    "texto_es": "Axel / Pleinair",
+    "id": 510,
+    "member": "anm7911.dat",
+    "block": 1,
+    "texture": 1,
+    "block_offset": 628380256,
+    "plane_offset": 628416848,
+    "w": 640,
+    "h": 128,
+    "nb": 8,
+    "pal_offsets": [
+      628381008,
+      628382032,
+      628383056
+    ],
+    "tex": [
+      [
+        3824,
+        256,
+        128,
+        8,
+        16,
+        16,
+        1
+      ],
+      [
+        36592,
+        640,
+        128,
+        8,
+        16,
+        16,
+        0
+      ],
+      [
+        118512,
+        256,
+        128,
+        8,
+        16,
+        16,
+        1
+      ]
+    ],
+    "rect": [
+      [
+        1,
+        [
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          512,
+          57
+        ]
+      ],
+      [
+        2,
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      [
+        3,
+        [
+          1,
+          1,
+          0,
+          0,
+          1,
+          70,
+          128,
+          58
+        ]
+      ]
+    ],
+    "header": [
+      9309,
+      3,
+      13,
+      21,
+      3,
+      3,
+      6,
+      5,
+      1,
+      0
+    ]
+  },
+  {
+    "pagina_pdf": "52",
+    "identificador": "Atlas 523",
+    "elemento": "Carteles escolares (copia ANM)",
+    "contenedor_referencia": "ANMPACK.DAT/anm7111.dat/0/2",
+    "edicion": "JP",
+    "archivo_png": "JP/02_ANM/p052_Atlas_523.png",
+    "ancho": "256",
+    "alto": "128",
+    "sha256_recurso": "2089357e2aeae49774f6ced843c93fb80e80306b997ff99e9523a4ee7526c8dd",
+    "sha256_png": "904d2dc059200dc86d3a289b6c06c74027dc47a5f1eb8d28488ace1215940cf9",
+    "sha256_rgba": "5f9febe1b40d1e8fd20336b9cfb43146787a2028d491acd1a9e6be0d206c4402",
+    "texto_es": "Lectura no certificada; conservar hasta transcribir los carteles.",
+    "id": 523,
+    "member": "anm7111.dat",
+    "block": 0,
+    "texture": 2,
+    "block_offset": 635566096,
+    "plane_offset": 635737376,
+    "w": 256,
+    "h": 128,
+    "nb": 8,
+    "pal_offsets": [
+      635567392,
+      635568416,
+      635569440,
+      635570464,
+      635571488,
+      635572512
+    ],
+    "tex": [
+      [
+        7440,
+        256,
+        128,
+        8,
+        16,
+        16,
+        1
+      ],
+      [
+        40208,
+        512,
+        256,
+        8,
+        16,
+        16,
+        1
+      ],
+      [
+        171280,
+        256,
+        128,
+        8,
+        16,
+        16,
+        1
+      ],
+      [
+        204048,
+        512,
+        128,
+        8,
+        16,
+        16,
+        1
+      ],
+      [
+        269584,
+        256,
+        128,
+        8,
+        16,
+        16,
+        1
+      ]
+    ],
+    "rect": [
+      [
+        5,
+        [
+          2,
+          2,
+          0,
+          0,
+          0,
+          0,
+          256,
+          122
+        ]
+      ]
+    ],
+    "header": [
+      9301,
+      6,
+      25,
+      39,
+      6,
+      5,
+      9,
+      9,
+      1,
+      0
+    ]
+  },
+  {
+    "pagina_pdf": "53",
+    "identificador": "Atlas 524",
+    "elemento": "Asesinato del héroe oscuro",
+    "contenedor_referencia": "ANMPACK.DAT/anm7111.dat/0/3",
+    "edicion": "JP",
+    "archivo_png": "JP/02_ANM/p053_Atlas_524.png",
+    "ancho": "512",
+    "alto": "128",
+    "sha256_recurso": "e8358e1c89fa0099ec2fb1a00af76b3d272e4b70e2fdc19a66ab2a6ff1d8b4a1",
+    "sha256_png": "b39f88332c4313b75c4b24c943d192296928b5448e7b47b67579af84eae3992a",
+    "sha256_rgba": "7a244462c433169c542f80258d14901b88c2197fffd9382e8bc60c3ebc85748f",
+    "texto_es": "NOTICIAS / ¡Asesinado el antiguo héroe oscuro! / TEMA DE HOY / El sentido común de los niños de hoy",
+    "id": 524,
+    "member": "anm7111.dat",
+    "block": 0,
+    "texture": 3,
+    "block_offset": 635566096,
+    "plane_offset": 635770144,
+    "w": 512,
+    "h": 128,
+    "nb": 8,
+    "pal_offsets": [
+      635567392,
+      635568416,
+      635569440,
+      635570464,
+      635571488,
+      635572512
+    ],
+    "tex": [
+      [
+        7440,
+        256,
+        128,
+        8,
+        16,
+        16,
+        1
+      ],
+      [
+        40208,
+        512,
+        256,
+        8,
+        16,
+        16,
+        1
+      ],
+      [
+        171280,
+        256,
+        128,
+        8,
+        16,
+        16,
+        1
+      ],
+      [
+        204048,
+        512,
+        128,
+        8,
+        16,
+        16,
+        1
+      ],
+      [
+        269584,
+        256,
+        128,
+        8,
+        16,
+        16,
+        1
+      ]
+    ],
+    "rect": [
+      [
+        7,
+        [
+          3,
+          3,
+          0,
+          0,
+          0,
+          0,
+          315,
+          64
+        ]
+      ],
+      [
+        8,
+        [
+          3,
+          4,
+          0,
+          0,
+          0,
+          64,
+          320,
+          64
+        ]
+      ]
+    ],
+    "header": [
+      9301,
+      6,
+      25,
+      39,
+      6,
+      5,
+      9,
+      9,
+      1,
+      0
+    ]
+  },
+  {
+    "pagina_pdf": "54",
+    "identificador": "Atlas 535",
+    "elemento": "Carta de Hanako · 1",
+    "contenedor_referencia": "ANMPACK.DAT/anm8310.dat/2/0",
+    "edicion": "JP",
+    "archivo_png": "JP/02_ANM/p054_Atlas_535.png",
+    "ancho": "512",
+    "alto": "256",
+    "sha256_recurso": "3ca79f3fc3c520612e60dd4ce55b09bb801c25739843623f9fb1923486e16d2c",
+    "sha256_png": "4d9ccaca4028eb04cfbc5fb75dac9f261b35a8ed40c1535fd6803d26dac55071",
+    "sha256_rgba": "54b200844e7630430d273bf1120bbac5dc10c2ab0f4fbc3bc53e4750b6d9c023",
+    "texto_es": "Para Taro\n¿Cómo estás? Yo estoy bien.\nEl otro día, Yukimaru y Fubuki\nme mandaron unos dulces.\nDicen que van a revitalizar la aldea.\nParece que tienen muchas ganas.\nPor cierto…\n¿Papá y mamá seguirán enfadados?\nCon lo que nos costó volver a ser humanos,\nes normal que se enfaden por lo que hice.",
+    "id": 535,
+    "member": "anm8310.dat",
+    "block": 2,
+    "texture": 0,
+    "block_offset": 637379440,
+    "plane_offset": 637381216,
+    "w": 512,
+    "h": 256,
+    "nb": 4,
+    "pal_offsets": [
+      637381152
+    ],
+    "tex": [
+      [
+        1776,
+        512,
+        256,
+        4,
+        16,
+        16,
+        1
+      ],
+      [
+        67312,
+        512,
+        256,
+        4,
+        16,
+        16,
+        1
+      ]
+    ],
+    "rect": [
+      [
+        0,
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        1,
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          512,
+          24
+        ]
+      ],
+      [
+        2,
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          24,
+          512,
+          24
+        ]
+      ],
+      [
+        3,
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          48,
+          512,
+          24
+        ]
+      ],
+      [
+        4,
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          72,
+          512,
+          24
+        ]
+      ],
+      [
+        5,
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          96,
+          512,
+          24
+        ]
+      ],
+      [
+        6,
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          120,
+          512,
+          24
+        ]
+      ],
+      [
+        7,
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          144,
+          512,
+          24
+        ]
+      ],
+      [
+        8,
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          168,
+          512,
+          24
+        ]
+      ],
+      [
+        9,
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          192,
+          512,
+          24
+        ]
+      ],
+      [
+        10,
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          216,
+          512,
+          24
+        ]
+      ]
+    ],
+    "header": [
+      6290,
+      10,
+      51,
+      31,
+      1,
+      2,
+      22,
+      11,
+      1,
+      0
+    ]
+  },
+  {
+    "pagina_pdf": "55",
+    "identificador": "Atlas 536",
+    "elemento": "Carta de Hanako · 2",
+    "contenedor_referencia": "ANMPACK.DAT/anm8310.dat/2/1",
+    "edicion": "JP",
+    "archivo_png": "JP/02_ANM/p055_Atlas_536.png",
+    "ancho": "512",
+    "alto": "256",
+    "sha256_recurso": "f08cec5999578014ca057c5af31f217dfead63ffdbc14c5d68d893be5c10aca8",
+    "sha256_png": "291eea67c05012be4f1845dd38e79bd945d03f15bb6b5038e3d5b9511fe9c713",
+    "sha256_rgba": "b873553d84a50820b0640c9ee37f8761b81839d52c49d50e1adae9c120ad2bf9",
+    "texto_es": "Pero ya he tomado una decisión.\nCreo que es como cuando decidiste\nconvertirte en sirviente de Rozalin.\nBueno, Taro, ya va siendo hora\nde que te esfuerces por conseguir novia.\nA Adell y a Rozalin también\ndiles que se lleven bien.\nHanako / P. D.\nTaro:\n¡Te prometo que me convertiré en una deidad demoníaca!",
+    "id": 536,
+    "member": "anm8310.dat",
+    "block": 2,
+    "texture": 1,
+    "block_offset": 637379440,
+    "plane_offset": 637446752,
+    "w": 512,
+    "h": 256,
+    "nb": 4,
+    "pal_offsets": [
+      637381152
+    ],
+    "tex": [
+      [
+        1776,
+        512,
+        256,
+        4,
+        16,
+        16,
+        1
+      ],
+      [
+        67312,
+        512,
+        256,
+        4,
+        16,
+        16,
+        1
+      ]
+    ],
+    "rect": [
+      [
+        11,
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          512,
+          24
+        ]
+      ],
+      [
+        12,
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          24,
+          512,
+          24
+        ]
+      ],
+      [
+        13,
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          48,
+          512,
+          24
+        ]
+      ],
+      [
+        14,
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          72,
+          512,
+          24
+        ]
+      ],
+      [
+        15,
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          96,
+          512,
+          24
+        ]
+      ],
+      [
+        16,
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          120,
+          512,
+          24
+        ]
+      ],
+      [
+        17,
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          144,
+          512,
+          24
+        ]
+      ],
+      [
+        18,
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          168,
+          248,
+          24
+        ]
+      ],
+      [
+        19,
+        [
+          1,
+          0,
+          0,
+          0,
+          248,
+          168,
+          264,
+          24
+        ]
+      ],
+      [
+        20,
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          192,
+          512,
+          24
+        ]
+      ],
+      [
+        21,
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          216,
+          512,
+          24
+        ]
+      ]
+    ],
+    "header": [
+      6290,
+      10,
+      51,
+      31,
+      1,
+      2,
+      22,
+      11,
+      1,
+      0
+    ]
+  },
+  {
+    "pagina_pdf": "57",
+    "identificador": "Atlas 584",
+    "elemento": "Nombres geográficos",
+    "contenedor_referencia": "ANMPACK.DAT/anm7151.dat/0/0",
+    "edicion": "JP",
+    "archivo_png": "JP/02_ANM/p057_Atlas_584.png",
+    "ancho": "256",
+    "alto": "512",
+    "sha256_recurso": "6d512945d651d0975dfcf1de8c37ee4cc7e5b5c49a7ceea795bce6dbbcca77f0",
+    "sha256_png": "fbf90a19bed07e02f5d3a6bedacecd3e5ba0a4ebd61817e5c3f95aaa8a53082e",
+    "sha256_rgba": "382aa3c2995531022d9461f39264b6f483d6657788431ec6e33f5ecb5784f02f",
+    "texto_es": "Aldea de Holt / Gran río Daros / Gran caverna demoníaca / Coliseo / Sala de reuniones del coliseo / Altar subterráneo del coliseo / Ciudad de Alche / Torre de la Espiral Divina / Camino al castillo de Zenon / Puerta del castillo de Zenon / Castillo de Zenon / Castillo misterioso",
+    "id": 584,
+    "member": "anm7151.dat",
+    "block": 0,
+    "texture": 0,
+    "block_offset": 643768336,
+    "plane_offset": 643773632,
+    "w": 256,
+    "h": 512,
+    "nb": 4,
+    "pal_offsets": [
+      643771584,
+      643772608
+    ],
+    "tex": [
+      [
+        5296,
+        256,
+        512,
+        4,
+        16,
+        16,
+        1
+      ]
+    ],
+    "rect": [
+      [
+        0,
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        1,
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          64,
+          256,
+          32
+        ]
+      ],
+      [
+        2,
+        [
+          0,
+          0,
+          0,
+          0,
+          13,
+          0,
+          1,
+          1
+        ]
+      ],
+      [
+        3,
+        [
+          0,
+          0,
+          0,
+          0,
+          47,
+          8,
+          163,
+          44
+        ]
+      ],
+      [
+        4,
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          96,
+          256,
+          32
+        ]
+      ],
+      [
+        5,
+        [
+          0,
+          0,
+          0,
+          0,
+          65,
+          8,
+          147,
+          44
+        ]
+      ],
+      [
+        6,
+        [
+          0,
+          0,
+          0,
+          0,
+          46,
+          8,
+          147,
+          44
+        ]
+      ],
+      [
+        7,
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          128,
+          256,
+          32
+        ]
+      ],
+      [
+        8,
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          160,
+          256,
+          32
+        ]
+      ],
+      [
+        9,
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          192,
+          256,
+          32
+        ]
+      ],
+      [
+        10,
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          224,
+          256,
+          32
+        ]
+      ],
+      [
+        11,
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          256,
+          256,
+          32
+        ]
+      ],
+      [
+        12,
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          288,
+          256,
+          32
+        ]
+      ],
+      [
+        13,
+        [
+          0,
+          0,
+          0,
+          0,
+          96,
+          8,
+          119,
+          44
+        ]
+      ],
+      [
+        14,
+        [
+          0,
+          0,
+          0,
+          0,
+          46,
+          8,
+          110,
+          44
+        ]
+      ],
+      [
+        15,
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          320,
+          256,
+          32
+        ]
+      ],
+      [
+        16,
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          352,
+          256,
+          32
+        ]
+      ],
+      [
+        17,
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          384,
+          256,
+          32
+        ]
+      ],
+      [
+        18,
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          416,
+          256,
+          32
+        ]
+      ],
+      [
+        19,
+        [
+          0,
+          0,
+          0,
+          0,
+          126,
+          8,
+          87,
+          44
+        ]
+      ],
+      [
+        20,
+        [
+          0,
+          0,
+          0,
+          0,
+          46,
+          8,
+          83,
+          44
+        ]
+      ]
+    ],
+    "header": [
+      9201,
+      12,
+      69,
+      135,
+      2,
+      1,
+      21,
+      15,
+      2,
+      0
+    ]
+  }
+]

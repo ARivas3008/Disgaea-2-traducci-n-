@@ -1,0 +1,582 @@
+{
+  "name": "MOV03",
+  "original": "c3edf29e940c1b3a1728631c2936ca3715d368d542736b6b25c8874587b8f2e6",
+  "modified": "88853dad323581c6b0e93bdc01644ce3b1eef81e15713d9e4b5abfd4e7d98bcc",
+  "groups": 57,
+  "edited_groups": [
+    {
+      "frame": 0,
+      "frames": 8,
+      "crf": 18,
+      "original_video_bytes": 13244,
+      "encoded_video_bytes": 6825
+    },
+    {
+      "frame": 8,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 53908,
+      "encoded_video_bytes": 19788
+    },
+    {
+      "frame": 130,
+      "frames": 57,
+      "crf": 18,
+      "original_video_bytes": 231116,
+      "encoded_video_bytes": 102340
+    },
+    {
+      "frame": 187,
+      "frames": 53,
+      "crf": 18,
+      "original_video_bytes": 52780,
+      "encoded_video_bytes": 34160
+    },
+    {
+      "frame": 240,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 280210,
+      "encoded_video_bytes": 224087
+    },
+    {
+      "frame": 299,
+      "frames": 58,
+      "crf": 18,
+      "original_video_bytes": 274706,
+      "encoded_video_bytes": 233194
+    },
+    {
+      "frame": 357,
+      "frames": 55,
+      "crf": 18,
+      "original_video_bytes": 208381,
+      "encoded_video_bytes": 198623
+    },
+    {
+      "frame": 412,
+      "frames": 43,
+      "crf": 18,
+      "original_video_bytes": 267199,
+      "encoded_video_bytes": 232160
+    },
+    {
+      "frame": 514,
+      "frames": 55,
+      "crf": 18,
+      "original_video_bytes": 272259,
+      "encoded_video_bytes": 265375
+    },
+    {
+      "frame": 569,
+      "frames": 13,
+      "crf": 18,
+      "original_video_bytes": 131964,
+      "encoded_video_bytes": 109273
+    },
+    {
+      "frame": 582,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 182827,
+      "encoded_video_bytes": 180019
+    },
+    {
+      "frame": 641,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 206852,
+      "encoded_video_bytes": 170930
+    },
+    {
+      "frame": 700,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 247833,
+      "encoded_video_bytes": 189053
+    },
+    {
+      "frame": 759,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 326084,
+      "encoded_video_bytes": 304837
+    },
+    {
+      "frame": 877,
+      "frames": 59,
+      "crf": 22,
+      "original_video_bytes": 209319,
+      "encoded_video_bytes": 159056
+    },
+    {
+      "frame": 936,
+      "frames": 59,
+      "crf": 22,
+      "original_video_bytes": 355352,
+      "encoded_video_bytes": 234186
+    },
+    {
+      "frame": 995,
+      "frames": 59,
+      "crf": 22,
+      "original_video_bytes": 274792,
+      "encoded_video_bytes": 211298
+    },
+    {
+      "frame": 1054,
+      "frames": 59,
+      "crf": 22,
+      "original_video_bytes": 285318,
+      "encoded_video_bytes": 188126
+    },
+    {
+      "frame": 1113,
+      "frames": 59,
+      "crf": 22,
+      "original_video_bytes": 278758,
+      "encoded_video_bytes": 188772
+    },
+    {
+      "frame": 1172,
+      "frames": 58,
+      "crf": 18,
+      "original_video_bytes": 282229,
+      "encoded_video_bytes": 277945
+    },
+    {
+      "frame": 1230,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 268484,
+      "encoded_video_bytes": 254346
+    },
+    {
+      "frame": 1289,
+      "frames": 58,
+      "crf": 18,
+      "original_video_bytes": 274881,
+      "encoded_video_bytes": 252205
+    },
+    {
+      "frame": 1347,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 172328,
+      "encoded_video_bytes": 134155
+    },
+    {
+      "frame": 1406,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 239795,
+      "encoded_video_bytes": 174337
+    },
+    {
+      "frame": 1465,
+      "frames": 18,
+      "crf": 18,
+      "original_video_bytes": 89555,
+      "encoded_video_bytes": 65960
+    },
+    {
+      "frame": 1483,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 200112,
+      "encoded_video_bytes": 172003
+    },
+    {
+      "frame": 1542,
+      "frames": 19,
+      "crf": 18,
+      "original_video_bytes": 70373,
+      "encoded_video_bytes": 56682
+    },
+    {
+      "frame": 1561,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 188128,
+      "encoded_video_bytes": 134268
+    },
+    {
+      "frame": 1701,
+      "frames": 36,
+      "crf": 18,
+      "original_video_bytes": 143157,
+      "encoded_video_bytes": 126570
+    },
+    {
+      "frame": 1737,
+      "frames": 36,
+      "crf": 18,
+      "original_video_bytes": 210803,
+      "encoded_video_bytes": 175544
+    },
+    {
+      "frame": 1773,
+      "frames": 59,
+      "crf": 22,
+      "original_video_bytes": 265160,
+      "encoded_video_bytes": 183089
+    },
+    {
+      "frame": 1832,
+      "frames": 40,
+      "crf": 18,
+      "original_video_bytes": 202176,
+      "encoded_video_bytes": 193883
+    },
+    {
+      "frame": 1931,
+      "frames": 51,
+      "crf": 18,
+      "original_video_bytes": 192950,
+      "encoded_video_bytes": 181796
+    },
+    {
+      "frame": 1982,
+      "frames": 59,
+      "crf": 22,
+      "original_video_bytes": 368540,
+      "encoded_video_bytes": 295230
+    },
+    {
+      "frame": 2041,
+      "frames": 59,
+      "crf": 22,
+      "original_video_bytes": 272292,
+      "encoded_video_bytes": 223338
+    },
+    {
+      "frame": 2100,
+      "frames": 29,
+      "crf": 22,
+      "original_video_bytes": 269517,
+      "encoded_video_bytes": 180967
+    },
+    {
+      "frame": 2413,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 200980,
+      "encoded_video_bytes": 171487
+    },
+    {
+      "frame": 2472,
+      "frames": 59,
+      "crf": 22,
+      "original_video_bytes": 38169,
+      "encoded_video_bytes": 25728
+    },
+    {
+      "frame": 2531,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 63002,
+      "encoded_video_bytes": 52590
+    },
+    {
+      "frame": 2590,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 67860,
+      "encoded_video_bytes": 45760
+    },
+    {
+      "frame": 2649,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 152079,
+      "encoded_video_bytes": 39685
+    },
+    {
+      "frame": 2708,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 119644,
+      "encoded_video_bytes": 43602
+    },
+    {
+      "frame": 2767,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 518188,
+      "encoded_video_bytes": 224020
+    },
+    {
+      "frame": 2826,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 96934,
+      "encoded_video_bytes": 59169
+    },
+    {
+      "frame": 2885,
+      "frames": 24,
+      "crf": 18,
+      "original_video_bytes": 160060,
+      "encoded_video_bytes": 71153
+    }
+  ],
+  "original_audio_sectors": 781,
+  "frame_count": 2909,
+  "exact_pts": true,
+  "decoded_without_error": true,
+  "subtitle_count": 27,
+  "subtitle_qa": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "lines": [
+        "PSP / PlayStation Portable"
+      ],
+      "max_width": 232.14,
+      "chars_per_second": 13.0
+    },
+    {
+      "start": 5.0,
+      "end": 9.0,
+      "lines": [
+        "Nippon Ichi Software presenta"
+      ],
+      "max_width": 271.34,
+      "chars_per_second": 7.2
+    },
+    {
+      "start": 10.0,
+      "end": 12.0,
+      "lines": [
+        "¡El juego más endiabladamente adictivo!"
+      ],
+      "max_width": 370.62,
+      "chars_per_second": 19.5
+    },
+    {
+      "start": 13.0,
+      "end": 15.0,
+      "lines": [
+        "¡El protagonista más débil de la historia!"
+      ],
+      "max_width": 366.67,
+      "chars_per_second": 21.0
+    },
+    {
+      "start": 18.0,
+      "end": 20.0,
+      "lines": [
+        "Prinny: ¿De verdad puedo ser el protagonista?"
+      ],
+      "max_width": 416.36,
+      "chars_per_second": 22.5
+    },
+    {
+      "start": 21.0,
+      "end": 27.0,
+      "lines": [
+        "El famoso protagonista más débil de la historia.",
+        "Prinny. Voz: Junji Majima."
+      ],
+      "max_width": 429.98,
+      "chars_per_second": 12.5
+    },
+    {
+      "start": 30.0,
+      "end": 34.0,
+      "lines": [
+        "La dueña de los Prinnies (= su enemiga natural).",
+        "Deidad demoníaca Etna. Voz: Tomoe Hanba."
+      ],
+      "max_width": 440.77,
+      "chars_per_second": 22.2
+    },
+    {
+      "start": 35.0,
+      "end": 38.0,
+      "lines": [
+        "¿Han desaparecido los dulces de la señorita",
+        "Etna?"
+      ],
+      "max_width": 396.08,
+      "chars_per_second": 16.3
+    },
+    {
+      "start": 38.0,
+      "end": 41.0,
+      "lines": [
+        "¡Prinnies, movilización de emergencia!"
+      ],
+      "max_width": 349.64,
+      "chars_per_second": 12.7
+    },
+    {
+      "start": 41.0,
+      "end": 43.0,
+      "lines": [
+        "¡Recupera los dulces!"
+      ],
+      "max_width": 194.44,
+      "chars_per_second": 10.5
+    },
+    {
+      "start": 43.0,
+      "end": 44.0,
+      "lines": [
+        "¡Prinny se pone en marcha... hacia la muerte!"
+      ],
+      "max_width": 413.77,
+      "chars_per_second": 45.0
+    },
+    {
+      "start": 45.0,
+      "end": 46.0,
+      "lines": [
+        "¡Hasta donde sea!"
+      ],
+      "max_width": 165.73,
+      "chars_per_second": 17.0
+    },
+    {
+      "start": 46.0,
+      "end": 47.0,
+      "lines": [
+        "Cortar"
+      ],
+      "max_width": 56.48,
+      "chars_per_second": 6.0
+    },
+    {
+      "start": 47.0,
+      "end": 48.0,
+      "lines": [
+        "Huir"
+      ],
+      "max_width": 37.34,
+      "chars_per_second": 4.0
+    },
+    {
+      "start": 48.0,
+      "end": 49.0,
+      "lines": [
+        "Lanzar"
+      ],
+      "max_width": 60.36,
+      "chars_per_second": 6.0
+    },
+    {
+      "start": 49.0,
+      "end": 50.0,
+      "lines": [
+        "Saltar"
+      ],
+      "max_width": 52.95,
+      "chars_per_second": 6.0
+    },
+    {
+      "start": 51.0,
+      "end": 52.0,
+      "lines": [
+        "¡Ataque de cadera!"
+      ],
+      "max_width": 174.23,
+      "chars_per_second": 18.0
+    },
+    {
+      "start": 52.0,
+      "end": 53.0,
+      "lines": [
+        "Tanque"
+      ],
+      "max_width": 64.36,
+      "chars_per_second": 6.0
+    },
+    {
+      "start": 57.0,
+      "end": 58.0,
+      "lines": [
+        "Sudando a mares"
+      ],
+      "max_width": 157.62,
+      "chars_per_second": 15.0
+    },
+    {
+      "start": 58.0,
+      "end": 60.0,
+      "lines": [
+        "¡Fuego rápido!"
+      ],
+      "max_width": 131.75,
+      "chars_per_second": 7.0
+    },
+    {
+      "start": 60.0,
+      "end": 62.0,
+      "lines": [
+        "¡Ráfaga de Prinnies!"
+      ],
+      "max_width": 182.56,
+      "chars_per_second": 10.0
+    },
+    {
+      "start": 65.0,
+      "end": 68.0,
+      "lines": [
+        "¿Vidas restantes... 1.000?"
+      ],
+      "max_width": 232.45,
+      "chars_per_second": 8.7
+    },
+    {
+      "start": 69.0,
+      "end": 71.0,
+      "lines": [
+        "¿Mil Prinnies obligados a trabajar 24 horas?",
+        "(Nota: en el mundo demoníaco es legal)."
+      ],
+      "max_width": 392.42,
+      "chars_per_second": 42.0
+    },
+    {
+      "start": 82.0,
+      "end": 86.0,
+      "lines": [
+        "¡El objetivo es el dulce definitivo! ¿Qué les",
+        "espera más allá…?"
+      ],
+      "max_width": 384.06,
+      "chars_per_second": 15.8
+    },
+    {
+      "start": 86.0,
+      "end": 89.0,
+      "lines": [
+        "Última hora del mundo demoníaco: «Acaba de",
+        "morir por explosión el Prinny número 1000». ¡El",
+        "objetivo es el dulce definitivo! ¿Qué les espera",
+        "más allá…?"
+      ],
+      "max_width": 431.98,
+      "chars_per_second": 50.0
+    },
+    {
+      "start": 89.0,
+      "end": 93.0,
+      "lines": [
+        "Fin de la partida"
+      ],
+      "max_width": 145.52,
+      "chars_per_second": 4.2
+    },
+    {
+      "start": 94.0,
+      "end": 96.8,
+      "lines": [
+        "¡Ya a la venta, colega! Prinny: ¿De verdad puedo",
+        "ser el protagonista?"
+      ],
+      "max_width": 437.89,
+      "chars_per_second": 24.6
+    }
+  ]
+}

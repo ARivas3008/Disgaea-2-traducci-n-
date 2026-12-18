@@ -1,0 +1,924 @@
+{
+  "name": "MOV02",
+  "original": "6458ddbd3761ba8d90f4803d85db358b55b7713a643273e8c79ac1f435d2f974",
+  "modified": "c2298efd7f11c9d77347535e31b0a4be0430b050fce88e6ec3d73a702703f0ff",
+  "groups": 96,
+  "edited_groups": [
+    {
+      "frame": 0,
+      "frames": 8,
+      "crf": 18,
+      "original_video_bytes": 19525,
+      "encoded_video_bytes": 8695
+    },
+    {
+      "frame": 8,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 73649,
+      "encoded_video_bytes": 26383
+    },
+    {
+      "frame": 356,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 305064,
+      "encoded_video_bytes": 277770
+    },
+    {
+      "frame": 415,
+      "frames": 57,
+      "crf": 18,
+      "original_video_bytes": 450998,
+      "encoded_video_bytes": 370274
+    },
+    {
+      "frame": 472,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 199992,
+      "encoded_video_bytes": 122221
+    },
+    {
+      "frame": 531,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 258603,
+      "encoded_video_bytes": 130561
+    },
+    {
+      "frame": 590,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 414271,
+      "encoded_video_bytes": 198213
+    },
+    {
+      "frame": 649,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 183571,
+      "encoded_video_bytes": 137023
+    },
+    {
+      "frame": 708,
+      "frames": 57,
+      "crf": 18,
+      "original_video_bytes": 182335,
+      "encoded_video_bytes": 129124
+    },
+    {
+      "frame": 765,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 226862,
+      "encoded_video_bytes": 140405
+    },
+    {
+      "frame": 824,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 196749,
+      "encoded_video_bytes": 127265
+    },
+    {
+      "frame": 883,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 219636,
+      "encoded_video_bytes": 141324
+    },
+    {
+      "frame": 942,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 201163,
+      "encoded_video_bytes": 124568
+    },
+    {
+      "frame": 1001,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 315454,
+      "encoded_video_bytes": 207791
+    },
+    {
+      "frame": 1060,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 134365,
+      "encoded_video_bytes": 109271
+    },
+    {
+      "frame": 1119,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 369247,
+      "encoded_video_bytes": 224663
+    },
+    {
+      "frame": 1178,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 239662,
+      "encoded_video_bytes": 166200
+    },
+    {
+      "frame": 1237,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 242249,
+      "encoded_video_bytes": 168130
+    },
+    {
+      "frame": 1309,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 260201,
+      "encoded_video_bytes": 223318
+    },
+    {
+      "frame": 1368,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 266959,
+      "encoded_video_bytes": 233036
+    },
+    {
+      "frame": 1427,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 338004,
+      "encoded_video_bytes": 255734
+    },
+    {
+      "frame": 1486,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 259688,
+      "encoded_video_bytes": 165039
+    },
+    {
+      "frame": 1545,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 245780,
+      "encoded_video_bytes": 150396
+    },
+    {
+      "frame": 1604,
+      "frames": 19,
+      "crf": 18,
+      "original_video_bytes": 198776,
+      "encoded_video_bytes": 108480
+    },
+    {
+      "frame": 1623,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 213738,
+      "encoded_video_bytes": 175118
+    },
+    {
+      "frame": 1682,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 223228,
+      "encoded_video_bytes": 177176
+    },
+    {
+      "frame": 1741,
+      "frames": 57,
+      "crf": 18,
+      "original_video_bytes": 246299,
+      "encoded_video_bytes": 167621
+    },
+    {
+      "frame": 1798,
+      "frames": 4,
+      "crf": 18,
+      "original_video_bytes": 31660,
+      "encoded_video_bytes": 20613
+    },
+    {
+      "frame": 1802,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 328078,
+      "encoded_video_bytes": 241722
+    },
+    {
+      "frame": 1861,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 271732,
+      "encoded_video_bytes": 220064
+    },
+    {
+      "frame": 1920,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 345979,
+      "encoded_video_bytes": 256298
+    },
+    {
+      "frame": 1979,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 242087,
+      "encoded_video_bytes": 192892
+    },
+    {
+      "frame": 2038,
+      "frames": 53,
+      "crf": 18,
+      "original_video_bytes": 285777,
+      "encoded_video_bytes": 187106
+    },
+    {
+      "frame": 2091,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 295996,
+      "encoded_video_bytes": 214562
+    },
+    {
+      "frame": 2150,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 243435,
+      "encoded_video_bytes": 197636
+    },
+    {
+      "frame": 2209,
+      "frames": 52,
+      "crf": 18,
+      "original_video_bytes": 241571,
+      "encoded_video_bytes": 167952
+    },
+    {
+      "frame": 2261,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 352466,
+      "encoded_video_bytes": 270391
+    },
+    {
+      "frame": 2320,
+      "frames": 50,
+      "crf": 18,
+      "original_video_bytes": 282739,
+      "encoded_video_bytes": 220486
+    },
+    {
+      "frame": 2370,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 342496,
+      "encoded_video_bytes": 268020
+    },
+    {
+      "frame": 2429,
+      "frames": 10,
+      "crf": 18,
+      "original_video_bytes": 104605,
+      "encoded_video_bytes": 57333
+    },
+    {
+      "frame": 2439,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 217509,
+      "encoded_video_bytes": 162694
+    },
+    {
+      "frame": 2559,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 275115,
+      "encoded_video_bytes": 69413
+    },
+    {
+      "frame": 2751,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 177995,
+      "encoded_video_bytes": 134421
+    },
+    {
+      "frame": 2810,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 381002,
+      "encoded_video_bytes": 224905
+    },
+    {
+      "frame": 2869,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 181932,
+      "encoded_video_bytes": 137984
+    },
+    {
+      "frame": 2928,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 237396,
+      "encoded_video_bytes": 149855
+    },
+    {
+      "frame": 2987,
+      "frames": 57,
+      "crf": 18,
+      "original_video_bytes": 241344,
+      "encoded_video_bytes": 168432
+    },
+    {
+      "frame": 3044,
+      "frames": 56,
+      "crf": 18,
+      "original_video_bytes": 251837,
+      "encoded_video_bytes": 180238
+    },
+    {
+      "frame": 3100,
+      "frames": 57,
+      "crf": 18,
+      "original_video_bytes": 224163,
+      "encoded_video_bytes": 151074
+    },
+    {
+      "frame": 3157,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 254825,
+      "encoded_video_bytes": 167492
+    },
+    {
+      "frame": 3275,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 111359,
+      "encoded_video_bytes": 52133
+    },
+    {
+      "frame": 3334,
+      "frames": 8,
+      "crf": 18,
+      "original_video_bytes": 10994,
+      "encoded_video_bytes": 5460
+    },
+    {
+      "frame": 3342,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 201210,
+      "encoded_video_bytes": 74521
+    },
+    {
+      "frame": 3401,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 281268,
+      "encoded_video_bytes": 107362
+    },
+    {
+      "frame": 3460,
+      "frames": 57,
+      "crf": 18,
+      "original_video_bytes": 126299,
+      "encoded_video_bytes": 72661
+    },
+    {
+      "frame": 3517,
+      "frames": 57,
+      "crf": 18,
+      "original_video_bytes": 128377,
+      "encoded_video_bytes": 72604
+    },
+    {
+      "frame": 3691,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 223134,
+      "encoded_video_bytes": 107026
+    },
+    {
+      "frame": 3750,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 64327,
+      "encoded_video_bytes": 48834
+    },
+    {
+      "frame": 3809,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 236612,
+      "encoded_video_bytes": 107162
+    },
+    {
+      "frame": 3868,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 130879,
+      "encoded_video_bytes": 63281
+    },
+    {
+      "frame": 3927,
+      "frames": 17,
+      "crf": 18,
+      "original_video_bytes": 25955,
+      "encoded_video_bytes": 13859
+    },
+    {
+      "frame": 3944,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 332407,
+      "encoded_video_bytes": 154050
+    },
+    {
+      "frame": 4003,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 86363,
+      "encoded_video_bytes": 59628
+    },
+    {
+      "frame": 4062,
+      "frames": 47,
+      "crf": 18,
+      "original_video_bytes": 181040,
+      "encoded_video_bytes": 73124
+    },
+    {
+      "frame": 4109,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 233216,
+      "encoded_video_bytes": 129553
+    },
+    {
+      "frame": 4168,
+      "frames": 55,
+      "crf": 18,
+      "original_video_bytes": 94933,
+      "encoded_video_bytes": 57547
+    },
+    {
+      "frame": 4223,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 169020,
+      "encoded_video_bytes": 81420
+    },
+    {
+      "frame": 4340,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 271278,
+      "encoded_video_bytes": 196477
+    },
+    {
+      "frame": 4399,
+      "frames": 58,
+      "crf": 18,
+      "original_video_bytes": 207019,
+      "encoded_video_bytes": 174935
+    },
+    {
+      "frame": 4457,
+      "frames": 56,
+      "crf": 18,
+      "original_video_bytes": 363423,
+      "encoded_video_bytes": 249722
+    },
+    {
+      "frame": 4513,
+      "frames": 55,
+      "crf": 18,
+      "original_video_bytes": 235399,
+      "encoded_video_bytes": 181578
+    },
+    {
+      "frame": 4568,
+      "frames": 56,
+      "crf": 18,
+      "original_video_bytes": 296574,
+      "encoded_video_bytes": 201222
+    },
+    {
+      "frame": 4771,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 61453,
+      "encoded_video_bytes": 40851
+    },
+    {
+      "frame": 4830,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 57672,
+      "encoded_video_bytes": 38351
+    },
+    {
+      "frame": 4889,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 58044,
+      "encoded_video_bytes": 38355
+    },
+    {
+      "frame": 4948,
+      "frames": 58,
+      "crf": 18,
+      "original_video_bytes": 120220,
+      "encoded_video_bytes": 49912
+    }
+  ],
+  "original_audio_sectors": 1352,
+  "frame_count": 5037,
+  "exact_pts": true,
+  "decoded_without_error": true,
+  "subtitle_count": 39,
+  "subtitle_qa": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "lines": [
+        "PSP / PlayStation Portable"
+      ],
+      "max_width": 232.14,
+      "chars_per_second": 13.0
+    },
+    {
+      "start": 12.0,
+      "end": 14.0,
+      "lines": [
+        "Cambia mediante la posesión"
+      ],
+      "max_width": 267.06,
+      "chars_per_second": 13.5
+    },
+    {
+      "start": 15.0,
+      "end": 19.0,
+      "lines": [
+        "Infinite Loop"
+      ],
+      "max_width": 111.5,
+      "chars_per_second": 3.2
+    },
+    {
+      "start": 21.0,
+      "end": 22.0,
+      "lines": [
+        "Una historia llena de misterio que comienza con",
+        "la muerte del príncipe."
+      ],
+      "max_width": 435.05,
+      "chars_per_second": 71.0
+    },
+    {
+      "start": 22.0,
+      "end": 23.0,
+      "lines": [
+        "Las imágenes del juego corresponden a una",
+        "versión en desarrollo. Una historia llena de",
+        "misterio que comienza con la muerte del",
+        "príncipe. Señor Will…"
+      ],
+      "max_width": 398.19,
+      "chars_per_second": 148.0
+    },
+    {
+      "start": 23.0,
+      "end": 24.0,
+      "lines": [
+        "Las imágenes del juego corresponden a una",
+        "versión en desarrollo. Una historia llena de",
+        "misterio que comienza con la muerte del",
+        "príncipe."
+      ],
+      "max_width": 398.19,
+      "chars_per_second": 136.0
+    },
+    {
+      "start": 24.0,
+      "end": 25.0,
+      "lines": [
+        "Una historia llena de misterio que comienza con",
+        "la muerte del príncipe."
+      ],
+      "max_width": 435.05,
+      "chars_per_second": 71.0
+    },
+    {
+      "start": 27.0,
+      "end": 28.0,
+      "lines": [
+        "El príncipe se convierte en fantasma y se",
+        "pregunta por qué permanece en este mundo. Sí."
+      ],
+      "max_width": 438.64,
+      "chars_per_second": 87.0
+    },
+    {
+      "start": 28.0,
+      "end": 31.0,
+      "lines": [
+        "El príncipe se convierte en fantasma y se",
+        "pregunta por qué permanece en este mundo."
+      ],
+      "max_width": 410.78,
+      "chars_per_second": 27.7
+    },
+    {
+      "start": 33.0,
+      "end": 37.0,
+      "lines": [
+        "Posee a los habitantes del castillo y evita el",
+        "desenlace trágico que les espera."
+      ],
+      "max_width": 393.25,
+      "chars_per_second": 20.0
+    },
+    {
+      "start": 39.0,
+      "end": 43.0,
+      "lines": [
+        "Cerestia"
+      ],
+      "max_width": 74.2,
+      "chars_per_second": 2.0
+    },
+    {
+      "start": 45.0,
+      "end": 49.0,
+      "lines": [
+        "Viene"
+      ],
+      "max_width": 50.48,
+      "chars_per_second": 1.2
+    },
+    {
+      "start": 50.0,
+      "end": 54.0,
+      "lines": [
+        "Grant"
+      ],
+      "max_width": 50.86,
+      "chars_per_second": 1.2
+    },
+    {
+      "start": 55.0,
+      "end": 59.0,
+      "lines": [
+        "Nels"
+      ],
+      "max_width": 38.92,
+      "chars_per_second": 1.0
+    },
+    {
+      "start": 60.0,
+      "end": 64.0,
+      "lines": [
+        "Aisha"
+      ],
+      "max_width": 49.12,
+      "chars_per_second": 1.2
+    },
+    {
+      "start": 65.0,
+      "end": 69.0,
+      "lines": [
+        "Mary"
+      ],
+      "max_width": 44.62,
+      "chars_per_second": 1.0
+    },
+    {
+      "start": 70.0,
+      "end": 74.0,
+      "lines": [
+        "James"
+      ],
+      "max_width": 54.33,
+      "chars_per_second": 1.2
+    },
+    {
+      "start": 77.0,
+      "end": 79.0,
+      "lines": [
+        "Perite. Voz: Gorō Kubota. Rukesu. Voz: Takuō",
+        "Kawamura. Tatiana. Voz: Nobuko Nagashima.",
+        "Doren. Voz: Takayuki Fujimoto."
+      ],
+      "max_width": 407.11,
+      "chars_per_second": 58.5
+    },
+    {
+      "start": 80.0,
+      "end": 83.0,
+      "lines": [
+        "William"
+      ],
+      "max_width": 65.97,
+      "chars_per_second": 2.3
+    },
+    {
+      "start": 86.0,
+      "end": 87.0,
+      "lines": [
+        "Sistema de posesión"
+      ],
+      "max_width": 186.12,
+      "chars_per_second": 19.0
+    },
+    {
+      "start": 92.0,
+      "end": 93.0,
+      "lines": [
+        "Repetición Durante las conversaciones puedes",
+        "cambiar de objetivo de posesión y pasar al punto",
+        "de vista del personaje poseído. ¿Estás bien,",
+        "Aisha?"
+      ],
+      "max_width": 445.27,
+      "chars_per_second": 145.0
+    },
+    {
+      "start": 93.0,
+      "end": 96.0,
+      "lines": [
+        "Durante las conversaciones puedes cambiar de",
+        "objetivo de posesión y pasar al punto de vista",
+        "del personaje poseído."
+      ],
+      "max_width": 428.47,
+      "chars_per_second": 38.0
+    },
+    {
+      "start": 98.0,
+      "end": 100.0,
+      "lines": [
+        "La ruta cambia según el personaje poseído."
+      ],
+      "max_width": 393.5,
+      "chars_per_second": 21.0
+    },
+    {
+      "start": 100.0,
+      "end": 101.0,
+      "lines": [
+        "La ruta cambia según el personaje poseído.",
+        "Repetición"
+      ],
+      "max_width": 393.5,
+      "chars_per_second": 53.0
+    },
+    {
+      "start": 101.0,
+      "end": 102.0,
+      "lines": [
+        "La ruta cambia según el personaje poseído."
+      ],
+      "max_width": 393.5,
+      "chars_per_second": 42.0
+    },
+    {
+      "start": 102.0,
+      "end": 103.0,
+      "lines": [
+        "La ruta cambia según el personaje poseído. Sí…",
+        "Al final he decidido no dejarlo."
+      ],
+      "max_width": 433.64,
+      "chars_per_second": 79.0
+    },
+    {
+      "start": 103.0,
+      "end": 107.0,
+      "lines": [
+        "La ruta cambia según el personaje poseído."
+      ],
+      "max_width": 393.5,
+      "chars_per_second": 10.5
+    },
+    {
+      "start": 110.0,
+      "end": 112.0,
+      "lines": [
+        "Bucle narrativo"
+      ],
+      "max_width": 137.14,
+      "chars_per_second": 7.5
+    },
+    {
+      "start": 114.0,
+      "end": 117.0,
+      "lines": [
+        "Vuelve del desenlace trágico al comienzo del",
+        "bucle."
+      ],
+      "max_width": 406.23,
+      "chars_per_second": 17.0
+    },
+    {
+      "start": 117.0,
+      "end": 118.0,
+      "lines": [
+        "Vuelve del desenlace trágico al comienzo del",
+        "bucle. ¡Alteza! ¡Alteza! E-está frío…"
+      ],
+      "max_width": 406.23,
+      "chars_per_second": 82.0
+    },
+    {
+      "start": 118.0,
+      "end": 119.0,
+      "lines": [
+        "Vuelve del desenlace trágico al comienzo del",
+        "bucle."
+      ],
+      "max_width": 406.23,
+      "chars_per_second": 51.0
+    },
+    {
+      "start": 124.0,
+      "end": 127.0,
+      "lines": [
+        "Cumple las condiciones para escapar del bucle."
+      ],
+      "max_width": 429.36,
+      "chars_per_second": 15.3
+    },
+    {
+      "start": 127.0,
+      "end": 128.0,
+      "lines": [
+        "Cumple las condiciones para escapar del bucle.",
+        "¿Con «has vuelto» se refiere a mí? ¿Qué sabes",
+        "tú?"
+      ],
+      "max_width": 429.36,
+      "chars_per_second": 96.0
+    },
+    {
+      "start": 130.0,
+      "end": 132.0,
+      "lines": [
+        "Sistema de sueños"
+      ],
+      "max_width": 170.09,
+      "chars_per_second": 8.5
+    },
+    {
+      "start": 132.0,
+      "end": 136.0,
+      "lines": [
+        "Consigue cartas de sueño durante la historia."
+      ],
+      "max_width": 410.02,
+      "chars_per_second": 11.2
+    },
+    {
+      "start": 138.0,
+      "end": 142.0,
+      "lines": [
+        "Haz que la persona adecuada tenga el sueño",
+        "apropiado."
+      ],
+      "max_width": 407.39,
+      "chars_per_second": 13.2
+    },
+    {
+      "start": 145.0,
+      "end": 149.0,
+      "lines": [
+        "Un bucle infinito va tejiendo la historia."
+      ],
+      "max_width": 353.72,
+      "chars_per_second": 10.5
+    },
+    {
+      "start": 150.0,
+      "end": 153.0,
+      "lines": [
+        "Incorpora un innovador sistema de posesión."
+      ],
+      "max_width": 406.03,
+      "chars_per_second": 14.3
+    },
+    {
+      "start": 160.0,
+      "end": 167.0,
+      "lines": [
+        "Exclusivo para PSP Infinite Loop — Ya a la venta"
+      ],
+      "max_width": 431.19,
+      "chars_per_second": 6.9
+    }
+  ]
+}

@@ -1,0 +1,397 @@
+{
+  "name": "MOV04",
+  "original": "51b016f16061d1b84aa53eed548c078fee1fb73b45fd63fb41b1e72321683be3",
+  "modified": "befed36f24b4752a388d523eaa162065484ac254cdd8a9ec495cbd77b22a6d24",
+  "groups": 73,
+  "edited_groups": [
+    {
+      "frame": 0,
+      "frames": 8,
+      "crf": 18,
+      "original_video_bytes": 14468,
+      "encoded_video_bytes": 8225
+    },
+    {
+      "frame": 8,
+      "frames": 57,
+      "crf": 18,
+      "original_video_bytes": 87042,
+      "encoded_video_bytes": 29394
+    },
+    {
+      "frame": 183,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 242408,
+      "encoded_video_bytes": 196226
+    },
+    {
+      "frame": 242,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 229410,
+      "encoded_video_bytes": 190179
+    },
+    {
+      "frame": 301,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 149729,
+      "encoded_video_bytes": 101727
+    },
+    {
+      "frame": 360,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 332639,
+      "encoded_video_bytes": 229964
+    },
+    {
+      "frame": 419,
+      "frames": 59,
+      "crf": 22,
+      "original_video_bytes": 391663,
+      "encoded_video_bytes": 283359
+    },
+    {
+      "frame": 638,
+      "frames": 57,
+      "crf": 18,
+      "original_video_bytes": 201002,
+      "encoded_video_bytes": 198765
+    },
+    {
+      "frame": 695,
+      "frames": 55,
+      "crf": 18,
+      "original_video_bytes": 131967,
+      "encoded_video_bytes": 100104
+    },
+    {
+      "frame": 750,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 193934,
+      "encoded_video_bytes": 124301
+    },
+    {
+      "frame": 809,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 214558,
+      "encoded_video_bytes": 151819
+    },
+    {
+      "frame": 868,
+      "frames": 56,
+      "crf": 18,
+      "original_video_bytes": 346541,
+      "encoded_video_bytes": 259205
+    },
+    {
+      "frame": 924,
+      "frames": 7,
+      "crf": 22,
+      "original_video_bytes": 39026,
+      "encoded_video_bytes": 37464
+    },
+    {
+      "frame": 931,
+      "frames": 59,
+      "crf": 22,
+      "original_video_bytes": 293590,
+      "encoded_video_bytes": 257356
+    },
+    {
+      "frame": 1024,
+      "frames": 59,
+      "crf": 22,
+      "original_video_bytes": 275629,
+      "encoded_video_bytes": 208932
+    },
+    {
+      "frame": 1083,
+      "frames": 49,
+      "crf": 22,
+      "original_video_bytes": 251935,
+      "encoded_video_bytes": 185813
+    },
+    {
+      "frame": 1132,
+      "frames": 59,
+      "crf": 22,
+      "original_video_bytes": 307798,
+      "encoded_video_bytes": 221160
+    },
+    {
+      "frame": 1191,
+      "frames": 34,
+      "crf": 22,
+      "original_video_bytes": 199477,
+      "encoded_video_bytes": 143191
+    },
+    {
+      "frame": 1225,
+      "frames": 59,
+      "crf": 22,
+      "original_video_bytes": 335244,
+      "encoded_video_bytes": 279592
+    },
+    {
+      "frame": 1525,
+      "frames": 59,
+      "crf": 22,
+      "original_video_bytes": 341838,
+      "encoded_video_bytes": 289238
+    },
+    {
+      "frame": 1584,
+      "frames": 39,
+      "crf": 22,
+      "original_video_bytes": 239205,
+      "encoded_video_bytes": 192989
+    },
+    {
+      "frame": 1623,
+      "frames": 59,
+      "crf": 22,
+      "original_video_bytes": 340280,
+      "encoded_video_bytes": 247350
+    },
+    {
+      "frame": 1785,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 383865,
+      "encoded_video_bytes": 310479
+    },
+    {
+      "frame": 1844,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 340596,
+      "encoded_video_bytes": 331289
+    },
+    {
+      "frame": 2023,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 191438,
+      "encoded_video_bytes": 119545
+    },
+    {
+      "frame": 2082,
+      "frames": 57,
+      "crf": 18,
+      "original_video_bytes": 152562,
+      "encoded_video_bytes": 108834
+    },
+    {
+      "frame": 2139,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 130939,
+      "encoded_video_bytes": 84313
+    },
+    {
+      "frame": 2198,
+      "frames": 42,
+      "crf": 18,
+      "original_video_bytes": 139693,
+      "encoded_video_bytes": 63581
+    },
+    {
+      "frame": 2757,
+      "frames": 9,
+      "crf": 18,
+      "original_video_bytes": 58639,
+      "encoded_video_bytes": 46086
+    },
+    {
+      "frame": 2766,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 166537,
+      "encoded_video_bytes": 115142
+    },
+    {
+      "frame": 2825,
+      "frames": 44,
+      "crf": 18,
+      "original_video_bytes": 128873,
+      "encoded_video_bytes": 108957
+    },
+    {
+      "frame": 3168,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 455826,
+      "encoded_video_bytes": 403476
+    },
+    {
+      "frame": 3227,
+      "frames": 59,
+      "crf": 22,
+      "original_video_bytes": 65784,
+      "encoded_video_bytes": 57079
+    },
+    {
+      "frame": 3286,
+      "frames": 51,
+      "crf": 22,
+      "original_video_bytes": 132962,
+      "encoded_video_bytes": 92949
+    },
+    {
+      "frame": 3467,
+      "frames": 50,
+      "crf": 18,
+      "original_video_bytes": 92409,
+      "encoded_video_bytes": 37845
+    }
+  ],
+  "original_audio_sectors": 944,
+  "frame_count": 3517,
+  "exact_pts": true,
+  "decoded_without_error": true,
+  "subtitle_count": 15,
+  "subtitle_qa": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "lines": [
+        "PSP / PlayStation Portable"
+      ],
+      "max_width": 232.14,
+      "chars_per_second": 13.0
+    },
+    {
+      "start": 8.0,
+      "end": 10.0,
+      "lines": [
+        "F.O.G. / Full On Games"
+      ],
+      "max_width": 200.28,
+      "chars_per_second": 11.0
+    },
+    {
+      "start": 12.0,
+      "end": 14.0,
+      "lines": [
+        "En las linternas que flotan en la oscuridad…"
+      ],
+      "max_width": 396.92,
+      "chars_per_second": 22.0
+    },
+    {
+      "start": 23.0,
+      "end": 26.0,
+      "lines": [
+        "Mil doscientos años…"
+      ],
+      "max_width": 194.44,
+      "chars_per_second": 6.7
+    },
+    {
+      "start": 27.0,
+      "end": 29.0,
+      "lines": [
+        "De la era Heian a la actualidad"
+      ],
+      "max_width": 278.2,
+      "chars_per_second": 15.5
+    },
+    {
+      "start": 30.0,
+      "end": 32.0,
+      "lines": [
+        "La guerra entre los oni y los humanos continúa."
+      ],
+      "max_width": 429.86,
+      "chars_per_second": 23.5
+    },
+    {
+      "start": 36.0,
+      "end": 38.0,
+      "lines": [
+        "Kagami"
+      ],
+      "max_width": 67.5,
+      "chars_per_second": 3.0
+    },
+    {
+      "start": 39.0,
+      "end": 42.0,
+      "lines": [
+        "Mai Sakagami Una sacerdotisa y amiga de la",
+        "infancia, llena de energía."
+      ],
+      "max_width": 404.36,
+      "chars_per_second": 23.3
+    },
+    {
+      "start": 52.0,
+      "end": 55.0,
+      "lines": [
+        "Hayato Abe / Tomoe"
+      ],
+      "max_width": 180.94,
+      "chars_per_second": 6.0
+    },
+    {
+      "start": 61.0,
+      "end": 63.0,
+      "lines": [
+        "El joven se entrega a la lucha contra los oni."
+      ],
+      "max_width": 399.69,
+      "chars_per_second": 23.0
+    },
+    {
+      "start": 69.0,
+      "end": 71.0,
+      "lines": [
+        "Todo comienza aquí."
+      ],
+      "max_width": 183.81,
+      "chars_per_second": 9.5
+    },
+    {
+      "start": 72.0,
+      "end": 74.0,
+      "lines": [
+        "Deseando que ocurra un milagro una vez más."
+      ],
+      "max_width": 421.56,
+      "chars_per_second": 21.5
+    },
+    {
+      "start": 92.0,
+      "end": 95.0,
+      "lines": [
+        "Más de 500 ilustraciones CG en total."
+      ],
+      "max_width": 337.05,
+      "chars_per_second": 12.3
+    },
+    {
+      "start": 107.0,
+      "end": 110.0,
+      "lines": [
+        "Musō Tōrō"
+      ],
+      "max_width": 93.48,
+      "chars_per_second": 3.0
+    },
+    {
+      "start": 116.0,
+      "end": 116.8,
+      "lines": [
+        "Hay alguien a quien quiero proteger, aunque",
+        "caiga al reino de los muertos."
+      ],
+      "max_width": 405.12,
+      "chars_per_second": 92.5
+    }
+  ]
+}

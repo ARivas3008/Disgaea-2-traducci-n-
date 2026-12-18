@@ -1,0 +1,13 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 480
+PlayResY: 272
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: ES,DejaVu Sans,18,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.5,0,2,14,14,10,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:03.50,0:00:05.50,ES,,0,0,0,,Hayarigami 2 Expedientes de casos\Nparanormales de la Policía Metropolitana.
+Dialogue: 0,0:00:09.50,0:00:13.00,ES,,0,0,0,,Hayarigami 2: Expedientes de casos\Nparanormales de la Policía Metropolitana. Para\NPSP y PlayStation 2. Ya a la venta.

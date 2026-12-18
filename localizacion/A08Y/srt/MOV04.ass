@@ -1,0 +1,26 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 480
+PlayResY: 272
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: ES,DejaVu Sans,18,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.5,0,2,14,14,10,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:02.00,ES,,0,0,0,,PSP / PlayStation Portable
+Dialogue: 0,0:00:08.00,0:00:10.00,ES,,0,0,0,,F.O.G. / Full On Games
+Dialogue: 0,0:00:12.00,0:00:14.00,ES,,0,0,0,,En las linternas que flotan en la oscuridad…
+Dialogue: 0,0:00:23.00,0:00:26.00,ES,,0,0,0,,Mil doscientos años…
+Dialogue: 0,0:00:27.00,0:00:29.00,ES,,0,0,0,,De la era Heian a la actualidad
+Dialogue: 0,0:00:30.00,0:00:32.00,ES,,0,0,0,,La guerra entre los oni y los humanos continúa.
+Dialogue: 0,0:00:36.00,0:00:38.00,ES,,0,0,0,,Kagami
+Dialogue: 0,0:00:39.00,0:00:42.00,ES,,0,0,0,,Mai Sakagami Una sacerdotisa y amiga de la\Ninfancia, llena de energía.
+Dialogue: 0,0:00:52.00,0:00:55.00,ES,,0,0,0,,Hayato Abe / Tomoe
+Dialogue: 0,0:01:01.00,0:01:03.00,ES,,0,0,0,,El joven se entrega a la lucha contra los oni.
+Dialogue: 0,0:01:09.00,0:01:11.00,ES,,0,0,0,,Todo comienza aquí.
+Dialogue: 0,0:01:12.00,0:01:14.00,ES,,0,0,0,,Deseando que ocurra un milagro una vez más.
+Dialogue: 0,0:01:32.00,0:01:35.00,ES,,0,0,0,,Más de 500 ilustraciones CG en total.
+Dialogue: 0,0:01:47.00,0:01:50.00,ES,,0,0,0,,Musō Tōrō
+Dialogue: 0,0:01:56.00,0:01:56.80,ES,,0,0,0,,Hay alguien a quien quiero proteger, aunque\Ncaiga al reino de los muertos.

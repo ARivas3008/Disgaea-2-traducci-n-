@@ -1,0 +1,161 @@
+{
+  "name": "MOV05",
+  "original": "9c575d9130989bc65fe79b768f80140bbc522ab9f3eb6c3ad0ef00f9528cc694",
+  "modified": "474b3d3ffbdf74a8935104d3c08e2b6a90c727920e1990d5fceb0bd4680c8641",
+  "groups": 19,
+  "edited_groups": [
+    {
+      "frame": 0,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 158712,
+      "encoded_video_bytes": 63259
+    },
+    {
+      "frame": 59,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 23724,
+      "encoded_video_bytes": 18109
+    },
+    {
+      "frame": 118,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 416220,
+      "encoded_video_bytes": 97887
+    },
+    {
+      "frame": 177,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 281772,
+      "encoded_video_bytes": 144764
+    },
+    {
+      "frame": 236,
+      "frames": 12,
+      "crf": 18,
+      "original_video_bytes": 88551,
+      "encoded_video_bytes": 50414
+    },
+    {
+      "frame": 248,
+      "frames": 45,
+      "crf": 18,
+      "original_video_bytes": 219450,
+      "encoded_video_bytes": 176710
+    },
+    {
+      "frame": 293,
+      "frames": 44,
+      "crf": 18,
+      "original_video_bytes": 249915,
+      "encoded_video_bytes": 190396
+    },
+    {
+      "frame": 337,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 303490,
+      "encoded_video_bytes": 194547
+    },
+    {
+      "frame": 396,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 179666,
+      "encoded_video_bytes": 136548
+    },
+    {
+      "frame": 455,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 214993,
+      "encoded_video_bytes": 115764
+    },
+    {
+      "frame": 700,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 233262,
+      "encoded_video_bytes": 133832
+    },
+    {
+      "frame": 759,
+      "frames": 56,
+      "crf": 18,
+      "original_video_bytes": 303797,
+      "encoded_video_bytes": 189893
+    },
+    {
+      "frame": 815,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 35761,
+      "encoded_video_bytes": 31212
+    },
+    {
+      "frame": 874,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 71382,
+      "encoded_video_bytes": 41005
+    }
+  ],
+  "original_audio_sectors": 253,
+  "frame_count": 940,
+  "exact_pts": true,
+  "decoded_without_error": true,
+  "subtitle_count": 5,
+  "subtitle_qa": [
+    {
+      "start": 0.0,
+      "end": 5.0,
+      "lines": [
+        "Esta historia es ficticia. No guarda relación",
+        "alguna con personas, empresas, religiones,",
+        "ideologías u organizaciones reales."
+      ],
+      "max_width": 391.05,
+      "chars_per_second": 24.8
+    },
+    {
+      "start": 7.0,
+      "end": 11.0,
+      "lines": [
+        "Nippon Ichi Software presenta"
+      ],
+      "max_width": 271.34,
+      "chars_per_second": 7.2
+    },
+    {
+      "start": 13.0,
+      "end": 16.0,
+      "lines": [
+        "Juego de aventuras de terror"
+      ],
+      "max_width": 259.23,
+      "chars_per_second": 9.3
+    },
+    {
+      "start": 24.0,
+      "end": 26.0,
+      "lines": [
+        "F.O.A.F."
+      ],
+      "max_width": 63.25,
+      "chars_per_second": 4.0
+    },
+    {
+      "start": 27.0,
+      "end": 31.0,
+      "lines": [
+        "Hayarigami Para PSP y PlayStation 2 — Ya a la",
+        "venta"
+      ],
+      "max_width": 416.03,
+      "chars_per_second": 12.8
+    }
+  ]
+}

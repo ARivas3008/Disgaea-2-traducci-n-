@@ -1,0 +1,563 @@
+{
+  "name": "MOV06",
+  "original": "ed2c9dbc5b3ee937b1eeec15cc633c23f6cf5444ba763a26a908ccf7ecc9fad5",
+  "modified": "8981e09fc742f1d31f73ea291e033fbc7f7c4c4f7a61c7f2bdf13189d050c9c9",
+  "groups": 199,
+  "edited_groups": [
+    {
+      "frame": 118,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 54582,
+      "encoded_video_bytes": 12155
+    },
+    {
+      "frame": 177,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 171214,
+      "encoded_video_bytes": 24485
+    },
+    {
+      "frame": 413,
+      "frames": 55,
+      "crf": 18,
+      "original_video_bytes": 313861,
+      "encoded_video_bytes": 304173
+    },
+    {
+      "frame": 468,
+      "frames": 59,
+      "crf": 22,
+      "original_video_bytes": 180714,
+      "encoded_video_bytes": 142204
+    },
+    {
+      "frame": 527,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 95969,
+      "encoded_video_bytes": 86962
+    },
+    {
+      "frame": 586,
+      "frames": 47,
+      "crf": 18,
+      "original_video_bytes": 150158,
+      "encoded_video_bytes": 96061
+    },
+    {
+      "frame": 888,
+      "frames": 45,
+      "crf": 22,
+      "original_video_bytes": 274328,
+      "encoded_video_bytes": 201132
+    },
+    {
+      "frame": 992,
+      "frames": 58,
+      "crf": 22,
+      "original_video_bytes": 146244,
+      "encoded_video_bytes": 129588
+    },
+    {
+      "frame": 1050,
+      "frames": 39,
+      "crf": 18,
+      "original_video_bytes": 308691,
+      "encoded_video_bytes": 296359
+    },
+    {
+      "frame": 1205,
+      "frames": 57,
+      "crf": 18,
+      "original_video_bytes": 524862,
+      "encoded_video_bytes": 401465
+    },
+    {
+      "frame": 1262,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 301642,
+      "encoded_video_bytes": 284070
+    },
+    {
+      "frame": 1321,
+      "frames": 30,
+      "crf": 18,
+      "original_video_bytes": 189642,
+      "encoded_video_bytes": 167392
+    },
+    {
+      "frame": 1351,
+      "frames": 42,
+      "crf": 22,
+      "original_video_bytes": 256800,
+      "encoded_video_bytes": 191781
+    },
+    {
+      "frame": 1596,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 207454,
+      "encoded_video_bytes": 153256
+    },
+    {
+      "frame": 1655,
+      "frames": 41,
+      "crf": 18,
+      "original_video_bytes": 218301,
+      "encoded_video_bytes": 177805
+    },
+    {
+      "frame": 1946,
+      "frames": 55,
+      "crf": 18,
+      "original_video_bytes": 300959,
+      "encoded_video_bytes": 297765
+    },
+    {
+      "frame": 2073,
+      "frames": 58,
+      "crf": 22,
+      "original_video_bytes": 375602,
+      "encoded_video_bytes": 294756
+    },
+    {
+      "frame": 2240,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 191305,
+      "encoded_video_bytes": 160540
+    },
+    {
+      "frame": 2542,
+      "frames": 42,
+      "crf": 18,
+      "original_video_bytes": 178169,
+      "encoded_video_bytes": 135901
+    },
+    {
+      "frame": 2656,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 248145,
+      "encoded_video_bytes": 207190
+    },
+    {
+      "frame": 2715,
+      "frames": 3,
+      "crf": 18,
+      "original_video_bytes": 39820,
+      "encoded_video_bytes": 33444
+    },
+    {
+      "frame": 2718,
+      "frames": 50,
+      "crf": 18,
+      "original_video_bytes": 188205,
+      "encoded_video_bytes": 184767
+    },
+    {
+      "frame": 2827,
+      "frames": 58,
+      "crf": 18,
+      "original_video_bytes": 280503,
+      "encoded_video_bytes": 260365
+    },
+    {
+      "frame": 3708,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 154181,
+      "encoded_video_bytes": 144764
+    },
+    {
+      "frame": 3767,
+      "frames": 14,
+      "crf": 18,
+      "original_video_bytes": 49921,
+      "encoded_video_bytes": 30186
+    },
+    {
+      "frame": 4022,
+      "frames": 58,
+      "crf": 18,
+      "original_video_bytes": 277739,
+      "encoded_video_bytes": 241138
+    },
+    {
+      "frame": 5076,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 212571,
+      "encoded_video_bytes": 173355
+    },
+    {
+      "frame": 5846,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 310152,
+      "encoded_video_bytes": 193599
+    },
+    {
+      "frame": 5905,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 180213,
+      "encoded_video_bytes": 141482
+    },
+    {
+      "frame": 5964,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 141350,
+      "encoded_video_bytes": 127055
+    },
+    {
+      "frame": 6023,
+      "frames": 47,
+      "crf": 18,
+      "original_video_bytes": 89179,
+      "encoded_video_bytes": 78437
+    },
+    {
+      "frame": 7771,
+      "frames": 29,
+      "crf": 18,
+      "original_video_bytes": 50839,
+      "encoded_video_bytes": 16151
+    },
+    {
+      "frame": 7800,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 226954,
+      "encoded_video_bytes": 75352
+    },
+    {
+      "frame": 7859,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 163233,
+      "encoded_video_bytes": 65441
+    },
+    {
+      "frame": 7918,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 115572,
+      "encoded_video_bytes": 51755
+    },
+    {
+      "frame": 7977,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 221697,
+      "encoded_video_bytes": 100985
+    },
+    {
+      "frame": 8036,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 39499,
+      "encoded_video_bytes": 32515
+    },
+    {
+      "frame": 8095,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 42536,
+      "encoded_video_bytes": 32654
+    },
+    {
+      "frame": 8154,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 45487,
+      "encoded_video_bytes": 32138
+    },
+    {
+      "frame": 8213,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 49271,
+      "encoded_video_bytes": 32322
+    },
+    {
+      "frame": 8272,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 55819,
+      "encoded_video_bytes": 32284
+    },
+    {
+      "frame": 8331,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 78745,
+      "encoded_video_bytes": 33483
+    },
+    {
+      "frame": 8390,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 390712,
+      "encoded_video_bytes": 92851
+    },
+    {
+      "frame": 8449,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 21275,
+      "encoded_video_bytes": 20572
+    },
+    {
+      "frame": 8508,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 21328,
+      "encoded_video_bytes": 20486
+    },
+    {
+      "frame": 8567,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 21328,
+      "encoded_video_bytes": 20486
+    },
+    {
+      "frame": 8626,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 21328,
+      "encoded_video_bytes": 20486
+    },
+    {
+      "frame": 8685,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 21328,
+      "encoded_video_bytes": 20486
+    },
+    {
+      "frame": 8744,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 21328,
+      "encoded_video_bytes": 20486
+    },
+    {
+      "frame": 8803,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 69157,
+      "encoded_video_bytes": 36850
+    },
+    {
+      "frame": 8862,
+      "frames": 59,
+      "crf": 18,
+      "original_video_bytes": 52562,
+      "encoded_video_bytes": 25372
+    }
+  ],
+  "original_audio_sectors": 2398,
+  "frame_count": 8940,
+  "exact_pts": true,
+  "decoded_without_error": true,
+  "subtitle_count": 20,
+  "subtitle_qa": [
+    {
+      "start": 5.0,
+      "end": 6.0,
+      "lines": [
+        "Nippon Ichi Software presenta"
+      ],
+      "max_width": 271.34,
+      "chars_per_second": 29.0
+    },
+    {
+      "start": 15.0,
+      "end": 20.1,
+      "lines": [
+        "Disgaea 3"
+      ],
+      "max_width": 89.97,
+      "chars_per_second": 1.8
+    },
+    {
+      "start": 30.0,
+      "end": 31.0,
+      "lines": [
+        "Creación de personajes, Mundo de las Clases,",
+        "comités, ataques en torre, lanzamiento y",
+        "recepción, Mundo de los Objetos, cambio de",
+        "asientos."
+      ],
+      "max_width": 412.55,
+      "chars_per_second": 138.0
+    },
+    {
+      "start": 35.0,
+      "end": 36.0,
+      "lines": [
+        "Consejo estudiantil, aula, dominio de armas,",
+        "personajes ocultos y técnicas combinadas."
+      ],
+      "max_width": 401.47,
+      "chars_per_second": 86.0
+    },
+    {
+      "start": 42.0,
+      "end": 43.0,
+      "lines": [
+        "¡Bienvenidos los que quieren exprimir el juego!",
+        "¡Un sinfín de estadísticas descomunales!"
+      ],
+      "max_width": 427.42,
+      "chars_per_second": 88.0
+    },
+    {
+      "start": 45.0,
+      "end": 46.0,
+      "lines": [
+        "¡100 millones de daño!"
+      ],
+      "max_width": 208.73,
+      "chars_per_second": 22.0
+    },
+    {
+      "start": 55.0,
+      "end": 56.0,
+      "lines": [
+        "Levantar, lanzar y además…"
+      ],
+      "max_width": 257.72,
+      "chars_per_second": 26.0
+    },
+    {
+      "start": 65.0,
+      "end": 66.0,
+      "lines": [
+        "Lanzamiento doble"
+      ],
+      "max_width": 171.7,
+      "chars_per_second": 17.0
+    },
+    {
+      "start": 70.0,
+      "end": 71.0,
+      "lines": [
+        "Ataque en torre"
+      ],
+      "max_width": 141.19,
+      "chars_per_second": 15.0
+    },
+    {
+      "start": 75.0,
+      "end": 76.0,
+      "lines": [
+        "¡Desátate con las técnicas combinadas!"
+      ],
+      "max_width": 360.47,
+      "chars_per_second": 38.0
+    },
+    {
+      "start": 85.0,
+      "end": 86.0,
+      "lines": [
+        "Ignición + estocada del bastón extensible"
+      ],
+      "max_width": 377.69,
+      "chars_per_second": 41.0
+    },
+    {
+      "start": 90.0,
+      "end": 91.0,
+      "lines": [
+        "Bastón extensible de ignición"
+      ],
+      "max_width": 264.88,
+      "chars_per_second": 29.0
+    },
+    {
+      "start": 95.0,
+      "end": 96.0,
+      "lines": [
+        "Pistón de pesadilla"
+      ],
+      "max_width": 168.62,
+      "chars_per_second": 19.0
+    },
+    {
+      "start": 125.0,
+      "end": 126.0,
+      "lines": [
+        "Base estratégica: el aula malvada"
+      ],
+      "max_width": 306.45,
+      "chars_per_second": 33.0
+    },
+    {
+      "start": 135.0,
+      "end": 136.0,
+      "lines": [
+        "Una gran variedad de profesores tutores"
+      ],
+      "max_width": 365.77,
+      "chars_per_second": 39.0
+    },
+    {
+      "start": 170.0,
+      "end": 171.0,
+      "lines": [
+        "Mazmorras aleatorias que evolucionan"
+      ],
+      "max_width": 348.47,
+      "chars_per_second": 36.0
+    },
+    {
+      "start": 197.0,
+      "end": 202.0,
+      "lines": [
+        "«Himno de la Academia Malvada del Mundo",
+        "Demoníaco» Letra: Sohei Niikawa. Música: Tenpei",
+        "Sato."
+      ],
+      "max_width": 446.02,
+      "chars_per_second": 18.6
+    },
+    {
+      "start": 260.0,
+      "end": 267.0,
+      "lines": [
+        "Disgaea 3"
+      ],
+      "max_width": 89.97,
+      "chars_per_second": 1.3
+    },
+    {
+      "start": 267.0,
+      "end": 281.0,
+      "lines": [
+        "Disgaea 3 El RPG táctico más endiablado de la",
+        "historia: ¡cuatro millones de horas de juego!"
+      ],
+      "max_width": 420.94,
+      "chars_per_second": 6.5
+    },
+    {
+      "start": 282.0,
+      "end": 296.0,
+      "lines": [
+        "Ten en cuenta que el tiempo de juego varía de",
+        "una persona a otra. Además, jugar durante",
+        "periodos prolongados puede impedirte llevar una",
+        "vida normal. Ten cuidado."
+      ],
+      "max_width": 444.89,
+      "chars_per_second": 11.5
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 480
+PlayResY: 272
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: ES,DejaVu Sans,18,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.5,0,2,14,14,10,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:02.00,ES,,0,0,0,,PSP / PlayStation Portable
+Dialogue: 0,0:00:05.00,0:00:09.00,ES,,0,0,0,,Nippon Ichi Software presenta
+Dialogue: 0,0:00:10.00,0:00:12.00,ES,,0,0,0,,¡El juego más endiabladamente adictivo!
+Dialogue: 0,0:00:13.00,0:00:15.00,ES,,0,0,0,,¡El protagonista más débil de la historia!
+Dialogue: 0,0:00:18.00,0:00:20.00,ES,,0,0,0,,Prinny: ¿De verdad puedo ser el protagonista?
+Dialogue: 0,0:00:21.00,0:00:27.00,ES,,0,0,0,,El famoso protagonista más débil de la historia.\NPrinny. Voz: Junji Majima.
+Dialogue: 0,0:00:30.00,0:00:34.00,ES,,0,0,0,,La dueña de los Prinnies (= su enemiga natural).\NDeidad demoníaca Etna. Voz: Tomoe Hanba.
+Dialogue: 0,0:00:35.00,0:00:38.00,ES,,0,0,0,,¿Han desaparecido los dulces de la señorita\NEtna?
+Dialogue: 0,0:00:38.00,0:00:41.00,ES,,0,0,0,,¡Prinnies, movilización de emergencia!
+Dialogue: 0,0:00:41.00,0:00:43.00,ES,,0,0,0,,¡Recupera los dulces!
+Dialogue: 0,0:00:43.00,0:00:44.00,ES,,0,0,0,,¡Prinny se pone en marcha... hacia la muerte!
+Dialogue: 0,0:00:45.00,0:00:46.00,ES,,0,0,0,,¡Hasta donde sea!
+Dialogue: 0,0:00:46.00,0:00:47.00,ES,,0,0,0,,Cortar
+Dialogue: 0,0:00:47.00,0:00:48.00,ES,,0,0,0,,Huir
+Dialogue: 0,0:00:48.00,0:00:49.00,ES,,0,0,0,,Lanzar
+Dialogue: 0,0:00:49.00,0:00:50.00,ES,,0,0,0,,Saltar
+Dialogue: 0,0:00:51.00,0:00:52.00,ES,,0,0,0,,¡Ataque de cadera!
+Dialogue: 0,0:00:52.00,0:00:53.00,ES,,0,0,0,,Tanque
+Dialogue: 0,0:00:57.00,0:00:58.00,ES,,0,0,0,,Sudando a mares
+Dialogue: 0,0:00:58.00,0:01:00.00,ES,,0,0,0,,¡Fuego rápido!
+Dialogue: 0,0:01:00.00,0:01:02.00,ES,,0,0,0,,¡Ráfaga de Prinnies!
+Dialogue: 0,0:01:05.00,0:01:08.00,ES,,0,0,0,,¿Vidas restantes... 1.000?
+Dialogue: 0,0:01:09.00,0:01:11.00,ES,,0,0,0,,¿Mil Prinnies obligados a trabajar 24 horas?\N(Nota: en el mundo demoníaco es legal).
+Dialogue: 0,0:01:22.00,0:01:26.00,ES,,0,0,0,,¡El objetivo es el dulce definitivo! ¿Qué les\Nespera más allá…?
+Dialogue: 0,0:01:26.00,0:01:29.00,ES,,0,0,0,,Última hora del mundo demoníaco: «Acaba de\Nmorir por explosión el Prinny número 1000». ¡El\Nobjetivo es el dulce definitivo! ¿Qué les espera\Nmás allá…?
+Dialogue: 0,0:01:29.00,0:01:33.00,ES,,0,0,0,,Fin de la partida
+Dialogue: 0,0:01:34.00,0:01:36.80,ES,,0,0,0,,¡Ya a la venta, colega! Prinny: ¿De verdad puedo\Nser el protagonista?

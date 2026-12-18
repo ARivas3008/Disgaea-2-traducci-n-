@@ -1,0 +1,329 @@
+{
+  "font": "NimbusSansNarrow-Bold.otf",
+  "heading_size": 16,
+  "heading_scale": 0.9,
+  "title_size": 17,
+  "title_scale": 0.85,
+  "atlases": [
+    {
+      "id": 24,
+      "offset": 580189120,
+      "duplicates": [
+        580189120
+      ],
+      "before": "516e25c75b1ca13e8e3624ba191b7912194d6a3c646e53b3a35cc6cfb504e27d",
+      "after": "60b61ffd63c0cccb8020b4fa5506644296a46a02ea097a17efcb6ea419b2a499",
+      "palette": "92bb6aaacb564c0063f3ba568c95b93f08a73d700464f4de0ff8cc951242e607",
+      "headline": "¡Ya hay campeón del torneo!",
+      "header": "NOTICIAS",
+      "native_uv": [
+        0,
+        0,
+        315,
+        64
+      ],
+      "header_bbox": [
+        56,
+        2,
+        59,
+        18
+      ],
+      "title_bbox": [
+        75,
+        25,
+        164,
+        22
+      ],
+      "topic": null,
+      "partial": false
+    },
+    {
+      "id": 39,
+      "offset": 580764144,
+      "duplicates": [
+        580764144
+      ],
+      "before": "02fda5b53dc3742d64c8df65be2b38e4aa3fc27a6f92e6c06d3fe27221cf2170",
+      "after": "c5437fa96b1ea7e1a561d4a271678ff656d746e4ada0eef465d2f21d764f7e74",
+      "palette": "e3f1af654be21e748a3e4560d6091474980d8d3162b5c0fa86afe80dbcce07fa",
+      "headline": "¡Aparece un héroe ejemplar!",
+      "header": "NOTICIAS",
+      "native_uv": [
+        0,
+        0,
+        320,
+        64
+      ],
+      "header_bbox": [
+        56,
+        8,
+        59,
+        18
+      ],
+      "title_bbox": [
+        78,
+        32,
+        163,
+        22
+      ],
+      "topic": null,
+      "partial": false
+    },
+    {
+      "id": 144,
+      "offset": 585497024,
+      "duplicates": [
+        585497024
+      ],
+      "before": "31d775a2cfbe29cc31d9e3fbf899e2da8c26736b0201359280e46f5e20ba6a53",
+      "after": "b2a4e31e7e9539d0106beb147831184122f607e75b6df6e85b7458e4f0d7d22a",
+      "palette": "8ab4f7d77c287fcd358061f9820f6a35ee3a500d82389023a3993265b0cc1a5d",
+      "headline": "El legendario rey demonio Zenon existe",
+      "header": "NOTICIAS",
+      "native_uv": [
+        0,
+        0,
+        315,
+        64
+      ],
+      "header_bbox": [
+        56,
+        2,
+        59,
+        18
+      ],
+      "title_bbox": [
+        44,
+        25,
+        227,
+        22
+      ],
+      "topic": "Destrucción ambiental",
+      "partial": false
+    },
+    {
+      "id": 171,
+      "offset": 587043760,
+      "duplicates": [
+        587043760
+      ],
+      "before": "1a55b7e24335f3cb69e8934756c159e6c778ee6e515385cbafe4596f4ee35d8d",
+      "after": "2cbddf0d58dc37bd7c6bfe0cace406429d887d49e9b610ab572a0c6f15b7f30b",
+      "palette": "e3f1af654be21e748a3e4560d6091474980d8d3162b5c0fa86afe80dbcce07fa",
+      "headline": "Otra vez fracasa la gran superproducción",
+      "header": "NOTICIAS",
+      "native_uv": [
+        0,
+        0,
+        320,
+        64
+      ],
+      "header_bbox": [
+        56,
+        8,
+        59,
+        18
+      ],
+      "title_bbox": [
+        42,
+        32,
+        236,
+        21
+      ],
+      "topic": null,
+      "partial": false
+    },
+    {
+      "id": 360,
+      "offset": 605136992,
+      "duplicates": [
+        605136992
+      ],
+      "before": "1e22589c7fc7c14bff8c55ffd1aa310036624788d4f70b93f561bf4b526fc47a",
+      "after": "8fcfe23d8466209d66ff12cea11a62ebe77b39d1eef4f0846a71ef7773c23c21",
+      "palette": "deccbc6f9ac2dee5285cd291e16e5c3ec0748ac46204fc39f0ef4c01e73a902c",
+      "headline": "¡Derrotado el rey demonio Zenon!",
+      "header": "URGENTE",
+      "native_uv": [
+        0,
+        0,
+        320,
+        64
+      ],
+      "header_bbox": [
+        41,
+        2,
+        61,
+        18
+      ],
+      "title_bbox": [
+        63,
+        29,
+        193,
+        21
+      ],
+      "topic": null,
+      "partial": false
+    },
+    {
+      "id": 393,
+      "offset": 611292096,
+      "duplicates": [
+        611292096
+      ],
+      "before": "e427b660d6ced1a5142567041eda401493c2e9b7929f4fb731f9e5ef954d48a1",
+      "after": "cfb0b0e43d71738d8a96670d0eac9ff777dfb4ee3f83ebf33df6b56ef4fd9e71",
+      "palette": "e4c92462c49f9f918eeb113fd762f9b1caf6d402a4fdb6d87603b2b2af95c542",
+      "headline": "¡Resucita el rey demonio Zenon!",
+      "header": "NOTICIAS",
+      "native_uv": [
+        0,
+        0,
+        315,
+        64
+      ],
+      "header_bbox": [
+        56,
+        2,
+        59,
+        18
+      ],
+      "title_bbox": [
+        64,
+        25,
+        186,
+        21
+      ],
+      "topic": null,
+      "partial": false
+    },
+    {
+      "id": 477,
+      "offset": 622206928,
+      "duplicates": [
+        622206928
+      ],
+      "before": "97b54aa1f50baeb37a6073b5e2e71629458d7a2e40dfa3bd8a8b7195d56b55a7",
+      "after": "1ec40f7f6e872b6218dc593a1a2b37d572d576408ef5fa2170508d61eff14a76",
+      "palette": "5cfcfdb97b546ca601a654419780a7c8a8c464b902ce9dc0af82828f3513650d",
+      "headline": "¡Conquistados los mapas alternativos!",
+      "header": "NOTICIAS",
+      "native_uv": [
+        0,
+        0,
+        315,
+        64
+      ],
+      "header_bbox": [
+        56,
+        2,
+        59,
+        18
+      ],
+      "title_bbox": [
+        47,
+        25,
+        220,
+        21
+      ],
+      "topic": null,
+      "partial": false
+    },
+    {
+      "id": 479,
+      "offset": 622375872,
+      "duplicates": [
+        622375872
+      ],
+      "before": "1e9e26033a156187059e42edb8940f1ae7f18daa63d9b6ea3e8da26a1114a8d9",
+      "after": "3ccf268673f52aa6e495381691d1e6de807a60d6626b9513da46998ef032a337",
+      "palette": "85b3345d6535df582d7d51e2c38a0364a1abca89a59008dee4f1f9e61fdfd71a",
+      "headline": "¡Torneo de artes marciales en Veldime!",
+      "header": "NOTICIAS",
+      "native_uv": [
+        0,
+        0,
+        315,
+        64
+      ],
+      "header_bbox": [
+        56,
+        2,
+        59,
+        18
+      ],
+      "title_bbox": [
+        46,
+        25,
+        222,
+        22
+      ],
+      "topic": null,
+      "partial": false
+    },
+    {
+      "id": 507,
+      "offset": 627708912,
+      "duplicates": [
+        627708912
+      ],
+      "before": "9f15e88ebcfb87e1801b5ea04aad8b1c1ae2d22525fc65ecdae09377345e63a7",
+      "after": "15a724fc2d4268da45956d3dec3110b6336163595236df5f2999dc8a8bf05863",
+      "palette": "e3f1af654be21e748a3e4560d6091474980d8d3162b5c0fa86afe80dbcce07fa",
+      "headline": "Sale a la luz un posible fraude alimentario",
+      "header": "NOTICIAS",
+      "native_uv": [
+        0,
+        0,
+        320,
+        64
+      ],
+      "header_bbox": [
+        56,
+        8,
+        59,
+        18
+      ],
+      "title_bbox": [
+        41,
+        32,
+        238,
+        21
+      ],
+      "topic": null,
+      "partial": false
+    },
+    {
+      "id": 524,
+      "offset": 635770144,
+      "duplicates": [
+        635770144
+      ],
+      "before": "e8358e1c89fa0099ec2fb1a00af76b3d272e4b70e2fdc19a66ab2a6ff1d8b4a1",
+      "after": "7bd6e05de0a93727c9b83899a5fbfcfc3c83debadc3a68feda00fa72e87de934",
+      "palette": "f838c7e294bf2833d470395ca129ee4666368faf86b7c808fb7faeeec1b369f5",
+      "headline": "¡Asesinado el antiguo héroe oscuro!",
+      "header": "NOTICIAS",
+      "native_uv": [
+        0,
+        0,
+        315,
+        64
+      ],
+      "header_bbox": [
+        56,
+        2,
+        59,
+        18
+      ],
+      "title_bbox": [
+        57,
+        25,
+        208,
+        21
+      ],
+      "topic": "El sentido común de los niños de hoy",
+      "partial": false
+    }
+  ]
+}

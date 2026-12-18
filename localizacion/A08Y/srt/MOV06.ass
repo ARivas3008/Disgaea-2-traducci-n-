@@ -1,0 +1,31 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 480
+PlayResY: 272
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: ES,DejaVu Sans,18,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.5,0,2,14,14,10,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:05.00,0:00:06.00,ES,,0,0,0,,Nippon Ichi Software presenta
+Dialogue: 0,0:00:15.00,0:00:20.10,ES,,0,0,0,,Disgaea 3
+Dialogue: 0,0:00:30.00,0:00:31.00,ES,,0,0,0,,Creación de personajes, Mundo de las Clases,\Ncomités, ataques en torre, lanzamiento y\Nrecepción, Mundo de los Objetos, cambio de\Nasientos.
+Dialogue: 0,0:00:35.00,0:00:36.00,ES,,0,0,0,,Consejo estudiantil, aula, dominio de armas,\Npersonajes ocultos y técnicas combinadas.
+Dialogue: 0,0:00:42.00,0:00:43.00,ES,,0,0,0,,¡Bienvenidos los que quieren exprimir el juego!\N¡Un sinfín de estadísticas descomunales!
+Dialogue: 0,0:00:45.00,0:00:46.00,ES,,0,0,0,,¡100 millones de daño!
+Dialogue: 0,0:00:55.00,0:00:56.00,ES,,0,0,0,,Levantar, lanzar y además…
+Dialogue: 0,0:01:05.00,0:01:06.00,ES,,0,0,0,,Lanzamiento doble
+Dialogue: 0,0:01:10.00,0:01:11.00,ES,,0,0,0,,Ataque en torre
+Dialogue: 0,0:01:15.00,0:01:16.00,ES,,0,0,0,,¡Desátate con las técnicas combinadas!
+Dialogue: 0,0:01:25.00,0:01:26.00,ES,,0,0,0,,Ignición + estocada del bastón extensible
+Dialogue: 0,0:01:30.00,0:01:31.00,ES,,0,0,0,,Bastón extensible de ignición
+Dialogue: 0,0:01:35.00,0:01:36.00,ES,,0,0,0,,Pistón de pesadilla
+Dialogue: 0,0:02:05.00,0:02:06.00,ES,,0,0,0,,Base estratégica: el aula malvada
+Dialogue: 0,0:02:15.00,0:02:16.00,ES,,0,0,0,,Una gran variedad de profesores tutores
+Dialogue: 0,0:02:50.00,0:02:51.00,ES,,0,0,0,,Mazmorras aleatorias que evolucionan
+Dialogue: 0,0:03:17.00,0:03:22.00,ES,,0,0,0,,«Himno de la Academia Malvada del Mundo\NDemoníaco» Letra: Sohei Niikawa. Música: Tenpei\NSato.
+Dialogue: 0,0:04:20.00,0:04:27.00,ES,,0,0,0,,Disgaea 3
+Dialogue: 0,0:04:27.00,0:04:41.00,ES,,0,0,0,,Disgaea 3 El RPG táctico más endiablado de la\Nhistoria: ¡cuatro millones de horas de juego!
+Dialogue: 0,0:04:42.00,0:04:56.00,ES,,0,0,0,,Ten en cuenta que el tiempo de juego varía de\Nuna persona a otra. Además, jugar durante\Nperiodos prolongados puede impedirte llevar una\Nvida normal. Ten cuidado.

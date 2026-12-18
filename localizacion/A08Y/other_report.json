@@ -1,0 +1,409 @@
+{
+  "font": "NimbusSansNarrow-BoldOblique.otf",
+  "font_sha256": "3cefbe4a602a08a0400798fc4aba2d48f7b7e05fa6ed54c2009d68adc6eccef9",
+  "size": 17,
+  "horizontal_scale": 1.0,
+  "atlases": [
+    {
+      "id": 223,
+      "offset": 590064992,
+      "duplicates": [
+        590064992,
+        639206752,
+        646487392
+      ],
+      "before": "2be55508ee2a95154fd1984181fc49e2f9a7b4bd52c8a76887dd88b364905a6d",
+      "after": "39ef3b922774a80c343d6d5a062db584e0ac8b99aa96dfd8eb1a7e3fd95b3bd7",
+      "palette": "213dbbef69386994c7828cd00ba4ce2c3096296d5c0dc6f916d07397200be8d8",
+      "edits": [
+        {
+          "text": "¿Deseas poder…?",
+          "uv": [
+            0,
+            0,
+            512,
+            24
+          ],
+          "bbox": [
+            192,
+            1,
+            320,
+            22
+          ]
+        },
+        {
+          "text": "Si deseas poder, búscame…",
+          "uv": [
+            0,
+            24,
+            512,
+            24
+          ],
+          "bbox": [
+            160,
+            1,
+            351,
+            22
+          ]
+        },
+        {
+          "text": "Responde… ¿Deseas poder?",
+          "uv": [
+            0,
+            48,
+            512,
+            24
+          ],
+          "bbox": [
+            157,
+            1,
+            355,
+            22
+          ]
+        }
+      ],
+      "changed_pixels": 13179
+    },
+    {
+      "id": 535,
+      "offset": 637381216,
+      "duplicates": [
+        637381216
+      ],
+      "before": "3ca79f3fc3c520612e60dd4ce55b09bb801c25739843623f9fb1923486e16d2c",
+      "after": "718badcfd72543e701c5eb739fd89523ec7f1e89490c9fca0b7a005f16cc1bb4",
+      "palette": "7c54fda1c1743bb6482db28bcdfd97681795a97073e70a162d29d42ca90691c2",
+      "edits": [
+        {
+          "text": "Para Taro",
+          "uv": [
+            0,
+            0,
+            512,
+            24
+          ],
+          "bbox": [
+            222,
+            3,
+            288,
+            21
+          ]
+        },
+        {
+          "text": "¿Cómo estás? Yo estoy bien.",
+          "uv": [
+            0,
+            24,
+            512,
+            24
+          ],
+          "bbox": [
+            158,
+            1,
+            354,
+            22
+          ]
+        },
+        {
+          "text": "El otro día, Yukimaru y Fubuki",
+          "uv": [
+            0,
+            48,
+            512,
+            24
+          ],
+          "bbox": [
+            154,
+            1,
+            357,
+            22
+          ]
+        },
+        {
+          "text": "me mandaron unos dulces.",
+          "uv": [
+            0,
+            72,
+            512,
+            24
+          ],
+          "bbox": [
+            164,
+            3,
+            348,
+            21
+          ]
+        },
+        {
+          "text": "Dicen que van a revitalizar la aldea.",
+          "uv": [
+            0,
+            96,
+            512,
+            24
+          ],
+          "bbox": [
+            138,
+            1,
+            374,
+            22
+          ]
+        },
+        {
+          "text": "Parece que tienen muchas ganas.",
+          "uv": [
+            0,
+            120,
+            512,
+            24
+          ],
+          "bbox": [
+            142,
+            1,
+            369,
+            22
+          ]
+        },
+        {
+          "text": "Por cierto…",
+          "uv": [
+            0,
+            144,
+            512,
+            24
+          ],
+          "bbox": [
+            215,
+            3,
+            297,
+            20
+          ]
+        },
+        {
+          "text": "¿Papá y mamá seguirán enfadados?",
+          "uv": [
+            0,
+            168,
+            512,
+            24
+          ],
+          "bbox": [
+            133,
+            1,
+            378,
+            22
+          ]
+        },
+        {
+          "text": "Con lo que nos costó volver a ser humanos,",
+          "uv": [
+            0,
+            192,
+            512,
+            24
+          ],
+          "bbox": [
+            108,
+            1,
+            403,
+            22
+          ]
+        },
+        {
+          "text": "es normal que se enfaden por lo que hice.",
+          "uv": [
+            0,
+            216,
+            512,
+            24
+          ],
+          "bbox": [
+            115,
+            1,
+            397,
+            22
+          ]
+        }
+      ],
+      "changed_pixels": 46269
+    },
+    {
+      "id": 536,
+      "offset": 637446752,
+      "duplicates": [
+        637446752
+      ],
+      "before": "f08cec5999578014ca057c5af31f217dfead63ffdbc14c5d68d893be5c10aca8",
+      "after": "ee451f79e03d9bb86b135b1d9c2cfe07a60d811390b2bdf80fd036bec3db336e",
+      "palette": "7c54fda1c1743bb6482db28bcdfd97681795a97073e70a162d29d42ca90691c2",
+      "edits": [
+        {
+          "text": "Pero ya he tomado una decisión.",
+          "uv": [
+            0,
+            0,
+            512,
+            24
+          ],
+          "bbox": [
+            146,
+            1,
+            366,
+            22
+          ]
+        },
+        {
+          "text": "Creo que es como cuando decidiste",
+          "uv": [
+            0,
+            24,
+            512,
+            24
+          ],
+          "bbox": [
+            135,
+            1,
+            377,
+            22
+          ]
+        },
+        {
+          "text": "convertirte en sirviente de Rozalin.",
+          "uv": [
+            0,
+            48,
+            512,
+            24
+          ],
+          "bbox": [
+            139,
+            3,
+            372,
+            20
+          ]
+        },
+        {
+          "text": "Bueno, Taro, ya va siendo hora",
+          "uv": [
+            0,
+            72,
+            512,
+            24
+          ],
+          "bbox": [
+            151,
+            1,
+            360,
+            22
+          ]
+        },
+        {
+          "text": "de que te esfuerces por conseguir novia.",
+          "uv": [
+            0,
+            96,
+            512,
+            24
+          ],
+          "bbox": [
+            119,
+            1,
+            392,
+            22
+          ]
+        },
+        {
+          "text": "A Adell y a Rozalin también",
+          "uv": [
+            0,
+            120,
+            512,
+            24
+          ],
+          "bbox": [
+            163,
+            1,
+            349,
+            22
+          ]
+        },
+        {
+          "text": "diles que se lleven bien.",
+          "uv": [
+            0,
+            144,
+            512,
+            24
+          ],
+          "bbox": [
+            175,
+            1,
+            337,
+            22
+          ]
+        },
+        {
+          "text": "Hanako",
+          "uv": [
+            0,
+            168,
+            248,
+            24
+          ],
+          "bbox": [
+            97,
+            3,
+            151,
+            21
+          ]
+        },
+        {
+          "text": "P. D.",
+          "uv": [
+            248,
+            168,
+            264,
+            24
+          ],
+          "bbox": [
+            115,
+            3,
+            148,
+            21
+          ]
+        },
+        {
+          "text": "Taro:",
+          "uv": [
+            0,
+            192,
+            512,
+            24
+          ],
+          "bbox": [
+            237,
+            3,
+            274,
+            21
+          ]
+        },
+        {
+          "text": "¡Te prometo que me convertiré en una deidad demoníaca!",
+          "uv": [
+            0,
+            216,
+            512,
+            24
+          ],
+          "bbox": [
+            62,
+            1,
+            449,
+            22
+          ]
+        }
+      ],
+      "changed_pixels": 53842
+    }
+  ]
+}

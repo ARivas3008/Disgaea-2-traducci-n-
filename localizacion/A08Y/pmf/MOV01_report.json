@@ -1,0 +1,31 @@
+{
+  "name": "MOV01",
+  "original": "a1b2c9829260215e2deac0fc95f320238ff5130dc74c036699fd3a9fe66ae16e",
+  "modified": "50c9cdad912118a3ea648d30eff64c86531757ec110cc6505f577208ec57b7a5",
+  "groups": 63,
+  "edited_groups": [
+    {
+      "frame": 655,
+      "frames": 57,
+      "crf": 18,
+      "original_video_bytes": 415853,
+      "encoded_video_bytes": 205690
+    }
+  ],
+  "original_audio_sectors": 806,
+  "frame_count": 3000,
+  "exact_pts": true,
+  "decoded_without_error": true,
+  "subtitle_count": 1,
+  "subtitle_qa": [
+    {
+      "start": 22.0,
+      "end": 23.0,
+      "lines": [
+        "¡Impacto!"
+      ],
+      "max_width": 87.7,
+      "chars_per_second": 9.0
+    }
+  ]
+}
