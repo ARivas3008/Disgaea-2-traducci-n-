@@ -1,0 +1,32 @@
+{
+  "same_iso_size": 862797824,
+  "unchanged_outside_four_intervals": true,
+  "archives": {
+    "START": {
+      "members": 21,
+      "unchanged": 19,
+      "changed": [
+        "anm0000.dat",
+        "WISH2.dat"
+      ],
+      "before_packed": 4878305,
+      "after_packed": 4878305
+    },
+    "START_VM": {
+      "members": 30,
+      "unchanged": 28,
+      "changed": [
+        "state2.txp",
+        "sys5.txp"
+      ],
+      "before_packed": 1393502,
+      "after_packed": 1393667
+    }
+  },
+  "proposal_normal": 81,
+  "proposal_special": 62,
+  "max_proposal_upper_bound": 209,
+  "instructions_verified": 17,
+  "movies_unchanged_by_interval": true,
+  "native_render_tests": "static rectangle and palette verification, not gameplay"
+}
