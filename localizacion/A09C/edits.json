@@ -1,0 +1,235 @@
+{
+  "mips": [
+    {
+      "va": "0x88d6180",
+      "before": "0x240700ec",
+      "after": "0x240700e7",
+      "reason": "DA\u00d1O baseline, raised 5 px"
+    },
+    {
+      "va": "0x88d618c",
+      "before": "0x240a0018",
+      "after": "0x240a001c",
+      "reason": "DA\u00d1O scale compensates tilde; white capitals match TOTAL"
+    },
+    {
+      "va": "0x894a774",
+      "before": "0x240700e5",
+      "after": "0x24070111",
+      "reason": "Sort characters: numeric column + scrollbar, width 273"
+    },
+    {
+      "va": "0x894a794",
+      "before": "0x240700df",
+      "after": "0x2407010b",
+      "reason": "Sort characters: numeric column + scrollbar, width 273"
+    },
+    {
+      "va": "0x894a7c0",
+      "before": "0x2404019c",
+      "after": "0x240401c8",
+      "reason": "Sort characters: numeric column + scrollbar, width 273"
+    },
+    {
+      "va": "0x894a7f0",
+      "before": "0x2404019c",
+      "after": "0x240401c8",
+      "reason": "Sort characters: numeric column + scrollbar, width 273"
+    },
+    {
+      "va": "0x894a898",
+      "before": "0x24060177",
+      "after": "0x24060176",
+      "reason": "Sort characters: numeric column + scrollbar, width 273"
+    },
+    {
+      "va": "0x894a92c",
+      "before": "0x24040177",
+      "after": "0x24040176",
+      "reason": "Sort characters: numeric column + scrollbar, width 273"
+    },
+    {
+      "va": "0x894a9a8",
+      "before": "0x240600e5",
+      "after": "0x24060111",
+      "reason": "Sort characters: numeric column + scrollbar, width 273"
+    },
+    {
+      "va": "0x894aab4",
+      "before": "0x240600e5",
+      "after": "0x24060111",
+      "reason": "Sort characters: numeric column + scrollbar, width 273"
+    },
+    {
+      "va": "0x8920ef0",
+      "before": "0x2404018f",
+      "after": "0x2404012d",
+      "reason": "Music shop controls"
+    },
+    {
+      "va": "0x8920efc",
+      "before": "0x2407003e",
+      "after": "0x240700a0",
+      "reason": "Music shop controls"
+    },
+    {
+      "va": "0x8920f24",
+      "before": "0x24040197",
+      "after": "0x24040135",
+      "reason": "Music shop controls"
+    },
+    {
+      "va": "0x8920f5c",
+      "before": "0x24040197",
+      "after": "0x24040135",
+      "reason": "Music shop controls"
+    },
+    {
+      "va": "0x8920f94",
+      "before": "0x24040197",
+      "after": "0x24040135",
+      "reason": "Music shop controls"
+    },
+    {
+      "va": "0x88b3484",
+      "before": "0x24040173",
+      "after": "0x2404012d",
+      "reason": "Battle orientation help"
+    },
+    {
+      "va": "0x88b3490",
+      "before": "0x2407005a",
+      "after": "0x240700a0",
+      "reason": "Battle orientation help"
+    },
+    {
+      "va": "0x88b34bc",
+      "before": "0x2404017b",
+      "after": "0x24040135",
+      "reason": "Battle orientation help"
+    },
+    {
+      "va": "0x89376e4",
+      "before": "0x2404007f",
+      "after": "0x24040050",
+      "reason": "Assembly vote title"
+    },
+    {
+      "va": "0x89376ec",
+      "before": "0x2404007f",
+      "after": "0x24040050",
+      "reason": "Assembly vote title"
+    },
+    {
+      "va": "0x89376f8",
+      "before": "0x240700e2",
+      "after": "0x24070140",
+      "reason": "Assembly vote title"
+    },
+    {
+      "va": "0x8937720",
+      "before": "0x24040087",
+      "after": "0x24040058",
+      "reason": "Assembly vote title"
+    },
+    {
+      "va": "0x88b4bcc",
+      "before": "0x24040154",
+      "after": "0x240400fd",
+      "reason": "Battle receipt tiles"
+    },
+    {
+      "va": "0x88b4bd8",
+      "before": "0x24070079",
+      "after": "0x240700d0",
+      "reason": "Battle receipt tiles"
+    },
+    {
+      "va": "0x88b4c34",
+      "before": "0x2404015c",
+      "after": "0x24040105",
+      "reason": "Battle receipt tiles"
+    },
+    {
+      "va": "0x88bf7f8",
+      "before": "0x24040127",
+      "after": "0x240400f5",
+      "reason": "Item world court portal"
+    },
+    {
+      "va": "0x88bf804",
+      "before": "0x240700a6",
+      "after": "0x240700d8",
+      "reason": "Item world court portal"
+    },
+    {
+      "va": "0x88bf82c",
+      "before": "0x2404012f",
+      "after": "0x240400fd",
+      "reason": "Item world court portal"
+    }
+  ],
+  "db": [
+    {
+      "id": 93,
+      "old": "45737461646f206465206a6566657320646572726f7461646f73",
+      "new": "4a6566657320646572726f7461646f73"
+    },
+    {
+      "id": 94,
+      "old": "f05447656e6572616c206465206f626a65746f7320646572726f7461646f21",
+      "new": "f05447656e6572616c206465206f626a2e2076656e6369646f21"
+    },
+    {
+      "id": 95,
+      "old": "f054526579206465206f626a65746f7320646572726f7461646f21",
+      "new": "f054526579206465206f626a2e2076656e6369646f21"
+    },
+    {
+      "id": 96,
+      "old": "f05444696f73206465206f626a65746f7320646572726f7461646f21",
+      "new": "f05444696f73206465206f626a2e2076656e6369646f21"
+    },
+    {
+      "id": 551,
+      "old": "81a04d6f7374726172206f626a65746f73",
+      "new": "81a0566572206f626a65746f73"
+    },
+    {
+      "id": 635,
+      "old": "566f6c76657220616c206d617061206465206c612062617365",
+      "new": "566f6c7665722061206c612062617365"
+    },
+    {
+      "id": 636,
+      "old": "496e696369617220766f74616369f0436e2061206661766f72",
+      "new": "566f7461722061206661766f72"
+    },
+    {
+      "id": 637,
+      "old": "496e696369617220766f74616369f0436e20656e20636f6e747261",
+      "new": "566f74617220656e20636f6e747261"
+    },
+    {
+      "id": 673,
+      "old": "566173206120736f626f726e61722068616369f0416e646f746520706173617220706f7220656c2070726f706f6e656e74652e2053656c656363696f6e6120756e206f626a65746f",
+      "new": "456c69676520756e206f626a65746f207061726120736f626f726e617220656e206e6f6d6272652064656c2070726f706f6e656e7465"
+    },
+    {
+      "id": 690,
+      "old": "496e666c75656e6369612072657374616e74653a202533642070756e746f73",
+      "new": "496e666c75656e6369613a202533642070756e746f73"
+    },
+    {
+      "id": 910,
+      "old": "4e6f2068617920616375736163696f6e6573",
+      "new": "53696e20616375736163696f6e6573"
+    },
+    {
+      "id": 1091,
+      "old": "416e7465636564656e7465732070656e616c6573206163756d756c61646f73",
+      "new": "416e7465636564656e7465732070656e616c6573"
+    }
+  ],
+  "pmf": "0ef9e5773d5a102cee7753216af654de7b88f22798b083940d0243832b050b93"
+}
