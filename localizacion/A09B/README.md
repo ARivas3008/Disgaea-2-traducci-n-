@@ -22,3 +22,6 @@ python build_b.py /ruta/A09A.xdelta /ruta/JP.iso /ruta/A09A.iso A09B.xdelta A09B
 python qa_b.py /ruta/A09A.iso A09B.iso
 ```
 Las cuatro salidas binarias intermedias fueron reproducidas independientemente, byte por byte. El delta reconstruye el destino con SHA-256 ffed31f8f4fcca3a75f2edae718c94d3bf9235f1dcb4ff7fe07cff0158d6e421.
+
+## Validación PPSSPP complementaria
+La ISO entregable arrancó y reprodujo la introducción subtitulada incluida su parte musical; la captura 0133 muestra un fotograma de esa parte. La ejecución cronometrada no llegó al menú en esa configuración de renderizado por software. Para verificar específicamente START y el ejecutable, se produjo una ISO **de prueba local no entregada**, únicamente sustituyendo MOV00 por un PMF válido más corto y su tamaño ISO. Los archivos START y EBOOT eran exactamente los del destino A09B. En PPSSPP 1.20.4 llegó al menú con Empezar / Continuar / Opciones correctos (captura 0026), sin reproducir la regresión de A09A. Esto no es una prueba de la duración completa del vídeo en el destino ni de las pantallas de combate/Asamblea. El MOV00 de la ISO entregable permanece íntegro e idéntico a A09A.
