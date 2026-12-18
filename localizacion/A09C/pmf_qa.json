@@ -1,0 +1,10 @@
+{
+  "frames": 3300,
+  "audio_sectors": 886,
+  "pts_exact": true,
+  "sps_unique": 1,
+  "length_seconds": 110.11,
+  "native_video_pes_checked": 6814,
+  "sha_original": "e0abe4bb6f8070268dd89eed2a86d2efd171f751db60e936b9731e6a93183752",
+  "sha_final": "0ef9e5773d5a102cee7753216af654de7b88f22798b083940d0243832b050b93"
+}
