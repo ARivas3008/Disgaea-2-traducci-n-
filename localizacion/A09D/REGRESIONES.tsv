@@ -1,0 +1,16 @@
+incidencia	solucion acumulativa	comprobacion A09D	pendiente
+Carteles que no aparecen, animación por letra, fuente, posición y azul	A08P/Q base de usuario; preservar render y paletas	Cinco cambios A08Q intactos; fuentes y texturas aprobadas idénticas A09C	escenas de activación/animación en combate, no garantía global
+Confirmación Cancelar desborda	A08Q y A09D: marco 165px y control original Confirmar/Cancelar; ajuste etiquetas almacén	14 instrucciones verificadas; auditoría conservadora cero candidatos	prueba compra/venta y todos estados de confirmación en juego
+Tienda R+L sustituir por cuadrado	A08Q configuración retenida	Cinco palabras A08P→Q preservadas	prueba física y navegación de tienda
+Primer panel aparece una línea y luego normal	Intervenciones previas, mantener rutinas	58 instrucciones A09B/C/D y base A08Q verificadas	medir transición frame a frame y confirmar causa específica
+Asamblea texto/porcentaje superpuestos y Aprobación minúscula	A09B títulos condensados y A09D DB569+puntero	Aprobación 87% en imagen PPSSPP; maná 79649 y costes visibles	propuestas y votación completas en otras rutas
+Bajada de FPS 60→20	A08T caché FIFO 16 ranuras, sin llamadas adicionales por frame	2120 bytes idénticos, sin modificar lógica de FPS	prueba controlada de rendimiento en Android y PSP; render software no comparable
+Menú y teclado japoneses / control círculo ausente	A08U geometría y glifos nativos, conservar	mismas instrucciones de teclado, charmake y fuentes idénticos	prueba de todas las páginas de teclado y alta de personaje
+Rendirse→Salir	A08U literal compartido ID118	menú Salir PPSSPP y DB118 exacta; sin opción Rendirse en DB	diálogos narrativos no sustituidos indiscriminadamente
+Nombres geográficos fuera de marco	A08U lista/mapas 233 px, fit de títulos, A09D fila enemigos	53 cambios de A08U: 47 intactos, 6 sustituidos sólo por Ordenar de A09C; 271 sitios directos sin candidato	prueba en pantalla de mapas largos y DLC
+Ordenar nombres, ancho y valores	A08U y A09C lista derecha 273, columna 374, barra 456; NV/PV en A09D	PPSSPP nivel 385, PV 172497 visible, criterio Por PV	prueba de scroll y orden manual, otros personajes
+Cartel DAÑO TOTAL estirado y dígitos lejos	A09B separó H=24 de X=102; columna x205; A09C compensó altura DAÑO	Preservación de sys5 y palabras MIPS acumuladas, geometría estática	falta combate real en esta salida y confirmación de tamaño visual
+CADENA/DE COLOR y paleta	A09B COLOR/CADENA en recortes originales con CLUT6	Textura state2 idéntica a A09C	escena Geocadena en PPSSPP
+Mundo de los Objetos cuadros reducidos	A09B marco 201px, cursor alineado; A09C aviso portal	Palabras MIPS previas exactas	escenas reales
+Recursos aprobados no integrados y variantes TV/Asamblea/créditos	Integración A08V/Y/A09A/B y 51 planos A09D	Paleta y UV intactas; 3486 planos revisados, cero duplicados exactos pendientes	logotipo principal, señales y caligrafías dudosas, variantes cromáticas en juego
+Primer PMF se corta al comenzar canción	A09C SPS uniforme, DTS y PTS consistentes	MOV00 110.361 s hasta sceMpegFinish en PPSSPP y menú operativo; 9 PMF intactos	Android del usuario
