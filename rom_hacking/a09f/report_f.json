@@ -1,0 +1,509 @@
+{
+  "edits": {
+    "mips": [
+      {
+        "address": "0x88d03ac",
+        "before": "0xe2448e8",
+        "after": "0xe2448a0",
+        "reason": "Use exact proportional width for centered header"
+      },
+      {
+        "address": "0x88ddfe4",
+        "before": "0xe2448e8",
+        "after": "0xe2448a0",
+        "reason": "Use exact proportional width for centered header"
+      },
+      {
+        "address": "0x891ba08",
+        "before": "0xe2448e8",
+        "after": "0xe2448a0",
+        "reason": "Use exact proportional width for centered header"
+      },
+      {
+        "address": "0x891ba74",
+        "before": "0xe2448e8",
+        "after": "0xe2448a0",
+        "reason": "Use exact proportional width for centered header"
+      },
+      {
+        "address": "0x893d13c",
+        "before": "0xe2448e8",
+        "after": "0xe2448a0",
+        "reason": "Use exact proportional width for centered header"
+      },
+      {
+        "address": "0x893d9f0",
+        "before": "0xe2448e8",
+        "after": "0xe2448a0",
+        "reason": "Use exact proportional width for centered header"
+      },
+      {
+        "address": "0x894d188",
+        "before": "0xe2448e8",
+        "after": "0xe2448a0",
+        "reason": "Use exact proportional width for centered header"
+      },
+      {
+        "address": "0x894d1f8",
+        "before": "0xe2448e8",
+        "after": "0xe2448a0",
+        "reason": "Use exact proportional width for centered header"
+      },
+      {
+        "address": "0x89553ec",
+        "before": "0xe2448e8",
+        "after": "0xe2448a0",
+        "reason": "Use exact proportional width for centered header"
+      },
+      {
+        "address": "0x895545c",
+        "before": "0xe2448e8",
+        "after": "0xe2448a0",
+        "reason": "Use exact proportional width for centered header"
+      },
+      {
+        "address": "0x8956914",
+        "before": "0xe2448e8",
+        "after": "0xe2448a0",
+        "reason": "Use exact proportional width for centered header"
+      },
+      {
+        "address": "0x8956984",
+        "before": "0xe2448e8",
+        "after": "0xe2448a0",
+        "reason": "Use exact proportional width for centered header"
+      },
+      {
+        "address": "0x89584c4",
+        "before": "0xe2448e8",
+        "after": "0xe2448a0",
+        "reason": "Use exact proportional width for centered header"
+      },
+      {
+        "address": "0x8958534",
+        "before": "0xe2448e8",
+        "after": "0xe2448a0",
+        "reason": "Use exact proportional width for centered header"
+      },
+      {
+        "address": "0x890e9dc",
+        "before": "0x2407015a",
+        "after": "0x240701ba",
+        "reason": "Description pane width 346 -> 442 (native screen right margin)"
+      },
+      {
+        "address": "0x890e9fc",
+        "before": "0x24070154",
+        "after": "0x240701b4",
+        "reason": "Description title inner width 340 -> 436"
+      },
+      {
+        "address": "0x890ea70",
+        "before": "0xe22a138",
+        "after": "0xe351d07",
+        "reason": "Fit only descriptions exceeding 426px in expanded unit pane"
+      },
+      {
+        "address": "0x890eaa0",
+        "before": "0xe22a138",
+        "after": "0xe351d07",
+        "reason": "Fit only descriptions exceeding 426px in expanded unit pane"
+      },
+      {
+        "address": "0x890ead0",
+        "before": "0xe22a138",
+        "after": "0xe351d07",
+        "reason": "Fit only descriptions exceeding 426px in expanded unit pane"
+      },
+      {
+        "address": "0x890eb98",
+        "before": "0xe22a138",
+        "after": "0xe351d09",
+        "reason": "Fit auxiliary unit description rows in original 346px panes"
+      },
+      {
+        "address": "0x890ec60",
+        "before": "0xe22a138",
+        "after": "0xe351d09",
+        "reason": "Fit auxiliary unit description rows in original 346px panes"
+      },
+      {
+        "address": "0x8911638",
+        "before": "0xe22a138",
+        "after": "0xe351d07",
+        "reason": "Fit help text in verified 442px bars; reserve side margins"
+      },
+      {
+        "address": "0x89116a4",
+        "before": "0xe22a138",
+        "after": "0xe351d07",
+        "reason": "Fit help text in verified 442px bars; reserve side margins"
+      },
+      {
+        "address": "0x8911720",
+        "before": "0xe22a138",
+        "after": "0xe351d07",
+        "reason": "Fit help text in verified 442px bars; reserve side margins"
+      },
+      {
+        "address": "0x8911794",
+        "before": "0xe22a138",
+        "after": "0xe351d07",
+        "reason": "Fit help text in verified 442px bars; reserve side margins"
+      },
+      {
+        "address": "0x890daf8",
+        "before": "0xe22a138",
+        "after": "0xe351d05",
+        "reason": "Fit technique names before their progress/gauge column"
+      },
+      {
+        "address": "0x8910a98",
+        "before": "0xe22a138",
+        "after": "0xe351d03",
+        "reason": "Fit specialist name, preserve independent count column"
+      },
+      {
+        "address": "0x8910ac8",
+        "before": "0xe22a138",
+        "after": "0xe351d03",
+        "reason": "Fit specialist name, preserve independent count column"
+      }
+    ],
+    "terminology": [
+      {
+        "resource": "EBOOT.BIN",
+        "offset": "0x21bf98",
+        "term": "LV->NV"
+      },
+      {
+        "resource": "EBOOT.BIN",
+        "offset": "0x29d798",
+        "term": "LV->NV"
+      },
+      {
+        "resource": "EBOOT.BIN",
+        "offset": "0x22b200",
+        "term": "COUNTER->CONTRA"
+      },
+      {
+        "resource": "EBOOT.BIN",
+        "offset": "0x2aca00",
+        "term": "COUNTER->CONTRA"
+      },
+      {
+        "resource": "InProgramTxtDB.dat",
+        "id": 257,
+        "term": "LV->NV",
+        "count": 1
+      },
+      {
+        "resource": "InProgramTxtDB.dat",
+        "id": 422,
+        "term": "LV->NV",
+        "count": 1
+      },
+      {
+        "resource": "InProgramTxtDB.dat",
+        "id": 592,
+        "term": "LV->NV",
+        "count": 1
+      },
+      {
+        "resource": "InProgramTxtDB.dat",
+        "id": 750,
+        "term": "LV->NV",
+        "count": 1
+      },
+      {
+        "resource": "InProgramTxtDB.dat",
+        "id": 751,
+        "term": "LV->NV",
+        "count": 1
+      },
+      {
+        "resource": "InProgramTxtDB.dat",
+        "id": 752,
+        "term": "LV->NV",
+        "count": 1
+      },
+      {
+        "resource": "InProgramTxtDB.dat",
+        "id": 820,
+        "term": "LV->NV",
+        "count": 1
+      },
+      {
+        "resource": "judgment.dat",
+        "offset": "0x1c",
+        "term": "LV->NV",
+        "count": 1
+      },
+      {
+        "resource": "judgment.dat",
+        "offset": "0x261",
+        "term": "LV->NV",
+        "count": 1
+      },
+      {
+        "resource": "judgment.dat",
+        "offset": "0x4a4",
+        "term": "LV->NV",
+        "count": 1
+      }
+    ],
+    "helper_bytes": 1864,
+    "helper_entries": {
+      "item_header": "0x8d47370",
+      "item_fit": "0x8d4740c",
+      "list_fit": "0x8d47414",
+      "wide_fit": "0x8d4741c",
+      "short_fit": "0x8d47424",
+      "common": "0x8d4742c",
+      "lookup": "0x8d47544",
+      "direct": "0x8d47580",
+      "scale": "0x8d4758c",
+      "restore": "0x8d475b0",
+      "table": "0x8d475dc"
+    },
+    "table_entries": 993,
+    "narrow_names": {
+      "item_callers": 7,
+      "skill_callers": 1,
+      "cap": 120
+    },
+    "specialist_callers": 2,
+    "preserved": "all graphic assets and unaffected text remain unchanged; EBOOT, START_JP and START_VM only"
+  },
+  "patches": [
+    {
+      "offset": 859888640,
+      "length": 1,
+      "before": "e6f207509afa3908da116ce61a7576954248d9fe64a3c652b493cca57ce36e2e",
+      "after": "c19a797fa1fd590cd2e5b42d1cf5f246e29b91684e2f87404b81dc345c7a56a0"
+    },
+    {
+      "offset": 859945016,
+      "length": 1,
+      "before": "e6f207509afa3908da116ce61a7576954248d9fe64a3c652b493cca57ce36e2e",
+      "after": "c19a797fa1fd590cd2e5b42d1cf5f246e29b91684e2f87404b81dc345c7a56a0"
+    },
+    {
+      "offset": 860140364,
+      "length": 3,
+      "before": "34ae26645a69da5769f7f41b7da05b45bc30b9010097c58b774051e1d1547474",
+      "after": "70352b9f5992058c63a932f0d68a7d5f0ba4bb2da512fd7da16e445875d6b1f2"
+    },
+    {
+      "offset": 860144176,
+      "length": 1,
+      "before": "bbeebd879e1dff6918546dc0c179fdde505f2a21591c9a9c96e36b054ec5af83",
+      "after": "281c93990bac2c69cf372c9a3b66c406c86cca826d6407b68e644da22eef8186"
+    },
+    {
+      "offset": 860144208,
+      "length": 1,
+      "before": "e632b7095b0bf32c260fa4c539e9fd7b852d0de454e9be26f24d0d6f91d069d3",
+      "after": "27952171c7fcdf0ddc765ab4f4e1c537cb29e5e533d57b3456257ee785c81711"
+    },
+    {
+      "offset": 860144324,
+      "length": 3,
+      "before": "34ae26645a69da5769f7f41b7da05b45bc30b9010097c58b774051e1d1547474",
+      "after": "95c475f0c2c7ad5056ad3aad910b892b60776e723d26127064ec9768f3da5c2d"
+    },
+    {
+      "offset": 860144372,
+      "length": 3,
+      "before": "34ae26645a69da5769f7f41b7da05b45bc30b9010097c58b774051e1d1547474",
+      "after": "95c475f0c2c7ad5056ad3aad910b892b60776e723d26127064ec9768f3da5c2d"
+    },
+    {
+      "offset": 860144420,
+      "length": 3,
+      "before": "34ae26645a69da5769f7f41b7da05b45bc30b9010097c58b774051e1d1547474",
+      "after": "95c475f0c2c7ad5056ad3aad910b892b60776e723d26127064ec9768f3da5c2d"
+    },
+    {
+      "offset": 860144620,
+      "length": 3,
+      "before": "34ae26645a69da5769f7f41b7da05b45bc30b9010097c58b774051e1d1547474",
+      "after": "a7b8e2b963c9aa6b00dee2c455b400f8b886d54373b61396de09bcd77b210fd2"
+    },
+    {
+      "offset": 860144820,
+      "length": 3,
+      "before": "34ae26645a69da5769f7f41b7da05b45bc30b9010097c58b774051e1d1547474",
+      "after": "a7b8e2b963c9aa6b00dee2c455b400f8b886d54373b61396de09bcd77b210fd2"
+    },
+    {
+      "offset": 860152556,
+      "length": 3,
+      "before": "34ae26645a69da5769f7f41b7da05b45bc30b9010097c58b774051e1d1547474",
+      "after": "f115cdbd0dbb33b5d9dc1592633d764320af69945c01dc66d7f776047cde617a"
+    },
+    {
+      "offset": 860152604,
+      "length": 3,
+      "before": "34ae26645a69da5769f7f41b7da05b45bc30b9010097c58b774051e1d1547474",
+      "after": "f115cdbd0dbb33b5d9dc1592633d764320af69945c01dc66d7f776047cde617a"
+    },
+    {
+      "offset": 860155532,
+      "length": 3,
+      "before": "34ae26645a69da5769f7f41b7da05b45bc30b9010097c58b774051e1d1547474",
+      "after": "95c475f0c2c7ad5056ad3aad910b892b60776e723d26127064ec9768f3da5c2d"
+    },
+    {
+      "offset": 860155640,
+      "length": 3,
+      "before": "34ae26645a69da5769f7f41b7da05b45bc30b9010097c58b774051e1d1547474",
+      "after": "95c475f0c2c7ad5056ad3aad910b892b60776e723d26127064ec9768f3da5c2d"
+    },
+    {
+      "offset": 860155764,
+      "length": 3,
+      "before": "34ae26645a69da5769f7f41b7da05b45bc30b9010097c58b774051e1d1547474",
+      "after": "95c475f0c2c7ad5056ad3aad910b892b60776e723d26127064ec9768f3da5c2d"
+    },
+    {
+      "offset": 860155880,
+      "length": 3,
+      "before": "34ae26645a69da5769f7f41b7da05b45bc30b9010097c58b774051e1d1547474",
+      "after": "95c475f0c2c7ad5056ad3aad910b892b60776e723d26127064ec9768f3da5c2d"
+    },
+    {
+      "offset": 860197468,
+      "length": 1,
+      "before": "e6f207509afa3908da116ce61a7576954248d9fe64a3c652b493cca57ce36e2e",
+      "after": "c19a797fa1fd590cd2e5b42d1cf5f246e29b91684e2f87404b81dc345c7a56a0"
+    },
+    {
+      "offset": 860197576,
+      "length": 1,
+      "before": "e6f207509afa3908da116ce61a7576954248d9fe64a3c652b493cca57ce36e2e",
+      "after": "c19a797fa1fd590cd2e5b42d1cf5f246e29b91684e2f87404b81dc345c7a56a0"
+    },
+    {
+      "offset": 860334480,
+      "length": 1,
+      "before": "e6f207509afa3908da116ce61a7576954248d9fe64a3c652b493cca57ce36e2e",
+      "after": "c19a797fa1fd590cd2e5b42d1cf5f246e29b91684e2f87404b81dc345c7a56a0"
+    },
+    {
+      "offset": 860336708,
+      "length": 1,
+      "before": "e6f207509afa3908da116ce61a7576954248d9fe64a3c652b493cca57ce36e2e",
+      "after": "c19a797fa1fd590cd2e5b42d1cf5f246e29b91684e2f87404b81dc345c7a56a0"
+    },
+    {
+      "offset": 860400092,
+      "length": 1,
+      "before": "e6f207509afa3908da116ce61a7576954248d9fe64a3c652b493cca57ce36e2e",
+      "after": "c19a797fa1fd590cd2e5b42d1cf5f246e29b91684e2f87404b81dc345c7a56a0"
+    },
+    {
+      "offset": 860400204,
+      "length": 1,
+      "before": "e6f207509afa3908da116ce61a7576954248d9fe64a3c652b493cca57ce36e2e",
+      "after": "c19a797fa1fd590cd2e5b42d1cf5f246e29b91684e2f87404b81dc345c7a56a0"
+    },
+    {
+      "offset": 860433472,
+      "length": 1,
+      "before": "e6f207509afa3908da116ce61a7576954248d9fe64a3c652b493cca57ce36e2e",
+      "after": "c19a797fa1fd590cd2e5b42d1cf5f246e29b91684e2f87404b81dc345c7a56a0"
+    },
+    {
+      "offset": 860433584,
+      "length": 1,
+      "before": "e6f207509afa3908da116ce61a7576954248d9fe64a3c652b493cca57ce36e2e",
+      "after": "c19a797fa1fd590cd2e5b42d1cf5f246e29b91684e2f87404b81dc345c7a56a0"
+    },
+    {
+      "offset": 860438888,
+      "length": 1,
+      "before": "e6f207509afa3908da116ce61a7576954248d9fe64a3c652b493cca57ce36e2e",
+      "after": "c19a797fa1fd590cd2e5b42d1cf5f246e29b91684e2f87404b81dc345c7a56a0"
+    },
+    {
+      "offset": 860439000,
+      "length": 1,
+      "before": "e6f207509afa3908da116ce61a7576954248d9fe64a3c652b493cca57ce36e2e",
+      "after": "c19a797fa1fd590cd2e5b42d1cf5f246e29b91684e2f87404b81dc345c7a56a0"
+    },
+    {
+      "offset": 860445976,
+      "length": 1,
+      "before": "e6f207509afa3908da116ce61a7576954248d9fe64a3c652b493cca57ce36e2e",
+      "after": "c19a797fa1fd590cd2e5b42d1cf5f246e29b91684e2f87404b81dc345c7a56a0"
+    },
+    {
+      "offset": 860446088,
+      "length": 1,
+      "before": "e6f207509afa3908da116ce61a7576954248d9fe64a3c652b493cca57ce36e2e",
+      "after": "c19a797fa1fd590cd2e5b42d1cf5f246e29b91684e2f87404b81dc345c7a56a0"
+    },
+    {
+      "offset": 861263768,
+      "length": 1,
+      "before": "72dfcfb0c470ac255cde83fb8fe38de8a128188e03ea5ba5b2a93adbea1062fa",
+      "after": "8ce86a6ae65d3692e7305e2c58ac62eebd97d3d943e093f577da25c36988246b"
+    },
+    {
+      "offset": 861325855,
+      "length": 16,
+      "before": "fe3e3a98016731b14f720e9292a6b000a390c62fd8b7b615bf65b006f10072a1",
+      "after": "e777388e2016bfdd83eae1791eb0da9d04dd64dd6367260fb9847f7caf139dca"
+    },
+    {
+      "offset": 861794200,
+      "length": 1,
+      "before": "72dfcfb0c470ac255cde83fb8fe38de8a128188e03ea5ba5b2a93adbea1062fa",
+      "after": "8ce86a6ae65d3692e7305e2c58ac62eebd97d3d943e093f577da25c36988246b"
+    },
+    {
+      "offset": 861856287,
+      "length": 16,
+      "before": "fe3e3a98016731b14f720e9292a6b000a390c62fd8b7b615bf65b006f10072a1",
+      "after": "e777388e2016bfdd83eae1791eb0da9d04dd64dd6367260fb9847f7caf139dca"
+    },
+    {
+      "offset": 862771196,
+      "length": 1850,
+      "before": "cb95e55f9a3cc5fb9462a9e0f352617a9fdc36dcef9dff914ebfc47829ba1af6",
+      "after": "b96f9f0092bd392f4f2b3282532621c4210ebbb57b5f621ef144a54f354de236"
+    },
+    {
+      "offset": 511639552,
+      "length": 4878314,
+      "before": "71706b08141cc245bca1975e1768cde6ab793388a5965d8cfc0b739cb2ef3d0b",
+      "after": "376bb5320de13a13ed85483d53d2767af3475409955b3e9c388677ac3d1c6eb5"
+    },
+    {
+      "offset": 52920,
+      "length": 8,
+      "before": "749b671879b9d3678dbcff0de411a9429074d06a11bf0b612bf17f87e2da533e",
+      "after": "749b671879b9d3678dbcff0de411a9429074d06a11bf0b612bf17f87e2da533e"
+    },
+    {
+      "offset": 518193152,
+      "length": 1394673,
+      "before": "bfa5cf9db61cdec3889a85bf9651ba7e0efd4d8c4c976105f6f8ce9384d3b73e",
+      "after": "3de7050d0a2db1fcb7642adc6c1854b94a71e4d1790dafcdca5b3122168e4329"
+    },
+    {
+      "offset": 53108,
+      "length": 8,
+      "before": "bc2e29b782394a871d76660fc18a595aa7c10341ca23303fa655d6486d2a56cf",
+      "after": "bc2e29b782394a871d76660fc18a595aa7c10341ca23303fa655d6486d2a56cf"
+    }
+  ],
+  "output": {
+    "sha256": "0eedcd308d4e6b6d4fa8958fea573ad90b0b5f1494b18837446ba1741f42466d",
+    "target_sha256": "1008547269a1b3892bf4dcf1090c74c430ab105eb9caa3c60b48741e0d9ed46f",
+    "target_bytes": 862797824,
+    "patch_bytes": 87039728,
+    "base": "5b5519758ee3eef2d4fa5e7ada1ed5297f25e5f3adeff1fad35a9b0f82de442d"
+  }
+}
