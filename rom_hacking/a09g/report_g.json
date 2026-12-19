@@ -1,0 +1,770 @@
+{
+  "edits": {
+    "graphics": [
+      {
+        "resource": "EBOOT.BIN embedded atlas 089759e0",
+        "palette_unchanged": true,
+        "pixels_changed": 14085,
+        "boxes": [
+          {
+            "rect": [
+              0,
+              88,
+              40,
+              16
+            ],
+            "text": "NV",
+            "native_glyphs": true
+          },
+          {
+            "rect": [
+              0,
+              104,
+              40,
+              16
+            ],
+            "text": "PV",
+            "native_glyphs": true
+          },
+          {
+            "rect": [
+              0,
+              120,
+              40,
+              16
+            ],
+            "text": "PH",
+            "native_glyphs": true
+          },
+          {
+            "rect": [
+              0,
+              136,
+              43,
+              16
+            ],
+            "text": "ATQ",
+            "native_glyphs": true
+          },
+          {
+            "rect": [
+              0,
+              168,
+              43,
+              16
+            ],
+            "text": "PRE",
+            "native_glyphs": true
+          },
+          {
+            "rect": [
+              0,
+              200,
+              43,
+              16
+            ],
+            "text": "VEL",
+            "native_glyphs": true
+          },
+          {
+            "rect": [
+              48,
+              104,
+              36,
+              16
+            ],
+            "text": "SL",
+            "native_glyphs": true
+          },
+          {
+            "rect": [
+              32,
+              24,
+              104,
+              28
+            ],
+            "text": "Fallo",
+            "raster_size": 27
+          },
+          {
+            "rect": [
+              0,
+              24,
+              28,
+              28
+            ],
+            "text": "\u00d710k",
+            "raster_size": 11
+          },
+          {
+            "rect": [
+              84,
+              88,
+              30,
+              32
+            ],
+            "text": "\u00d7100M",
+            "raster_size": 9
+          },
+          {
+            "rect": [
+              48,
+              136,
+              50,
+              16
+            ],
+            "text": "SIG.",
+            "raster_size": 15
+          },
+          {
+            "rect": [
+              104,
+              120,
+              152,
+              24
+            ],
+            "text": "Cargando...",
+            "raster_size": 23
+          },
+          {
+            "rect": [
+              48,
+              184,
+              62,
+              16
+            ],
+            "text": "Nivel",
+            "raster_size": 15
+          },
+          {
+            "rect": [
+              48,
+              200,
+              64,
+              16
+            ],
+            "text": "\u00a1SUBE!",
+            "raster_size": 14
+          },
+          {
+            "rect": [
+              48,
+              216,
+              68,
+              16
+            ],
+            "text": "\u00a1BAJA!",
+            "raster_size": 14
+          },
+          {
+            "rect": [
+              120,
+              208,
+              104,
+              16
+            ],
+            "text": "GUARDIA DEF",
+            "raster_size": 14
+          },
+          {
+            "rect": [
+              120,
+              224,
+              104,
+              16
+            ],
+            "text": "GUARDIA VEL",
+            "raster_size": 14
+          },
+          {
+            "rect": [
+              120,
+              240,
+              104,
+              16
+            ],
+            "text": "GUARDIA RES",
+            "raster_size": 14
+          }
+        ],
+        "before": "00b8f312c6f1e0f68b69beef130f4ccc52a16f963fa0e80fa6944df82365409a",
+        "after": "703be938f5b5eb72d48c48b4c2dccc1c04079d74299f65da453b4a23c5257588"
+      },
+      {
+        "resource": "wbg11.txp",
+        "rect": [
+          282,
+          122,
+          134,
+          21
+        ],
+        "subtitle": "D\u00edas del h\u00e9roe oscuro",
+        "source": "supplied USA title texture, no new art",
+        "local_pixels_changed": 1823,
+        "before": "d70ad4780d67367b501d7019e6a43fb303e5f1795d280b4bab42f8446ca7bff6",
+        "after": "ddcde0ac820a08f859626fd6a22a6d0692cf4c82d498645fc2a67bc597eda306",
+        "usa_sha256": "2358bbf9ba9e984b66e2d24b6559a81ec4e257a8fb8e309363150f2cadf1a3b4",
+        "palette": "original USA CLUT, no extra colors; JP linear storage flag retained"
+      }
+    ],
+    "terminology": {
+      "choice": "Extra Gain \u2192 Aprendizaje extra",
+      "reference": "en la \u00abBonificaciones\u00bb \u2192 en \u00abBonificaciones\u00bb",
+      "choice_count": 120,
+      "reference_count": 17,
+      "tables": [
+        {
+          "resource": "talk06_jp.dat",
+          "choice": 8,
+          "menu_reference": 1,
+          "records": 946,
+          "old_size": 138930,
+          "new_size": 139036
+        },
+        {
+          "resource": "talk10_jp.dat",
+          "choice": 8,
+          "menu_reference": 1,
+          "records": 942,
+          "old_size": 139947,
+          "new_size": 140053
+        },
+        {
+          "resource": "talk09_jp.dat",
+          "choice": 8,
+          "menu_reference": 1,
+          "records": 942,
+          "old_size": 138385,
+          "new_size": 138491
+        },
+        {
+          "resource": "talk08_jp.dat",
+          "choice": 8,
+          "menu_reference": 1,
+          "records": 936,
+          "old_size": 130296,
+          "new_size": 130402
+        },
+        {
+          "resource": "talk17_jp.dat",
+          "choice": 4,
+          "menu_reference": 1,
+          "records": 475,
+          "old_size": 104355,
+          "new_size": 104405
+        },
+        {
+          "resource": "talk20_jp.dat",
+          "choice": 4,
+          "menu_reference": 1,
+          "records": 464,
+          "old_size": 100883,
+          "new_size": 100933
+        },
+        {
+          "resource": "talk05_jp.dat",
+          "choice": 8,
+          "menu_reference": 1,
+          "records": 940,
+          "old_size": 130889,
+          "new_size": 130995
+        },
+        {
+          "resource": "talk18_jp.dat",
+          "choice": 4,
+          "menu_reference": 1,
+          "records": 463,
+          "old_size": 96005,
+          "new_size": 96055
+        },
+        {
+          "resource": "talk07_jp.dat",
+          "choice": 8,
+          "menu_reference": 1,
+          "records": 940,
+          "old_size": 133433,
+          "new_size": 133539
+        },
+        {
+          "resource": "talk11_jp.dat",
+          "choice": 8,
+          "menu_reference": 1,
+          "records": 942,
+          "old_size": 135089,
+          "new_size": 135195
+        },
+        {
+          "resource": "talk02_jp.dat",
+          "choice": 8,
+          "menu_reference": 1,
+          "records": 942,
+          "old_size": 133740,
+          "new_size": 133846
+        },
+        {
+          "resource": "talk19_jp.dat",
+          "choice": 4,
+          "menu_reference": 1,
+          "records": 463,
+          "old_size": 96517,
+          "new_size": 96567
+        },
+        {
+          "resource": "talk03_jp.dat",
+          "choice": 8,
+          "menu_reference": 1,
+          "records": 946,
+          "old_size": 138016,
+          "new_size": 138122
+        },
+        {
+          "resource": "talk04_jp.dat",
+          "choice": 8,
+          "menu_reference": 1,
+          "records": 942,
+          "old_size": 135898,
+          "new_size": 136004
+        },
+        {
+          "resource": "talk12_jp.dat",
+          "choice": 8,
+          "menu_reference": 1,
+          "records": 952,
+          "old_size": 140261,
+          "new_size": 140367
+        },
+        {
+          "resource": "talk13_jp.dat",
+          "choice": 8,
+          "menu_reference": 1,
+          "records": 943,
+          "old_size": 131963,
+          "new_size": 132069
+        },
+        {
+          "resource": "talk01_jp.dat",
+          "choice": 8,
+          "menu_reference": 1,
+          "records": 970,
+          "old_size": 144490,
+          "new_size": 144596
+        }
+      ],
+      "unchanged": "event IDs, command bytes and all other messages"
+    },
+    "widths": {
+      "count": 14,
+      "native_maximum": 426,
+      "entries": [
+        {
+          "id": 1094,
+          "before_width": 437,
+          "after_width": 358,
+          "text": "Refuerza mucho a los monstruos de todo el mundo demon\u00edaco",
+          "control_preserved": false
+        },
+        {
+          "id": 1125,
+          "before_width": 469,
+          "after_width": 358,
+          "text": "Los Shura revelan su poder real (se sella al iniciar otro ciclo)",
+          "control_preserved": false
+        },
+        {
+          "id": 1341,
+          "before_width": 487,
+          "after_width": 407,
+          "text": "y combaten por orden del Tribunal Demon\u00edaco para expiar sus delitos.",
+          "control_preserved": false
+        },
+        {
+          "id": 1386,
+          "before_width": 438,
+          "after_width": 408,
+          "text": "Vienen de Paddle, aldea helada de monta\u00f1a habitada solo por mujeres.",
+          "control_preserved": false
+        },
+        {
+          "id": 1425,
+          "before_width": 480,
+          "after_width": 403,
+          "text": "sus aptitudes en vida, aunque su poder es limitado: fueron humanos.",
+          "control_preserved": false
+        },
+        {
+          "id": 1428,
+          "before_width": 466,
+          "after_width": 344,
+          "text": "Linaje exclusivamente femenino que con su belleza hechiza",
+          "control_preserved": false
+        },
+        {
+          "id": 1499,
+          "before_width": 433,
+          "after_width": 392,
+          "text": "los m\u00e1s longevos se hicieron gigantes por la bendici\u00f3n de la tierra.",
+          "control_preserved": false
+        },
+        {
+          "id": 1505,
+          "before_width": 430,
+          "after_width": 417,
+          "text": "Demonios superiores que aman la destrucci\u00f3n y el caos. Desde siempre",
+          "control_preserved": false
+        },
+        {
+          "id": 1512,
+          "before_width": 432,
+          "after_width": 358,
+          "text": "cuyos miembros rivalizan en poder con una deidad demon\u00edaca.",
+          "control_preserved": false
+        },
+        {
+          "id": 1518,
+          "before_width": 437,
+          "after_width": 363,
+          "text": "de combate ha aumentado mucho. Su inteligencia ha disminuido,",
+          "control_preserved": false
+        },
+        {
+          "id": 1552,
+          "before_width": 440,
+          "after_width": 406,
+          "text": "Una historia edificante de antigua tradici\u00f3n en el mundo demon\u00edaco",
+          "control_preserved": true
+        },
+        {
+          "id": 1556,
+          "before_width": 461,
+          "after_width": 423,
+          "text": "T\u00e9cnica Magichange: |Desata poder oscuro y asesta golpes sucesivos",
+          "control_preserved": true
+        },
+        {
+          "id": 1578,
+          "before_width": 467,
+          "after_width": 396,
+          "text": "Asagi lo pide. Volver\u00e1 a ser monstruo (unidad distinta de la humana).",
+          "control_preserved": false
+        },
+        {
+          "id": 1581,
+          "before_width": 461,
+          "after_width": 423,
+          "text": "La Fuerza de Defensa de la Tierra propone rescatar al h\u00e9roe terrestre.",
+          "control_preserved": false
+        }
+      ],
+      "note": "unchanged width helper: IDs 1094+ outside table and fixed slot, no cached width affected"
+    }
+  },
+  "patches": [
+    {
+      "offset": 860566068,
+      "length": 32768,
+      "before": "00b8f312c6f1e0f68b69beef130f4ccc52a16f963fa0e80fa6944df82365409a",
+      "after": "703be938f5b5eb72d48c48b4c2dccc1c04079d74299f65da453b4a23c5257588"
+    },
+    {
+      "offset": 521476096,
+      "length": 131600,
+      "before": "d70ad4780d67367b501d7019e6a43fb303e5f1795d280b4bab42f8446ca7bff6",
+      "after": "ddcde0ac820a08f859626fd6a22a6d0692cf4c82d498645fc2a67bc597eda306"
+    },
+    {
+      "offset": 508264500,
+      "length": 4,
+      "before": "4e2d9bb8920c871bd18333aec6daaf4416e74b00994a74985b3d7d481bebcbd3",
+      "after": "2155dc28de32fb305c43284e7010c005dc9f7f260351fb61d26323ee24eb8c7f"
+    },
+    {
+      "offset": 508266496,
+      "length": 139036,
+      "before": "214ee1a69a712babb986e1708248f3f5efb2a57b75822d453e8634c0373771e7",
+      "after": "6b8022c0de21a358d967645982ceb1e70ba016c3496b8ec0d5078c6b88ab5341"
+    },
+    {
+      "offset": 508264588,
+      "length": 4,
+      "before": "01ff345b8323695c8054826a8a0f9de0d2b243c05e48118771ae6c0fd4a1ee1e",
+      "after": "c08ee83fcf6587a247a3e266cf9e416764cfd79bcb05f5a39a77979a7e2f40e3"
+    },
+    {
+      "offset": 508481536,
+      "length": 140053,
+      "before": "c643a98bcf9d78498a6d14ec3b10fac64712c6af6021de50f02ab8a618751d75",
+      "after": "17b835a572386a7eaefc93414cf67f5f171cebb22a1c3e5a06b4634a253ad0f1"
+    },
+    {
+      "offset": 508264632,
+      "length": 4,
+      "before": "2b80d95d8d25cde47e0f388dbed181141e57cf405adf44198ca48b156093a212",
+      "after": "79847692a907b2bcfe6601c8a8e4dba840968ecaad47ee41f61d79d21c21032b"
+    },
+    {
+      "offset": 508667904,
+      "length": 138491,
+      "before": "212c5ccf9a9ee69b127c40393c34857794ac7ce85e259a8c3159c1d14b377137",
+      "after": "abac80a029a698b6b878ca7271598b0718d038f8f3de0e6f4e15dcb49dadc8b4"
+    },
+    {
+      "offset": 508264676,
+      "length": 4,
+      "before": "8cd332fbd8fb003353658174f766505d044cd7c29240014a3521b19d6cec3a87",
+      "after": "85b54c2ec477ec06a5017440559a8a395ad9123f298254a79979dc7090246048"
+    },
+    {
+      "offset": 508854272,
+      "length": 130402,
+      "before": "d742a19d97c19641a619d2b409b3df37e8d43a8d19ffb8a14d121f22a82542d5",
+      "after": "e04fb643ba644132f29fe43dec0db1a5a2bca9aed82b88a9278ef812305ae540"
+    },
+    {
+      "offset": 508264852,
+      "length": 4,
+      "before": "3c9b6fd27dfd94fd91e77c3aaef5d7a611bd2811ab09f00270803c042a92f195",
+      "after": "640af5bb83d620a2f33757292d1e0b941831c0143e5bdbd47f655cb9d9296ffb"
+    },
+    {
+      "offset": 509110272,
+      "length": 104405,
+      "before": "48dfbc7f86c1e2ee49b5435cd9c2fe5d42f6fc98c688aafa0d14229d96e074b2",
+      "after": "26b96f22a4f4d422dd7cb9f2e506fc837b6c363d6445d30c4548e6dcb3d76ef9"
+    },
+    {
+      "offset": 508264896,
+      "length": 4,
+      "before": "2e78f916db7cd7a7eb1e8c6bbf4b5678c1953c556500ea1e2f17eee1636c93e5",
+      "after": "58d4add08f44df14bb942773d39e4c7fa71178e0011a732a3081b83c9b67bd5f"
+    },
+    {
+      "offset": 509237248,
+      "length": 100933,
+      "before": "16b849741add7c6cb6223f88554fb8860acf65f63528aca64b187aa43f1ef4ae",
+      "after": "9be696b91eb9d09ca882897e5d4f646a4b343542cd17466b12d6c3199b60d411"
+    },
+    {
+      "offset": 508264940,
+      "length": 4,
+      "before": "ffd4f23ce732c2545e4aa7f101a678bab7afe8bc9c4dc0e76e327c787d902055",
+      "after": "46003a4dfbfac1e2552c4a5c520ba98bc4a3737bf5db653ea636a03a627db541"
+    },
+    {
+      "offset": 509362176,
+      "length": 130995,
+      "before": "45ce0df3315e62f73551ccbe36ab9f7934edbdb3e3586831845db5863edcf1d2",
+      "after": "81b14c476c5305010e5d33351102d92a2fad0ccc27df803f9ac06cc7217a2e68"
+    },
+    {
+      "offset": 508265028,
+      "length": 4,
+      "before": "b3648b5f3975420dc270279b89ce5528e4c4cc817621f8eac6a6e484c33e1967",
+      "after": "552657dda1845b336c62185da95f76e27bb820f5f194e36da9a8e7a17a87adbf"
+    },
+    {
+      "offset": 509577216,
+      "length": 96055,
+      "before": "cefd07bea63a5f222a6828e54cfa64730d3ce1a5bf297a6970ff32b2a801e095",
+      "after": "cd90abc54771718aaea9b7c51944fd13079167371792aa390aa75b1cb65c547b"
+    },
+    {
+      "offset": 508265160,
+      "length": 4,
+      "before": "2458ffc903af40ca7202e0278159ad376aa253d35bd0c5081ba744c91a249e44",
+      "after": "9b10d4404bb1468342e454418a2f560bebda1ae54f2929f146722c462396d973"
+    },
+    {
+      "offset": 509739008,
+      "length": 133539,
+      "before": "e8048fecd77801246b53990f617e4c9dcb44799cff19ff04ef3783f43d9f28f7",
+      "after": "832b88874a153aec02345bd50932f73135d51fc8a977d9957862380db61df924"
+    },
+    {
+      "offset": 508265248,
+      "length": 4,
+      "before": "39d295806d10fb448351d085fc4c76eda3c94f6bacab0c01410577f1c394afe6",
+      "after": "8dc4fae271b41b0e9dc516dab051ab99e46713514065fe17e9f25c99f789d15e"
+    },
+    {
+      "offset": 509947904,
+      "length": 135195,
+      "before": "9d455219e8b15e36ed6ac6fb9f0e9f0e0fcf60cedfc2118f854ec3b70c3f064e",
+      "after": "24e3c2a4f41762e2180db7e3d93a31583fb00fa7a9b05b0e8655feaaf20bee4c"
+    },
+    {
+      "offset": 508265336,
+      "length": 4,
+      "before": "7a340f3877310890ea0ad2d566197004ce79339c5236772034e8ac0057f163e7",
+      "after": "2d5c3105b9a7bf3c1c9128613e44c5eac150043c823847fb693bda2ca3bfaf24"
+    },
+    {
+      "offset": 510156800,
+      "length": 133846,
+      "before": "b74bdc68427d9ced66a484d7e30108f85f6cbfb4ba3fbb355ca7a1c753f07594",
+      "after": "5493d6de6df61a1d683048fb3bbb5ccc3ad7c0321b5df5e76fafdc5eac884758"
+    },
+    {
+      "offset": 508265380,
+      "length": 4,
+      "before": "65bf8c7458eeea27a45485748956dacea14aa5712fb5e6b4d8283035837708e2",
+      "after": "08db45d2848a463b57d4a37fca5726cd606877cba08ca26ac687d53750746ff5"
+    },
+    {
+      "offset": 510345216,
+      "length": 96567,
+      "before": "7e99a87b51e4f4ce63eb4cbae20a3e584df86a18a7f41182cf9c05a29863d6b0",
+      "after": "1bee646deb039ccea1fba14f4322af63758abb22084a18f0b13f52c03d205604"
+    },
+    {
+      "offset": 508265424,
+      "length": 4,
+      "before": "6043835ede0297a22cd5873b347264e23f50544916575766fedc91e50b892d38",
+      "after": "a0dbdf7fe23a9f0821f78da068d72bcca3f0964b837cf0da12ea9eae8a4fa587"
+    },
+    {
+      "offset": 510464000,
+      "length": 138122,
+      "before": "092d2667b1c8b1afe40a35a347d63a3a9f750d08c32c2dbf99069e60fa13970f",
+      "after": "676c297c81edf98b9b30d1857fc3483f7a688622d5e8121d4de263dd8d83831d"
+    },
+    {
+      "offset": 508265512,
+      "length": 4,
+      "before": "33e47cbe24d35f194853ed1cb4c6dafc1b5e7ab5f231abf1eb866663c528f31a",
+      "after": "3b5a65a6beec82f4e3bd40b6d60ede6a851a2b257ba73a41153c7d0626271d47"
+    },
+    {
+      "offset": 510683136,
+      "length": 136004,
+      "before": "49aecc2b88698363e75c0d460959394e21d405a42da21d39a93707662f8a3aec",
+      "after": "4c0d7ec88f9cf09342ee38923fa31b08a7bd76e16f41bab39af3c06b12969f90"
+    },
+    {
+      "offset": 508265556,
+      "length": 4,
+      "before": "68248165a9e7f8e41f32b6679836b3da72eb17115456237e763b8ace11290da0",
+      "after": "cf4628a74be452f97ec4df7a76161cc0a9636cf3a4f520588c39ee8035dba930"
+    },
+    {
+      "offset": 510873600,
+      "length": 140367,
+      "before": "b2bf475347c4cebaf4a229691f2698ac769cc0f79bb858d01b4aea68b8befeb7",
+      "after": "53c7d23db89c2c5f7aa7e4434cdd076e377af8036f71734207232fe7eb85556b"
+    },
+    {
+      "offset": 508265732,
+      "length": 4,
+      "before": "e5305de27402f1abcf40117d169fd09dfe6e73c386cef6d3db0bbef49bfef73c",
+      "after": "e8575b051249a8898b0f05185ac7c4e4772b6ba4256649c4cb65c93287fc954a"
+    },
+    {
+      "offset": 511133696,
+      "length": 132069,
+      "before": "dc5c95585fcdc5eb5c64f48649ee59a499126a95fd3c0c4802edf514b84bb3b8",
+      "after": "59f8542a64b9780202b74d416fcab00d0c58494dc169955e71d7cd11a49e26f1"
+    },
+    {
+      "offset": 508265952,
+      "length": 4,
+      "before": "d07feec979eb1af08a39847e1e887b5ff8035f1ea9d3363c7f217a982288c1e9",
+      "after": "5109fd53f0996e6dc253e7365940fa16ccaf45feea48eb0c3de78ff0c4e8b434"
+    },
+    {
+      "offset": 511424512,
+      "length": 144596,
+      "before": "4caf2693464199566818ab4378a7dacad6036ffcd3d360ce486b01220b682054",
+      "after": "db2f2b1c26a12674122bf461c66ea00a91d0ee261ba0942d7b4cd0824aee9ed3"
+    },
+    {
+      "offset": 860808864,
+      "length": 112,
+      "before": "d13a5d3b83c9a21d078c475bdf12ea4cb812a066df4435e99964a99c7c056890",
+      "after": "b9fb7e5349ea9edcda9dc8d07589011c7784c51d85f67ffc2c99fccc5b32efda"
+    },
+    {
+      "offset": 860812336,
+      "length": 112,
+      "before": "c9f30334d2f9e8cebe416ebabd5f5374334f4d77b8e0ab7a953b1634c0839185",
+      "after": "757ede3ffc60153ec7e593dc85965610aa6915361fca58a7d88ed8c07485f63f"
+    },
+    {
+      "offset": 860836528,
+      "length": 112,
+      "before": "e4fef3de18f4fda6f58c4f04ed5ad48b0a497fa089d49b51086ce8f0ebdb7842",
+      "after": "ec917dfdd994f818782b0397502d2a63a9e6bee34163ee1103fabe56af9c7629"
+    },
+    {
+      "offset": 860841568,
+      "length": 112,
+      "before": "11aa8d42620de1b0f495ab2ea29411dcd79d90543c5bc7d9c7967bf0a4eaad51",
+      "after": "fdf0e065030d0f0823d1b2b8f10a0fb68083979ed1512a89c9ae54378376f549"
+    },
+    {
+      "offset": 860845936,
+      "length": 112,
+      "before": "5e79a1b77a3379ab0e9bc3833989638847075b681a94ef0a8549c2afc4017580",
+      "after": "584bd4a9085f3621ac3135d47d89201e6fdd1e192bed40c8bfe8cfa713d50a2e"
+    },
+    {
+      "offset": 860846272,
+      "length": 112,
+      "before": "174fbe9b60ea333ce7b15af7064f230bf2cfc2c0eb143e1505ddaef012ecefc0",
+      "after": "609afec078666be587c9180e651dffad1afea088acaf301087525901220a41e3"
+    },
+    {
+      "offset": 860854224,
+      "length": 112,
+      "before": "57250b49ba8b3eff1ba245e22cbba64802a675ba7ea53a096a84e288aea26a51",
+      "after": "6304daa6f52820ec28b428aa2ede637f0c34d04ab40362f5c824d37f2ec8f2a8"
+    },
+    {
+      "offset": 860854896,
+      "length": 112,
+      "before": "d0a177fd6a6f52ebb1a5ed851b2bd970291a5aacdde14c63c1563d53ee65b26a",
+      "after": "ba079a74e46fe786590fe23e478f64917fb0eeaf8c41b54095b2b4a254775e15"
+    },
+    {
+      "offset": 860855680,
+      "length": 112,
+      "before": "f2db269c855ba88e28caff25e338f19f097fa2f23ba3d66837694baaf9f451bc",
+      "after": "a8ee8382afb956fcd6f944d1f7befef8f130cac39c524a9d22cb609a8cb43538"
+    },
+    {
+      "offset": 860856352,
+      "length": 112,
+      "before": "6e54d03d4848ec15c91a08246d96ada65b866154e91e92b4b558badb60681080",
+      "after": "568c33701c202d92f633e438edd9524f7055883671ffcce368132df1a31d95be"
+    },
+    {
+      "offset": 860860160,
+      "length": 112,
+      "before": "5df948b0fbd45caf3a53e2023ce949d4690e72f662d02b3e79ae438c2b97eb75",
+      "after": "1f882dfc8bd6751701737c8352064364ac31d938ffcc8c08a0bc78f4e8462e79"
+    },
+    {
+      "offset": 860860608,
+      "length": 112,
+      "before": "1656744cbe46e73f255889ce0f5844076c73ef3fd957f09b1a6e95a38045a484",
+      "after": "090255a059dbec2635cb3adeebb97439f69a996bb1b410fc9ac8db8813b49dda"
+    },
+    {
+      "offset": 860863072,
+      "length": 112,
+      "before": "d53f6ccacb1417847b4f9b7a59664a855fe4f5f7a004456e3c1d41acb036b95d",
+      "after": "55be67cbf1ecdf5000404017eea7630f754cf800d152a205247775edf3509d3e"
+    },
+    {
+      "offset": 860863408,
+      "length": 112,
+      "before": "0ef3456f76a69b89108ba0c519d6f682d0466791cb06b910c6302afe3e38c017",
+      "after": "c49504ee981a0169b51a967a69526ba0c3689be03dc41c4756341eae912ce0fd"
+    }
+  ],
+  "output": {
+    "sha256": "6aedb5264a7a805aac778d40f5a266ab3493a6096ab1b1b251a938a18e5f4083",
+    "target_sha256": "d0346e8083fb17c52ef7369f9db8738d12ed41f1b10593cf4c583b70cbc0125c",
+    "target_bytes": 862797824,
+    "patch_bytes": 87171339,
+    "base": "0eedcd308d4e6b6d4fa8958fea573ad90b0b5f1494b18837446ba1741f42466d"
+  }
+}
