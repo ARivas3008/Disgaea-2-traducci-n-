@@ -1,0 +1,459 @@
+{
+  "graphics": [
+    {
+      "resource": "EBOOT.BIN embedded atlas 089759e0",
+      "palette_unchanged": true,
+      "pixels_changed": 14085,
+      "boxes": [
+        {
+          "rect": [
+            0,
+            88,
+            40,
+            16
+          ],
+          "text": "NV",
+          "native_glyphs": true
+        },
+        {
+          "rect": [
+            0,
+            104,
+            40,
+            16
+          ],
+          "text": "PV",
+          "native_glyphs": true
+        },
+        {
+          "rect": [
+            0,
+            120,
+            40,
+            16
+          ],
+          "text": "PH",
+          "native_glyphs": true
+        },
+        {
+          "rect": [
+            0,
+            136,
+            43,
+            16
+          ],
+          "text": "ATQ",
+          "native_glyphs": true
+        },
+        {
+          "rect": [
+            0,
+            168,
+            43,
+            16
+          ],
+          "text": "PRE",
+          "native_glyphs": true
+        },
+        {
+          "rect": [
+            0,
+            200,
+            43,
+            16
+          ],
+          "text": "VEL",
+          "native_glyphs": true
+        },
+        {
+          "rect": [
+            48,
+            104,
+            36,
+            16
+          ],
+          "text": "SL",
+          "native_glyphs": true
+        },
+        {
+          "rect": [
+            32,
+            24,
+            104,
+            28
+          ],
+          "text": "Fallo",
+          "raster_size": 27
+        },
+        {
+          "rect": [
+            0,
+            24,
+            28,
+            28
+          ],
+          "text": "×10k",
+          "raster_size": 11
+        },
+        {
+          "rect": [
+            84,
+            88,
+            30,
+            32
+          ],
+          "text": "×100M",
+          "raster_size": 9
+        },
+        {
+          "rect": [
+            48,
+            136,
+            50,
+            16
+          ],
+          "text": "SIG.",
+          "raster_size": 15
+        },
+        {
+          "rect": [
+            104,
+            120,
+            152,
+            24
+          ],
+          "text": "Cargando...",
+          "raster_size": 23
+        },
+        {
+          "rect": [
+            48,
+            184,
+            62,
+            16
+          ],
+          "text": "Nivel",
+          "raster_size": 15
+        },
+        {
+          "rect": [
+            48,
+            200,
+            64,
+            16
+          ],
+          "text": "¡SUBE!",
+          "raster_size": 14
+        },
+        {
+          "rect": [
+            48,
+            216,
+            68,
+            16
+          ],
+          "text": "¡BAJA!",
+          "raster_size": 14
+        },
+        {
+          "rect": [
+            120,
+            208,
+            104,
+            16
+          ],
+          "text": "GUARDIA DEF",
+          "raster_size": 14
+        },
+        {
+          "rect": [
+            120,
+            224,
+            104,
+            16
+          ],
+          "text": "GUARDIA VEL",
+          "raster_size": 14
+        },
+        {
+          "rect": [
+            120,
+            240,
+            104,
+            16
+          ],
+          "text": "GUARDIA RES",
+          "raster_size": 14
+        }
+      ],
+      "before": "00b8f312c6f1e0f68b69beef130f4ccc52a16f963fa0e80fa6944df82365409a",
+      "after": "703be938f5b5eb72d48c48b4c2dccc1c04079d74299f65da453b4a23c5257588"
+    },
+    {
+      "resource": "wbg11.txp",
+      "rect": [
+        282,
+        122,
+        134,
+        21
+      ],
+      "subtitle": "Días del héroe oscuro",
+      "source": "supplied USA title texture, no new art",
+      "local_pixels_changed": 1823,
+      "before": "d70ad4780d67367b501d7019e6a43fb303e5f1795d280b4bab42f8446ca7bff6",
+      "after": "ddcde0ac820a08f859626fd6a22a6d0692cf4c82d498645fc2a67bc597eda306",
+      "usa_sha256": "2358bbf9ba9e984b66e2d24b6559a81ec4e257a8fb8e309363150f2cadf1a3b4",
+      "palette": "original USA CLUT, no extra colors; JP linear storage flag retained"
+    }
+  ],
+  "terminology": {
+    "choice": "Extra Gain → Aprendizaje extra",
+    "reference": "en la «Bonificaciones» → en «Bonificaciones»",
+    "choice_count": 120,
+    "reference_count": 17,
+    "tables": [
+      {
+        "resource": "talk06_jp.dat",
+        "choice": 8,
+        "menu_reference": 1,
+        "records": 946,
+        "old_size": 138930,
+        "new_size": 139036
+      },
+      {
+        "resource": "talk10_jp.dat",
+        "choice": 8,
+        "menu_reference": 1,
+        "records": 942,
+        "old_size": 139947,
+        "new_size": 140053
+      },
+      {
+        "resource": "talk09_jp.dat",
+        "choice": 8,
+        "menu_reference": 1,
+        "records": 942,
+        "old_size": 138385,
+        "new_size": 138491
+      },
+      {
+        "resource": "talk08_jp.dat",
+        "choice": 8,
+        "menu_reference": 1,
+        "records": 936,
+        "old_size": 130296,
+        "new_size": 130402
+      },
+      {
+        "resource": "talk17_jp.dat",
+        "choice": 4,
+        "menu_reference": 1,
+        "records": 475,
+        "old_size": 104355,
+        "new_size": 104405
+      },
+      {
+        "resource": "talk20_jp.dat",
+        "choice": 4,
+        "menu_reference": 1,
+        "records": 464,
+        "old_size": 100883,
+        "new_size": 100933
+      },
+      {
+        "resource": "talk05_jp.dat",
+        "choice": 8,
+        "menu_reference": 1,
+        "records": 940,
+        "old_size": 130889,
+        "new_size": 130995
+      },
+      {
+        "resource": "talk18_jp.dat",
+        "choice": 4,
+        "menu_reference": 1,
+        "records": 463,
+        "old_size": 96005,
+        "new_size": 96055
+      },
+      {
+        "resource": "talk07_jp.dat",
+        "choice": 8,
+        "menu_reference": 1,
+        "records": 940,
+        "old_size": 133433,
+        "new_size": 133539
+      },
+      {
+        "resource": "talk11_jp.dat",
+        "choice": 8,
+        "menu_reference": 1,
+        "records": 942,
+        "old_size": 135089,
+        "new_size": 135195
+      },
+      {
+        "resource": "talk02_jp.dat",
+        "choice": 8,
+        "menu_reference": 1,
+        "records": 942,
+        "old_size": 133740,
+        "new_size": 133846
+      },
+      {
+        "resource": "talk19_jp.dat",
+        "choice": 4,
+        "menu_reference": 1,
+        "records": 463,
+        "old_size": 96517,
+        "new_size": 96567
+      },
+      {
+        "resource": "talk03_jp.dat",
+        "choice": 8,
+        "menu_reference": 1,
+        "records": 946,
+        "old_size": 138016,
+        "new_size": 138122
+      },
+      {
+        "resource": "talk04_jp.dat",
+        "choice": 8,
+        "menu_reference": 1,
+        "records": 942,
+        "old_size": 135898,
+        "new_size": 136004
+      },
+      {
+        "resource": "talk12_jp.dat",
+        "choice": 8,
+        "menu_reference": 1,
+        "records": 952,
+        "old_size": 140261,
+        "new_size": 140367
+      },
+      {
+        "resource": "talk13_jp.dat",
+        "choice": 8,
+        "menu_reference": 1,
+        "records": 943,
+        "old_size": 131963,
+        "new_size": 132069
+      },
+      {
+        "resource": "talk01_jp.dat",
+        "choice": 8,
+        "menu_reference": 1,
+        "records": 970,
+        "old_size": 144490,
+        "new_size": 144596
+      }
+    ],
+    "unchanged": "event IDs, command bytes and all other messages"
+  },
+  "widths": {
+    "count": 14,
+    "native_maximum": 426,
+    "entries": [
+      {
+        "id": 1094,
+        "before_width": 437,
+        "after_width": 358,
+        "text": "Refuerza mucho a los monstruos de todo el mundo demoníaco",
+        "control_preserved": false
+      },
+      {
+        "id": 1125,
+        "before_width": 469,
+        "after_width": 358,
+        "text": "Los Shura revelan su poder real (se sella al iniciar otro ciclo)",
+        "control_preserved": false
+      },
+      {
+        "id": 1341,
+        "before_width": 487,
+        "after_width": 407,
+        "text": "y combaten por orden del Tribunal Demoníaco para expiar sus delitos.",
+        "control_preserved": false
+      },
+      {
+        "id": 1386,
+        "before_width": 438,
+        "after_width": 408,
+        "text": "Vienen de Paddle, aldea helada de montaña habitada solo por mujeres.",
+        "control_preserved": false
+      },
+      {
+        "id": 1425,
+        "before_width": 480,
+        "after_width": 403,
+        "text": "sus aptitudes en vida, aunque su poder es limitado: fueron humanos.",
+        "control_preserved": false
+      },
+      {
+        "id": 1428,
+        "before_width": 466,
+        "after_width": 344,
+        "text": "Linaje exclusivamente femenino que con su belleza hechiza",
+        "control_preserved": false
+      },
+      {
+        "id": 1499,
+        "before_width": 433,
+        "after_width": 392,
+        "text": "los más longevos se hicieron gigantes por la bendición de la tierra.",
+        "control_preserved": false
+      },
+      {
+        "id": 1505,
+        "before_width": 430,
+        "after_width": 417,
+        "text": "Demonios superiores que aman la destrucción y el caos. Desde siempre",
+        "control_preserved": false
+      },
+      {
+        "id": 1512,
+        "before_width": 432,
+        "after_width": 358,
+        "text": "cuyos miembros rivalizan en poder con una deidad demoníaca.",
+        "control_preserved": false
+      },
+      {
+        "id": 1518,
+        "before_width": 437,
+        "after_width": 363,
+        "text": "de combate ha aumentado mucho. Su inteligencia ha disminuido,",
+        "control_preserved": false
+      },
+      {
+        "id": 1552,
+        "before_width": 440,
+        "after_width": 406,
+        "text": "Una historia edificante de antigua tradición en el mundo demoníaco",
+        "control_preserved": true
+      },
+      {
+        "id": 1556,
+        "before_width": 461,
+        "after_width": 423,
+        "text": "Técnica Magichange: |Desata poder oscuro y asesta golpes sucesivos",
+        "control_preserved": true
+      },
+      {
+        "id": 1578,
+        "before_width": 467,
+        "after_width": 396,
+        "text": "Asagi lo pide. Volverá a ser monstruo (unidad distinta de la humana).",
+        "control_preserved": false
+      },
+      {
+        "id": 1581,
+        "before_width": 461,
+        "after_width": 423,
+        "text": "La Fuerza de Defensa de la Tierra propone rescatar al héroe terrestre.",
+        "control_preserved": false
+      }
+    ],
+    "note": "unchanged width helper: IDs 1094+ outside table and fixed slot, no cached width affected"
+  }
+}
