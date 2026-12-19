@@ -1,0 +1,54 @@
+# A09D — diagnóstico de regresiones reportadas en 12 capturas (2026-12-18)
+
+## Base y alcance
+Se reconstruyó A09D a partir de la ISO japonesa original ULJS00183 y el delta acumulativo existente. SHA-256 destino `716d1918cdbbfe3631b6a689c52f4314ea39ed59b36c78f7495bf1461e61a2c0`; original `afe3475c3754cf1fc4170798ee36213b4434d5c4c2e585b91e3917962a6ddc55`. Recuperadas también las fuentes A09B, A09C, A09D y la textura manual aportada p004_sys5.png (256×128; SHA-256 `bece7a20ef23197bfc4aca1bff078ca079afc2473363ed7072e86e871277b157`). No modificar los recursos aprobados ni usar IA para gráficos.
+
+Este lote es **diagnóstico estático y diseño de correcciones**, no un nuevo parche, ni una certificación de juego. Se verificaron bytes, índices, tamaños y determinadas instrucciones en la ISO A09D. Las 12 capturas son del usuario, no de una sesión nueva de PPSSPP.
+
+## 1. Terminología de sistema e instrucciones
+La interfaz gráfica aprobada muestra PV, PH, ATQ, DEF, INT, RES, PRE y VEL. La DB todavía contiene HP/SP/ATK/SPD/HIT (IDs 43,44,45,48,49); hospital 893,894,900, y los especialistas en HABIT.dat (incluidas entradas en offsets 0x48, 0x88, 0xc8, 0x188 y 0x1c8). El banco de EBOOT conserva referencias obsoletas del tutorial de robo y aprendizaje, y hospital, en diferentes copias de registros (por ejemplo 0x22df80 y 0x364080). El auditor identifica 218 candidatos a registros entre nueve fuentes, incluido EBOOT (114) y mitem (41). Es un inventario heurístico de cadenas candidatas, no una cuenta exacta de errores editoriales.
+
+| Sigla antigua | Sigla canónica |
+| --- | --- |
+| HP | PV |
+| SP | PH |
+| ATK | ATQ |
+| HIT | PRE |
+| SPD | VEL |
+| DEF / INT / RES | conservar |
+
+**Solución:** mantener una tabla canónica única de identificadores de sistemas/estadísticas; reconciliar los IDs de menú y los nombres citados en tutoriales, ayudas, especialistas, objetos, técnicas, hospital y propuestas. Las sustituciones de estas cinco siglas tienen igual longitud ASCII, pero deben aplicarse por registros de texto confirmados, no como reemplazo ciego de todo el ELF. Mantener las referencias a opciones tal como aparecen: p. ej. Guía de lucha, Iniciar ataque, Terminar turno, Personajes, Bonificaciones, Salir, Opciones. Auditar variantes de Adell/Axel y cada una de las cinco variantes START_JP de DLC para los 18 paquetes; no sobrescribir los miembros originales de cada variante. Verificar controles, terminadores, cantidad de entradas, índices, codificación y límites reales de memoria. Resolver cualquier nombre dudoso por la opción visible y el japonés, no con un término inventado.
+
+## 2. Opciones completas, sin abreviaciones innecesarias
+La opción de aprendizaje mostrada por el usuario está truncada artificialmente; usar «Aprender técnicas especiales», ancho superior aproximado 196 px con la tabla proporcional A09D frente a un cuadro visible de ~388 px. Localizar su registro nativo de elección (no se encontró una coincidencia simple en los miembros base examinados; verificar fuente alternativa / variante DLC). Conservar el control que activa la opción; expandir el límite efectivo por píxeles, no agrandar la fuente ni mutilar palabras. Auditar etiquetas que citan esa opción y revisar la denominación de Extra Gain respecto al glosario/menú; no cambiar nombres ya aprobados sin comprobar referencias.
+
+## 3. Lista de premios — causa localizada
+DB 907 («Lista de premios») dibujada en 0x0891db98. Coordenadas y marco: X=19, ancho 150. 0x0891db50 llama a 0x089123a0, que salta a 0x08912214, medidor antiguo que cuenta 15 px por carácter ASCII no-espacio y 7 px por espacio. Calcula 224 px y un origen X=-18 (fuera del cuadro). La cota de avance proporcional es 106 px, que cabe; X mínimo aproximado 41 con esa cota. Candidato local: sustituir SOLO la llamada de la cabecera en VA 0x0891db50, palabra 0x0e2448e8 → 0x0e2448a0 (jal 0x08912280, medidor proporcional existente), sin tocar DB, marcos ni cursores. Validar inicialización de la rutina proporcional en esa pantalla y anclaje antes de consolidar. Aplicar clamp al centro cuando sea necesario y corregir otros consumidores equivalentes identificados por escena; no sustituir indiscriminadamente todas las llamadas antiguas.
+
+## 4. Paneles/Geoefectos — cartel compacto
+Captura: los nombres de color y efecto comparten espacio sin separación; los porcentajes rebasan el marco. DB 318–325 colores: anchos superiores 28–52 px; DB 282–317 efectos: máximos hasta 260 px. «Rojo» 30 px, «Azul» 28 px, «Experiencia» 76 px y «Refuerzo enemigo» 116 px. El marco visible mide aproximadamente 188 px; por tanto dos columnas fijas japonesas son insuficientes. Propuesta: mantener X del marco, dar a color una zona de al menos 52 px, 6 px de separación; reservar ~55 px para signo y porcentaje como punto de partida, medir la cifra con el renderizador real, y anclarla al borde derecho. Ampliar el marco dinámicamente (objetivo inicial ~260 px para los casos de la captura), sin invadir el menú de batalla de la derecha. Con efectos más largos, permitir una fila adicional/envolvimiento o una variante compacta coherente SOLO si no caben; mantener el nombre completo en la ayuda. Dibujar fila y fondo antes de los textos, no superponer color y efecto. Falta identificar y probar el dibujante exacto de esta modalidad; no hay offsets de parche aprobados.
+
+## 5. Cuadro de descripción de unidad
+En la captura de Adell la segunda fila desborda lateralmente, aunque las otras filas caben. La segunda cadena se localizó en EBOOT offset 0x18fee0: cota de avance 468 px, mientras el marco visible dispone de aproximadamente 330 px útiles. Reagrupar el texto por palabras, medir con el medidor proporcional e introducir una cuarta fila si hace falta, ajustando la altura del marco o su anchura sin tapar el resto de UI. Preservar todos los rasgos y el efecto de la habilidad; no eliminar información. Auditar todas las fichas por su presupuesto de píxeles, incluidos nombres largos y DLC.
+
+## 6. DAÑO: causa doble confirmada
+Historial: edits_b.py A09B redimensiona con NEAREST los índices de las 18 filas (comprime la tilde 6→4 y cambia capitales 12→14); edits_c.py A09C eleva Y 236→231 y agranda el destino 24→28 para compensar el recorte. A09D mantiene ambas. La geometría efectiva de TOTAL es UV 120×18 → destino 90×24; DAÑO UV 104×18 → 78×28. Escalas horizontales 0,75 iguales, verticales 1,333 y 1,556 distintas. No corregir el defecto con otro resize.
+La verdadera textura manual de daño es p004_sys5.png; p003_sys2.png corresponde a controles/estadísticas. En la manual el área de DAÑO ocupa aproximadamente X=98..197, Y=67..93 (100×27), con capitales de 14 filas y tilde separada; TOTAL también tiene capitales de 14 filas. La imagen de A09D tiene 12 filas blancas principales en DAÑO. **Solución:** volver al recorte manual sin alterar tamaño de píxel ni máscara; cuantizar sólo a índices CLUT compatibles, no filtrar ni inventar píxeles. Conservar paletas. Reubicar/reservar el rectángulo de 100×27 y ajustar las UV correspondientes; no forzar la palabra a entrar en el rectángulo antiguo de 104×18. Como el espacio del atlas está ocupado, cotejar las llamadas de `dm`, turno, COMBO y TOTAL antes de reubicar sus UV; no pisar ningún sprite. Usar misma escala horizontal y vertical que TOTAL (candidato nominal 75×36 para la celda 100×27 con la geometría actual) y alinear la línea de base de las mayúsculas, comprobando que la tilde no invada la primera fila. Mantener la columna de resultados X=205 aprobada y probar los dos rótulos ATAQUES / COMBO en batalla; comparar captura nativa 480×272 sin CRT ni postprocesado. No se instaló esta corrección en A09D.
+
+## 7. Corona de rareza
+En inventario/almacén el indicador de rareza se solapa con el texto de especialista. No resolver pintando sobre el atlas (el sprite debe seguir siendo el mismo). Identificar el draw call de la corona con objeto de rareza normal, rara y legendaria y comparar el JP original y A09D. Reservar una columna visual a la derecha del rótulo que corresponda en la fila, con espacio antes de su cifra; el texto deberá terminar antes de la columna de icono, y la corona no interceptar número, nombre ni borde. Si se trata de un icono de rareza del objeto y no del especialista, anclarlo a la derecha del nombre del objeto dentro del panel correspondiente. Determinarlo mediante escena original, no adivinar el anclaje.
+
+## 8. MV con transparencia y sombreado de cuadros
+Se cotejó number.txp japonés y el de A09D: el recorte MV (0,144,36,12) tiene exactamente los mismos índices de píxel y cabecera/CLUT idénticas. Por tanto no alterar el glifo ni toda la transparencia de la textura: comprobar la geometría del rectángulo negro que sirve de fondo y el modo de mezcla / clipping. Mantener 0 transparente fuera del dibujo para no crear rectángulos sobre otros sprites. La ficha debe sombrear TODO el interior del panel, incluyendo MV, nombres/estadísticas, y la zona que se ve con color normal; dibujar el fondo/sombra antes de iconos y texto y sin afectar el mapa exterior. Diferenciar el fondo negro opaco del campo MV del fondo oscuro semitransparente de la ficha, según la referencia original. Comparar con fondos claros y oscuros de la ISO original; comprobar bordes completos y que la opacidad no tape información. Falta determinar el draw call exacto y verificar en emulador.
+
+## QA obligatoria antes de cualquier parche nuevo
+- Reconstruir desde A09D y entregar delta/instalador acumulativo desde hash JP, no un parche incremental de usuario.
+- Preservar fuente, vídeo MOV00 íntegro, recursos manuales, coordenadas ya aprobadas, selección, tabulaciones y caché de 16 ranuras. DLC opcionales, sincronizar sin sustituir START_JP entre variantes.
+- Capturas reales en PPSSPP para cada ruta: menú de combate; guía de lucha (robo, técnicas y elección); hospital (tratamiento y premios), tienda/almacén; combate normal, en equipo y combo; geo cartel compacto con dos colores y los efectos más largos; ficha Adell y otras clases; inventario con tres rarezas. Comprobar también con y sin DLC cargados.
+- Probar resolución nativa 480×272 con postprocesado desactivado, y comparar en la configuración Android del usuario. Medir el rendimiento; no dar por hecho que el resultado es 60 FPS.
+- El cierre del diagnóstico es distinto de aplicar y validar las correcciones. No publicar como versión corregida hasta que las pruebas dinámicas estén hechas.
+
+### Reproducibilidad
+`python audit_regressions.py A09D.iso --original ORIGINAL_JP.iso --approved-png p004_sys5.png > QA_A09D.json`
+
+El script es de solo lectura, verifica hashes y palabras MIPS, calcula anchos conservadores y recoge offsets de siglas. No exporta textos completos, texturas, ISO ni DLC comerciales. QA_A09D.json conserva resultado real de esta ejecución; candidatos no equivalen a errores confirmados ni admiten reemplazo automático.
