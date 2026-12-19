@@ -1,0 +1,13 @@
+Actualizador acumulativo para los 18 DLC ya localizados de A09D o A09E.
+Requiere Python 3 (sin dependencias externas).
+
+1. Extrae tus DLC A09D o A09E en una carpeta, sin cambiarlos.
+2. Ejecuta:
+   python patch_dlc_f.py carpeta_entrada carpeta_A09F
+3. Usa los archivos de carpeta_A09F en la ubicación de tus DLC.
+
+El actualizador verifica las 18 entradas exactas y conserva cada START_JP
+propio de su variante; no distribuye recursos del juego.
+Corrige el LV restante a NV (7 referencias por variante) además de todas
+las correcciones terminológicas A09E si la entrada era A09D.
+La comprobación de hashes no equivale a carga y prueba en PPSSPP.
