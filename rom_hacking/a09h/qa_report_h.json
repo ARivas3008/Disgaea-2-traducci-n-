@@ -1,0 +1,91 @@
+{
+  "baseline": "A09G",
+  "emulator": "PPSSPP 1.20.4 Linux",
+  "native_texture": {
+    "bytes": 66576,
+    "a09g_runtime_mismatched_bytes": 2849,
+    "a09h_runtime_mismatched_bytes": 0,
+    "sha256": "502289190b1d89ddd10aad604c36859726171da134cc02040f2af0d0e3568935",
+    "screenshot": "Panel Estado: sombreado uniforme observado"
+  },
+  "relocated_helper": {
+    "bytes": 620,
+    "changes": [
+      {
+        "offset": 0,
+        "before": "0x8fac004c",
+        "after": "0x680719f2"
+      },
+      {
+        "offset": 20,
+        "before": "0x3c0d0891",
+        "after": "0x68071a56"
+      },
+      {
+        "offset": 36,
+        "before": "0x3c0d0894",
+        "after": "0x68071ab2"
+      },
+      {
+        "offset": 52,
+        "before": "0x3c0d0895",
+        "after": "0x68071b0e"
+      },
+      {
+        "offset": 68,
+        "before": "0x3c0d0895",
+        "after": "0x68071b6a"
+      },
+      {
+        "offset": 84,
+        "before": "0x3c0d0895",
+        "after": "0x68071bc6"
+      },
+      {
+        "offset": 100,
+        "before": "0x3c0d0895",
+        "after": "0x68071c22"
+      },
+      {
+        "offset": 116,
+        "before": "0x3c0d0893",
+        "after": "0x68071c7e"
+      },
+      {
+        "offset": 132,
+        "before": "0x3c0d088d",
+        "after": "0x68071cda"
+      },
+      {
+        "offset": 148,
+        "before": "0xa22a138",
+        "after": "0x68071d36"
+      }
+    ],
+    "only_jit_markers": true,
+    "notes": "No se observaron los textos españoles que sobreescribían instrucciones en A09G. Las diferencias de palabras 0x68xxxxxx siguen las entradas de bloques JIT; no se cuentan como corrupción de datos. Prueba de combate exacta pendiente."
+  },
+  "guide": {
+    "pre_fix_live": "La opción se fusionaba con la siguiente, el búfer fijo corta el terminador",
+    "runtime_slot_bytes": 56,
+    "full_F0_option_bytes": 59,
+    "mixed_encoding_bytes": 49,
+    "choices_checked": 2871,
+    "fixed": 120,
+    "live_final": {
+      "verified": true,
+      "visible": "Aprender técnicas especiales",
+      "next_row": "Levantar y lanzar",
+      "slot_ram_terminated": true,
+      "compiled_iso_sha256": "3dce3b5841fdcdd56db9d39ac90378cbb615bbfe232b650e4a28fcb2489bc0c6"
+    }
+  },
+  "location_banner": "Pendiente: se llegó al prólogo y fondo de la Aldea de Holt, pero no se capturó la ruta exacta de renderizado del cartel; no se aplicó un cambio global sin identificarlo.",
+  "DLC": {
+    "files": 18,
+    "variants": 5,
+    "overlapping_tokens": 0,
+    "identical_EDAT_sha256": true
+  },
+  "crash_exact_route": "No se completó una entrada a combate en la compilación final. Se corrigió la colisión de memoria reproducida y se verificó navegación en la partida guardada."
+}
