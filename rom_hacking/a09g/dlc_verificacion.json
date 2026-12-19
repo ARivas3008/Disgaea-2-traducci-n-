@@ -1,0 +1,62 @@
+{
+  "release": "A09G",
+  "DLC_base": "A09F exact output (unchanged in A09G)",
+  "files": {
+    "DL_JP_00.EDAT": "2a422c77d2f3d3d197ab98cafa736a8b5a12d85763dbef5e7870eefb6eb706f4",
+    "DL_JP_01.EDAT": "2a422c77d2f3d3d197ab98cafa736a8b5a12d85763dbef5e7870eefb6eb706f4",
+    "DL_JP_02.EDAT": "2a422c77d2f3d3d197ab98cafa736a8b5a12d85763dbef5e7870eefb6eb706f4",
+    "DL_JP_03.EDAT": "2a422c77d2f3d3d197ab98cafa736a8b5a12d85763dbef5e7870eefb6eb706f4",
+    "DL_JP_04.EDAT": "2a422c77d2f3d3d197ab98cafa736a8b5a12d85763dbef5e7870eefb6eb706f4",
+    "DL_JP_05.EDAT": "60795ed58b5d8f96f49abe928690944ba60ac954fb6bb97eb62eef0c7133aa00",
+    "DL_JP_06.EDAT": "60795ed58b5d8f96f49abe928690944ba60ac954fb6bb97eb62eef0c7133aa00",
+    "DL_JP_07.EDAT": "60795ed58b5d8f96f49abe928690944ba60ac954fb6bb97eb62eef0c7133aa00",
+    "DL_JP_08.EDAT": "60795ed58b5d8f96f49abe928690944ba60ac954fb6bb97eb62eef0c7133aa00",
+    "DL_JP_09.EDAT": "ddfb574c35a459a03f4da405dfe3351f6a1ae5b44c2253b3493dee5dddc1f7e7",
+    "DL_JP_10.EDAT": "ddfb574c35a459a03f4da405dfe3351f6a1ae5b44c2253b3493dee5dddc1f7e7",
+    "DL_JP_11.EDAT": "ddfb574c35a459a03f4da405dfe3351f6a1ae5b44c2253b3493dee5dddc1f7e7",
+    "DL_JP_12.EDAT": "ddfb574c35a459a03f4da405dfe3351f6a1ae5b44c2253b3493dee5dddc1f7e7",
+    "DL_JP_13.EDAT": "9e59bfedb43732d321e4aba7577ca05ddcd6db380f2a567996ab23e631e93a0f",
+    "DL_JP_14.EDAT": "9e59bfedb43732d321e4aba7577ca05ddcd6db380f2a567996ab23e631e93a0f",
+    "DL_JP_15.EDAT": "9e59bfedb43732d321e4aba7577ca05ddcd6db380f2a567996ab23e631e93a0f",
+    "DL_JP_16.EDAT": "9e59bfedb43732d321e4aba7577ca05ddcd6db380f2a567996ab23e631e93a0f",
+    "DL_JP_17.EDAT": "de993be64747319cd618e46e9e12964440ccd876a7469db7c3952567b950c82f"
+  },
+  "unique_variants": {
+    "2a422c77d2f3d3d197ab98cafa736a8b5a12d85763dbef5e7870eefb6eb706f4": {
+      "example": "DL_JP_00.EDAT",
+      "NISPACK_members": 3,
+      "START_members": 21,
+      "START_sha256": "e8ace40753442b1b703a95d964c5e5bf68ff1cde38e431030c91f72e0acb6e87",
+      "old_stat_tokens_in_InProgramTxtDB": 0
+    },
+    "60795ed58b5d8f96f49abe928690944ba60ac954fb6bb97eb62eef0c7133aa00": {
+      "example": "DL_JP_05.EDAT",
+      "NISPACK_members": 3,
+      "START_members": 21,
+      "START_sha256": "ce98847fb6e055f45947c3eeb55133f004db5c708fd70c6f3df3e1e1f7c66430",
+      "old_stat_tokens_in_InProgramTxtDB": 0
+    },
+    "ddfb574c35a459a03f4da405dfe3351f6a1ae5b44c2253b3493dee5dddc1f7e7": {
+      "example": "DL_JP_09.EDAT",
+      "NISPACK_members": 3,
+      "START_members": 21,
+      "START_sha256": "1e641d89711747e4fce53795f1f8a915a35b46bf832aa5414b5ae370811d4635",
+      "old_stat_tokens_in_InProgramTxtDB": 0
+    },
+    "9e59bfedb43732d321e4aba7577ca05ddcd6db380f2a567996ab23e631e93a0f": {
+      "example": "DL_JP_13.EDAT",
+      "NISPACK_members": 3,
+      "START_members": 21,
+      "START_sha256": "2b5f6f2e92537e06e8beeebd8a627bfdf6fcceab4bfac6f1757199ece9efa4bf",
+      "old_stat_tokens_in_InProgramTxtDB": 0
+    },
+    "de993be64747319cd618e46e9e12964440ccd876a7469db7c3952567b950c82f": {
+      "example": "DL_JP_17.EDAT",
+      "NISPACK_members": 3,
+      "START_members": 21,
+      "START_sha256": "71a570a2ba9c03b9b1213c6326a3f1d27d6f1f7c29fbdec97b7a517acf1c271c",
+      "old_stat_tokens_in_InProgramTxtDB": 0
+    }
+  },
+  "runtime": "Static validation only; no DLC event playthrough."
+}
