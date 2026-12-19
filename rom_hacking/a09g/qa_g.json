@@ -1,0 +1,40 @@
+{
+  "runtime_texture_pixel_difference": {
+    "embedded_EBOOT": 0,
+    "wbg11": 0
+  },
+  "graphics_final_identical_to_tested_build": true,
+  "tutorial_tables_roundtrip": 17,
+  "tutorial_option_replacements": 120,
+  "tutorial_menu_reference_replacements": 17,
+  "fourteen_widths_verified": true,
+  "full_iso_audit": {
+    "top_level_files": 47,
+    "archive_members": 1165,
+    "lzs_decoded": 615,
+    "lzs_errors": 0,
+    "textures_inventory": 236,
+    "marker_references": 1843,
+    "marker_errors": 0,
+    "talk_tables": 18,
+    "talk_entries": 16136,
+    "old_talk_tokens": 0,
+    "obsolete_talk_phrases": 0,
+    "unparsed_fields": 0,
+    "old_verified_field_tokens": 0,
+    "ascii_candidate_hits": 0,
+    "modified_files_vs_A09F": [
+      "/PSP_GAME/SYSDIR/EBOOT.BIN",
+      "/PSP_GAME/USRDIR/SCRIPTPACK.DAT",
+      "/PSP_GAME/USRDIR/TXPPACK.DAT"
+    ]
+  },
+  "runtime_scope": "title and dumped native atlas on graphic-only intermediate; ISO final static verification, not full gameplay",
+  "output": {
+    "sha256": "6aedb5264a7a805aac778d40f5a266ab3493a6096ab1b1b251a938a18e5f4083",
+    "target_sha256": "d0346e8083fb17c52ef7369f9db8738d12ed41f1b10593cf4c583b70cbc0125c",
+    "target_bytes": 862797824,
+    "patch_bytes": 87171339,
+    "base": "0eedcd308d4e6b6d4fa8958fea573ad90b0b5f1494b18837446ba1741f42466d"
+  }
+}
