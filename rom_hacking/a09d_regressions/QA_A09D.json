@@ -1,0 +1,2544 @@
+{
+  "base_sha256": "716d1918cdbbfe3631b6a689c52f4314ea39ed59b36c78f7495bf1461e61a2c0",
+  "db_record_count": 1105,
+  "db_ids": [
+    43,
+    44,
+    45,
+    48,
+    49,
+    117,
+    284,
+    291,
+    318,
+    320,
+    893,
+    894,
+    900,
+    907
+  ],
+  "mips_verified": {
+    "reward_db_lookup": {
+      "va": "0x891db40",
+      "word": "0x2404038b"
+    },
+    "reward_legacy_width_call": {
+      "va": "0x891db50",
+      "word": "0xe2448e8"
+    },
+    "reward_frame_width": {
+      "va": "0x891db58",
+      "word": "0x24030096"
+    },
+    "reward_center_origin": {
+      "va": "0x891db70",
+      "word": "0x24440013"
+    },
+    "total_width": {
+      "va": "0x88d6138",
+      "word": "0x2409005a"
+    },
+    "total_height": {
+      "va": "0x88d613c",
+      "word": "0x240a0018"
+    },
+    "damage_width": {
+      "va": "0x88d6188",
+      "word": "0x2409004e"
+    },
+    "damage_height": {
+      "va": "0x88d618c",
+      "word": "0x240a001c"
+    },
+    "damage_y": {
+      "va": "0x88d6180",
+      "word": "0x240700e7"
+    }
+  },
+  "reward": {
+    "legacy_px": 224,
+    "proportional_upper_px": 106,
+    "legacy_x": -18,
+    "proportional_minimum_x": 41,
+    "candidate_call": {
+      "va": "0x0891db50",
+      "old": "0x0e2448e8",
+      "new": "0x0e2448a0",
+      "status": "not installed, dynamic proof required"
+    }
+  },
+  "damage": {
+    "src_total": [
+      120,
+      18
+    ],
+    "dst_total": [
+      90,
+      24
+    ],
+    "src_damage": [
+      104,
+      18
+    ],
+    "dst_damage": [
+      78,
+      28
+    ],
+    "manual_crop_proposed": [
+      98,
+      67,
+      100,
+      27
+    ],
+    "status": "native asset + UV relocation required"
+  },
+  "asset_hashes": {
+    "sys5.txp": "7d081a210edf05ba920a7a60a4a0f1a3905e21e2bdbe257b29dd09f02a22ef69",
+    "number.txp": "a00015246534fb8ed59a086858cfb6c7f6df6dc952bac47f4948c23805e03007",
+    "item.txp": "761a79c034fc02a914a049ec4df0153cedebd9c89c6fc9413b01e66f73ae512c"
+  },
+  "terminology_candidates": [
+    {
+      "resource": "EBOOT.BIN",
+      "candidate_records": 114,
+      "candidates": [
+        {
+          "record_offset": "0xad232",
+          "tokens": [
+            {
+              "at": "0xad232",
+              "before": "SP",
+              "proposed": "PH"
+            }
+          ]
+        },
+        {
+          "record_offset": "0xf685e",
+          "tokens": [
+            {
+              "at": "0xf685e",
+              "before": "SP",
+              "proposed": "PH"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x190340",
+          "tokens": [
+            {
+              "at": "0x190357",
+              "before": "SP",
+              "proposed": "PH"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x191530",
+          "tokens": [
+            {
+              "at": "0x191559",
+              "before": "SP",
+              "proposed": "PH"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x191ed0",
+          "tokens": [
+            {
+              "at": "0x191f05",
+              "before": "SP",
+              "proposed": "PH"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x192410",
+          "tokens": [
+            {
+              "at": "0x19241b",
+              "before": "SP",
+              "proposed": "PH"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x193520",
+          "tokens": [
+            {
+              "at": "0x193553",
+              "before": "SP",
+              "proposed": "PH"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x19c7b0",
+          "tokens": [
+            {
+              "at": "0x19c7e8",
+              "before": "HP",
+              "proposed": "PV"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x19f300",
+          "tokens": [
+            {
+              "at": "0x19f336",
+              "before": "HP",
+              "proposed": "PV"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x1aa120",
+          "tokens": [
+            {
+              "at": "0x1aa168",
+              "before": "HP",
+              "proposed": "PV"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x1ae4f0",
+          "tokens": [
+            {
+              "at": "0x1ae512",
+              "before": "HP",
+              "proposed": "PV"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x1ae5d0",
+          "tokens": [
+            {
+              "at": "0x1ae5f2",
+              "before": "SP",
+              "proposed": "PH"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x1ae6b0",
+          "tokens": [
+            {
+              "at": "0x1ae6d2",
+              "before": "ATK",
+              "proposed": "ATQ"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x1aea30",
+          "tokens": [
+            {
+              "at": "0x1aea52",
+              "before": "HIT",
+              "proposed": "PRE"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x1aeb10",
+          "tokens": [
+            {
+              "at": "0x1aeb32",
+              "before": "SPD",
+              "proposed": "VEL"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x1aebf0",
+          "tokens": [
+            {
+              "at": "0x1aec0a",
+              "before": "HP",
+              "proposed": "PV"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x1aecd0",
+          "tokens": [
+            {
+              "at": "0x1aecea",
+              "before": "SP",
+              "proposed": "PH"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x1aedb0",
+          "tokens": [
+            {
+              "at": "0x1aedca",
+              "before": "ATK",
+              "proposed": "ATQ"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x1af130",
+          "tokens": [
+            {
+              "at": "0x1af14a",
+              "before": "HIT",
+              "proposed": "PRE"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x1af210",
+          "tokens": [
+            {
+              "at": "0x1af22a",
+              "before": "SPD",
+              "proposed": "VEL"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x1b0240",
+          "tokens": [
+            {
+              "at": "0x1b0257",
+              "before": "HP",
+              "proposed": "PV"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x1b02b0",
+          "tokens": [
+            {
+              "at": "0x1b02c7",
+              "before": "SP",
+              "proposed": "PH"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x21c180",
+          "tokens": [
+            {
+              "at": "0x21c1a5",
+              "before": "HP",
+              "proposed": "PV"
+            },
+            {
+              "at": "0x21c1a9",
+              "before": "SP",
+              "proposed": "PH"
+            },
+            {
+              "at": "0x21c1b1",
+              "before": "ATK",
+              "proposed": "ATQ"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x21c200",
+          "tokens": [
+            {
+              "at": "0x21c212",
+              "before": "HIT",
+              "proposed": "PRE"
+            },
+            {
+              "at": "0x21c218",
+              "before": "SPD",
+              "proposed": "VEL"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x21c380",
+          "tokens": [
+            {
+              "at": "0x21c3aa",
+              "before": "SP",
+              "proposed": "PH"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x21c480",
+          "tokens": [
+            {
+              "at": "0x21c493",
+              "before": "SP",
+              "proposed": "PH"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x21c580",
+          "tokens": [
+            {
+              "at": "0x21c592",
+              "before": "SP",
+              "proposed": "PH"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x21d400",
+          "tokens": [
+            {
+              "at": "0x21d424",
+              "before": "ATK",
+              "proposed": "ATQ"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x21d580",
+          "tokens": [
+            {
+              "at": "0x21d59e",
+              "before": "ATK",
+              "proposed": "ATQ"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x21d600",
+          "tokens": [
+            {
+              "at": "0x21d62f",
+              "before": "ATK",
+              "proposed": "ATQ"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x21d700",
+          "tokens": [
+            {
+              "at": "0x21d714",
+              "before": "ATK",
+              "proposed": "ATQ"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x220f80",
+          "tokens": [
+            {
+              "at": "0x220f95",
+              "before": "ATK",
+              "proposed": "ATQ"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x221400",
+          "tokens": [
+            {
+              "at": "0x22140f",
+              "before": "HIT",
+              "proposed": "PRE"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x221480",
+          "tokens": [
+            {
+              "at": "0x2214a4",
+              "before": "HP",
+              "proposed": "PV"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x221500",
+          "tokens": [
+            {
+              "at": "0x22150c",
+              "before": "SP",
+              "proposed": "PH"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x221900",
+          "tokens": [
+            {
+              "at": "0x22191d",
+              "before": "ATK",
+              "proposed": "ATQ"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x221a00",
+          "tokens": [
+            {
+              "at": "0x221a13",
+              "before": "ATK",
+              "proposed": "ATQ"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x222c00",
+          "tokens": [
+            {
+              "at": "0x222c04",
+              "before": "ATK",
+              "proposed": "ATQ"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x223000",
+          "tokens": [
+            {
+              "at": "0x22302c",
+              "before": "HIT",
+              "proposed": "PRE"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x223100",
+          "tokens": [
+            {
+              "at": "0x22311c",
+              "before": "HP",
+              "proposed": "PV"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x223180",
+          "tokens": [
+            {
+              "at": "0x223184",
+              "before": "SP",
+              "proposed": "PH"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x223500",
+          "tokens": [
+            {
+              "at": "0x223524",
+              "before": "ATK",
+              "proposed": "ATQ"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x223600",
+          "tokens": [
+            {
+              "at": "0x22362d",
+              "before": "ATK",
+              "proposed": "ATQ"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x227580",
+          "tokens": [
+            {
+              "at": "0x2275ac",
+              "before": "ATK",
+              "proposed": "ATQ"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x227600",
+          "tokens": [
+            {
+              "at": "0x22760e",
+              "before": "SPD",
+              "proposed": "VEL"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x229380",
+          "tokens": [
+            {
+              "at": "0x2293ac",
+              "before": "ATK",
+              "proposed": "ATQ"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x229400",
+          "tokens": [
+            {
+              "at": "0x229412",
+              "before": "HIT",
+              "proposed": "PRE"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x229600",
+          "tokens": [
+            {
+              "at": "0x22960f",
+              "before": "HIT",
+              "proposed": "PRE"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x229900",
+          "tokens": [
+            {
+              "at": "0x22990b",
+              "before": "ATK",
+              "proposed": "ATQ"
+            },
+            {
+              "at": "0x229921",
+              "before": "HIT",
+              "proposed": "PRE"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x229e80",
+          "tokens": [
+            {
+              "at": "0x229e9e",
+              "before": "HIT",
+              "proposed": "PRE"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x229f00",
+          "tokens": [
+            {
+              "at": "0x229f17",
+              "before": "ATK",
+              "proposed": "ATQ"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x22a080",
+          "tokens": [
+            {
+              "at": "0x22a098",
+              "before": "SPD",
+              "proposed": "VEL"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x22a600",
+          "tokens": [
+            {
+              "at": "0x22a60f",
+              "before": "HIT",
+              "proposed": "PRE"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x22a680",
+          "tokens": [
+            {
+              "at": "0x22a68e",
+              "before": "SPD",
+              "proposed": "VEL"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x22c780",
+          "tokens": [
+            {
+              "at": "0x22c791",
+              "before": "SPD",
+              "proposed": "VEL"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x22cb80",
+          "tokens": [
+            {
+              "at": "0x22cbad",
+              "before": "HP",
+              "proposed": "PV"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x22d500",
+          "tokens": [
+            {
+              "at": "0x22d50f",
+              "before": "HP",
+              "proposed": "PV"
+            },
+            {
+              "at": "0x22d52c",
+              "before": "HP",
+              "proposed": "PV"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x22d580",
+          "tokens": [
+            {
+              "at": "0x22d595",
+              "before": "HP",
+              "proposed": "PV"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x22d600",
+          "tokens": [
+            {
+              "at": "0x22d628",
+              "before": "HP",
+              "proposed": "PV"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x22d680",
+          "tokens": [
+            {
+              "at": "0x22d6a8",
+              "before": "HP",
+              "proposed": "PV"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x22df80",
+          "tokens": [
+            {
+              "at": "0x22df9e",
+              "before": "HIT",
+              "proposed": "PRE"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x22e100",
+          "tokens": [
+            {
+              "at": "0x22e11e",
+              "before": "HIT",
+              "proposed": "PRE"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x230480",
+          "tokens": [
+            {
+              "at": "0x230499",
+              "before": "HP",
+              "proposed": "PV"
+            },
+            {
+              "at": "0x23049e",
+              "before": "SP",
+              "proposed": "PH"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x230500",
+          "tokens": [
+            {
+              "at": "0x23050c",
+              "before": "HP",
+              "proposed": "PV"
+            },
+            {
+              "at": "0x230511",
+              "before": "SP",
+              "proposed": "PH"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x232480",
+          "tokens": [
+            {
+              "at": "0x23248e",
+              "before": "SPD",
+              "proposed": "VEL"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x29d980",
+          "tokens": [
+            {
+              "at": "0x29d9a5",
+              "before": "HP",
+              "proposed": "PV"
+            },
+            {
+              "at": "0x29d9a9",
+              "before": "SP",
+              "proposed": "PH"
+            },
+            {
+              "at": "0x29d9b1",
+              "before": "ATK",
+              "proposed": "ATQ"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x29da00",
+          "tokens": [
+            {
+              "at": "0x29da12",
+              "before": "HIT",
+              "proposed": "PRE"
+            },
+            {
+              "at": "0x29da18",
+              "before": "SPD",
+              "proposed": "VEL"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x29db80",
+          "tokens": [
+            {
+              "at": "0x29dbaa",
+              "before": "SP",
+              "proposed": "PH"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x29dc80",
+          "tokens": [
+            {
+              "at": "0x29dc93",
+              "before": "SP",
+              "proposed": "PH"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x29dd80",
+          "tokens": [
+            {
+              "at": "0x29dd92",
+              "before": "SP",
+              "proposed": "PH"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x29ec00",
+          "tokens": [
+            {
+              "at": "0x29ec24",
+              "before": "ATK",
+              "proposed": "ATQ"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x29ed80",
+          "tokens": [
+            {
+              "at": "0x29ed9e",
+              "before": "ATK",
+              "proposed": "ATQ"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x29ee00",
+          "tokens": [
+            {
+              "at": "0x29ee2f",
+              "before": "ATK",
+              "proposed": "ATQ"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x29ef00",
+          "tokens": [
+            {
+              "at": "0x29ef14",
+              "before": "ATK",
+              "proposed": "ATQ"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x2a2780",
+          "tokens": [
+            {
+              "at": "0x2a2795",
+              "before": "ATK",
+              "proposed": "ATQ"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x2a2c00",
+          "tokens": [
+            {
+              "at": "0x2a2c0f",
+              "before": "HIT",
+              "proposed": "PRE"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x2a2c80",
+          "tokens": [
+            {
+              "at": "0x2a2ca4",
+              "before": "HP",
+              "proposed": "PV"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x2a2d00",
+          "tokens": [
+            {
+              "at": "0x2a2d0c",
+              "before": "SP",
+              "proposed": "PH"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x2a3100",
+          "tokens": [
+            {
+              "at": "0x2a311d",
+              "before": "ATK",
+              "proposed": "ATQ"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x2a3200",
+          "tokens": [
+            {
+              "at": "0x2a3213",
+              "before": "ATK",
+              "proposed": "ATQ"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x2a4400",
+          "tokens": [
+            {
+              "at": "0x2a4404",
+              "before": "ATK",
+              "proposed": "ATQ"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x2a4800",
+          "tokens": [
+            {
+              "at": "0x2a482c",
+              "before": "HIT",
+              "proposed": "PRE"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x2a4900",
+          "tokens": [
+            {
+              "at": "0x2a491c",
+              "before": "HP",
+              "proposed": "PV"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x2a4980",
+          "tokens": [
+            {
+              "at": "0x2a4984",
+              "before": "SP",
+              "proposed": "PH"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x2a4d00",
+          "tokens": [
+            {
+              "at": "0x2a4d24",
+              "before": "ATK",
+              "proposed": "ATQ"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x2a4e00",
+          "tokens": [
+            {
+              "at": "0x2a4e2d",
+              "before": "ATK",
+              "proposed": "ATQ"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x2a8d80",
+          "tokens": [
+            {
+              "at": "0x2a8dac",
+              "before": "ATK",
+              "proposed": "ATQ"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x2a8e00",
+          "tokens": [
+            {
+              "at": "0x2a8e0e",
+              "before": "SPD",
+              "proposed": "VEL"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x2aab80",
+          "tokens": [
+            {
+              "at": "0x2aabac",
+              "before": "ATK",
+              "proposed": "ATQ"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x2aac00",
+          "tokens": [
+            {
+              "at": "0x2aac12",
+              "before": "HIT",
+              "proposed": "PRE"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x2aae00",
+          "tokens": [
+            {
+              "at": "0x2aae0f",
+              "before": "HIT",
+              "proposed": "PRE"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x2ab100",
+          "tokens": [
+            {
+              "at": "0x2ab10b",
+              "before": "ATK",
+              "proposed": "ATQ"
+            },
+            {
+              "at": "0x2ab121",
+              "before": "HIT",
+              "proposed": "PRE"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x2ab680",
+          "tokens": [
+            {
+              "at": "0x2ab69e",
+              "before": "HIT",
+              "proposed": "PRE"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x2ab700",
+          "tokens": [
+            {
+              "at": "0x2ab717",
+              "before": "ATK",
+              "proposed": "ATQ"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x2ab880",
+          "tokens": [
+            {
+              "at": "0x2ab898",
+              "before": "SPD",
+              "proposed": "VEL"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x2abe00",
+          "tokens": [
+            {
+              "at": "0x2abe0f",
+              "before": "HIT",
+              "proposed": "PRE"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x2abe80",
+          "tokens": [
+            {
+              "at": "0x2abe8e",
+              "before": "SPD",
+              "proposed": "VEL"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x2adf80",
+          "tokens": [
+            {
+              "at": "0x2adf91",
+              "before": "SPD",
+              "proposed": "VEL"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x2ae380",
+          "tokens": [
+            {
+              "at": "0x2ae3ad",
+              "before": "HP",
+              "proposed": "PV"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x2aed00",
+          "tokens": [
+            {
+              "at": "0x2aed0f",
+              "before": "HP",
+              "proposed": "PV"
+            },
+            {
+              "at": "0x2aed2c",
+              "before": "HP",
+              "proposed": "PV"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x2aed80",
+          "tokens": [
+            {
+              "at": "0x2aed95",
+              "before": "HP",
+              "proposed": "PV"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x2aee00",
+          "tokens": [
+            {
+              "at": "0x2aee28",
+              "before": "HP",
+              "proposed": "PV"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x2aee80",
+          "tokens": [
+            {
+              "at": "0x2aeea8",
+              "before": "HP",
+              "proposed": "PV"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x2af780",
+          "tokens": [
+            {
+              "at": "0x2af79e",
+              "before": "HIT",
+              "proposed": "PRE"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x2af900",
+          "tokens": [
+            {
+              "at": "0x2af91e",
+              "before": "HIT",
+              "proposed": "PRE"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x2b1c80",
+          "tokens": [
+            {
+              "at": "0x2b1c99",
+              "before": "HP",
+              "proposed": "PV"
+            },
+            {
+              "at": "0x2b1c9e",
+              "before": "SP",
+              "proposed": "PH"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x2b1d00",
+          "tokens": [
+            {
+              "at": "0x2b1d0c",
+              "before": "HP",
+              "proposed": "PV"
+            },
+            {
+              "at": "0x2b1d11",
+              "before": "SP",
+              "proposed": "PH"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x2b3c80",
+          "tokens": [
+            {
+              "at": "0x2b3c8e",
+              "before": "SPD",
+              "proposed": "VEL"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x30f000",
+          "tokens": [
+            {
+              "at": "0x30f00c",
+              "before": "SP",
+              "proposed": "PH"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x311180",
+          "tokens": [
+            {
+              "at": "0x3111af",
+              "before": "HP",
+              "proposed": "PV"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x364080",
+          "tokens": [
+            {
+              "at": "0x36408f",
+              "before": "HP",
+              "proposed": "PV"
+            },
+            {
+              "at": "0x364094",
+              "before": "SP",
+              "proposed": "PH"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x364100",
+          "tokens": [
+            {
+              "at": "0x36410c",
+              "before": "HP",
+              "proposed": "PV"
+            },
+            {
+              "at": "0x364111",
+              "before": "SP",
+              "proposed": "PH"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x368080",
+          "tokens": [
+            {
+              "at": "0x36808e",
+              "before": "HP",
+              "proposed": "PV"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x36b480",
+          "tokens": [
+            {
+              "at": "0x36b48f",
+              "before": "HP",
+              "proposed": "PV"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "resource": "InProgramTxtDB.dat",
+      "candidate_records": 6,
+      "candidates": [
+        {
+          "record_offset": "0x65d",
+          "tokens": [
+            {
+              "at": "0x65d",
+              "before": "ATK",
+              "proposed": "ATQ"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x66c",
+          "tokens": [
+            {
+              "at": "0x66c",
+              "before": "SPD",
+              "proposed": "VEL"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x671",
+          "tokens": [
+            {
+              "at": "0x671",
+              "before": "HIT",
+              "proposed": "PRE"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x5037",
+          "tokens": [
+            {
+              "at": "0x5037",
+              "before": "HP",
+              "proposed": "PV"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x5047",
+          "tokens": [
+            {
+              "at": "0x5047",
+              "before": "SP",
+              "proposed": "PH"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x50c5",
+          "tokens": [
+            {
+              "at": "0x50d2",
+              "before": "HP",
+              "proposed": "PV"
+            },
+            {
+              "at": "0x50d7",
+              "before": "SP",
+              "proposed": "PH"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "resource": "HABIT.dat",
+      "candidate_records": 5,
+      "candidates": [
+        {
+          "record_offset": "0x48",
+          "tokens": [
+            {
+              "at": "0x58",
+              "before": "HP",
+              "proposed": "PV"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x88",
+          "tokens": [
+            {
+              "at": "0x98",
+              "before": "SP",
+              "proposed": "PH"
+            }
+          ]
+        },
+        {
+          "record_offset": "0xc8",
+          "tokens": [
+            {
+              "at": "0xd8",
+              "before": "ATK",
+              "proposed": "ATQ"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x188",
+          "tokens": [
+            {
+              "at": "0x198",
+              "before": "SPD",
+              "proposed": "VEL"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x1c8",
+          "tokens": [
+            {
+              "at": "0x1d8",
+              "before": "HIT",
+              "proposed": "PRE"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "resource": "charhelp.dat",
+      "candidate_records": 13,
+      "candidates": [
+        {
+          "record_offset": "0x954",
+          "tokens": [
+            {
+              "at": "0x968",
+              "before": "ATK",
+              "proposed": "ATQ"
+            }
+          ]
+        },
+        {
+          "record_offset": "0xce4",
+          "tokens": [
+            {
+              "at": "0xcf8",
+              "before": "ATK",
+              "proposed": "ATQ"
+            }
+          ]
+        },
+        {
+          "record_offset": "0xfdc",
+          "tokens": [
+            {
+              "at": "0xff0",
+              "before": "ATK",
+              "proposed": "ATQ"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x1074",
+          "tokens": [
+            {
+              "at": "0x1088",
+              "before": "SPD",
+              "proposed": "VEL"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x12d4",
+          "tokens": [
+            {
+              "at": "0x12e8",
+              "before": "HIT",
+              "proposed": "PRE"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x1a5a",
+          "tokens": [
+            {
+              "at": "0x1a6b",
+              "before": "SP",
+              "proposed": "PH"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x22dc",
+          "tokens": [
+            {
+              "at": "0x22fa",
+              "before": "SP",
+              "proposed": "PH"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x266c",
+          "tokens": [
+            {
+              "at": "0x2680",
+              "before": "ATK",
+              "proposed": "ATQ"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x2a94",
+          "tokens": [
+            {
+              "at": "0x2ab2",
+              "before": "HP",
+              "proposed": "PV"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x327e",
+          "tokens": [
+            {
+              "at": "0x3284",
+              "before": "HP",
+              "proposed": "PV"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x57b4",
+          "tokens": [
+            {
+              "at": "0x57d2",
+              "before": "HP",
+              "proposed": "PV"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x5b44",
+          "tokens": [
+            {
+              "at": "0x5b62",
+              "before": "SP",
+              "proposed": "PH"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x5da4",
+          "tokens": [
+            {
+              "at": "0x5dc2",
+              "before": "SP",
+              "proposed": "PH"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "resource": "mitem.dat",
+      "candidate_records": 41,
+      "candidates": [
+        {
+          "record_offset": "0xd385",
+          "tokens": [
+            {
+              "at": "0xd3a0",
+              "before": "HP",
+              "proposed": "PV"
+            }
+          ]
+        },
+        {
+          "record_offset": "0xd3fd",
+          "tokens": [
+            {
+              "at": "0xd418",
+              "before": "HP",
+              "proposed": "PV"
+            }
+          ]
+        },
+        {
+          "record_offset": "0xd475",
+          "tokens": [
+            {
+              "at": "0xd490",
+              "before": "HP",
+              "proposed": "PV"
+            }
+          ]
+        },
+        {
+          "record_offset": "0xd4ed",
+          "tokens": [
+            {
+              "at": "0xd508",
+              "before": "HP",
+              "proposed": "PV"
+            }
+          ]
+        },
+        {
+          "record_offset": "0xd565",
+          "tokens": [
+            {
+              "at": "0xd580",
+              "before": "HP",
+              "proposed": "PV"
+            }
+          ]
+        },
+        {
+          "record_offset": "0xd5dd",
+          "tokens": [
+            {
+              "at": "0xd5f8",
+              "before": "HP",
+              "proposed": "PV"
+            }
+          ]
+        },
+        {
+          "record_offset": "0xd655",
+          "tokens": [
+            {
+              "at": "0xd670",
+              "before": "HP",
+              "proposed": "PV"
+            }
+          ]
+        },
+        {
+          "record_offset": "0xd6cd",
+          "tokens": [
+            {
+              "at": "0xd6e8",
+              "before": "HP",
+              "proposed": "PV"
+            }
+          ]
+        },
+        {
+          "record_offset": "0xd745",
+          "tokens": [
+            {
+              "at": "0xd760",
+              "before": "HP",
+              "proposed": "PV"
+            }
+          ]
+        },
+        {
+          "record_offset": "0xebe5",
+          "tokens": [
+            {
+              "at": "0xebf6",
+              "before": "HP",
+              "proposed": "PV"
+            }
+          ]
+        },
+        {
+          "record_offset": "0xec5d",
+          "tokens": [
+            {
+              "at": "0xec6e",
+              "before": "HP",
+              "proposed": "PV"
+            }
+          ]
+        },
+        {
+          "record_offset": "0xecd5",
+          "tokens": [
+            {
+              "at": "0xece6",
+              "before": "HP",
+              "proposed": "PV"
+            }
+          ]
+        },
+        {
+          "record_offset": "0xed4d",
+          "tokens": [
+            {
+              "at": "0xed5e",
+              "before": "HP",
+              "proposed": "PV"
+            }
+          ]
+        },
+        {
+          "record_offset": "0xedc5",
+          "tokens": [
+            {
+              "at": "0xedd6",
+              "before": "HP",
+              "proposed": "PV"
+            }
+          ]
+        },
+        {
+          "record_offset": "0xee3d",
+          "tokens": [
+            {
+              "at": "0xee4e",
+              "before": "HP",
+              "proposed": "PV"
+            }
+          ]
+        },
+        {
+          "record_offset": "0xeeb5",
+          "tokens": [
+            {
+              "at": "0xeec6",
+              "before": "HP",
+              "proposed": "PV"
+            }
+          ]
+        },
+        {
+          "record_offset": "0xef2d",
+          "tokens": [
+            {
+              "at": "0xef3e",
+              "before": "HP",
+              "proposed": "PV"
+            }
+          ]
+        },
+        {
+          "record_offset": "0xefa5",
+          "tokens": [
+            {
+              "at": "0xefb6",
+              "before": "HP",
+              "proposed": "PV"
+            }
+          ]
+        },
+        {
+          "record_offset": "0xf01d",
+          "tokens": [
+            {
+              "at": "0xf043",
+              "before": "HP",
+              "proposed": "PV"
+            }
+          ]
+        },
+        {
+          "record_offset": "0xf095",
+          "tokens": [
+            {
+              "at": "0xf0a6",
+              "before": "SP",
+              "proposed": "PH"
+            }
+          ]
+        },
+        {
+          "record_offset": "0xf10d",
+          "tokens": [
+            {
+              "at": "0xf11e",
+              "before": "SP",
+              "proposed": "PH"
+            }
+          ]
+        },
+        {
+          "record_offset": "0xf185",
+          "tokens": [
+            {
+              "at": "0xf196",
+              "before": "SP",
+              "proposed": "PH"
+            }
+          ]
+        },
+        {
+          "record_offset": "0xf1fd",
+          "tokens": [
+            {
+              "at": "0xf20e",
+              "before": "SP",
+              "proposed": "PH"
+            }
+          ]
+        },
+        {
+          "record_offset": "0xf275",
+          "tokens": [
+            {
+              "at": "0xf286",
+              "before": "SP",
+              "proposed": "PH"
+            }
+          ]
+        },
+        {
+          "record_offset": "0xf2ed",
+          "tokens": [
+            {
+              "at": "0xf2fe",
+              "before": "SP",
+              "proposed": "PH"
+            }
+          ]
+        },
+        {
+          "record_offset": "0xf365",
+          "tokens": [
+            {
+              "at": "0xf376",
+              "before": "SP",
+              "proposed": "PH"
+            }
+          ]
+        },
+        {
+          "record_offset": "0xf3dd",
+          "tokens": [
+            {
+              "at": "0xf3ee",
+              "before": "SP",
+              "proposed": "PH"
+            }
+          ]
+        },
+        {
+          "record_offset": "0xf455",
+          "tokens": [
+            {
+              "at": "0xf466",
+              "before": "SP",
+              "proposed": "PH"
+            }
+          ]
+        },
+        {
+          "record_offset": "0xf4cd",
+          "tokens": [
+            {
+              "at": "0xf4f3",
+              "before": "SP",
+              "proposed": "PH"
+            }
+          ]
+        },
+        {
+          "record_offset": "0xf545",
+          "tokens": [
+            {
+              "at": "0xf556",
+              "before": "HP",
+              "proposed": "PV"
+            },
+            {
+              "at": "0xf55b",
+              "before": "SP",
+              "proposed": "PH"
+            }
+          ]
+        },
+        {
+          "record_offset": "0xf5bd",
+          "tokens": [
+            {
+              "at": "0xf5ce",
+              "before": "HP",
+              "proposed": "PV"
+            },
+            {
+              "at": "0xf5d3",
+              "before": "SP",
+              "proposed": "PH"
+            }
+          ]
+        },
+        {
+          "record_offset": "0xf635",
+          "tokens": [
+            {
+              "at": "0xf646",
+              "before": "HP",
+              "proposed": "PV"
+            },
+            {
+              "at": "0xf64b",
+              "before": "SP",
+              "proposed": "PH"
+            }
+          ]
+        },
+        {
+          "record_offset": "0xf6ad",
+          "tokens": [
+            {
+              "at": "0xf6be",
+              "before": "HP",
+              "proposed": "PV"
+            },
+            {
+              "at": "0xf6c3",
+              "before": "SP",
+              "proposed": "PH"
+            }
+          ]
+        },
+        {
+          "record_offset": "0xf725",
+          "tokens": [
+            {
+              "at": "0xf736",
+              "before": "HP",
+              "proposed": "PV"
+            },
+            {
+              "at": "0xf73b",
+              "before": "SP",
+              "proposed": "PH"
+            }
+          ]
+        },
+        {
+          "record_offset": "0xf79d",
+          "tokens": [
+            {
+              "at": "0xf7ae",
+              "before": "HP",
+              "proposed": "PV"
+            },
+            {
+              "at": "0xf7b3",
+              "before": "SP",
+              "proposed": "PH"
+            }
+          ]
+        },
+        {
+          "record_offset": "0xf815",
+          "tokens": [
+            {
+              "at": "0xf826",
+              "before": "HP",
+              "proposed": "PV"
+            },
+            {
+              "at": "0xf82b",
+              "before": "SP",
+              "proposed": "PH"
+            }
+          ]
+        },
+        {
+          "record_offset": "0xf88d",
+          "tokens": [
+            {
+              "at": "0xf89e",
+              "before": "HP",
+              "proposed": "PV"
+            },
+            {
+              "at": "0xf8a3",
+              "before": "SP",
+              "proposed": "PH"
+            }
+          ]
+        },
+        {
+          "record_offset": "0xf905",
+          "tokens": [
+            {
+              "at": "0xf916",
+              "before": "HP",
+              "proposed": "PV"
+            },
+            {
+              "at": "0xf91b",
+              "before": "SP",
+              "proposed": "PH"
+            }
+          ]
+        },
+        {
+          "record_offset": "0xf97d",
+          "tokens": [
+            {
+              "at": "0xf9a3",
+              "before": "HP",
+              "proposed": "PV"
+            },
+            {
+              "at": "0xf9a8",
+              "before": "SP",
+              "proposed": "PH"
+            }
+          ]
+        },
+        {
+          "record_offset": "0xfae5",
+          "tokens": [
+            {
+              "at": "0xfaf6",
+              "before": "HP",
+              "proposed": "PV"
+            }
+          ]
+        },
+        {
+          "record_offset": "0xfb5d",
+          "tokens": [
+            {
+              "at": "0xfb6e",
+              "before": "HP",
+              "proposed": "PV"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "resource": "magic.dat",
+      "candidate_records": 12,
+      "candidates": [
+        {
+          "record_offset": "0x1de9",
+          "tokens": [
+            {
+              "at": "0x1df4",
+              "before": "HP",
+              "proposed": "PV"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x1e59",
+          "tokens": [
+            {
+              "at": "0x1e64",
+              "before": "HP",
+              "proposed": "PV"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x1ec9",
+          "tokens": [
+            {
+              "at": "0x1ed4",
+              "before": "HP",
+              "proposed": "PV"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x1f39",
+          "tokens": [
+            {
+              "at": "0x1f44",
+              "before": "HP",
+              "proposed": "PV"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x2019",
+          "tokens": [
+            {
+              "at": "0x2024",
+              "before": "ATK",
+              "proposed": "ATQ"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x21d9",
+          "tokens": [
+            {
+              "at": "0x21e4",
+              "before": "SPD",
+              "proposed": "VEL"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x2249",
+          "tokens": [
+            {
+              "at": "0x2254",
+              "before": "HIT",
+              "proposed": "PRE"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x22b9",
+          "tokens": [
+            {
+              "at": "0x22c3",
+              "before": "ATK",
+              "proposed": "ATQ"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x2479",
+          "tokens": [
+            {
+              "at": "0x2483",
+              "before": "SPD",
+              "proposed": "VEL"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x24e9",
+          "tokens": [
+            {
+              "at": "0x24f3",
+              "before": "HIT",
+              "proposed": "PRE"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x6a09",
+          "tokens": [
+            {
+              "at": "0x6a3a",
+              "before": "HP",
+              "proposed": "PV"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x6a79",
+          "tokens": [
+            {
+              "at": "0x6aa5",
+              "before": "HP",
+              "proposed": "PV"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "resource": "darksun1.dat",
+      "candidate_records": 6,
+      "candidates": [
+        {
+          "record_offset": "0x8",
+          "tokens": [
+            {
+              "at": "0x13",
+              "before": "ATK",
+              "proposed": "ATQ"
+            }
+          ]
+        },
+        {
+          "record_offset": "0xa8",
+          "tokens": [
+            {
+              "at": "0xb3",
+              "before": "HIT",
+              "proposed": "PRE"
+            }
+          ]
+        },
+        {
+          "record_offset": "0xd0",
+          "tokens": [
+            {
+              "at": "0xdb",
+              "before": "SPD",
+              "proposed": "VEL"
+            }
+          ]
+        },
+        {
+          "record_offset": "0xf8",
+          "tokens": [
+            {
+              "at": "0x104",
+              "before": "ATK",
+              "proposed": "ATQ"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x198",
+          "tokens": [
+            {
+              "at": "0x1a4",
+              "before": "HIT",
+              "proposed": "PRE"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x1c0",
+          "tokens": [
+            {
+              "at": "0x1cc",
+              "before": "SPD",
+              "proposed": "VEL"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "resource": "darksun2.dat",
+      "candidate_records": 6,
+      "candidates": [
+        {
+          "record_offset": "0x8",
+          "tokens": [
+            {
+              "at": "0x19",
+              "before": "HP",
+              "proposed": "PV"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x58",
+          "tokens": [
+            {
+              "at": "0x69",
+              "before": "SP",
+              "proposed": "PH"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x1c0",
+          "tokens": [
+            {
+              "at": "0x1c9",
+              "before": "HP",
+              "proposed": "PV"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x1e8",
+          "tokens": [
+            {
+              "at": "0x1f8",
+              "before": "HP",
+              "proposed": "PV"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x210",
+          "tokens": [
+            {
+              "at": "0x219",
+              "before": "SP",
+              "proposed": "PH"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x238",
+          "tokens": [
+            {
+              "at": "0x248",
+              "before": "SP",
+              "proposed": "PH"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "resource": "judgment.dat",
+      "candidate_records": 15,
+      "candidates": [
+        {
+          "record_offset": "0x48",
+          "tokens": [
+            {
+              "at": "0x5c",
+              "before": "HP",
+              "proposed": "PV"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x88",
+          "tokens": [
+            {
+              "at": "0x9c",
+              "before": "SP",
+              "proposed": "PH"
+            }
+          ]
+        },
+        {
+          "record_offset": "0xc8",
+          "tokens": [
+            {
+              "at": "0xdc",
+              "before": "ATK",
+              "proposed": "ATQ"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x1c8",
+          "tokens": [
+            {
+              "at": "0x1dc",
+              "before": "HIT",
+              "proposed": "PRE"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x208",
+          "tokens": [
+            {
+              "at": "0x21c",
+              "before": "SPD",
+              "proposed": "VEL"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x288",
+          "tokens": [
+            {
+              "at": "0x2a1",
+              "before": "HP",
+              "proposed": "PV"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x2c8",
+          "tokens": [
+            {
+              "at": "0x2e1",
+              "before": "SP",
+              "proposed": "PH"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x308",
+          "tokens": [
+            {
+              "at": "0x321",
+              "before": "ATK",
+              "proposed": "ATQ"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x408",
+          "tokens": [
+            {
+              "at": "0x421",
+              "before": "HIT",
+              "proposed": "PRE"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x448",
+          "tokens": [
+            {
+              "at": "0x461",
+              "before": "SPD",
+              "proposed": "VEL"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x4c5",
+          "tokens": [
+            {
+              "at": "0x4e4",
+              "before": "HP",
+              "proposed": "PV"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x505",
+          "tokens": [
+            {
+              "at": "0x524",
+              "before": "SP",
+              "proposed": "PH"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x545",
+          "tokens": [
+            {
+              "at": "0x564",
+              "before": "ATK",
+              "proposed": "ATQ"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x645",
+          "tokens": [
+            {
+              "at": "0x664",
+              "before": "HIT",
+              "proposed": "PRE"
+            }
+          ]
+        },
+        {
+          "record_offset": "0x685",
+          "tokens": [
+            {
+              "at": "0x6a4",
+              "before": "SPD",
+              "proposed": "VEL"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "scope": "static, exact A09D ISO, no DLC variant or live scene tested",
+  "geo": {
+    "color_width_upper": {
+      "318": 30,
+      "319": 38,
+      "320": 28,
+      "321": 49,
+      "322": 46,
+      "323": 52,
+      "324": 44,
+      "325": 38
+    },
+    "effect_width_upper": {
+      "282": 32,
+      "283": 57,
+      "284": 76,
+      "285": 16,
+      "286": 48,
+      "287": 56,
+      "288": 134,
+      "289": 51,
+      "290": 50,
+      "291": 116,
+      "292": 152,
+      "293": 89,
+      "294": 104,
+      "295": 111,
+      "296": 121,
+      "297": 149,
+      "298": 93,
+      "299": 89,
+      "300": 70,
+      "301": 260,
+      "302": 185,
+      "303": 103,
+      "304": 106,
+      "305": 95,
+      "306": 132,
+      "307": 167,
+      "308": 49,
+      "309": 177,
+      "310": 130,
+      "311": 105,
+      "312": 43,
+      "313": 95,
+      "314": 32,
+      "315": 122,
+      "316": 46,
+      "317": 42
+    }
+  },
+  "mv_original_compare": {
+    "rect": [
+      0,
+      144,
+      36,
+      12
+    ],
+    "indices_equal": true,
+    "palette_and_header_equal": true,
+    "interpretation": "MV tile itself unchanged; check background quad, UV or blending instead of redrawing."
+  },
+  "approved_png": {
+    "sha256": "bece7a20ef23197bfc4aca1bff078ca079afc2473363ed7072e86e871277b157",
+    "dimensions": [
+      256,
+      128
+    ],
+    "damage_crop": [
+      100,
+      27
+    ]
+  }
+}
