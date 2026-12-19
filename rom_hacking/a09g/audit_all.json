@@ -1,0 +1,4938 @@
+{
+  "iso_sha256": "d0346e8083fb17c52ef7369f9db8738d12ed41f1b10593cf4c583b70cbc0125c",
+  "bytes": 862797824,
+  "files": [
+    {
+      "name": "/PSP_GAME/ICON0.PNG",
+      "bytes": 9818,
+      "sha256": "161761a64a8faa22f84e97c5e1c764acd672ed9838e6357788fa367f1bf9a5f7",
+      "diff_from_JP": false,
+      "diff_from_A09F": false
+    },
+    {
+      "name": "/PSP_GAME/ICON1.PMF",
+      "bytes": 503808,
+      "sha256": "fc04ae32a3bf6d57027d063294ffc227e5fd19e7ef8699021df1e3cb57cc4a2c",
+      "diff_from_JP": true,
+      "diff_from_A09F": false
+    },
+    {
+      "name": "/PSP_GAME/PARAM.SFO",
+      "bytes": 472,
+      "sha256": "70bba61811788796e061c3660f480c2e2fa7c2810a97b6836f7b77315196e8f8",
+      "diff_from_JP": false,
+      "diff_from_A09F": false
+    },
+    {
+      "name": "/PSP_GAME/PIC0.PNG",
+      "bytes": 58483,
+      "sha256": "236d12524e1434b8f2458ecb35098c434bef55b70a50e953269e8e089010bc0f",
+      "diff_from_JP": false,
+      "diff_from_A09F": false
+    },
+    {
+      "name": "/PSP_GAME/PIC1.PNG",
+      "bytes": 108815,
+      "sha256": "b68a18aeef366f0fcdf51764d5c19b0256c04fb018443160e317c6532f05c5e7",
+      "diff_from_JP": false,
+      "diff_from_A09F": false
+    },
+    {
+      "name": "/PSP_GAME/SYSDIR/BOOT.BIN",
+      "bytes": 1610788,
+      "sha256": "96614a04756c9384bb4e28cf9e28502728b27a8ec53ea0f0cb4dbccca3505fe9",
+      "diff_from_JP": false,
+      "diff_from_A09F": false
+    },
+    {
+      "name": "/PSP_GAME/SYSDIR/EBOOT.BIN",
+      "bytes": 3745216,
+      "sha256": "b1921f269556599d4a1011462e2408386b270be1c3b8a268bee677da7862dd50",
+      "diff_from_JP": true,
+      "diff_from_A09F": true
+    },
+    {
+      "name": "/PSP_GAME/SYSDIR/UPDATE/DATA.BIN",
+      "bytes": 21602544,
+      "sha256": "36eedc3ed0ad6d0d7c15bc2a6cc31f62d1dddf592e431767a5121013db95fff3",
+      "diff_from_JP": false,
+      "diff_from_A09F": false
+    },
+    {
+      "name": "/PSP_GAME/SYSDIR/UPDATE/EBOOT.BIN",
+      "bytes": 5476608,
+      "sha256": "1cea4e3d8aeff344f56fd2eec3df2bc1fd86ec0f6d4dab452a5b2e1cb95e9711",
+      "diff_from_JP": false,
+      "diff_from_A09F": false
+    },
+    {
+      "name": "/PSP_GAME/SYSDIR/UPDATE/PARAM.SFO",
+      "bytes": 2080,
+      "sha256": "74ad040475ba3d4aac1053a289121a2c5922daac47e395648debf7165ec7e08f",
+      "diff_from_JP": false,
+      "diff_from_A09F": false
+    },
+    {
+      "name": "/PSP_GAME/USRDIR/ANMPACK.DAT",
+      "bytes": 68324111,
+      "sha256": "58551100a9ab24b04db72bf9954daf5aab5eaa27772ca9a08e248c4a8215585c",
+      "diff_from_JP": true,
+      "diff_from_A09F": false,
+      "members": 337
+    },
+    {
+      "name": "/PSP_GAME/USRDIR/CHAR.DAT",
+      "bytes": 102176,
+      "sha256": "a6c0c7b517e0ddeee6adc45811b51139e873324766849348a065d8300622b1d4",
+      "diff_from_JP": true,
+      "diff_from_A09F": false
+    },
+    {
+      "name": "/PSP_GAME/USRDIR/CUTINPACK.DAT",
+      "bytes": 441217,
+      "sha256": "637007a2648111e5db79e73f8875bbf4a581a329237a5831bb6544cabeaca308",
+      "diff_from_JP": false,
+      "diff_from_A09F": false,
+      "members": 72
+    },
+    {
+      "name": "/PSP_GAME/USRDIR/DEBUG.DAT",
+      "bytes": 4624,
+      "sha256": "2ff36128347744140770c55d7c0a5bc0dcad2e76472c087abac7f230363c0ead",
+      "diff_from_JP": false,
+      "diff_from_A09F": false,
+      "members": 1
+    },
+    {
+      "name": "/PSP_GAME/USRDIR/DEBUG/ANIME_DEBUG.DAT",
+      "bytes": 2576,
+      "sha256": "870612b99a56ccedc83585b0efe9bef81a0990f988b59cbc1a186ba08f4ab635",
+      "diff_from_JP": false,
+      "diff_from_A09F": false
+    },
+    {
+      "name": "/PSP_GAME/USRDIR/DIS2_PSP_DATA",
+      "bytes": 262144000,
+      "sha256": "e9474e4cc673c0c227a6e807e04aa4ab1f88d3744243950a290869c53daa65df",
+      "diff_from_JP": false,
+      "diff_from_A09F": false
+    },
+    {
+      "name": "/PSP_GAME/USRDIR/DUNGEON.DAT",
+      "bytes": 13208,
+      "sha256": "ec9549edf338cabde29c6317c8f015284002c635b716c2263b4cced11f01ef30",
+      "diff_from_JP": true,
+      "diff_from_A09F": false
+    },
+    {
+      "name": "/PSP_GAME/USRDIR/MAPPACK.DAT",
+      "bytes": 45315469,
+      "sha256": "8a1bacf268ea9a2effa768b0b7d9cf56d524e7327a39360681be7eae66eb5c6c",
+      "diff_from_JP": false,
+      "diff_from_A09F": false,
+      "members": 287
+    },
+    {
+      "name": "/PSP_GAME/USRDIR/MODULE.DAT",
+      "bytes": 17008,
+      "sha256": "724e6655b9ac016c7b4b3e01888a0fefcde58e6f8cbaa9c967bd42b53fe49927",
+      "diff_from_JP": false,
+      "diff_from_A09F": false,
+      "members": 1
+    },
+    {
+      "name": "/PSP_GAME/USRDIR/MODULE/USBPSPCM.PRX",
+      "bytes": 14960,
+      "sha256": "d77b72138d76de533d8dec60c5cf4469fffdffa36c798b801577e42d14e87ef7",
+      "diff_from_JP": false,
+      "diff_from_A09F": false
+    },
+    {
+      "name": "/PSP_GAME/USRDIR/MOV00.PMF",
+      "bytes": 15771648,
+      "sha256": "0ef9e5773d5a102cee7753216af654de7b88f22798b083940d0243832b050b93",
+      "diff_from_JP": true,
+      "diff_from_A09F": false
+    },
+    {
+      "name": "/PSP_GAME/USRDIR/MOV01.PMF",
+      "bytes": 14282752,
+      "sha256": "50c9cdad912118a3ea648d30eff64c86531757ec110cc6505f577208ec57b7a5",
+      "diff_from_JP": true,
+      "diff_from_A09F": false
+    },
+    {
+      "name": "/PSP_GAME/USRDIR/MOV02.PMF",
+      "bytes": 23867392,
+      "sha256": "c2298efd7f11c9d77347535e31b0a4be0430b050fce88e6ec3d73a702703f0ff",
+      "diff_from_JP": true,
+      "diff_from_A09F": false
+    },
+    {
+      "name": "/PSP_GAME/USRDIR/MOV03.PMF",
+      "bytes": 13719552,
+      "sha256": "88853dad323581c6b0e93bdc01644ce3b1eef81e15713d9e4b5abfd4e7d98bcc",
+      "diff_from_JP": true,
+      "diff_from_A09F": false
+    },
+    {
+      "name": "/PSP_GAME/USRDIR/MOV04.PMF",
+      "bytes": 16605184,
+      "sha256": "befed36f24b4752a388d523eaa162065484ac254cdd8a9ec495cbd77b22a6d24",
+      "diff_from_JP": true,
+      "diff_from_A09F": false
+    },
+    {
+      "name": "/PSP_GAME/USRDIR/MOV05.PMF",
+      "bytes": 4194304,
+      "sha256": "474b3d3ffbdf74a8935104d3c08e2b6a90c727920e1990d5fceb0bd4680c8641",
+      "diff_from_JP": true,
+      "diff_from_A09F": false
+    },
+    {
+      "name": "/PSP_GAME/USRDIR/MOV06.PMF",
+      "bytes": 42323968,
+      "sha256": "8981e09fc742f1d31f73ea291e033fbc7f7c4c4f7a61c7f2bdf13189d050c9c9",
+      "diff_from_JP": true,
+      "diff_from_A09F": false
+    },
+    {
+      "name": "/PSP_GAME/USRDIR/MOV07.PMF",
+      "bytes": 1830912,
+      "sha256": "19f4cdc62b710be4c1a51a48224889625a48eae58ed6ac5827fd073fc8c07e09",
+      "diff_from_JP": true,
+      "diff_from_A09F": false
+    },
+    {
+      "name": "/PSP_GAME/USRDIR/NAME.DAT",
+      "bytes": 11324,
+      "sha256": "96ceece07fa1a2c581b641cac9f075f012657d45930bd499dbaa259c6b518bfe",
+      "diff_from_JP": true,
+      "diff_from_A09F": false
+    },
+    {
+      "name": "/PSP_GAME/USRDIR/NISGFX.DAT",
+      "bytes": 34896,
+      "sha256": "a78491c7af59ad45249ea9d5eac5b4655b13b083c0f046bb5c592b5891f067cb",
+      "diff_from_JP": false,
+      "diff_from_A09F": false,
+      "members": 4
+    },
+    {
+      "name": "/PSP_GAME/USRDIR/NISGFX/COMMONCOLOR.TXP",
+      "bytes": 1108,
+      "sha256": "023e07047fda218ee076388e9402bef515d6fb0384a39a3a39260bed09efe7c8",
+      "diff_from_JP": false,
+      "diff_from_A09F": false
+    },
+    {
+      "name": "/PSP_GAME/USRDIR/NISGFX/NISANMSHADOW.TXP",
+      "bytes": 2064,
+      "sha256": "f54630f7daea453e068d89ac012f0a167f2a28a3d83e09abd6ea33d9a4ed7413",
+      "diff_from_JP": false,
+      "diff_from_A09F": false
+    },
+    {
+      "name": "/PSP_GAME/USRDIR/NISGFX/PARTICLE.TXP",
+      "bytes": 17424,
+      "sha256": "39eaddc30d83694bbfe17296a70c956670eee45a356091ee87e8af434808a602",
+      "diff_from_JP": false,
+      "diff_from_A09F": false
+    },
+    {
+      "name": "/PSP_GAME/USRDIR/NISGFX/TOONSHADE.TXP",
+      "bytes": 8272,
+      "sha256": "8016ace33ff8086e4d1c7f4c9de4480e427d5401249b9ca56f0f98915e02f310",
+      "diff_from_JP": false,
+      "diff_from_A09F": false
+    },
+    {
+      "name": "/PSP_GAME/USRDIR/NSAVEICON.PNG",
+      "bytes": 5864,
+      "sha256": "5a4ea00994f398fb80277055cff2aea459b50d0ba6fbb9354bfd55dc74f918fa",
+      "diff_from_JP": false,
+      "diff_from_A09F": false
+    },
+    {
+      "name": "/PSP_GAME/USRDIR/SAVE000.PNG",
+      "bytes": 6672,
+      "sha256": "362ed558d3b41a6fd97c4de81c5bf19536db642894d189ff1ecc75ad61562a4b",
+      "diff_from_JP": false,
+      "diff_from_A09F": false
+    },
+    {
+      "name": "/PSP_GAME/USRDIR/SAVE001.PNG",
+      "bytes": 7279,
+      "sha256": "524115f43e4d05bc57134935cb0f55b73a007212730d0c742ea0ceb755d81843",
+      "diff_from_JP": false,
+      "diff_from_A09F": false
+    },
+    {
+      "name": "/PSP_GAME/USRDIR/SCRIPTPACK.DAT",
+      "bytes": 3362798,
+      "sha256": "0af29f0a68329ec1d873305836f5e5c0747629016ab560b1848c9450a8946d37",
+      "diff_from_JP": true,
+      "diff_from_A09F": true,
+      "members": 34
+    },
+    {
+      "name": "/PSP_GAME/USRDIR/SHORTANIMEPACK.DAT",
+      "bytes": 6988559,
+      "sha256": "c17f57c4c964b97a4ec04b48e9ef2310e55f9a59037472e4617fe449de88e203",
+      "diff_from_JP": true,
+      "diff_from_A09F": false,
+      "members": 156
+    },
+    {
+      "name": "/PSP_GAME/USRDIR/SOUND_01_JP.DAT",
+      "bytes": 199557121,
+      "sha256": "21ff9ee1c89f2e531fe64a3cfbed55e7dd5fe4c6d3dd208ba4c1147411d5ce6f",
+      "diff_from_JP": false,
+      "diff_from_A09F": false
+    },
+    {
+      "name": "/PSP_GAME/USRDIR/SOUND_02_JP.DAT",
+      "bytes": 16385,
+      "sha256": "b45a109066fe5dc7b9932e0d3be775355f2c9859268878b41971d2204faef33b",
+      "diff_from_JP": false,
+      "diff_from_A09F": false
+    },
+    {
+      "name": "/PSP_GAME/USRDIR/START_JP.LZS",
+      "bytes": 4878314,
+      "sha256": "376bb5320de13a13ed85483d53d2767af3475409955b3e9c388677ac3d1c6eb5",
+      "diff_from_JP": true,
+      "diff_from_A09F": false,
+      "members": 21
+    },
+    {
+      "name": "/PSP_GAME/USRDIR/START_VM2_JP.DAT",
+      "bytes": 1071408,
+      "sha256": "f729eaf727ac34e23ec1f9514bf6e3f963e2228f158214164473a89fae40038a",
+      "diff_from_JP": false,
+      "diff_from_A09F": false,
+      "members": 1
+    },
+    {
+      "name": "/PSP_GAME/USRDIR/START_VM2_JP.LZS",
+      "bytes": 454498,
+      "sha256": "95e0dd42e32e97aa16163929a21ee9956603f33333b94ceced43d259f683b9a1",
+      "diff_from_JP": false,
+      "diff_from_A09F": false,
+      "members": 1
+    },
+    {
+      "name": "/PSP_GAME/USRDIR/START_VM_JP.LZS",
+      "bytes": 1394673,
+      "sha256": "3de7050d0a2db1fcb7642adc6c1854b94a71e4d1790dafcdca5b3122168e4329",
+      "diff_from_JP": true,
+      "diff_from_A09F": false,
+      "members": 30
+    },
+    {
+      "name": "/PSP_GAME/USRDIR/TXPPACK.DAT",
+      "bytes": 13589200,
+      "sha256": "977b0f992813c9384695df9b81f7ba539c5eb644c3b5c3dba434a2f0880188bc",
+      "diff_from_JP": true,
+      "diff_from_A09F": true,
+      "members": 220
+    },
+    {
+      "name": "/UMD_DATA.BIN",
+      "bytes": 48,
+      "sha256": "9f843bf7597654d9842af8cb3f1d494c949a56d4cb56bd1e7fbb777f94fbba6c",
+      "diff_from_JP": false,
+      "diff_from_A09F": false
+    }
+  ],
+  "archive_members": 1165,
+  "decoded_lzs": 615,
+  "lzs_errors": [],
+  "text_candidates": [],
+  "markers": {
+    "/PSP_GAME/SYSDIR/EBOOT.BIN": 6,
+    "/PSP_GAME/USRDIR/CHAR.DAT": 55,
+    "/PSP_GAME/USRDIR/START_JP.LZS/char.dat": 105,
+    "/PSP_GAME/USRDIR/START_JP.LZS/magic.dat": 334,
+    "/PSP_GAME/USRDIR/START_JP.LZS/charhelp.dat": 187,
+    "/PSP_GAME/USRDIR/START_JP.LZS/dungeon.dat": 145,
+    "/PSP_GAME/USRDIR/START_JP.LZS/HABIT.dat": 1,
+    "/PSP_GAME/USRDIR/START_JP.LZS/mitem.dat": 481,
+    "/PSP_GAME/USRDIR/START_JP.LZS/music.dat": 2,
+    "/PSP_GAME/USRDIR/START_JP.LZS/WISH2.dat": 60,
+    "/PSP_GAME/USRDIR/START_VM_JP.LZS/senator.dat": 14,
+    "/PSP_GAME/USRDIR/START_VM_JP.LZS/WISH.dat": 96,
+    "/PSP_GAME/USRDIR/START_VM_JP.LZS/zukan.dat": 260,
+    "/PSP_GAME/USRDIR/START_VM_JP.LZS/darksun1.dat": 32,
+    "/PSP_GAME/USRDIR/START_VM_JP.LZS/darksun2.dat": 26,
+    "/PSP_GAME/USRDIR/START_VM_JP.LZS/judgment.dat": 23,
+    "/PSP_GAME/USRDIR/START_VM_JP.LZS/room.dat": 10,
+    "/PSP_GAME/USRDIR/START_VM_JP.LZS/THIEF.dat": 6
+  },
+  "marker_errors": [],
+  "talk_tables": [
+    {
+      "resource": "/PSP_GAME/USRDIR/SCRIPTPACK.DAT/talk06_jp.dat",
+      "entries": 946,
+      "encoded_runs": 788,
+      "obsolete_phrase_matches": 0,
+      "token_hits": []
+    },
+    {
+      "resource": "/PSP_GAME/USRDIR/SCRIPTPACK.DAT/talk10_jp.dat",
+      "entries": 942,
+      "encoded_runs": 901,
+      "obsolete_phrase_matches": 0,
+      "token_hits": []
+    },
+    {
+      "resource": "/PSP_GAME/USRDIR/SCRIPTPACK.DAT/talk09_jp.dat",
+      "entries": 942,
+      "encoded_runs": 878,
+      "obsolete_phrase_matches": 0,
+      "token_hits": []
+    },
+    {
+      "resource": "/PSP_GAME/USRDIR/SCRIPTPACK.DAT/talk08_jp.dat",
+      "entries": 936,
+      "encoded_runs": 757,
+      "obsolete_phrase_matches": 0,
+      "token_hits": []
+    },
+    {
+      "resource": "/PSP_GAME/USRDIR/SCRIPTPACK.DAT/talk17_jp.dat",
+      "entries": 475,
+      "encoded_runs": 705,
+      "obsolete_phrase_matches": 0,
+      "token_hits": []
+    },
+    {
+      "resource": "/PSP_GAME/USRDIR/SCRIPTPACK.DAT/talk20_jp.dat",
+      "entries": 464,
+      "encoded_runs": 656,
+      "obsolete_phrase_matches": 0,
+      "token_hits": []
+    },
+    {
+      "resource": "/PSP_GAME/USRDIR/SCRIPTPACK.DAT/talk05_jp.dat",
+      "entries": 940,
+      "encoded_runs": 743,
+      "obsolete_phrase_matches": 0,
+      "token_hits": []
+    },
+    {
+      "resource": "/PSP_GAME/USRDIR/SCRIPTPACK.DAT/talk18_jp.dat",
+      "entries": 463,
+      "encoded_runs": 621,
+      "obsolete_phrase_matches": 0,
+      "token_hits": []
+    },
+    {
+      "resource": "/PSP_GAME/USRDIR/SCRIPTPACK.DAT/talk07_jp.dat",
+      "entries": 940,
+      "encoded_runs": 760,
+      "obsolete_phrase_matches": 0,
+      "token_hits": []
+    },
+    {
+      "resource": "/PSP_GAME/USRDIR/SCRIPTPACK.DAT/talk11_jp.dat",
+      "entries": 942,
+      "encoded_runs": 819,
+      "obsolete_phrase_matches": 0,
+      "token_hits": []
+    },
+    {
+      "resource": "/PSP_GAME/USRDIR/SCRIPTPACK.DAT/talk02_jp.dat",
+      "entries": 942,
+      "encoded_runs": 800,
+      "obsolete_phrase_matches": 0,
+      "token_hits": []
+    },
+    {
+      "resource": "/PSP_GAME/USRDIR/SCRIPTPACK.DAT/talk19_jp.dat",
+      "entries": 463,
+      "encoded_runs": 630,
+      "obsolete_phrase_matches": 0,
+      "token_hits": []
+    },
+    {
+      "resource": "/PSP_GAME/USRDIR/SCRIPTPACK.DAT/talk03_jp.dat",
+      "entries": 946,
+      "encoded_runs": 815,
+      "obsolete_phrase_matches": 0,
+      "token_hits": []
+    },
+    {
+      "resource": "/PSP_GAME/USRDIR/SCRIPTPACK.DAT/talk04_jp.dat",
+      "entries": 942,
+      "encoded_runs": 817,
+      "obsolete_phrase_matches": 0,
+      "token_hits": []
+    },
+    {
+      "resource": "/PSP_GAME/USRDIR/SCRIPTPACK.DAT/talk12_jp.dat",
+      "entries": 952,
+      "encoded_runs": 895,
+      "obsolete_phrase_matches": 0,
+      "token_hits": []
+    },
+    {
+      "resource": "/PSP_GAME/USRDIR/SCRIPTPACK.DAT/talk13_jp.dat",
+      "entries": 943,
+      "encoded_runs": 784,
+      "obsolete_phrase_matches": 0,
+      "token_hits": []
+    },
+    {
+      "resource": "/PSP_GAME/USRDIR/SCRIPTPACK.DAT/talk01_jp.dat",
+      "entries": 970,
+      "encoded_runs": 895,
+      "obsolete_phrase_matches": 0,
+      "token_hits": []
+    },
+    {
+      "resource": "/PSP_GAME/USRDIR/START_JP.LZS/talk00.dat",
+      "entries": 1988,
+      "encoded_runs": 1341,
+      "obsolete_phrase_matches": 0,
+      "token_hits": []
+    }
+  ],
+  "field_widths": {
+    "/PSP_GAME/USRDIR/START_JP.LZS/char.dat/name": {
+      "records": 500,
+      "nonempty": 500,
+      "max_px": 169,
+      "budget_px": 130,
+      "classification": "candidate character lists",
+      "over_budget": 16,
+      "ids_over_budget": [
+        [
+          147,
+          141,
+          null
+        ],
+        [
+          148,
+          141,
+          null
+        ],
+        [
+          149,
+          141,
+          null
+        ],
+        [
+          150,
+          141,
+          null
+        ],
+        [
+          151,
+          141,
+          null
+        ],
+        [
+          152,
+          141,
+          null
+        ],
+        [
+          262,
+          147,
+          6
+        ],
+        [
+          263,
+          150,
+          7
+        ],
+        [
+          463,
+          138,
+          27
+        ],
+        [
+          464,
+          169,
+          28
+        ],
+        [
+          490,
+          169,
+          31
+        ],
+        [
+          491,
+          169,
+          31
+        ],
+        [
+          492,
+          169,
+          31
+        ],
+        [
+          493,
+          169,
+          31
+        ],
+        [
+          494,
+          169,
+          31
+        ],
+        [
+          495,
+          169,
+          31
+        ]
+      ]
+    },
+    "/PSP_GAME/USRDIR/START_JP.LZS/char.dat/class": {
+      "records": 500,
+      "nonempty": 500,
+      "max_px": 238,
+      "budget_px": 180,
+      "classification": "candidate class label",
+      "over_budget": 9,
+      "ids_over_budget": [
+        [
+          15,
+          216,
+          2
+        ],
+        [
+          293,
+          229,
+          30
+        ],
+        [
+          356,
+          229,
+          30
+        ],
+        [
+          392,
+          182,
+          11
+        ],
+        [
+          400,
+          238,
+          13
+        ],
+        [
+          416,
+          203,
+          18
+        ],
+        [
+          420,
+          189,
+          19
+        ],
+        [
+          484,
+          229,
+          30
+        ],
+        [
+          499,
+          216,
+          2
+        ]
+      ]
+    },
+    "/PSP_GAME/USRDIR/START_JP.LZS/magic.dat/name": {
+      "records": 372,
+      "nonempty": 372,
+      "max_px": 263,
+      "budget_px": 120,
+      "classification": "candidate narrow skill lists",
+      "over_budget": 109,
+      "ids_over_budget": [
+        [
+          3,
+          153,
+          284
+        ],
+        [
+          5,
+          231,
+          287
+        ],
+        [
+          6,
+          231,
+          289
+        ],
+        [
+          7,
+          145,
+          290
+        ],
+        [
+          9,
+          121,
+          null
+        ],
+        [
+          13,
+          158,
+          296
+        ],
+        [
+          15,
+          157,
+          299
+        ],
+        [
+          16,
+          131,
+          null
+        ],
+        [
+          20,
+          145,
+          305
+        ],
+        [
+          21,
+          182,
+          307
+        ],
+        [
+          26,
+          122,
+          null
+        ],
+        [
+          29,
+          168,
+          315
+        ],
+        [
+          30,
+          124,
+          null
+        ],
+        [
+          38,
+          135,
+          null
+        ],
+        [
+          40,
+          151,
+          327
+        ],
+        [
+          77,
+          127,
+          null
+        ],
+        [
+          78,
+          125,
+          null
+        ],
+        [
+          82,
+          130,
+          null
+        ],
+        [
+          92,
+          133,
+          358
+        ],
+        [
+          93,
+          142,
+          360
+        ],
+        [
+          96,
+          148,
+          364
+        ],
+        [
+          97,
+          189,
+          366
+        ],
+        [
+          98,
+          174,
+          367
+        ],
+        [
+          99,
+          150,
+          368
+        ],
+        [
+          100,
+          156,
+          369
+        ],
+        [
+          101,
+          126,
+          370
+        ],
+        [
+          102,
+          152,
+          371
+        ],
+        [
+          103,
+          145,
+          372
+        ],
+        [
+          118,
+          155,
+          387
+        ],
+        [
+          119,
+          164,
+          389
+        ],
+        [
+          120,
+          181,
+          391
+        ],
+        [
+          121,
+          162,
+          393
+        ],
+        [
+          123,
+          123,
+          null
+        ],
+        [
+          125,
+          131,
+          397
+        ],
+        [
+          131,
+          171,
+          402
+        ],
+        [
+          132,
+          169,
+          404
+        ],
+        [
+          133,
+          151,
+          406
+        ],
+        [
+          134,
+          231,
+          408
+        ],
+        [
+          135,
+          151,
+          410
+        ],
+        [
+          136,
+          169,
+          404
+        ],
+        [
+          137,
+          146,
+          412
+        ],
+        [
+          138,
+          133,
+          null
+        ],
+        [
+          142,
+          144,
+          418
+        ],
+        [
+          146,
+          140,
+          422
+        ],
+        [
+          148,
+          173,
+          424
+        ],
+        [
+          149,
+          143,
+          426
+        ],
+        [
+          154,
+          137,
+          null
+        ],
+        [
+          157,
+          183,
+          430
+        ],
+        [
+          160,
+          139,
+          432
+        ],
+        [
+          162,
+          151,
+          435
+        ],
+        [
+          163,
+          133,
+          null
+        ],
+        [
+          175,
+          121,
+          null
+        ],
+        [
+          177,
+          154,
+          451
+        ],
+        [
+          178,
+          136,
+          453
+        ],
+        [
+          186,
+          219,
+          460
+        ],
+        [
+          192,
+          139,
+          464
+        ],
+        [
+          193,
+          173,
+          465
+        ],
+        [
+          198,
+          221,
+          470
+        ],
+        [
+          199,
+          186,
+          472
+        ],
+        [
+          201,
+          210,
+          475
+        ],
+        [
+          202,
+          211,
+          477
+        ],
+        [
+          203,
+          263,
+          478
+        ],
+        [
+          204,
+          151,
+          479
+        ],
+        [
+          205,
+          178,
+          481
+        ],
+        [
+          206,
+          126,
+          null
+        ],
+        [
+          207,
+          142,
+          484
+        ],
+        [
+          208,
+          158,
+          485
+        ],
+        [
+          209,
+          168,
+          487
+        ],
+        [
+          210,
+          178,
+          489
+        ],
+        [
+          212,
+          158,
+          490
+        ],
+        [
+          213,
+          166,
+          492
+        ],
+        [
+          220,
+          168,
+          495
+        ],
+        [
+          223,
+          139,
+          498
+        ],
+        [
+          225,
+          219,
+          460
+        ],
+        [
+          232,
+          121,
+          null
+        ],
+        [
+          234,
+          140,
+          null
+        ],
+        [
+          246,
+          126,
+          null
+        ],
+        [
+          247,
+          143,
+          510
+        ],
+        [
+          250,
+          148,
+          514
+        ],
+        [
+          252,
+          171,
+          517
+        ],
+        [
+          253,
+          179,
+          519
+        ],
+        [
+          258,
+          191,
+          524
+        ],
+        [
+          270,
+          150,
+          531
+        ],
+        [
+          271,
+          157,
+          533
+        ],
+        [
+          272,
+          150,
+          535
+        ],
+        [
+          276,
+          160,
+          539
+        ],
+        [
+          282,
+          160,
+          545
+        ],
+        [
+          283,
+          150,
+          547
+        ],
+        [
+          288,
+          178,
+          551
+        ],
+        [
+          289,
+          199,
+          553
+        ],
+        [
+          294,
+          153,
+          558
+        ],
+        [
+          295,
+          127,
+          null
+        ],
+        [
+          313,
+          178,
+          572
+        ],
+        [
+          315,
+          138,
+          574
+        ],
+        [
+          317,
+          137,
+          577
+        ],
+        [
+          319,
+          134,
+          579
+        ],
+        [
+          324,
+          127,
+          null
+        ],
+        [
+          325,
+          175,
+          583
+        ],
+        [
+          330,
+          198,
+          588
+        ],
+        [
+          331,
+          157,
+          590
+        ],
+        [
+          337,
+          216,
+          594
+        ],
+        [
+          342,
+          131,
+          null
+        ],
+        [
+          343,
+          179,
+          598
+        ],
+        [
+          346,
+          131,
+          null
+        ],
+        [
+          355,
+          165,
+          603
+        ],
+        [
+          356,
+          126,
+          null
+        ],
+        [
+          363,
+          205,
+          606
+        ],
+        [
+          364,
+          208,
+          607
+        ],
+        [
+          365,
+          208,
+          608
+        ]
+      ]
+    },
+    "/PSP_GAME/USRDIR/START_JP.LZS/magic.dat/description": {
+      "records": 372,
+      "nonempty": 372,
+      "max_px": 583,
+      "budget_px": 426,
+      "classification": "candidate; exact caller not classified",
+      "over_budget": 97,
+      "ids_over_budget": [
+        [
+          7,
+          442,
+          291
+        ],
+        [
+          10,
+          434,
+          293
+        ],
+        [
+          12,
+          480,
+          295
+        ],
+        [
+          13,
+          514,
+          297
+        ],
+        [
+          14,
+          519,
+          298
+        ],
+        [
+          19,
+          512,
+          304
+        ],
+        [
+          20,
+          441,
+          306
+        ],
+        [
+          21,
+          506,
+          308
+        ],
+        [
+          23,
+          450,
+          309
+        ],
+        [
+          27,
+          463,
+          313
+        ],
+        [
+          28,
+          480,
+          314
+        ],
+        [
+          29,
+          561,
+          316
+        ],
+        [
+          32,
+          482,
+          319
+        ],
+        [
+          33,
+          441,
+          320
+        ],
+        [
+          34,
+          553,
+          321
+        ],
+        [
+          35,
+          565,
+          322
+        ],
+        [
+          36,
+          521,
+          323
+        ],
+        [
+          40,
+          460,
+          328
+        ],
+        [
+          41,
+          521,
+          329
+        ],
+        [
+          42,
+          524,
+          330
+        ],
+        [
+          67,
+          441,
+          355
+        ],
+        [
+          91,
+          449,
+          357
+        ],
+        [
+          116,
+          460,
+          386
+        ],
+        [
+          118,
+          476,
+          388
+        ],
+        [
+          119,
+          472,
+          390
+        ],
+        [
+          120,
+          438,
+          392
+        ],
+        [
+          123,
+          469,
+          395
+        ],
+        [
+          126,
+          440,
+          399
+        ],
+        [
+          131,
+          444,
+          403
+        ],
+        [
+          132,
+          495,
+          405
+        ],
+        [
+          133,
+          435,
+          407
+        ],
+        [
+          134,
+          571,
+          409
+        ],
+        [
+          135,
+          455,
+          411
+        ],
+        [
+          136,
+          495,
+          405
+        ],
+        [
+          137,
+          515,
+          413
+        ],
+        [
+          138,
+          436,
+          414
+        ],
+        [
+          140,
+          434,
+          416
+        ],
+        [
+          142,
+          512,
+          419
+        ],
+        [
+          153,
+          457,
+          427
+        ],
+        [
+          159,
+          455,
+          431
+        ],
+        [
+          160,
+          454,
+          433
+        ],
+        [
+          163,
+          577,
+          437
+        ],
+        [
+          165,
+          571,
+          439
+        ],
+        [
+          166,
+          549,
+          440
+        ],
+        [
+          167,
+          433,
+          441
+        ],
+        [
+          168,
+          452,
+          442
+        ],
+        [
+          169,
+          437,
+          443
+        ],
+        [
+          170,
+          529,
+          444
+        ],
+        [
+          171,
+          562,
+          445
+        ],
+        [
+          174,
+          457,
+          448
+        ],
+        [
+          175,
+          451,
+          449
+        ],
+        [
+          178,
+          464,
+          454
+        ],
+        [
+          179,
+          469,
+          455
+        ],
+        [
+          180,
+          434,
+          456
+        ],
+        [
+          186,
+          523,
+          461
+        ],
+        [
+          188,
+          460,
+          462
+        ],
+        [
+          195,
+          513,
+          467
+        ],
+        [
+          200,
+          455,
+          474
+        ],
+        [
+          204,
+          558,
+          480
+        ],
+        [
+          208,
+          498,
+          486
+        ],
+        [
+          212,
+          482,
+          491
+        ],
+        [
+          214,
+          490,
+          493
+        ],
+        [
+          219,
+          460,
+          494
+        ],
+        [
+          220,
+          580,
+          496
+        ],
+        [
+          223,
+          528,
+          499
+        ],
+        [
+          225,
+          523,
+          461
+        ],
+        [
+          229,
+          458,
+          502
+        ],
+        [
+          257,
+          512,
+          523
+        ],
+        [
+          259,
+          516,
+          526
+        ],
+        [
+          261,
+          473,
+          527
+        ],
+        [
+          263,
+          460,
+          462
+        ],
+        [
+          265,
+          482,
+          529
+        ],
+        [
+          268,
+          443,
+          530
+        ],
+        [
+          270,
+          495,
+          532
+        ],
+        [
+          271,
+          458,
+          534
+        ],
+        [
+          274,
+          485,
+          538
+        ],
+        [
+          276,
+          482,
+          540
+        ],
+        [
+          280,
+          531,
+          543
+        ],
+        [
+          288,
+          471,
+          552
+        ],
+        [
+          292,
+          492,
+          556
+        ],
+        [
+          304,
+          430,
+          564
+        ],
+        [
+          305,
+          496,
+          565
+        ],
+        [
+          306,
+          511,
+          566
+        ],
+        [
+          314,
+          471,
+          573
+        ],
+        [
+          315,
+          453,
+          575
+        ],
+        [
+          319,
+          483,
+          580
+        ],
+        [
+          324,
+          446,
+          582
+        ],
+        [
+          325,
+          540,
+          584
+        ],
+        [
+          327,
+          477,
+          585
+        ],
+        [
+          337,
+          469,
+          595
+        ],
+        [
+          339,
+          438,
+          596
+        ],
+        [
+          343,
+          499,
+          599
+        ],
+        [
+          351,
+          447,
+          601
+        ],
+        [
+          356,
+          583,
+          605
+        ],
+        [
+          369,
+          433,
+          441
+        ],
+        [
+          370,
+          452,
+          442
+        ],
+        [
+          371,
+          437,
+          443
+        ]
+      ]
+    },
+    "/PSP_GAME/USRDIR/START_JP.LZS/charhelp.dat/line1": {
+      "records": 163,
+      "nonempty": 163,
+      "max_px": 493,
+      "budget_px": 330,
+      "classification": "original pane; A09F main cap 426",
+      "over_budget": 39,
+      "ids_over_budget": [
+        [
+          3,
+          386,
+          38
+        ],
+        [
+          8,
+          353,
+          47
+        ],
+        [
+          14,
+          375,
+          53
+        ],
+        [
+          15,
+          375,
+          53
+        ],
+        [
+          16,
+          331,
+          56
+        ],
+        [
+          17,
+          344,
+          59
+        ],
+        [
+          18,
+          343,
+          60
+        ],
+        [
+          19,
+          341,
+          62
+        ],
+        [
+          38,
+          360,
+          79
+        ],
+        [
+          41,
+          331,
+          80
+        ],
+        [
+          45,
+          352,
+          86
+        ],
+        [
+          46,
+          396,
+          88
+        ],
+        [
+          48,
+          393,
+          91
+        ],
+        [
+          56,
+          382,
+          104
+        ],
+        [
+          57,
+          348,
+          106
+        ],
+        [
+          58,
+          387,
+          109
+        ],
+        [
+          59,
+          336,
+          111
+        ],
+        [
+          62,
+          381,
+          116
+        ],
+        [
+          63,
+          343,
+          117
+        ],
+        [
+          64,
+          352,
+          118
+        ],
+        [
+          66,
+          386,
+          120
+        ],
+        [
+          83,
+          377,
+          133
+        ],
+        [
+          92,
+          376,
+          138
+        ],
+        [
+          106,
+          366,
+          142
+        ],
+        [
+          108,
+          364,
+          144
+        ],
+        [
+          109,
+          357,
+          145
+        ],
+        [
+          110,
+          366,
+          146
+        ],
+        [
+          111,
+          359,
+          147
+        ],
+        [
+          112,
+          357,
+          148
+        ],
+        [
+          113,
+          350,
+          149
+        ],
+        [
+          124,
+          435,
+          155
+        ],
+        [
+          130,
+          400,
+          165
+        ],
+        [
+          134,
+          432,
+          169
+        ],
+        [
+          136,
+          361,
+          174
+        ],
+        [
+          141,
+          414,
+          183
+        ],
+        [
+          147,
+          339,
+          190
+        ],
+        [
+          149,
+          428,
+          193
+        ],
+        [
+          161,
+          493,
+          196
+        ],
+        [
+          162,
+          493,
+          196
+        ]
+      ]
+    },
+    "/PSP_GAME/USRDIR/START_JP.LZS/charhelp.dat/line2": {
+      "records": 163,
+      "nonempty": 146,
+      "max_px": 422,
+      "budget_px": 330,
+      "classification": "original pane; A09F main cap 426",
+      "over_budget": 31,
+      "ids_over_budget": [
+        [
+          3,
+          339,
+          39
+        ],
+        [
+          4,
+          352,
+          40
+        ],
+        [
+          7,
+          380,
+          45
+        ],
+        [
+          8,
+          348,
+          48
+        ],
+        [
+          9,
+          419,
+          50
+        ],
+        [
+          14,
+          355,
+          54
+        ],
+        [
+          15,
+          355,
+          54
+        ],
+        [
+          16,
+          374,
+          57
+        ],
+        [
+          21,
+          351,
+          66
+        ],
+        [
+          23,
+          335,
+          69
+        ],
+        [
+          26,
+          345,
+          73
+        ],
+        [
+          31,
+          374,
+          77
+        ],
+        [
+          36,
+          355,
+          78
+        ],
+        [
+          46,
+          345,
+          89
+        ],
+        [
+          48,
+          359,
+          92
+        ],
+        [
+          49,
+          332,
+          94
+        ],
+        [
+          54,
+          389,
+          101
+        ],
+        [
+          56,
+          385,
+          105
+        ],
+        [
+          61,
+          331,
+          115
+        ],
+        [
+          64,
+          345,
+          119
+        ],
+        [
+          74,
+          388,
+          129
+        ],
+        [
+          124,
+          370,
+          156
+        ],
+        [
+          125,
+          401,
+          157
+        ],
+        [
+          134,
+          379,
+          170
+        ],
+        [
+          135,
+          361,
+          172
+        ],
+        [
+          138,
+          333,
+          178
+        ],
+        [
+          139,
+          358,
+          180
+        ],
+        [
+          141,
+          422,
+          184
+        ],
+        [
+          144,
+          355,
+          188
+        ],
+        [
+          149,
+          355,
+          194
+        ],
+        [
+          150,
+          339,
+          195
+        ]
+      ]
+    },
+    "/PSP_GAME/USRDIR/START_JP.LZS/charhelp.dat/line3": {
+      "records": 163,
+      "nonempty": 122,
+      "max_px": 479,
+      "budget_px": 330,
+      "classification": "original pane; A09F main cap 426",
+      "over_budget": 28,
+      "ids_over_budget": [
+        [
+          10,
+          332,
+          51
+        ],
+        [
+          16,
+          370,
+          58
+        ],
+        [
+          19,
+          409,
+          63
+        ],
+        [
+          20,
+          366,
+          65
+        ],
+        [
+          32,
+          366,
+          65
+        ],
+        [
+          38,
+          366,
+          65
+        ],
+        [
+          43,
+          332,
+          84
+        ],
+        [
+          44,
+          362,
+          85
+        ],
+        [
+          45,
+          347,
+          87
+        ],
+        [
+          47,
+          366,
+          65
+        ],
+        [
+          55,
+          364,
+          103
+        ],
+        [
+          57,
+          382,
+          108
+        ],
+        [
+          59,
+          393,
+          113
+        ],
+        [
+          77,
+          366,
+          65
+        ],
+        [
+          80,
+          364,
+          103
+        ],
+        [
+          129,
+          393,
+          164
+        ],
+        [
+          131,
+          332,
+          168
+        ],
+        [
+          134,
+          479,
+          171
+        ],
+        [
+          136,
+          361,
+          176
+        ],
+        [
+          137,
+          350,
+          177
+        ],
+        [
+          138,
+          469,
+          179
+        ],
+        [
+          140,
+          429,
+          182
+        ],
+        [
+          145,
+          429,
+          182
+        ],
+        [
+          146,
+          469,
+          179
+        ],
+        [
+          159,
+          429,
+          182
+        ],
+        [
+          160,
+          370,
+          58
+        ],
+        [
+          161,
+          340,
+          197
+        ],
+        [
+          162,
+          432,
+          198
+        ]
+      ]
+    },
+    "/PSP_GAME/USRDIR/START_JP.LZS/dungeon.dat/name": {
+      "records": 218,
+      "nonempty": 218,
+      "max_px": 282,
+      "budget_px": 213,
+      "classification": "previous A08U map list cap",
+      "over_budget": 22,
+      "ids_over_budget": [
+        [
+          3,
+          223,
+          200
+        ],
+        [
+          21,
+          215,
+          210
+        ],
+        [
+          25,
+          215,
+          210
+        ],
+        [
+          27,
+          223,
+          212
+        ],
+        [
+          31,
+          223,
+          212
+        ],
+        [
+          70,
+          225,
+          226
+        ],
+        [
+          76,
+          225,
+          226
+        ],
+        [
+          82,
+          244,
+          230
+        ],
+        [
+          86,
+          244,
+          230
+        ],
+        [
+          122,
+          282,
+          243
+        ],
+        [
+          127,
+          232,
+          245
+        ],
+        [
+          129,
+          282,
+          243
+        ],
+        [
+          134,
+          232,
+          245
+        ],
+        [
+          145,
+          220,
+          248
+        ],
+        [
+          149,
+          220,
+          248
+        ],
+        [
+          154,
+          217,
+          253
+        ],
+        [
+          156,
+          256,
+          254
+        ],
+        [
+          158,
+          217,
+          253
+        ],
+        [
+          160,
+          256,
+          254
+        ],
+        [
+          178,
+          236,
+          262
+        ],
+        [
+          183,
+          229,
+          265
+        ],
+        [
+          203,
+          221,
+          276
+        ]
+      ]
+    },
+    "/PSP_GAME/USRDIR/START_JP.LZS/HABIT.dat/name": {
+      "records": 125,
+      "nonempty": 125,
+      "max_px": 211,
+      "budget_px": 210,
+      "classification": "candidate specialist column",
+      "over_budget": 1,
+      "ids_over_budget": [
+        [
+          121,
+          211,
+          0
+        ]
+      ]
+    },
+    "/PSP_GAME/USRDIR/START_JP.LZS/mitem.dat/name": {
+      "records": 608,
+      "nonempty": 608,
+      "max_px": 249,
+      "budget_px": 120,
+      "classification": "verified 150px storage lists, A09F capped",
+      "over_budget": 132,
+      "ids_over_budget": [
+        [
+          1,
+          175,
+          610
+        ],
+        [
+          2,
+          147,
+          611
+        ],
+        [
+          5,
+          133,
+          614
+        ],
+        [
+          12,
+          144,
+          618
+        ],
+        [
+          24,
+          124,
+          null
+        ],
+        [
+          32,
+          125,
+          632
+        ],
+        [
+          43,
+          125,
+          636
+        ],
+        [
+          54,
+          125,
+          null
+        ],
+        [
+          65,
+          121,
+          null
+        ],
+        [
+          67,
+          129,
+          646
+        ],
+        [
+          69,
+          168,
+          648
+        ],
+        [
+          74,
+          134,
+          654
+        ],
+        [
+          75,
+          145,
+          656
+        ],
+        [
+          76,
+          122,
+          null
+        ],
+        [
+          77,
+          137,
+          659
+        ],
+        [
+          79,
+          175,
+          662
+        ],
+        [
+          94,
+          124,
+          null
+        ],
+        [
+          106,
+          126,
+          null
+        ],
+        [
+          111,
+          127,
+          681
+        ],
+        [
+          115,
+          130,
+          685
+        ],
+        [
+          119,
+          128,
+          689
+        ],
+        [
+          120,
+          131,
+          690
+        ],
+        [
+          127,
+          149,
+          692
+        ],
+        [
+          142,
+          151,
+          700
+        ],
+        [
+          149,
+          138,
+          704
+        ],
+        [
+          151,
+          142,
+          706
+        ],
+        [
+          152,
+          173,
+          707
+        ],
+        [
+          155,
+          125,
+          null
+        ],
+        [
+          157,
+          152,
+          711
+        ],
+        [
+          172,
+          150,
+          725
+        ],
+        [
+          176,
+          123,
+          728
+        ],
+        [
+          197,
+          159,
+          746
+        ],
+        [
+          199,
+          131,
+          749
+        ],
+        [
+          204,
+          147,
+          753
+        ],
+        [
+          205,
+          122,
+          null
+        ],
+        [
+          221,
+          140,
+          760
+        ],
+        [
+          226,
+          133,
+          765
+        ],
+        [
+          229,
+          158,
+          768
+        ],
+        [
+          235,
+          161,
+          773
+        ],
+        [
+          238,
+          160,
+          776
+        ],
+        [
+          241,
+          160,
+          779
+        ],
+        [
+          261,
+          137,
+          794
+        ],
+        [
+          269,
+          138,
+          799
+        ],
+        [
+          271,
+          188,
+          801
+        ],
+        [
+          272,
+          131,
+          803
+        ],
+        [
+          276,
+          160,
+          806
+        ],
+        [
+          277,
+          144,
+          807
+        ],
+        [
+          278,
+          147,
+          809
+        ],
+        [
+          280,
+          136,
+          812
+        ],
+        [
+          281,
+          201,
+          814
+        ],
+        [
+          282,
+          139,
+          815
+        ],
+        [
+          289,
+          132,
+          822
+        ],
+        [
+          292,
+          142,
+          826
+        ],
+        [
+          297,
+          137,
+          832
+        ],
+        [
+          323,
+          132,
+          860
+        ],
+        [
+          324,
+          129,
+          862
+        ],
+        [
+          326,
+          145,
+          865
+        ],
+        [
+          328,
+          131,
+          868
+        ],
+        [
+          332,
+          125,
+          875
+        ],
+        [
+          333,
+          147,
+          876
+        ],
+        [
+          334,
+          125,
+          878
+        ],
+        [
+          335,
+          123,
+          880
+        ],
+        [
+          338,
+          133,
+          885
+        ],
+        [
+          341,
+          147,
+          891
+        ],
+        [
+          342,
+          202,
+          893
+        ],
+        [
+          344,
+          185,
+          897
+        ],
+        [
+          345,
+          130,
+          899
+        ],
+        [
+          347,
+          132,
+          902
+        ],
+        [
+          348,
+          124,
+          904
+        ],
+        [
+          349,
+          129,
+          906
+        ],
+        [
+          350,
+          126,
+          908
+        ],
+        [
+          351,
+          136,
+          910
+        ],
+        [
+          353,
+          173,
+          913
+        ],
+        [
+          354,
+          123,
+          915
+        ],
+        [
+          355,
+          146,
+          917
+        ],
+        [
+          358,
+          137,
+          920
+        ],
+        [
+          359,
+          126,
+          922
+        ],
+        [
+          360,
+          141,
+          924
+        ],
+        [
+          367,
+          136,
+          930
+        ],
+        [
+          389,
+          127,
+          null
+        ],
+        [
+          391,
+          124,
+          945
+        ],
+        [
+          399,
+          146,
+          950
+        ],
+        [
+          400,
+          149,
+          952
+        ],
+        [
+          401,
+          186,
+          954
+        ],
+        [
+          404,
+          124,
+          958
+        ],
+        [
+          406,
+          183,
+          960
+        ],
+        [
+          408,
+          180,
+          961
+        ],
+        [
+          411,
+          129,
+          963
+        ],
+        [
+          412,
+          182,
+          965
+        ],
+        [
+          414,
+          126,
+          966
+        ],
+        [
+          419,
+          138,
+          969
+        ],
+        [
+          430,
+          147,
+          978
+        ],
+        [
+          435,
+          122,
+          983
+        ],
+        [
+          454,
+          146,
+          997
+        ],
+        [
+          455,
+          161,
+          998
+        ],
+        [
+          456,
+          159,
+          999
+        ],
+        [
+          460,
+          140,
+          1000
+        ],
+        [
+          461,
+          154,
+          1002
+        ],
+        [
+          462,
+          143,
+          1004
+        ],
+        [
+          463,
+          138,
+          1006
+        ],
+        [
+          464,
+          196,
+          1008
+        ],
+        [
+          465,
+          147,
+          1010
+        ],
+        [
+          466,
+          153,
+          1012
+        ],
+        [
+          483,
+          121,
+          null
+        ],
+        [
+          484,
+          195,
+          1030
+        ],
+        [
+          488,
+          136,
+          1032
+        ],
+        [
+          492,
+          139,
+          1036
+        ],
+        [
+          512,
+          151,
+          1038
+        ],
+        [
+          517,
+          148,
+          1039
+        ],
+        [
+          519,
+          249,
+          1040
+        ],
+        [
+          527,
+          202,
+          1041
+        ],
+        [
+          530,
+          134,
+          1042
+        ],
+        [
+          551,
+          121,
+          null
+        ],
+        [
+          565,
+          122,
+          1054
+        ],
+        [
+          566,
+          145,
+          1055
+        ],
+        [
+          567,
+          129,
+          1056
+        ],
+        [
+          568,
+          139,
+          1058
+        ],
+        [
+          569,
+          127,
+          null
+        ],
+        [
+          570,
+          153,
+          1059
+        ],
+        [
+          575,
+          145,
+          1060
+        ],
+        [
+          576,
+          161,
+          1061
+        ],
+        [
+          577,
+          142,
+          1062
+        ],
+        [
+          579,
+          131,
+          1063
+        ],
+        [
+          581,
+          142,
+          1064
+        ],
+        [
+          585,
+          158,
+          1065
+        ],
+        [
+          589,
+          135,
+          1067
+        ],
+        [
+          590,
+          151,
+          1068
+        ],
+        [
+          591,
+          142,
+          1069
+        ],
+        [
+          594,
+          164,
+          1070
+        ],
+        [
+          595,
+          196,
+          1071
+        ],
+        [
+          597,
+          158,
+          1073
+        ],
+        [
+          600,
+          178,
+          1075
+        ]
+      ]
+    },
+    "/PSP_GAME/USRDIR/START_JP.LZS/mitem.dat/description": {
+      "records": 608,
+      "nonempty": 608,
+      "max_px": 594,
+      "budget_px": 426,
+      "classification": "verified 442px help bar, A09F capped",
+      "over_budget": 91,
+      "ids_over_budget": [
+        [
+          29,
+          494,
+          629
+        ],
+        [
+          31,
+          431,
+          631
+        ],
+        [
+          49,
+          492,
+          638
+        ],
+        [
+          58,
+          491,
+          640
+        ],
+        [
+          63,
+          490,
+          644
+        ],
+        [
+          69,
+          594,
+          649
+        ],
+        [
+          71,
+          440,
+          651
+        ],
+        [
+          75,
+          440,
+          657
+        ],
+        [
+          77,
+          466,
+          660
+        ],
+        [
+          79,
+          502,
+          663
+        ],
+        [
+          109,
+          432,
+          679
+        ],
+        [
+          163,
+          457,
+          716
+        ],
+        [
+          166,
+          431,
+          719
+        ],
+        [
+          175,
+          501,
+          727
+        ],
+        [
+          180,
+          461,
+          731
+        ],
+        [
+          181,
+          479,
+          732
+        ],
+        [
+          186,
+          529,
+          735
+        ],
+        [
+          188,
+          449,
+          737
+        ],
+        [
+          189,
+          482,
+          738
+        ],
+        [
+          191,
+          473,
+          740
+        ],
+        [
+          193,
+          438,
+          742
+        ],
+        [
+          196,
+          526,
+          745
+        ],
+        [
+          197,
+          437,
+          747
+        ],
+        [
+          200,
+          493,
+          751
+        ],
+        [
+          203,
+          449,
+          752
+        ],
+        [
+          205,
+          431,
+          754
+        ],
+        [
+          212,
+          441,
+          757
+        ],
+        [
+          215,
+          454,
+          758
+        ],
+        [
+          229,
+          517,
+          769
+        ],
+        [
+          238,
+          439,
+          777
+        ],
+        [
+          239,
+          476,
+          778
+        ],
+        [
+          254,
+          530,
+          789
+        ],
+        [
+          284,
+          464,
+          817
+        ],
+        [
+          287,
+          480,
+          820
+        ],
+        [
+          288,
+          466,
+          821
+        ],
+        [
+          289,
+          473,
+          823
+        ],
+        [
+          292,
+          542,
+          827
+        ],
+        [
+          293,
+          488,
+          828
+        ],
+        [
+          295,
+          506,
+          830
+        ],
+        [
+          296,
+          431,
+          831
+        ],
+        [
+          300,
+          450,
+          836
+        ],
+        [
+          302,
+          526,
+          838
+        ],
+        [
+          306,
+          431,
+          843
+        ],
+        [
+          307,
+          487,
+          844
+        ],
+        [
+          308,
+          444,
+          846
+        ],
+        [
+          311,
+          472,
+          849
+        ],
+        [
+          313,
+          487,
+          851
+        ],
+        [
+          318,
+          458,
+          855
+        ],
+        [
+          324,
+          475,
+          863
+        ],
+        [
+          329,
+          434,
+          870
+        ],
+        [
+          330,
+          461,
+          872
+        ],
+        [
+          333,
+          492,
+          877
+        ],
+        [
+          335,
+          438,
+          881
+        ],
+        [
+          340,
+          476,
+          890
+        ],
+        [
+          342,
+          458,
+          894
+        ],
+        [
+          343,
+          502,
+          896
+        ],
+        [
+          344,
+          431,
+          898
+        ],
+        [
+          347,
+          550,
+          903
+        ],
+        [
+          348,
+          477,
+          905
+        ],
+        [
+          349,
+          429,
+          907
+        ],
+        [
+          350,
+          431,
+          909
+        ],
+        [
+          353,
+          518,
+          914
+        ],
+        [
+          354,
+          442,
+          916
+        ],
+        [
+          356,
+          549,
+          918
+        ],
+        [
+          357,
+          433,
+          919
+        ],
+        [
+          358,
+          434,
+          921
+        ],
+        [
+          359,
+          442,
+          923
+        ],
+        [
+          360,
+          456,
+          925
+        ],
+        [
+          368,
+          428,
+          932
+        ],
+        [
+          377,
+          440,
+          936
+        ],
+        [
+          381,
+          444,
+          938
+        ],
+        [
+          382,
+          434,
+          939
+        ],
+        [
+          383,
+          504,
+          940
+        ],
+        [
+          395,
+          431,
+          948
+        ],
+        [
+          410,
+          475,
+          962
+        ],
+        [
+          419,
+          440,
+          970
+        ],
+        [
+          437,
+          464,
+          985
+        ],
+        [
+          481,
+          461,
+          1027
+        ],
+        [
+          490,
+          500,
+          1034
+        ],
+        [
+          491,
+          521,
+          1035
+        ],
+        [
+          546,
+          476,
+          1045
+        ],
+        [
+          547,
+          476,
+          1045
+        ],
+        [
+          548,
+          476,
+          1045
+        ],
+        [
+          549,
+          476,
+          1045
+        ],
+        [
+          550,
+          476,
+          1045
+        ],
+        [
+          557,
+          492,
+          1047
+        ],
+        [
+          558,
+          524,
+          1048
+        ],
+        [
+          559,
+          534,
+          1049
+        ],
+        [
+          560,
+          516,
+          1050
+        ],
+        [
+          561,
+          531,
+          1051
+        ],
+        [
+          562,
+          465,
+          1052
+        ]
+      ]
+    },
+    "/PSP_GAME/USRDIR/START_VM_JP.LZS/judgment.dat/description": {
+      "records": 67,
+      "nonempty": 67,
+      "max_px": 275,
+      "budget_px": 426,
+      "classification": "candidate court text",
+      "over_budget": 0,
+      "ids_over_budget": []
+    }
+  },
+  "unparsed_fields": [],
+  "texture_shapes": {
+    "/PSP_GAME/USRDIR/NISGFX.DAT/CommonColor.txp": {
+      "width": 128,
+      "height": 8,
+      "palette_entries": 256,
+      "bytes": 1108
+    },
+    "/PSP_GAME/USRDIR/NISGFX.DAT/NisAnmShadow.txp": {
+      "width": 32,
+      "height": 32,
+      "palette_entries": 256,
+      "bytes": 2064
+    },
+    "/PSP_GAME/USRDIR/NISGFX.DAT/Particle.txp": {
+      "width": 128,
+      "height": 128,
+      "palette_entries": 256,
+      "bytes": 17424
+    },
+    "/PSP_GAME/USRDIR/NISGFX.DAT/ToonShade.txp": {
+      "width": 128,
+      "height": 128,
+      "palette_entries": 16,
+      "bytes": 8272
+    },
+    "/PSP_GAME/USRDIR/START_JP.LZS/waku.txp": {
+      "width": 256,
+      "height": 256,
+      "palette_entries": 16,
+      "bytes": 33808
+    },
+    "/PSP_GAME/USRDIR/START_JP.LZS/FontB0000.txp": {
+      "width": 512,
+      "height": 512,
+      "palette_entries": 16,
+      "bytes": 132112
+    },
+    "/PSP_GAME/USRDIR/START_JP.LZS/FontB0001.txp": {
+      "width": 512,
+      "height": 512,
+      "palette_entries": 16,
+      "bytes": 132112
+    },
+    "/PSP_GAME/USRDIR/START_JP.LZS/sys2.txp": {
+      "width": 256,
+      "height": 128,
+      "palette_entries": 16,
+      "bytes": 17424
+    },
+    "/PSP_GAME/USRDIR/START_VM_JP.LZS/charmake.txp": {
+      "width": 256,
+      "height": 256,
+      "palette_entries": 16,
+      "bytes": 32848
+    },
+    "/PSP_GAME/USRDIR/START_VM_JP.LZS/item.txp": {
+      "width": 256,
+      "height": 128,
+      "palette_entries": 16,
+      "bytes": 17424
+    },
+    "/PSP_GAME/USRDIR/START_VM_JP.LZS/state2.txp": {
+      "width": 512,
+      "height": 256,
+      "palette_entries": 16,
+      "bytes": 66576
+    },
+    "/PSP_GAME/USRDIR/START_VM_JP.LZS/sys5.txp": {
+      "width": 256,
+      "height": 128,
+      "palette_entries": 16,
+      "bytes": 16464
+    },
+    "/PSP_GAME/USRDIR/START_VM_JP.LZS/wbg.txp": {
+      "width": 32,
+      "height": 32,
+      "palette_entries": 256,
+      "bytes": 2064
+    },
+    "/PSP_GAME/USRDIR/START_VM_JP.LZS/wbg2.txp": {
+      "width": 32,
+      "height": 32,
+      "palette_entries": 16,
+      "bytes": 1552
+    },
+    "/PSP_GAME/USRDIR/START_VM_JP.LZS/wbg06.txp": {
+      "width": 256,
+      "height": 128,
+      "palette_entries": 256,
+      "bytes": 33808
+    },
+    "/PSP_GAME/USRDIR/START_VM_JP.LZS/number.txp": {
+      "width": 256,
+      "height": 256,
+      "palette_entries": 16,
+      "bytes": 33808
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bup0208.txp": {
+      "width": 224,
+      "height": 160,
+      "palette_entries": 256,
+      "bytes": 36880
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg165.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg701.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg071.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bup0106.txp": {
+      "width": 176,
+      "height": 160,
+      "palette_entries": 256,
+      "bytes": 29200
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg301.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bup2102.txp": {
+      "width": 176,
+      "height": 160,
+      "palette_entries": 256,
+      "bytes": 29200
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/name.txp": {
+      "width": 256,
+      "height": 256,
+      "palette_entries": 16,
+      "bytes": 32848
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bup0403.txp": {
+      "width": 176,
+      "height": 160,
+      "palette_entries": 256,
+      "bytes": 29200
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg220.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg120.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bup0103.txp": {
+      "width": 176,
+      "height": 160,
+      "palette_entries": 256,
+      "bytes": 29200
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bup1701.txp": {
+      "width": 176,
+      "height": 160,
+      "palette_entries": 256,
+      "bytes": 29200
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bup1206.txp": {
+      "width": 176,
+      "height": 160,
+      "palette_entries": 256,
+      "bytes": 29200
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bup0406.txp": {
+      "width": 176,
+      "height": 160,
+      "palette_entries": 256,
+      "bytes": 29200
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bup2103.txp": {
+      "width": 176,
+      "height": 160,
+      "palette_entries": 256,
+      "bytes": 29200
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg514.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bup1704.txp": {
+      "width": 176,
+      "height": 160,
+      "palette_entries": 256,
+      "bytes": 29200
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg515.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg232.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bup1502.txp": {
+      "width": 176,
+      "height": 160,
+      "palette_entries": 256,
+      "bytes": 29200
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bup0306.txp": {
+      "width": 176,
+      "height": 160,
+      "palette_entries": 256,
+      "bytes": 29200
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bup0601.txp": {
+      "width": 224,
+      "height": 160,
+      "palette_entries": 256,
+      "bytes": 36880
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg512.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bup1302.txp": {
+      "width": 176,
+      "height": 160,
+      "palette_entries": 256,
+      "bytes": 29200
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bup1003.txp": {
+      "width": 176,
+      "height": 160,
+      "palette_entries": 256,
+      "bytes": 29200
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bup0804.txp": {
+      "width": 176,
+      "height": 160,
+      "palette_entries": 256,
+      "bytes": 29200
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg303.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg252.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bup0307.txp": {
+      "width": 176,
+      "height": 160,
+      "palette_entries": 256,
+      "bytes": 29200
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg162.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg181.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bup0308.txp": {
+      "width": 176,
+      "height": 160,
+      "palette_entries": 256,
+      "bytes": 29200
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg501.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/wbg11.txp": {
+      "width": 480,
+      "height": 272,
+      "palette_entries": 256,
+      "bytes": 131600
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg130.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg061.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg722.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg681.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bup2004.txp": {
+      "width": 176,
+      "height": 160,
+      "palette_entries": 256,
+      "bytes": 29200
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bup2201.txp": {
+      "width": 176,
+      "height": 160,
+      "palette_entries": 256,
+      "bytes": 29200
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bup2003.txp": {
+      "width": 176,
+      "height": 160,
+      "palette_entries": 256,
+      "bytes": 29200
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg231.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg114.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg661.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bup0207.txp": {
+      "width": 224,
+      "height": 160,
+      "palette_entries": 256,
+      "bytes": 36880
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/tcg0004.txp": {
+      "width": 256,
+      "height": 256,
+      "palette_entries": 256,
+      "bytes": 66576
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg721.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg113.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bup0108.txp": {
+      "width": 176,
+      "height": 160,
+      "palette_entries": 256,
+      "bytes": 29200
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg221.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg062.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg901.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg311.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bup0501.txp": {
+      "width": 176,
+      "height": 160,
+      "palette_entries": 256,
+      "bytes": 29200
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg308.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg809.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg132.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bup1205.txp": {
+      "width": 176,
+      "height": 160,
+      "palette_entries": 256,
+      "bytes": 29200
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg010.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg801.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bup0803.txp": {
+      "width": 176,
+      "height": 160,
+      "palette_entries": 256,
+      "bytes": 29200
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg632.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg151.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg813.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bup0201.txp": {
+      "width": 224,
+      "height": 160,
+      "palette_entries": 256,
+      "bytes": 36880
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/tcg0001.txp": {
+      "width": 256,
+      "height": 256,
+      "palette_entries": 256,
+      "bytes": 66576
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg641.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bup1103.txp": {
+      "width": 176,
+      "height": 160,
+      "palette_entries": 256,
+      "bytes": 29200
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg230.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bup0202.txp": {
+      "width": 224,
+      "height": 160,
+      "palette_entries": 256,
+      "bytes": 36880
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bup1501.txp": {
+      "width": 176,
+      "height": 160,
+      "palette_entries": 256,
+      "bytes": 29200
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg111.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg401.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bup0105.txp": {
+      "width": 176,
+      "height": 160,
+      "palette_entries": 256,
+      "bytes": 29200
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bup0303.txp": {
+      "width": 176,
+      "height": 160,
+      "palette_entries": 256,
+      "bytes": 29200
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg142.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bup1402.txp": {
+      "width": 176,
+      "height": 160,
+      "palette_entries": 256,
+      "bytes": 29200
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg516.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg180.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bup1102.txp": {
+      "width": 176,
+      "height": 160,
+      "palette_entries": 256,
+      "bytes": 29200
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bup1602.txp": {
+      "width": 176,
+      "height": 160,
+      "palette_entries": 256,
+      "bytes": 29200
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg312.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bup2002.txp": {
+      "width": 176,
+      "height": 160,
+      "palette_entries": 256,
+      "bytes": 29200
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg506.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bup0302.txp": {
+      "width": 176,
+      "height": 160,
+      "palette_entries": 256,
+      "bytes": 29200
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bup0801.txp": {
+      "width": 176,
+      "height": 160,
+      "palette_entries": 256,
+      "bytes": 29200
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg190.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bup0401.txp": {
+      "width": 176,
+      "height": 160,
+      "palette_entries": 256,
+      "bytes": 29200
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bup0110.txp": {
+      "width": 176,
+      "height": 160,
+      "palette_entries": 256,
+      "bytes": 29200
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bup1404.txp": {
+      "width": 176,
+      "height": 160,
+      "palette_entries": 256,
+      "bytes": 29200
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/tcg0002.txp": {
+      "width": 256,
+      "height": 256,
+      "palette_entries": 256,
+      "bytes": 66576
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg502.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg110.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg251.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg161.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg691.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg164.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg163.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg121.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg304.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bup1101.txp": {
+      "width": 176,
+      "height": 160,
+      "palette_entries": 256,
+      "bytes": 29200
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg631.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bup0205.txp": {
+      "width": 224,
+      "height": 160,
+      "palette_entries": 256,
+      "bytes": 36880
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bup1002.txp": {
+      "width": 176,
+      "height": 160,
+      "palette_entries": 256,
+      "bytes": 29200
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/tcg0003.txp": {
+      "width": 256,
+      "height": 256,
+      "palette_entries": 256,
+      "bytes": 66576
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bup1004.txp": {
+      "width": 176,
+      "height": 160,
+      "palette_entries": 256,
+      "bytes": 29200
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bup0702.txp": {
+      "width": 176,
+      "height": 160,
+      "palette_entries": 256,
+      "bytes": 29200
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg211.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bup1104.txp": {
+      "width": 176,
+      "height": 160,
+      "palette_entries": 256,
+      "bytes": 29200
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg233.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/wbg04.txp": {
+      "width": 320,
+      "height": 224,
+      "palette_entries": 256,
+      "bytes": 72720
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bup0107.txp": {
+      "width": 176,
+      "height": 160,
+      "palette_entries": 256,
+      "bytes": 29200
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg317.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg235.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bup0602.txp": {
+      "width": 224,
+      "height": 160,
+      "palette_entries": 256,
+      "bytes": 36880
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg201.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg509.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg902.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bup2101.txp": {
+      "width": 176,
+      "height": 160,
+      "palette_entries": 256,
+      "bytes": 29200
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg622.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg170.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bup1001.txp": {
+      "width": 176,
+      "height": 160,
+      "palette_entries": 256,
+      "bytes": 29200
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg124.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bup0701.txp": {
+      "width": 176,
+      "height": 160,
+      "palette_entries": 256,
+      "bytes": 29200
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bup0503.txp": {
+      "width": 176,
+      "height": 160,
+      "palette_entries": 256,
+      "bytes": 29200
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg315.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg504.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bup1703.txp": {
+      "width": 176,
+      "height": 160,
+      "palette_entries": 256,
+      "bytes": 29200
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bup0203.txp": {
+      "width": 224,
+      "height": 160,
+      "palette_entries": 256,
+      "bytes": 36880
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bup0301.txp": {
+      "width": 176,
+      "height": 160,
+      "palette_entries": 256,
+      "bytes": 29200
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg310.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg122.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bup1204.txp": {
+      "width": 176,
+      "height": 160,
+      "palette_entries": 256,
+      "bytes": 29200
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg314.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/wbg07.txp": {
+      "width": 256,
+      "height": 128,
+      "palette_entries": 256,
+      "bytes": 33808
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg210.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bup0305.txp": {
+      "width": 176,
+      "height": 160,
+      "palette_entries": 256,
+      "bytes": 29200
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bup0101.txp": {
+      "width": 176,
+      "height": 160,
+      "palette_entries": 256,
+      "bytes": 29200
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg235b.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bup1702.txp": {
+      "width": 176,
+      "height": 160,
+      "palette_entries": 256,
+      "bytes": 29200
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg112.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg140.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/tcg0007.txp": {
+      "width": 256,
+      "height": 256,
+      "palette_entries": 256,
+      "bytes": 66576
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg830.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bup1301.txp": {
+      "width": 176,
+      "height": 160,
+      "palette_entries": 256,
+      "bytes": 29200
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg731.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bup0206.txp": {
+      "width": 224,
+      "height": 160,
+      "palette_entries": 256,
+      "bytes": 36880
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg505.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg503.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg621.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bup0901.txp": {
+      "width": 224,
+      "height": 160,
+      "palette_entries": 256,
+      "bytes": 36880
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bup0502.txp": {
+      "width": 176,
+      "height": 160,
+      "palette_entries": 256,
+      "bytes": 29200
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg613.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg234.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bup0310.txp": {
+      "width": 176,
+      "height": 160,
+      "palette_entries": 256,
+      "bytes": 29200
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/tcg0000.txp": {
+      "width": 256,
+      "height": 256,
+      "palette_entries": 256,
+      "bytes": 66576
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bup0405.txp": {
+      "width": 176,
+      "height": 160,
+      "palette_entries": 256,
+      "bytes": 29200
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg200.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg820.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bup0402.txp": {
+      "width": 176,
+      "height": 160,
+      "palette_entries": 256,
+      "bytes": 29200
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg222.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bup1201.txp": {
+      "width": 176,
+      "height": 160,
+      "palette_entries": 256,
+      "bytes": 29200
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg810.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg711.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bup1202.txp": {
+      "width": 176,
+      "height": 160,
+      "palette_entries": 256,
+      "bytes": 29200
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg302.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg811.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bup0506.txp": {
+      "width": 176,
+      "height": 160,
+      "palette_entries": 256,
+      "bytes": 29200
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg840.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bup0404.txp": {
+      "width": 176,
+      "height": 160,
+      "palette_entries": 256,
+      "bytes": 29200
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/tcg0005.txp": {
+      "width": 256,
+      "height": 256,
+      "palette_entries": 256,
+      "bytes": 66576
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg305.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg318.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bup0902.txp": {
+      "width": 224,
+      "height": 160,
+      "palette_entries": 256,
+      "bytes": 36880
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bup0505.txp": {
+      "width": 176,
+      "height": 160,
+      "palette_entries": 256,
+      "bytes": 29200
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg116.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bup0109.txp": {
+      "width": 176,
+      "height": 160,
+      "palette_entries": 256,
+      "bytes": 29200
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/wbg01.txp": {
+      "width": 256,
+      "height": 128,
+      "palette_entries": 256,
+      "bytes": 33808
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bup0304.txp": {
+      "width": 176,
+      "height": 160,
+      "palette_entries": 256,
+      "bytes": 29200
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bup0104.txp": {
+      "width": 176,
+      "height": 160,
+      "palette_entries": 256,
+      "bytes": 29200
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/wbg10.txp": {
+      "width": 320,
+      "height": 224,
+      "palette_entries": 256,
+      "bytes": 72720
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bup1403.txp": {
+      "width": 176,
+      "height": 160,
+      "palette_entries": 256,
+      "bytes": 29200
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg313.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg651.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bup0102.txp": {
+      "width": 176,
+      "height": 160,
+      "palette_entries": 256,
+      "bytes": 29200
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg001.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg160.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg141.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg513.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bup2001.txp": {
+      "width": 176,
+      "height": 160,
+      "palette_entries": 256,
+      "bytes": 29200
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/wbg03.txp": {
+      "width": 320,
+      "height": 224,
+      "palette_entries": 256,
+      "bytes": 72720
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg011.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg511.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg612.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg307.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg508.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bup0802.txp": {
+      "width": 176,
+      "height": 160,
+      "palette_entries": 256,
+      "bytes": 29200
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg123.txp": {
+      "width": 480,
+      "height": 272,
+      "palette_entries": 256,
+      "bytes": 131600
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg150.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg115.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bup0903.txp": {
+      "width": 224,
+      "height": 160,
+      "palette_entries": 256,
+      "bytes": 36880
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bup0504.txp": {
+      "width": 176,
+      "height": 160,
+      "palette_entries": 256,
+      "bytes": 29200
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bup1203.txp": {
+      "width": 176,
+      "height": 160,
+      "palette_entries": 256,
+      "bytes": 29200
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg131.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg191.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bup1401.txp": {
+      "width": 176,
+      "height": 160,
+      "palette_entries": 256,
+      "bytes": 29200
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg051.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bup1601.txp": {
+      "width": 176,
+      "height": 160,
+      "palette_entries": 256,
+      "bytes": 29200
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg510.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg662.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bup0507.txp": {
+      "width": 176,
+      "height": 160,
+      "palette_entries": 256,
+      "bytes": 29200
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/wbg06.txp": {
+      "width": 256,
+      "height": 128,
+      "palette_entries": 256,
+      "bytes": 33808
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg507.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/tcg0006.txp": {
+      "width": 256,
+      "height": 256,
+      "palette_entries": 256,
+      "bytes": 66576
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg309.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bup0309.txp": {
+      "width": 176,
+      "height": 160,
+      "palette_entries": 256,
+      "bytes": 29200
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bup0204.txp": {
+      "width": 224,
+      "height": 160,
+      "palette_entries": 256,
+      "bytes": 36880
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bup2104.txp": {
+      "width": 176,
+      "height": 160,
+      "palette_entries": 256,
+      "bytes": 29200
+    },
+    "/PSP_GAME/USRDIR/TXPPACK.DAT/bg053.txp": {
+      "width": 480,
+      "height": 170,
+      "palette_entries": 256,
+      "bytes": 82640
+    }
+  },
+  "old_tokens_in_verified_fields": [],
+  "summary": {
+    "top_level_files": 47,
+    "archive_members": 1165,
+    "lzs_decoded": 615,
+    "lzs_errors": 0,
+    "textures_inventory": 236,
+    "marker_references": 1843,
+    "marker_errors": 0,
+    "talk_tables": 18,
+    "talk_entries": 16136,
+    "old_talk_tokens": 0,
+    "obsolete_talk_phrases": 0,
+    "unparsed_fields": 0,
+    "old_verified_field_tokens": 0,
+    "ascii_candidate_hits": 0,
+    "modified_files_vs_A09F": [
+      "/PSP_GAME/SYSDIR/EBOOT.BIN",
+      "/PSP_GAME/USRDIR/SCRIPTPACK.DAT",
+      "/PSP_GAME/USRDIR/TXPPACK.DAT"
+    ]
+  }
+}
