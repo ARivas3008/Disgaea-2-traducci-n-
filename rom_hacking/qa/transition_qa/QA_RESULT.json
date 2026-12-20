@@ -1,0 +1,1090 @@
+{
+  "build": "A09H",
+  "emulator": "PPSSPP SDL v1.20.4 Linux OpenGL software",
+  "static": {
+    "JP": {
+      "sha256": "afe3475c3754cf1fc4170798ee36213b4434d5c4c2e585b91e3917962a6ddc55",
+      "files": 47,
+      "archive_members": 1165,
+      "lzs_ok": 615,
+      "images": 6,
+      "pmf": {
+        "/PSP_GAME/ICON1.PMF": {
+          "header_sha": "80c4fc302cb239465ef1567f71658af1d88ec3b66353675f05e55cc8f03d8300",
+          "sectors": 245,
+          "pack_headers": 245,
+          "file": "/PSP_GAME/ICON1.PMF",
+          "packets": 434,
+          "keyframes": 36,
+          "pts_duration_sha256": "ce8e0c6d275c1107fce07fc4c2e546f96bea4618e3863f8ed88835b812113e58",
+          "decode_returncode": 0,
+          "decode_warnings": []
+        },
+        "/PSP_GAME/USRDIR/MOV00.PMF": {
+          "header_sha": "2650c35e415777aa289756af3c444ad0c0c8f0ef549cc1e8819931ed84296861",
+          "sectors": 7700,
+          "pack_headers": 7700,
+          "file": "/PSP_GAME/USRDIR/MOV00.PMF",
+          "packets": 3300,
+          "keyframes": 278,
+          "pts_duration_sha256": "227e5e6cd0cfb749a6e3fc23c5771de573e417f6f54b88da208d05e8ccb5d8ac",
+          "decode_returncode": 0,
+          "decode_warnings": []
+        },
+        "/PSP_GAME/USRDIR/MOV01.PMF": {
+          "header_sha": "de4ac520c86d3f0bfab79f24876689db79cd4111507b8b2ffcf3893343eba8ab",
+          "sectors": 6973,
+          "pack_headers": 6973,
+          "file": "/PSP_GAME/USRDIR/MOV01.PMF",
+          "packets": 3000,
+          "keyframes": 226,
+          "pts_duration_sha256": "33b9fb6cd2488af15eb1cd8fe8ea5a74527ebd04fe2084e6c7504da201a4546e",
+          "decode_returncode": 0,
+          "decode_warnings": [
+            "[null @ 0x559a93f486c0] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 1695 >= 1695"
+          ]
+        },
+        "/PSP_GAME/USRDIR/MOV02.PMF": {
+          "header_sha": "1daa65a1e46e41e365301523923a4a257b0f615d78cc40e9f3b2c44447182106",
+          "sectors": 11653,
+          "pack_headers": 11653,
+          "file": "/PSP_GAME/USRDIR/MOV02.PMF",
+          "packets": 5037,
+          "keyframes": 113,
+          "pts_duration_sha256": "dee05daf08b1777a924b1f173864e5bf530f27474778882bbf02deaaed8fe636",
+          "decode_returncode": 0,
+          "decode_warnings": []
+        },
+        "/PSP_GAME/USRDIR/MOV03.PMF": {
+          "header_sha": "02c1fb6b76c261f099a40f958425ed123f2606d7bf1944c9ebaf60016631670b",
+          "sectors": 6698,
+          "pack_headers": 6698,
+          "file": "/PSP_GAME/USRDIR/MOV03.PMF",
+          "packets": 2909,
+          "keyframes": 73,
+          "pts_duration_sha256": "66612cb503762b7e78afe1df0681ded2149b90752d83e2df2bcde3fc81ec8a5b",
+          "decode_returncode": 0,
+          "decode_warnings": []
+        },
+        "/PSP_GAME/USRDIR/MOV04.PMF": {
+          "header_sha": "33b237bb339bb1c8d38e9d860b2eae83e56904b1ffd23f45a518a57011608cd3",
+          "sectors": 8107,
+          "pack_headers": 8107,
+          "file": "/PSP_GAME/USRDIR/MOV04.PMF",
+          "packets": 3517,
+          "keyframes": 104,
+          "pts_duration_sha256": "86d40017209e432bb3268a778a62ca3576da0073bcaece24624ad6b4310b7500",
+          "decode_returncode": 0,
+          "decode_warnings": []
+        },
+        "/PSP_GAME/USRDIR/MOV05.PMF": {
+          "header_sha": "84b8078686ddebca068dd9f4cc29e462b0cdd10747e5cf1fef85cc761bd1f684",
+          "sectors": 2047,
+          "pack_headers": 2047,
+          "file": "/PSP_GAME/USRDIR/MOV05.PMF",
+          "packets": 940,
+          "keyframes": 20,
+          "pts_duration_sha256": "a1da81f38de9174117a65dc10cee42dbb20fb4a5e75274ee6d4017e147ca0289",
+          "decode_returncode": 0,
+          "decode_warnings": []
+        },
+        "/PSP_GAME/USRDIR/MOV06.PMF": {
+          "header_sha": "504b4bb51a9faec572ac0df8dffa4f81cececb7534184cf974d318731118059f",
+          "sectors": 20665,
+          "pack_headers": 20665,
+          "file": "/PSP_GAME/USRDIR/MOV06.PMF",
+          "packets": 8940,
+          "keyframes": 297,
+          "pts_duration_sha256": "ba4af248ad1cc0db8607c8e07603209f12778b01e0695cdb41f20736a6b6bc7f",
+          "decode_returncode": 0,
+          "decode_warnings": [
+            "[null @ 0x563c3a5532c0] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 3410 >= 3410"
+          ]
+        },
+        "/PSP_GAME/USRDIR/MOV07.PMF": {
+          "header_sha": "e11a6511f54d2b1f9747c4ebca954b209a8a78c35ebd7a19f18bec1cc109889e",
+          "sectors": 893,
+          "pack_headers": 893,
+          "file": "/PSP_GAME/USRDIR/MOV07.PMF",
+          "packets": 405,
+          "keyframes": 7,
+          "pts_duration_sha256": "fa5b96fbfe7c56aaadf2fc3b405fa4bfa5c9dbb20d6ac755eabd931eca7c97b7",
+          "decode_returncode": 0,
+          "decode_warnings": []
+        }
+      },
+      "errors": []
+    },
+    "A09H": {
+      "sha256": "3dce3b5841fdcdd56db9d39ac90378cbb615bbfe232b650e4a28fcb2489bc0c6",
+      "files": 47,
+      "archive_members": 1165,
+      "lzs_ok": 615,
+      "images": 6,
+      "pmf": {
+        "/PSP_GAME/ICON1.PMF": {
+          "header_sha": "80c4fc302cb239465ef1567f71658af1d88ec3b66353675f05e55cc8f03d8300",
+          "sectors": 245,
+          "pack_headers": 245,
+          "file": "/PSP_GAME/ICON1.PMF",
+          "packets": 434,
+          "keyframes": 36,
+          "pts_duration_sha256": "ce8e0c6d275c1107fce07fc4c2e546f96bea4618e3863f8ed88835b812113e58",
+          "decode_returncode": 0,
+          "decode_warnings": []
+        },
+        "/PSP_GAME/USRDIR/MOV00.PMF": {
+          "header_sha": "2650c35e415777aa289756af3c444ad0c0c8f0ef549cc1e8819931ed84296861",
+          "sectors": 7700,
+          "pack_headers": 7700,
+          "file": "/PSP_GAME/USRDIR/MOV00.PMF",
+          "packets": 3300,
+          "keyframes": 66,
+          "pts_duration_sha256": "227e5e6cd0cfb749a6e3fc23c5771de573e417f6f54b88da208d05e8ccb5d8ac",
+          "decode_returncode": 0,
+          "decode_warnings": []
+        },
+        "/PSP_GAME/USRDIR/MOV01.PMF": {
+          "header_sha": "de4ac520c86d3f0bfab79f24876689db79cd4111507b8b2ffcf3893343eba8ab",
+          "sectors": 6973,
+          "pack_headers": 6973,
+          "file": "/PSP_GAME/USRDIR/MOV01.PMF",
+          "packets": 3000,
+          "keyframes": 222,
+          "pts_duration_sha256": "33b9fb6cd2488af15eb1cd8fe8ea5a74527ebd04fe2084e6c7504da201a4546e",
+          "decode_returncode": 0,
+          "decode_warnings": [
+            "[null @ 0x55de5e4b76c0] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 1695 >= 1695"
+          ]
+        },
+        "/PSP_GAME/USRDIR/MOV02.PMF": {
+          "header_sha": "1daa65a1e46e41e365301523923a4a257b0f615d78cc40e9f3b2c44447182106",
+          "sectors": 11653,
+          "pack_headers": 11653,
+          "file": "/PSP_GAME/USRDIR/MOV02.PMF",
+          "packets": 5037,
+          "keyframes": 102,
+          "pts_duration_sha256": "dee05daf08b1777a924b1f173864e5bf530f27474778882bbf02deaaed8fe636",
+          "decode_returncode": 0,
+          "decode_warnings": []
+        },
+        "/PSP_GAME/USRDIR/MOV03.PMF": {
+          "header_sha": "02c1fb6b76c261f099a40f958425ed123f2606d7bf1944c9ebaf60016631670b",
+          "sectors": 6698,
+          "pack_headers": 6698,
+          "file": "/PSP_GAME/USRDIR/MOV03.PMF",
+          "packets": 2909,
+          "keyframes": 60,
+          "pts_duration_sha256": "66612cb503762b7e78afe1df0681ded2149b90752d83e2df2bcde3fc81ec8a5b",
+          "decode_returncode": 0,
+          "decode_warnings": []
+        },
+        "/PSP_GAME/USRDIR/MOV04.PMF": {
+          "header_sha": "33b237bb339bb1c8d38e9d860b2eae83e56904b1ffd23f45a518a57011608cd3",
+          "sectors": 8107,
+          "pack_headers": 8107,
+          "file": "/PSP_GAME/USRDIR/MOV04.PMF",
+          "packets": 3517,
+          "keyframes": 97,
+          "pts_duration_sha256": "86d40017209e432bb3268a778a62ca3576da0073bcaece24624ad6b4310b7500",
+          "decode_returncode": 0,
+          "decode_warnings": []
+        },
+        "/PSP_GAME/USRDIR/MOV05.PMF": {
+          "header_sha": "84b8078686ddebca068dd9f4cc29e462b0cdd10747e5cf1fef85cc761bd1f684",
+          "sectors": 2047,
+          "pack_headers": 2047,
+          "file": "/PSP_GAME/USRDIR/MOV05.PMF",
+          "packets": 940,
+          "keyframes": 20,
+          "pts_duration_sha256": "a1da81f38de9174117a65dc10cee42dbb20fb4a5e75274ee6d4017e147ca0289",
+          "decode_returncode": 0,
+          "decode_warnings": []
+        },
+        "/PSP_GAME/USRDIR/MOV06.PMF": {
+          "header_sha": "504b4bb51a9faec572ac0df8dffa4f81cececb7534184cf974d318731118059f",
+          "sectors": 20665,
+          "pack_headers": 20665,
+          "file": "/PSP_GAME/USRDIR/MOV06.PMF",
+          "packets": 8940,
+          "keyframes": 289,
+          "pts_duration_sha256": "ba4af248ad1cc0db8607c8e07603209f12778b01e0695cdb41f20736a6b6bc7f",
+          "decode_returncode": 0,
+          "decode_warnings": [
+            "[null @ 0x5639cddd42c0] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 3410 >= 3410"
+          ]
+        },
+        "/PSP_GAME/USRDIR/MOV07.PMF": {
+          "header_sha": "e11a6511f54d2b1f9747c4ebca954b209a8a78c35ebd7a19f18bec1cc109889e",
+          "sectors": 893,
+          "pack_headers": 893,
+          "file": "/PSP_GAME/USRDIR/MOV07.PMF",
+          "packets": 405,
+          "keyframes": 7,
+          "pts_duration_sha256": "fa5b96fbfe7c56aaadf2fc3b405fa4bfa5c9dbb20d6ac755eabd931eca7c97b7",
+          "decode_returncode": 0,
+          "decode_warnings": []
+        }
+      },
+      "errors": []
+    },
+    "comparison": {
+      "file_names_equal": true,
+      "member_names_equal": true,
+      "changed_files": [
+        "/PSP_GAME/ICON1.PMF",
+        "/PSP_GAME/SYSDIR/EBOOT.BIN",
+        "/PSP_GAME/USRDIR/ANMPACK.DAT",
+        "/PSP_GAME/USRDIR/CHAR.DAT",
+        "/PSP_GAME/USRDIR/DUNGEON.DAT",
+        "/PSP_GAME/USRDIR/MOV00.PMF",
+        "/PSP_GAME/USRDIR/MOV01.PMF",
+        "/PSP_GAME/USRDIR/MOV02.PMF",
+        "/PSP_GAME/USRDIR/MOV03.PMF",
+        "/PSP_GAME/USRDIR/MOV04.PMF",
+        "/PSP_GAME/USRDIR/MOV05.PMF",
+        "/PSP_GAME/USRDIR/MOV06.PMF",
+        "/PSP_GAME/USRDIR/MOV07.PMF",
+        "/PSP_GAME/USRDIR/NAME.DAT",
+        "/PSP_GAME/USRDIR/SCRIPTPACK.DAT",
+        "/PSP_GAME/USRDIR/SHORTANIMEPACK.DAT",
+        "/PSP_GAME/USRDIR/START_JP.LZS",
+        "/PSP_GAME/USRDIR/START_VM_JP.LZS",
+        "/PSP_GAME/USRDIR/TXPPACK.DAT"
+      ]
+    }
+  },
+  "sequence": [
+    {
+      "name": "script00.dat",
+      "records": 5435,
+      "counts_equal": true,
+      "offset_table_equal": true,
+      "non_offset_metadata_equal": true,
+      "binary_equal": true,
+      "bounds_ok": true
+    },
+    {
+      "name": "script01.dat",
+      "records": 382,
+      "counts_equal": true,
+      "offset_table_equal": true,
+      "non_offset_metadata_equal": true,
+      "binary_equal": true,
+      "bounds_ok": true
+    },
+    {
+      "name": "script02.dat",
+      "records": 190,
+      "counts_equal": true,
+      "offset_table_equal": true,
+      "non_offset_metadata_equal": true,
+      "binary_equal": true,
+      "bounds_ok": true
+    },
+    {
+      "name": "script03.dat",
+      "records": 293,
+      "counts_equal": true,
+      "offset_table_equal": true,
+      "non_offset_metadata_equal": true,
+      "binary_equal": true,
+      "bounds_ok": true
+    },
+    {
+      "name": "script04.dat",
+      "records": 247,
+      "counts_equal": true,
+      "offset_table_equal": true,
+      "non_offset_metadata_equal": true,
+      "binary_equal": true,
+      "bounds_ok": true
+    },
+    {
+      "name": "script05.dat",
+      "records": 269,
+      "counts_equal": true,
+      "offset_table_equal": true,
+      "non_offset_metadata_equal": true,
+      "binary_equal": true,
+      "bounds_ok": true
+    },
+    {
+      "name": "script06.dat",
+      "records": 313,
+      "counts_equal": true,
+      "offset_table_equal": true,
+      "non_offset_metadata_equal": true,
+      "binary_equal": true,
+      "bounds_ok": true
+    },
+    {
+      "name": "script07.dat",
+      "records": 288,
+      "counts_equal": true,
+      "offset_table_equal": true,
+      "non_offset_metadata_equal": true,
+      "binary_equal": true,
+      "bounds_ok": true
+    },
+    {
+      "name": "script08.dat",
+      "records": 191,
+      "counts_equal": true,
+      "offset_table_equal": true,
+      "non_offset_metadata_equal": true,
+      "binary_equal": true,
+      "bounds_ok": true
+    },
+    {
+      "name": "script09.dat",
+      "records": 257,
+      "counts_equal": true,
+      "offset_table_equal": true,
+      "non_offset_metadata_equal": true,
+      "binary_equal": true,
+      "bounds_ok": true
+    },
+    {
+      "name": "script10.dat",
+      "records": 206,
+      "counts_equal": true,
+      "offset_table_equal": true,
+      "non_offset_metadata_equal": true,
+      "binary_equal": true,
+      "bounds_ok": true
+    },
+    {
+      "name": "script11.dat",
+      "records": 235,
+      "counts_equal": true,
+      "offset_table_equal": true,
+      "non_offset_metadata_equal": true,
+      "binary_equal": true,
+      "bounds_ok": true
+    },
+    {
+      "name": "script12.dat",
+      "records": 222,
+      "counts_equal": true,
+      "offset_table_equal": true,
+      "non_offset_metadata_equal": true,
+      "binary_equal": true,
+      "bounds_ok": true
+    },
+    {
+      "name": "script13.dat",
+      "records": 272,
+      "counts_equal": true,
+      "offset_table_equal": true,
+      "non_offset_metadata_equal": true,
+      "binary_equal": true,
+      "bounds_ok": true
+    },
+    {
+      "name": "script16.dat",
+      "records": 216,
+      "counts_equal": true,
+      "offset_table_equal": true,
+      "non_offset_metadata_equal": true,
+      "binary_equal": true,
+      "bounds_ok": true
+    },
+    {
+      "name": "script17.dat",
+      "records": 237,
+      "counts_equal": true,
+      "offset_table_equal": true,
+      "non_offset_metadata_equal": true,
+      "binary_equal": true,
+      "bounds_ok": true
+    },
+    {
+      "name": "script18.dat",
+      "records": 123,
+      "counts_equal": true,
+      "offset_table_equal": true,
+      "non_offset_metadata_equal": true,
+      "binary_equal": true,
+      "bounds_ok": true
+    },
+    {
+      "name": "script19.dat",
+      "records": 123,
+      "counts_equal": true,
+      "offset_table_equal": true,
+      "non_offset_metadata_equal": true,
+      "binary_equal": true,
+      "bounds_ok": true
+    },
+    {
+      "name": "talk00.dat",
+      "records": 1988,
+      "counts_equal": true,
+      "offset_table_equal": false,
+      "non_offset_metadata_equal": true,
+      "binary_equal": false,
+      "bounds_ok": true
+    },
+    {
+      "name": "talk01_jp.dat",
+      "records": 970,
+      "counts_equal": true,
+      "offset_table_equal": false,
+      "non_offset_metadata_equal": true,
+      "binary_equal": false,
+      "bounds_ok": true
+    },
+    {
+      "name": "talk02_jp.dat",
+      "records": 942,
+      "counts_equal": true,
+      "offset_table_equal": false,
+      "non_offset_metadata_equal": true,
+      "binary_equal": false,
+      "bounds_ok": true
+    },
+    {
+      "name": "talk03_jp.dat",
+      "records": 946,
+      "counts_equal": true,
+      "offset_table_equal": false,
+      "non_offset_metadata_equal": true,
+      "binary_equal": false,
+      "bounds_ok": true
+    },
+    {
+      "name": "talk04_jp.dat",
+      "records": 942,
+      "counts_equal": true,
+      "offset_table_equal": false,
+      "non_offset_metadata_equal": true,
+      "binary_equal": false,
+      "bounds_ok": true
+    },
+    {
+      "name": "talk05_jp.dat",
+      "records": 940,
+      "counts_equal": true,
+      "offset_table_equal": false,
+      "non_offset_metadata_equal": true,
+      "binary_equal": false,
+      "bounds_ok": true
+    },
+    {
+      "name": "talk06_jp.dat",
+      "records": 946,
+      "counts_equal": true,
+      "offset_table_equal": false,
+      "non_offset_metadata_equal": true,
+      "binary_equal": false,
+      "bounds_ok": true
+    },
+    {
+      "name": "talk07_jp.dat",
+      "records": 940,
+      "counts_equal": true,
+      "offset_table_equal": false,
+      "non_offset_metadata_equal": true,
+      "binary_equal": false,
+      "bounds_ok": true
+    },
+    {
+      "name": "talk08_jp.dat",
+      "records": 936,
+      "counts_equal": true,
+      "offset_table_equal": false,
+      "non_offset_metadata_equal": true,
+      "binary_equal": false,
+      "bounds_ok": true
+    },
+    {
+      "name": "talk09_jp.dat",
+      "records": 942,
+      "counts_equal": true,
+      "offset_table_equal": false,
+      "non_offset_metadata_equal": true,
+      "binary_equal": false,
+      "bounds_ok": true
+    },
+    {
+      "name": "talk10_jp.dat",
+      "records": 942,
+      "counts_equal": true,
+      "offset_table_equal": false,
+      "non_offset_metadata_equal": true,
+      "binary_equal": false,
+      "bounds_ok": true
+    },
+    {
+      "name": "talk11_jp.dat",
+      "records": 942,
+      "counts_equal": true,
+      "offset_table_equal": false,
+      "non_offset_metadata_equal": true,
+      "binary_equal": false,
+      "bounds_ok": true
+    },
+    {
+      "name": "talk12_jp.dat",
+      "records": 952,
+      "counts_equal": true,
+      "offset_table_equal": false,
+      "non_offset_metadata_equal": true,
+      "binary_equal": false,
+      "bounds_ok": true
+    },
+    {
+      "name": "talk13_jp.dat",
+      "records": 943,
+      "counts_equal": true,
+      "offset_table_equal": false,
+      "non_offset_metadata_equal": true,
+      "binary_equal": false,
+      "bounds_ok": true
+    },
+    {
+      "name": "talk17_jp.dat",
+      "records": 475,
+      "counts_equal": true,
+      "offset_table_equal": false,
+      "non_offset_metadata_equal": true,
+      "binary_equal": false,
+      "bounds_ok": true
+    },
+    {
+      "name": "talk18_jp.dat",
+      "records": 463,
+      "counts_equal": true,
+      "offset_table_equal": false,
+      "non_offset_metadata_equal": true,
+      "binary_equal": false,
+      "bounds_ok": true
+    },
+    {
+      "name": "talk19_jp.dat",
+      "records": 463,
+      "counts_equal": true,
+      "offset_table_equal": false,
+      "non_offset_metadata_equal": true,
+      "binary_equal": false,
+      "bounds_ok": true
+    },
+    {
+      "name": "talk20_jp.dat",
+      "records": 464,
+      "counts_equal": true,
+      "offset_table_equal": false,
+      "non_offset_metadata_equal": true,
+      "binary_equal": false,
+      "bounds_ok": true
+    }
+  ],
+  "textures": {
+    "jp_count": 240,
+    "a09h_count": 240,
+    "names_equal": true,
+    "metadata_differences": [],
+    "changed_content": [
+      "/PSP_GAME/USRDIR/START_JP.LZS/FontB0000.txp",
+      "/PSP_GAME/USRDIR/START_JP.LZS/FontB0001.txp",
+      "/PSP_GAME/USRDIR/START_JP.LZS/sys2.txp",
+      "/PSP_GAME/USRDIR/START_VM_JP.LZS/item.txp",
+      "/PSP_GAME/USRDIR/START_VM_JP.LZS/state2.txp",
+      "/PSP_GAME/USRDIR/START_VM_JP.LZS/sys5.txp",
+      "/PSP_GAME/USRDIR/START_VM_JP.LZS/number.txp",
+      "/PSP_GAME/USRDIR/TXPPACK.DAT/bg301.txp",
+      "/PSP_GAME/USRDIR/TXPPACK.DAT/name.txp",
+      "/PSP_GAME/USRDIR/TXPPACK.DAT/bg220.txp",
+      "/PSP_GAME/USRDIR/TXPPACK.DAT/bg120.txp",
+      "/PSP_GAME/USRDIR/TXPPACK.DAT/bg515.txp",
+      "/PSP_GAME/USRDIR/TXPPACK.DAT/wbg11.txp",
+      "/PSP_GAME/USRDIR/TXPPACK.DAT/bg130.txp",
+      "/PSP_GAME/USRDIR/TXPPACK.DAT/bg801.txp",
+      "/PSP_GAME/USRDIR/TXPPACK.DAT/bg230.txp",
+      "/PSP_GAME/USRDIR/TXPPACK.DAT/bg180.txp",
+      "/PSP_GAME/USRDIR/TXPPACK.DAT/bg190.txp",
+      "/PSP_GAME/USRDIR/TXPPACK.DAT/bg110.txp",
+      "/PSP_GAME/USRDIR/TXPPACK.DAT/bg170.txp",
+      "/PSP_GAME/USRDIR/TXPPACK.DAT/bg315.txp",
+      "/PSP_GAME/USRDIR/TXPPACK.DAT/bg314.txp",
+      "/PSP_GAME/USRDIR/TXPPACK.DAT/bg210.txp",
+      "/PSP_GAME/USRDIR/TXPPACK.DAT/bg140.txp",
+      "/PSP_GAME/USRDIR/TXPPACK.DAT/bg830.txp",
+      "/PSP_GAME/USRDIR/TXPPACK.DAT/bg200.txp",
+      "/PSP_GAME/USRDIR/TXPPACK.DAT/bg820.txp",
+      "/PSP_GAME/USRDIR/TXPPACK.DAT/bg810.txp",
+      "/PSP_GAME/USRDIR/TXPPACK.DAT/bg302.txp",
+      "/PSP_GAME/USRDIR/TXPPACK.DAT/bg840.txp",
+      "/PSP_GAME/USRDIR/TXPPACK.DAT/bg001.txp",
+      "/PSP_GAME/USRDIR/TXPPACK.DAT/bg160.txp",
+      "/PSP_GAME/USRDIR/TXPPACK.DAT/bg307.txp",
+      "/PSP_GAME/USRDIR/TXPPACK.DAT/bg150.txp"
+    ]
+  },
+  "frame_audit": {
+    "A09H": {
+      "captures": 1005,
+      "consecutive_triplets": 955,
+      "dark_frames": 71,
+      "dark_frames_with_bright_pixels_outside_loading_after_logo": 0,
+      "temporal_candidates": []
+    },
+    "JP": {
+      "captures": 793,
+      "consecutive_triplets": 739,
+      "dark_frames": 70,
+      "dark_frames_with_bright_pixels_outside_loading_after_logo": 0,
+      "temporal_candidates": []
+    }
+  },
+  "trace_audit": {
+    "A09H": {
+      "reads": 419,
+      "distinct_files": 16,
+      "metadata_reads": 14,
+      "file_switches": 29,
+      "short_reads": [],
+      "outside_sector_padding": [],
+      "groups": [
+        {
+          "file": "/PSP_GAME/PARAM.SFO",
+          "first_frame": 0,
+          "last_frame": 0,
+          "reads": 1,
+          "bytes": 2048
+        },
+        {
+          "file": "/PSP_GAME/SYSDIR/EBOOT.BIN",
+          "first_frame": 0,
+          "last_frame": 0,
+          "reads": 3,
+          "bytes": 3747840
+        },
+        {
+          "file": "/PSP_GAME/USRDIR/TXPPACK.DAT",
+          "first_frame": 5,
+          "last_frame": 6,
+          "reads": 5,
+          "bytes": 16384
+        },
+        {
+          "file": "/PSP_GAME/USRDIR/ANMPACK.DAT",
+          "first_frame": 7,
+          "last_frame": 7,
+          "reads": 5,
+          "bytes": 22528
+        },
+        {
+          "file": "/PSP_GAME/USRDIR/SHORTANIMEPACK.DAT",
+          "first_frame": 8,
+          "last_frame": 9,
+          "reads": 5,
+          "bytes": 14336
+        },
+        {
+          "file": "/PSP_GAME/USRDIR/START_JP.LZS",
+          "first_frame": 12,
+          "last_frame": 12,
+          "reads": 2,
+          "bytes": 4894720
+        },
+        {
+          "file": "/PSP_GAME/USRDIR/SOUND_01_JP.DAT",
+          "first_frame": 17,
+          "last_frame": 17,
+          "reads": 6,
+          "bytes": 2119680
+        },
+        {
+          "file": "/PSP_GAME/USRDIR/SOUND_02_JP.DAT",
+          "first_frame": 17,
+          "last_frame": 17,
+          "reads": 6,
+          "bytes": 12288
+        },
+        {
+          "file": "/PSP_GAME/USRDIR/CUTINPACK.DAT",
+          "first_frame": 17,
+          "last_frame": 19,
+          "reads": 149,
+          "bytes": 448512
+        },
+        {
+          "file": "/PSP_GAME/USRDIR/SCRIPTPACK.DAT",
+          "first_frame": 19,
+          "last_frame": 19,
+          "reads": 4,
+          "bytes": 8192
+        },
+        {
+          "file": "/PSP_GAME/USRDIR/MAPPACK.DAT",
+          "first_frame": 20,
+          "last_frame": 20,
+          "reads": 5,
+          "bytes": 20480
+        },
+        {
+          "file": "/PSP_GAME/USRDIR/NSAVEICON.PNG",
+          "first_frame": 52,
+          "last_frame": 52,
+          "reads": 2,
+          "bytes": 6144
+        },
+        {
+          "file": "/PSP_GAME/USRDIR/SAVE000.PNG",
+          "first_frame": 53,
+          "last_frame": 53,
+          "reads": 2,
+          "bytes": 8192
+        },
+        {
+          "file": "/PSP_GAME/USRDIR/TXPPACK.DAT",
+          "first_frame": 117,
+          "last_frame": 117,
+          "reads": 2,
+          "bytes": 83968
+        },
+        {
+          "file": "/PSP_GAME/USRDIR/MOV00.PMF",
+          "first_frame": 421,
+          "last_frame": 898,
+          "reads": 106,
+          "bytes": 1648640
+        },
+        {
+          "file": "/PSP_GAME/USRDIR/SOUND_01_JP.DAT",
+          "first_frame": 921,
+          "last_frame": 922,
+          "reads": 18,
+          "bytes": 2357248
+        },
+        {
+          "file": "/PSP_GAME/USRDIR/TXPPACK.DAT",
+          "first_frame": 923,
+          "last_frame": 923,
+          "reads": 2,
+          "bytes": 133120
+        },
+        {
+          "file": "/PSP_GAME/USRDIR/SOUND_01_JP.DAT",
+          "first_frame": 924,
+          "last_frame": 924,
+          "reads": 3,
+          "bytes": 133120
+        },
+        {
+          "file": "/PSP_GAME/USRDIR/SCRIPTPACK.DAT",
+          "first_frame": 1351,
+          "last_frame": 1351,
+          "reads": 4,
+          "bytes": 176128
+        },
+        {
+          "file": "/PSP_GAME/USRDIR/START_VM_JP.LZS",
+          "first_frame": 1352,
+          "last_frame": 1352,
+          "reads": 2,
+          "bytes": 1404928
+        },
+        {
+          "file": "/PSP_GAME/USRDIR/START_VM2_JP.LZS",
+          "first_frame": 1352,
+          "last_frame": 1352,
+          "reads": 2,
+          "bytes": 454656
+        },
+        {
+          "file": "/PSP_GAME/USRDIR/SOUND_01_JP.DAT",
+          "first_frame": 1357,
+          "last_frame": 1357,
+          "reads": 3,
+          "bytes": 81920
+        },
+        {
+          "file": "/PSP_GAME/USRDIR/TXPPACK.DAT",
+          "first_frame": 1433,
+          "last_frame": 1435,
+          "reads": 4,
+          "bytes": 65536
+        },
+        {
+          "file": "/PSP_GAME/USRDIR/MAPPACK.DAT",
+          "first_frame": 1435,
+          "last_frame": 1435,
+          "reads": 2,
+          "bytes": 481280
+        },
+        {
+          "file": "/PSP_GAME/USRDIR/ANMPACK.DAT",
+          "first_frame": 1437,
+          "last_frame": 1437,
+          "reads": 2,
+          "bytes": 397312
+        },
+        {
+          "file": "/PSP_GAME/USRDIR/SOUND_01_JP.DAT",
+          "first_frame": 1437,
+          "last_frame": 1437,
+          "reads": 11,
+          "bytes": 430080
+        },
+        {
+          "file": "/PSP_GAME/USRDIR/TXPPACK.DAT",
+          "first_frame": 1438,
+          "last_frame": 1442,
+          "reads": 6,
+          "bytes": 251904
+        },
+        {
+          "file": "/PSP_GAME/USRDIR/SOUND_01_JP.DAT",
+          "first_frame": 1442,
+          "last_frame": 2426,
+          "reads": 32,
+          "bytes": 468992
+        },
+        {
+          "file": "/PSP_GAME/USRDIR/ANMPACK.DAT",
+          "first_frame": 2676,
+          "last_frame": 2676,
+          "reads": 2,
+          "bytes": 516096
+        },
+        {
+          "file": "/PSP_GAME/USRDIR/SOUND_01_JP.DAT",
+          "first_frame": 2678,
+          "last_frame": 2738,
+          "reads": 9,
+          "bytes": 217088
+        }
+      ]
+    },
+    "JP": {
+      "reads": 588,
+      "distinct_files": 16,
+      "metadata_reads": 12,
+      "file_switches": 30,
+      "short_reads": [],
+      "outside_sector_padding": [],
+      "groups": [
+        {
+          "file": "/PSP_GAME/SYSDIR/EBOOT.BIN",
+          "first_frame": 0,
+          "last_frame": 0,
+          "reads": 2,
+          "bytes": 4096
+        },
+        {
+          "file": "/PSP_GAME/PARAM.SFO",
+          "first_frame": 0,
+          "last_frame": 0,
+          "reads": 1,
+          "bytes": 2048
+        },
+        {
+          "file": "/PSP_GAME/SYSDIR/EBOOT.BIN",
+          "first_frame": 0,
+          "last_frame": 0,
+          "reads": 3,
+          "bytes": 1613824
+        },
+        {
+          "file": "/PSP_GAME/USRDIR/TXPPACK.DAT",
+          "first_frame": 11,
+          "last_frame": 12,
+          "reads": 5,
+          "bytes": 16384
+        },
+        {
+          "file": "/PSP_GAME/USRDIR/ANMPACK.DAT",
+          "first_frame": 13,
+          "last_frame": 13,
+          "reads": 5,
+          "bytes": 22528
+        },
+        {
+          "file": "/PSP_GAME/USRDIR/SHORTANIMEPACK.DAT",
+          "first_frame": 14,
+          "last_frame": 15,
+          "reads": 5,
+          "bytes": 14336
+        },
+        {
+          "file": "/PSP_GAME/USRDIR/START_JP.LZS",
+          "first_frame": 18,
+          "last_frame": 18,
+          "reads": 2,
+          "bytes": 5013504
+        },
+        {
+          "file": "/PSP_GAME/USRDIR/SOUND_01_JP.DAT",
+          "first_frame": 23,
+          "last_frame": 23,
+          "reads": 6,
+          "bytes": 2119680
+        },
+        {
+          "file": "/PSP_GAME/USRDIR/SOUND_02_JP.DAT",
+          "first_frame": 23,
+          "last_frame": 23,
+          "reads": 6,
+          "bytes": 12288
+        },
+        {
+          "file": "/PSP_GAME/USRDIR/CUTINPACK.DAT",
+          "first_frame": 23,
+          "last_frame": 25,
+          "reads": 149,
+          "bytes": 448512
+        },
+        {
+          "file": "/PSP_GAME/USRDIR/SCRIPTPACK.DAT",
+          "first_frame": 25,
+          "last_frame": 25,
+          "reads": 4,
+          "bytes": 8192
+        },
+        {
+          "file": "/PSP_GAME/USRDIR/MAPPACK.DAT",
+          "first_frame": 25,
+          "last_frame": 25,
+          "reads": 5,
+          "bytes": 20480
+        },
+        {
+          "file": "/PSP_GAME/USRDIR/NSAVEICON.PNG",
+          "first_frame": 58,
+          "last_frame": 58,
+          "reads": 2,
+          "bytes": 6144
+        },
+        {
+          "file": "/PSP_GAME/USRDIR/SAVE000.PNG",
+          "first_frame": 59,
+          "last_frame": 59,
+          "reads": 2,
+          "bytes": 8192
+        },
+        {
+          "file": "/PSP_GAME/USRDIR/TXPPACK.DAT",
+          "first_frame": 123,
+          "last_frame": 123,
+          "reads": 2,
+          "bytes": 83968
+        },
+        {
+          "file": "/PSP_GAME/USRDIR/MOV00.PMF",
+          "first_frame": 427,
+          "last_frame": 1384,
+          "reads": 278,
+          "bytes": 3614720
+        },
+        {
+          "file": "/PSP_GAME/USRDIR/SOUND_01_JP.DAT",
+          "first_frame": 1400,
+          "last_frame": 1401,
+          "reads": 18,
+          "bytes": 2357248
+        },
+        {
+          "file": "/PSP_GAME/USRDIR/TXPPACK.DAT",
+          "first_frame": 1402,
+          "last_frame": 1402,
+          "reads": 2,
+          "bytes": 133120
+        },
+        {
+          "file": "/PSP_GAME/USRDIR/SOUND_01_JP.DAT",
+          "first_frame": 1403,
+          "last_frame": 1403,
+          "reads": 3,
+          "bytes": 133120
+        },
+        {
+          "file": "/PSP_GAME/USRDIR/SCRIPTPACK.DAT",
+          "first_frame": 1769,
+          "last_frame": 1769,
+          "reads": 4,
+          "bytes": 233472
+        },
+        {
+          "file": "/PSP_GAME/USRDIR/START_VM_JP.LZS",
+          "first_frame": 1770,
+          "last_frame": 1770,
+          "reads": 2,
+          "bytes": 1400832
+        },
+        {
+          "file": "/PSP_GAME/USRDIR/START_VM2_JP.LZS",
+          "first_frame": 1770,
+          "last_frame": 1770,
+          "reads": 2,
+          "bytes": 454656
+        },
+        {
+          "file": "/PSP_GAME/USRDIR/SOUND_01_JP.DAT",
+          "first_frame": 1829,
+          "last_frame": 1829,
+          "reads": 3,
+          "bytes": 81920
+        },
+        {
+          "file": "/PSP_GAME/USRDIR/TXPPACK.DAT",
+          "first_frame": 1851,
+          "last_frame": 1853,
+          "reads": 4,
+          "bytes": 65536
+        },
+        {
+          "file": "/PSP_GAME/USRDIR/MAPPACK.DAT",
+          "first_frame": 1853,
+          "last_frame": 1853,
+          "reads": 2,
+          "bytes": 481280
+        },
+        {
+          "file": "/PSP_GAME/USRDIR/ANMPACK.DAT",
+          "first_frame": 1855,
+          "last_frame": 1855,
+          "reads": 2,
+          "bytes": 397312
+        },
+        {
+          "file": "/PSP_GAME/USRDIR/SOUND_01_JP.DAT",
+          "first_frame": 1855,
+          "last_frame": 1855,
+          "reads": 11,
+          "bytes": 430080
+        },
+        {
+          "file": "/PSP_GAME/USRDIR/TXPPACK.DAT",
+          "first_frame": 1856,
+          "last_frame": 1860,
+          "reads": 6,
+          "bytes": 251904
+        },
+        {
+          "file": "/PSP_GAME/USRDIR/SOUND_01_JP.DAT",
+          "first_frame": 1860,
+          "last_frame": 2858,
+          "reads": 32,
+          "bytes": 468992
+        },
+        {
+          "file": "/PSP_GAME/USRDIR/ANMPACK.DAT",
+          "first_frame": 3052,
+          "last_frame": 3052,
+          "reads": 2,
+          "bytes": 516096
+        },
+        {
+          "file": "/PSP_GAME/USRDIR/SOUND_01_JP.DAT",
+          "first_frame": 3054,
+          "last_frame": 3054,
+          "reads": 6,
+          "bytes": 83968
+        }
+      ]
+    }
+  }
+}
