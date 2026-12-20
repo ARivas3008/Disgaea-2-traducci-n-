@@ -130,6 +130,16 @@
   "dlc_variants": 5,
   "dlc_refs_verified_unique": 12555,
   "dlc_other_members_and_records_identical": true,
-  "param_pbp_unchanged": true,
-  "static_only": true
+  "param_pbp_unchanged": null,
+  "static_only": true,
+  "param_pbp_present_in_source_zip": false,
+  "runtime": {
+    "emulator": "PPSSPP v1.20.4",
+    "boot": true,
+    "localized_intro_notice": true,
+    "main_title_not_reached": true,
+    "timeout_seconds": 120
+  },
+  "residual_text_rows_checked": 2281,
+  "japanese_rows_detected": 0
 }
