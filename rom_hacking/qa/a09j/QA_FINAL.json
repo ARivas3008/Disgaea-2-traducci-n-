@@ -1,0 +1,135 @@
+{
+  "iso_sha": "3c90ff895835ac75c547f3299f63b3ef3a0589483d51aca7450a4feb005f3193",
+  "graphics": [
+    {
+      "path": "/PSP_GAME/ICON0.PNG",
+      "before": "161761a64a8faa22f84e97c5e1c764acd672ed9838e6357788fa367f1bf9a5f7",
+      "after": "b09eafd28cef3e7ba053e0c7bc48b22e8f94438bfa114a4e8caf66e1cf3553b5"
+    },
+    {
+      "path": "/PSP_GAME/ICON1.PMF",
+      "before": "fc04ae32a3bf6d57027d063294ffc227e5fd19e7ef8699021df1e3cb57cc4a2c",
+      "after": "497e5085534ab1634cc622b703076f6255981a275acdc620cc22bdec6c0c3658"
+    },
+    {
+      "path": "/PSP_GAME/PARAM.SFO",
+      "before": "70bba61811788796e061c3660f480c2e2fa7c2810a97b6836f7b77315196e8f8",
+      "after": "18920f260e46ac8992cafcaac156fccefd3a36356c52a176112b76832ce9b590"
+    },
+    {
+      "path": "/PSP_GAME/PIC0.PNG",
+      "before": "236d12524e1434b8f2458ecb35098c434bef55b70a50e953269e8e089010bc0f",
+      "after": "d011b95c15e6fd476cc519aea5586bb1ff93d15baf63f29a070b297654b4f8f4"
+    },
+    {
+      "path": "/PSP_GAME/USRDIR/MOV00.PMF",
+      "before": "0ef9e5773d5a102cee7753216af654de7b88f22798b083940d0243832b050b93",
+      "after": "c30037e01a072b109639fe03696de4f2dc82fe83c7684763373ecabd029170ee"
+    }
+  ],
+  "unchanged_other_iso_members": true,
+  "pmf": [
+    {
+      "name": "MOV00",
+      "original": "0ef9e5773d5a102cee7753216af654de7b88f22798b083940d0243832b050b93",
+      "modified": "c30037e01a072b109639fe03696de4f2dc82fe83c7684763373ecabd029170ee",
+      "groups": 66,
+      "edited_groups": [
+        {
+          "frame": 789,
+          "frames": 59,
+          "crf": 18,
+          "original_video_bytes": 153743,
+          "encoded_video_bytes": 95611
+        },
+        {
+          "frame": 848,
+          "frames": 59,
+          "crf": 18,
+          "original_video_bytes": 38524,
+          "encoded_video_bytes": 26556
+        },
+        {
+          "frame": 907,
+          "frames": 59,
+          "crf": 18,
+          "original_video_bytes": 38848,
+          "encoded_video_bytes": 22639
+        },
+        {
+          "frame": 966,
+          "frames": 54,
+          "crf": 18,
+          "original_video_bytes": 174910,
+          "encoded_video_bytes": 52519
+        }
+      ],
+      "original_audio_sectors": 886,
+      "frame_count": 3300,
+      "exact_pts": true,
+      "decoded_without_error": true,
+      "logo_qa": {
+        "first_frame": 825,
+        "last_frame": 994,
+        "native_title": true
+      }
+    },
+    {
+      "name": "ICON1",
+      "original": "fc04ae32a3bf6d57027d063294ffc227e5fd19e7ef8699021df1e3cb57cc4a2c",
+      "modified": "497e5085534ab1634cc622b703076f6255981a275acdc620cc22bdec6c0c3658",
+      "groups": 9,
+      "edited_groups": [
+        {
+          "frame": 332,
+          "frames": 55,
+          "crf": 22,
+          "original_video_bytes": 26010,
+          "encoded_video_bytes": 21626
+        },
+        {
+          "frame": 387,
+          "frames": 47,
+          "crf": 18,
+          "original_video_bytes": 17314,
+          "encoded_video_bytes": 8756
+        }
+      ],
+      "original_audio_sectors": 118,
+      "frame_count": 434,
+      "exact_pts": true,
+      "decoded_without_error": true,
+      "logo_qa": {
+        "first_frame": 380,
+        "last_frame": 433,
+        "native_title": true
+      }
+    }
+  ],
+  "narrative": 249,
+  "dlc_files": [
+    "DL_JP_00.EDAT",
+    "DL_JP_01.EDAT",
+    "DL_JP_02.EDAT",
+    "DL_JP_03.EDAT",
+    "DL_JP_04.EDAT",
+    "DL_JP_05.EDAT",
+    "DL_JP_06.EDAT",
+    "DL_JP_07.EDAT",
+    "DL_JP_08.EDAT",
+    "DL_JP_09.EDAT",
+    "DL_JP_10.EDAT",
+    "DL_JP_11.EDAT",
+    "DL_JP_12.EDAT",
+    "DL_JP_13.EDAT",
+    "DL_JP_14.EDAT",
+    "DL_JP_15.EDAT",
+    "DL_JP_16.EDAT",
+    "DL_JP_17.EDAT"
+  ],
+  "dlc_variants": 5,
+  "dlc_refs_verified_unique": 12555,
+  "dlc_other_members_and_records_identical": true,
+  "param_pbp_unchanged": true,
+  "static_only": true
+}
