@@ -1,0 +1,31 @@
+recurso	localizador	estado	hallazgo
+ICON0.PNG	PSP_GAME	confirmado	Logotipo japones original
+PIC0.PNG	PSP_GAME	confirmado	Logotipo japones original
+PARAM.SFO	TITLE	confirmado	Titulo japones registrado en PSP
+MOV00.PMF	muestra ~28s	confirmado	Logotipo japones de Disgaea 2
+ICON1.PMF	muestra ~12s	confirmado	Logotipo japones de Disgaea 2
+MOV02.PMF	muestra ~44s	texto_original_con_subtitulos	Promocion de otro juego; texto japonés visible; no sustituido graficamente
+MOV03.PMF	muestra ~12s	texto_original_con_subtitulos	Promocion de otro juego; texto japonés visible; no sustituido graficamente
+MOV04.PMF	muestra ~28s	texto_original_con_subtitulos	Promocion de otro juego; texto japonés visible; no sustituido graficamente
+MOV05.PMF	muestra ~0s	texto_original_con_subtitulos	Promocion de otro juego; texto japonés visible; no sustituido graficamente
+MOV06.PMF	muestra ~48s	texto_original_con_subtitulos	Promocion de otro juego; texto japonés visible; no sustituido graficamente
+MOV07.PMF	muestra ~2s	texto_original_con_subtitulos	Promocion de otro juego; texto japonés visible; no sustituido graficamente
+ANMPACK.DAT/anm7211.dat	bloque 0/plano 1	confirmado_en_raster_uso_pendiente	Rotulos japoneses de Usagi/Pleinair o Axel/Pleinair; respetar decision previa sobre grafica Axel; comprobar seleccion de plano
+ANMPACK.DAT/anm7612.dat	bloque 0/plano 1	confirmado_en_raster_uso_pendiente	Rotulos japoneses de Usagi/Pleinair o Axel/Pleinair; respetar decision previa sobre grafica Axel; comprobar seleccion de plano
+ANMPACK.DAT/anm7806.dat	bloque 0/plano 1	confirmado_en_raster_uso_pendiente	Rotulos japoneses de Usagi/Pleinair o Axel/Pleinair; respetar decision previa sobre grafica Axel; comprobar seleccion de plano
+ANMPACK.DAT/anm7311.dat	bloque 0/plano 1	confirmado_en_raster_uso_pendiente	Rotulos japoneses de Usagi/Pleinair o Axel/Pleinair; respetar decision previa sobre grafica Axel; comprobar seleccion de plano
+ANMPACK.DAT/anm7510.dat	bloque 0/plano 1	confirmado_en_raster_uso_pendiente	Rotulos japoneses de Usagi/Pleinair o Axel/Pleinair; respetar decision previa sobre grafica Axel; comprobar seleccion de plano
+ANMPACK.DAT/anm7111.dat	bloque 0/plano 1	confirmado_en_raster_uso_pendiente	Rotulos japoneses de Usagi/Pleinair o Axel/Pleinair; respetar decision previa sobre grafica Axel; comprobar seleccion de plano
+ANMPACK.DAT/anm8310.dat	bloque 0/plano 1	confirmado_en_raster_uso_pendiente	Rotulos japoneses de Usagi/Pleinair o Axel/Pleinair; respetar decision previa sobre grafica Axel; comprobar seleccion de plano
+ANMPACK.DAT/anm8011.dat	bloque 0/plano 1	confirmado_en_raster_uso_pendiente	Rotulos japoneses de Usagi/Pleinair o Axel/Pleinair; respetar decision previa sobre grafica Axel; comprobar seleccion de plano
+bg312.txp	fondo ilustrado / bloque 0 plano 2	confirmado_visual_transcripcion_pendiente	Inscripciones japonesas en ilustracion escolar
+ANMPACK.DAT/anm7111.dat	fondo ilustrado / bloque 0 plano 2	confirmado_visual_transcripcion_pendiente	Inscripciones japonesas en ilustracion escolar
+bg121.txp	inscripcion o firma	pendiente_lectura	No reemplazar por texto inventado; revisar contexto
+bg621.txp	inscripcion o firma	pendiente_lectura	No reemplazar por texto inventado; revisar contexto
+bg313.txp	inscripcion o firma	pendiente_lectura	No reemplazar por texto inventado; revisar contexto
+bg813.txp	inscripcion o firma	pendiente_lectura	No reemplazar por texto inventado; revisar contexto
+tcg0003.txp	inscripcion o firma	pendiente_lectura	No reemplazar por texto inventado; revisar contexto
+Atlas552	inscripcion o firma	pendiente_lectura	No reemplazar por texto inventado; revisar contexto
+ANMPACK.DAT/anm8432.dat	bloque 4/plano 1	candidato_no_data	Marca No Data o similar dentro de hoja de sprites; comprobar UV y uso antes de editar
+ANMPACK.DAT/anm8421.dat	bloque 5/plano 2	candidato_no_data	Marca No Data o similar dentro de hoja de sprites; comprobar UV y uso antes de editar
+ANMPACK.DAT/anm8312.dat	bloque 1/planos 7-8	exclusion_previa	Creditos; conservar por decision del usuario
