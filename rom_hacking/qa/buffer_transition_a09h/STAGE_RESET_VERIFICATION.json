@@ -1,0 +1,1138 @@
+{
+  "original_sha256": "afe3475c3754cf1fc4170798ee36213b4434d5c4c2e585b91e3917962a6ddc55",
+  "patched_sha256": "3dce3b5841fdcdd56db9d39ac90378cbb615bbfe232b650e4a28fcb2489bc0c6",
+  "experiments": {
+    "stage": {
+      "variants": {
+        "A09H": {
+          "start": 4976,
+          "captured_count": 180,
+          "black": [
+            {
+              "frame": 4998,
+              "relative": 22,
+              "display": {
+                "max_rgb": 0,
+                "nonzero_pixels": 0,
+                "rgb_sha256": "3e8106a6e51de0b94d80ad24ca02e8abff9a427cc040c3a5ea347141cf80d43f"
+              },
+              "fbo": [
+                {
+                  "file": "fbo_004998_2.ppm",
+                  "max_rgb": 0,
+                  "nonzero_pixels": 0,
+                  "rgb_sha256": "3e8106a6e51de0b94d80ad24ca02e8abff9a427cc040c3a5ea347141cf80d43f"
+                }
+              ]
+            },
+            {
+              "frame": 4999,
+              "relative": 23,
+              "display": {
+                "max_rgb": 0,
+                "nonzero_pixels": 0,
+                "rgb_sha256": "3e8106a6e51de0b94d80ad24ca02e8abff9a427cc040c3a5ea347141cf80d43f"
+              },
+              "fbo": [
+                {
+                  "file": "fbo_004999_1.ppm",
+                  "max_rgb": 0,
+                  "nonzero_pixels": 0,
+                  "rgb_sha256": "3e8106a6e51de0b94d80ad24ca02e8abff9a427cc040c3a5ea347141cf80d43f"
+                }
+              ]
+            },
+            {
+              "frame": 5000,
+              "relative": 24,
+              "display": {
+                "max_rgb": 0,
+                "nonzero_pixels": 0,
+                "rgb_sha256": "3e8106a6e51de0b94d80ad24ca02e8abff9a427cc040c3a5ea347141cf80d43f"
+              },
+              "fbo": [
+                {
+                  "file": "fbo_005000_2.ppm",
+                  "max_rgb": 0,
+                  "nonzero_pixels": 0,
+                  "rgb_sha256": "3e8106a6e51de0b94d80ad24ca02e8abff9a427cc040c3a5ea347141cf80d43f"
+                }
+              ]
+            },
+            {
+              "frame": 5001,
+              "relative": 25,
+              "display": {
+                "max_rgb": 0,
+                "nonzero_pixels": 0,
+                "rgb_sha256": "3e8106a6e51de0b94d80ad24ca02e8abff9a427cc040c3a5ea347141cf80d43f"
+              },
+              "fbo": [
+                {
+                  "file": "fbo_005001_1.ppm",
+                  "max_rgb": 0,
+                  "nonzero_pixels": 0,
+                  "rgb_sha256": "3e8106a6e51de0b94d80ad24ca02e8abff9a427cc040c3a5ea347141cf80d43f"
+                }
+              ]
+            },
+            {
+              "frame": 5002,
+              "relative": 26,
+              "display": {
+                "max_rgb": 0,
+                "nonzero_pixels": 0,
+                "rgb_sha256": "3e8106a6e51de0b94d80ad24ca02e8abff9a427cc040c3a5ea347141cf80d43f"
+              },
+              "fbo": []
+            }
+          ]
+        },
+        "JP": {
+          "start": 5034,
+          "captured_count": 180,
+          "black": [
+            {
+              "frame": 5056,
+              "relative": 22,
+              "display": {
+                "max_rgb": 0,
+                "nonzero_pixels": 0,
+                "rgb_sha256": "3e8106a6e51de0b94d80ad24ca02e8abff9a427cc040c3a5ea347141cf80d43f"
+              },
+              "fbo": [
+                {
+                  "file": "fbo_005056_1.ppm",
+                  "max_rgb": 0,
+                  "nonzero_pixels": 0,
+                  "rgb_sha256": "3e8106a6e51de0b94d80ad24ca02e8abff9a427cc040c3a5ea347141cf80d43f"
+                }
+              ]
+            },
+            {
+              "frame": 5057,
+              "relative": 23,
+              "display": {
+                "max_rgb": 0,
+                "nonzero_pixels": 0,
+                "rgb_sha256": "3e8106a6e51de0b94d80ad24ca02e8abff9a427cc040c3a5ea347141cf80d43f"
+              },
+              "fbo": [
+                {
+                  "file": "fbo_005057_2.ppm",
+                  "max_rgb": 0,
+                  "nonzero_pixels": 0,
+                  "rgb_sha256": "3e8106a6e51de0b94d80ad24ca02e8abff9a427cc040c3a5ea347141cf80d43f"
+                }
+              ]
+            },
+            {
+              "frame": 5058,
+              "relative": 24,
+              "display": {
+                "max_rgb": 0,
+                "nonzero_pixels": 0,
+                "rgb_sha256": "3e8106a6e51de0b94d80ad24ca02e8abff9a427cc040c3a5ea347141cf80d43f"
+              },
+              "fbo": [
+                {
+                  "file": "fbo_005058_1.ppm",
+                  "max_rgb": 0,
+                  "nonzero_pixels": 0,
+                  "rgb_sha256": "3e8106a6e51de0b94d80ad24ca02e8abff9a427cc040c3a5ea347141cf80d43f"
+                }
+              ]
+            },
+            {
+              "frame": 5059,
+              "relative": 25,
+              "display": {
+                "max_rgb": 0,
+                "nonzero_pixels": 0,
+                "rgb_sha256": "3e8106a6e51de0b94d80ad24ca02e8abff9a427cc040c3a5ea347141cf80d43f"
+              },
+              "fbo": [
+                {
+                  "file": "fbo_005059_2.ppm",
+                  "max_rgb": 0,
+                  "nonzero_pixels": 0,
+                  "rgb_sha256": "3e8106a6e51de0b94d80ad24ca02e8abff9a427cc040c3a5ea347141cf80d43f"
+                }
+              ]
+            },
+            {
+              "frame": 5060,
+              "relative": 26,
+              "display": {
+                "max_rgb": 0,
+                "nonzero_pixels": 0,
+                "rgb_sha256": "3e8106a6e51de0b94d80ad24ca02e8abff9a427cc040c3a5ea347141cf80d43f"
+              },
+              "fbo": []
+            }
+          ]
+        }
+      },
+      "identical_read_sequence": true,
+      "patched_reads": [
+        {
+          "relative": 20,
+          "method": "pread64",
+          "offset": 585629696,
+          "requested": 16384,
+          "actual": 16384,
+          "file": "/PSP_GAME/USRDIR/ANMPACK.DAT",
+          "identical_iso_bytes": true
+        },
+        {
+          "relative": 20,
+          "method": "pread64",
+          "offset": 585646080,
+          "requested": 2048,
+          "actual": 2048,
+          "file": "/PSP_GAME/USRDIR/ANMPACK.DAT",
+          "identical_iso_bytes": true
+        },
+        {
+          "relative": 22,
+          "method": "pread64",
+          "offset": 544694272,
+          "requested": 182272,
+          "actual": 182272,
+          "file": "/PSP_GAME/USRDIR/MAPPACK.DAT",
+          "identical_iso_bytes": true
+        },
+        {
+          "relative": 22,
+          "method": "pread64",
+          "offset": 544876544,
+          "requested": 2048,
+          "actual": 2048,
+          "file": "/PSP_GAME/USRDIR/MAPPACK.DAT",
+          "identical_iso_bytes": true
+        },
+        {
+          "relative": 23,
+          "method": "pread64",
+          "offset": 806830080,
+          "requested": 2048,
+          "actual": 2048,
+          "file": "/PSP_GAME/USRDIR/SOUND_01_JP.DAT",
+          "identical_iso_bytes": true
+        },
+        {
+          "relative": 23,
+          "method": "pread64",
+          "offset": 806832128,
+          "requested": 47104,
+          "actual": 47104,
+          "file": "/PSP_GAME/USRDIR/SOUND_01_JP.DAT",
+          "identical_iso_bytes": true
+        },
+        {
+          "relative": 23,
+          "method": "pread64",
+          "offset": 806879232,
+          "requested": 2048,
+          "actual": 2048,
+          "file": "/PSP_GAME/USRDIR/SOUND_01_JP.DAT",
+          "identical_iso_bytes": true
+        },
+        {
+          "relative": 23,
+          "method": "pread64",
+          "offset": 807518208,
+          "requested": 2048,
+          "actual": 2048,
+          "file": "/PSP_GAME/USRDIR/SOUND_01_JP.DAT",
+          "identical_iso_bytes": true
+        },
+        {
+          "relative": 23,
+          "method": "pread64",
+          "offset": 807520256,
+          "requested": 26624,
+          "actual": 26624,
+          "file": "/PSP_GAME/USRDIR/SOUND_01_JP.DAT",
+          "identical_iso_bytes": true
+        },
+        {
+          "relative": 23,
+          "method": "pread64",
+          "offset": 807546880,
+          "requested": 2048,
+          "actual": 2048,
+          "file": "/PSP_GAME/USRDIR/SOUND_01_JP.DAT",
+          "identical_iso_bytes": true
+        },
+        {
+          "relative": 23,
+          "method": "pread64",
+          "offset": 806830080,
+          "requested": 2048,
+          "actual": 2048,
+          "file": "/PSP_GAME/USRDIR/SOUND_01_JP.DAT",
+          "identical_iso_bytes": true
+        },
+        {
+          "relative": 23,
+          "method": "pread64",
+          "offset": 806832128,
+          "requested": 47104,
+          "actual": 47104,
+          "file": "/PSP_GAME/USRDIR/SOUND_01_JP.DAT",
+          "identical_iso_bytes": true
+        },
+        {
+          "relative": 23,
+          "method": "pread64",
+          "offset": 806879232,
+          "requested": 2048,
+          "actual": 2048,
+          "file": "/PSP_GAME/USRDIR/SOUND_01_JP.DAT",
+          "identical_iso_bytes": true
+        },
+        {
+          "relative": 23,
+          "method": "pread64",
+          "offset": 807518208,
+          "requested": 2048,
+          "actual": 2048,
+          "file": "/PSP_GAME/USRDIR/SOUND_01_JP.DAT",
+          "identical_iso_bytes": true
+        },
+        {
+          "relative": 23,
+          "method": "pread64",
+          "offset": 807520256,
+          "requested": 26624,
+          "actual": 26624,
+          "file": "/PSP_GAME/USRDIR/SOUND_01_JP.DAT",
+          "identical_iso_bytes": true
+        },
+        {
+          "relative": 23,
+          "method": "pread64",
+          "offset": 807546880,
+          "requested": 2048,
+          "actual": 2048,
+          "file": "/PSP_GAME/USRDIR/SOUND_01_JP.DAT",
+          "identical_iso_bytes": true
+        },
+        {
+          "relative": 24,
+          "method": "pread64",
+          "offset": 530114560,
+          "requested": 65536,
+          "actual": 65536,
+          "file": "/PSP_GAME/USRDIR/TXPPACK.DAT",
+          "identical_iso_bytes": true
+        },
+        {
+          "relative": 24,
+          "method": "pread64",
+          "offset": 530180096,
+          "requested": 2048,
+          "actual": 2048,
+          "file": "/PSP_GAME/USRDIR/TXPPACK.DAT",
+          "identical_iso_bytes": true
+        },
+        {
+          "relative": 24,
+          "method": "pread64",
+          "offset": 806879232,
+          "requested": 2048,
+          "actual": 2048,
+          "file": "/PSP_GAME/USRDIR/SOUND_01_JP.DAT",
+          "identical_iso_bytes": true
+        },
+        {
+          "relative": 24,
+          "method": "pread64",
+          "offset": 806881280,
+          "requested": 129024,
+          "actual": 129024,
+          "file": "/PSP_GAME/USRDIR/SOUND_01_JP.DAT",
+          "identical_iso_bytes": true
+        },
+        {
+          "relative": 24,
+          "method": "pread64",
+          "offset": 807010304,
+          "requested": 2048,
+          "actual": 2048,
+          "file": "/PSP_GAME/USRDIR/SOUND_01_JP.DAT",
+          "identical_iso_bytes": true
+        }
+      ],
+      "frames_same_rgb_relative": [
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "near_black_frames": {
+        "A09H": [
+          {
+            "frame": 4996,
+            "relative": 20,
+            "display": {
+              "max_rgb": 15,
+              "nonzero_pixels": 130560,
+              "rgb_sha256": "4514b3989b06d01198c82ba1b0b15ed209a74b636db85b751d950a2b9523dd90"
+            },
+            "fbo": [
+              {
+                "file": "fbo_004996_2.ppm",
+                "max_rgb": 1,
+                "nonzero_pixels": 85218,
+                "rgb_sha256": "167889612a07c199521f0444ea9ee54e46e13d8d512f8ad6d71f1b74f424c8a0"
+              }
+            ]
+          },
+          {
+            "frame": 4997,
+            "relative": 21,
+            "display": {
+              "max_rgb": 1,
+              "nonzero_pixels": 85218,
+              "rgb_sha256": "a29bd994ffffe6bc97fd24ff97a4bbf836fa5ab4a69f13a13219c4b8b8b1af3f"
+            },
+            "fbo": [
+              {
+                "file": "fbo_004997_1.ppm",
+                "max_rgb": 0,
+                "nonzero_pixels": 0,
+                "rgb_sha256": "3e8106a6e51de0b94d80ad24ca02e8abff9a427cc040c3a5ea347141cf80d43f"
+              }
+            ]
+          },
+          {
+            "frame": 4998,
+            "relative": 22,
+            "display": {
+              "max_rgb": 0,
+              "nonzero_pixels": 0,
+              "rgb_sha256": "3e8106a6e51de0b94d80ad24ca02e8abff9a427cc040c3a5ea347141cf80d43f"
+            },
+            "fbo": [
+              {
+                "file": "fbo_004998_2.ppm",
+                "max_rgb": 0,
+                "nonzero_pixels": 0,
+                "rgb_sha256": "3e8106a6e51de0b94d80ad24ca02e8abff9a427cc040c3a5ea347141cf80d43f"
+              }
+            ]
+          },
+          {
+            "frame": 4999,
+            "relative": 23,
+            "display": {
+              "max_rgb": 0,
+              "nonzero_pixels": 0,
+              "rgb_sha256": "3e8106a6e51de0b94d80ad24ca02e8abff9a427cc040c3a5ea347141cf80d43f"
+            },
+            "fbo": [
+              {
+                "file": "fbo_004999_1.ppm",
+                "max_rgb": 0,
+                "nonzero_pixels": 0,
+                "rgb_sha256": "3e8106a6e51de0b94d80ad24ca02e8abff9a427cc040c3a5ea347141cf80d43f"
+              }
+            ]
+          },
+          {
+            "frame": 5000,
+            "relative": 24,
+            "display": {
+              "max_rgb": 0,
+              "nonzero_pixels": 0,
+              "rgb_sha256": "3e8106a6e51de0b94d80ad24ca02e8abff9a427cc040c3a5ea347141cf80d43f"
+            },
+            "fbo": [
+              {
+                "file": "fbo_005000_2.ppm",
+                "max_rgb": 0,
+                "nonzero_pixels": 0,
+                "rgb_sha256": "3e8106a6e51de0b94d80ad24ca02e8abff9a427cc040c3a5ea347141cf80d43f"
+              }
+            ]
+          },
+          {
+            "frame": 5001,
+            "relative": 25,
+            "display": {
+              "max_rgb": 0,
+              "nonzero_pixels": 0,
+              "rgb_sha256": "3e8106a6e51de0b94d80ad24ca02e8abff9a427cc040c3a5ea347141cf80d43f"
+            },
+            "fbo": [
+              {
+                "file": "fbo_005001_1.ppm",
+                "max_rgb": 0,
+                "nonzero_pixels": 0,
+                "rgb_sha256": "3e8106a6e51de0b94d80ad24ca02e8abff9a427cc040c3a5ea347141cf80d43f"
+              }
+            ]
+          },
+          {
+            "frame": 5002,
+            "relative": 26,
+            "display": {
+              "max_rgb": 0,
+              "nonzero_pixels": 0,
+              "rgb_sha256": "3e8106a6e51de0b94d80ad24ca02e8abff9a427cc040c3a5ea347141cf80d43f"
+            },
+            "fbo": []
+          }
+        ],
+        "JP": [
+          {
+            "frame": 5054,
+            "relative": 20,
+            "display": {
+              "max_rgb": 15,
+              "nonzero_pixels": 130560,
+              "rgb_sha256": "a59aef25d39ede38118e26dc721b2dbc51c7ca2cc1335e52e4483f2066c82913"
+            },
+            "fbo": [
+              {
+                "file": "fbo_005054_1.ppm",
+                "max_rgb": 1,
+                "nonzero_pixels": 84870,
+                "rgb_sha256": "0ad151d8672856b2df6b3002d789ad5d020705fe7674296b652b86f79d5f2506"
+              }
+            ]
+          },
+          {
+            "frame": 5055,
+            "relative": 21,
+            "display": {
+              "max_rgb": 1,
+              "nonzero_pixels": 84870,
+              "rgb_sha256": "b83ced10c2f4a23a97a95b6e4866b52b63c6838792285f4b304099bb73137bb3"
+            },
+            "fbo": [
+              {
+                "file": "fbo_005055_2.ppm",
+                "max_rgb": 0,
+                "nonzero_pixels": 0,
+                "rgb_sha256": "3e8106a6e51de0b94d80ad24ca02e8abff9a427cc040c3a5ea347141cf80d43f"
+              }
+            ]
+          },
+          {
+            "frame": 5056,
+            "relative": 22,
+            "display": {
+              "max_rgb": 0,
+              "nonzero_pixels": 0,
+              "rgb_sha256": "3e8106a6e51de0b94d80ad24ca02e8abff9a427cc040c3a5ea347141cf80d43f"
+            },
+            "fbo": [
+              {
+                "file": "fbo_005056_1.ppm",
+                "max_rgb": 0,
+                "nonzero_pixels": 0,
+                "rgb_sha256": "3e8106a6e51de0b94d80ad24ca02e8abff9a427cc040c3a5ea347141cf80d43f"
+              }
+            ]
+          },
+          {
+            "frame": 5057,
+            "relative": 23,
+            "display": {
+              "max_rgb": 0,
+              "nonzero_pixels": 0,
+              "rgb_sha256": "3e8106a6e51de0b94d80ad24ca02e8abff9a427cc040c3a5ea347141cf80d43f"
+            },
+            "fbo": [
+              {
+                "file": "fbo_005057_2.ppm",
+                "max_rgb": 0,
+                "nonzero_pixels": 0,
+                "rgb_sha256": "3e8106a6e51de0b94d80ad24ca02e8abff9a427cc040c3a5ea347141cf80d43f"
+              }
+            ]
+          },
+          {
+            "frame": 5058,
+            "relative": 24,
+            "display": {
+              "max_rgb": 0,
+              "nonzero_pixels": 0,
+              "rgb_sha256": "3e8106a6e51de0b94d80ad24ca02e8abff9a427cc040c3a5ea347141cf80d43f"
+            },
+            "fbo": [
+              {
+                "file": "fbo_005058_1.ppm",
+                "max_rgb": 0,
+                "nonzero_pixels": 0,
+                "rgb_sha256": "3e8106a6e51de0b94d80ad24ca02e8abff9a427cc040c3a5ea347141cf80d43f"
+              }
+            ]
+          },
+          {
+            "frame": 5059,
+            "relative": 25,
+            "display": {
+              "max_rgb": 0,
+              "nonzero_pixels": 0,
+              "rgb_sha256": "3e8106a6e51de0b94d80ad24ca02e8abff9a427cc040c3a5ea347141cf80d43f"
+            },
+            "fbo": [
+              {
+                "file": "fbo_005059_2.ppm",
+                "max_rgb": 0,
+                "nonzero_pixels": 0,
+                "rgb_sha256": "3e8106a6e51de0b94d80ad24ca02e8abff9a427cc040c3a5ea347141cf80d43f"
+              }
+            ]
+          },
+          {
+            "frame": 5060,
+            "relative": 26,
+            "display": {
+              "max_rgb": 0,
+              "nonzero_pixels": 0,
+              "rgb_sha256": "3e8106a6e51de0b94d80ad24ca02e8abff9a427cc040c3a5ea347141cf80d43f"
+            },
+            "fbo": []
+          }
+        ]
+      }
+    },
+    "quit": {
+      "variants": {
+        "A09H": {
+          "start": 5977,
+          "captured_count": 180,
+          "black": [
+            {
+              "frame": 6046,
+              "relative": 69,
+              "display": {
+                "max_rgb": 0,
+                "nonzero_pixels": 0,
+                "rgb_sha256": "3e8106a6e51de0b94d80ad24ca02e8abff9a427cc040c3a5ea347141cf80d43f"
+              },
+              "fbo": [
+                {
+                  "file": "fbo_006046_1.ppm",
+                  "max_rgb": 0,
+                  "nonzero_pixels": 0,
+                  "rgb_sha256": "3e8106a6e51de0b94d80ad24ca02e8abff9a427cc040c3a5ea347141cf80d43f"
+                }
+              ]
+            }
+          ]
+        },
+        "JP": {
+          "start": 6067,
+          "captured_count": 180,
+          "black": [
+            {
+              "frame": 6136,
+              "relative": 69,
+              "display": {
+                "max_rgb": 0,
+                "nonzero_pixels": 0,
+                "rgb_sha256": "3e8106a6e51de0b94d80ad24ca02e8abff9a427cc040c3a5ea347141cf80d43f"
+              },
+              "fbo": [
+                {
+                  "file": "fbo_006136_2.ppm",
+                  "max_rgb": 0,
+                  "nonzero_pixels": 0,
+                  "rgb_sha256": "3e8106a6e51de0b94d80ad24ca02e8abff9a427cc040c3a5ea347141cf80d43f"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "identical_read_sequence": true,
+      "patched_reads": [
+        {
+          "relative": 4,
+          "method": "pread64",
+          "offset": 777443328,
+          "requested": 2048,
+          "actual": 2048,
+          "file": "/PSP_GAME/USRDIR/SOUND_01_JP.DAT",
+          "identical_iso_bytes": true
+        },
+        {
+          "relative": 4,
+          "method": "pread64",
+          "offset": 777445376,
+          "requested": 47104,
+          "actual": 47104,
+          "file": "/PSP_GAME/USRDIR/SOUND_01_JP.DAT",
+          "identical_iso_bytes": true
+        },
+        {
+          "relative": 4,
+          "method": "pread64",
+          "offset": 777492480,
+          "requested": 2048,
+          "actual": 2048,
+          "file": "/PSP_GAME/USRDIR/SOUND_01_JP.DAT",
+          "identical_iso_bytes": true
+        },
+        {
+          "relative": 4,
+          "method": "pread64",
+          "offset": 778944512,
+          "requested": 2048,
+          "actual": 2048,
+          "file": "/PSP_GAME/USRDIR/SOUND_01_JP.DAT",
+          "identical_iso_bytes": true
+        },
+        {
+          "relative": 65,
+          "method": "pread64",
+          "offset": 820680704,
+          "requested": 2048,
+          "actual": 2048,
+          "file": "/PSP_GAME/USRDIR/SOUND_01_JP.DAT",
+          "identical_iso_bytes": true
+        },
+        {
+          "relative": 65,
+          "method": "pread64",
+          "offset": 820682752,
+          "requested": 47104,
+          "actual": 47104,
+          "file": "/PSP_GAME/USRDIR/SOUND_01_JP.DAT",
+          "identical_iso_bytes": true
+        },
+        {
+          "relative": 65,
+          "method": "pread64",
+          "offset": 820729856,
+          "requested": 2048,
+          "actual": 2048,
+          "file": "/PSP_GAME/USRDIR/SOUND_01_JP.DAT",
+          "identical_iso_bytes": true
+        },
+        {
+          "relative": 65,
+          "method": "pread64",
+          "offset": 821266432,
+          "requested": 2048,
+          "actual": 2048,
+          "file": "/PSP_GAME/USRDIR/SOUND_01_JP.DAT",
+          "identical_iso_bytes": true
+        },
+        {
+          "relative": 65,
+          "method": "pread64",
+          "offset": 821268480,
+          "requested": 63488,
+          "actual": 63488,
+          "file": "/PSP_GAME/USRDIR/SOUND_01_JP.DAT",
+          "identical_iso_bytes": true
+        },
+        {
+          "relative": 65,
+          "method": "pread64",
+          "offset": 821331968,
+          "requested": 2048,
+          "actual": 2048,
+          "file": "/PSP_GAME/USRDIR/SOUND_01_JP.DAT",
+          "identical_iso_bytes": true
+        },
+        {
+          "relative": 66,
+          "method": "pread64",
+          "offset": 521476096,
+          "requested": 131072,
+          "actual": 131072,
+          "file": "/PSP_GAME/USRDIR/TXPPACK.DAT",
+          "identical_iso_bytes": false
+        },
+        {
+          "relative": 66,
+          "method": "pread64",
+          "offset": 521607168,
+          "requested": 2048,
+          "actual": 2048,
+          "file": "/PSP_GAME/USRDIR/TXPPACK.DAT",
+          "identical_iso_bytes": false
+        },
+        {
+          "relative": 67,
+          "method": "pread64",
+          "offset": 820729856,
+          "requested": 2048,
+          "actual": 2048,
+          "file": "/PSP_GAME/USRDIR/SOUND_01_JP.DAT",
+          "identical_iso_bytes": true
+        },
+        {
+          "relative": 67,
+          "method": "pread64",
+          "offset": 820731904,
+          "requested": 129024,
+          "actual": 129024,
+          "file": "/PSP_GAME/USRDIR/SOUND_01_JP.DAT",
+          "identical_iso_bytes": true
+        },
+        {
+          "relative": 67,
+          "method": "pread64",
+          "offset": 820860928,
+          "requested": 2048,
+          "actual": 2048,
+          "file": "/PSP_GAME/USRDIR/SOUND_01_JP.DAT",
+          "identical_iso_bytes": true
+        }
+      ],
+      "frames_same_rgb_relative": [
+        68,
+        69
+      ],
+      "near_black_frames": {
+        "A09H": [
+          {
+            "frame": 6039,
+            "relative": 62,
+            "display": {
+              "max_rgb": 15,
+              "nonzero_pixels": 130560,
+              "rgb_sha256": "ad39bf9835b2e925a614e5d9e6964d4b77f6b67e42c7d9e3d0f05666a6fd5784"
+            },
+            "fbo": [
+              {
+                "file": "fbo_006039_1.ppm",
+                "max_rgb": 11,
+                "nonzero_pixels": 130560,
+                "rgb_sha256": "8742ea345a4eff4ee02943c941f443292f45ae5f1f6fef2b427b325d4a33b51e"
+              }
+            ]
+          },
+          {
+            "frame": 6040,
+            "relative": 63,
+            "display": {
+              "max_rgb": 11,
+              "nonzero_pixels": 130560,
+              "rgb_sha256": "1839f29c50a7c02dc342c92968ca1724dc8b179d17be181c70ddbdcc418019b4"
+            },
+            "fbo": [
+              {
+                "file": "fbo_006040_2.ppm",
+                "max_rgb": 7,
+                "nonzero_pixels": 130560,
+                "rgb_sha256": "076d733997ba70ff778ba52e062d3a0292c7c8972b9cc52be8b7a5da6e10011b"
+              }
+            ]
+          },
+          {
+            "frame": 6041,
+            "relative": 64,
+            "display": {
+              "max_rgb": 7,
+              "nonzero_pixels": 130560,
+              "rgb_sha256": "c13d985c36c8a8690569798cf4d4866d314ef93b09e4db90363125e5250a1677"
+            },
+            "fbo": [
+              {
+                "file": "fbo_006041_1.ppm",
+                "max_rgb": 3,
+                "nonzero_pixels": 111078,
+                "rgb_sha256": "a0545945c9463008564a2afa8b8458ac4ead028cd390740780dcbd01f77789c4"
+              }
+            ]
+          },
+          {
+            "frame": 6042,
+            "relative": 65,
+            "display": {
+              "max_rgb": 7,
+              "nonzero_pixels": 130560,
+              "rgb_sha256": "c13d985c36c8a8690569798cf4d4866d314ef93b09e4db90363125e5250a1677"
+            },
+            "fbo": []
+          },
+          {
+            "frame": 6043,
+            "relative": 66,
+            "display": {
+              "max_rgb": 7,
+              "nonzero_pixels": 130560,
+              "rgb_sha256": "c13d985c36c8a8690569798cf4d4866d314ef93b09e4db90363125e5250a1677"
+            },
+            "fbo": []
+          },
+          {
+            "frame": 6044,
+            "relative": 67,
+            "display": {
+              "max_rgb": 3,
+              "nonzero_pixels": 111078,
+              "rgb_sha256": "c15497e0e6bef5f042e246de43805160da9885ad96d9830492d52ff40f3273e9"
+            },
+            "fbo": []
+          },
+          {
+            "frame": 6045,
+            "relative": 68,
+            "display": {
+              "max_rgb": 1,
+              "nonzero_pixels": 4800,
+              "rgb_sha256": "72d357c0ab339fff2648a438a524fc1371a6a2d2577548436b4bfbd87b73d127"
+            },
+            "fbo": [
+              {
+                "file": "fbo_006045_2.ppm",
+                "max_rgb": 1,
+                "nonzero_pixels": 4800,
+                "rgb_sha256": "c550a7c6e5cc2115bf0f729c9c87604c6a1ca4f78f87f24cfcf65d5f71e1431a"
+              }
+            ]
+          },
+          {
+            "frame": 6046,
+            "relative": 69,
+            "display": {
+              "max_rgb": 0,
+              "nonzero_pixels": 0,
+              "rgb_sha256": "3e8106a6e51de0b94d80ad24ca02e8abff9a427cc040c3a5ea347141cf80d43f"
+            },
+            "fbo": [
+              {
+                "file": "fbo_006046_1.ppm",
+                "max_rgb": 0,
+                "nonzero_pixels": 0,
+                "rgb_sha256": "3e8106a6e51de0b94d80ad24ca02e8abff9a427cc040c3a5ea347141cf80d43f"
+              }
+            ]
+          },
+          {
+            "frame": 6047,
+            "relative": 70,
+            "display": {
+              "max_rgb": 7,
+              "nonzero_pixels": 116340,
+              "rgb_sha256": "36d472ed2d2af7f2b77d73b2ec1783cb7401791cf2446864b9890428ae6e0352"
+            },
+            "fbo": [
+              {
+                "file": "fbo_006047_1.ppm",
+                "max_rgb": 11,
+                "nonzero_pixels": 129864,
+                "rgb_sha256": "4cf00ff4ada9c46049a8dbfca20b0638f9e5eb03e0b6fef0fb14d7bd3346c5e4"
+              }
+            ]
+          },
+          {
+            "frame": 6048,
+            "relative": 71,
+            "display": {
+              "max_rgb": 11,
+              "nonzero_pixels": 129864,
+              "rgb_sha256": "4c1191fe5f0305460587b91b1013ebc50a01e5cfd08ef0d36d8674c6edd2611c"
+            },
+            "fbo": [
+              {
+                "file": "fbo_006048_2.ppm",
+                "max_rgb": 15,
+                "nonzero_pixels": 130034,
+                "rgb_sha256": "986e092c6d9a85753e52a2f176da3234eb5f453ff3782b5d0f3d98400c293a01"
+              }
+            ]
+          },
+          {
+            "frame": 6049,
+            "relative": 72,
+            "display": {
+              "max_rgb": 15,
+              "nonzero_pixels": 130034,
+              "rgb_sha256": "53b37272aab3f8c880abe9143f2b3115d71564decd3fa8d34d85dc2cb729b45c"
+            },
+            "fbo": [
+              {
+                "file": "fbo_006049_1.ppm",
+                "max_rgb": 19,
+                "nonzero_pixels": 130184,
+                "rgb_sha256": "31461023d7999258558f649f582700f394f6b48fd45c27bed5e5b0d9f58a1b1c"
+              }
+            ]
+          }
+        ],
+        "JP": [
+          {
+            "frame": 6129,
+            "relative": 62,
+            "display": {
+              "max_rgb": 15,
+              "nonzero_pixels": 130560,
+              "rgb_sha256": "eba6a2f5ef719b460749a14d54712ed7de728caaf2e5809379fa38da3bd50770"
+            },
+            "fbo": [
+              {
+                "file": "fbo_006129_2.ppm",
+                "max_rgb": 11,
+                "nonzero_pixels": 130560,
+                "rgb_sha256": "02f80344019ba1d84598d1189b125278704fa00698aa2275c972712f6708ef20"
+              }
+            ]
+          },
+          {
+            "frame": 6130,
+            "relative": 63,
+            "display": {
+              "max_rgb": 11,
+              "nonzero_pixels": 130560,
+              "rgb_sha256": "8be21355a7e1edf5752d1b1c53e953fea38b349783ddab90e52b13634791ab0c"
+            },
+            "fbo": [
+              {
+                "file": "fbo_006130_1.ppm",
+                "max_rgb": 7,
+                "nonzero_pixels": 130560,
+                "rgb_sha256": "384571a1fc3589a372c064505384237548323cc6799131010aff70aa332e1337"
+              }
+            ]
+          },
+          {
+            "frame": 6131,
+            "relative": 64,
+            "display": {
+              "max_rgb": 7,
+              "nonzero_pixels": 130560,
+              "rgb_sha256": "bc976ad486749a2ec67d47095f715db96b4d66d1eb8b56669f7bec6e989cd4d7"
+            },
+            "fbo": [
+              {
+                "file": "fbo_006131_2.ppm",
+                "max_rgb": 3,
+                "nonzero_pixels": 110834,
+                "rgb_sha256": "79a8c1c0973389095752c44dd3a745da2105012bb40430f9ee910f9037e76611"
+              }
+            ]
+          },
+          {
+            "frame": 6132,
+            "relative": 65,
+            "display": {
+              "max_rgb": 7,
+              "nonzero_pixels": 130560,
+              "rgb_sha256": "bc976ad486749a2ec67d47095f715db96b4d66d1eb8b56669f7bec6e989cd4d7"
+            },
+            "fbo": []
+          },
+          {
+            "frame": 6133,
+            "relative": 66,
+            "display": {
+              "max_rgb": 7,
+              "nonzero_pixels": 130560,
+              "rgb_sha256": "bc976ad486749a2ec67d47095f715db96b4d66d1eb8b56669f7bec6e989cd4d7"
+            },
+            "fbo": []
+          },
+          {
+            "frame": 6134,
+            "relative": 67,
+            "display": {
+              "max_rgb": 3,
+              "nonzero_pixels": 110834,
+              "rgb_sha256": "750265b39d73d83cdf08520164af054eebea21b4a151d81adc6a2a9503b15c11"
+            },
+            "fbo": []
+          },
+          {
+            "frame": 6135,
+            "relative": 68,
+            "display": {
+              "max_rgb": 1,
+              "nonzero_pixels": 4800,
+              "rgb_sha256": "72d357c0ab339fff2648a438a524fc1371a6a2d2577548436b4bfbd87b73d127"
+            },
+            "fbo": [
+              {
+                "file": "fbo_006135_1.ppm",
+                "max_rgb": 1,
+                "nonzero_pixels": 4800,
+                "rgb_sha256": "c550a7c6e5cc2115bf0f729c9c87604c6a1ca4f78f87f24cfcf65d5f71e1431a"
+              }
+            ]
+          },
+          {
+            "frame": 6136,
+            "relative": 69,
+            "display": {
+              "max_rgb": 0,
+              "nonzero_pixels": 0,
+              "rgb_sha256": "3e8106a6e51de0b94d80ad24ca02e8abff9a427cc040c3a5ea347141cf80d43f"
+            },
+            "fbo": [
+              {
+                "file": "fbo_006136_2.ppm",
+                "max_rgb": 0,
+                "nonzero_pixels": 0,
+                "rgb_sha256": "3e8106a6e51de0b94d80ad24ca02e8abff9a427cc040c3a5ea347141cf80d43f"
+              }
+            ]
+          },
+          {
+            "frame": 6137,
+            "relative": 70,
+            "display": {
+              "max_rgb": 7,
+              "nonzero_pixels": 114966,
+              "rgb_sha256": "816834f75ff1dbca9534d7cdbb8dae81d644bbadc91f5e37c8941077c2fc9f45"
+            },
+            "fbo": [
+              {
+                "file": "fbo_006137_2.ppm",
+                "max_rgb": 11,
+                "nonzero_pixels": 129928,
+                "rgb_sha256": "546c36c6cac2cc0cd828a4d20f2a9a9aee8cf33a2a0102b14bf4e265c6bcba90"
+              }
+            ]
+          },
+          {
+            "frame": 6138,
+            "relative": 71,
+            "display": {
+              "max_rgb": 11,
+              "nonzero_pixels": 129928,
+              "rgb_sha256": "ec7750f14d5924cf234502442d6fc2ac21ab8cdd83b1e7f321ad90ca59a6652b"
+            },
+            "fbo": [
+              {
+                "file": "fbo_006138_1.ppm",
+                "max_rgb": 15,
+                "nonzero_pixels": 130082,
+                "rgb_sha256": "9ed5ee7de5d41f33cac4ae7e09f4ee7b16dfde1780c3d238c15cff9de280fcae"
+              }
+            ]
+          },
+          {
+            "frame": 6139,
+            "relative": 72,
+            "display": {
+              "max_rgb": 15,
+              "nonzero_pixels": 130082,
+              "rgb_sha256": "c039c7516ed06b63a0b8d8debed418e98a954c8c39e5aef8f4f86dacd8ec8963"
+            },
+            "fbo": [
+              {
+                "file": "fbo_006139_2.ppm",
+                "max_rgb": 19,
+                "nonzero_pixels": 130189,
+                "rgb_sha256": "30a29a9c6917c8fd458950b50bc5a86fbfc31b3e521ca946fb7d5c3e18101a86"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  }
+}
