@@ -1,0 +1,160 @@
+{
+  "iso_original_sha256": "afe3475c3754cf1fc4170798ee36213b4434d5c4c2e585b91e3917962a6ddc55",
+  "iso_a09i_sha256": "4b5ac1c0a374ab84a6c29b7c3aa0086fc8d5d9fec2031c528cc33c4925c27559",
+  "xdelta_sha256": "8971ec0c4a0ab829f32cfa88f680ad68869cdbdfdb0a2e98c4e4ee7d59cadf77",
+  "dlc_zip_sha256": "e9ef6fef16ccb68e6b77e48e84bace472660a57c292904d124f44d1a36fe8d67",
+  "maestro": {
+    "jp": 1704,
+    "es": 1704,
+    "base": 1584,
+    "dlc": 120,
+    "system": 6108
+  },
+  "base_fisico": {
+    "physical_records": 16136,
+    "long_bank_refs": 49712,
+    "records_with_refs": 7778,
+    "bad_bank_refs": 0,
+    "changed_physical_records": 9222,
+    "physical_candidate_records_with_JP": 271,
+    "physical_records_with_exact_original_JP_row": 271
+  },
+  "filtro_estricto": {
+    "registros": 249,
+    "eventos": 46,
+    "ocurrencias_de_fila": 2310,
+    "filas_distintas": 426
+  },
+  "dlc_variantes_sha256": {
+    "2a422c77d2f3d3d197ab98cafa736a8b5a12d85763dbef5e7870eefb6eb706f4": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "60795ed58b5d8f96f49abe928690944ba60ac954fb6bb97eb62eef0c7133aa00": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "ddfb574c35a459a03f4da405dfe3351f6a1ae5b44c2253b3493dee5dddc1f7e7": [
+      9,
+      10,
+      11,
+      12
+    ],
+    "9e59bfedb43732d321e4aba7577ca05ddcd6db380f2a567996ab23e631e93a0f": [
+      13,
+      14,
+      15,
+      16
+    ],
+    "de993be64747319cd618e46e9e12964440ccd876a7469db7c3952567b950c82f": [
+      17
+    ]
+  },
+  "dlc_residuo": [
+    {
+      "variant": 0,
+      "record": 1245,
+      "event": 3014011,
+      "jp_candidates": 1,
+      "exact_original_base_rows": 1,
+      "bad_bank_refs": 0
+    },
+    {
+      "variant": 5,
+      "record": 1245,
+      "event": 3014011,
+      "jp_candidates": 1,
+      "exact_original_base_rows": 1,
+      "bad_bank_refs": 0
+    },
+    {
+      "variant": 9,
+      "record": 1245,
+      "event": 3014011,
+      "jp_candidates": 1,
+      "exact_original_base_rows": 1,
+      "bad_bank_refs": 0
+    },
+    {
+      "variant": 13,
+      "record": 1245,
+      "event": 3014011,
+      "jp_candidates": 1,
+      "exact_original_base_rows": 1,
+      "bad_bank_refs": 0
+    },
+    {
+      "variant": 17,
+      "record": 1245,
+      "event": 3014011,
+      "jp_candidates": 1,
+      "exact_original_base_rows": 1,
+      "bad_bank_refs": 0
+    }
+  ],
+  "graficos": {
+    "archivos_iso": 47,
+    "cambiados_iso": 19,
+    "miembros": 1169,
+    "miembros_decodificados_cambiados": 111,
+    "txp": 238,
+    "txp_cambiados": 34,
+    "anm_planos": 3929,
+    "anm_planos_cambiados": 114,
+    "candidatos_muestreados": 681,
+    "errores": [
+      {
+        "path": "/PSP_GAME/USRDIR/NISGFX.DAT/CommonColor.txp",
+        "error": "AssertionError()"
+      },
+      {
+        "path": "/PSP_GAME/USRDIR/NISGFX/COMMONCOLOR.TXP",
+        "error": "AssertionError()"
+      }
+    ],
+    "duplicados_exactos_mixtos": 0
+  },
+  "pmf_muestras": {
+    "ICON1.PMF": {
+      "samples": 7,
+      "spacing_seconds": 2
+    },
+    "MOV00.PMF": {
+      "samples": 28,
+      "spacing_seconds": 4
+    },
+    "MOV01.PMF": {
+      "samples": 25,
+      "spacing_seconds": 4
+    },
+    "MOV02.PMF": {
+      "samples": 43,
+      "spacing_seconds": 4
+    },
+    "MOV03.PMF": {
+      "samples": 25,
+      "spacing_seconds": 4
+    },
+    "MOV04.PMF": {
+      "samples": 30,
+      "spacing_seconds": 4
+    },
+    "MOV05.PMF": {
+      "samples": 18,
+      "spacing_seconds": 2
+    },
+    "MOV06.PMF": {
+      "samples": 75,
+      "spacing_seconds": 4
+    },
+    "MOV07.PMF": {
+      "samples": 7,
+      "spacing_seconds": 2
+    }
+  }
+}
