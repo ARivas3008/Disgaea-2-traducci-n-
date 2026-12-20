@@ -1,0 +1,493 @@
+{
+  "emulator": "PPSSPP 1.20.4 OpenGL 1x, FrameSkip 0, PostShader Off",
+  "comparison": "JP versus A09K; clean boot, empty savedata",
+  "check": {
+    "screen": {
+      "pixels": 130560,
+      "identical": 125426,
+      "different": 5134,
+      "difference_bbox": [
+        100,
+        67,
+        380,
+        108
+      ],
+      "background_at_10_50": [
+        [
+          32,
+          32,
+          32
+        ],
+        [
+          32,
+          32,
+          32
+        ]
+      ],
+      "rgb_sha256": [
+        "e01c4f42e08df7097c0f670a65ee6aea52eef0c3265880a1ba41a8138f25e66a",
+        "a997c1899090dcb4d3ee32476009568410d090a259d6828aefa4e63aaff5a7d0"
+      ]
+    },
+    "vram": {
+      "bytes": 2097152,
+      "identical": 2091085,
+      "different": 6067,
+      "sha256": [
+        "5923f4e25056cf29c6a05d751037f911ab17a6301a69e0d1878a417ab8b55779",
+        "ab631a64f0a8439c832ec68221cc69dafb66b9094e4ef12608f8f6b389c5f8ee"
+      ],
+      "ranges": [
+        {
+          "start": "0x4000000",
+          "end": "0x401ffff",
+          "different": 0,
+          "nonzero_JP": 0,
+          "nonzero_A09K": 0
+        },
+        {
+          "start": "0x4020000",
+          "end": "0x403ffff",
+          "different": 0,
+          "nonzero_JP": 0,
+          "nonzero_A09K": 0
+        },
+        {
+          "start": "0x4040000",
+          "end": "0x405ffff",
+          "different": 0,
+          "nonzero_JP": 0,
+          "nonzero_A09K": 0
+        },
+        {
+          "start": "0x4060000",
+          "end": "0x407ffff",
+          "different": 0,
+          "nonzero_JP": 0,
+          "nonzero_A09K": 0
+        },
+        {
+          "start": "0x4080000",
+          "end": "0x409ffff",
+          "different": 0,
+          "nonzero_JP": 0,
+          "nonzero_A09K": 0
+        },
+        {
+          "start": "0x40a0000",
+          "end": "0x40bffff",
+          "different": 0,
+          "nonzero_JP": 0,
+          "nonzero_A09K": 0
+        },
+        {
+          "start": "0x40c0000",
+          "end": "0x40dffff",
+          "different": 0,
+          "nonzero_JP": 0,
+          "nonzero_A09K": 0
+        },
+        {
+          "start": "0x40e0000",
+          "end": "0x40fffff",
+          "different": 1476,
+          "nonzero_JP": 1137,
+          "nonzero_A09K": 774
+        },
+        {
+          "start": "0x4100000",
+          "end": "0x411ffff",
+          "different": 4591,
+          "nonzero_JP": 3924,
+          "nonzero_A09K": 3234
+        },
+        {
+          "start": "0x4120000",
+          "end": "0x413ffff",
+          "different": 0,
+          "nonzero_JP": 0,
+          "nonzero_A09K": 0
+        },
+        {
+          "start": "0x4140000",
+          "end": "0x415ffff",
+          "different": 0,
+          "nonzero_JP": 13,
+          "nonzero_A09K": 13
+        },
+        {
+          "start": "0x4160000",
+          "end": "0x417ffff",
+          "different": 0,
+          "nonzero_JP": 25414,
+          "nonzero_A09K": 25414
+        },
+        {
+          "start": "0x4180000",
+          "end": "0x419ffff",
+          "different": 0,
+          "nonzero_JP": 103443,
+          "nonzero_A09K": 103443
+        },
+        {
+          "start": "0x41a0000",
+          "end": "0x41bffff",
+          "different": 0,
+          "nonzero_JP": 106623,
+          "nonzero_A09K": 106623
+        },
+        {
+          "start": "0x41c0000",
+          "end": "0x41dffff",
+          "different": 0,
+          "nonzero_JP": 104233,
+          "nonzero_A09K": 104233
+        },
+        {
+          "start": "0x41e0000",
+          "end": "0x41fffff",
+          "different": 0,
+          "nonzero_JP": 10437,
+          "nonzero_A09K": 10437
+        }
+      ]
+    },
+    "cpu": [
+      {
+        "target": 75,
+        "last_captured": "frame_000075.ppm",
+        "step": {
+          "event": "cpu.stepping",
+          "pc": 142764388,
+          "ticks": 633171509
+        },
+        "status": {
+          "event": "cpu.status",
+          "ticket": 2,
+          "stepping": true,
+          "paused": false,
+          "pc": 142764388,
+          "ticks": 633171509
+        },
+        "renderColor": {
+          "event": "error",
+          "message": "Could not download output",
+          "level": 2,
+          "ticket": 4
+        }
+      },
+      {
+        "target": 75,
+        "last_captured": "frame_000075.ppm",
+        "step": {
+          "event": "cpu.stepping",
+          "pc": 142764388,
+          "ticks": 629467809
+        },
+        "status": {
+          "event": "cpu.status",
+          "ticket": 2,
+          "stepping": true,
+          "paused": false,
+          "pc": 142764388,
+          "ticks": 629467809
+        },
+        "renderColor": {
+          "event": "error",
+          "message": "Could not download output",
+          "level": 2,
+          "ticket": 4
+        }
+      }
+    ]
+  },
+  "fade": {
+    "50": {
+      "pixels": 130560,
+      "identical": 130560,
+      "different": 0,
+      "difference_bbox": null,
+      "background_at_10_50": [
+        [
+          32,
+          32,
+          32
+        ],
+        [
+          32,
+          32,
+          32
+        ]
+      ],
+      "rgb_sha256": [
+        "7852287017a9fb711656acbfd3dc201d9eba794fcebb9e4c01ae6ce3f7ff53dc",
+        "7852287017a9fb711656acbfd3dc201d9eba794fcebb9e4c01ae6ce3f7ff53dc"
+      ]
+    },
+    "75": {
+      "pixels": 130560,
+      "identical": 125426,
+      "different": 5134,
+      "difference_bbox": [
+        100,
+        67,
+        380,
+        108
+      ],
+      "background_at_10_50": [
+        [
+          32,
+          32,
+          32
+        ],
+        [
+          32,
+          32,
+          32
+        ]
+      ],
+      "rgb_sha256": [
+        "e01c4f42e08df7097c0f670a65ee6aea52eef0c3265880a1ba41a8138f25e66a",
+        "a997c1899090dcb4d3ee32476009568410d090a259d6828aefa4e63aaff5a7d0"
+      ]
+    },
+    "100": {
+      "pixels": 130560,
+      "identical": 130560,
+      "different": 0,
+      "difference_bbox": null,
+      "background_at_10_50": [
+        [
+          21,
+          21,
+          21
+        ],
+        [
+          21,
+          21,
+          21
+        ]
+      ],
+      "rgb_sha256": [
+        "d674421448d93761ad4f8b34b0ed64f01016f24149325a54901e54fa6a30a686",
+        "d674421448d93761ad4f8b34b0ed64f01016f24149325a54901e54fa6a30a686"
+      ]
+    },
+    "125": {
+      "pixels": 130560,
+      "identical": 130560,
+      "different": 0,
+      "difference_bbox": null,
+      "background_at_10_50": [
+        [
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4
+        ]
+      ],
+      "rgb_sha256": [
+        "b71f74aa3bfacdc2088bcefadcd051c4a09e7ae457d62a17c8bbadde92017b16",
+        "b71f74aa3bfacdc2088bcefadcd051c4a09e7ae457d62a17c8bbadde92017b16"
+      ]
+    },
+    "150": {
+      "pixels": 130560,
+      "identical": 121781,
+      "different": 8779,
+      "difference_bbox": [
+        42,
+        118,
+        448,
+        156
+      ],
+      "background_at_10_50": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "rgb_sha256": [
+        "ba6c6a896811621194648fb68196dc0fccdf78f2cefd693cb4426d720464be9c",
+        "d4ada3efbdb17a4c5d1b327c276f421ace489c21ea9be5e4fa0a5ed2d80a67ee"
+      ]
+    }
+  },
+  "load": {
+    "screen": {
+      "pixels": 130560,
+      "identical": 130560,
+      "different": 0,
+      "difference_bbox": null,
+      "background_at_10_50": [
+        [
+          28,
+          28,
+          28
+        ],
+        [
+          28,
+          28,
+          28
+        ]
+      ],
+      "rgb_sha256": [
+        "82b2cdc8d839c79bdbeb7d4ac3523500189740463057223edebece63006e3d1c",
+        "82b2cdc8d839c79bdbeb7d4ac3523500189740463057223edebece63006e3d1c"
+      ]
+    },
+    "vram": {
+      "bytes": 2097152,
+      "identical": 1567791,
+      "different": 529361,
+      "sha256": [
+        "6991aa6b46cfd4caf7c54a985c9ae9f9ef71a335c5052f54f177219475d00042",
+        "606365cd70deced30e48af4db39b714c80c6aaf677d5330985e8358675d45c06"
+      ],
+      "ranges": [
+        {
+          "start": "0x4000000",
+          "end": "0x401ffff",
+          "different": 0,
+          "nonzero_JP": 0,
+          "nonzero_A09K": 0
+        },
+        {
+          "start": "0x4020000",
+          "end": "0x403ffff",
+          "different": 0,
+          "nonzero_JP": 0,
+          "nonzero_A09K": 0
+        },
+        {
+          "start": "0x4040000",
+          "end": "0x405ffff",
+          "different": 0,
+          "nonzero_JP": 0,
+          "nonzero_A09K": 0
+        },
+        {
+          "start": "0x4060000",
+          "end": "0x407ffff",
+          "different": 0,
+          "nonzero_JP": 0,
+          "nonzero_A09K": 0
+        },
+        {
+          "start": "0x4080000",
+          "end": "0x409ffff",
+          "different": 53979,
+          "nonzero_JP": 59602,
+          "nonzero_A09K": 59029
+        },
+        {
+          "start": "0x40a0000",
+          "end": "0x40bffff",
+          "different": 70257,
+          "nonzero_JP": 77417,
+          "nonzero_A09K": 78245
+        },
+        {
+          "start": "0x40c0000",
+          "end": "0x40dffff",
+          "different": 70413,
+          "nonzero_JP": 77335,
+          "nonzero_A09K": 77909
+        },
+        {
+          "start": "0x40e0000",
+          "end": "0x40fffff",
+          "different": 70431,
+          "nonzero_JP": 77210,
+          "nonzero_A09K": 77687
+        },
+        {
+          "start": "0x4100000",
+          "end": "0x411ffff",
+          "different": 72195,
+          "nonzero_JP": 79046,
+          "nonzero_A09K": 78244
+        },
+        {
+          "start": "0x4120000",
+          "end": "0x413ffff",
+          "different": 69450,
+          "nonzero_JP": 77448,
+          "nonzero_A09K": 78004
+        },
+        {
+          "start": "0x4140000",
+          "end": "0x415ffff",
+          "different": 70259,
+          "nonzero_JP": 77361,
+          "nonzero_A09K": 77741
+        },
+        {
+          "start": "0x4160000",
+          "end": "0x417ffff",
+          "different": 52377,
+          "nonzero_JP": 83294,
+          "nonzero_A09K": 83850
+        },
+        {
+          "start": "0x4180000",
+          "end": "0x419ffff",
+          "different": 0,
+          "nonzero_JP": 103443,
+          "nonzero_A09K": 103443
+        },
+        {
+          "start": "0x41a0000",
+          "end": "0x41bffff",
+          "different": 0,
+          "nonzero_JP": 106623,
+          "nonzero_A09K": 106623
+        },
+        {
+          "start": "0x41c0000",
+          "end": "0x41dffff",
+          "different": 0,
+          "nonzero_JP": 104233,
+          "nonzero_A09K": 104233
+        },
+        {
+          "start": "0x41e0000",
+          "end": "0x41fffff",
+          "different": 0,
+          "nonzero_JP": 10437,
+          "nonzero_A09K": 10437
+        }
+      ]
+    },
+    "cpu": [
+      {
+        "event": "cpu.status",
+        "ticket": 9,
+        "stepping": true,
+        "paused": false,
+        "pc": 142764388,
+        "ticks": 17588710109
+      },
+      {
+        "event": "cpu.status",
+        "ticket": 9,
+        "stepping": true,
+        "paused": false,
+        "pc": 142764388,
+        "ticks": 17262784509
+      }
+    ]
+  },
+  "renderColor_available": false,
+  "notes": "GPU renderColor download failed in both; presented RGB captured with glReadPixels before SDL swap, raw PSP VRAM read via debugger. 481st host pixel excluded from 480x272 native area. User's populated save not available, so utility tested without save data. Different raw VRAM ranges cannot be attributed to exact resources without GE trace; raw VRAM is not host FBO. No ISO modification."
+}
