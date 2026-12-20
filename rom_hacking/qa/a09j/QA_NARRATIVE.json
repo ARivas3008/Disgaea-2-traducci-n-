@@ -1,0 +1,1765 @@
+{
+  "base_sha": "4b5ac1c0a374ab84a6c29b7c3aa0086fc8d5d9fec2031c528cc33c4925c27559",
+  "iso_sha": "c93f8a67f811b9fae7a114dcf5f3a20eb7022a86054172daaee264552f3fe3b9",
+  "records": 249,
+  "groups": 48,
+  "events": 46,
+  "bank_before": 10529,
+  "bank_after": 10640,
+  "bank_base": "0x392800",
+  "base_refs_verified": 51642,
+  "changes": [
+    {
+      "event": 503,
+      "records": [
+        [
+          "talk05_jp.dat",
+          924
+        ]
+      ],
+      "method": "master",
+      "source": [
+        "talk05_jp.dat",
+        924
+      ],
+      "source_sha": "53b83a1401e5f30adf68b109ed7e945f65fab799a04ed0f9d4da17855b93ae43",
+      "target_sha": "1982cc3faf3b350196e253ef437c5ee57c931fad2c37d4d4462a96fbc4d869cf",
+      "opaque_controls_preserved": true
+    },
+    {
+      "event": 2002016,
+      "records": [
+        [
+          "talk17_jp.dat",
+          257
+        ],
+        [
+          "talk18_jp.dat",
+          257
+        ],
+        [
+          "talk19_jp.dat",
+          257
+        ],
+        [
+          "talk20_jp.dat",
+          257
+        ]
+      ],
+      "method": "copy_text_spans_only",
+      "source": [
+        "talk06_jp.dat",
+        109
+      ],
+      "source_sha": "f1906a48e10549a183f41bc591fbc0848d3a73baace3e0fddd22b92761fb7aca",
+      "target_sha": "cb8e36525c2c36667971c870794def61a1b1c9d80cd6e109d6f5824d670f39ba",
+      "opaque_controls_preserved": true
+    },
+    {
+      "event": 2002018,
+      "records": [
+        [
+          "talk17_jp.dat",
+          261
+        ],
+        [
+          "talk18_jp.dat",
+          261
+        ],
+        [
+          "talk19_jp.dat",
+          261
+        ],
+        [
+          "talk20_jp.dat",
+          261
+        ]
+      ],
+      "method": "copy_text_spans_only",
+      "source": [
+        "talk06_jp.dat",
+        113
+      ],
+      "source_sha": "7defa5b63dca4742d581a2b3998b17a8ba60fcbd5a670a28df30d4a2206f087c",
+      "target_sha": "8f9b33caf8c6adb3ad43c0f853c09762675c3a7de824199c3caba748f026897f",
+      "opaque_controls_preserved": true
+    },
+    {
+      "event": 2002022,
+      "records": [
+        [
+          "talk17_jp.dat",
+          207
+        ],
+        [
+          "talk18_jp.dat",
+          207
+        ],
+        [
+          "talk19_jp.dat",
+          207
+        ],
+        [
+          "talk20_jp.dat",
+          207
+        ]
+      ],
+      "method": "copy_text_spans_only",
+      "source": [
+        "talk06_jp.dat",
+        57
+      ],
+      "source_sha": "a5547e75460ab0304273efd0443ced197e79e4d545c3dd03189dee877345a0b2",
+      "target_sha": "542390db69e38fce8de472d7e53e9c382bf6470fd31f5b2314900696a2ff2cfa",
+      "opaque_controls_preserved": true
+    },
+    {
+      "event": 2002023,
+      "records": [
+        [
+          "talk17_jp.dat",
+          206
+        ],
+        [
+          "talk18_jp.dat",
+          206
+        ],
+        [
+          "talk19_jp.dat",
+          206
+        ],
+        [
+          "talk20_jp.dat",
+          206
+        ]
+      ],
+      "method": "copy_text_spans_only",
+      "source": [
+        "talk06_jp.dat",
+        60
+      ],
+      "source_sha": "34c821743ebb0798d659acd828527a4d49be324d4e84fce2637a8b9a0be03215",
+      "target_sha": "76f03ec3af490398ace0dbc477beea3c02b8f468453e9dffd4e1165303b50919",
+      "opaque_controls_preserved": true
+    },
+    {
+      "event": 2002024,
+      "records": [
+        [
+          "talk17_jp.dat",
+          209
+        ],
+        [
+          "talk18_jp.dat",
+          209
+        ],
+        [
+          "talk19_jp.dat",
+          209
+        ],
+        [
+          "talk20_jp.dat",
+          209
+        ]
+      ],
+      "method": "copy_text_spans_only",
+      "source": [
+        "talk06_jp.dat",
+        61
+      ],
+      "source_sha": "83e0661c36f07255c130bab4b0eb8aeb73abb4a5d0f8e1db90310d7436dd7823",
+      "target_sha": "ccf1439f55b9eae222a367ac00c88068ba5aa3bc8c24d496fc421e42b768d7a4",
+      "opaque_controls_preserved": true
+    },
+    {
+      "event": 2002026,
+      "records": [
+        [
+          "talk17_jp.dat",
+          211
+        ],
+        [
+          "talk18_jp.dat",
+          211
+        ],
+        [
+          "talk19_jp.dat",
+          211
+        ],
+        [
+          "talk20_jp.dat",
+          211
+        ]
+      ],
+      "method": "copy_text_spans_only",
+      "source": [
+        "talk06_jp.dat",
+        63
+      ],
+      "source_sha": "4b0ce90e301fe075fce5c737149c7ca310ceb06590f3512a9f7dec209292ec8c",
+      "target_sha": "1ddf88ff3cb9423f7863c1ce5d4b087d7ce7094ace08b80c5e68ccedb24b5d56",
+      "opaque_controls_preserved": true
+    },
+    {
+      "event": 2002027,
+      "records": [
+        [
+          "talk17_jp.dat",
+          212
+        ],
+        [
+          "talk18_jp.dat",
+          212
+        ],
+        [
+          "talk19_jp.dat",
+          212
+        ],
+        [
+          "talk20_jp.dat",
+          212
+        ]
+      ],
+      "method": "copy_text_spans_only",
+      "source": [
+        "talk06_jp.dat",
+        64
+      ],
+      "source_sha": "a4935f74edea56b378cddf222b826b2b286d17d268e232bab32e2ab15b151b1e",
+      "target_sha": "e8f51275e5bb9a4d35c24e9612e41e0c7906ce5bf2927a82e0e20685ca48e7b4",
+      "opaque_controls_preserved": true
+    },
+    {
+      "event": 2002035,
+      "records": [
+        [
+          "talk17_jp.dat",
+          256
+        ],
+        [
+          "talk18_jp.dat",
+          256
+        ],
+        [
+          "talk19_jp.dat",
+          256
+        ],
+        [
+          "talk20_jp.dat",
+          256
+        ]
+      ],
+      "method": "copy_text_spans_only",
+      "source": [
+        "talk06_jp.dat",
+        108
+      ],
+      "source_sha": "3b88bd39ce78d90d4fc2f8dd74fdfb94eb563f5c6333d2db0d71f4797ecbe83a",
+      "target_sha": "e9b22ab9e69dac26b639fc406628baa1344989e5ee87c6aa92c159eb183f9dfa",
+      "opaque_controls_preserved": true
+    },
+    {
+      "event": 2002036,
+      "records": [
+        [
+          "talk17_jp.dat",
+          258
+        ],
+        [
+          "talk18_jp.dat",
+          258
+        ],
+        [
+          "talk19_jp.dat",
+          258
+        ],
+        [
+          "talk20_jp.dat",
+          258
+        ]
+      ],
+      "method": "copy_text_spans_only",
+      "source": [
+        "talk06_jp.dat",
+        110
+      ],
+      "source_sha": "44d1b0dacee4e477454530d33aa31558db356e523cb08bb88a84de2c34b5cfec",
+      "target_sha": "71843c00f166b1f602aa735aa484c0c7e15cb0d4eb1366e5136e0f4dd6bdb7db",
+      "opaque_controls_preserved": true
+    },
+    {
+      "event": 2002037,
+      "records": [
+        [
+          "talk17_jp.dat",
+          259
+        ],
+        [
+          "talk18_jp.dat",
+          259
+        ],
+        [
+          "talk19_jp.dat",
+          259
+        ],
+        [
+          "talk20_jp.dat",
+          259
+        ]
+      ],
+      "method": "copy_text_spans_only",
+      "source": [
+        "talk06_jp.dat",
+        111
+      ],
+      "source_sha": "916cf4f094ed6d80386500bd89dd88b67014114772ec5783680e71a157d2ba28",
+      "target_sha": "2e8ab5a632e7f006aff069ba194678712d89c842483f0fd3ac30610aa383b0e3",
+      "opaque_controls_preserved": true
+    },
+    {
+      "event": 2002038,
+      "records": [
+        [
+          "talk17_jp.dat",
+          260
+        ],
+        [
+          "talk18_jp.dat",
+          260
+        ],
+        [
+          "talk19_jp.dat",
+          260
+        ],
+        [
+          "talk20_jp.dat",
+          260
+        ]
+      ],
+      "method": "copy_text_spans_only",
+      "source": [
+        "talk06_jp.dat",
+        112
+      ],
+      "source_sha": "043598078d5bc4caf014df6db69933131c9de1b768f5b79008fa818711681289",
+      "target_sha": "184eaa8852ae70c867cac5638dbe158427574058c395d54618a2b1497bd407ca",
+      "opaque_controls_preserved": true
+    },
+    {
+      "event": 2002039,
+      "records": [
+        [
+          "talk17_jp.dat",
+          262
+        ],
+        [
+          "talk18_jp.dat",
+          262
+        ],
+        [
+          "talk19_jp.dat",
+          262
+        ],
+        [
+          "talk20_jp.dat",
+          262
+        ]
+      ],
+      "method": "copy_text_spans_only",
+      "source": [
+        "talk06_jp.dat",
+        114
+      ],
+      "source_sha": "983b0b9e6ef124c68bd303b08ba53ae03e9d7edb4d3d15e4ad5a335fca6bacc6",
+      "target_sha": "c6ac27554b878fb572529b90d74f52a80a4a73bdb34045481b02a12484d9266a",
+      "opaque_controls_preserved": true
+    },
+    {
+      "event": 2002041,
+      "records": [
+        [
+          "talk01_jp.dat",
+          141
+        ],
+        [
+          "talk02_jp.dat",
+          141
+        ],
+        [
+          "talk03_jp.dat",
+          141
+        ],
+        [
+          "talk04_jp.dat",
+          141
+        ],
+        [
+          "talk05_jp.dat",
+          141
+        ],
+        [
+          "talk06_jp.dat",
+          141
+        ],
+        [
+          "talk07_jp.dat",
+          141
+        ],
+        [
+          "talk08_jp.dat",
+          141
+        ],
+        [
+          "talk09_jp.dat",
+          141
+        ],
+        [
+          "talk10_jp.dat",
+          141
+        ],
+        [
+          "talk11_jp.dat",
+          141
+        ],
+        [
+          "talk12_jp.dat",
+          141
+        ],
+        [
+          "talk13_jp.dat",
+          141
+        ]
+      ],
+      "method": "master",
+      "source": [
+        "talk01_jp.dat",
+        141
+      ],
+      "source_sha": "03e9b8d98c627148eeb58c67c258a80665299e21aa500997cbf3e04fe7d07907",
+      "target_sha": "e700e69a5da0d616c1f426b98742141385c16bf6d46b8d0fab25457690378e15",
+      "opaque_controls_preserved": true
+    },
+    {
+      "event": 2002072,
+      "records": [
+        [
+          "talk17_jp.dat",
+          343
+        ],
+        [
+          "talk18_jp.dat",
+          343
+        ],
+        [
+          "talk19_jp.dat",
+          343
+        ],
+        [
+          "talk20_jp.dat",
+          343
+        ]
+      ],
+      "method": "copy_text_spans_only",
+      "source": [
+        "talk06_jp.dat",
+        201
+      ],
+      "source_sha": "0c76f438917bc491e280d825891df8030401c2a69846be82406fb97d66c409ae",
+      "target_sha": "16d8bb8768977bb295ddc6d55a7bd0e389caf6083ea9e13ba64a5e9155db22bc",
+      "opaque_controls_preserved": true
+    },
+    {
+      "event": 2002073,
+      "records": [
+        [
+          "talk17_jp.dat",
+          345
+        ],
+        [
+          "talk18_jp.dat",
+          345
+        ],
+        [
+          "talk19_jp.dat",
+          345
+        ],
+        [
+          "talk20_jp.dat",
+          345
+        ]
+      ],
+      "method": "copy_text_spans_only",
+      "source": [
+        "talk06_jp.dat",
+        204
+      ],
+      "source_sha": "5042751bdd68d5921c3de09ce70cc2d480334510488484a56722f27c6266d682",
+      "target_sha": "0c4330d70221723d0ac75146d65880d7a2a7c4144cb27a92738af355f20ce9c6",
+      "opaque_controls_preserved": true
+    },
+    {
+      "event": 2002074,
+      "records": [
+        [
+          "talk17_jp.dat",
+          346
+        ],
+        [
+          "talk18_jp.dat",
+          346
+        ],
+        [
+          "talk19_jp.dat",
+          346
+        ],
+        [
+          "talk20_jp.dat",
+          346
+        ]
+      ],
+      "method": "copy_text_spans_only",
+      "source": [
+        "talk06_jp.dat",
+        205
+      ],
+      "source_sha": "8004c470b113d3c078dc9590e63e724dbb8a683c6580d1b90182006427a9f697",
+      "target_sha": "3c87698a01ff4a594ba7ec0ae447bfb7fdc8f32ea2ba3ff7ee00514a360327ea",
+      "opaque_controls_preserved": true
+    },
+    {
+      "event": 2002085,
+      "records": [
+        [
+          "talk17_jp.dat",
+          347
+        ],
+        [
+          "talk18_jp.dat",
+          347
+        ],
+        [
+          "talk19_jp.dat",
+          347
+        ],
+        [
+          "talk20_jp.dat",
+          347
+        ]
+      ],
+      "method": "copy_text_spans_only",
+      "source": [
+        "talk06_jp.dat",
+        206
+      ],
+      "source_sha": "78cd31411a9917cfb017749888070dc898b3820032947ea5521f195f37d97a08",
+      "target_sha": "83c750071462e75e12e503852078ae2ecd7643fcd7c7783b21356485486e9b13",
+      "opaque_controls_preserved": true
+    },
+    {
+      "event": 2002087,
+      "records": [
+        [
+          "talk17_jp.dat",
+          349
+        ],
+        [
+          "talk18_jp.dat",
+          349
+        ],
+        [
+          "talk19_jp.dat",
+          349
+        ],
+        [
+          "talk20_jp.dat",
+          349
+        ]
+      ],
+      "method": "copy_text_spans_only",
+      "source": [
+        "talk06_jp.dat",
+        208
+      ],
+      "source_sha": "c208bbb72f2ba388151c7eecfae4c29b6b2fa0a5db4851f5e6a749eb680e767c",
+      "target_sha": "301d598a556f43b76dcd57832199d4df4ffabd058e32747a2d8dcab047f9d0c8",
+      "opaque_controls_preserved": true
+    },
+    {
+      "event": 2002088,
+      "records": [
+        [
+          "talk17_jp.dat",
+          350
+        ],
+        [
+          "talk18_jp.dat",
+          350
+        ],
+        [
+          "talk19_jp.dat",
+          350
+        ],
+        [
+          "talk20_jp.dat",
+          350
+        ]
+      ],
+      "method": "copy_text_spans_only",
+      "source": [
+        "talk06_jp.dat",
+        209
+      ],
+      "source_sha": "a17d705a050cd2379d8b7d032b12e47e9bca5489e545a108e0095d8f702bf046",
+      "target_sha": "78ea99e645dade1d05a137e28f080d0aac7facad86fecab194a20dd214f6ff52",
+      "opaque_controls_preserved": true
+    },
+    {
+      "event": 2002089,
+      "records": [
+        [
+          "talk17_jp.dat",
+          344
+        ],
+        [
+          "talk18_jp.dat",
+          344
+        ],
+        [
+          "talk19_jp.dat",
+          344
+        ],
+        [
+          "talk20_jp.dat",
+          344
+        ]
+      ],
+      "method": "copy_text_spans_only",
+      "source": [
+        "talk06_jp.dat",
+        203
+      ],
+      "source_sha": "1deb8326ab108f820a373b9decc921db21eeb3d5206d896bcd3c0345980c4bf5",
+      "target_sha": "9aa3bf564bedacccfd68622dcd7ecb48d17260c2db132b14bbfbe8a22716adad",
+      "opaque_controls_preserved": true
+    },
+    {
+      "event": 2002090,
+      "records": [
+        [
+          "talk01_jp.dat",
+          86
+        ],
+        [
+          "talk02_jp.dat",
+          86
+        ],
+        [
+          "talk03_jp.dat",
+          86
+        ],
+        [
+          "talk04_jp.dat",
+          86
+        ],
+        [
+          "talk05_jp.dat",
+          86
+        ],
+        [
+          "talk06_jp.dat",
+          86
+        ],
+        [
+          "talk07_jp.dat",
+          86
+        ],
+        [
+          "talk08_jp.dat",
+          86
+        ],
+        [
+          "talk09_jp.dat",
+          86
+        ],
+        [
+          "talk10_jp.dat",
+          86
+        ],
+        [
+          "talk11_jp.dat",
+          86
+        ],
+        [
+          "talk12_jp.dat",
+          86
+        ],
+        [
+          "talk13_jp.dat",
+          86
+        ]
+      ],
+      "method": "copy_text_spans_only",
+      "source": [
+        "talk06_jp.dat",
+        85
+      ],
+      "source_sha": "5bf2468db7206bd1b8cb893e9f117f5046ed0c420792e22cd8fb020688157ca6",
+      "target_sha": "e0a2019dc30c7538da00e6a0e5c08c8071d24880ceac7d2fd804b1e78570c02c",
+      "opaque_controls_preserved": true
+    },
+    {
+      "event": 2002090,
+      "records": [
+        [
+          "talk17_jp.dat",
+          238
+        ],
+        [
+          "talk18_jp.dat",
+          238
+        ],
+        [
+          "talk19_jp.dat",
+          238
+        ],
+        [
+          "talk20_jp.dat",
+          238
+        ]
+      ],
+      "method": "copy_text_spans_only",
+      "source": [
+        "talk06_jp.dat",
+        85
+      ],
+      "source_sha": "f854a9bad1f3aa4f68fda743081ad12bc9666e553887e0b468a6955fb566f6be",
+      "target_sha": "4db59a28e8a6a94c4681ead2e301ddfb5f14b0990cdac92f96ce74bb67f1284a",
+      "opaque_controls_preserved": true
+    },
+    {
+      "event": 2002090,
+      "records": [
+        [
+          "talk17_jp.dat",
+          239
+        ],
+        [
+          "talk18_jp.dat",
+          239
+        ],
+        [
+          "talk19_jp.dat",
+          239
+        ],
+        [
+          "talk20_jp.dat",
+          239
+        ]
+      ],
+      "method": "copy_text_spans_only",
+      "source": [
+        "talk06_jp.dat",
+        85
+      ],
+      "source_sha": "8afdbb5bdbe9237124e720afb581aad201d1936edc46f5f2b83b1b6c45b603e5",
+      "target_sha": "eae5c37a59b09deffbd286dad7d5d520e7ea70f20987391f62a50c8412be23b5",
+      "opaque_controls_preserved": true
+    },
+    {
+      "event": 2002092,
+      "records": [
+        [
+          "talk17_jp.dat",
+          243
+        ],
+        [
+          "talk18_jp.dat",
+          243
+        ],
+        [
+          "talk19_jp.dat",
+          243
+        ],
+        [
+          "talk20_jp.dat",
+          243
+        ]
+      ],
+      "method": "copy_text_spans_only",
+      "source": [
+        "talk06_jp.dat",
+        90
+      ],
+      "source_sha": "f3b88d461a00361241b772a1631837e312627f727fb3145e5e1b8dfbbd4d1284",
+      "target_sha": "5b90fa4a76c55e5c6f79a7104ccf2e568a5a7f967908c91879f0a83b09292661",
+      "opaque_controls_preserved": true
+    },
+    {
+      "event": 2002093,
+      "records": [
+        [
+          "talk17_jp.dat",
+          244
+        ],
+        [
+          "talk18_jp.dat",
+          244
+        ],
+        [
+          "talk19_jp.dat",
+          244
+        ],
+        [
+          "talk20_jp.dat",
+          244
+        ]
+      ],
+      "method": "copy_text_spans_only",
+      "source": [
+        "talk06_jp.dat",
+        91
+      ],
+      "source_sha": "837333db64f539e4d5d04ae7f84b45263459cf179f131b2ed4fc38c69c14da69",
+      "target_sha": "912b3ba203439f4063faad2b4cc9b12f14420f9a9ec9dbbe632eef48e5962520",
+      "opaque_controls_preserved": true
+    },
+    {
+      "event": 2002094,
+      "records": [
+        [
+          "talk17_jp.dat",
+          245
+        ],
+        [
+          "talk18_jp.dat",
+          245
+        ],
+        [
+          "talk19_jp.dat",
+          245
+        ],
+        [
+          "talk20_jp.dat",
+          245
+        ]
+      ],
+      "method": "copy_text_spans_only",
+      "source": [
+        "talk06_jp.dat",
+        92
+      ],
+      "source_sha": "a654fb16b9b1173924b9c1e2d33f17e50c27beebea4b7602a035e023b86689a0",
+      "target_sha": "005367336806016edf0be87d3fd1a04264bb88bcd4ee702487e24f33e372c835",
+      "opaque_controls_preserved": true
+    },
+    {
+      "event": 2002095,
+      "records": [
+        [
+          "talk17_jp.dat",
+          246
+        ],
+        [
+          "talk18_jp.dat",
+          246
+        ],
+        [
+          "talk19_jp.dat",
+          246
+        ],
+        [
+          "talk20_jp.dat",
+          246
+        ]
+      ],
+      "method": "copy_text_spans_only",
+      "source": [
+        "talk06_jp.dat",
+        93
+      ],
+      "source_sha": "0f76e3ebfe8c74f0772683c0fe8cc143f04f5a371ae2ec2ead20f204b9a29177",
+      "target_sha": "25b8217156ca8911466b3c28cd336c389a976efff2bf4bed9c54f1bd0c967699",
+      "opaque_controls_preserved": true
+    },
+    {
+      "event": 2002097,
+      "records": [
+        [
+          "talk17_jp.dat",
+          240
+        ],
+        [
+          "talk18_jp.dat",
+          240
+        ],
+        [
+          "talk19_jp.dat",
+          240
+        ],
+        [
+          "talk20_jp.dat",
+          240
+        ]
+      ],
+      "method": "copy_text_spans_only",
+      "source": [
+        "talk06_jp.dat",
+        87
+      ],
+      "source_sha": "56d981d2a06494f3b2766fac5951f774fe67d548337126143da5ccf3d87efe9f",
+      "target_sha": "69113d120bc9db7e68a75bf423758698ddaec039b3e84545a599df8f9422425c",
+      "opaque_controls_preserved": true
+    },
+    {
+      "event": 2002098,
+      "records": [
+        [
+          "talk17_jp.dat",
+          241
+        ],
+        [
+          "talk18_jp.dat",
+          241
+        ],
+        [
+          "talk19_jp.dat",
+          241
+        ],
+        [
+          "talk20_jp.dat",
+          241
+        ]
+      ],
+      "method": "copy_text_spans_only",
+      "source": [
+        "talk06_jp.dat",
+        88
+      ],
+      "source_sha": "e09c34677c29e94eeca137a0bd4a1d8001bd6ea502e9d4a765538992e7b600f4",
+      "target_sha": "0eb80d586c03b231fff22f5a4ed8817bc07b1333605f413a50e1c63b1ae4c578",
+      "opaque_controls_preserved": true
+    },
+    {
+      "event": 2002141,
+      "records": [
+        [
+          "talk01_jp.dat",
+          369
+        ],
+        [
+          "talk02_jp.dat",
+          369
+        ],
+        [
+          "talk03_jp.dat",
+          369
+        ],
+        [
+          "talk04_jp.dat",
+          369
+        ],
+        [
+          "talk05_jp.dat",
+          369
+        ],
+        [
+          "talk06_jp.dat",
+          369
+        ],
+        [
+          "talk07_jp.dat",
+          369
+        ],
+        [
+          "talk08_jp.dat",
+          369
+        ],
+        [
+          "talk09_jp.dat",
+          369
+        ],
+        [
+          "talk10_jp.dat",
+          369
+        ],
+        [
+          "talk11_jp.dat",
+          369
+        ],
+        [
+          "talk12_jp.dat",
+          369
+        ],
+        [
+          "talk13_jp.dat",
+          369
+        ]
+      ],
+      "method": "master",
+      "source": [
+        "talk01_jp.dat",
+        369
+      ],
+      "source_sha": "54ee5ed642c4a9b76930827b0d84dd8dba25b65ce23b890da37652284bc03b07",
+      "target_sha": "6ac6a0bcafafc5993c8f144c2f84a06ab7ea18014d3c934b48aee782d351d9e9",
+      "opaque_controls_preserved": true
+    },
+    {
+      "event": 2002142,
+      "records": [
+        [
+          "talk01_jp.dat",
+          371
+        ],
+        [
+          "talk02_jp.dat",
+          371
+        ],
+        [
+          "talk03_jp.dat",
+          371
+        ],
+        [
+          "talk04_jp.dat",
+          371
+        ],
+        [
+          "talk05_jp.dat",
+          371
+        ],
+        [
+          "talk06_jp.dat",
+          371
+        ],
+        [
+          "talk07_jp.dat",
+          371
+        ],
+        [
+          "talk08_jp.dat",
+          371
+        ],
+        [
+          "talk09_jp.dat",
+          371
+        ],
+        [
+          "talk10_jp.dat",
+          371
+        ],
+        [
+          "talk11_jp.dat",
+          371
+        ],
+        [
+          "talk12_jp.dat",
+          371
+        ],
+        [
+          "talk13_jp.dat",
+          371
+        ]
+      ],
+      "method": "master",
+      "source": [
+        "talk01_jp.dat",
+        371
+      ],
+      "source_sha": "fd65cbc0bc05eb0d05c7a598d86f63b414593224a37884556fabe34360acd185",
+      "target_sha": "127a0ea1e1862a1d8b50e8a7b6ae50da75e28a5a5174749a2712b4284fae64de",
+      "opaque_controls_preserved": true
+    },
+    {
+      "event": 2002422,
+      "records": [
+        [
+          "talk17_jp.dat",
+          392
+        ],
+        [
+          "talk18_jp.dat",
+          392
+        ],
+        [
+          "talk19_jp.dat",
+          392
+        ],
+        [
+          "talk20_jp.dat",
+          392
+        ]
+      ],
+      "method": "copy_text_spans_only",
+      "source": [
+        "talk06_jp.dat",
+        842
+      ],
+      "source_sha": "c36f662fcf555dfcbb6b9773e4bee2c0bd794f81ff9ecdd8a4d7046cfa748052",
+      "target_sha": "ad77fb9fe42187aaa7bca0efd2f3790453aeebbfe72583834c19b6c452064b15",
+      "opaque_controls_preserved": true
+    },
+    {
+      "event": 2002424,
+      "records": [
+        [
+          "talk17_jp.dat",
+          394
+        ],
+        [
+          "talk18_jp.dat",
+          394
+        ],
+        [
+          "talk19_jp.dat",
+          394
+        ],
+        [
+          "talk20_jp.dat",
+          394
+        ]
+      ],
+      "method": "copy_text_spans_only",
+      "source": [
+        "talk06_jp.dat",
+        844
+      ],
+      "source_sha": "3672107b6e6eab48d0e6f76c79d5a47e539f2b824f7c7c2c01c12af65ce291be",
+      "target_sha": "579fdc43401ee75ccf20d86fd288bc4131be1e0bdcc5ebe6dd1375e2de483925",
+      "opaque_controls_preserved": true
+    },
+    {
+      "event": 2002425,
+      "records": [
+        [
+          "talk17_jp.dat",
+          395
+        ],
+        [
+          "talk18_jp.dat",
+          395
+        ],
+        [
+          "talk19_jp.dat",
+          395
+        ],
+        [
+          "talk20_jp.dat",
+          395
+        ]
+      ],
+      "method": "copy_text_spans_only",
+      "source": [
+        "talk06_jp.dat",
+        845
+      ],
+      "source_sha": "0d8cc15db0fb19958b644810ed210df0bd6311d7af6a33e16cbb6fe66dc25b6c",
+      "target_sha": "f47eb3e99a5d52b9da8a0f30204dfa6585fc64495986c3e712c3548d5ec35478",
+      "opaque_controls_preserved": true
+    },
+    {
+      "event": 2002490,
+      "records": [
+        [
+          "talk17_jp.dat",
+          254
+        ],
+        [
+          "talk18_jp.dat",
+          254
+        ],
+        [
+          "talk19_jp.dat",
+          254
+        ],
+        [
+          "talk20_jp.dat",
+          254
+        ]
+      ],
+      "method": "copy_text_spans_only",
+      "source": [
+        "talk06_jp.dat",
+        106
+      ],
+      "source_sha": "6f3e4c335d9d2b76eb6abfb72af9bcd465c6fd50b7138179ef1668c6a6afc6b9",
+      "target_sha": "c3585558cd848ae08f7049a301ccb8514bddf83d1bea9e6f45ad07a5926d91ed",
+      "opaque_controls_preserved": true
+    },
+    {
+      "event": 2002491,
+      "records": [
+        [
+          "talk17_jp.dat",
+          255
+        ],
+        [
+          "talk18_jp.dat",
+          255
+        ],
+        [
+          "talk19_jp.dat",
+          255
+        ],
+        [
+          "talk20_jp.dat",
+          255
+        ]
+      ],
+      "method": "copy_text_spans_only",
+      "source": [
+        "talk06_jp.dat",
+        107
+      ],
+      "source_sha": "f7c488de5791aeb1c10a682df416f46e3bc87b6150a33d3778f64c02c656bef4",
+      "target_sha": "ae49b853a82eb80ad4ed9e61fbdaf9f2e5e71cd8633ab8fa8f41f8a25ab825a4",
+      "opaque_controls_preserved": true
+    },
+    {
+      "event": 2002530,
+      "records": [
+        [
+          "talk17_jp.dat",
+          253
+        ],
+        [
+          "talk18_jp.dat",
+          253
+        ],
+        [
+          "talk19_jp.dat",
+          253
+        ],
+        [
+          "talk20_jp.dat",
+          253
+        ]
+      ],
+      "method": "copy_text_spans_only",
+      "source": [
+        "talk06_jp.dat",
+        105
+      ],
+      "source_sha": "5dcb3014bff42fe5f4747bad8792d54cb25979f3f00b81f672342a4ef4f7c7a6",
+      "target_sha": "70ba4f72814f8051072c22509bbbdd8f01e8f875f9a3c9cf72ca43ed9b7fea78",
+      "opaque_controls_preserved": true
+    },
+    {
+      "event": 2002651,
+      "records": [
+        [
+          "talk17_jp.dat",
+          342
+        ],
+        [
+          "talk18_jp.dat",
+          342
+        ],
+        [
+          "talk19_jp.dat",
+          342
+        ],
+        [
+          "talk20_jp.dat",
+          342
+        ]
+      ],
+      "method": "copy_text_spans_only",
+      "source": [
+        "talk06_jp.dat",
+        200
+      ],
+      "source_sha": "9984d2bc567c51044cb2c4a72812c689a4dae0028b32c7c5808e42f9c54bbc66",
+      "target_sha": "a87b6215c33d0a25ecb0afce69581beabc230c488828a346b97dac963bcc2774",
+      "opaque_controls_preserved": true
+    },
+    {
+      "event": 2002655,
+      "records": [
+        [
+          "talk17_jp.dat",
+          208
+        ],
+        [
+          "talk18_jp.dat",
+          208
+        ],
+        [
+          "talk19_jp.dat",
+          208
+        ],
+        [
+          "talk20_jp.dat",
+          208
+        ]
+      ],
+      "method": "copy_text_spans_only",
+      "source": [
+        "talk06_jp.dat",
+        58
+      ],
+      "source_sha": "bcd55757baa3703bd1133a12b9a50ed4440d5379cc908029632443e7a64095b9",
+      "target_sha": "6a9df413409fd620b6b02f802f146d703943e2a386b64b3d18d5f6e1a99fceb9",
+      "opaque_controls_preserved": true
+    },
+    {
+      "event": 2002689,
+      "records": [
+        [
+          "talk17_jp.dat",
+          150
+        ],
+        [
+          "talk18_jp.dat",
+          150
+        ],
+        [
+          "talk19_jp.dat",
+          150
+        ],
+        [
+          "talk20_jp.dat",
+          150
+        ]
+      ],
+      "method": "copy_text_spans_only",
+      "source": [
+        "talk06_jp.dat",
+        266
+      ],
+      "source_sha": "fb0cdf116fdf5932bcc295cb26f0c45a978b653cb8acddd6e15e97001f1853fc",
+      "target_sha": "f1160f691d5202a639f70c1fb45ea827fbd5119a63f23f1716c12066e385af68",
+      "opaque_controls_preserved": true
+    },
+    {
+      "event": 2002807,
+      "records": [
+        [
+          "talk17_jp.dat",
+          263
+        ],
+        [
+          "talk18_jp.dat",
+          263
+        ],
+        [
+          "talk19_jp.dat",
+          263
+        ],
+        [
+          "talk20_jp.dat",
+          263
+        ]
+      ],
+      "method": "copy_text_spans_only",
+      "source": [
+        "talk06_jp.dat",
+        115
+      ],
+      "source_sha": "8cc482cbd237cccb4d1cb3cdf69b06e64daf67765455a80b718b772ef209821d",
+      "target_sha": "8265d9a3b6df4ae9b6cee6f77413d42c37a46133ae4e72429f96b0d490ad3b67",
+      "opaque_controls_preserved": true
+    },
+    {
+      "event": 2002808,
+      "records": [
+        [
+          "talk17_jp.dat",
+          264
+        ],
+        [
+          "talk18_jp.dat",
+          264
+        ],
+        [
+          "talk19_jp.dat",
+          264
+        ],
+        [
+          "talk20_jp.dat",
+          264
+        ]
+      ],
+      "method": "copy_text_spans_only",
+      "source": [
+        "talk06_jp.dat",
+        116
+      ],
+      "source_sha": "e0a7759ed19b8b7b2f4b09412fb401cec864ff60b463d48347288cee9a6b0f5b",
+      "target_sha": "fdfc98f9ff4b5a3a9700badf4b37cd0f1212d55702fbc4a23a887a8006af3257",
+      "opaque_controls_preserved": true
+    },
+    {
+      "event": 2002813,
+      "records": [
+        [
+          "talk17_jp.dat",
+          265
+        ],
+        [
+          "talk18_jp.dat",
+          265
+        ],
+        [
+          "talk19_jp.dat",
+          265
+        ],
+        [
+          "talk20_jp.dat",
+          265
+        ]
+      ],
+      "method": "copy_text_spans_only",
+      "source": [
+        "talk06_jp.dat",
+        117
+      ],
+      "source_sha": "40ca482223ee24dff0871e3a9e9c891a8836d19f3a8a0fe5faa5d4caa5b2c118",
+      "target_sha": "a714f1938113264771f78d3b57e017aa89127967b9a288c6fff1cca8cff189f8",
+      "opaque_controls_preserved": true
+    },
+    {
+      "event": 2002850,
+      "records": [
+        [
+          "talk01_jp.dat",
+          860
+        ],
+        [
+          "talk02_jp.dat",
+          860
+        ],
+        [
+          "talk03_jp.dat",
+          860
+        ],
+        [
+          "talk04_jp.dat",
+          860
+        ],
+        [
+          "talk05_jp.dat",
+          860
+        ],
+        [
+          "talk06_jp.dat",
+          860
+        ],
+        [
+          "talk07_jp.dat",
+          860
+        ],
+        [
+          "talk08_jp.dat",
+          860
+        ],
+        [
+          "talk09_jp.dat",
+          860
+        ],
+        [
+          "talk10_jp.dat",
+          860
+        ],
+        [
+          "talk11_jp.dat",
+          860
+        ],
+        [
+          "talk12_jp.dat",
+          860
+        ],
+        [
+          "talk13_jp.dat",
+          860
+        ]
+      ],
+      "method": "copy_text_spans_only",
+      "source": [
+        "talk06_jp.dat",
+        859
+      ],
+      "source_sha": "ab16946c9b70ac647b63337d7f0e715041a202ac370fdb45c35c335e097e5b9b",
+      "target_sha": "21b0967e86dbc8d1ed7b4c9580e23d5b0f99f16d57c10c6e5574058aad541ba5",
+      "opaque_controls_preserved": true
+    },
+    {
+      "event": 2002880,
+      "records": [
+        [
+          "talk01_jp.dat",
+          862
+        ],
+        [
+          "talk02_jp.dat",
+          862
+        ],
+        [
+          "talk03_jp.dat",
+          862
+        ],
+        [
+          "talk04_jp.dat",
+          862
+        ],
+        [
+          "talk05_jp.dat",
+          862
+        ],
+        [
+          "talk06_jp.dat",
+          862
+        ],
+        [
+          "talk07_jp.dat",
+          862
+        ],
+        [
+          "talk08_jp.dat",
+          862
+        ],
+        [
+          "talk09_jp.dat",
+          862
+        ],
+        [
+          "talk10_jp.dat",
+          862
+        ],
+        [
+          "talk11_jp.dat",
+          862
+        ],
+        [
+          "talk12_jp.dat",
+          862
+        ],
+        [
+          "talk13_jp.dat",
+          862
+        ]
+      ],
+      "method": "copy_text_spans_only",
+      "source": [
+        "talk06_jp.dat",
+        861
+      ],
+      "source_sha": "b833d9f0bcae674c0d89ac1fe34dad4dcb1fd6a63e6570ad26a5b5880d5a3b5e",
+      "target_sha": "ae25977e1a032c8e39119846cd8db101264b82a760c0197ba2f5dd2941648686",
+      "opaque_controls_preserved": true
+    },
+    {
+      "event": 2002890,
+      "records": [
+        [
+          "talk01_jp.dat",
+          864
+        ],
+        [
+          "talk02_jp.dat",
+          864
+        ],
+        [
+          "talk03_jp.dat",
+          864
+        ],
+        [
+          "talk04_jp.dat",
+          864
+        ],
+        [
+          "talk05_jp.dat",
+          864
+        ],
+        [
+          "talk06_jp.dat",
+          864
+        ],
+        [
+          "talk07_jp.dat",
+          864
+        ],
+        [
+          "talk08_jp.dat",
+          864
+        ],
+        [
+          "talk09_jp.dat",
+          864
+        ],
+        [
+          "talk10_jp.dat",
+          864
+        ],
+        [
+          "talk11_jp.dat",
+          864
+        ],
+        [
+          "talk12_jp.dat",
+          864
+        ],
+        [
+          "talk13_jp.dat",
+          864
+        ]
+      ],
+      "method": "copy_text_spans_only",
+      "source": [
+        "talk06_jp.dat",
+        863
+      ],
+      "source_sha": "968caaf988e662af1354b2d2c671a2c1063446615205bf244a82b43669f92a3c",
+      "target_sha": "c79ecabe839b0f91a817a96bd5a75cc5db01d0026ce3454cbe7392674d2e5cbd",
+      "opaque_controls_preserved": true
+    },
+    {
+      "event": 3014011,
+      "records": [
+        [
+          "talk00.dat",
+          1289
+        ]
+      ],
+      "method": "master",
+      "source": [
+        "talk00.dat",
+        1289
+      ],
+      "source_sha": "56cadcb11ece419ddb2e50dd901e5de3a874967b240ca0ee36377875205ba460",
+      "target_sha": "e4872329c1126974e13d6c2b33743271e405e81aedc410553caeae762b1042cd",
+      "opaque_controls_preserved": true
+    }
+  ],
+  "dlc": [
+    {
+      "file": "DL_JP_00.EDAT",
+      "before": "2a422c77d2f3d3d197ab98cafa736a8b5a12d85763dbef5e7870eefb6eb706f4",
+      "after": "5050a372fa87d807a07976c205cb247031eef7f42dc1980ef2d9a7ee00ba38ee",
+      "record": 1245,
+      "event": 3014011
+    },
+    {
+      "file": "DL_JP_01.EDAT",
+      "before": "2a422c77d2f3d3d197ab98cafa736a8b5a12d85763dbef5e7870eefb6eb706f4",
+      "after": "5050a372fa87d807a07976c205cb247031eef7f42dc1980ef2d9a7ee00ba38ee",
+      "record": 1245,
+      "event": 3014011
+    },
+    {
+      "file": "DL_JP_02.EDAT",
+      "before": "2a422c77d2f3d3d197ab98cafa736a8b5a12d85763dbef5e7870eefb6eb706f4",
+      "after": "5050a372fa87d807a07976c205cb247031eef7f42dc1980ef2d9a7ee00ba38ee",
+      "record": 1245,
+      "event": 3014011
+    },
+    {
+      "file": "DL_JP_03.EDAT",
+      "before": "2a422c77d2f3d3d197ab98cafa736a8b5a12d85763dbef5e7870eefb6eb706f4",
+      "after": "5050a372fa87d807a07976c205cb247031eef7f42dc1980ef2d9a7ee00ba38ee",
+      "record": 1245,
+      "event": 3014011
+    },
+    {
+      "file": "DL_JP_04.EDAT",
+      "before": "2a422c77d2f3d3d197ab98cafa736a8b5a12d85763dbef5e7870eefb6eb706f4",
+      "after": "5050a372fa87d807a07976c205cb247031eef7f42dc1980ef2d9a7ee00ba38ee",
+      "record": 1245,
+      "event": 3014011
+    },
+    {
+      "file": "DL_JP_05.EDAT",
+      "before": "60795ed58b5d8f96f49abe928690944ba60ac954fb6bb97eb62eef0c7133aa00",
+      "after": "db8fdcc049e25412c5e2e584c19c96f517b9bacc47d973047ea7c6500f6b1cc8",
+      "record": 1245,
+      "event": 3014011
+    },
+    {
+      "file": "DL_JP_06.EDAT",
+      "before": "60795ed58b5d8f96f49abe928690944ba60ac954fb6bb97eb62eef0c7133aa00",
+      "after": "db8fdcc049e25412c5e2e584c19c96f517b9bacc47d973047ea7c6500f6b1cc8",
+      "record": 1245,
+      "event": 3014011
+    },
+    {
+      "file": "DL_JP_07.EDAT",
+      "before": "60795ed58b5d8f96f49abe928690944ba60ac954fb6bb97eb62eef0c7133aa00",
+      "after": "db8fdcc049e25412c5e2e584c19c96f517b9bacc47d973047ea7c6500f6b1cc8",
+      "record": 1245,
+      "event": 3014011
+    },
+    {
+      "file": "DL_JP_08.EDAT",
+      "before": "60795ed58b5d8f96f49abe928690944ba60ac954fb6bb97eb62eef0c7133aa00",
+      "after": "db8fdcc049e25412c5e2e584c19c96f517b9bacc47d973047ea7c6500f6b1cc8",
+      "record": 1245,
+      "event": 3014011
+    },
+    {
+      "file": "DL_JP_09.EDAT",
+      "before": "ddfb574c35a459a03f4da405dfe3351f6a1ae5b44c2253b3493dee5dddc1f7e7",
+      "after": "7364d595bfe79e9b0c8bb48542b1c2aabeb342ed45e487ac98516996bc035377",
+      "record": 1245,
+      "event": 3014011
+    },
+    {
+      "file": "DL_JP_10.EDAT",
+      "before": "ddfb574c35a459a03f4da405dfe3351f6a1ae5b44c2253b3493dee5dddc1f7e7",
+      "after": "7364d595bfe79e9b0c8bb48542b1c2aabeb342ed45e487ac98516996bc035377",
+      "record": 1245,
+      "event": 3014011
+    },
+    {
+      "file": "DL_JP_11.EDAT",
+      "before": "ddfb574c35a459a03f4da405dfe3351f6a1ae5b44c2253b3493dee5dddc1f7e7",
+      "after": "7364d595bfe79e9b0c8bb48542b1c2aabeb342ed45e487ac98516996bc035377",
+      "record": 1245,
+      "event": 3014011
+    },
+    {
+      "file": "DL_JP_12.EDAT",
+      "before": "ddfb574c35a459a03f4da405dfe3351f6a1ae5b44c2253b3493dee5dddc1f7e7",
+      "after": "7364d595bfe79e9b0c8bb48542b1c2aabeb342ed45e487ac98516996bc035377",
+      "record": 1245,
+      "event": 3014011
+    },
+    {
+      "file": "DL_JP_13.EDAT",
+      "before": "9e59bfedb43732d321e4aba7577ca05ddcd6db380f2a567996ab23e631e93a0f",
+      "after": "58398679891bea9e2178eb9f89197108a00001d3fbf197f6c7eb4f33412f7cc2",
+      "record": 1245,
+      "event": 3014011
+    },
+    {
+      "file": "DL_JP_14.EDAT",
+      "before": "9e59bfedb43732d321e4aba7577ca05ddcd6db380f2a567996ab23e631e93a0f",
+      "after": "58398679891bea9e2178eb9f89197108a00001d3fbf197f6c7eb4f33412f7cc2",
+      "record": 1245,
+      "event": 3014011
+    },
+    {
+      "file": "DL_JP_15.EDAT",
+      "before": "9e59bfedb43732d321e4aba7577ca05ddcd6db380f2a567996ab23e631e93a0f",
+      "after": "58398679891bea9e2178eb9f89197108a00001d3fbf197f6c7eb4f33412f7cc2",
+      "record": 1245,
+      "event": 3014011
+    },
+    {
+      "file": "DL_JP_16.EDAT",
+      "before": "9e59bfedb43732d321e4aba7577ca05ddcd6db380f2a567996ab23e631e93a0f",
+      "after": "58398679891bea9e2178eb9f89197108a00001d3fbf197f6c7eb4f33412f7cc2",
+      "record": 1245,
+      "event": 3014011
+    },
+    {
+      "file": "DL_JP_17.EDAT",
+      "before": "de993be64747319cd618e46e9e12964440ccd876a7469db7c3952567b950c82f",
+      "after": "bce21c35f60857967931a6b34fbd5276bac28538a9ea0d0c4e05956dbca5e217",
+      "record": 1245,
+      "event": 3014011
+    }
+  ],
+  "dlc_unique": 5,
+  "all_other_records_preserved": true,
+  "all_other_iso_files_preserved": true,
+  "static_only": true
+}
