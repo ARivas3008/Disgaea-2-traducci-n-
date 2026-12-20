@@ -1,0 +1,154 @@
+{
+  "A09I.iso": {
+    "FontB0000.txp": {
+      "offset": "0x8870a0",
+      "remainder": 0,
+      "clut_addr": "0x8870b0",
+      "aligned_addr": "0x8870b0",
+      "intended_rgba": [
+        255,
+        255,
+        255,
+        0
+      ],
+      "aligned_read_rgba": [
+        255,
+        255,
+        255,
+        0
+      ]
+    },
+    "FontB0001.txp": {
+      "offset": "0x8a74b0",
+      "remainder": 0,
+      "clut_addr": "0x8a74c0",
+      "aligned_addr": "0x8a74c0",
+      "intended_rgba": [
+        255,
+        255,
+        255,
+        0
+      ],
+      "aligned_read_rgba": [
+        255,
+        255,
+        255,
+        0
+      ]
+    }
+  },
+  "A09J.iso": {
+    "FontB0000.txp": {
+      "offset": "0x887081",
+      "remainder": 1,
+      "clut_addr": "0x887091",
+      "aligned_addr": "0x887090",
+      "intended_rgba": [
+        255,
+        255,
+        255,
+        0
+      ],
+      "aligned_read_rgba": [
+        0,
+        255,
+        255,
+        255
+      ]
+    },
+    "FontB0001.txp": {
+      "offset": "0x8a7491",
+      "remainder": 1,
+      "clut_addr": "0x8a74a1",
+      "aligned_addr": "0x8a74a0",
+      "intended_rgba": [
+        255,
+        255,
+        255,
+        0
+      ],
+      "aligned_read_rgba": [
+        0,
+        255,
+        255,
+        255
+      ]
+    }
+  },
+  "A09K.iso": {
+    "FontB0000.txp": {
+      "offset": "0x8870a0",
+      "remainder": 0,
+      "clut_addr": "0x8870b0",
+      "aligned_addr": "0x8870b0",
+      "intended_rgba": [
+        255,
+        255,
+        255,
+        0
+      ],
+      "aligned_read_rgba": [
+        255,
+        255,
+        255,
+        0
+      ]
+    },
+    "FontB0001.txp": {
+      "offset": "0x8a74b0",
+      "remainder": 0,
+      "clut_addr": "0x8a74c0",
+      "aligned_addr": "0x8a74c0",
+      "intended_rgba": [
+        255,
+        255,
+        255,
+        0
+      ],
+      "aligned_read_rgba": [
+        255,
+        255,
+        255,
+        0
+      ]
+    }
+  },
+  "JP.iso": {
+    "FontB0000.txp": {
+      "offset": "0x88ec40",
+      "remainder": 0,
+      "clut_addr": "0x88ec50",
+      "aligned_addr": "0x88ec50",
+      "intended_rgba": [
+        255,
+        255,
+        255,
+        0
+      ],
+      "aligned_read_rgba": [
+        255,
+        255,
+        255,
+        0
+      ]
+    },
+    "FontB0001.txp": {
+      "offset": "0x8af050",
+      "remainder": 0,
+      "clut_addr": "0x8af060",
+      "aligned_addr": "0x8af060",
+      "intended_rgba": [
+        255,
+        255,
+        255,
+        0
+      ],
+      "aligned_read_rgba": [
+        255,
+        255,
+        255,
+        0
+      ]
+    }
+  }
+}
