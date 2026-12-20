@@ -1,0 +1,1504 @@
+{
+  "dlc_files": [
+    {
+      "file": "DL_JP_00.EDAT",
+      "A09J_sha256": "5050a372fa87d807a07976c205cb247031eef7f42dc1980ef2d9a7ee00ba38ee",
+      "A09K_sha256": "7b2cb72135fd790a9a22a164a6fc731b813987c85280c4479077f8257b614722"
+    },
+    {
+      "file": "DL_JP_01.EDAT",
+      "A09J_sha256": "5050a372fa87d807a07976c205cb247031eef7f42dc1980ef2d9a7ee00ba38ee",
+      "A09K_sha256": "7b2cb72135fd790a9a22a164a6fc731b813987c85280c4479077f8257b614722"
+    },
+    {
+      "file": "DL_JP_02.EDAT",
+      "A09J_sha256": "5050a372fa87d807a07976c205cb247031eef7f42dc1980ef2d9a7ee00ba38ee",
+      "A09K_sha256": "7b2cb72135fd790a9a22a164a6fc731b813987c85280c4479077f8257b614722"
+    },
+    {
+      "file": "DL_JP_03.EDAT",
+      "A09J_sha256": "5050a372fa87d807a07976c205cb247031eef7f42dc1980ef2d9a7ee00ba38ee",
+      "A09K_sha256": "7b2cb72135fd790a9a22a164a6fc731b813987c85280c4479077f8257b614722"
+    },
+    {
+      "file": "DL_JP_04.EDAT",
+      "A09J_sha256": "5050a372fa87d807a07976c205cb247031eef7f42dc1980ef2d9a7ee00ba38ee",
+      "A09K_sha256": "7b2cb72135fd790a9a22a164a6fc731b813987c85280c4479077f8257b614722"
+    },
+    {
+      "file": "DL_JP_05.EDAT",
+      "A09J_sha256": "db8fdcc049e25412c5e2e584c19c96f517b9bacc47d973047ea7c6500f6b1cc8",
+      "A09K_sha256": "53d9e80d5ca5905908c894c51b901cc1fc3f7635fd6eabbfd97a4373228b39f4"
+    },
+    {
+      "file": "DL_JP_06.EDAT",
+      "A09J_sha256": "db8fdcc049e25412c5e2e584c19c96f517b9bacc47d973047ea7c6500f6b1cc8",
+      "A09K_sha256": "53d9e80d5ca5905908c894c51b901cc1fc3f7635fd6eabbfd97a4373228b39f4"
+    },
+    {
+      "file": "DL_JP_07.EDAT",
+      "A09J_sha256": "db8fdcc049e25412c5e2e584c19c96f517b9bacc47d973047ea7c6500f6b1cc8",
+      "A09K_sha256": "53d9e80d5ca5905908c894c51b901cc1fc3f7635fd6eabbfd97a4373228b39f4"
+    },
+    {
+      "file": "DL_JP_08.EDAT",
+      "A09J_sha256": "db8fdcc049e25412c5e2e584c19c96f517b9bacc47d973047ea7c6500f6b1cc8",
+      "A09K_sha256": "53d9e80d5ca5905908c894c51b901cc1fc3f7635fd6eabbfd97a4373228b39f4"
+    },
+    {
+      "file": "DL_JP_09.EDAT",
+      "A09J_sha256": "7364d595bfe79e9b0c8bb48542b1c2aabeb342ed45e487ac98516996bc035377",
+      "A09K_sha256": "d888257cd2cb992499e54746ae9fafa0c26482a1615ca4c002475f2b22f50a7f"
+    },
+    {
+      "file": "DL_JP_10.EDAT",
+      "A09J_sha256": "7364d595bfe79e9b0c8bb48542b1c2aabeb342ed45e487ac98516996bc035377",
+      "A09K_sha256": "d888257cd2cb992499e54746ae9fafa0c26482a1615ca4c002475f2b22f50a7f"
+    },
+    {
+      "file": "DL_JP_11.EDAT",
+      "A09J_sha256": "7364d595bfe79e9b0c8bb48542b1c2aabeb342ed45e487ac98516996bc035377",
+      "A09K_sha256": "d888257cd2cb992499e54746ae9fafa0c26482a1615ca4c002475f2b22f50a7f"
+    },
+    {
+      "file": "DL_JP_12.EDAT",
+      "A09J_sha256": "7364d595bfe79e9b0c8bb48542b1c2aabeb342ed45e487ac98516996bc035377",
+      "A09K_sha256": "d888257cd2cb992499e54746ae9fafa0c26482a1615ca4c002475f2b22f50a7f"
+    },
+    {
+      "file": "DL_JP_13.EDAT",
+      "A09J_sha256": "58398679891bea9e2178eb9f89197108a00001d3fbf197f6c7eb4f33412f7cc2",
+      "A09K_sha256": "b17efd597b936608b6d950c35047cd58d1e26a456e1b80d1522586174003905f"
+    },
+    {
+      "file": "DL_JP_14.EDAT",
+      "A09J_sha256": "58398679891bea9e2178eb9f89197108a00001d3fbf197f6c7eb4f33412f7cc2",
+      "A09K_sha256": "b17efd597b936608b6d950c35047cd58d1e26a456e1b80d1522586174003905f"
+    },
+    {
+      "file": "DL_JP_15.EDAT",
+      "A09J_sha256": "58398679891bea9e2178eb9f89197108a00001d3fbf197f6c7eb4f33412f7cc2",
+      "A09K_sha256": "b17efd597b936608b6d950c35047cd58d1e26a456e1b80d1522586174003905f"
+    },
+    {
+      "file": "DL_JP_16.EDAT",
+      "A09J_sha256": "58398679891bea9e2178eb9f89197108a00001d3fbf197f6c7eb4f33412f7cc2",
+      "A09K_sha256": "b17efd597b936608b6d950c35047cd58d1e26a456e1b80d1522586174003905f"
+    },
+    {
+      "file": "DL_JP_17.EDAT",
+      "A09J_sha256": "bce21c35f60857967931a6b34fbd5276bac28538a9ea0d0c4e05956dbca5e217",
+      "A09K_sha256": "574d38e5564c63d3c0e3839760d877adfdecc8aee80249c7ae1c898ae48e0aa9"
+    }
+  ],
+  "unique_variants": 5,
+  "variant_alignment": {
+    "5050a372fa87d807a07976c205cb247031eef7f42dc1980ef2d9a7ee00ba38ee": {
+      "pad": 31,
+      "packed_size": 5266935,
+      "before": {
+        "effect0.psp3d": [
+          688,
+          3578544
+        ],
+        "waku.txp": [
+          3579232,
+          33808
+        ],
+        "anm0000.dat": [
+          3613040,
+          2730016
+        ],
+        "script00.dat": [
+          6343056,
+          2559936
+        ],
+        "InProgramTxtDB.dat": [
+          8902992,
+          25312
+        ],
+        "talk00.dat": [
+          8928304,
+          396721
+        ],
+        "fontB.fnt": [
+          9325025,
+          23232
+        ],
+        "fontB.ftd": [
+          9348257,
+          23232
+        ],
+        "FontB0000.txp": [
+          9371489,
+          132112
+        ],
+        "FontB0001.txp": [
+          9503601,
+          132112
+        ],
+        "sys2.txp": [
+          9635713,
+          17424
+        ],
+        "char.dat": [
+          9653137,
+          123008
+        ],
+        "magic.dat": [
+          9776145,
+          41680
+        ],
+        "charhelp.dat": [
+          9817825,
+          24784
+        ],
+        "dungeon.dat": [
+          9842609,
+          17456
+        ],
+        "HABIT.dat": [
+          9860065,
+          8016
+        ],
+        "mitem.dat": [
+          9868081,
+          72976
+        ],
+        "music.dat": [
+          9941057,
+          8960
+        ],
+        "WISH2.dat": [
+          9950017,
+          8688
+        ],
+        "comb.dat": [
+          9958705,
+          16656
+        ],
+        "face.dat": [
+          9975361,
+          232368
+        ]
+      },
+      "after": {
+        "effect0.psp3d": [
+          688,
+          3578544
+        ],
+        "waku.txp": [
+          3579232,
+          33808
+        ],
+        "anm0000.dat": [
+          3613040,
+          2730016
+        ],
+        "script00.dat": [
+          6343056,
+          2559936
+        ],
+        "InProgramTxtDB.dat": [
+          8902992,
+          25312
+        ],
+        "talk00.dat": [
+          8928304,
+          396752
+        ],
+        "fontB.fnt": [
+          9325056,
+          23232
+        ],
+        "fontB.ftd": [
+          9348288,
+          23232
+        ],
+        "FontB0000.txp": [
+          9371520,
+          132112
+        ],
+        "FontB0001.txp": [
+          9503632,
+          132112
+        ],
+        "sys2.txp": [
+          9635744,
+          17424
+        ],
+        "char.dat": [
+          9653168,
+          123008
+        ],
+        "magic.dat": [
+          9776176,
+          41680
+        ],
+        "charhelp.dat": [
+          9817856,
+          24784
+        ],
+        "dungeon.dat": [
+          9842640,
+          17456
+        ],
+        "HABIT.dat": [
+          9860096,
+          8016
+        ],
+        "mitem.dat": [
+          9868112,
+          72976
+        ],
+        "music.dat": [
+          9941088,
+          8960
+        ],
+        "WISH2.dat": [
+          9950048,
+          8688
+        ],
+        "comb.dat": [
+          9958736,
+          16656
+        ],
+        "face.dat": [
+          9975392,
+          232368
+        ]
+      },
+      "prior": {
+        "effect0.psp3d": [
+          688,
+          3578544
+        ],
+        "waku.txp": [
+          3579232,
+          33808
+        ],
+        "anm0000.dat": [
+          3613040,
+          2730016
+        ],
+        "script00.dat": [
+          6343056,
+          2559936
+        ],
+        "InProgramTxtDB.dat": [
+          8902992,
+          25312
+        ],
+        "talk00.dat": [
+          8928304,
+          396752
+        ],
+        "fontB.fnt": [
+          9325056,
+          23232
+        ],
+        "fontB.ftd": [
+          9348288,
+          23232
+        ],
+        "FontB0000.txp": [
+          9371520,
+          132112
+        ],
+        "FontB0001.txp": [
+          9503632,
+          132112
+        ],
+        "sys2.txp": [
+          9635744,
+          17424
+        ],
+        "char.dat": [
+          9653168,
+          123008
+        ],
+        "magic.dat": [
+          9776176,
+          41680
+        ],
+        "charhelp.dat": [
+          9817856,
+          24784
+        ],
+        "dungeon.dat": [
+          9842640,
+          17456
+        ],
+        "HABIT.dat": [
+          9860096,
+          8016
+        ],
+        "mitem.dat": [
+          9868112,
+          72976
+        ],
+        "music.dat": [
+          9941088,
+          8960
+        ],
+        "WISH2.dat": [
+          9950048,
+          8688
+        ],
+        "comb.dat": [
+          9958736,
+          16656
+        ],
+        "face.dat": [
+          9975392,
+          232368
+        ]
+      },
+      "unaligned_before": [
+        "fontB.fnt",
+        "fontB.ftd",
+        "FontB0000.txp",
+        "FontB0001.txp",
+        "sys2.txp",
+        "char.dat",
+        "magic.dat",
+        "charhelp.dat",
+        "dungeon.dat",
+        "HABIT.dat",
+        "mitem.dat",
+        "music.dat",
+        "WISH2.dat",
+        "comb.dat",
+        "face.dat"
+      ],
+      "unaligned_after": [],
+      "all_other_members_byte_identical": true
+    },
+    "db8fdcc049e25412c5e2e584c19c96f517b9bacc47d973047ea7c6500f6b1cc8": {
+      "pad": 31,
+      "packed_size": 5338832,
+      "before": {
+        "effect0.psp3d": [
+          688,
+          3578544
+        ],
+        "waku.txp": [
+          3579232,
+          33808
+        ],
+        "anm0000.dat": [
+          3613040,
+          2731520
+        ],
+        "script00.dat": [
+          6344560,
+          2686336
+        ],
+        "InProgramTxtDB.dat": [
+          9030896,
+          25312
+        ],
+        "talk00.dat": [
+          9056208,
+          396721
+        ],
+        "fontB.fnt": [
+          9452929,
+          23232
+        ],
+        "fontB.ftd": [
+          9476161,
+          23232
+        ],
+        "FontB0000.txp": [
+          9499393,
+          132112
+        ],
+        "FontB0001.txp": [
+          9631505,
+          132112
+        ],
+        "sys2.txp": [
+          9763617,
+          17424
+        ],
+        "char.dat": [
+          9781041,
+          123008
+        ],
+        "magic.dat": [
+          9904049,
+          41680
+        ],
+        "charhelp.dat": [
+          9945729,
+          24784
+        ],
+        "dungeon.dat": [
+          9970513,
+          17456
+        ],
+        "HABIT.dat": [
+          9987969,
+          8016
+        ],
+        "mitem.dat": [
+          9995985,
+          72976
+        ],
+        "music.dat": [
+          10068961,
+          8960
+        ],
+        "WISH2.dat": [
+          10077921,
+          8688
+        ],
+        "comb.dat": [
+          10086609,
+          16656
+        ],
+        "face.dat": [
+          10103265,
+          232368
+        ]
+      },
+      "after": {
+        "effect0.psp3d": [
+          688,
+          3578544
+        ],
+        "waku.txp": [
+          3579232,
+          33808
+        ],
+        "anm0000.dat": [
+          3613040,
+          2731520
+        ],
+        "script00.dat": [
+          6344560,
+          2686336
+        ],
+        "InProgramTxtDB.dat": [
+          9030896,
+          25312
+        ],
+        "talk00.dat": [
+          9056208,
+          396752
+        ],
+        "fontB.fnt": [
+          9452960,
+          23232
+        ],
+        "fontB.ftd": [
+          9476192,
+          23232
+        ],
+        "FontB0000.txp": [
+          9499424,
+          132112
+        ],
+        "FontB0001.txp": [
+          9631536,
+          132112
+        ],
+        "sys2.txp": [
+          9763648,
+          17424
+        ],
+        "char.dat": [
+          9781072,
+          123008
+        ],
+        "magic.dat": [
+          9904080,
+          41680
+        ],
+        "charhelp.dat": [
+          9945760,
+          24784
+        ],
+        "dungeon.dat": [
+          9970544,
+          17456
+        ],
+        "HABIT.dat": [
+          9988000,
+          8016
+        ],
+        "mitem.dat": [
+          9996016,
+          72976
+        ],
+        "music.dat": [
+          10068992,
+          8960
+        ],
+        "WISH2.dat": [
+          10077952,
+          8688
+        ],
+        "comb.dat": [
+          10086640,
+          16656
+        ],
+        "face.dat": [
+          10103296,
+          232368
+        ]
+      },
+      "prior": {
+        "effect0.psp3d": [
+          688,
+          3578544
+        ],
+        "waku.txp": [
+          3579232,
+          33808
+        ],
+        "anm0000.dat": [
+          3613040,
+          2731520
+        ],
+        "script00.dat": [
+          6344560,
+          2686336
+        ],
+        "InProgramTxtDB.dat": [
+          9030896,
+          25312
+        ],
+        "talk00.dat": [
+          9056208,
+          396752
+        ],
+        "fontB.fnt": [
+          9452960,
+          23232
+        ],
+        "fontB.ftd": [
+          9476192,
+          23232
+        ],
+        "FontB0000.txp": [
+          9499424,
+          132112
+        ],
+        "FontB0001.txp": [
+          9631536,
+          132112
+        ],
+        "sys2.txp": [
+          9763648,
+          17424
+        ],
+        "char.dat": [
+          9781072,
+          123008
+        ],
+        "magic.dat": [
+          9904080,
+          41680
+        ],
+        "charhelp.dat": [
+          9945760,
+          24784
+        ],
+        "dungeon.dat": [
+          9970544,
+          17456
+        ],
+        "HABIT.dat": [
+          9988000,
+          8016
+        ],
+        "mitem.dat": [
+          9996016,
+          72976
+        ],
+        "music.dat": [
+          10068992,
+          8960
+        ],
+        "WISH2.dat": [
+          10077952,
+          8688
+        ],
+        "comb.dat": [
+          10086640,
+          16656
+        ],
+        "face.dat": [
+          10103296,
+          232368
+        ]
+      },
+      "unaligned_before": [
+        "fontB.fnt",
+        "fontB.ftd",
+        "FontB0000.txp",
+        "FontB0001.txp",
+        "sys2.txp",
+        "char.dat",
+        "magic.dat",
+        "charhelp.dat",
+        "dungeon.dat",
+        "HABIT.dat",
+        "mitem.dat",
+        "music.dat",
+        "WISH2.dat",
+        "comb.dat",
+        "face.dat"
+      ],
+      "unaligned_after": [],
+      "all_other_members_byte_identical": true
+    },
+    "7364d595bfe79e9b0c8bb48542b1c2aabeb342ed45e487ac98516996bc035377": {
+      "pad": 31,
+      "packed_size": 5376649,
+      "before": {
+        "effect0.psp3d": [
+          688,
+          3578544
+        ],
+        "waku.txp": [
+          3579232,
+          33808
+        ],
+        "anm0000.dat": [
+          3613040,
+          2737376
+        ],
+        "script00.dat": [
+          6350416,
+          2752928
+        ],
+        "InProgramTxtDB.dat": [
+          9103344,
+          25312
+        ],
+        "talk00.dat": [
+          9128656,
+          396721
+        ],
+        "fontB.fnt": [
+          9525377,
+          23232
+        ],
+        "fontB.ftd": [
+          9548609,
+          23232
+        ],
+        "FontB0000.txp": [
+          9571841,
+          132112
+        ],
+        "FontB0001.txp": [
+          9703953,
+          132112
+        ],
+        "sys2.txp": [
+          9836065,
+          17424
+        ],
+        "char.dat": [
+          9853489,
+          123008
+        ],
+        "magic.dat": [
+          9976497,
+          41680
+        ],
+        "charhelp.dat": [
+          10018177,
+          24784
+        ],
+        "dungeon.dat": [
+          10042961,
+          17456
+        ],
+        "HABIT.dat": [
+          10060417,
+          8016
+        ],
+        "mitem.dat": [
+          10068433,
+          72976
+        ],
+        "music.dat": [
+          10141409,
+          8960
+        ],
+        "WISH2.dat": [
+          10150369,
+          8688
+        ],
+        "comb.dat": [
+          10159057,
+          16656
+        ],
+        "face.dat": [
+          10175713,
+          231088
+        ]
+      },
+      "after": {
+        "effect0.psp3d": [
+          688,
+          3578544
+        ],
+        "waku.txp": [
+          3579232,
+          33808
+        ],
+        "anm0000.dat": [
+          3613040,
+          2737376
+        ],
+        "script00.dat": [
+          6350416,
+          2752928
+        ],
+        "InProgramTxtDB.dat": [
+          9103344,
+          25312
+        ],
+        "talk00.dat": [
+          9128656,
+          396752
+        ],
+        "fontB.fnt": [
+          9525408,
+          23232
+        ],
+        "fontB.ftd": [
+          9548640,
+          23232
+        ],
+        "FontB0000.txp": [
+          9571872,
+          132112
+        ],
+        "FontB0001.txp": [
+          9703984,
+          132112
+        ],
+        "sys2.txp": [
+          9836096,
+          17424
+        ],
+        "char.dat": [
+          9853520,
+          123008
+        ],
+        "magic.dat": [
+          9976528,
+          41680
+        ],
+        "charhelp.dat": [
+          10018208,
+          24784
+        ],
+        "dungeon.dat": [
+          10042992,
+          17456
+        ],
+        "HABIT.dat": [
+          10060448,
+          8016
+        ],
+        "mitem.dat": [
+          10068464,
+          72976
+        ],
+        "music.dat": [
+          10141440,
+          8960
+        ],
+        "WISH2.dat": [
+          10150400,
+          8688
+        ],
+        "comb.dat": [
+          10159088,
+          16656
+        ],
+        "face.dat": [
+          10175744,
+          231088
+        ]
+      },
+      "prior": {
+        "effect0.psp3d": [
+          688,
+          3578544
+        ],
+        "waku.txp": [
+          3579232,
+          33808
+        ],
+        "anm0000.dat": [
+          3613040,
+          2737376
+        ],
+        "script00.dat": [
+          6350416,
+          2752928
+        ],
+        "InProgramTxtDB.dat": [
+          9103344,
+          25312
+        ],
+        "talk00.dat": [
+          9128656,
+          396752
+        ],
+        "fontB.fnt": [
+          9525408,
+          23232
+        ],
+        "fontB.ftd": [
+          9548640,
+          23232
+        ],
+        "FontB0000.txp": [
+          9571872,
+          132112
+        ],
+        "FontB0001.txp": [
+          9703984,
+          132112
+        ],
+        "sys2.txp": [
+          9836096,
+          17424
+        ],
+        "char.dat": [
+          9853520,
+          123008
+        ],
+        "magic.dat": [
+          9976528,
+          41680
+        ],
+        "charhelp.dat": [
+          10018208,
+          24784
+        ],
+        "dungeon.dat": [
+          10042992,
+          17456
+        ],
+        "HABIT.dat": [
+          10060448,
+          8016
+        ],
+        "mitem.dat": [
+          10068464,
+          72976
+        ],
+        "music.dat": [
+          10141440,
+          8960
+        ],
+        "WISH2.dat": [
+          10150400,
+          8688
+        ],
+        "comb.dat": [
+          10159088,
+          16656
+        ],
+        "face.dat": [
+          10175744,
+          231088
+        ]
+      },
+      "unaligned_before": [
+        "fontB.fnt",
+        "fontB.ftd",
+        "FontB0000.txp",
+        "FontB0001.txp",
+        "sys2.txp",
+        "char.dat",
+        "magic.dat",
+        "charhelp.dat",
+        "dungeon.dat",
+        "HABIT.dat",
+        "mitem.dat",
+        "music.dat",
+        "WISH2.dat",
+        "comb.dat",
+        "face.dat"
+      ],
+      "unaligned_after": [],
+      "all_other_members_byte_identical": true
+    },
+    "58398679891bea9e2178eb9f89197108a00001d3fbf197f6c7eb4f33412f7cc2": {
+      "pad": 31,
+      "packed_size": 5417026,
+      "before": {
+        "effect0.psp3d": [
+          688,
+          3578544
+        ],
+        "waku.txp": [
+          3579232,
+          33808
+        ],
+        "anm0000.dat": [
+          3613040,
+          2740224
+        ],
+        "script00.dat": [
+          6353264,
+          2819728
+        ],
+        "InProgramTxtDB.dat": [
+          9172992,
+          25312
+        ],
+        "talk00.dat": [
+          9198304,
+          396721
+        ],
+        "fontB.fnt": [
+          9595025,
+          23232
+        ],
+        "fontB.ftd": [
+          9618257,
+          23232
+        ],
+        "FontB0000.txp": [
+          9641489,
+          132112
+        ],
+        "FontB0001.txp": [
+          9773601,
+          132112
+        ],
+        "sys2.txp": [
+          9905713,
+          17424
+        ],
+        "char.dat": [
+          9923137,
+          123008
+        ],
+        "magic.dat": [
+          10046145,
+          41680
+        ],
+        "charhelp.dat": [
+          10087825,
+          24784
+        ],
+        "dungeon.dat": [
+          10112609,
+          17456
+        ],
+        "HABIT.dat": [
+          10130065,
+          8016
+        ],
+        "mitem.dat": [
+          10138081,
+          72976
+        ],
+        "music.dat": [
+          10211057,
+          8960
+        ],
+        "WISH2.dat": [
+          10220017,
+          8688
+        ],
+        "comb.dat": [
+          10228705,
+          16656
+        ],
+        "face.dat": [
+          10245361,
+          231088
+        ]
+      },
+      "after": {
+        "effect0.psp3d": [
+          688,
+          3578544
+        ],
+        "waku.txp": [
+          3579232,
+          33808
+        ],
+        "anm0000.dat": [
+          3613040,
+          2740224
+        ],
+        "script00.dat": [
+          6353264,
+          2819728
+        ],
+        "InProgramTxtDB.dat": [
+          9172992,
+          25312
+        ],
+        "talk00.dat": [
+          9198304,
+          396752
+        ],
+        "fontB.fnt": [
+          9595056,
+          23232
+        ],
+        "fontB.ftd": [
+          9618288,
+          23232
+        ],
+        "FontB0000.txp": [
+          9641520,
+          132112
+        ],
+        "FontB0001.txp": [
+          9773632,
+          132112
+        ],
+        "sys2.txp": [
+          9905744,
+          17424
+        ],
+        "char.dat": [
+          9923168,
+          123008
+        ],
+        "magic.dat": [
+          10046176,
+          41680
+        ],
+        "charhelp.dat": [
+          10087856,
+          24784
+        ],
+        "dungeon.dat": [
+          10112640,
+          17456
+        ],
+        "HABIT.dat": [
+          10130096,
+          8016
+        ],
+        "mitem.dat": [
+          10138112,
+          72976
+        ],
+        "music.dat": [
+          10211088,
+          8960
+        ],
+        "WISH2.dat": [
+          10220048,
+          8688
+        ],
+        "comb.dat": [
+          10228736,
+          16656
+        ],
+        "face.dat": [
+          10245392,
+          231088
+        ]
+      },
+      "prior": {
+        "effect0.psp3d": [
+          688,
+          3578544
+        ],
+        "waku.txp": [
+          3579232,
+          33808
+        ],
+        "anm0000.dat": [
+          3613040,
+          2740224
+        ],
+        "script00.dat": [
+          6353264,
+          2819728
+        ],
+        "InProgramTxtDB.dat": [
+          9172992,
+          25312
+        ],
+        "talk00.dat": [
+          9198304,
+          396752
+        ],
+        "fontB.fnt": [
+          9595056,
+          23232
+        ],
+        "fontB.ftd": [
+          9618288,
+          23232
+        ],
+        "FontB0000.txp": [
+          9641520,
+          132112
+        ],
+        "FontB0001.txp": [
+          9773632,
+          132112
+        ],
+        "sys2.txp": [
+          9905744,
+          17424
+        ],
+        "char.dat": [
+          9923168,
+          123008
+        ],
+        "magic.dat": [
+          10046176,
+          41680
+        ],
+        "charhelp.dat": [
+          10087856,
+          24784
+        ],
+        "dungeon.dat": [
+          10112640,
+          17456
+        ],
+        "HABIT.dat": [
+          10130096,
+          8016
+        ],
+        "mitem.dat": [
+          10138112,
+          72976
+        ],
+        "music.dat": [
+          10211088,
+          8960
+        ],
+        "WISH2.dat": [
+          10220048,
+          8688
+        ],
+        "comb.dat": [
+          10228736,
+          16656
+        ],
+        "face.dat": [
+          10245392,
+          231088
+        ]
+      },
+      "unaligned_before": [
+        "fontB.fnt",
+        "fontB.ftd",
+        "FontB0000.txp",
+        "FontB0001.txp",
+        "sys2.txp",
+        "char.dat",
+        "magic.dat",
+        "charhelp.dat",
+        "dungeon.dat",
+        "HABIT.dat",
+        "mitem.dat",
+        "music.dat",
+        "WISH2.dat",
+        "comb.dat",
+        "face.dat"
+      ],
+      "unaligned_after": [],
+      "all_other_members_byte_identical": true
+    },
+    "bce21c35f60857967931a6b34fbd5276bac28538a9ea0d0c4e05956dbca5e217": {
+      "pad": 31,
+      "packed_size": 5454389,
+      "before": {
+        "effect0.psp3d": [
+          688,
+          3578544
+        ],
+        "waku.txp": [
+          3579232,
+          33808
+        ],
+        "anm0000.dat": [
+          3613040,
+          2740224
+        ],
+        "script00.dat": [
+          6353264,
+          2886256
+        ],
+        "InProgramTxtDB.dat": [
+          9239520,
+          25312
+        ],
+        "talk00.dat": [
+          9264832,
+          396721
+        ],
+        "fontB.fnt": [
+          9661553,
+          23232
+        ],
+        "fontB.ftd": [
+          9684785,
+          23232
+        ],
+        "FontB0000.txp": [
+          9708017,
+          132112
+        ],
+        "FontB0001.txp": [
+          9840129,
+          132112
+        ],
+        "sys2.txp": [
+          9972241,
+          17424
+        ],
+        "char.dat": [
+          9989665,
+          123008
+        ],
+        "magic.dat": [
+          10112673,
+          41680
+        ],
+        "charhelp.dat": [
+          10154353,
+          24784
+        ],
+        "dungeon.dat": [
+          10179137,
+          17456
+        ],
+        "HABIT.dat": [
+          10196593,
+          8016
+        ],
+        "mitem.dat": [
+          10204609,
+          72976
+        ],
+        "music.dat": [
+          10277585,
+          8960
+        ],
+        "WISH2.dat": [
+          10286545,
+          8688
+        ],
+        "comb.dat": [
+          10295233,
+          16656
+        ],
+        "face.dat": [
+          10311889,
+          231088
+        ]
+      },
+      "after": {
+        "effect0.psp3d": [
+          688,
+          3578544
+        ],
+        "waku.txp": [
+          3579232,
+          33808
+        ],
+        "anm0000.dat": [
+          3613040,
+          2740224
+        ],
+        "script00.dat": [
+          6353264,
+          2886256
+        ],
+        "InProgramTxtDB.dat": [
+          9239520,
+          25312
+        ],
+        "talk00.dat": [
+          9264832,
+          396752
+        ],
+        "fontB.fnt": [
+          9661584,
+          23232
+        ],
+        "fontB.ftd": [
+          9684816,
+          23232
+        ],
+        "FontB0000.txp": [
+          9708048,
+          132112
+        ],
+        "FontB0001.txp": [
+          9840160,
+          132112
+        ],
+        "sys2.txp": [
+          9972272,
+          17424
+        ],
+        "char.dat": [
+          9989696,
+          123008
+        ],
+        "magic.dat": [
+          10112704,
+          41680
+        ],
+        "charhelp.dat": [
+          10154384,
+          24784
+        ],
+        "dungeon.dat": [
+          10179168,
+          17456
+        ],
+        "HABIT.dat": [
+          10196624,
+          8016
+        ],
+        "mitem.dat": [
+          10204640,
+          72976
+        ],
+        "music.dat": [
+          10277616,
+          8960
+        ],
+        "WISH2.dat": [
+          10286576,
+          8688
+        ],
+        "comb.dat": [
+          10295264,
+          16656
+        ],
+        "face.dat": [
+          10311920,
+          231088
+        ]
+      },
+      "prior": {
+        "effect0.psp3d": [
+          688,
+          3578544
+        ],
+        "waku.txp": [
+          3579232,
+          33808
+        ],
+        "anm0000.dat": [
+          3613040,
+          2740224
+        ],
+        "script00.dat": [
+          6353264,
+          2886256
+        ],
+        "InProgramTxtDB.dat": [
+          9239520,
+          25312
+        ],
+        "talk00.dat": [
+          9264832,
+          396752
+        ],
+        "fontB.fnt": [
+          9661584,
+          23232
+        ],
+        "fontB.ftd": [
+          9684816,
+          23232
+        ],
+        "FontB0000.txp": [
+          9708048,
+          132112
+        ],
+        "FontB0001.txp": [
+          9840160,
+          132112
+        ],
+        "sys2.txp": [
+          9972272,
+          17424
+        ],
+        "char.dat": [
+          9989696,
+          123008
+        ],
+        "magic.dat": [
+          10112704,
+          41680
+        ],
+        "charhelp.dat": [
+          10154384,
+          24784
+        ],
+        "dungeon.dat": [
+          10179168,
+          17456
+        ],
+        "HABIT.dat": [
+          10196624,
+          8016
+        ],
+        "mitem.dat": [
+          10204640,
+          72976
+        ],
+        "music.dat": [
+          10277616,
+          8960
+        ],
+        "WISH2.dat": [
+          10286576,
+          8688
+        ],
+        "comb.dat": [
+          10295264,
+          16656
+        ],
+        "face.dat": [
+          10311920,
+          231088
+        ]
+      },
+      "unaligned_before": [
+        "fontB.fnt",
+        "fontB.ftd",
+        "FontB0000.txp",
+        "FontB0001.txp",
+        "sys2.txp",
+        "char.dat",
+        "magic.dat",
+        "charhelp.dat",
+        "dungeon.dat",
+        "HABIT.dat",
+        "mitem.dat",
+        "music.dat",
+        "WISH2.dat",
+        "comb.dat",
+        "face.dat"
+      ],
+      "unaligned_after": [],
+      "all_other_members_byte_identical": true
+    }
+  },
+  "zip_sha256": "5b6c43abf5fc09d5dbddb53e69502d8bfb21dc779bf3e210bcaacf923f59f6fe",
+  "zip_bytes": 68230485
+}
