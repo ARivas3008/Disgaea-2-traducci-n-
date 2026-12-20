@@ -1,0 +1,286 @@
+{
+  "pad": 31,
+  "packed_size": 4912702,
+  "before": {
+    "effect0.psp3d": [
+      688,
+      3578544
+    ],
+    "waku.txp": [
+      3579232,
+      33808
+    ],
+    "anm0000.dat": [
+      3613040,
+      2686144
+    ],
+    "script00.dat": [
+      6299184,
+      2350624
+    ],
+    "InProgramTxtDB.dat": [
+      8649808,
+      25312
+    ],
+    "talk00.dat": [
+      8675120,
+      220113
+    ],
+    "fontB.fnt": [
+      8895233,
+      23232
+    ],
+    "fontB.ftd": [
+      8918465,
+      23232
+    ],
+    "FontB0000.txp": [
+      8941697,
+      132112
+    ],
+    "FontB0001.txp": [
+      9073809,
+      132112
+    ],
+    "sys2.txp": [
+      9205921,
+      17424
+    ],
+    "char.dat": [
+      9223345,
+      123008
+    ],
+    "magic.dat": [
+      9346353,
+      41680
+    ],
+    "charhelp.dat": [
+      9388033,
+      24784
+    ],
+    "dungeon.dat": [
+      9412817,
+      17456
+    ],
+    "HABIT.dat": [
+      9430273,
+      8016
+    ],
+    "mitem.dat": [
+      9438289,
+      72976
+    ],
+    "music.dat": [
+      9511265,
+      8960
+    ],
+    "WISH2.dat": [
+      9520225,
+      8688
+    ],
+    "comb.dat": [
+      9528913,
+      16656
+    ],
+    "face.dat": [
+      9545569,
+      232048
+    ]
+  },
+  "after": {
+    "effect0.psp3d": [
+      688,
+      3578544
+    ],
+    "waku.txp": [
+      3579232,
+      33808
+    ],
+    "anm0000.dat": [
+      3613040,
+      2686144
+    ],
+    "script00.dat": [
+      6299184,
+      2350624
+    ],
+    "InProgramTxtDB.dat": [
+      8649808,
+      25312
+    ],
+    "talk00.dat": [
+      8675120,
+      220144
+    ],
+    "fontB.fnt": [
+      8895264,
+      23232
+    ],
+    "fontB.ftd": [
+      8918496,
+      23232
+    ],
+    "FontB0000.txp": [
+      8941728,
+      132112
+    ],
+    "FontB0001.txp": [
+      9073840,
+      132112
+    ],
+    "sys2.txp": [
+      9205952,
+      17424
+    ],
+    "char.dat": [
+      9223376,
+      123008
+    ],
+    "magic.dat": [
+      9346384,
+      41680
+    ],
+    "charhelp.dat": [
+      9388064,
+      24784
+    ],
+    "dungeon.dat": [
+      9412848,
+      17456
+    ],
+    "HABIT.dat": [
+      9430304,
+      8016
+    ],
+    "mitem.dat": [
+      9438320,
+      72976
+    ],
+    "music.dat": [
+      9511296,
+      8960
+    ],
+    "WISH2.dat": [
+      9520256,
+      8688
+    ],
+    "comb.dat": [
+      9528944,
+      16656
+    ],
+    "face.dat": [
+      9545600,
+      232048
+    ]
+  },
+  "prior": {
+    "effect0.psp3d": [
+      688,
+      3578544
+    ],
+    "waku.txp": [
+      3579232,
+      33808
+    ],
+    "anm0000.dat": [
+      3613040,
+      2686144
+    ],
+    "script00.dat": [
+      6299184,
+      2350624
+    ],
+    "InProgramTxtDB.dat": [
+      8649808,
+      25312
+    ],
+    "talk00.dat": [
+      8675120,
+      220144
+    ],
+    "fontB.fnt": [
+      8895264,
+      23232
+    ],
+    "fontB.ftd": [
+      8918496,
+      23232
+    ],
+    "FontB0000.txp": [
+      8941728,
+      132112
+    ],
+    "FontB0001.txp": [
+      9073840,
+      132112
+    ],
+    "sys2.txp": [
+      9205952,
+      17424
+    ],
+    "char.dat": [
+      9223376,
+      123008
+    ],
+    "magic.dat": [
+      9346384,
+      41680
+    ],
+    "charhelp.dat": [
+      9388064,
+      24784
+    ],
+    "dungeon.dat": [
+      9412848,
+      17456
+    ],
+    "HABIT.dat": [
+      9430304,
+      8016
+    ],
+    "mitem.dat": [
+      9438320,
+      72976
+    ],
+    "music.dat": [
+      9511296,
+      8960
+    ],
+    "WISH2.dat": [
+      9520256,
+      8688
+    ],
+    "comb.dat": [
+      9528944,
+      16656
+    ],
+    "face.dat": [
+      9545600,
+      232048
+    ]
+  },
+  "unaligned_before": [
+    "fontB.fnt",
+    "fontB.ftd",
+    "FontB0000.txp",
+    "FontB0001.txp",
+    "sys2.txp",
+    "char.dat",
+    "magic.dat",
+    "charhelp.dat",
+    "dungeon.dat",
+    "HABIT.dat",
+    "mitem.dat",
+    "music.dat",
+    "WISH2.dat",
+    "comb.dat",
+    "face.dat"
+  ],
+  "unaligned_after": [],
+  "all_other_members_byte_identical": true,
+  "iso_sha256": "a0e17dea2ae0847bd9390469b00b46e9668fa365425bd59cab9058b6e7edfcdd",
+  "A09J_sha256": "3c90ff895835ac75c547f3299f63b3ef3a0589483d51aca7450a4feb005f3193",
+  "modified_iso_members": [
+    "/PSP_GAME/USRDIR/START_JP.LZS"
+  ]
+}
