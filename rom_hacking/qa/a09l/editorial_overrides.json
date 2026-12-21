@@ -1,0 +1,476 @@
+[
+  {
+    "line": 854,
+    "event": 109,
+    "before": "Directora: ¡Axel, cariño! ¿Cuántas veces tengo que decírtelo? ¡Este es un programa de viajes! ¡Un programa de viajes no necesita escenas de acción! ¡Ni trampas ni enemigos!",
+    "after": "Director: ¡Axel, cariño! ¿Cuántas veces tengo que decírtelo? ¡Este es un programa de viajes! ¡Un programa de viajes no necesita escenas de acción! ¡Ni trampas ni enemigos!"
+  },
+  {
+    "line": 855,
+    "event": 109,
+    "before": "Axel: Pero, mujer... Ya que sale una estrella como yo, seguro que los espectadores esperan ver las espléndidas hazañas del héroe oscuro.",
+    "after": "Axel: Pero, oye... Ya que sale una estrella como yo, seguro que los espectadores esperan ver las espléndidas hazañas del héroe oscuro."
+  },
+  {
+    "line": 856,
+    "event": 109,
+    "before": "Directora: ¡Idiota! ¡Nadie espera nada de ti! ¡La época en que triunfabas como héroe oscuro terminó hace muchísimo!",
+    "after": "Director: ¡Idiota! ¡Nadie espera nada de ti! ¡La época en que triunfabas como héroe oscuro terminó hace muchísimo!"
+  },
+  {
+    "line": 865,
+    "event": 109,
+    "before": "Axel: ¡Mira, directora! ¡Hasta en este rincón perdido tengo admiradores! ¡Mi época durará eternamente! Hola, muchachos. ¿Quieren un autógrafo del gran Axel?",
+    "after": "Axel: ¡Mira, director! ¡Hasta en este rincón perdido tengo admiradores! ¡Mi época durará eternamente! Hola, muchachos. ¿Quieren un autógrafo del gran Axel?"
+  },
+  {
+    "line": 1092,
+    "event": 207,
+    "before": "Directora: ¡Axel, cariño, es terrible! ¡Parece que nos han dado por muertos después de que nos atacara ese desconocido...!",
+    "after": "Director: ¡Axel, cariño, es terrible! ¡Parece que nos han dado por muertos después de que nos atacara ese desconocido...!"
+  },
+  {
+    "line": 1094,
+    "event": 207,
+    "before": "Directora: ¿En qué momento habrán tergiversado tanto la historia? Aunque llamo a la cadena, no hacen más que insistir en que «esos están muertos». No hay manera de razonar con ellos. A lo mejor los de la cadena han aprovechado para deshacerse de nosotros...",
+    "after": "Director: ¿En qué momento habrán tergiversado tanto la historia? Aunque llamo a la cadena, no hacen más que insistir en que «esos están muertos». No hay manera de razonar con ellos. A lo mejor los de la cadena han aprovechado para deshacerse de nosotros..."
+  },
+  {
+    "line": 1096,
+    "event": 207,
+    "before": "Directora: ¡Por eso te lo dije! ¡Tu época ya ha terminado...!",
+    "after": "Director: ¡Por eso te lo dije! ¡Tu época ya ha terminado...!"
+  },
+  {
+    "line": 1098,
+    "event": 207,
+    "before": "Directora: Axel, cariño...",
+    "after": "Director: Axel, cariño..."
+  },
+  {
+    "line": 1123,
+    "event": 209,
+    "before": "Directora: ¡Reacciona, Axel, cariño! ¡¿No eres un héroe oscuro?!",
+    "after": "Director: ¡Reacciona, Axel, cariño! ¡¿No eres un héroe oscuro?!"
+  },
+  {
+    "line": 1134,
+    "event": 209,
+    "before": "Interlocutor no identificado [probablemente Axel]: ¡Esto, esto! ¡Esto es lo que necesitamos, directora!",
+    "after": "Interlocutor no identificado [probablemente Axel]: ¡Esto, esto! ¡Esto es lo que necesitamos, director!"
+  },
+  {
+    "line": 1135,
+    "event": 209,
+    "before": "Directora: ¿Q-qué quieres decir, Axel, cariño?",
+    "after": "Director: ¿Q-qué quieres decir, Axel, cariño?"
+  },
+  {
+    "line": 1137,
+    "event": 209,
+    "before": "Directora: Pero, Axel, cariño, se te dan mal las escenas de acción, ¿verdad?",
+    "after": "Director: Pero, Axel, cariño, se te dan mal las escenas de acción, ¿verdad?"
+  },
+  {
+    "line": 1139,
+    "event": 209,
+    "before": "Directora: Axel, cariño... Eres increíble...",
+    "after": "Director: Axel, cariño... Eres increíble..."
+  },
+  {
+    "line": 1145,
+    "event": 210,
+    "before": "Axel: ...D-directora. ¿Conseguiste buenas tomas?",
+    "after": "Axel: ...D-director. ¿Conseguiste buenas tomas?"
+  },
+  {
+    "line": 1146,
+    "event": 210,
+    "before": "Directora: Sí, perfectas. [￥]",
+    "after": "Director: Sí, perfectas. [￥]"
+  },
+  {
+    "line": 1516,
+    "event": 311,
+    "before": "Directora: Los de la cadena nos han tendido una trampa en toda regla... Lo he comprobado: tampoco nos han ingresado los honorarios que nos prometieron. Y si llamo, se hacen los desentendidos.",
+    "after": "Director: Los de la cadena nos han tendido una trampa en toda regla... Lo he comprobado: tampoco nos han ingresado los honorarios que nos prometieron. Y si llamo, se hacen los desentendidos."
+  },
+  {
+    "line": 1518,
+    "event": 311,
+    "before": "Directora: Eso parece. Si los de la cadena no vienen a recogernos, no tenemos forma de volver...",
+    "after": "Director: Eso parece. Si los de la cadena no vienen a recogernos, no tenemos forma de volver..."
+  },
+  {
+    "line": 1520,
+    "event": 311,
+    "before": "Directora: Axel, cariño...",
+    "after": "Director: Axel, cariño..."
+  },
+  {
+    "line": 1764,
+    "event": 407,
+    "before": "Directora: Axel, cariño, perdona la espera. Ya he comprado los dulces.",
+    "after": "Director: Axel, cariño, perdona la espera. Ya he comprado los dulces."
+  },
+  {
+    "line": 1979,
+    "event": 504,
+    "before": "Directora: Vámonos ya, Axel, cariño. Este rodaje ha sido un fracaso. Empecemos de nuevo. Seguro que hay otras formas de comunicar a todo el mundo demoníaco que seguimos vivos. No te rindas. Sigamos intentándolo.",
+    "after": "Director: Vámonos ya, Axel, cariño. Este rodaje ha sido un fracaso. Empecemos de nuevo. Seguro que hay otras formas de comunicar a todo el mundo demoníaco que seguimos vivos. No te rindas. Sigamos intentándolo."
+  },
+  {
+    "line": 1981,
+    "event": 504,
+    "before": "Directora: Axel, cariño...",
+    "after": "Director: Axel, cariño..."
+  },
+  {
+    "line": 1983,
+    "event": 504,
+    "before": "Directora: Eso dices, pero los tomaste como rehenes.",
+    "after": "Director: Eso dices, pero los tomaste como rehenes."
+  },
+  {
+    "line": 1985,
+    "event": 504,
+    "before": "Directora: ¿Q-que te vas? ¿Adónde? ¿A hacer qué?",
+    "after": "Director: ¿Q-que te vas? ¿Adónde? ¿A hacer qué?"
+  },
+  {
+    "line": 2156,
+    "event": 510,
+    "before": "Directora: Los de la cadena... Parece que han decidido ignorarnos por completo. ¿Tendrán algún problema si se descubre que seguimos vivos...?",
+    "after": "Director: Los de la cadena... Parece que han decidido ignorarnos por completo. ¿Tendrán algún problema si se descubre que seguimos vivos...?"
+  },
+  {
+    "line": 2272,
+    "event": 604,
+    "before": "Directora: En realidad, se postró ante los subordinados del rey demonio Zenon y les suplicó: «¡Haré cualquier cosa, pero contrátenme!». También corren rumores de que se retransmitirá por televisión. Está desesperado por volver a salir en pantalla.",
+    "after": "Director: En realidad, se postró ante los subordinados del rey demonio Zenon y les suplicó: «¡Haré cualquier cosa, pero contrátenme!». También corren rumores de que se retransmitirá por televisión. Está desesperado por volver a salir en pantalla."
+  },
+  {
+    "line": 2273,
+    "event": 604,
+    "before": "Axel: ¡¡Aaargh!! ¡¡N-no lo cuentes, directora!! ¡¿Qué haremos si los niños pierden sus ilusiones por revelar los secretos del mundo de los adultos?!",
+    "after": "Axel: ¡¡Aaargh!! ¡¡N-no lo cuentes, director!! ¡¿Qué haremos si los niños pierden sus ilusiones por revelar los secretos del mundo de los adultos?!"
+  },
+  {
+    "line": 2810,
+    "event": 708,
+    "before": "Axel: ¡Idiota! ¡¡Claro que no!! Como por más que espero no viene ninguna televisión a retransmitir el torneo, ¡no he tenido más remedio que decidir grabarlo nosotros mismos! ¡Directora! ¡Señores figurantes!",
+    "after": "Axel: ¡Idiota! ¡¡Claro que no!! Como por más que espero no viene ninguna televisión a retransmitir el torneo, ¡no he tenido más remedio que decidir grabarlo nosotros mismos! ¡Director! ¡Señores figurantes!"
+  },
+  {
+    "line": 2811,
+    "event": 708,
+    "before": "Directora: ¡Todo está perfectamente preparado, Axel, cariño!",
+    "after": "Director: ¡Todo está perfectamente preparado, Axel, cariño!"
+  },
+  {
+    "line": 2817,
+    "event": 708,
+    "before": "Directora: (Ánimo, Axel, cariño. Ahora mismo estás brillando como nunca. Sí, como en aquellos tiempos...) (¡Es el regreso de Axel, el héroe oscuro que tanto admiraba...!)",
+    "after": "Director: (Ánimo, Axel, cariño. Ahora mismo estás brillando como nunca. Sí, como en aquellos tiempos...) (¡Es el regreso de Axel, el héroe oscuro que tanto admiraba...!)"
+  },
+  {
+    "line": 2821,
+    "event": 709,
+    "before": "Directora: E-esto, Axel, cariño... Me cuesta mucho decírtelo, pero parece que... la cinta no estaba grabando. Y encima, desde el principio...",
+    "after": "Director: E-esto, Axel, cariño... Me cuesta mucho decírtelo, pero parece que... la cinta no estaba grabando. Y encima, desde el principio..."
+  },
+  {
+    "line": 2888,
+    "event": 801,
+    "before": "Axel: Directora, ¿todo preparado? No podemos permitirnos más meteduras de pata.",
+    "after": "Axel: Director, ¿todo preparado? No podemos permitirnos más meteduras de pata."
+  },
+  {
+    "line": 2889,
+    "event": 801,
+    "before": "Directora: Sí, Axel, cariño. Esta vez déjalo en mis manos.",
+    "after": "Director: Sí, Axel, cariño. Esta vez déjalo en mis manos."
+  },
+  {
+    "line": 2963,
+    "event": 803,
+    "before": "Directora: ¡Entendido, Axel, cariño! ¡Después de haber llegado hasta aquí, estoy dispuesta a todo!",
+    "after": "Director: ¡Entendido, Axel, cariño! ¡Después de haber llegado hasta aquí, haré lo que sea!"
+  },
+  {
+    "line": 3253,
+    "event": 906,
+    "before": "Axel: Hola. ¿Qué pasa, directora? ¿Por qué me has citado aquí? Lo siento, pero acaban de confirmarme un papel en una película y ahora estoy superocupado.",
+    "after": "Axel: Hola. ¿Qué pasa, director? ¿Por qué me has citado aquí? Lo siento, pero acaban de confirmarme un papel en una película y ahora estoy superocupado."
+  },
+  {
+    "line": 3254,
+    "event": 906,
+    "before": "Directora: ...Has cambiado, Axel, cariño.",
+    "after": "Director: ...Has cambiado, Axel, cariño."
+  },
+  {
+    "line": 3256,
+    "event": 906,
+    "before": "Directora: ¡¿Y qué tiene eso de héroe oscuro?! ¡No eres más que un héroe de buenos modales! ¡¿Has olvidado el espíritu del héroe oscuro?! ¡Un héroe oscuro es un apóstol del mal! ¡Un modelo de maldad para todos!",
+    "after": "Director: ¡¿Y qué tiene eso de héroe oscuro?! ¡No eres más que un héroe de buenos modales! ¡¿Has olvidado el espíritu del héroe oscuro?! ¡Un héroe oscuro es un apóstol del mal! ¡Un modelo de maldad para todos!"
+  },
+  {
+    "line": 3258,
+    "event": 906,
+    "before": "Directora: Ya veo... Parece que no sirve de nada hablar con el Axel de ahora... ...Perdona por haberte hecho perder el tiempo. Que te vaya bien... con la película.",
+    "after": "Director: Ya veo... Parece que no sirve de nada hablar con el Axel de ahora... ...Perdona por haberte hecho perder el tiempo. Que te vaya bien... con la película."
+  },
+  {
+    "line": 3621,
+    "event": 1011,
+    "before": "Directora: ¿Un concierto benéfico? ¿Qué hace un héroe oscuro haciendo buenas obras? Un Axel que ha perdido el espíritu del héroe oscuro no es el hombre al que tanto admiraba... Parece que para hacer que Axel despierte de nuevo ya solo me queda recurrir a aquello...",
+    "after": "Director: ¿Un concierto benéfico? ¿Qué hace un héroe oscuro haciendo buenas obras? Un Axel que ha perdido el espíritu del héroe oscuro no es el hombre al que tanto admiraba... Parece que para hacer que Axel despierte de nuevo ya solo me queda recurrir a aquello..."
+  },
+  {
+    "line": 3936,
+    "event": 1113,
+    "before": "Directora: Tu hermano tiene razón. Has perdido el brillo de antaño. Ya no tienes ese espíritu de héroe oscuro que ardía con negras llamas. Un Axel que se conforma con portarse bien no es más que un héroe cualquiera. El héroe oscuro es un apóstol del mal. Tiene que ser la pesadilla de todos.",
+    "after": "Director: Tu hermano tiene razón. Has perdido el brillo de antaño. Ya no tienes ese espíritu de héroe oscuro que ardía con negras llamas. Un Axel que se conforma con portarse bien no es más que un héroe cualquiera. El héroe oscuro es un apóstol del mal. Tiene que ser la pesadilla de todos."
+  },
+  {
+    "line": 3937,
+    "event": 1113,
+    "before": "Axel: Directora... Je, je, je... Lo sabía... Sabía por qué no me sentía realizado pese a haber triunfado. Por qué aquel viento frío se colaba por los resquicios de mi corazón... Solo quería soñar durante un breve tiempo con ser un héroe normal...",
+    "after": "Axel: Director... Je, je, je... Lo sabía... Sabía por qué no me sentía realizado pese a haber triunfado. Por qué aquel viento frío se colaba por los resquicios de mi corazón... Solo quería soñar durante un breve tiempo con ser un héroe normal..."
+  },
+  {
+    "line": 3938,
+    "event": 1113,
+    "before": "Directora: Axel, cariño...",
+    "after": "Director: Axel, cariño..."
+  },
+  {
+    "line": 3939,
+    "event": 1113,
+    "before": "Axel: ¡Nos reuniremos en Veldime, directora! ¡Solo tú eres capaz de dirigir el glorioso regreso del gran Axel, el héroe oscuro!",
+    "after": "Axel: ¡Nos reuniremos en Veldime, director! ¡Solo tú eres capaz de dirigir el glorioso regreso del gran Axel, el héroe oscuro!"
+  },
+  {
+    "line": 3940,
+    "event": 1113,
+    "before": "Directora: ¡Déjalo en mis manos! ¡Hasta que se consuma mi vida!",
+    "after": "Director: ¡Déjalo en mis manos! ¡Hasta que se consuma mi vida!"
+  },
+  {
+    "line": 4277,
+    "event": 1304,
+    "before": "Directora: No esperaba menos de ti, Axel, cariño. No luchar personalmente y endosarles el trabajo a los demás... Así lucha un verdadero héroe oscuro. Estás magnífico. Es como si hubiéramos vuelto a aquellos tiempos...",
+    "after": "Director: No esperaba menos de ti, Axel, cariño. No luchar personalmente y endosarles el trabajo a los demás... Así lucha un verdadero héroe oscuro. Estás magnífico. Es como si hubiéramos vuelto a aquellos tiempos..."
+  },
+  {
+    "line": 5095,
+    "event": 1701,
+    "before": "Directora: ¡Axel, cariñooo!",
+    "after": "Director: ¡Axel, cariñooo!"
+  },
+  {
+    "line": 5096,
+    "event": 1701,
+    "before": "Axel: ¡Vaya, parece que ha llegado la competente directora de la Televisión Inmortal, con quien tengo tan buena relación!",
+    "after": "Axel: ¡Vaya, parece que ha llegado el competente director de la Televisión Inmortal, con quien tengo tan buena relación!"
+  },
+  {
+    "line": 5104,
+    "event": 1702,
+    "before": "Directora: Axel, cariño... Por lo que veo, todavía no se lo has contado a tu familia. Que la industria televisiva te ha vetado...",
+    "after": "Director: Axel, cariño... Por lo que veo, todavía no se lo has contado a tu familia. Que la industria televisiva te ha vetado..."
+  },
+  {
+    "line": 5105,
+    "event": 1702,
+    "before": "Axel: ¡Chist...! Por favor, directora. Si tengo que preocupar a mi familia, al menos que sea por algo más impresionante, como haberme visto envuelto en una conspiración. Y bien, ¿vas a conseguirme algún trabajo?",
+    "after": "Axel: ¡Chist...! Por favor, director. Si tengo que preocupar a mi familia, al menos que sea por algo más impresionante, como haberme visto envuelto en una conspiración. Y bien, ¿vas a conseguirme algún trabajo?"
+  },
+  {
+    "line": 5106,
+    "event": 1702,
+    "before": "Directora: No cambias, Axel, cariño. Te he traído dos trabajos. Uno es el espectáculo de héroes del Escuadrón Maligno Akuranger, que es muy popular entre los niños. El otro es un programa de viajes que presenta un lugar remoto llamado Veldime. Este último es un rodaje para televisión. [￥]",
+    "after": "Director: No cambias, Axel, cariño. Te he traído dos trabajos. Uno es el espectáculo de héroes del Escuadrón Maligno Akuranger, que es muy popular entre los niños. El otro es un programa de viajes que presenta un lugar remoto llamado Veldime. Este último es un rodaje para televisión. [￥]"
+  },
+  {
+    "line": 5108,
+    "event": 1702,
+    "before": "Directora: Un momento, Axel, cariño. ¿Piensas desaprovechar una oportunidad de salir en televisión? ¿Te parece bien que el público siga olvidándose de ti?",
+    "after": "Director: Un momento, Axel, cariño. ¿Piensas desaprovechar una oportunidad de salir en televisión? ¿Te parece bien que el público siga olvidándose de ti?"
+  },
+  {
+    "line": 5110,
+    "event": 1702,
+    "before": "Directora: ...Entendido, Axel, cariño. Dejaré la oferta pendiente de respuesta. Pero como profesional de la televisión, quisiera verte de nuevo en la pantalla. Piénsatelo.",
+    "after": "Director: ...Entendido, Axel, cariño. Dejaré la oferta pendiente de respuesta. Pero como profesional de la televisión, quisiera verte de nuevo en la pantalla. Piénsatelo."
+  },
+  {
+    "line": 5252,
+    "event": 1709,
+    "before": "Directora: Axel, cariño, ¿tienes un momento?",
+    "after": "Director: Axel, cariño, ¿tienes un momento?"
+  },
+  {
+    "line": 5253,
+    "event": 1709,
+    "before": "Axel: Vaya, esa voz es de la directora. Tu hermano va a hablar de trabajo. ¿Podrías dejarnos un momento?",
+    "after": "Axel: Vaya, esa voz es del director. Tu hermano va a hablar de trabajo. ¿Podrías dejarnos un momento?"
+  },
+  {
+    "line": 5255,
+    "event": 1709,
+    "before": "Directora: Alégrate, Axel, cariño. ¡Te ha salido un trabajo en el cine!",
+    "after": "Director: Alégrate, Axel, cariño. ¡Te ha salido un trabajo en el cine!"
+  },
+  {
+    "line": 5257,
+    "event": 1709,
+    "before": "Directora: Anda, ¿conoces esa superproducción de acción de la que se lleva hablando unos cien años, «Makai Wars»?",
+    "after": "Director: Anda, ¿conoces esa superproducción de acción de la que se lleva hablando unos cien años, «Makai Wars»?"
+  },
+  {
+    "line": 5259,
+    "event": 1709,
+    "before": "Directora: Pero parece que no es un papel de héroe oscuro. ¿Te parece bien?",
+    "after": "Director: Pero parece que no es un papel de héroe oscuro. ¿Te parece bien?"
+  },
+  {
+    "line": 5261,
+    "event": 1709,
+    "before": "Directora: ...Ay. ¿Debería comprar ya los billetes para Veldime? ¿Qué hago...?",
+    "after": "Director: ...Ay. ¿Debería comprar ya los billetes para Veldime? ¿Qué hago...?"
+  },
+  {
+    "line": 5363,
+    "event": 1808,
+    "before": "Directora: Axel, cariño, ¿puedo pasar? Vaya, ¿dónde está tu hermanito?",
+    "after": "Director: Axel, cariño, ¿puedo pasar? Vaya, ¿dónde está tu hermanito?"
+  },
+  {
+    "line": 5365,
+    "event": 1808,
+    "before": "Directora: Perdóname. Esta vez sí que vas a ser el protagonista, sin duda alguna. Se trata de un espectáculo con cena en un hotel.",
+    "after": "Director: Perdóname. Esta vez sí que vas a ser el protagonista, sin duda alguna. Se trata de un espectáculo con cena en un hotel."
+  },
+  {
+    "line": 5367,
+    "event": 1808,
+    "before": "Directora: ...Todavía tenemos tiempo para responder a la oferta del programa de viajes. Considera también esa posibilidad.",
+    "after": "Director: ...Todavía tenemos tiempo para responder a la oferta del programa de viajes. Considera también esa posibilidad."
+  },
+  {
+    "line": 5455,
+    "event": 1908,
+    "before": "Directora: Axel, cariño... ¿Qué tal? ¿Has pensado en lo del programa de viajes?",
+    "after": "Director: Axel, cariño... ¿Qué tal? ¿Has pensado en lo del programa de viajes?"
+  },
+  {
+    "line": 5457,
+    "event": 1908,
+    "before": "Directora: Ya veo... Aparte de eso, solo tengo trabajos como este...",
+    "after": "Director: Ya veo... Aparte de eso, solo tengo trabajos como este..."
+  },
+  {
+    "line": 5458,
+    "event": 1908,
+    "before": "Axel: A ver, a ver... ¿Una visita a un hogar infantil? Je. No está mal, directora. Acepto el trabajo.",
+    "after": "Axel: A ver, a ver... ¿Una visita a un hogar infantil? Je. No está mal, director. Acepto el trabajo."
+  },
+  {
+    "line": 5459,
+    "event": 1908,
+    "before": "Directora: ¿Seguro? No serás ni un héroe ni un protagonista. Solo trabajarás para un grupito de niños.",
+    "after": "Director: ¿Seguro? No serás ni un héroe ni un protagonista. Solo trabajarás para un grupito de niños."
+  },
+  {
+    "line": 5520,
+    "event": 2004,
+    "before": "Directora: ¡Axel, cariño! ¡Tienes que abandonar a tu hermano, tal como acordamos! ¡Si no, arruinarás la escena!",
+    "after": "Director: ¡Axel, cariño! ¡Tienes que abandonar a tu hermano, tal como acordamos! ¡Si no, arruinarás la escena!"
+  },
+  {
+    "line": 5614,
+    "event": 2007,
+    "before": "Directora: Aquí estabas, Axel. Está a punto de vencerse el plazo para lo de Veldime. ¿Lo has reconsiderado?",
+    "after": "Director: Aquí estabas, Axel. Está a punto de vencerse el plazo para lo de Veldime. ¿Lo has reconsiderado?"
+  },
+  {
+    "line": 5615,
+    "event": 2007,
+    "before": "Axel: ...Oye, directora. Un héroe oscuro es quien ríe el último, sea cual sea el medio que emplee, ¿verdad?",
+    "after": "Axel: ...Oye, director. Un héroe oscuro es quien ríe el último, sea cual sea el medio que emplee, ¿verdad?"
+  },
+  {
+    "line": 5616,
+    "event": 2007,
+    "before": "Directora: Sí... Era lo que siempre solías decir.",
+    "after": "Director: Sí... Era lo que siempre solías decir."
+  },
+  {
+    "line": 5617,
+    "event": 2007,
+    "before": "Axel: ¡Bien, ya lo he decidido, directora! ¡Me voy a Veldime!",
+    "after": "Axel: ¡Bien, ya lo he decidido, director! ¡Me voy a Veldime!"
+  },
+  {
+    "line": 5618,
+    "event": 2007,
+    "before": "Directora: ¡Axel...!",
+    "after": "Director: ¡Axel...!"
+  },
+  {
+    "line": 5620,
+    "event": 2007,
+    "before": "Directora: Lo de la exclusiva está bien, pero si te apoderas de la emisión, me pondrás en un aprieto... Bueno, qué más da. [￥] Con que hayas recuperado las ganas, ya salgo ganando. Axel, ¡yo también te acompañaré en ese rodaje hasta las últimas consecuencias!",
+    "after": "Director: Lo de la exclusiva está bien, pero si te apoderas de la emisión, me pondrás en un aprieto... Bueno, qué más da. [￥] Con que hayas recuperado las ganas, ya salgo ganando. Axel, ¡yo también te acompañaré en ese rodaje hasta las últimas consecuencias!"
+  },
+  {
+    "line": 5621,
+    "event": 2007,
+    "before": "Axel: Sí, directora... ¡Volvamos a lanzar juntos unos fuegos artificiales espectaculares!",
+    "after": "Axel: Sí, director... ¡Volvamos a lanzar juntos unos fuegos artificiales espectaculares!"
+  },
+  {
+    "line": 5622,
+    "event": 2007,
+    "before": "Directora: Axel...",
+    "after": "Director: Axel..."
+  },
+  {
+    "line": 10080,
+    "event": 2003051,
+    "before": "Interlocutor no identificado (rostro 2980): Cof, cof... He de saludar a la directora...",
+    "after": "Interlocutor no identificado (rostro 2980): Cof, cof... He de saludar al director..."
+  },
+  {
+    "line": 10107,
+    "event": 2003061,
+    "before": "Interlocutor no identificado (rostro 2981): Esa directora siempre te trae trabajo, ¿verdad, hermano?",
+    "after": "Interlocutor no identificado (rostro 2981): Ese director siempre te trae trabajo, ¿verdad, hermano?"
+  },
+  {
+    "line": 10297,
+    "event": 2003509,
+    "before": "«Aquí yace la directora».",
+    "after": "«Aquí yace el director»."
+  },
+  {
+    "line": 10578,
+    "event": 2003721,
+    "before": "Axel: ¡¿Ah, directora?! ¡¿De dónde has salido?!",
+    "after": "Axel: ¡¿Ah, director?! ¡¿De dónde has salido?!"
+  },
+  {
+    "line": 10593,
+    "event": 2003723,
+    "before": "Axel: Tranquila, directora. Si despacho al enemigo de un solo golpe, no habrá problema.",
+    "after": "Axel: Calma, director. Si despacho al enemigo de un solo golpe, no habrá problema."
+  },
+  {
+    "line": 10616,
+    "event": 2003724,
+    "before": "Axel: Por supuesto, directora. Puedes consultar los atributos y el equipo enemigo cuando quieras.",
+    "after": "Axel: Por supuesto, director. Puedes consultar los atributos y el equipo enemigo cuando quieras."
+  }
+]
