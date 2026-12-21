@@ -1,5 +1,5 @@
 {
-  "version": "V91-P02",
+  "version": "V91-P03",
   "source_commit": "78b7bb58cddabf55a261a03fac6458ade3575ab2",
   "counts": {
     "total": 7812,
@@ -27,7 +27,7 @@
     "unique_system_ids": 6108,
     "section_order_matches": true,
     "selected_marker_order_matches": true,
-    "source_text_edited": false,
+    "source_text_edited": true,
     "runtime_certified": false
   },
   "sources": [
@@ -36,20 +36,20 @@
       "blob_sha": "432745937bc609b6cb23f56b2adc2e2eda58ac2f"
     },
     {
-      "path": "translation/es/revision/DISGAEA2_Game_Script_ES_DLC_V90_P09.txt",
-      "blob_sha": "0159a327a4d60a71bb2e71126865406daf6220f6"
+      "path": "translation/es/revision/DISGAEA2_Game_Script_ES_DLC_V91_P03.txt",
+      "blob_sha": "3b5d31737f1eb0dda6c0c8e966b0dd888c729880"
     },
     {
       "path": "translation/es/system/v90/SISTEMA_ES_V90_P05_A1.tsv",
       "blob_sha": "62b8097c70f31252d4384d9d3550d4cf40b1a461"
     },
     {
-      "path": "translation/es/system/v89/SISTEMA_ES_V89_A2.tsv",
-      "blob_sha": "d7cf6a679b40a5fa45cae16d623cca06c84992ef"
+      "path": "translation/es/system/v91/SISTEMA_ES_V91_P03_A2.tsv",
+      "blob_sha": "d8d017103fdf2e75261c1d4e153618b0043f0e59"
     },
     {
-      "path": "translation/es/system/v90/SISTEMA_ES_V90_P05_B.tsv",
-      "blob_sha": "28127911ad409076dcec6daae5a417ffecbd0a4f"
+      "path": "translation/es/system/v91/SISTEMA_ES_V91_P03_B.tsv",
+      "blob_sha": "453a3136da981635bd3b28171585886a8f53ef9b"
     },
     {
       "path": "translation/es/system/v90/SISTEMA_ES_V90_P06_C.tsv",
@@ -58,7 +58,7 @@
   ],
   "output_character_counts": {
     "GAME_SCRIPT_JP_MASTER.txt": 917382,
-    "GAME_SCRIPT_ES_MASTER.txt": 1605272,
-    "GAME_SCRIPT_MASTER.json": 1936881
+    "GAME_SCRIPT_ES_MASTER.txt": 1605180,
+    "GAME_SCRIPT_MASTER.json": 1936793
   }
 }

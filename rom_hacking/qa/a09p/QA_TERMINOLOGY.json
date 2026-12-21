@@ -1,0 +1,42 @@
+{
+  "master_blob": "8dcc32560219e8c4d3ff5291f1dcde363ea095e3",
+  "iso_sha256": "fcd430b2609a2db859493d7cf1469a29d08bd76fc448b355d618c1982a76b519",
+  "system_keys_verified": 4,
+  "referenced_tiburon_rows": [
+    [
+      "talk05_jp.dat",
+      938,
+      7957
+    ],
+    [
+      "talk07_jp.dat",
+      938,
+      8267
+    ],
+    [
+      "talk04_jp.dat",
+      940,
+      5202
+    ],
+    [
+      "talk04_jp.dat",
+      940,
+      5204
+    ],
+    [
+      "talk04_jp.dat",
+      940,
+      5215
+    ],
+    [
+      "talk04_jp.dat",
+      940,
+      5217
+    ]
+  ],
+  "approved_nameplate_variants": 18,
+  "broadcast_variants": 2,
+  "dlc_files": 18,
+  "dlc_variants": 5,
+  "scope": "Term-specific static regression gate; visual approvals recorded by hashes, no live runtime certification"
+}

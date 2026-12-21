@@ -1,0 +1,146 @@
+{
+  "plates": [
+    {
+      "member": "anm7710.dat",
+      "block": 0,
+      "texture": 1,
+      "native_id": 9307,
+      "sha256": "41f7132f02c91b224d2ea83645160d3c178462ee55e822c283d45c1d4d0a5e27"
+    },
+    {
+      "member": "anm8709.dat",
+      "block": 6,
+      "texture": 1,
+      "native_id": 9315,
+      "sha256": "a78e991d6c6c9269d109c66dc8a193d7ad260ae31b9e7d63cd208da6ef533438"
+    },
+    {
+      "member": "anm7211.dat",
+      "block": 0,
+      "texture": 1,
+      "native_id": 9302,
+      "sha256": "41f7132f02c91b224d2ea83645160d3c178462ee55e822c283d45c1d4d0a5e27"
+    },
+    {
+      "member": "anm8808.dat",
+      "block": 2,
+      "texture": 1,
+      "native_id": 9316,
+      "sha256": "a78e991d6c6c9269d109c66dc8a193d7ad260ae31b9e7d63cd208da6ef533438"
+    },
+    {
+      "member": "anm8609.dat",
+      "block": 3,
+      "texture": 1,
+      "native_id": 9318,
+      "sha256": "a78e991d6c6c9269d109c66dc8a193d7ad260ae31b9e7d63cd208da6ef533438"
+    },
+    {
+      "member": "anm7612.dat",
+      "block": 0,
+      "texture": 1,
+      "native_id": 9304,
+      "sha256": "41f7132f02c91b224d2ea83645160d3c178462ee55e822c283d45c1d4d0a5e27"
+    },
+    {
+      "member": "anm7411.dat",
+      "block": 7,
+      "texture": 1,
+      "native_id": 9304,
+      "sha256": "41f7132f02c91b224d2ea83645160d3c178462ee55e822c283d45c1d4d0a5e27"
+    },
+    {
+      "member": "anm7806.dat",
+      "block": 0,
+      "texture": 1,
+      "native_id": 9308,
+      "sha256": "41f7132f02c91b224d2ea83645160d3c178462ee55e822c283d45c1d4d0a5e27"
+    },
+    {
+      "member": "anm8216.dat",
+      "block": 0,
+      "texture": 1,
+      "native_id": 9311,
+      "sha256": "d1a28137c88f12c4c95b678e813d603852e843f7ccf4842ae43b6451ebc44462"
+    },
+    {
+      "member": "anm7311.dat",
+      "block": 0,
+      "texture": 1,
+      "native_id": 9303,
+      "sha256": "41f7132f02c91b224d2ea83645160d3c178462ee55e822c283d45c1d4d0a5e27"
+    },
+    {
+      "member": "anm8436.dat",
+      "block": 0,
+      "texture": 1,
+      "native_id": 9314,
+      "sha256": "03739581b1484bfbdfb5196d4da3007710b75d30c789c6343cdc2fa53a7083c7"
+    },
+    {
+      "member": "anm7510.dat",
+      "block": 0,
+      "texture": 1,
+      "native_id": 9305,
+      "sha256": "41f7132f02c91b224d2ea83645160d3c178462ee55e822c283d45c1d4d0a5e27"
+    },
+    {
+      "member": "anm8908.dat",
+      "block": 2,
+      "texture": 1,
+      "native_id": 9317,
+      "sha256": "a78e991d6c6c9269d109c66dc8a193d7ad260ae31b9e7d63cd208da6ef533438"
+    },
+    {
+      "member": "anm7911.dat",
+      "block": 1,
+      "texture": 1,
+      "native_id": 9309,
+      "sha256": "70438036a9334355b9fce3697906e33c5d20bae178ac93493fd6ff2d7570727d"
+    },
+    {
+      "member": "anm7111.dat",
+      "block": 0,
+      "texture": 1,
+      "native_id": 9301,
+      "sha256": "a78e991d6c6c9269d109c66dc8a193d7ad260ae31b9e7d63cd208da6ef533438"
+    },
+    {
+      "member": "anm8310.dat",
+      "block": 0,
+      "texture": 1,
+      "native_id": 9313,
+      "sha256": "41f7132f02c91b224d2ea83645160d3c178462ee55e822c283d45c1d4d0a5e27"
+    },
+    {
+      "member": "anm8011.dat",
+      "block": 0,
+      "texture": 1,
+      "native_id": 9310,
+      "sha256": "d1a28137c88f12c4c95b678e813d603852e843f7ccf4842ae43b6451ebc44462"
+    },
+    {
+      "member": "anm8113.dat",
+      "block": 2,
+      "texture": 1,
+      "native_id": 9311,
+      "sha256": "d1a28137c88f12c4c95b678e813d603852e843f7ccf4842ae43b6451ebc44462"
+    }
+  ],
+  "broadcast": [
+    {
+      "member": "anm7612.dat",
+      "block": 0,
+      "texture": 0,
+      "sha256": "3e3f5adda9d507f9a031f71fc2103887316de54881a79eedf936e3b6357da481",
+      "text": "Gran río Daros / EN VIVO"
+    },
+    {
+      "member": "anm7411.dat",
+      "block": 7,
+      "texture": 0,
+      "sha256": "3e3f5adda9d507f9a031f71fc2103887316de54881a79eedf936e3b6357da481",
+      "text": "Gran río Daros / EN VIVO"
+    }
+  ]
+}

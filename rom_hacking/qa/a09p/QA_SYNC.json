@@ -1,0 +1,325 @@
+{
+  "base": "17634897e593eaa317ebfc2aa44ef88be41bff01af9fca34eba4eb184c24a547",
+  "target": "fcd430b2609a2db859493d7cf1469a29d08bd76fc448b355d618c1982a76b519",
+  "credits": [
+    {
+      "member": "anm8312.dat",
+      "block": 1,
+      "texture": 3,
+      "offset": 599943760,
+      "roi": [
+        191,
+        0,
+        7,
+        20
+      ],
+      "before": "c8bf2dcc817fb69fad4a56acf2cf5caa21eb3ec25c7b271d957a7c027397c866",
+      "after": "31b75f3907363bd9796e3a7c35212d33c8fe04230046c200098e07cb564b33ea",
+      "old": "Directora",
+      "new": "Director"
+    },
+    {
+      "member": "anm8608.dat",
+      "block": 1,
+      "texture": 3,
+      "offset": 603406928,
+      "roi": [
+        191,
+        0,
+        7,
+        20
+      ],
+      "before": "c8bf2dcc817fb69fad4a56acf2cf5caa21eb3ec25c7b271d957a7c027397c866",
+      "after": "31b75f3907363bd9796e3a7c35212d33c8fe04230046c200098e07cb564b33ea",
+      "old": "Directora",
+      "new": "Director"
+    }
+  ],
+  "bank": [
+    {
+      "marker": 498,
+      "bank_offset": 1690080,
+      "width_offset": 3720289,
+      "width_before": 139,
+      "width_after": 148,
+      "old": "Gran explosión de Usagi",
+      "new": "Gran explosión de Conejo"
+    },
+    {
+      "marker": 1036,
+      "bank_offset": 1750336,
+      "width_offset": 3720962,
+      "width_before": 139,
+      "width_after": 148,
+      "old": "Diario ilustrado de Usagi",
+      "new": "Diario ilustrado de Conejo"
+    }
+  ],
+  "system_start": {
+    "before": "7e3bf7514de58b004896abd11d97e7c5782b618dba341d29b99604a0c8cfd53a",
+    "after": "cf74d77d2bbbf476b977ad2110e45a3d89ccff46ceb6fb17bf97a97a73ba545d",
+    "decompressed_member": "mitem.dat",
+    "record": 492,
+    "field": 1,
+    "extent_preserved": true,
+    "other_members_unchanged": true
+  },
+  "dlc": [
+    {
+      "file": "DL_JP_00.EDAT",
+      "old": "bf692aba029c7bf468f3c385d458bb8be3f2e1a7fcd7a46f1357fccfe5c2db6f",
+      "new": "fa1721c873ab2fb01cb627d2fcb43276bec2e9acb7fc46841b1ea85bcdc21ab5",
+      "start": {
+        "before": "4b93b4b19aa7074e8b56512dda00a86983bd2c1bd6b66eb0124558a843d1e43c",
+        "after": "5b4a24ff55df3df3c2cc6b1d40303c5128c757586ff019ba4876f068f61a2adb",
+        "decompressed_member": "mitem.dat",
+        "record": 492,
+        "field": 1,
+        "extent_preserved": true,
+        "other_members_unchanged": true
+      }
+    },
+    {
+      "file": "DL_JP_01.EDAT",
+      "old": "bf692aba029c7bf468f3c385d458bb8be3f2e1a7fcd7a46f1357fccfe5c2db6f",
+      "new": "fa1721c873ab2fb01cb627d2fcb43276bec2e9acb7fc46841b1ea85bcdc21ab5",
+      "start": {
+        "before": "4b93b4b19aa7074e8b56512dda00a86983bd2c1bd6b66eb0124558a843d1e43c",
+        "after": "5b4a24ff55df3df3c2cc6b1d40303c5128c757586ff019ba4876f068f61a2adb",
+        "decompressed_member": "mitem.dat",
+        "record": 492,
+        "field": 1,
+        "extent_preserved": true,
+        "other_members_unchanged": true
+      }
+    },
+    {
+      "file": "DL_JP_02.EDAT",
+      "old": "bf692aba029c7bf468f3c385d458bb8be3f2e1a7fcd7a46f1357fccfe5c2db6f",
+      "new": "fa1721c873ab2fb01cb627d2fcb43276bec2e9acb7fc46841b1ea85bcdc21ab5",
+      "start": {
+        "before": "4b93b4b19aa7074e8b56512dda00a86983bd2c1bd6b66eb0124558a843d1e43c",
+        "after": "5b4a24ff55df3df3c2cc6b1d40303c5128c757586ff019ba4876f068f61a2adb",
+        "decompressed_member": "mitem.dat",
+        "record": 492,
+        "field": 1,
+        "extent_preserved": true,
+        "other_members_unchanged": true
+      }
+    },
+    {
+      "file": "DL_JP_03.EDAT",
+      "old": "bf692aba029c7bf468f3c385d458bb8be3f2e1a7fcd7a46f1357fccfe5c2db6f",
+      "new": "fa1721c873ab2fb01cb627d2fcb43276bec2e9acb7fc46841b1ea85bcdc21ab5",
+      "start": {
+        "before": "4b93b4b19aa7074e8b56512dda00a86983bd2c1bd6b66eb0124558a843d1e43c",
+        "after": "5b4a24ff55df3df3c2cc6b1d40303c5128c757586ff019ba4876f068f61a2adb",
+        "decompressed_member": "mitem.dat",
+        "record": 492,
+        "field": 1,
+        "extent_preserved": true,
+        "other_members_unchanged": true
+      }
+    },
+    {
+      "file": "DL_JP_04.EDAT",
+      "old": "bf692aba029c7bf468f3c385d458bb8be3f2e1a7fcd7a46f1357fccfe5c2db6f",
+      "new": "fa1721c873ab2fb01cb627d2fcb43276bec2e9acb7fc46841b1ea85bcdc21ab5",
+      "start": {
+        "before": "4b93b4b19aa7074e8b56512dda00a86983bd2c1bd6b66eb0124558a843d1e43c",
+        "after": "5b4a24ff55df3df3c2cc6b1d40303c5128c757586ff019ba4876f068f61a2adb",
+        "decompressed_member": "mitem.dat",
+        "record": 492,
+        "field": 1,
+        "extent_preserved": true,
+        "other_members_unchanged": true
+      }
+    },
+    {
+      "file": "DL_JP_05.EDAT",
+      "old": "6e1d8475a15a624f47bc41e3784efef45d5106638579c557f34dc6e93c7fb6e0",
+      "new": "136ff2d56bbdb887a0a4016bcef5e746d74bf8cbbfc6f7f3484d87a5fba26207",
+      "start": {
+        "before": "e66f897f6166c2df890297ad70c767b645e55c155f73fa60663b215b58430a00",
+        "after": "cb31bc5210aa17b0da338a57c4cd533a5edca58824289f65eed9fc6df8e739ff",
+        "decompressed_member": "mitem.dat",
+        "record": 492,
+        "field": 1,
+        "extent_preserved": true,
+        "other_members_unchanged": true
+      }
+    },
+    {
+      "file": "DL_JP_06.EDAT",
+      "old": "6e1d8475a15a624f47bc41e3784efef45d5106638579c557f34dc6e93c7fb6e0",
+      "new": "136ff2d56bbdb887a0a4016bcef5e746d74bf8cbbfc6f7f3484d87a5fba26207",
+      "start": {
+        "before": "e66f897f6166c2df890297ad70c767b645e55c155f73fa60663b215b58430a00",
+        "after": "cb31bc5210aa17b0da338a57c4cd533a5edca58824289f65eed9fc6df8e739ff",
+        "decompressed_member": "mitem.dat",
+        "record": 492,
+        "field": 1,
+        "extent_preserved": true,
+        "other_members_unchanged": true
+      }
+    },
+    {
+      "file": "DL_JP_07.EDAT",
+      "old": "6e1d8475a15a624f47bc41e3784efef45d5106638579c557f34dc6e93c7fb6e0",
+      "new": "136ff2d56bbdb887a0a4016bcef5e746d74bf8cbbfc6f7f3484d87a5fba26207",
+      "start": {
+        "before": "e66f897f6166c2df890297ad70c767b645e55c155f73fa60663b215b58430a00",
+        "after": "cb31bc5210aa17b0da338a57c4cd533a5edca58824289f65eed9fc6df8e739ff",
+        "decompressed_member": "mitem.dat",
+        "record": 492,
+        "field": 1,
+        "extent_preserved": true,
+        "other_members_unchanged": true
+      }
+    },
+    {
+      "file": "DL_JP_08.EDAT",
+      "old": "6e1d8475a15a624f47bc41e3784efef45d5106638579c557f34dc6e93c7fb6e0",
+      "new": "136ff2d56bbdb887a0a4016bcef5e746d74bf8cbbfc6f7f3484d87a5fba26207",
+      "start": {
+        "before": "e66f897f6166c2df890297ad70c767b645e55c155f73fa60663b215b58430a00",
+        "after": "cb31bc5210aa17b0da338a57c4cd533a5edca58824289f65eed9fc6df8e739ff",
+        "decompressed_member": "mitem.dat",
+        "record": 492,
+        "field": 1,
+        "extent_preserved": true,
+        "other_members_unchanged": true
+      }
+    },
+    {
+      "file": "DL_JP_09.EDAT",
+      "old": "9f432f3e9ae77ba05ca7cb8b48f07b592b89702d28bdf83622ef9959905abba4",
+      "new": "923dd0d800856096f023a14d64a820cfdaa116176932280a330fa1ac627f5191",
+      "start": {
+        "before": "970213622a2a48afd4ba637aa459a086ca98fcfef9e3e53a871d0c645de913ad",
+        "after": "a4df88dceddcccac693783618a05d510d5303b833e2dc24f781ceaf9b3c94536",
+        "decompressed_member": "mitem.dat",
+        "record": 492,
+        "field": 1,
+        "extent_preserved": true,
+        "other_members_unchanged": true
+      }
+    },
+    {
+      "file": "DL_JP_10.EDAT",
+      "old": "9f432f3e9ae77ba05ca7cb8b48f07b592b89702d28bdf83622ef9959905abba4",
+      "new": "923dd0d800856096f023a14d64a820cfdaa116176932280a330fa1ac627f5191",
+      "start": {
+        "before": "970213622a2a48afd4ba637aa459a086ca98fcfef9e3e53a871d0c645de913ad",
+        "after": "a4df88dceddcccac693783618a05d510d5303b833e2dc24f781ceaf9b3c94536",
+        "decompressed_member": "mitem.dat",
+        "record": 492,
+        "field": 1,
+        "extent_preserved": true,
+        "other_members_unchanged": true
+      }
+    },
+    {
+      "file": "DL_JP_11.EDAT",
+      "old": "9f432f3e9ae77ba05ca7cb8b48f07b592b89702d28bdf83622ef9959905abba4",
+      "new": "923dd0d800856096f023a14d64a820cfdaa116176932280a330fa1ac627f5191",
+      "start": {
+        "before": "970213622a2a48afd4ba637aa459a086ca98fcfef9e3e53a871d0c645de913ad",
+        "after": "a4df88dceddcccac693783618a05d510d5303b833e2dc24f781ceaf9b3c94536",
+        "decompressed_member": "mitem.dat",
+        "record": 492,
+        "field": 1,
+        "extent_preserved": true,
+        "other_members_unchanged": true
+      }
+    },
+    {
+      "file": "DL_JP_12.EDAT",
+      "old": "9f432f3e9ae77ba05ca7cb8b48f07b592b89702d28bdf83622ef9959905abba4",
+      "new": "923dd0d800856096f023a14d64a820cfdaa116176932280a330fa1ac627f5191",
+      "start": {
+        "before": "970213622a2a48afd4ba637aa459a086ca98fcfef9e3e53a871d0c645de913ad",
+        "after": "a4df88dceddcccac693783618a05d510d5303b833e2dc24f781ceaf9b3c94536",
+        "decompressed_member": "mitem.dat",
+        "record": 492,
+        "field": 1,
+        "extent_preserved": true,
+        "other_members_unchanged": true
+      }
+    },
+    {
+      "file": "DL_JP_13.EDAT",
+      "old": "0932e2ce9e1d3480feb4d11bba97d281e2824c465ff443838aa57760fef5f2f7",
+      "new": "bbc402f96a90d112ef423b0f088ad96d6157801dd743b264cfcf24c99f6afcaa",
+      "start": {
+        "before": "b0f2f8ea3502e1e4750c239a730329cb26556208ce67875da89c600faa0e47eb",
+        "after": "df455e245b48a8d74fa70b03784e222200de4eef441ffce5688824116bf30909",
+        "decompressed_member": "mitem.dat",
+        "record": 492,
+        "field": 1,
+        "extent_preserved": true,
+        "other_members_unchanged": true
+      }
+    },
+    {
+      "file": "DL_JP_14.EDAT",
+      "old": "0932e2ce9e1d3480feb4d11bba97d281e2824c465ff443838aa57760fef5f2f7",
+      "new": "bbc402f96a90d112ef423b0f088ad96d6157801dd743b264cfcf24c99f6afcaa",
+      "start": {
+        "before": "b0f2f8ea3502e1e4750c239a730329cb26556208ce67875da89c600faa0e47eb",
+        "after": "df455e245b48a8d74fa70b03784e222200de4eef441ffce5688824116bf30909",
+        "decompressed_member": "mitem.dat",
+        "record": 492,
+        "field": 1,
+        "extent_preserved": true,
+        "other_members_unchanged": true
+      }
+    },
+    {
+      "file": "DL_JP_15.EDAT",
+      "old": "0932e2ce9e1d3480feb4d11bba97d281e2824c465ff443838aa57760fef5f2f7",
+      "new": "bbc402f96a90d112ef423b0f088ad96d6157801dd743b264cfcf24c99f6afcaa",
+      "start": {
+        "before": "b0f2f8ea3502e1e4750c239a730329cb26556208ce67875da89c600faa0e47eb",
+        "after": "df455e245b48a8d74fa70b03784e222200de4eef441ffce5688824116bf30909",
+        "decompressed_member": "mitem.dat",
+        "record": 492,
+        "field": 1,
+        "extent_preserved": true,
+        "other_members_unchanged": true
+      }
+    },
+    {
+      "file": "DL_JP_16.EDAT",
+      "old": "0932e2ce9e1d3480feb4d11bba97d281e2824c465ff443838aa57760fef5f2f7",
+      "new": "bbc402f96a90d112ef423b0f088ad96d6157801dd743b264cfcf24c99f6afcaa",
+      "start": {
+        "before": "b0f2f8ea3502e1e4750c239a730329cb26556208ce67875da89c600faa0e47eb",
+        "after": "df455e245b48a8d74fa70b03784e222200de4eef441ffce5688824116bf30909",
+        "decompressed_member": "mitem.dat",
+        "record": 492,
+        "field": 1,
+        "extent_preserved": true,
+        "other_members_unchanged": true
+      }
+    },
+    {
+      "file": "DL_JP_17.EDAT",
+      "old": "26825a4e755a68009438e99adfda345510ce2fd48880923ffc170b157222f292",
+      "new": "4e04edcb1af8fe447c011fcac20bda6127de33a8720ff4a852378619688e0675",
+      "start": {
+        "before": "6002ca3b859a6e9dcaa57c1722a2b4ed5b4b1a60d5521533213ba6a7d52c4410",
+        "after": "225b03d8872a9f8423874e4e5bc9c32385729298a631c404e7067c7a96ccf976",
+        "decompressed_member": "mitem.dat",
+        "record": 492,
+        "field": 1,
+        "extent_preserved": true,
+        "other_members_unchanged": true
+      }
+    }
+  ],
+  "dlc_unique_variants": 5,
+  "all_other_iso_files_preserved": true,
+  "all_other_dlc_members_preserved": true,
+  "runtime_certified": false
+}

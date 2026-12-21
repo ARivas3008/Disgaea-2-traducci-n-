@@ -1,11 +1,36 @@
-# V91-P02 — Game Script maestro
+# V91-P03 — Game Script maestro
 
-Inventario editorial de Disgaea 2 PORTABLE (ULJS00183), consolidado sin reescritura de V90-P09 y los cuatro TSV definitivos. [Español](GAME_SCRIPT_ES_MASTER.txt) · [Japonés](GAME_SCRIPT_JP_MASTER.txt) · [JSON bilingüe](GAME_SCRIPT_MASTER.json) · [Auditoría](QA_MASTER.json).
+Consolidación determinista del inventario V91-P02 más las 79 correcciones
+editoriales de A09L y tres correcciones terminológicas en sistema.
+Se mantienen 1.704 registros narrativos (1.584 base + 120 DLC) y 6.108
+de sistema (5.973 base + 135 DLC): 7.812 registros en total.
+El japonés original, las claves, controles y orden de registros no cambian.
 
-1.584 bloques de narrativa base + 120 DLC + 6.108 entradas de sistema (5.973 base, 135 DLC) = 7.812 registros. Se conservan 154 secciones, incluidas 13 sin diálogo independiente confirmado y EXTRA sin reclasificación. Sistema ordenado por ámbito y recurso (28 recursos). Se conservan encabezados, variantes, offsets, estados, notas, saltos y texto de origen. JSON es el inventario bilingüe estructurado; los TXT son vistas de lectura de la misma entrega.
+- [Español](GAME_SCRIPT_ES_MASTER.txt)
+- [Japonés](GAME_SCRIPT_JP_MASTER.txt)
+- [JSON bilingüe](GAME_SCRIPT_MASTER.json)
+- [Auditoría](QA_MASTER.json)
+
+## Terminología vinculante
+
+ウサギ / うさぎ: Conejo. ウサギさん: Señor Conejo en diálogo; cuando
+el rótulo original no contiene honorífico, Conejo.
+サメ: Tiburón; サメさん: Señor Tiburón. No trasladar Usagi, Sammy
+ni Shark de la edición inglesa. Pleinair y Axel se mantienen.
+El nombre distinto サメド (Samed) no se sustituye por coincidencia parcial.
+Los tres registros de sistema base antes inconsistentes son
+magic.dat 223 campo 0 y mitem.dat 492 campos 0/1.
+Las 79 correcciones A09L se reaplican exactamente desde su archivo
+editorial de overrides, sin reinterpretación.
 
 ## Reproducción
-Desde la raíz: `node script/master/build_master.mjs . script/master`. El generador verifica las seis fuentes fijadas por blob SHA-1, reconstruye exactamente sus textos y verifica cardinalidad, claves únicas y secuencia de marcadores narrativos seleccionados. Para próximas revisiones, actualizar fuentes fijadas y regenerar; no editar las tres representaciones de forma independiente.
 
-## Límites
-Cobertura del inventario recuperado, no de todos los textos posibles del juego. Se mantienen los estados provisionales de las tablas, sin reinterpretarlos como validación binaria. Los offsets son de origen. No incluye imágenes, vídeos, candidatos no confirmados ni comandos sin interpretar. No se certifica la reinserción ni PPSSPP.
+Desde la raíz: `node script/master/build_master.mjs . script/master`.
+Las seis fuentes están fijadas por blob SHA-1. Source_commit identifica
+el punto histórico de partida; las nuevas fuentes V91-P03 fijadas
+por hash incorporan los cambios posteriores. Las vistas se regeneran
+con el JSON; no se editan de forma independiente.
+
+Verificar los artefactos acumulativos con el guard de
+`rom_hacking/qa/a09p`. El máster es inventario editorial recuperado;
+no certifica todos los recursos gráficos ni la ejecución en PPSSPP.

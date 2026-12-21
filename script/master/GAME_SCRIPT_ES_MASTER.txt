@@ -1,5 +1,5 @@
 DISGAEA 2 PORTABLE — GAME SCRIPT MAESTRO ESPAÑOL
-V91-P02 | ULJS00183 | 1704 + 6108 = 7812
+V91-P03 | ULJS00183 | 1704 + 6108 = 7812
 Inventario editorial recuperado. No es un formato de reinserción binaria. Las atribuciones y los estados de origen se conservan.
 
 DISGAEA 2 PORTABLE
@@ -855,9 +855,9 @@ Rozalin: ¿Apelar a la fuerza de voluntad en los tiempos que corren? Quién dir�
 [Evento 109 | talk01_jp.dat | registro 944 | 0x2D9EB | 1 ocurrencia]
 Axel: ...Hemos llegado al remoto mundo de Veldime, donde, según se dice, acechan héroes feroces... ¡Peeero! Lo que nos aguardaba aquí era, ¡quién lo diría!, ¡una trampa espantosa! ¡Cuidado! ¡Un rayo invisible! ¡Sin duda es un ataque de esos héroes que han detectado la presencia de este gran héroe oscuro! ¡Hiyááá! ¡Miren, miren! ¡He esquivado con elegancia el rayo invisible! ¡No estoy mintiendo, ¿eh?!
 Interlocutor no identificado: ¡¡¡Cooooorte!!!
-Directora: ¡Axel, cariño! ¿Cuántas veces tengo que decírtelo? ¡Este es un programa de viajes! ¡Un programa de viajes no necesita escenas de acción! ¡Ni trampas ni enemigos!
-Axel: Pero, mujer... Ya que sale una estrella como yo, seguro que los espectadores esperan ver las espléndidas hazañas del héroe oscuro.
-Directora: ¡Idiota! ¡Nadie espera nada de ti! ¡La época en que triunfabas como héroe oscuro terminó hace muchísimo!
+Director: ¡Axel, cariño! ¿Cuántas veces tengo que decírtelo? ¡Este es un programa de viajes! ¡Un programa de viajes no necesita escenas de acción! ¡Ni trampas ni enemigos!
+Axel: Pero, oye... Ya que sale una estrella como yo, seguro que los espectadores esperan ver las espléndidas hazañas del héroe oscuro.
+Director: ¡Idiota! ¡Nadie espera nada de ti! ¡La época en que triunfabas como héroe oscuro terminó hace muchísimo!
 Adell: ¿Eh? ¿Y esos quiénes son?
 Rozalin: Es aquel. Ese caballero rubio es el rey demonio Zenon. Mi padre.
 Adell: ¡¿C-cómo?! ¿De verdad? ...Pues parece demasiado joven. ¿No te parece que cuesta un poco creerlo?
@@ -866,7 +866,7 @@ Adell: ¡N-no digas tonterías! ¡Darle la espalda al enemigo va en contra de mi
 Rozalin: ¿Puedes vencer? Tu adversario es un rey demonio conocido como el Dios de los Reyes Demonio.
 Adell: ¡No perderé! ¡Tengo una familia que proteger!
 Rozalin: (Este hombre... En verdad aprecia mucho a su familia.) (Si tanto la aprecia, en lugar de librar una batalla temeraria, debería esconderse junto a todos ellos...) (Nada habrá conseguido si muere. ¡Qué insensato...!) (Combatir es, ciertamente, algo muy triste...)
-Axel: ¡Mira, directora! ¡Hasta en este rincón perdido tengo admiradores! ¡Mi época durará eternamente! Hola, muchachos. ¿Quieren un autógrafo del gran Axel?
+Axel: ¡Mira, director! ¡Hasta en este rincón perdido tengo admiradores! ¡Mi época durará eternamente! Hola, muchachos. ¿Quieren un autógrafo del gran Axel?
 Adell: ¡No quiero tu autógrafo! ¡Lo que quiero es tu vida!
 Axel: ...¿Eh? ¿Esto es una cámara oculta?
 
@@ -1093,13 +1093,13 @@ Rozalin: (Je, je... Ahora somos dos contra uno. El día de tu muerte se aproxima
 
 [Evento 207 | talk02_jp.dat | registro 932 | 0x2BC18 | 1 ocurrencia]
 Axel: No será un hotel turístico de superlujo, pero supongo que es mejor que dormir a la intemperie. Vaya rodaje emocionante: ¡nos ataca de repente un desconocido! Aunque ese tipo tuvo mucha suerte de salir con vida. Si tan solo hubiera estado mentalmente preparado, habría desatado mi mortífera técnica aérea...
-Directora: ¡Axel, cariño, es terrible! ¡Parece que nos han dado por muertos después de que nos atacara ese desconocido...!
+Director: ¡Axel, cariño, es terrible! ¡Parece que nos han dado por muertos después de que nos atacara ese desconocido...!
 Axel: ¡¿CÓÓÓMO DICES?!
-Directora: ¿En qué momento habrán tergiversado tanto la historia? Aunque llamo a la cadena, no hacen más que insistir en que «esos están muertos». No hay manera de razonar con ellos. A lo mejor los de la cadena han aprovechado para deshacerse de nosotros...
+Director: ¿En qué momento habrán tergiversado tanto la historia? Aunque llamo a la cadena, no hacen más que insistir en que «esos están muertos». No hay manera de razonar con ellos. A lo mejor los de la cadena han aprovechado para deshacerse de nosotros...
 Axel: ¡N-no puede ser! ¡Soy un héroe oscuro superpopular!
-Directora: ¡Por eso te lo dije! ¡Tu época ya ha terminado...!
+Director: ¡Por eso te lo dije! ¡Tu época ya ha terminado...!
 Axel: ¡Eso no puede ser! ¡Tengo decidido que el episodio final del gran héroe oscuro Axel será mucho más espectacular!
-Directora: Axel, cariño...
+Director: Axel, cariño...
 Axel: ¡El héroe oscuro nunca muere! ¡Transmitiré a todo el mundo demoníaco la noticia de que sigo vivo y protagonizaré un regreso triunfal!
 Tink: Ah, conque el señor Adell invocó a la princesa. ...De todos modos, hay que ser un caballero muy audaz para pretender derrotar al señor Zenon.
 (Alteza, alteza. ¿Sabe que este hombre es un idiota de calibre Big Magnum? ¿Está segura de que puede seguir en compañía de alguien así?)
@@ -1124,7 +1124,7 @@ Hombre enmascarado: ...Como ordenéis, majestad...
 Axel: ¡Argh! ¡El atacante de ayer!
 Adell: ...¿A quién llamas atacante? No hables de mí como si fuera un delincuente.
 Axel: ¡N-no te acerques más! ¡No entres en mi territorio sin permiso!
-Directora: ¡Reacciona, Axel, cariño! ¡¿No eres un héroe oscuro?!
+Director: ¡Reacciona, Axel, cariño! ¡¿No eres un héroe oscuro?!
 Axel: ¡Ah, es verdad! ¡Soy el héroe oscuro! ¡La admiración de todos, nuestra pesadilla! ...Aunque eso de que se me dé mal la acción es mi pequeño defecto.
 Adell: Ah, vaya. Así que eres un cómico.
 Axel: ¡No soy un cómico! ¡Soy un héroe oscuro! ¡Y uno de categoría excepcional! ¡S-si te enemistas conmigo, los espectadores no se quedarán de brazos cruzados! ¡Nos inundarán las llamadas de protesta de las amas de casa!
@@ -1135,19 +1135,19 @@ Rozalin: ¡No te hagas el desentendido! ¡Mi nombre es Rozalin! ¡Soy, ni más n
 Axel: ¡¿L-la hija única del rey demonio Zenon?!
 Rozalin: Hum. ¿Qué dices? ¿Te he infundido temor? Si vas a suplicar por tu vida, este es el momento.
 Axel: Y-ya, ya... ¡¡¡¡¡ESTO ES LO QUE BUSCABA!!!
-Interlocutor no identificado [probablemente Axel]: ¡Esto, esto! ¡Esto es lo que necesitamos, directora!
-Directora: ¿Q-qué quieres decir, Axel, cariño?
+Interlocutor no identificado [probablemente Axel]: ¡Esto, esto! ¡Esto es lo que necesitamos, director!
+Director: ¿Q-qué quieres decir, Axel, cariño?
 Axel: ¡Una hermosa jovencita demonio cautiva en un palacio en ruinas! ¡Ella es Rozalin, la hija única del rey demonio Zenon! ¡Y quien la rescatará de las garras de un malhechor y le sacará al rey demonio Zenon una cuantiosa recompensa no será otro que el célebre héroe oscuro Axel! ¿Qué les parece? ¡Un guion de primera, ¿no?! ¡El marco perfecto para mi regreso triunfal! ¡Con esta exclusiva tenemos asegurada la emisión en todo el mundo demoníaco! ¡Y de paso demostraremos que seguimos vivos!
-Directora: Pero, Axel, cariño, se te dan mal las escenas de acción, ¿verdad?
+Director: Pero, Axel, cariño, se te dan mal las escenas de acción, ¿verdad?
 Axel: Idiota... ¿No ves que soy un héroe oscuro? Cierra la boca y prepárate para ver la mejor acción de tu vida.
-Directora: Axel, cariño... Eres increíble...
+Director: Axel, cariño... Eres increíble...
 Tink: Ay, qué desagradable. Por culpa de demonios tan idiotas como estos, los prejuicios contra los demonios nunca desaparecen.
 Rozalin: Me gustaría que tu otra personalidad oyera esas palabras...
 Adell: ...Caray. Mientras perdemos el tiempo en un lugar como este, puede que la maldición de Zenon se esté haciendo más fuerte... Si por haberme enredado con esta panda de idiotas mi familia acaba convirtiéndose en verdaderos demonios, sería una desgracia insoportable...
 
 [Evento 210 | talk02_jp.dat | registro 938 | 0x2CF59 | 1 ocurrencia]
-Axel: ...D-directora. ¿Conseguiste buenas tomas?
-Directora: Sí, perfectas. [￥]
+Axel: ...D-director. ¿Conseguiste buenas tomas?
+Director: Sí, perfectas. [￥]
 Axel: Ya veo... Estoy deseando ver el programa de esta noche... [Se desploma.]
 Rozalin: Hum. Es el castigo por atacar el palacio de mi padre. Reflexiona seriamente sobre lo que has hecho.
 Adell: Tú... te has olvidado por completo de nuestro objetivo inicial, ¿verdad? ¿No ibas a llevarme hasta el rey demonio Zenon?
@@ -1517,11 +1517,11 @@ Señor Conejo: Es la hora de las noticias. Comenzamos con los temas destacados d
 Texto en pantalla [inferido]: [En blanco]
 Señor Conejo: ¡Nuestro programa centra toda su atención en Veldime, que está en boca de todos! ¿Se descubrirá el verdadero rostro del rey demonio Zenon, envuelto en un velo de misterio durante un millón de años? ¿Quién acabará con la leyenda de la supremacía de Zenon? A todas las deidades demoníacas y reyes demonio que nos están viendo: ¿por qué no desafían a la leyenda?
 Axel: ¡¿Qué demonios significa esto?! ¡Conseguí esa información jugándome el pellejo! ¿Por qué no mencionan mi nombre ni una sola vez? ¡¿Qué va a ser de mi glorioso regreso?! ¡Fui yo quien puso en marcha todo esto! ¡Yo hice que Veldime se pusiera de moda! ¡¿Por qué me ignoran?!
-Directora: Los de la cadena nos han tendido una trampa en toda regla... Lo he comprobado: tampoco nos han ingresado los honorarios que nos prometieron. Y si llamo, se hacen los desentendidos.
+Director: Los de la cadena nos han tendido una trampa en toda regla... Lo he comprobado: tampoco nos han ingresado los honorarios que nos prometieron. Y si llamo, se hacen los desentendidos.
 Axel: N-no puede ser... ¿Pretenden que me pudra en este planeta? ¿Que me pudra yo, el gran héroe oscuro Axel...?
-Directora: Eso parece. Si los de la cadena no vienen a recogernos, no tenemos forma de volver...
+Director: Eso parece. Si los de la cadena no vienen a recogernos, no tenemos forma de volver...
 Axel: ...¡No! ¡No pienso rendirme! ¡Soy Axel, el héroe oscuro! ¡Volveré, por los medios que sean!
-Directora: Axel, cariño...
+Director: Axel, cariño...
 Axel: ¡Tengo un motivo por el que debo regresar! ¡Tengo un lugar al que debo volver!
 
 ========================================================================
@@ -1765,7 +1765,7 @@ Taro: Oye, yo también soy importante. La princesa, la hija única del rey demon
 Hanako: Taro, ¿de verdad quieres ser vasallo de Rozalín? ¡Qué tonto!
 Taro: ¿Por qué soy tonto? ¡La princesa es increíble! ¡Es importantísima!
 Axel: Ya, ya. Si van a pelearse entre hermanos, yo seré el árbitro. ¡Venga, peleen cuanto quieran!
-Directora: Axel, cariño, perdona la espera. Ya he comprado los dulces.
+Director: Axel, cariño, perdona la espera. Ya he comprado los dulces.
 Hanako: ¡Aaah! ¡Taro, esa barrita de chocolate con carne cruda es mi favorita! ¡Dámela!
 Taro: ¡No, no! ¡A mí también me encanta!
 Axel: ¡Eh, eh! ¡Si quieren algo, quítenselo por la fuerza! Y si no pueden conseguirlo por la fuerza, usen la cabeza. ¡Eso es ser un demonio!
@@ -1980,13 +1980,13 @@ Rozalin: Je, je, je. Para Hanako, eres un hermano del que se siente orgullosa.
 ========================================================================
 
 [Evento 504 | talk05_jp.dat | registro 926 | 0x2AA0A | 1 ocurrencia]
-Directora: Vámonos ya, Axel, cariño. Este rodaje ha sido un fracaso. Empecemos de nuevo. Seguro que hay otras formas de comunicar a todo el mundo demoníaco que seguimos vivos. No te rindas. Sigamos intentándolo.
+Director: Vámonos ya, Axel, cariño. Este rodaje ha sido un fracaso. Empecemos de nuevo. Seguro que hay otras formas de comunicar a todo el mundo demoníaco que seguimos vivos. No te rindas. Sigamos intentándolo.
 Axel: ...¿Qué debo hacer? ¿Qué debo hacer como héroe oscuro?
-Directora: Axel, cariño...
+Director: Axel, cariño...
 Axel: Los golpes bajos y los montajes televisivos forman parte de mi repertorio. Haría cualquier cosa para demostrar a los espectadores que sigo vivo. ¡Pero no tenía intención de hacer daño a unos mocosos tan pequeños...!
-Directora: Eso dices, pero los tomaste como rehenes.
+Director: Eso dices, pero los tomaste como rehenes.
 Axel: ¡Eso es otra cosa! ¡De todos modos, me voy!
-Directora: ¿Q-que te vas? ¿Adónde? ¿A hacer qué?
+Director: ¿Q-que te vas? ¿Adónde? ¿A hacer qué?
 Axel: ¡Para seguir siendo quien soy! ¡Tengo que irme! ¡¡Eh, taxi!!
 Adell: ¡¿Hm?!
 Hanako: ¿Qué pasa, hermano?
@@ -2157,7 +2157,7 @@ Señor Conejo: Pueden ganar el torneo y hacerse un nombre, o bien desafiar al re
 Interlocutor no identificado (rostro 6330): ...
 Señor Conejo: A continuación, la sección del concurso de preguntas «Salto a la cima». ¿Habrá un vuelco de última hora? No se lo pierdan.
 Axel: ¡¡¡Nooooo!!! ¡¡La gran exclusiva que conseguí jugándome la vida no sale por ninguna parte!!
-Directora: Los de la cadena... Parece que han decidido ignorarnos por completo. ¿Tendrán algún problema si se descubre que seguimos vivos...?
+Director: Los de la cadena... Parece que han decidido ignorarnos por completo. ¿Tendrán algún problema si se descubre que seguimos vivos...?
 Axel: ¡Pues entonces demostraré que seguimos vivos por los medios que sean! ¡Ya lo verán! ¡¡El glorioso regreso del héroe oscuro!!
 
 ========================================================================
@@ -2273,8 +2273,8 @@ Axel: Je, je. ¡Soy el presentador y árbitro del torneo! ¡En otras palabras, s
 Rozalin: ¡¿Q-qué dices?!
 Axel: El propio rey demonio Zenon me pidió personalmente que el celebérrimo héroe oscuro, el gran Axel, presentara el torneo. Qué dura es la vida de una celebridad.
 Adell: ¿El propio rey demonio Zenon? ...Me huele a mentira.
-Directora: En realidad, se postró ante los subordinados del rey demonio Zenon y les suplicó: «¡Haré cualquier cosa, pero contrátenme!». También corren rumores de que se retransmitirá por televisión. Está desesperado por volver a salir en pantalla.
-Axel: ¡¡Aaargh!! ¡¡N-no lo cuentes, directora!! ¡¿Qué haremos si los niños pierden sus ilusiones por revelar los secretos del mundo de los adultos?!
+Director: En realidad, se postró ante los subordinados del rey demonio Zenon y les suplicó: «¡Haré cualquier cosa, pero contrátenme!». También corren rumores de que se retransmitirá por televisión. Está desesperado por volver a salir en pantalla.
+Axel: ¡¡Aaargh!! ¡¡N-no lo cuentes, director!! ¡¿Qué haremos si los niños pierden sus ilusiones por revelar los secretos del mundo de los adultos?!
 Adell: No creo que nadie haya depositado nunca ilusiones ni esperanzas en ti...
 Axel: ¡¿Qué?! ¡¿Crees que puedes hablarme de esa manera en este coliseo?! ¡Entonces te daré una lección! ¡¡¡Que comience ahora mismo la primera ronda!!!
 Adell: ¡¿Q-qué?! ¿La primera ronda sin más explicaciones?
@@ -2811,18 +2811,18 @@ Axel: ¡¡El adversario de la final no es otro que el gran Axel!!
 Adell: ¿P-por qué eres tú nuestro adversario en la final?
 Axel: ¡Les dije que en este torneo yo soy el dios! ¡He descalificado a los verdaderos finalistas por decisión arbitraria y personal!
 Adell: B-bueno, eso da igual, pero... ¿Confías en poder vencernos?
-Axel: ¡Idiota! ¡¡Claro que no!! Como por más que espero no viene ninguna televisión a retransmitir el torneo, ¡no he tenido más remedio que decidir grabarlo nosotros mismos! ¡Directora! ¡Señores figurantes!
-Directora: ¡Todo está perfectamente preparado, Axel, cariño!
+Axel: ¡Idiota! ¡¡Claro que no!! Como por más que espero no viene ninguna televisión a retransmitir el torneo, ¡no he tenido más remedio que decidir grabarlo nosotros mismos! ¡Director! ¡Señores figurantes!
+Director: ¡Todo está perfectamente preparado, Axel, cariño!
 Axel: ¡Ahora solo queda procurar que no me hagan daño! ¡No se ensañen conmigo!
 Rozalin: Resulta hasta refrescante que haya perdido todo el pudor de esa manera.
 Adell: Tanto esfuerzo para llegar a una final como esta. Esto empieza a parecerme ridículo...
 Axel: ¡La victoria o la derrota han dejado de tener significado para mí! ¡Lucharé únicamente para llamar la atención! ¡Técnica mortal! ¡¡MODO SUPREMO INVENCIBLE!! (Mentira.) ¡Haaa! ¡¡CAÑÓN DE PARTÍCULAS MEGACERDO DE CALIBRE TITÁNICO!! (Mentira.)
 Interlocutor no identificado [probablemente Axel]: ¡Técnica secreta! ¡¡PATADA DE AGONÍA ABSOLUTA!! (Mentira.)
-Directora: (Ánimo, Axel, cariño. Ahora mismo estás brillando como nunca. Sí, como en aquellos tiempos...) (¡Es el regreso de Axel, el héroe oscuro que tanto admiraba...!)
+Director: (Ánimo, Axel, cariño. Ahora mismo estás brillando como nunca. Sí, como en aquellos tiempos...) (¡Es el regreso de Axel, el héroe oscuro que tanto admiraba...!)
 
 [Evento 709 | talk07_jp.dat | registro 936 | 0x2DDBC | 1 ocurrencia]
 Axel: Je, je, je... Aunque he perdido por poco, ahora mi resplandor llegará a todo el mundo demoníaco. Aunque me duela un poquito, no me arrepiento de nada...
-Directora: E-esto, Axel, cariño... Me cuesta mucho decírtelo, pero parece que... la cinta no estaba grabando. Y encima, desde el principio...
+Director: E-esto, Axel, cariño... Me cuesta mucho decírtelo, pero parece que... la cinta no estaba grabando. Y encima, desde el principio...
 Axel: ¡¿E-en serio?! ¿Para qué demonios he hecho todo esto...?
 Adell: Empieza a darme pena... Oye, no te desanimes tanto. Hasta yo me estoy sintiendo miserable.
 Axel: P-pero aunque me digas eso...
@@ -2889,8 +2889,8 @@ Hanako: ¡Mira, has dicho algo inteligente! Eso, hermano. Si tenemos que hacerlo
 Taro: Qué tonta eres, Hanako. Vamos a conocer al padre de la princesa, así que es natural estar nerviosos. A mí me preocupa tanto no saber saludarlo debidamente que el corazón me late a toda velocidad desde hace rato.
 Hanako: ...Me parece que el tonto eres tú, Taro.
 Yukimaru: Ja, ja, ja. Ante el legendario y más poderoso rey demonio, sois unos pequeños que inspiran confianza, gozaru. Gracias a vosotros, también servidora ha dejado de estar tan nerviosa, gozaru.
-Axel: Directora, ¿todo preparado? No podemos permitirnos más meteduras de pata.
-Directora: Sí, Axel, cariño. Esta vez déjalo en mis manos.
+Axel: Director, ¿todo preparado? No podemos permitirnos más meteduras de pata.
+Director: Sí, Axel, cariño. Esta vez déjalo en mis manos.
 Adell: Parece que esta es la planta más profunda. No bajen la guardia.
 
 ========================================================================
@@ -2964,7 +2964,7 @@ Adell: ...Es verdad. Tienes razón, Taro.
 Hanako: Rozalín, ¿no te importa no quedarte con tu papá?
 Rozalin: ...No importa. Quisiera abandonar este lugar cuanto antes.
 Axel: ¡Nosotros nos quedamos a seguir grabando! ¡Filmaremos el gran combate del siglo entre el rey demonio Zenon y la deidad demoníaca Etna!
-Directora: ¡Entendido, Axel, cariño! ¡Después de haber llegado hasta aquí, estoy dispuesta a todo!
+Director: ¡Entendido, Axel, cariño! ¡Después de haber llegado hasta aquí, haré lo que sea!
 Rey demonio Zenon: ¡Deidad demoníaca Etna...! ¡Resultas más competente de lo que pensaba! Mas ¡qué insensatez la de una simple deidad demoníaca que pretende derrotarme a mí, temido como el Dios de los Reyes Demonio! ¡Haré de ti un escarmiento y daré a conocer al mundo cuán necio es rebelarse contra Zenon, el Dios de los Reyes Demonio!
 Etna: Je, je, je...
 Rey demonio Zenon: ¡¿D-de qué te ríes?!
@@ -3254,12 +3254,12 @@ Adell: Eso... Ya lo pensaré cuando llegue el momento. Quieres conocer a tu verd
 Rozalin: Hum. No albergo muchas esperanzas. También fracasaste cuando me invocaste.
 
 [Evento 906 | talk09_jp.dat | registro 930 | 0x2B9D9 | 1 ocurrencia]
-Axel: Hola. ¿Qué pasa, directora? ¿Por qué me has citado aquí? Lo siento, pero acaban de confirmarme un papel en una película y ahora estoy superocupado.
-Directora: ...Has cambiado, Axel, cariño.
+Axel: Hola. ¿Qué pasa, director? ¿Por qué me has citado aquí? Lo siento, pero acaban de confirmarme un papel en una película y ahora estoy superocupado.
+Director: ...Has cambiado, Axel, cariño.
 Axel: ¿Que he cambiado? No he cambiado. Solo he vuelto a ser el héroe oscuro de antes.
-Directora: ¡¿Y qué tiene eso de héroe oscuro?! ¡No eres más que un héroe de buenos modales! ¡¿Has olvidado el espíritu del héroe oscuro?! ¡Un héroe oscuro es un apóstol del mal! ¡Un modelo de maldad para todos!
+Director: ¡¿Y qué tiene eso de héroe oscuro?! ¡No eres más que un héroe de buenos modales! ¡¿Has olvidado el espíritu del héroe oscuro?! ¡Un héroe oscuro es un apóstol del mal! ¡Un modelo de maldad para todos!
 Axel: Es la política de mi nueva agencia. No puedo hacer nada. Dicen que ahora están de moda los personajes simpáticos y de imagen fresca.
-Directora: Ya veo... Parece que no sirve de nada hablar con el Axel de ahora... ...Perdona por haberte hecho perder el tiempo. Que te vaya bien... con la película.
+Director: Ya veo... Parece que no sirve de nada hablar con el Axel de ahora... ...Perdona por haberte hecho perder el tiempo. Que te vaya bien... con la película.
 Axel: ...
 Interlocutor no identificado: ¡Señor Axel! ¡Vamos a rodar! ¡Prepárese para interpretar al misterioso extraterrestre Lala!
 Axel: ¡Sí, ahora mismo voy! ¡Lalaaá! ♪
@@ -3622,7 +3622,7 @@ Yukimaru: ¡¡¡H-HERMANOOOO!!!
 Axel: ¡Gracias por esperar! Es la hora de las noticias. Disculpen que les hable de algo personal, pero últimamente me siento un poco raro. Es como si ya no fuera yo mismo... Salgo en televisión, tengo bastante popularidad y puedo llevar una vida acomodada, pero siento que algo no encaja... Cuando viví aquella gran aventura en Veldime, ¡la sangre me hervía de emoción! ¡Una batalla épica contra un ejército de cien mil héroes! ¡Un duelo singular contra un héroe legendario! Y un dulce romance con una princesa... [￥] ...Ay, disculpen. Me he puesto a recordar viejos tiempos. Quería compartir con todos ustedes un poquito de la nostalgia de un héroe.
 Interlocutor no identificado (rostro 6330): ...
 Axel: Bien, ¿pasamos a la siguiente noticia? Les ofreceré abundantes imágenes del concierto benéfico que he organizado.
-Directora: ¿Un concierto benéfico? ¿Qué hace un héroe oscuro haciendo buenas obras? Un Axel que ha perdido el espíritu del héroe oscuro no es el hombre al que tanto admiraba... Parece que para hacer que Axel despierte de nuevo ya solo me queda recurrir a aquello...
+Director: ¿Un concierto benéfico? ¿Qué hace un héroe oscuro haciendo buenas obras? Un Axel que ha perdido el espíritu del héroe oscuro no es el hombre al que tanto admiraba... Parece que para hacer que Axel despierte de nuevo ya solo me queda recurrir a aquello...
 
 ========================================================================
 [CM1100] Episodio 11
@@ -3937,11 +3937,11 @@ Hermano de Axel: ¡Como no volvías a casa, hermano, he pensado que tenía que h
 Axel: ¿Q-qué estás diciendo? ¡Tu hermano ya ha vuelto! Mira, ¿no ves que estoy triunfando en televisión?
 Hermano de Axel: ¡No! ¡El de ahora no es mi hermano! ¿Adónde se ha ido el héroe oscuro al que yo admiraba?
 Axel: ...
-Directora: Tu hermano tiene razón. Has perdido el brillo de antaño. Ya no tienes ese espíritu de héroe oscuro que ardía con negras llamas. Un Axel que se conforma con portarse bien no es más que un héroe cualquiera. El héroe oscuro es un apóstol del mal. Tiene que ser la pesadilla de todos.
-Axel: Directora... Je, je, je... Lo sabía... Sabía por qué no me sentía realizado pese a haber triunfado. Por qué aquel viento frío se colaba por los resquicios de mi corazón... Solo quería soñar durante un breve tiempo con ser un héroe normal...
-Directora: Axel, cariño...
-Axel: ¡Nos reuniremos en Veldime, directora! ¡Solo tú eres capaz de dirigir el glorioso regreso del gran Axel, el héroe oscuro!
-Directora: ¡Déjalo en mis manos! ¡Hasta que se consuma mi vida!
+Director: Tu hermano tiene razón. Has perdido el brillo de antaño. Ya no tienes ese espíritu de héroe oscuro que ardía con negras llamas. Un Axel que se conforma con portarse bien no es más que un héroe cualquiera. El héroe oscuro es un apóstol del mal. Tiene que ser la pesadilla de todos.
+Axel: Director... Je, je, je... Lo sabía... Sabía por qué no me sentía realizado pese a haber triunfado. Por qué aquel viento frío se colaba por los resquicios de mi corazón... Solo quería soñar durante un breve tiempo con ser un héroe normal...
+Director: Axel, cariño...
+Axel: ¡Nos reuniremos en Veldime, director! ¡Solo tú eres capaz de dirigir el glorioso regreso del gran Axel, el héroe oscuro!
+Director: ¡Déjalo en mis manos! ¡Hasta que se consuma mi vida!
 Hermano de Axel: ¡Ánimo, hermano! ¡Mamá y los demás también te apoyan!
 Axel: ¡Sí! ¡Voy a mostrar a todos los espectadores del mundo demoníaco lo que es el verdadero espíritu del héroe oscuro!
 
@@ -4278,7 +4278,7 @@ Hermano de Axel: ¡Así se hace, hermano! ¡Ánimo, ánimo, hermano! ¡Ánimo, �
 
 [Evento 1304 | talk13_jp.dat | registro 926 | 0x2A888 | 1 ocurrencia]
 Axel: ¡Je, je, je! ¡Aunque fui yo quien difundió la información, vaya multitud se ha reunido! ¡Eso sí que es el poder de la televisión! ¡Tiene una influencia aterradora! ¡Pero no puedo dejarlos pasar de aquí! ¡Porque este es mi momento de gloria! ¡Por el nombre de Axel, el héroe oscuro, no dejaré pasar ni a una hormiga! ¡Arde, espíritu del héroe oscuro! ¡Les mostraré mi verdadero poder! ¡Dejo esto en sus manos! ¡El próximo gran apuro me está esperando!
-Directora: No esperaba menos de ti, Axel, cariño. No luchar personalmente y endosarles el trabajo a los demás... Así lucha un verdadero héroe oscuro. Estás magnífico. Es como si hubiéramos vuelto a aquellos tiempos...
+Director: No esperaba menos de ti, Axel, cariño. No luchar personalmente y endosarles el trabajo a los demás... Así lucha un verdadero héroe oscuro. Estás magnífico. Es como si hubiéramos vuelto a aquellos tiempos...
 
 ========================================================================
 [CM1303] El corredor del matarreyes demonio
@@ -5096,8 +5096,8 @@ Madre de Axel: Entonces, qué alegría. No te preocupes por las cosas de casa. D
 Hermano de Axel: ¡Así podremos ver lo genial que eres siempre que queramos! ¡Tenía muchas ganas! Mis amigos dicen que los Akuranger son increíbles, ¡pero yo les contesté que Axel es mucho más increíble!
 Axel: S-sí, tienes toda la razón, Aktareon. A lo mejor tus amigos se caen de espaldas al ver las grandes hazañas de tu hermano. ¡Ja, ja, ja...!
 Madre de Axel: Por cierto, Axel, acerca del dinero que aportas a la casa...
-Directora: ¡Axel, cariñooo!
-Axel: ¡Vaya, parece que ha llegado la competente directora de la Televisión Inmortal, con quien tengo tan buena relación!
+Director: ¡Axel, cariñooo!
+Axel: ¡Vaya, parece que ha llegado el competente director de la Televisión Inmortal, con quien tengo tan buena relación!
 Madre de Axel: Vaya, qué ocupado estás.
 Axel: En fin, las celebridades no podemos ni descansar tranquilamente en casa. Voy un momento. Hablaremos de eso después.
 Madre de Axel: Cuídate, no vayas a hacerte daño.
@@ -5105,13 +5105,13 @@ Hermano de Axel: ¡Que te vaya muy bien en el trabajo, hermano!
 
 [Evento 1702 | talk17_jp.dat | registro 449 | 0x1AFCA | 1 ocurrencia]
 Axel: Uf...
-Directora: Axel, cariño... Por lo que veo, todavía no se lo has contado a tu familia. Que la industria televisiva te ha vetado...
-Axel: ¡Chist...! Por favor, directora. Si tengo que preocupar a mi familia, al menos que sea por algo más impresionante, como haberme visto envuelto en una conspiración. Y bien, ¿vas a conseguirme algún trabajo?
-Directora: No cambias, Axel, cariño. Te he traído dos trabajos. Uno es el espectáculo de héroes del Escuadrón Maligno Akuranger, que es muy popular entre los niños. El otro es un programa de viajes que presenta un lugar remoto llamado Veldime. Este último es un rodaje para televisión. [￥]
+Director: Axel, cariño... Por lo que veo, todavía no se lo has contado a tu familia. Que la industria televisiva te ha vetado...
+Axel: ¡Chist...! Por favor, director. Si tengo que preocupar a mi familia, al menos que sea por algo más impresionante, como haberme visto envuelto en una conspiración. Y bien, ¿vas a conseguirme algún trabajo?
+Director: No cambias, Axel, cariño. Te he traído dos trabajos. Uno es el espectáculo de héroes del Escuadrón Maligno Akuranger, que es muy popular entre los niños. El otro es un programa de viajes que presenta un lugar remoto llamado Veldime. Este último es un rodaje para televisión. [￥]
 Axel: ¿El Escuadrón Maligno Akuranger? Quizá pueda presumir ante mi hermano... Entendido, ¡deja el espectáculo de héroes en mis manos!
-Directora: Un momento, Axel, cariño. ¿Piensas desaprovechar una oportunidad de salir en televisión? ¿Te parece bien que el público siga olvidándose de ti?
+Director: Un momento, Axel, cariño. ¿Piensas desaprovechar una oportunidad de salir en televisión? ¿Te parece bien que el público siga olvidándose de ti?
 Axel: ¿Qué estás diciendo? Antes me lo repetías mucho: que no olvidara el espíritu del héroe oscuro. Un programa de viajes por un pueblo perdido es demasiado anodino... Un héroe tiene que ser impresionante. ¡Soy el héroe oscuro!
-Directora: ...Entendido, Axel, cariño. Dejaré la oferta pendiente de respuesta. Pero como profesional de la televisión, quisiera verte de nuevo en la pantalla. Piénsatelo.
+Director: ...Entendido, Axel, cariño. Dejaré la oferta pendiente de respuesta. Pero como profesional de la televisión, quisiera verte de nuevo en la pantalla. Piénsatelo.
 
 [Evento 1703 | talk17_jp.dat | registro 451 | 0x1B53C | 1 ocurrencia]
 Axel: Je, je, je... ¡A quién le importa la televisión! ¡Soy el héroe oscuro! ¡El papel de héroe de un escuadrón maligno me va como anillo al dedo! ¡Seguro que Aktareon se sorprende cuando se entere de que su hermano forma parte de los Akuranger! Ya sé, me llevaré alguna pieza del decorado como recuerdo para él. ¡Sí, qué gran idea!
@@ -5253,16 +5253,16 @@ Señor Conejo: Hasta aquí las fanfarronadas propias de un antiguo miembro de Lo
 Axel: ...¿Qué conspiración es esta? ¿Por qué el Héroe n.º 1 se ha convertido en el héroe? ¡Ah! ¿Se habrá promocionado él mismo...? No... No creo que ese tipo tenga tanta influencia. ¡Eso es! ¡Tiene que ser una conspiración de los de la cadena para tenderme una trampa! ¡Malditos sean los de la televisión! ¡Hay cosas que se pueden falsear y cosas que no!
 Hermano de Axel: ¿Qué te pasa, hermano?
 Axel: Ah, no, Aktareon. No es nada. Estaba ensayando una interpretación muy convincente.
-Directora: Axel, cariño, ¿tienes un momento?
-Axel: Vaya, esa voz es de la directora. Tu hermano va a hablar de trabajo. ¿Podrías dejarnos un momento?
+Director: Axel, cariño, ¿tienes un momento?
+Axel: Vaya, esa voz es del director. Tu hermano va a hablar de trabajo. ¿Podrías dejarnos un momento?
 Hermano de Axel: Entendido, hermano. Me voy a jugar fuera.
-Directora: Alégrate, Axel, cariño. ¡Te ha salido un trabajo en el cine!
+Director: Alégrate, Axel, cariño. ¡Te ha salido un trabajo en el cine!
 Axel: ¿En el cine?
-Directora: Anda, ¿conoces esa superproducción de acción de la que se lleva hablando unos cien años, «Makai Wars»?
+Director: Anda, ¿conoces esa superproducción de acción de la que se lleva hablando unos cien años, «Makai Wars»?
 Axel: ¡¡UOOOOOH, POR FIIIIIN!! ¡Hablar de «Makai Wars» es hablar del director Gurosawa! ¡Así que el gran Gurosawa, de fama mundial, me ha considerado digno! ¡No esperaba menos de mí!
-Directora: Pero parece que no es un papel de héroe oscuro. ¿Te parece bien?
+Director: Pero parece que no es un papel de héroe oscuro. ¿Te parece bien?
 Axel: ¡Sí, sí! ¡Con esto, Aktareon podrá presumir de mí ante sus amigos con la cabeza bien alta! ¡Voy a practicar enseguida la dicción! ¡Para llamar la atención, el gran Axel no escatima esfuerzos! A, e, i, u, e, o, a, o...
-Directora: ...Ay. ¿Debería comprar ya los billetes para Veldime? ¿Qué hago...?
+Director: ...Ay. ¿Debería comprar ya los billetes para Veldime? ¿Qué hago...?
 Campaña de Axel — Episodio 2
 ------------------------------------------------------------------------
 
@@ -5364,11 +5364,11 @@ Interlocutor no identificado (rostro 3020): Más que imaginación, lo del señor
 Señor Conejo: ¿Conocen la película «Makai Wars», cuya finalización espera con tanta impaciencia todo el mundo demoníaco? Parece que una vez más el proyecto ha fracasado. Los responsables se excusan alegando que «la protagonista fue atacada y resultó herida», pero probablemente también esta vez los productores hayan desaparecido con el dinero. Asimismo, parece que han tomado la benévola decisión de expulsar para siempre de la industria cinematográfica al demonio que atacó a la protagonista. Aunque, la verdad, ¿a quién le importa? En cualquier caso, tenemos una entrevista con la autoproclamada protagonista. Véanla sin tragarse todo lo que diga.
 Interlocutor no identificado (rostro 840): ¡Que caiga el castigo divino sobre quien arruinó mi tan ansiado debut como protagonista! ¡No renunciaré a ser la protagonis...!
 Axel: Maldición... Si el cine tampoco funciona, ¿no me queda más remedio que regresar a la televisión, aunque tenga que conformarme con un rodaje de poca monta? Pero... Veldime está muy lejos. No puedo ir y regresar enseguida. No puedo ausentarme de casa durante tanto tiempo...
-Directora: Axel, cariño, ¿puedo pasar? Vaya, ¿dónde está tu hermanito?
+Director: Axel, cariño, ¿puedo pasar? Vaya, ¿dónde está tu hermanito?
 Axel: Ah, últimamente vuelve tarde. Parece que siempre regresa cubierto de barro. No me importa que sea travieso, con tal de que crezca fuerte. Así que ya va siendo hora de que me traigas un papel de protagonista en condiciones. Necesito dinero para que se convierta en un demonio admirable.
-Directora: Perdóname. Esta vez sí que vas a ser el protagonista, sin duda alguna. Se trata de un espectáculo con cena en un hotel.
+Director: Perdóname. Esta vez sí que vas a ser el protagonista, sin duda alguna. Se trata de un espectáculo con cena en un hotel.
 Axel: Ya veo. Una estrategia para acortar la distancia con los admiradores. Muy diferente del cine. Y además estaré más cerca de ellos que en televisión... ¡Bien, vamos a interpretar a un héroe oscuro cercano a su público! ¡Acepto ese trabajo!
-Directora: ...Todavía tenemos tiempo para responder a la oferta del programa de viajes. Considera también esa posibilidad.
+Director: ...Todavía tenemos tiempo para responder a la oferta del programa de viajes. Considera también esa posibilidad.
 
 Campaña de Axel — Episodio 3
 ------------------------------------------------------------------------
@@ -5456,11 +5456,11 @@ Interlocutor no identificado (rostro 3024): No, de delgada línea nada. Es un id
 [Evento 1908 | talk19_jp.dat | registro 461 | 0x1C5C2 | 1 ocurrencia]
 Señor Conejo: Anoche, de madrugada, la empresa organizadora de un espectáculo con cena que ofrecía ángeles haciéndolos pasar por monstruos se declaró en quiebra por un escándalo de fraude alimentario. Sin embargo, esta noticia es una auténtica mentira. En el mundo demoníaco, el fraude alimentario no es motivo de escándalo. Por tanto, lo fraudulento debe de ser la noticia de la quiebra. Prueba de ello es que todos los implicados han desaparecido. Seguramente se metieron en algún asunto turbio y salieron huyendo. Qué miedo. Tengan ustedes también cuidado con esas cosas y métanse en ellas con moderación. ...Hasta aquí nuestras noticias, repletas de prejuicios.
 Axel: ¡Maldición, han sepultado la verdad en las tinieblas! ¡¿Es tan inmenso el poder de la televisión?! ¡No han dedicado ni una décima de segundo a las grandes hazañas del gran Axel!
-Directora: Axel, cariño... ¿Qué tal? ¿Has pensado en lo del programa de viajes?
+Director: Axel, cariño... ¿Qué tal? ¿Has pensado en lo del programa de viajes?
 Axel: Veldime queda lejos, ¿verdad? No quiero ir demasiado lejos. Ya ves cómo están las cosas en casa.
-Directora: Ya veo... Aparte de eso, solo tengo trabajos como este...
-Axel: A ver, a ver... ¿Una visita a un hogar infantil? Je. No está mal, directora. Acepto el trabajo.
-Directora: ¿Seguro? No serás ni un héroe ni un protagonista. Solo trabajarás para un grupito de niños.
+Director: Ya veo... Aparte de eso, solo tengo trabajos como este...
+Axel: A ver, a ver... ¿Una visita a un hogar infantil? Je. No está mal, director. Acepto el trabajo.
+Director: ¿Seguro? No serás ni un héroe ni un protagonista. Solo trabajarás para un grupito de niños.
 Axel: He aprendido algo de lo que acaba de ocurrir. Con los adultos no funciona. Soy un héroe oscuro, ¡así que tengo que cuidar a mis pequeños admiradores! Y si aumenta el número de niños que me admiran, Aktareon no tendrá por qué sentirse avergonzado... No será tan espectacular como la televisión, pero algún día dará fruto el trabajo constante. ¡Voy al hogar infantil!
 Campaña de Axel — Episodio 4
 ------------------------------------------------------------------------
@@ -5521,7 +5521,7 @@ Axel: Ja, ja, ja, ja. Oye, oye, eso duele. Si me hacen mucho daño, a este herma
 Interlocutor no identificado (rostro 1091): ¡Ja, ja, ja! ¡Tenemos a tu hermano en nuestro poder!
 Hermano de Axel: ¡Socorro, hermano!
 Axel: ¡Espera, tu hermano va a salvarte ahora mismo!
-Directora: ¡Axel, cariño! ¡Tienes que abandonar a tu hermano, tal como acordamos! ¡Si no, arruinarás la escena!
+Director: ¡Axel, cariño! ¡Tienes que abandonar a tu hermano, tal como acordamos! ¡Si no, arruinarás la escena!
 Axel: ¡¡Hiaaa!! ¡¡SUELTA A MI HERMANO!! ¡¡¡PATADA SUPREMA MILAGRO MAGNUM HÍPER!!!
 Interlocutor no identificado (rostro 1091): ¡¿Uagh?! ¡Un momento, eso no era lo acorda...!
 Axel: ¿Qué tal, Aktareon? ¡He acabado con ese tipo tan malo! ¡Ven a los brazos de tu hermano!
@@ -5615,15 +5615,15 @@ Interlocutor no identificado (rostro 3023): ...Tener una familia puede volvernos
 Interlocutor no identificado (rostro 3024): No es nada raro entre ángeles y humanos. Quizá sí lo sea entre demonios.
 Interlocutor no identificado (rostro 3020): ¿Te han entrado ganas de tener una familia, miau?
 Interlocutor no identificado (rostro 3023): Sí. Un poquito. [sonrojo] [￥]
-Directora: Aquí estabas, Axel. Está a punto de vencerse el plazo para lo de Veldime. ¿Lo has reconsiderado?
-Axel: ...Oye, directora. Un héroe oscuro es quien ríe el último, sea cual sea el medio que emplee, ¿verdad?
-Directora: Sí... Era lo que siempre solías decir.
-Axel: ¡Bien, ya lo he decidido, directora! ¡Me voy a Veldime!
-Directora: ¡Axel...!
+Director: Aquí estabas, Axel. Está a punto de vencerse el plazo para lo de Veldime. ¿Lo has reconsiderado?
+Axel: ...Oye, director. Un héroe oscuro es quien ríe el último, sea cual sea el medio que emplee, ¿verdad?
+Director: Sí... Era lo que siempre solías decir.
+Axel: ¡Bien, ya lo he decidido, director! ¡Me voy a Veldime!
+Director: ¡Axel...!
 Axel: ¡Qué importa que sea un pueblo perdido! ¡Qué importa que sea un programa de viajes! ¡Puedo apoderarme del programa y convertirlo en uno de héroes! ¡Puedo hasta inventarme una exclusiva tremenda! ¡Voy a llegar otra vez a lo más alto!
-Directora: Lo de la exclusiva está bien, pero si te apoderas de la emisión, me pondrás en un aprieto... Bueno, qué más da. [￥] Con que hayas recuperado las ganas, ya salgo ganando. Axel, ¡yo también te acompañaré en ese rodaje hasta las últimas consecuencias!
-Axel: Sí, directora... ¡Volvamos a lanzar juntos unos fuegos artificiales espectaculares!
-Directora: Axel...
+Director: Lo de la exclusiva está bien, pero si te apoderas de la emisión, me pondrás en un aprieto... Bueno, qué más da. [￥] Con que hayas recuperado las ganas, ya salgo ganando. Axel, ¡yo también te acompañaré en ese rodaje hasta las últimas consecuencias!
+Axel: Sí, director... ¡Volvamos a lanzar juntos unos fuegos artificiales espectaculares!
+Director: Axel...
 Interlocutor no identificado (rostro 3023): ...Aquí nos toca despedirnos, pues.
 Interlocutor no identificado (rostro 3024): Ha sido divertido, con tantas emociones interesantes. ♪
 Interlocutor no identificado (rostro 3020): Velaré por el señor Axel desde el más allá, miau. [￥]
@@ -10081,7 +10081,7 @@ Axel: ¡Ya veo! ¡Tienes toda la razón!
 Hay una tumba...
 
 [Evento 2003051 | talk17_jp.dat | registro 73 | 0x5743 | 4 ocurrencias]
-Interlocutor no identificado (rostro 2980): Cof, cof... He de saludar a la directora...
+Interlocutor no identificado (rostro 2980): Cof, cof... He de saludar al director...
 
 [Evento 2003052 | talk17_jp.dat | registro 74 | 0x57A4 | 4 ocurrencias]
 Axel: Mamá, no te preocupes por mí. Deberías quedarte en casa.
@@ -10108,7 +10108,7 @@ Hay una tumba.
 «Aquí yace Aktareon».
 
 [Evento 2003061 | talk17_jp.dat | registro 83 | 0x5BC8 | 4 ocurrencias]
-Interlocutor no identificado (rostro 2981): Esa directora siempre te trae trabajo, ¿verdad, hermano?
+Interlocutor no identificado (rostro 2981): Ese director siempre te trae trabajo, ¿verdad, hermano?
 
 [Evento 2003062 | talk17_jp.dat | registro 84 | 0x5C3F | 4 ocurrencias]
 Axel: Sí. Reconoce el talento de tu hermano.
@@ -10298,7 +10298,7 @@ Si puedo serle útil al señor Axel, disfrutaré más de mi trabajo. [￥]
 
 [Evento 2003509 | talk17_jp.dat | registro 173 | 0x82B2 | 4 ocurrencias]
 Hay una tumba.
-«Aquí yace la directora».
+«Aquí yace el director».
 
 [Evento 2003501 | talk17_jp.dat | registro 174 | 0x8300 | 4 ocurrencias]
 Interlocutor no identificado (rostro 3050): Toca el espectáculo de héroes, Axel, cariño. Elige el lugar al que quieras ir.
@@ -10579,7 +10579,7 @@ Puedes utilizar «Equipo» y «Estadísticas» cuantas veces quieras, pero no pu
 Una vez terminadas todas las acciones, «Terminar turno» da paso a las acciones enemigas. El combate transcurre repitiendo esta secuencia.
 Por cierto, si derrotas a todos los enemigos, completas el mapa; si todos los personajes desplegados (un máximo de diez) quedan incapacitados, se acaba la partida.
 Interlocutor no identificado (rostro 3050): No esperaba menos de ti, Axel. ¡Dominas lo básico a la perfección!
-Axel: ¡¿Ah, directora?! ¡¿De dónde has salido?!
+Axel: ¡¿Ah, director?! ¡¿De dónde has salido?!
 
 [Evento 2003722 | talk17_jp.dat | registro 410 | 0x13AD3 | 4 ocurrencias]
 Axel: 【Tutorial: dirección de ataque】
@@ -10594,7 +10594,7 @@ Al recibir un ataque normal, existe la posibilidad de contraatacar. Un personaje
 La orden «Defender» aumenta la defensa a cambio de reducir en dos el número de contraataques. Las órdenes distintas de «Atacar», «Especial» y «Defender» no reducen ese número.
 Naturalmente, los enemigos también pueden contraatacar, así que comprueba de antemano cuántos contraataques pueden realizar antes de actuar.
 Interlocutor no identificado (rostro 3050): Equipar un arma de puño aumenta en dos el número de contraataques. Pero el contraataque es un arma de doble filo, así que ten cuidado, Axel.
-Axel: Tranquila, directora. Si despacho al enemigo de un solo golpe, no habrá problema.
+Axel: Calma, director. Si despacho al enemigo de un solo golpe, no habrá problema.
 
 [Evento 2003724 | talk17_jp.dat | registro 412 | 0x13FC8 | 4 ocurrencias]
 Axel: 【Tutorial: interpretar los parámetros】
@@ -10617,7 +10617,7 @@ Voy a explicarte los parámetros (atributos) del personaje que aparecen en sus e
 El «maná» es la energía necesaria para utilizar la asamblea y se obtiene derrotando enemigos.
 Eso es, a grandes rasgos, todo.
 Interlocutor no identificado (rostro 3050): Conocer los atributos es importantísimo en combate. Seguro que tú dominas eso a la perfección, Axel.
-Axel: Por supuesto, directora. Puedes consultar los atributos y el equipo enemigo cuando quieras.
+Axel: Por supuesto, director. Puedes consultar los atributos y el equipo enemigo cuando quieras.
 
 [Evento 2003725 | talk17_jp.dat | registro 413 | 0x1478C | 4 ocurrencias]
 Axel: 【Tutorial: estados alterados】
@@ -24023,7 +24023,7 @@ Asalto conejo
 ηHoy la señorita Pleinair parece estar de mal humor
 
 [Registro 223 | campo 0 | 0x61A2 | estado de origen: PROVISIONAL_SISTEMA]
-Gran explosión de Usagi
+Gran explosión de Conejo
 
 [Registro 223 | campo 1 | 0x61B9 | estado de origen: PROVISIONAL_SISTEMA]
 ηSeguro que funciona igual que una bomba Prinny… Descanse en paz (elemento estelar)
@@ -27873,10 +27873,10 @@ Félicitation
 Arma · Bastón de mando: Arma predilecta de Priere, de sus tiempos en la orden de santas
 
 [Registro 492 | campo 0 | 0xE6A8 | estado de origen: PROVISIONAL_SISTEMA]
-Diario ilustrado de Usagi
+Diario ilustrado de Conejo
 
 [Registro 492 | campo 1 | 0xE6BD | estado de origen: PROVISIONAL_SISTEMA]
-Otros · Diario de las luchas de Usagi
+Otros · Diario de las luchas de Conejo
 
 [Registro 493 | campo 0 | 0xE720 | estado de origen: PROVISIONAL_SISTEMA]
 Imperial
