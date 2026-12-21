@@ -1,0 +1,237 @@
+{
+  "base_sha256": "b3048f6bcb33b1c34dfc83170300afa8612e526683aa46eccd26bc9016ebfdce",
+  "iso_sha256": "48bf2d4642286f296d6a27ae0aa44f9e77a64f1ae0181d8e21928229210d357c",
+  "font_before": "57f7de9e258694ddf85830256051c9e571f86cb50b873acc39ad08e4d04044da",
+  "font_after": "8b1f3c4421f7d68230e1f493f3c0f5056ce913507d36cf1c61c952626a882883",
+  "changes": [
+    {
+      "character": "Á",
+      "base": "A",
+      "glyph": 2495,
+      "metric": "0x700",
+      "body_before": 9,
+      "body_after": 12,
+      "body_plain": 12,
+      "baseline_plain": 12,
+      "baseline_after": 13,
+      "advance_px": 8,
+      "native_body_sha256": "5ce0231f5d5a3f560590d6166e29e9960167f5f0477f4e27fd9e90cbbc6108ca",
+      "new_body_sha256": "5ce0231f5d5a3f560590d6166e29e9960167f5f0477f4e27fd9e90cbbc6108ca",
+      "old_hash": "2e578fae322db21e39e1ad709f48a1fb77457ee8cd1511de3856f5cac6680a1d",
+      "new_hash": "98d0ee322104b5d6df933130c96b284a7440c031a654409c06bb428720f52928"
+    },
+    {
+      "character": "É",
+      "base": "E",
+      "glyph": 2496,
+      "metric": "0x700",
+      "body_before": 9,
+      "body_after": 12,
+      "body_plain": 12,
+      "baseline_plain": 12,
+      "baseline_after": 13,
+      "advance_px": 8,
+      "native_body_sha256": "e57cb14286f31156da99f4bc20a9e7fb105e5926f5f663b17b495d1091ac91ac",
+      "new_body_sha256": "e57cb14286f31156da99f4bc20a9e7fb105e5926f5f663b17b495d1091ac91ac",
+      "old_hash": "80faf4e7d0c27b7949c6dfbca5e91b7f0f64ed44d8fba8e5109221dcc7304b3d",
+      "new_hash": "5f217971b88cffec241415720f924de522727d2c5c7ea06a7722636d9b4ae1b4"
+    },
+    {
+      "character": "Í",
+      "base": "I",
+      "glyph": 2536,
+      "metric": "0xb00",
+      "body_before": 9,
+      "body_after": 12,
+      "body_plain": 12,
+      "baseline_plain": 12,
+      "baseline_after": 13,
+      "advance_px": 4,
+      "native_body_sha256": "091f5da86a64841ed74dcf0d5bc3f62f14bd4d51e76700042adef46084b03cd7",
+      "new_body_sha256": "091f5da86a64841ed74dcf0d5bc3f62f14bd4d51e76700042adef46084b03cd7",
+      "old_hash": "5b287bb6e7e5e1659ffa0cab92b612518c6868a2e24f8e58a45bf4c9af291ff8",
+      "new_hash": "a807bdbf757d1fbdb99b13715250720a238ad8033e365b78d9dc8e879164361d"
+    },
+    {
+      "character": "Ó",
+      "base": "O",
+      "glyph": 2498,
+      "metric": "0x700",
+      "body_before": 9,
+      "body_after": 12,
+      "body_plain": 12,
+      "baseline_plain": 12,
+      "baseline_after": 13,
+      "advance_px": 8,
+      "native_body_sha256": "8d7d0df61dd8bf04add13675d4e302f3c61c350b633919e6681b0c36c327efbc",
+      "new_body_sha256": "8d7d0df61dd8bf04add13675d4e302f3c61c350b633919e6681b0c36c327efbc",
+      "old_hash": "601bed0e6346d8f857b04d778a5cfe7bde57270491433e7c496311cdd4faecf5",
+      "new_hash": "ac9d45b234962858162c371783ece23f58ff8208fc017a6c82500da57809fa33"
+    },
+    {
+      "character": "Ú",
+      "base": "U",
+      "glyph": 2499,
+      "metric": "0x700",
+      "body_before": 9,
+      "body_after": 12,
+      "body_plain": 12,
+      "baseline_plain": 12,
+      "baseline_after": 13,
+      "advance_px": 8,
+      "native_body_sha256": "3c31bedd0c49450da1ac60a8eca4cd4869e81c1e4334aa28c379931c55dff296",
+      "new_body_sha256": "3c31bedd0c49450da1ac60a8eca4cd4869e81c1e4334aa28c379931c55dff296",
+      "old_hash": "71607e03c33a028386220634a90d33a2c8c77f54144de5f3046cd6022fe4fb2a",
+      "new_hash": "66331d9385b371921d92103fb0b0a746ca4f3c338c7a242ec0fc2b3170400e42"
+    },
+    {
+      "character": "Ñ",
+      "base": "N",
+      "glyph": 2501,
+      "metric": "0x700",
+      "body_before": 9,
+      "body_after": 12,
+      "body_plain": 12,
+      "baseline_plain": 12,
+      "baseline_after": 13,
+      "advance_px": 8,
+      "native_body_sha256": "6d4b8812607bc12be91891913ae185209b469a64bb39a130f1610906348d9051",
+      "new_body_sha256": "6d4b8812607bc12be91891913ae185209b469a64bb39a130f1610906348d9051",
+      "old_hash": "b56b5d36e3ed01767e1af9e80e7b2d2d2445409797f7887291eacb76b207c451",
+      "new_hash": "6b28bd5170420aba5418e3a25522fed811d24a60f8f18a638785abebf2f99835"
+    },
+    {
+      "character": "Ü",
+      "base": "U",
+      "glyph": 2503,
+      "metric": "0x700",
+      "body_before": 9,
+      "body_after": 12,
+      "body_plain": 12,
+      "baseline_plain": 12,
+      "baseline_after": 13,
+      "advance_px": 8,
+      "native_body_sha256": "3c31bedd0c49450da1ac60a8eca4cd4869e81c1e4334aa28c379931c55dff296",
+      "new_body_sha256": "3c31bedd0c49450da1ac60a8eca4cd4869e81c1e4334aa28c379931c55dff296",
+      "old_hash": "a8453e388fd3ad337a49f62595704a11717917a36794462c423c404ad786ef0c",
+      "new_hash": "90e80874dcb941e341f82ca2a1ece2f1c52267ecfaae85a582237af630434fa1"
+    }
+  ],
+  "iso_extent_preserved": true,
+  "other_iso_bytes_preserved": true,
+  "all_other_font_pixels_preserved": true,
+  "ftd_fnt_palette_unchanged": true,
+  "dlc_variants": 5,
+  "dlc": [
+    {
+      "file": "DL_JP_00.EDAT",
+      "before": "7b2cb72135fd790a9a22a164a6fc731b813987c85280c4479077f8257b614722",
+      "after": "bf692aba029c7bf468f3c385d458bb8be3f2e1a7fcd7a46f1357fccfe5c2db6f",
+      "size_unchanged": true
+    },
+    {
+      "file": "DL_JP_01.EDAT",
+      "before": "7b2cb72135fd790a9a22a164a6fc731b813987c85280c4479077f8257b614722",
+      "after": "bf692aba029c7bf468f3c385d458bb8be3f2e1a7fcd7a46f1357fccfe5c2db6f",
+      "size_unchanged": true
+    },
+    {
+      "file": "DL_JP_02.EDAT",
+      "before": "7b2cb72135fd790a9a22a164a6fc731b813987c85280c4479077f8257b614722",
+      "after": "bf692aba029c7bf468f3c385d458bb8be3f2e1a7fcd7a46f1357fccfe5c2db6f",
+      "size_unchanged": true
+    },
+    {
+      "file": "DL_JP_03.EDAT",
+      "before": "7b2cb72135fd790a9a22a164a6fc731b813987c85280c4479077f8257b614722",
+      "after": "bf692aba029c7bf468f3c385d458bb8be3f2e1a7fcd7a46f1357fccfe5c2db6f",
+      "size_unchanged": true
+    },
+    {
+      "file": "DL_JP_04.EDAT",
+      "before": "7b2cb72135fd790a9a22a164a6fc731b813987c85280c4479077f8257b614722",
+      "after": "bf692aba029c7bf468f3c385d458bb8be3f2e1a7fcd7a46f1357fccfe5c2db6f",
+      "size_unchanged": true
+    },
+    {
+      "file": "DL_JP_05.EDAT",
+      "before": "53d9e80d5ca5905908c894c51b901cc1fc3f7635fd6eabbfd97a4373228b39f4",
+      "after": "6e1d8475a15a624f47bc41e3784efef45d5106638579c557f34dc6e93c7fb6e0",
+      "size_unchanged": true
+    },
+    {
+      "file": "DL_JP_06.EDAT",
+      "before": "53d9e80d5ca5905908c894c51b901cc1fc3f7635fd6eabbfd97a4373228b39f4",
+      "after": "6e1d8475a15a624f47bc41e3784efef45d5106638579c557f34dc6e93c7fb6e0",
+      "size_unchanged": true
+    },
+    {
+      "file": "DL_JP_07.EDAT",
+      "before": "53d9e80d5ca5905908c894c51b901cc1fc3f7635fd6eabbfd97a4373228b39f4",
+      "after": "6e1d8475a15a624f47bc41e3784efef45d5106638579c557f34dc6e93c7fb6e0",
+      "size_unchanged": true
+    },
+    {
+      "file": "DL_JP_08.EDAT",
+      "before": "53d9e80d5ca5905908c894c51b901cc1fc3f7635fd6eabbfd97a4373228b39f4",
+      "after": "6e1d8475a15a624f47bc41e3784efef45d5106638579c557f34dc6e93c7fb6e0",
+      "size_unchanged": true
+    },
+    {
+      "file": "DL_JP_09.EDAT",
+      "before": "d888257cd2cb992499e54746ae9fafa0c26482a1615ca4c002475f2b22f50a7f",
+      "after": "9f432f3e9ae77ba05ca7cb8b48f07b592b89702d28bdf83622ef9959905abba4",
+      "size_unchanged": true
+    },
+    {
+      "file": "DL_JP_10.EDAT",
+      "before": "d888257cd2cb992499e54746ae9fafa0c26482a1615ca4c002475f2b22f50a7f",
+      "after": "9f432f3e9ae77ba05ca7cb8b48f07b592b89702d28bdf83622ef9959905abba4",
+      "size_unchanged": true
+    },
+    {
+      "file": "DL_JP_11.EDAT",
+      "before": "d888257cd2cb992499e54746ae9fafa0c26482a1615ca4c002475f2b22f50a7f",
+      "after": "9f432f3e9ae77ba05ca7cb8b48f07b592b89702d28bdf83622ef9959905abba4",
+      "size_unchanged": true
+    },
+    {
+      "file": "DL_JP_12.EDAT",
+      "before": "d888257cd2cb992499e54746ae9fafa0c26482a1615ca4c002475f2b22f50a7f",
+      "after": "9f432f3e9ae77ba05ca7cb8b48f07b592b89702d28bdf83622ef9959905abba4",
+      "size_unchanged": true
+    },
+    {
+      "file": "DL_JP_13.EDAT",
+      "before": "b17efd597b936608b6d950c35047cd58d1e26a456e1b80d1522586174003905f",
+      "after": "0932e2ce9e1d3480feb4d11bba97d281e2824c465ff443838aa57760fef5f2f7",
+      "size_unchanged": true
+    },
+    {
+      "file": "DL_JP_14.EDAT",
+      "before": "b17efd597b936608b6d950c35047cd58d1e26a456e1b80d1522586174003905f",
+      "after": "0932e2ce9e1d3480feb4d11bba97d281e2824c465ff443838aa57760fef5f2f7",
+      "size_unchanged": true
+    },
+    {
+      "file": "DL_JP_15.EDAT",
+      "before": "b17efd597b936608b6d950c35047cd58d1e26a456e1b80d1522586174003905f",
+      "after": "0932e2ce9e1d3480feb4d11bba97d281e2824c465ff443838aa57760fef5f2f7",
+      "size_unchanged": true
+    },
+    {
+      "file": "DL_JP_16.EDAT",
+      "before": "b17efd597b936608b6d950c35047cd58d1e26a456e1b80d1522586174003905f",
+      "after": "0932e2ce9e1d3480feb4d11bba97d281e2824c465ff443838aa57760fef5f2f7",
+      "size_unchanged": true
+    },
+    {
+      "file": "DL_JP_17.EDAT",
+      "before": "574d38e5564c63d3c0e3839760d877adfdecc8aee80249c7ae1c898ae48e0aa9",
+      "after": "26825a4e755a68009438e99adfda345510ce2fd48880923ffc170b157222f292",
+      "size_unchanged": true
+    }
+  ],
+  "baseline_note": "Accented uppercase body shifted down exactly one native pixel to fit 12 ink rows plus two diacritic rows in 14-row cell. No global glyph metrics or executable changes.",
+  "runtime_certified": false
+}
