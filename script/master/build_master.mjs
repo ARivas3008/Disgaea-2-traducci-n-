@@ -38,6 +38,20 @@ function build(src,ref){
  for(const [i,l] of ["jp","es"].entries())ck((i===0?jp:es).prefix+sections.map(s=>s.heading[l]+s.prefix[l]+s.entries.map(e=>e.header[l]+e.text[l]).join("")).join("")===src[i].text,"narrative roundtrip");
  const system_sources=[];for(let i=2;i<src.length;i++){const ls=src[i].text.split("\n"),header=ls.shift(),trailing_lf=ls.at(-1)==="";if(trailing_lf)ls.pop();ck(header==="recurso\tregistro\tcampo\toffset\tjapones\tespanol_editorial\testado"&&ls.length===[2261,1292,1450,1105][i-2],"TSV layout");system_sources.push({source_index:i,header,trailing_lf,rows:ls.length});for(const [k,line] of ls.entries()){const r=line.split("\t"),[resource,record,field,offset,j,e,state]=r,id="S:"+r.slice(0,4).join("|");ck(r.length===7&&j&&e&&!sysIds.has(id),"system "+id);sysIds.add(id);const scope=resource.startsWith("base/")?"base":"dlc";if(scope==="base")sbase++;else sdlc++;statuses[state]=(statuses[state]||0)+1;if(!groups.has(resource))groups.set(resource,{resource,scope,entries:[]});groups.get(resource).entries.push({id,record,field,offset,text:{jp:j,es:e},source_status:state,source_index:i,source_line:k+2})}}
  const system=[...groups.values()].sort((a,b)=>Number(a.scope==="dlc")-Number(b.scope==="dlc")||(a.resource<b.resource?-1:1));for(const s of system_sources){const rows=system.flatMap(g=>g.entries.filter(e=>e.source_index===s.source_index).map(e=>({resource:g.resource,...e}))).sort((a,b)=>a.source_line-b.source_line);ck(s.header+"\n"+rows.map(e=>[e.resource,e.record,e.field,e.offset,e.text.jp,e.text.es,e.source_status].join("\t")).join("\n")+(s.trailing_lf?"\n":"")===src[s.source_index].text,"system roundtrip")}
+ // Terminology regression gate A09P: verify master at generation time.
+ const termKeys=[
+  ["base/magic.dat","223","0","Gran explosión de Conejo"],
+  ["base/mitem.dat","492","0","Diario ilustrado de Conejo"],
+  ["base/mitem.dat","492","1","Otros · Diario de las luchas de Conejo"],
+  ["00/magic.dat","223","0","El conejo y el tiburón"]
+ ];
+ for(const [resource,record,field,expected] of termKeys){
+  const r=groups.get(resource)?.entries.find(e=>e.record===record&&e.field===field);
+  ck(r?.text.es===expected,"Terminología inconsistente: "+[resource,record,field].join("|"));
+ }
+ const forbidden=/\b(?:Usagi|Sammy|Shark)\b/i;
+ for(const g of system)for(const e of g.entries)ck(!forbidden.test(e.text.es),"Terminología no canónica: "+e.id);
+ for(const s of sections)for(const e of s.entries)ck(!forbidden.test(e.text.es),"Terminología no canónica: "+e.id);
  ck(base===1584&&dlc===120&&sysIds.size===6108&&empty===13,"counts");
  const counts={total:7812,narrative:1704,narrative_base:base,narrative_dlc:dlc,sections:154,sections_without_confirmed_block:empty,system:6108,system_base:sbase,system_dlc:sdlc,system_resources:system.length,selected_narrative_marker_order_differences:0,source_status_counts:statuses};
  const master={schema:"disgaea2.game-script-master/1",version:"V91-P03",game:"ULJS00183",source_commit:ref,scope:"Recovered editorial inventory; not certified native reinsertion or exhaustive coverage of game assets.",sources:src.map(({path,blob_sha})=>({path,blob_sha})),counts,narrative:{prefix:{jp:jp.prefix,es:es.prefix},sections},system_sources,system};
