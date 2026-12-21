@@ -1,0 +1,1023 @@
+{
+  "base_sha256": "48bf2d4642286f296d6a27ae0aa44f9e77a64f1ae0181d8e21928229210d357c",
+  "target_sha256": "bc1726cb707999ec2d9dcdac92f3cacdb278537838d9b95cced67000cec1936f",
+  "iso_bytes": 864159744,
+  "donor_iso_sha256": "f1ca5053689ac2b3a9c9cd44812161123cf0e42e4217a03fcb6439c1c0695028",
+  "atlases": [
+    {
+      "member": "anm7710.dat",
+      "block": 0,
+      "texture": 1,
+      "native_id": 9307,
+      "offset": 580123584,
+      "size": 65536,
+      "before": "f49406d9ba12ca26228eec4139af9c2fabcf178097e35e668dc762828ba46ccb",
+      "after": "5e5c1ef17836994a0df70ecf3ecfafd613678f8e94898abc0112da19acbd0768",
+      "previously_japanese": false,
+      "palette_sha256": "98a64556b2d23cd7fee0f241528ddd38149d947f44589f3190f069c0570a46e4",
+      "donor_sha256": "b0a95657972927b4f7028f7d250eda19dc3af8163a50894c9ddf3256cfebb93c",
+      "labels": [
+        {
+          "name": "Usagi",
+          "box": [
+            49,
+            9,
+            85,
+            19
+          ],
+          "source_ink_bbox": [
+            57,
+            10,
+            124,
+            28
+          ],
+          "source_dark_pixels": 536,
+          "removed_pixels": 516,
+          "pixel_changes": 798
+        },
+        {
+          "name": "Pleinair",
+          "box": [
+            503,
+            10,
+            99,
+            18
+          ],
+          "source_ink_bbox": [
+            508,
+            11,
+            601,
+            28
+          ],
+          "source_dark_pixels": 691,
+          "removed_pixels": 667,
+          "pixel_changes": 1008
+        }
+      ],
+      "other_pixels_preserved": true
+    },
+    {
+      "member": "anm8709.dat",
+      "block": 6,
+      "texture": 1,
+      "native_id": 9315,
+      "offset": 580600304,
+      "size": 131072,
+      "before": "6c63aa57499a3f386244252d199c47911f7de568d2523935169b1796e5c0f2ea",
+      "after": "af566e49bfa7080d40b84fb5825c0687284ae96c8b63fbee9bd8321b4820f49a",
+      "previously_japanese": false,
+      "palette_sha256": "98a64556b2d23cd7fee0f241528ddd38149d947f44589f3190f069c0570a46e4",
+      "donor_sha256": "0f28d77cfdc23d6ffd39b6ce0cabb4f99da3df9b415e82339c7d0769cb8e1f08",
+      "labels": [
+        {
+          "name": "Usagi",
+          "box": [
+            49,
+            9,
+            85,
+            19
+          ],
+          "source_ink_bbox": [
+            57,
+            10,
+            124,
+            28
+          ],
+          "source_dark_pixels": 536,
+          "removed_pixels": 516,
+          "pixel_changes": 798
+        },
+        {
+          "name": "Pleinair",
+          "box": [
+            503,
+            10,
+            99,
+            18
+          ],
+          "source_ink_bbox": [
+            508,
+            11,
+            601,
+            28
+          ],
+          "source_dark_pixels": 691,
+          "removed_pixels": 667,
+          "pixel_changes": 1008
+        }
+      ],
+      "other_pixels_preserved": true
+    },
+    {
+      "member": "anm7211.dat",
+      "block": 0,
+      "texture": 1,
+      "native_id": 9302,
+      "offset": 585398720,
+      "size": 65536,
+      "before": "944e2471933e3c321de9da74a315d134ae84b270a182ebb43c52393fbfd411b7",
+      "after": "5e5c1ef17836994a0df70ecf3ecfafd613678f8e94898abc0112da19acbd0768",
+      "previously_japanese": true,
+      "palette_sha256": "98a64556b2d23cd7fee0f241528ddd38149d947f44589f3190f069c0570a46e4",
+      "donor_sha256": "b0a95657972927b4f7028f7d250eda19dc3af8163a50894c9ddf3256cfebb93c",
+      "labels": [
+        {
+          "name": "Usagi",
+          "box": [
+            49,
+            9,
+            85,
+            19
+          ],
+          "source_ink_bbox": [
+            57,
+            10,
+            124,
+            28
+          ],
+          "source_dark_pixels": 536,
+          "removed_pixels": 516,
+          "pixel_changes": 798
+        },
+        {
+          "name": "Pleinair",
+          "box": [
+            503,
+            10,
+            99,
+            18
+          ],
+          "source_ink_bbox": [
+            508,
+            11,
+            601,
+            28
+          ],
+          "source_dark_pixels": 691,
+          "removed_pixels": 667,
+          "pixel_changes": 1008
+        }
+      ],
+      "other_pixels_preserved": true
+    },
+    {
+      "member": "anm8808.dat",
+      "block": 2,
+      "texture": 1,
+      "native_id": 9316,
+      "offset": 586879920,
+      "size": 131072,
+      "before": "6c63aa57499a3f386244252d199c47911f7de568d2523935169b1796e5c0f2ea",
+      "after": "af566e49bfa7080d40b84fb5825c0687284ae96c8b63fbee9bd8321b4820f49a",
+      "previously_japanese": false,
+      "palette_sha256": "98a64556b2d23cd7fee0f241528ddd38149d947f44589f3190f069c0570a46e4",
+      "donor_sha256": "0f28d77cfdc23d6ffd39b6ce0cabb4f99da3df9b415e82339c7d0769cb8e1f08",
+      "labels": [
+        {
+          "name": "Usagi",
+          "box": [
+            49,
+            9,
+            85,
+            19
+          ],
+          "source_ink_bbox": [
+            57,
+            10,
+            124,
+            28
+          ],
+          "source_dark_pixels": 536,
+          "removed_pixels": 516,
+          "pixel_changes": 798
+        },
+        {
+          "name": "Pleinair",
+          "box": [
+            503,
+            10,
+            99,
+            18
+          ],
+          "source_ink_bbox": [
+            508,
+            11,
+            601,
+            28
+          ],
+          "source_dark_pixels": 691,
+          "removed_pixels": 667,
+          "pixel_changes": 1008
+        }
+      ],
+      "other_pixels_preserved": true
+    },
+    {
+      "member": "anm8609.dat",
+      "block": 3,
+      "texture": 1,
+      "native_id": 9318,
+      "offset": 591500912,
+      "size": 131072,
+      "before": "6c63aa57499a3f386244252d199c47911f7de568d2523935169b1796e5c0f2ea",
+      "after": "af566e49bfa7080d40b84fb5825c0687284ae96c8b63fbee9bd8321b4820f49a",
+      "previously_japanese": false,
+      "palette_sha256": "98a64556b2d23cd7fee0f241528ddd38149d947f44589f3190f069c0570a46e4",
+      "donor_sha256": "0f28d77cfdc23d6ffd39b6ce0cabb4f99da3df9b415e82339c7d0769cb8e1f08",
+      "labels": [
+        {
+          "name": "Usagi",
+          "box": [
+            49,
+            9,
+            85,
+            19
+          ],
+          "source_ink_bbox": [
+            57,
+            10,
+            124,
+            28
+          ],
+          "source_dark_pixels": 536,
+          "removed_pixels": 516,
+          "pixel_changes": 798
+        },
+        {
+          "name": "Pleinair",
+          "box": [
+            503,
+            10,
+            99,
+            18
+          ],
+          "source_ink_bbox": [
+            508,
+            11,
+            601,
+            28
+          ],
+          "source_dark_pixels": 691,
+          "removed_pixels": 667,
+          "pixel_changes": 1008
+        }
+      ],
+      "other_pixels_preserved": true
+    },
+    {
+      "member": "anm7612.dat",
+      "block": 0,
+      "texture": 1,
+      "native_id": 9304,
+      "offset": 599087008,
+      "size": 65536,
+      "before": "944e2471933e3c321de9da74a315d134ae84b270a182ebb43c52393fbfd411b7",
+      "after": "5e5c1ef17836994a0df70ecf3ecfafd613678f8e94898abc0112da19acbd0768",
+      "previously_japanese": true,
+      "palette_sha256": "98a64556b2d23cd7fee0f241528ddd38149d947f44589f3190f069c0570a46e4",
+      "donor_sha256": "b0a95657972927b4f7028f7d250eda19dc3af8163a50894c9ddf3256cfebb93c",
+      "labels": [
+        {
+          "name": "Usagi",
+          "box": [
+            49,
+            9,
+            85,
+            19
+          ],
+          "source_ink_bbox": [
+            57,
+            10,
+            124,
+            28
+          ],
+          "source_dark_pixels": 536,
+          "removed_pixels": 516,
+          "pixel_changes": 798
+        },
+        {
+          "name": "Pleinair",
+          "box": [
+            503,
+            10,
+            99,
+            18
+          ],
+          "source_ink_bbox": [
+            508,
+            11,
+            601,
+            28
+          ],
+          "source_dark_pixels": 691,
+          "removed_pixels": 667,
+          "pixel_changes": 1008
+        }
+      ],
+      "other_pixels_preserved": true
+    },
+    {
+      "member": "anm7411.dat",
+      "block": 7,
+      "texture": 1,
+      "native_id": 9304,
+      "offset": 600872336,
+      "size": 65536,
+      "before": "944e2471933e3c321de9da74a315d134ae84b270a182ebb43c52393fbfd411b7",
+      "after": "5e5c1ef17836994a0df70ecf3ecfafd613678f8e94898abc0112da19acbd0768",
+      "previously_japanese": true,
+      "palette_sha256": "98a64556b2d23cd7fee0f241528ddd38149d947f44589f3190f069c0570a46e4",
+      "donor_sha256": "b0a95657972927b4f7028f7d250eda19dc3af8163a50894c9ddf3256cfebb93c",
+      "labels": [
+        {
+          "name": "Usagi",
+          "box": [
+            49,
+            9,
+            85,
+            19
+          ],
+          "source_ink_bbox": [
+            57,
+            10,
+            124,
+            28
+          ],
+          "source_dark_pixels": 536,
+          "removed_pixels": 516,
+          "pixel_changes": 798
+        },
+        {
+          "name": "Pleinair",
+          "box": [
+            503,
+            10,
+            99,
+            18
+          ],
+          "source_ink_bbox": [
+            508,
+            11,
+            601,
+            28
+          ],
+          "source_dark_pixels": 691,
+          "removed_pixels": 667,
+          "pixel_changes": 1008
+        }
+      ],
+      "other_pixels_preserved": true
+    },
+    {
+      "member": "anm7806.dat",
+      "block": 0,
+      "texture": 1,
+      "native_id": 9308,
+      "offset": 605038688,
+      "size": 65536,
+      "before": "944e2471933e3c321de9da74a315d134ae84b270a182ebb43c52393fbfd411b7",
+      "after": "5e5c1ef17836994a0df70ecf3ecfafd613678f8e94898abc0112da19acbd0768",
+      "previously_japanese": true,
+      "palette_sha256": "98a64556b2d23cd7fee0f241528ddd38149d947f44589f3190f069c0570a46e4",
+      "donor_sha256": "b0a95657972927b4f7028f7d250eda19dc3af8163a50894c9ddf3256cfebb93c",
+      "labels": [
+        {
+          "name": "Usagi",
+          "box": [
+            49,
+            9,
+            85,
+            19
+          ],
+          "source_ink_bbox": [
+            57,
+            10,
+            124,
+            28
+          ],
+          "source_dark_pixels": 536,
+          "removed_pixels": 516,
+          "pixel_changes": 798
+        },
+        {
+          "name": "Pleinair",
+          "box": [
+            503,
+            10,
+            99,
+            18
+          ],
+          "source_ink_bbox": [
+            508,
+            11,
+            601,
+            28
+          ],
+          "source_dark_pixels": 691,
+          "removed_pixels": 667,
+          "pixel_changes": 1008
+        }
+      ],
+      "other_pixels_preserved": true
+    },
+    {
+      "member": "anm8216.dat",
+      "block": 0,
+      "texture": 1,
+      "native_id": 9311,
+      "offset": 611324864,
+      "size": 65536,
+      "before": "525e555e39afdb989cd1ba6331a6c9220b51ecdb5f5681a3d2869d802544b367",
+      "after": "d1a28137c88f12c4c95b678e813d603852e843f7ccf4842ae43b6451ebc44462",
+      "previously_japanese": false,
+      "palette_sha256": "3be887fe64f15f8340efba3cc025da70f0b5999a5ecf5e3814f8f63d0369e6fd",
+      "donor_sha256": "b0a44cb90f49f0250d6517c541569c33af967b362142c20588a371520fa6abb5",
+      "labels": [
+        {
+          "name": "Axel",
+          "box": [
+            49,
+            9,
+            85,
+            18
+          ],
+          "source_ink_bbox": [
+            59,
+            10,
+            120,
+            26
+          ],
+          "source_dark_pixels": 395,
+          "removed_pixels": 455,
+          "pixel_changes": 747
+        },
+        {
+          "name": "Pleinair",
+          "box": [
+            503,
+            10,
+            95,
+            17
+          ],
+          "source_ink_bbox": [
+            505,
+            10,
+            596,
+            27
+          ],
+          "source_dark_pixels": 696,
+          "removed_pixels": 426,
+          "pixel_changes": 985
+        }
+      ],
+      "other_pixels_preserved": true
+    },
+    {
+      "member": "anm7311.dat",
+      "block": 0,
+      "texture": 1,
+      "native_id": 9303,
+      "offset": 620829632,
+      "size": 65536,
+      "before": "944e2471933e3c321de9da74a315d134ae84b270a182ebb43c52393fbfd411b7",
+      "after": "5e5c1ef17836994a0df70ecf3ecfafd613678f8e94898abc0112da19acbd0768",
+      "previously_japanese": true,
+      "palette_sha256": "98a64556b2d23cd7fee0f241528ddd38149d947f44589f3190f069c0570a46e4",
+      "donor_sha256": "b0a95657972927b4f7028f7d250eda19dc3af8163a50894c9ddf3256cfebb93c",
+      "labels": [
+        {
+          "name": "Usagi",
+          "box": [
+            49,
+            9,
+            85,
+            19
+          ],
+          "source_ink_bbox": [
+            57,
+            10,
+            124,
+            28
+          ],
+          "source_dark_pixels": 536,
+          "removed_pixels": 516,
+          "pixel_changes": 798
+        },
+        {
+          "name": "Pleinair",
+          "box": [
+            503,
+            10,
+            99,
+            18
+          ],
+          "source_ink_bbox": [
+            508,
+            11,
+            601,
+            28
+          ],
+          "source_dark_pixels": 691,
+          "removed_pixels": 667,
+          "pixel_changes": 1008
+        }
+      ],
+      "other_pixels_preserved": true
+    },
+    {
+      "member": "anm8436.dat",
+      "block": 0,
+      "texture": 1,
+      "native_id": 9314,
+      "offset": 622125008,
+      "size": 81920,
+      "before": "93db4d9810835181cba4665313c9d91049f826c4c01986856e9e4ef368a0c205",
+      "after": "03739581b1484bfbdfb5196d4da3007710b75d30c789c6343cdc2fa53a7083c7",
+      "previously_japanese": false,
+      "palette_sha256": "4d793d7ad307091872ce3d0ab077670059b907eae1d91466b67b38c7c2665228",
+      "donor_sha256": "c1c6b92245aaaf34a32be8073068a1a652dfddb794462cd671d10f89812f6f0d",
+      "labels": [
+        {
+          "name": "Pleinair",
+          "box": [
+            503,
+            10,
+            99,
+            18
+          ],
+          "source_ink_bbox": [
+            508,
+            11,
+            599,
+            28
+          ],
+          "source_dark_pixels": 691,
+          "removed_pixels": 663,
+          "pixel_changes": 1005
+        }
+      ],
+      "other_pixels_preserved": true
+    },
+    {
+      "member": "anm7510.dat",
+      "block": 0,
+      "texture": 1,
+      "native_id": 9305,
+      "offset": 622310336,
+      "size": 65536,
+      "before": "944e2471933e3c321de9da74a315d134ae84b270a182ebb43c52393fbfd411b7",
+      "after": "5e5c1ef17836994a0df70ecf3ecfafd613678f8e94898abc0112da19acbd0768",
+      "previously_japanese": true,
+      "palette_sha256": "98a64556b2d23cd7fee0f241528ddd38149d947f44589f3190f069c0570a46e4",
+      "donor_sha256": "b0a95657972927b4f7028f7d250eda19dc3af8163a50894c9ddf3256cfebb93c",
+      "labels": [
+        {
+          "name": "Usagi",
+          "box": [
+            49,
+            9,
+            85,
+            19
+          ],
+          "source_ink_bbox": [
+            57,
+            10,
+            124,
+            28
+          ],
+          "source_dark_pixels": 536,
+          "removed_pixels": 516,
+          "pixel_changes": 798
+        },
+        {
+          "name": "Pleinair",
+          "box": [
+            503,
+            10,
+            99,
+            18
+          ],
+          "source_ink_bbox": [
+            508,
+            11,
+            601,
+            28
+          ],
+          "source_dark_pixels": 691,
+          "removed_pixels": 667,
+          "pixel_changes": 1008
+        }
+      ],
+      "other_pixels_preserved": true
+    },
+    {
+      "member": "anm8908.dat",
+      "block": 2,
+      "texture": 1,
+      "native_id": 9317,
+      "offset": 627545072,
+      "size": 131072,
+      "before": "6c63aa57499a3f386244252d199c47911f7de568d2523935169b1796e5c0f2ea",
+      "after": "af566e49bfa7080d40b84fb5825c0687284ae96c8b63fbee9bd8321b4820f49a",
+      "previously_japanese": false,
+      "palette_sha256": "98a64556b2d23cd7fee0f241528ddd38149d947f44589f3190f069c0570a46e4",
+      "donor_sha256": "0f28d77cfdc23d6ffd39b6ce0cabb4f99da3df9b415e82339c7d0769cb8e1f08",
+      "labels": [
+        {
+          "name": "Usagi",
+          "box": [
+            49,
+            9,
+            85,
+            19
+          ],
+          "source_ink_bbox": [
+            57,
+            10,
+            124,
+            28
+          ],
+          "source_dark_pixels": 536,
+          "removed_pixels": 516,
+          "pixel_changes": 798
+        },
+        {
+          "name": "Pleinair",
+          "box": [
+            503,
+            10,
+            99,
+            18
+          ],
+          "source_ink_bbox": [
+            508,
+            11,
+            601,
+            28
+          ],
+          "source_dark_pixels": 691,
+          "removed_pixels": 667,
+          "pixel_changes": 1008
+        }
+      ],
+      "other_pixels_preserved": true
+    },
+    {
+      "member": "anm7911.dat",
+      "block": 1,
+      "texture": 1,
+      "native_id": 9309,
+      "offset": 628416848,
+      "size": 81920,
+      "before": "668cad9ac2fce9dbc9d0e795933bb03750c410cb2f4f90ab9dffd7953a917c1e",
+      "after": "70438036a9334355b9fce3697906e33c5d20bae178ac93493fd6ff2d7570727d",
+      "previously_japanese": false,
+      "palette_sha256": "3be887fe64f15f8340efba3cc025da70f0b5999a5ecf5e3814f8f63d0369e6fd",
+      "donor_sha256": "b0a44cb90f49f0250d6517c541569c33af967b362142c20588a371520fa6abb5",
+      "labels": [
+        {
+          "name": "Axel",
+          "box": [
+            49,
+            9,
+            85,
+            18
+          ],
+          "source_ink_bbox": [
+            59,
+            10,
+            120,
+            26
+          ],
+          "source_dark_pixels": 395,
+          "removed_pixels": 455,
+          "pixel_changes": 747
+        },
+        {
+          "name": "Pleinair",
+          "box": [
+            503,
+            10,
+            95,
+            17
+          ],
+          "source_ink_bbox": [
+            505,
+            10,
+            596,
+            27
+          ],
+          "source_dark_pixels": 696,
+          "removed_pixels": 426,
+          "pixel_changes": 985
+        }
+      ],
+      "other_pixels_preserved": true
+    },
+    {
+      "member": "anm7111.dat",
+      "block": 0,
+      "texture": 1,
+      "native_id": 9301,
+      "offset": 635606304,
+      "size": 131072,
+      "before": "b3c63d36dd2ed5a254150318f496ee4f3ece67b9eaa3bb5d897124a16da76b96",
+      "after": "af566e49bfa7080d40b84fb5825c0687284ae96c8b63fbee9bd8321b4820f49a",
+      "previously_japanese": true,
+      "palette_sha256": "98a64556b2d23cd7fee0f241528ddd38149d947f44589f3190f069c0570a46e4",
+      "donor_sha256": "b0a95657972927b4f7028f7d250eda19dc3af8163a50894c9ddf3256cfebb93c",
+      "labels": [
+        {
+          "name": "Usagi",
+          "box": [
+            49,
+            9,
+            85,
+            19
+          ],
+          "source_ink_bbox": [
+            57,
+            10,
+            124,
+            28
+          ],
+          "source_dark_pixels": 536,
+          "removed_pixels": 516,
+          "pixel_changes": 798
+        },
+        {
+          "name": "Pleinair",
+          "box": [
+            503,
+            10,
+            99,
+            18
+          ],
+          "source_ink_bbox": [
+            508,
+            11,
+            601,
+            28
+          ],
+          "source_dark_pixels": 691,
+          "removed_pixels": 667,
+          "pixel_changes": 1008
+        }
+      ],
+      "other_pixels_preserved": true
+    },
+    {
+      "member": "anm8310.dat",
+      "block": 0,
+      "texture": 1,
+      "native_id": 9313,
+      "offset": 637247232,
+      "size": 65536,
+      "before": "944e2471933e3c321de9da74a315d134ae84b270a182ebb43c52393fbfd411b7",
+      "after": "5e5c1ef17836994a0df70ecf3ecfafd613678f8e94898abc0112da19acbd0768",
+      "previously_japanese": true,
+      "palette_sha256": "98a64556b2d23cd7fee0f241528ddd38149d947f44589f3190f069c0570a46e4",
+      "donor_sha256": "b0a95657972927b4f7028f7d250eda19dc3af8163a50894c9ddf3256cfebb93c",
+      "labels": [
+        {
+          "name": "Usagi",
+          "box": [
+            49,
+            9,
+            85,
+            19
+          ],
+          "source_ink_bbox": [
+            57,
+            10,
+            124,
+            28
+          ],
+          "source_dark_pixels": 536,
+          "removed_pixels": 516,
+          "pixel_changes": 798
+        },
+        {
+          "name": "Pleinair",
+          "box": [
+            503,
+            10,
+            99,
+            18
+          ],
+          "source_ink_bbox": [
+            508,
+            11,
+            601,
+            28
+          ],
+          "source_dark_pixels": 691,
+          "removed_pixels": 667,
+          "pixel_changes": 1008
+        }
+      ],
+      "other_pixels_preserved": true
+    },
+    {
+      "member": "anm8011.dat",
+      "block": 0,
+      "texture": 1,
+      "native_id": 9310,
+      "offset": 640009984,
+      "size": 65536,
+      "before": "b006c9f4213851600d8f9ac712b4600721beb9f8c3b78d31058c4c535225c557",
+      "after": "d1a28137c88f12c4c95b678e813d603852e843f7ccf4842ae43b6451ebc44462",
+      "previously_japanese": true,
+      "palette_sha256": "3be887fe64f15f8340efba3cc025da70f0b5999a5ecf5e3814f8f63d0369e6fd",
+      "donor_sha256": "b0a44cb90f49f0250d6517c541569c33af967b362142c20588a371520fa6abb5",
+      "labels": [
+        {
+          "name": "Axel",
+          "box": [
+            49,
+            9,
+            85,
+            18
+          ],
+          "source_ink_bbox": [
+            59,
+            10,
+            120,
+            26
+          ],
+          "source_dark_pixels": 395,
+          "removed_pixels": 455,
+          "pixel_changes": 747
+        },
+        {
+          "name": "Pleinair",
+          "box": [
+            503,
+            10,
+            95,
+            17
+          ],
+          "source_ink_bbox": [
+            505,
+            10,
+            596,
+            27
+          ],
+          "source_dark_pixels": 696,
+          "removed_pixels": 426,
+          "pixel_changes": 985
+        }
+      ],
+      "other_pixels_preserved": true
+    },
+    {
+      "member": "anm8113.dat",
+      "block": 2,
+      "texture": 1,
+      "native_id": 9311,
+      "offset": 642488608,
+      "size": 65536,
+      "before": "525e555e39afdb989cd1ba6331a6c9220b51ecdb5f5681a3d2869d802544b367",
+      "after": "d1a28137c88f12c4c95b678e813d603852e843f7ccf4842ae43b6451ebc44462",
+      "previously_japanese": false,
+      "palette_sha256": "3be887fe64f15f8340efba3cc025da70f0b5999a5ecf5e3814f8f63d0369e6fd",
+      "donor_sha256": "b0a44cb90f49f0250d6517c541569c33af967b362142c20588a371520fa6abb5",
+      "labels": [
+        {
+          "name": "Axel",
+          "box": [
+            49,
+            9,
+            85,
+            18
+          ],
+          "source_ink_bbox": [
+            59,
+            10,
+            120,
+            26
+          ],
+          "source_dark_pixels": 395,
+          "removed_pixels": 455,
+          "pixel_changes": 747
+        },
+        {
+          "name": "Pleinair",
+          "box": [
+            503,
+            10,
+            95,
+            17
+          ],
+          "source_ink_bbox": [
+            505,
+            10,
+            596,
+            27
+          ],
+          "source_dark_pixels": 696,
+          "removed_pixels": 426,
+          "pixel_changes": 985
+        }
+      ],
+      "other_pixels_preserved": true
+    }
+  ],
+  "atlas_count": 18,
+  "previously_japanese": 9,
+  "names": 35,
+  "dlc_unchanged": [
+    {
+      "file": "DL_JP_00.EDAT",
+      "sha256": "bf692aba029c7bf468f3c385d458bb8be3f2e1a7fcd7a46f1357fccfe5c2db6f",
+      "news_blocks": []
+    },
+    {
+      "file": "DL_JP_01.EDAT",
+      "sha256": "bf692aba029c7bf468f3c385d458bb8be3f2e1a7fcd7a46f1357fccfe5c2db6f",
+      "news_blocks": []
+    },
+    {
+      "file": "DL_JP_02.EDAT",
+      "sha256": "bf692aba029c7bf468f3c385d458bb8be3f2e1a7fcd7a46f1357fccfe5c2db6f",
+      "news_blocks": []
+    },
+    {
+      "file": "DL_JP_03.EDAT",
+      "sha256": "bf692aba029c7bf468f3c385d458bb8be3f2e1a7fcd7a46f1357fccfe5c2db6f",
+      "news_blocks": []
+    },
+    {
+      "file": "DL_JP_04.EDAT",
+      "sha256": "bf692aba029c7bf468f3c385d458bb8be3f2e1a7fcd7a46f1357fccfe5c2db6f",
+      "news_blocks": []
+    },
+    {
+      "file": "DL_JP_05.EDAT",
+      "sha256": "6e1d8475a15a624f47bc41e3784efef45d5106638579c557f34dc6e93c7fb6e0",
+      "news_blocks": []
+    },
+    {
+      "file": "DL_JP_06.EDAT",
+      "sha256": "6e1d8475a15a624f47bc41e3784efef45d5106638579c557f34dc6e93c7fb6e0",
+      "news_blocks": []
+    },
+    {
+      "file": "DL_JP_07.EDAT",
+      "sha256": "6e1d8475a15a624f47bc41e3784efef45d5106638579c557f34dc6e93c7fb6e0",
+      "news_blocks": []
+    },
+    {
+      "file": "DL_JP_08.EDAT",
+      "sha256": "6e1d8475a15a624f47bc41e3784efef45d5106638579c557f34dc6e93c7fb6e0",
+      "news_blocks": []
+    },
+    {
+      "file": "DL_JP_09.EDAT",
+      "sha256": "9f432f3e9ae77ba05ca7cb8b48f07b592b89702d28bdf83622ef9959905abba4",
+      "news_blocks": []
+    },
+    {
+      "file": "DL_JP_10.EDAT",
+      "sha256": "9f432f3e9ae77ba05ca7cb8b48f07b592b89702d28bdf83622ef9959905abba4",
+      "news_blocks": []
+    },
+    {
+      "file": "DL_JP_11.EDAT",
+      "sha256": "9f432f3e9ae77ba05ca7cb8b48f07b592b89702d28bdf83622ef9959905abba4",
+      "news_blocks": []
+    },
+    {
+      "file": "DL_JP_12.EDAT",
+      "sha256": "9f432f3e9ae77ba05ca7cb8b48f07b592b89702d28bdf83622ef9959905abba4",
+      "news_blocks": []
+    },
+    {
+      "file": "DL_JP_13.EDAT",
+      "sha256": "0932e2ce9e1d3480feb4d11bba97d281e2824c465ff443838aa57760fef5f2f7",
+      "news_blocks": []
+    },
+    {
+      "file": "DL_JP_14.EDAT",
+      "sha256": "0932e2ce9e1d3480feb4d11bba97d281e2824c465ff443838aa57760fef5f2f7",
+      "news_blocks": []
+    },
+    {
+      "file": "DL_JP_15.EDAT",
+      "sha256": "0932e2ce9e1d3480feb4d11bba97d281e2824c465ff443838aa57760fef5f2f7",
+      "news_blocks": []
+    },
+    {
+      "file": "DL_JP_16.EDAT",
+      "sha256": "0932e2ce9e1d3480feb4d11bba97d281e2824c465ff443838aa57760fef5f2f7",
+      "news_blocks": []
+    },
+    {
+      "file": "DL_JP_17.EDAT",
+      "sha256": "26825a4e755a68009438e99adfda345510ce2fd48880923ffc170b157222f292",
+      "news_blocks": []
+    }
+  ],
+  "all_other_iso_bytes_preserved": true,
+  "runtime_certified": false
+}
