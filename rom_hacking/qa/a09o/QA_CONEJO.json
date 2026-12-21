@@ -1,0 +1,275 @@
+{
+  "master_path": "translation/es/DISGAEA2_Game_Script_ES_DLC.txt",
+  "master_blob_sha": "864a239afcd362c7add47dd773ced943882a22ad",
+  "master_speaker": "Señor Conejo",
+  "plate": "Conejo",
+  "base_sha256": "bc1726cb707999ec2d9dcdac92f3cacdb278537838d9b95cced67000cec1936f",
+  "target_sha256": "17634897e593eaa317ebfc2aa44ef88be41bff01af9fca34eba4eb184c24a547",
+  "iso_bytes": 864159744,
+  "atlas_count": 18,
+  "corrected": [
+    {
+      "member": "anm7710.dat",
+      "block": 0,
+      "native_id": 9307,
+      "old": "Usagi",
+      "new": "Conejo",
+      "box": [
+        49,
+        9,
+        85,
+        19
+      ],
+      "offset": 580123584,
+      "plane_size": 65536,
+      "pixel_changes": 880,
+      "before": "5e5c1ef17836994a0df70ecf3ecfafd613678f8e94898abc0112da19acbd0768",
+      "after": "41f7132f02c91b224d2ea83645160d3c178462ee55e822c283d45c1d4d0a5e27",
+      "palette_sha256": "98a64556b2d23cd7fee0f241528ddd38149d947f44589f3190f069c0570a46e4",
+      "outside_roi_identical": true
+    },
+    {
+      "member": "anm8709.dat",
+      "block": 6,
+      "native_id": 9315,
+      "old": "Usagi",
+      "new": "Conejo",
+      "box": [
+        49,
+        9,
+        85,
+        19
+      ],
+      "offset": 580600304,
+      "plane_size": 131072,
+      "pixel_changes": 880,
+      "before": "af566e49bfa7080d40b84fb5825c0687284ae96c8b63fbee9bd8321b4820f49a",
+      "after": "a78e991d6c6c9269d109c66dc8a193d7ad260ae31b9e7d63cd208da6ef533438",
+      "palette_sha256": "98a64556b2d23cd7fee0f241528ddd38149d947f44589f3190f069c0570a46e4",
+      "outside_roi_identical": true
+    },
+    {
+      "member": "anm7211.dat",
+      "block": 0,
+      "native_id": 9302,
+      "old": "Usagi",
+      "new": "Conejo",
+      "box": [
+        49,
+        9,
+        85,
+        19
+      ],
+      "offset": 585398720,
+      "plane_size": 65536,
+      "pixel_changes": 880,
+      "before": "5e5c1ef17836994a0df70ecf3ecfafd613678f8e94898abc0112da19acbd0768",
+      "after": "41f7132f02c91b224d2ea83645160d3c178462ee55e822c283d45c1d4d0a5e27",
+      "palette_sha256": "98a64556b2d23cd7fee0f241528ddd38149d947f44589f3190f069c0570a46e4",
+      "outside_roi_identical": true
+    },
+    {
+      "member": "anm8808.dat",
+      "block": 2,
+      "native_id": 9316,
+      "old": "Usagi",
+      "new": "Conejo",
+      "box": [
+        49,
+        9,
+        85,
+        19
+      ],
+      "offset": 586879920,
+      "plane_size": 131072,
+      "pixel_changes": 880,
+      "before": "af566e49bfa7080d40b84fb5825c0687284ae96c8b63fbee9bd8321b4820f49a",
+      "after": "a78e991d6c6c9269d109c66dc8a193d7ad260ae31b9e7d63cd208da6ef533438",
+      "palette_sha256": "98a64556b2d23cd7fee0f241528ddd38149d947f44589f3190f069c0570a46e4",
+      "outside_roi_identical": true
+    },
+    {
+      "member": "anm8609.dat",
+      "block": 3,
+      "native_id": 9318,
+      "old": "Usagi",
+      "new": "Conejo",
+      "box": [
+        49,
+        9,
+        85,
+        19
+      ],
+      "offset": 591500912,
+      "plane_size": 131072,
+      "pixel_changes": 880,
+      "before": "af566e49bfa7080d40b84fb5825c0687284ae96c8b63fbee9bd8321b4820f49a",
+      "after": "a78e991d6c6c9269d109c66dc8a193d7ad260ae31b9e7d63cd208da6ef533438",
+      "palette_sha256": "98a64556b2d23cd7fee0f241528ddd38149d947f44589f3190f069c0570a46e4",
+      "outside_roi_identical": true
+    },
+    {
+      "member": "anm7612.dat",
+      "block": 0,
+      "native_id": 9304,
+      "old": "Usagi",
+      "new": "Conejo",
+      "box": [
+        49,
+        9,
+        85,
+        19
+      ],
+      "offset": 599087008,
+      "plane_size": 65536,
+      "pixel_changes": 880,
+      "before": "5e5c1ef17836994a0df70ecf3ecfafd613678f8e94898abc0112da19acbd0768",
+      "after": "41f7132f02c91b224d2ea83645160d3c178462ee55e822c283d45c1d4d0a5e27",
+      "palette_sha256": "98a64556b2d23cd7fee0f241528ddd38149d947f44589f3190f069c0570a46e4",
+      "outside_roi_identical": true
+    },
+    {
+      "member": "anm7411.dat",
+      "block": 7,
+      "native_id": 9304,
+      "old": "Usagi",
+      "new": "Conejo",
+      "box": [
+        49,
+        9,
+        85,
+        19
+      ],
+      "offset": 600872336,
+      "plane_size": 65536,
+      "pixel_changes": 880,
+      "before": "5e5c1ef17836994a0df70ecf3ecfafd613678f8e94898abc0112da19acbd0768",
+      "after": "41f7132f02c91b224d2ea83645160d3c178462ee55e822c283d45c1d4d0a5e27",
+      "palette_sha256": "98a64556b2d23cd7fee0f241528ddd38149d947f44589f3190f069c0570a46e4",
+      "outside_roi_identical": true
+    },
+    {
+      "member": "anm7806.dat",
+      "block": 0,
+      "native_id": 9308,
+      "old": "Usagi",
+      "new": "Conejo",
+      "box": [
+        49,
+        9,
+        85,
+        19
+      ],
+      "offset": 605038688,
+      "plane_size": 65536,
+      "pixel_changes": 880,
+      "before": "5e5c1ef17836994a0df70ecf3ecfafd613678f8e94898abc0112da19acbd0768",
+      "after": "41f7132f02c91b224d2ea83645160d3c178462ee55e822c283d45c1d4d0a5e27",
+      "palette_sha256": "98a64556b2d23cd7fee0f241528ddd38149d947f44589f3190f069c0570a46e4",
+      "outside_roi_identical": true
+    },
+    {
+      "member": "anm7311.dat",
+      "block": 0,
+      "native_id": 9303,
+      "old": "Usagi",
+      "new": "Conejo",
+      "box": [
+        49,
+        9,
+        85,
+        19
+      ],
+      "offset": 620829632,
+      "plane_size": 65536,
+      "pixel_changes": 880,
+      "before": "5e5c1ef17836994a0df70ecf3ecfafd613678f8e94898abc0112da19acbd0768",
+      "after": "41f7132f02c91b224d2ea83645160d3c178462ee55e822c283d45c1d4d0a5e27",
+      "palette_sha256": "98a64556b2d23cd7fee0f241528ddd38149d947f44589f3190f069c0570a46e4",
+      "outside_roi_identical": true
+    },
+    {
+      "member": "anm7510.dat",
+      "block": 0,
+      "native_id": 9305,
+      "old": "Usagi",
+      "new": "Conejo",
+      "box": [
+        49,
+        9,
+        85,
+        19
+      ],
+      "offset": 622310336,
+      "plane_size": 65536,
+      "pixel_changes": 880,
+      "before": "5e5c1ef17836994a0df70ecf3ecfafd613678f8e94898abc0112da19acbd0768",
+      "after": "41f7132f02c91b224d2ea83645160d3c178462ee55e822c283d45c1d4d0a5e27",
+      "palette_sha256": "98a64556b2d23cd7fee0f241528ddd38149d947f44589f3190f069c0570a46e4",
+      "outside_roi_identical": true
+    },
+    {
+      "member": "anm8908.dat",
+      "block": 2,
+      "native_id": 9317,
+      "old": "Usagi",
+      "new": "Conejo",
+      "box": [
+        49,
+        9,
+        85,
+        19
+      ],
+      "offset": 627545072,
+      "plane_size": 131072,
+      "pixel_changes": 880,
+      "before": "af566e49bfa7080d40b84fb5825c0687284ae96c8b63fbee9bd8321b4820f49a",
+      "after": "a78e991d6c6c9269d109c66dc8a193d7ad260ae31b9e7d63cd208da6ef533438",
+      "palette_sha256": "98a64556b2d23cd7fee0f241528ddd38149d947f44589f3190f069c0570a46e4",
+      "outside_roi_identical": true
+    },
+    {
+      "member": "anm7111.dat",
+      "block": 0,
+      "native_id": 9301,
+      "old": "Usagi",
+      "new": "Conejo",
+      "box": [
+        49,
+        9,
+        85,
+        19
+      ],
+      "offset": 635606304,
+      "plane_size": 131072,
+      "pixel_changes": 880,
+      "before": "af566e49bfa7080d40b84fb5825c0687284ae96c8b63fbee9bd8321b4820f49a",
+      "after": "a78e991d6c6c9269d109c66dc8a193d7ad260ae31b9e7d63cd208da6ef533438",
+      "palette_sha256": "98a64556b2d23cd7fee0f241528ddd38149d947f44589f3190f069c0570a46e4",
+      "outside_roi_identical": true
+    },
+    {
+      "member": "anm8310.dat",
+      "block": 0,
+      "native_id": 9313,
+      "old": "Usagi",
+      "new": "Conejo",
+      "box": [
+        49,
+        9,
+        85,
+        19
+      ],
+      "offset": 637247232,
+      "plane_size": 65536,
+      "pixel_changes": 880,
+      "before": "5e5c1ef17836994a0df70ecf3ecfafd613678f8e94898abc0112da19acbd0768",
+      "after": "41f7132f02c91b224d2ea83645160d3c178462ee55e822c283d45c1d4d0a5e27",
+      "palette_sha256": "98a64556b2d23cd7fee0f241528ddd38149d947f44589f3190f069c0570a46e4",
+      "outside_roi_identical": true
+    }
+  ],
+  "unchanged_atlases": 5,
+  "all_other_iso_bytes_preserved": true,
+  "runtime_certified": false
+}
