@@ -1,0 +1,708 @@
+{
+  "source_sha256": "afe3475c3754cf1fc4170798ee36213b4434d5c4c2e585b91e3917962a6ddc55",
+  "base_sha256": "a0e17dea2ae0847bd9390469b00b46e9668fa365425bd59cab9058b6e7edfcdd",
+  "iso_sha256": "b3048f6bcb33b1c34dfc83170300afa8612e526683aa46eccd26bc9016ebfdce",
+  "iso_bytes": 864159744,
+  "bank_rows": [
+    {
+      "row": 2658,
+      "before": "Cof, cof... He de saludar a la directora...",
+      "after": "Cof, cof... He de saludar al director...",
+      "width_before": 255,
+      "width_after": 236
+    },
+    {
+      "row": 2680,
+      "before": "Esa directora siempre te trae trabajo, ¿verdad,",
+      "after": "Ese director siempre te trae trabajo, ¿verdad,",
+      "width_before": 312,
+      "width_after": 304
+    },
+    {
+      "row": 2774,
+      "before": "Hay una tumba. «Aquí yace la directora».",
+      "after": "Hay una tumba. «Aquí yace el director».",
+      "width_before": 265,
+      "width_after": 257
+    },
+    {
+      "row": 3606,
+      "before": "Tranquila, directora. Si despacho al enemigo de un",
+      "after": "Calma, director. Si despacho al enemigo de un",
+      "width_before": 321,
+      "width_after": 288
+    },
+    {
+      "row": 3611,
+      "before": "Por supuesto, directora. Puedes consultar los",
+      "after": "Por supuesto, director. Puedes consultar los",
+      "width_before": 304,
+      "width_after": 296
+    },
+    {
+      "row": 4555,
+      "before": "Pero, mujer... Ya que sale una estrella como yo,",
+      "after": "Pero, oye... Ya que sale una estrella como yo,",
+      "width_before": 299,
+      "width_after": 287
+    },
+    {
+      "row": 4583,
+      "before": "¡Mira, directora! ¡Hasta en este rincón perdido",
+      "after": "¡Mira, director! ¡Hasta en este rincón perdido",
+      "width_before": 299,
+      "width_after": 291
+    },
+    {
+      "row": 4731,
+      "before": "...D-directora. ¿Conseguiste buenas tomas?",
+      "after": "...D-director. ¿Conseguiste buenas tomas?",
+      "width_before": 287,
+      "width_after": 279
+    },
+    {
+      "row": 5673,
+      "before": "¡¡Aaargh!! ¡¡N-no lo cuentes, directora!! ¡¿Qué",
+      "after": "¡¡Aaargh!! ¡¡N-no lo cuentes, director!! ¡¿Qué",
+      "width_before": 295,
+      "width_after": 287
+    },
+    {
+      "row": 6140,
+      "before": "¡Directora! ¡Señores figurantes!",
+      "after": "¡Director! ¡Señores figurantes!",
+      "width_before": 212,
+      "width_after": 204
+    },
+    {
+      "row": 6315,
+      "before": "llegado hasta aquí, estoy dispuesta a todo!",
+      "after": "llegado hasta aquí, haré lo que sea!",
+      "width_before": 288,
+      "width_after": 231
+    },
+    {
+      "row": 6702,
+      "before": "¡Chist...! Por favor, directora. Si tengo que",
+      "after": "¡Chist...! Por favor, director. Si tengo que",
+      "width_before": 274,
+      "width_after": 266
+    },
+    {
+      "row": 7123,
+      "before": "Directora...",
+      "after": "Director...",
+      "width_before": 72,
+      "width_after": 64
+    },
+    {
+      "row": 7129,
+      "before": "¡Nos reuniremos en Veldime, directora! ¡Solo tú",
+      "after": "¡Nos reuniremos en Veldime, director! ¡Solo tú",
+      "width_before": 298,
+      "width_after": 290
+    },
+    {
+      "row": 7562,
+      "before": "directora!",
+      "after": "director!",
+      "width_before": 67,
+      "width_after": 59
+    },
+    {
+      "row": 8311,
+      "before": "Directora, ¿todo preparado? No podemos",
+      "after": "Director, ¿todo preparado? No podemos",
+      "width_before": 266,
+      "width_after": 258
+    },
+    {
+      "row": 9553,
+      "before": "¡¿Ah, directora?! ¡¿De dónde has salido?!",
+      "after": "¡¿Ah, director?! ¡¿De dónde has salido?!",
+      "width_before": 264,
+      "width_after": 256
+    },
+    {
+      "row": 9682,
+      "before": "¡Vaya, parece que ha llegado la competente",
+      "after": "¡Vaya, parece que ha llegado el competente",
+      "width_before": 283,
+      "width_after": 283
+    },
+    {
+      "row": 9683,
+      "before": "directora de la Televisión Inmortal, con quien",
+      "after": "director de la Televisión Inmortal, con quien",
+      "width_before": 291,
+      "width_after": 283
+    },
+    {
+      "row": 9722,
+      "before": "Vaya, esa voz es de la directora. Tu hermano va a",
+      "after": "Vaya, esa voz es del director. Tu hermano va a",
+      "width_before": 317,
+      "width_after": 298
+    },
+    {
+      "row": 10098,
+      "before": "Je. No está mal, directora. Acepto el trabajo.",
+      "after": "Je. No está mal, director. Acepto el trabajo.",
+      "width_before": 292,
+      "width_after": 284
+    },
+    {
+      "row": 10254,
+      "before": "...Oye, directora. Un héroe oscuro es quien ríe el",
+      "after": "...Oye, director. Un héroe oscuro es quien ríe el",
+      "width_before": 307,
+      "width_after": 299
+    },
+    {
+      "row": 10257,
+      "before": "¡Bien, ya lo he decidido, directora! ¡Me voy a",
+      "after": "¡Bien, ya lo he decidido, director! ¡Me voy a",
+      "width_before": 278,
+      "width_after": 270
+    },
+    {
+      "row": 10271,
+      "before": "Sí, directora... ¡Volvamos a lanzar juntos unos",
+      "after": "Sí, director... ¡Volvamos a lanzar juntos unos",
+      "width_before": 297,
+      "width_after": 289
+    }
+  ],
+  "inline": {
+    "event": 906,
+    "record": 930,
+    "archive": "talk09_jp.dat",
+    "before": "Hola. ¿Qué pasa, directora? ¿Por qué me has",
+    "after": "Hola. ¿Qué pasa, director? ¿Por qué me has",
+    "extent_preserved": true
+  },
+  "physical_records": 38,
+  "events": 20,
+  "references": [
+    {
+      "file": "talk01_jp.dat",
+      "record": 944,
+      "event": 109,
+      "rows": [
+        4555,
+        4583
+      ]
+    },
+    {
+      "file": "talk02_jp.dat",
+      "record": 936,
+      "event": 209,
+      "rows": [
+        7562
+      ]
+    },
+    {
+      "file": "talk02_jp.dat",
+      "record": 938,
+      "event": 210,
+      "rows": [
+        4731
+      ]
+    },
+    {
+      "file": "talk06_jp.dat",
+      "record": 926,
+      "event": 604,
+      "rows": [
+        5673
+      ]
+    },
+    {
+      "file": "talk07_jp.dat",
+      "record": 934,
+      "event": 708,
+      "rows": [
+        6140
+      ]
+    },
+    {
+      "file": "talk08_jp.dat",
+      "record": 920,
+      "event": 801,
+      "rows": [
+        8311
+      ]
+    },
+    {
+      "file": "talk08_jp.dat",
+      "record": 924,
+      "event": 803,
+      "rows": [
+        6315
+      ]
+    },
+    {
+      "file": "talk09_jp.dat",
+      "record": 930,
+      "event": 906,
+      "rows": []
+    },
+    {
+      "file": "talk11_jp.dat",
+      "record": 940,
+      "event": 1113,
+      "rows": [
+        7123,
+        7129
+      ]
+    },
+    {
+      "file": "talk17_jp.dat",
+      "record": 73,
+      "event": 2003051,
+      "rows": [
+        2658
+      ]
+    },
+    {
+      "file": "talk17_jp.dat",
+      "record": 83,
+      "event": 2003061,
+      "rows": [
+        2680
+      ]
+    },
+    {
+      "file": "talk17_jp.dat",
+      "record": 173,
+      "event": 2003509,
+      "rows": [
+        2774
+      ]
+    },
+    {
+      "file": "talk17_jp.dat",
+      "record": 409,
+      "event": 2003721,
+      "rows": [
+        9553
+      ]
+    },
+    {
+      "file": "talk17_jp.dat",
+      "record": 411,
+      "event": 2003723,
+      "rows": [
+        3606
+      ]
+    },
+    {
+      "file": "talk17_jp.dat",
+      "record": 412,
+      "event": 2003724,
+      "rows": [
+        3611
+      ]
+    },
+    {
+      "file": "talk17_jp.dat",
+      "record": 447,
+      "event": 1701,
+      "rows": [
+        9682,
+        9683
+      ]
+    },
+    {
+      "file": "talk17_jp.dat",
+      "record": 449,
+      "event": 1702,
+      "rows": [
+        6702
+      ]
+    },
+    {
+      "file": "talk17_jp.dat",
+      "record": 473,
+      "event": 1709,
+      "rows": [
+        9722
+      ]
+    },
+    {
+      "file": "talk18_jp.dat",
+      "record": 73,
+      "event": 2003051,
+      "rows": [
+        2658
+      ]
+    },
+    {
+      "file": "talk18_jp.dat",
+      "record": 83,
+      "event": 2003061,
+      "rows": [
+        2680
+      ]
+    },
+    {
+      "file": "talk18_jp.dat",
+      "record": 173,
+      "event": 2003509,
+      "rows": [
+        2774
+      ]
+    },
+    {
+      "file": "talk18_jp.dat",
+      "record": 409,
+      "event": 2003721,
+      "rows": [
+        9553
+      ]
+    },
+    {
+      "file": "talk18_jp.dat",
+      "record": 411,
+      "event": 2003723,
+      "rows": [
+        3606
+      ]
+    },
+    {
+      "file": "talk18_jp.dat",
+      "record": 412,
+      "event": 2003724,
+      "rows": [
+        3611
+      ]
+    },
+    {
+      "file": "talk19_jp.dat",
+      "record": 73,
+      "event": 2003051,
+      "rows": [
+        2658
+      ]
+    },
+    {
+      "file": "talk19_jp.dat",
+      "record": 83,
+      "event": 2003061,
+      "rows": [
+        2680
+      ]
+    },
+    {
+      "file": "talk19_jp.dat",
+      "record": 173,
+      "event": 2003509,
+      "rows": [
+        2774
+      ]
+    },
+    {
+      "file": "talk19_jp.dat",
+      "record": 409,
+      "event": 2003721,
+      "rows": [
+        9553
+      ]
+    },
+    {
+      "file": "talk19_jp.dat",
+      "record": 411,
+      "event": 2003723,
+      "rows": [
+        3606
+      ]
+    },
+    {
+      "file": "talk19_jp.dat",
+      "record": 412,
+      "event": 2003724,
+      "rows": [
+        3611
+      ]
+    },
+    {
+      "file": "talk19_jp.dat",
+      "record": 461,
+      "event": 1908,
+      "rows": [
+        10098
+      ]
+    },
+    {
+      "file": "talk20_jp.dat",
+      "record": 73,
+      "event": 2003051,
+      "rows": [
+        2658
+      ]
+    },
+    {
+      "file": "talk20_jp.dat",
+      "record": 83,
+      "event": 2003061,
+      "rows": [
+        2680
+      ]
+    },
+    {
+      "file": "talk20_jp.dat",
+      "record": 173,
+      "event": 2003509,
+      "rows": [
+        2774
+      ]
+    },
+    {
+      "file": "talk20_jp.dat",
+      "record": 409,
+      "event": 2003721,
+      "rows": [
+        9553
+      ]
+    },
+    {
+      "file": "talk20_jp.dat",
+      "record": 411,
+      "event": 2003723,
+      "rows": [
+        3606
+      ]
+    },
+    {
+      "file": "talk20_jp.dat",
+      "record": 412,
+      "event": 2003724,
+      "rows": [
+        3611
+      ]
+    },
+    {
+      "file": "talk20_jp.dat",
+      "record": 459,
+      "event": 2007,
+      "rows": [
+        10254,
+        10257,
+        10271
+      ]
+    }
+  ],
+  "bank_references_checked": 51642,
+  "metadata": [
+    {
+      "offset": "0x17dad0",
+      "after": "Disgaea 2: Días del héroe oscuro",
+      "bytes": 35,
+      "capacity": 44
+    },
+    {
+      "offset": "0x17db00",
+      "after": "== Sin datos ==",
+      "bytes": 16,
+      "capacity": 16
+    },
+    {
+      "offset": "0x17db14",
+      "after": "Ep. 1: La hija única del rey demonio",
+      "bytes": 38,
+      "capacity": 40
+    },
+    {
+      "offset": "0x17db3c",
+      "after": "Ep. 2: Rozalin la mentirosa",
+      "bytes": 28,
+      "capacity": 48
+    },
+    {
+      "offset": "0x17db6c",
+      "after": "3: Descenso del dios demonio",
+      "bytes": 29,
+      "capacity": 32
+    },
+    {
+      "offset": "0x17db8c",
+      "after": "Ep. 4: El plan secreto de Axel",
+      "bytes": 31,
+      "capacity": 44
+    },
+    {
+      "offset": "0x17dbb8",
+      "after": "Ep. 5: Una promesa torpe",
+      "bytes": 25,
+      "capacity": 40
+    },
+    {
+      "offset": "0x17dbe0",
+      "after": "Ep. 6: El Coliseo",
+      "bytes": 18,
+      "capacity": 36
+    },
+    {
+      "offset": "0x17dc04",
+      "after": "Ep. 7: El torneo de las dudas",
+      "bytes": 30,
+      "capacity": 44
+    },
+    {
+      "offset": "0x17dc30",
+      "after": "Ep. 8: Aparece el rey demonio Zenon",
+      "bytes": 36,
+      "capacity": 44
+    },
+    {
+      "offset": "0x17dc5c",
+      "after": "9: Invocación del rey demonio",
+      "bytes": 31,
+      "capacity": 32
+    },
+    {
+      "offset": "0x17dc7c",
+      "after": "Ep. 10: Dos ninjas",
+      "bytes": 19,
+      "capacity": 36
+    },
+    {
+      "offset": "0x17dca0",
+      "after": "Ep. 11: Despertar",
+      "bytes": 18,
+      "capacity": 28
+    },
+    {
+      "offset": "0x17dcbc",
+      "after": "Ep. 12: Asalto al castillo de Zenon",
+      "bytes": 36,
+      "capacity": 40
+    },
+    {
+      "offset": "0x17dce4",
+      "after": "Ep. final: La verdad",
+      "bytes": 21,
+      "capacity": 28
+    },
+    {
+      "offset": "0x17dd00",
+      "after": "Cap. 1: Escuadrón Maligno Akuranger",
+      "bytes": 37,
+      "capacity": 60
+    },
+    {
+      "offset": "0x17dd3c",
+      "after": "Cap. 2: Makai Wars",
+      "bytes": 19,
+      "capacity": 44
+    },
+    {
+      "offset": "0x17dd68",
+      "after": "Cap. 3: Espectáculo con cena",
+      "bytes": 30,
+      "capacity": 48
+    },
+    {
+      "offset": "0x17dd98",
+      "after": "Cap. 4: ¡Héroe oscuro!",
+      "bytes": 25,
+      "capacity": 52
+    },
+    {
+      "offset": "0x17de10",
+      "after": "      Protagonista: %s\n      Nivel: %d    Veces completado: %d\n      Tiempo de juego: %02d:%02d:%02d\n",
+      "bytes": 102,
+      "capacity": 124
+    },
+    {
+      "offset": "0x17de90",
+      "after": "Adell",
+      "bytes": 6,
+      "capacity": 12
+    },
+    {
+      "offset": "0x17de9c",
+      "after": "Axel",
+      "bytes": 5,
+      "capacity": 16
+    }
+  ],
+  "dlc": [
+    {
+      "file": "DL_JP_00.EDAT",
+      "sha256": "7b2cb72135fd790a9a22a164a6fc731b813987c85280c4479077f8257b614722"
+    },
+    {
+      "file": "DL_JP_01.EDAT",
+      "sha256": "7b2cb72135fd790a9a22a164a6fc731b813987c85280c4479077f8257b614722"
+    },
+    {
+      "file": "DL_JP_02.EDAT",
+      "sha256": "7b2cb72135fd790a9a22a164a6fc731b813987c85280c4479077f8257b614722"
+    },
+    {
+      "file": "DL_JP_03.EDAT",
+      "sha256": "7b2cb72135fd790a9a22a164a6fc731b813987c85280c4479077f8257b614722"
+    },
+    {
+      "file": "DL_JP_04.EDAT",
+      "sha256": "7b2cb72135fd790a9a22a164a6fc731b813987c85280c4479077f8257b614722"
+    },
+    {
+      "file": "DL_JP_05.EDAT",
+      "sha256": "53d9e80d5ca5905908c894c51b901cc1fc3f7635fd6eabbfd97a4373228b39f4"
+    },
+    {
+      "file": "DL_JP_06.EDAT",
+      "sha256": "53d9e80d5ca5905908c894c51b901cc1fc3f7635fd6eabbfd97a4373228b39f4"
+    },
+    {
+      "file": "DL_JP_07.EDAT",
+      "sha256": "53d9e80d5ca5905908c894c51b901cc1fc3f7635fd6eabbfd97a4373228b39f4"
+    },
+    {
+      "file": "DL_JP_08.EDAT",
+      "sha256": "53d9e80d5ca5905908c894c51b901cc1fc3f7635fd6eabbfd97a4373228b39f4"
+    },
+    {
+      "file": "DL_JP_09.EDAT",
+      "sha256": "d888257cd2cb992499e54746ae9fafa0c26482a1615ca4c002475f2b22f50a7f"
+    },
+    {
+      "file": "DL_JP_10.EDAT",
+      "sha256": "d888257cd2cb992499e54746ae9fafa0c26482a1615ca4c002475f2b22f50a7f"
+    },
+    {
+      "file": "DL_JP_11.EDAT",
+      "sha256": "d888257cd2cb992499e54746ae9fafa0c26482a1615ca4c002475f2b22f50a7f"
+    },
+    {
+      "file": "DL_JP_12.EDAT",
+      "sha256": "d888257cd2cb992499e54746ae9fafa0c26482a1615ca4c002475f2b22f50a7f"
+    },
+    {
+      "file": "DL_JP_13.EDAT",
+      "sha256": "b17efd597b936608b6d950c35047cd58d1e26a456e1b80d1522586174003905f"
+    },
+    {
+      "file": "DL_JP_14.EDAT",
+      "sha256": "b17efd597b936608b6d950c35047cd58d1e26a456e1b80d1522586174003905f"
+    },
+    {
+      "file": "DL_JP_15.EDAT",
+      "sha256": "b17efd597b936608b6d950c35047cd58d1e26a456e1b80d1522586174003905f"
+    },
+    {
+      "file": "DL_JP_16.EDAT",
+      "sha256": "b17efd597b936608b6d950c35047cd58d1e26a456e1b80d1522586174003905f"
+    },
+    {
+      "file": "DL_JP_17.EDAT",
+      "sha256": "574d38e5564c63d3c0e3839760d877adfdecc8aee80249c7ae1c898ae48e0aa9"
+    }
+  ],
+  "other_iso_members_unchanged": true,
+  "start_unchanged": true,
+  "all_record_extents_unchanged": true,
+  "static_verification": true
+}
