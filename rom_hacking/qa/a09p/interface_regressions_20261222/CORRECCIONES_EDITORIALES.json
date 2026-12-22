@@ -1,0 +1,101 @@
+{
+  "version": "V91-P03",
+  "scope": "Correcciones editoriales pequeñas verificadas; no reinserción binaria",
+  "patches": [
+    {
+      "scope": "DLC",
+      "section": "DLC09",
+      "event": "1465",
+      "resource": "talk00.dat",
+      "record": "1716",
+      "offset": "0x48AD8",
+      "before": "¡That's right! ¡Exactamente!",
+      "after": "¡Exactamente!",
+      "expected_occurrences": 1
+    },
+    {
+      "scope": "ISO",
+      "section": "CM310",
+      "event": "2002243",
+      "resource": "talk01_jp.dat",
+      "record": "553",
+      "offset": "0x1A700",
+      "before": "¡¿UNDERSTAND?!",
+      "after": "¡¿ENTIENDES?!",
+      "expected_occurrences": 1
+    },
+    {
+      "scope": "ISO",
+      "section": "EXTRA",
+      "event": "2002723",
+      "resource": "talk01_jp.dat",
+      "record": "899",
+      "offset": "0x24FF9",
+      "before": "COUNTER",
+      "after": "CONTRA",
+      "expected_occurrences": 1
+    },
+    {
+      "scope": "ISO",
+      "section": "EXTRA",
+      "event": "2002724",
+      "resource": "talk01_jp.dat",
+      "record": "900",
+      "offset": "0x25253",
+      "before": "COUNTER",
+      "after": "CONTRA",
+      "expected_occurrences": 1
+    },
+    {
+      "scope": "ISO",
+      "section": "EXTRA",
+      "event": "2002724",
+      "resource": "talk01_jp.dat",
+      "record": "900",
+      "offset": "0x25253",
+      "before": "NEXT",
+      "after": "SIG.",
+      "expected_occurrences": 1
+    },
+    {
+      "scope": "ISO",
+      "section": "EXTRA",
+      "event": "2003723",
+      "resource": "talk17_jp.dat",
+      "record": "411",
+      "offset": "0x13D3C",
+      "before": "COUNTER",
+      "after": "CONTRA",
+      "expected_occurrences": 1
+    },
+    {
+      "scope": "ISO",
+      "section": "EXTRA",
+      "event": "2003724",
+      "resource": "talk17_jp.dat",
+      "record": "412",
+      "offset": "0x13FC8",
+      "before": "COUNTER",
+      "after": "CONTRA",
+      "expected_occurrences": 1
+    },
+    {
+      "scope": "ISO",
+      "section": "EXTRA",
+      "event": "2003724",
+      "resource": "talk17_jp.dat",
+      "record": "412",
+      "offset": "0x13FC8",
+      "before": "NEXT",
+      "after": "SIG.",
+      "expected_occurrences": 1
+    }
+  ],
+  "validation": {
+    "applied_in_memory": 8,
+    "unique_records": 6,
+    "remaining_english_candidates": 0,
+    "inventory_preserved": true,
+    "source_not_modified": true
+  }
+}

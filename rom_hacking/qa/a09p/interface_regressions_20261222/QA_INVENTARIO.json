@@ -1,0 +1,3918 @@
+{
+  "version": "V91-P03",
+  "inventory": {
+    "total": 7812,
+    "ISO": 7557,
+    "DLC": 255,
+    "narrative": 1704,
+    "system": 6108
+  },
+  "totals": {
+    "EN_CANDIDATE": 6,
+    "JP_MARKER_REVIEW": 1,
+    "WIDTH_SCREEN_CANDIDATE": 267
+  },
+  "width_screen": {
+    "ISO/class_name": {
+      "records": 500,
+      "character_screening_limit": 25,
+      "candidates": 28,
+      "max_chars": 39
+    },
+    "ISO/skill_name": {
+      "records": 372,
+      "character_screening_limit": 20,
+      "candidates": 101,
+      "max_chars": 44
+    },
+    "ISO/item_name": {
+      "records": 608,
+      "character_screening_limit": 20,
+      "candidates": 121,
+      "max_chars": 39
+    },
+    "ISO/senator_name": {
+      "records": 64,
+      "character_screening_limit": 23,
+      "candidates": 12,
+      "max_chars": 44
+    },
+    "DLC/class_name": {
+      "records": 8,
+      "character_screening_limit": 25,
+      "candidates": 0,
+      "max_chars": 21
+    },
+    "DLC/skill_name": {
+      "records": 45,
+      "character_screening_limit": 20,
+      "candidates": 5,
+      "max_chars": 27
+    },
+    "DLC/item_name": {
+      "records": 6,
+      "character_screening_limit": 20,
+      "candidates": 0,
+      "max_chars": 3
+    }
+  },
+  "findings": [
+    {
+      "scope": "ISO",
+      "kind": "narrative",
+      "key": [
+        "CM310",
+        "2002243",
+        "talk01_jp.dat",
+        "553",
+        "0x1A700"
+      ],
+      "type": "EN_CANDIDATE",
+      "tokens": [
+        "UNDERSTAND"
+      ]
+    },
+    {
+      "scope": "ISO",
+      "kind": "narrative",
+      "key": [
+        "EXTRA",
+        "2002723",
+        "talk01_jp.dat",
+        "899",
+        "0x24FF9"
+      ],
+      "type": "EN_CANDIDATE",
+      "tokens": [
+        "COUNTER"
+      ]
+    },
+    {
+      "scope": "ISO",
+      "kind": "narrative",
+      "key": [
+        "EXTRA",
+        "2002724",
+        "talk01_jp.dat",
+        "900",
+        "0x25253"
+      ],
+      "type": "EN_CANDIDATE",
+      "tokens": [
+        "COUNTER",
+        "NEXT"
+      ]
+    },
+    {
+      "scope": "ISO",
+      "kind": "narrative",
+      "key": [
+        "EXTRA",
+        "2003723",
+        "talk17_jp.dat",
+        "411",
+        "0x13D3C"
+      ],
+      "type": "EN_CANDIDATE",
+      "tokens": [
+        "COUNTER"
+      ]
+    },
+    {
+      "scope": "ISO",
+      "kind": "narrative",
+      "key": [
+        "EXTRA",
+        "2003724",
+        "talk17_jp.dat",
+        "412",
+        "0x13FC8"
+      ],
+      "type": "EN_CANDIDATE",
+      "tokens": [
+        "COUNTER",
+        "NEXT"
+      ]
+    },
+    {
+      "scope": "DLC",
+      "kind": "narrative",
+      "key": [
+        "DLC09",
+        "1465",
+        "talk00.dat",
+        "1716",
+        "0x48AD8"
+      ],
+      "type": "EN_CANDIDATE",
+      "tokens": [
+        "THAT'S RIGHT"
+      ]
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/InProgramTxtDB.dat",
+        "258",
+        "0",
+        "0x1225"
+      ],
+      "type": "JP_MARKER_REVIEW",
+      "status": "MARCADOR_CONSERVADO"
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/char.dat",
+        "14",
+        "1",
+        "0xD93"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "class_name",
+      "characters": 26,
+      "threshold": 25
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/char.dat",
+        "15",
+        "1",
+        "0xE89"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "class_name",
+      "characters": 35,
+      "threshold": 25
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/char.dat",
+        "44",
+        "1",
+        "0x2A67"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "class_name",
+      "characters": 28,
+      "threshold": 25
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/char.dat",
+        "45",
+        "1",
+        "0x2B5D"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "class_name",
+      "characters": 28,
+      "threshold": 25
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/char.dat",
+        "46",
+        "1",
+        "0x2C53"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "class_name",
+      "characters": 28,
+      "threshold": 25
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/char.dat",
+        "47",
+        "1",
+        "0x2D49"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "class_name",
+      "characters": 28,
+      "threshold": 25
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/char.dat",
+        "55",
+        "1",
+        "0x34F9"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "class_name",
+      "characters": 28,
+      "threshold": 25
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/char.dat",
+        "56",
+        "1",
+        "0x35EF"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "class_name",
+      "characters": 26,
+      "threshold": 25
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/char.dat",
+        "280",
+        "1",
+        "0x10D2F"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "class_name",
+      "characters": 29,
+      "threshold": 25
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/char.dat",
+        "293",
+        "1",
+        "0x119AD"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "class_name",
+      "characters": 38,
+      "threshold": 25
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/char.dat",
+        "319",
+        "1",
+        "0x132A9"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "class_name",
+      "characters": 29,
+      "threshold": 25
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/char.dat",
+        "346",
+        "1",
+        "0x14C9B"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "class_name",
+      "characters": 29,
+      "threshold": 25
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/char.dat",
+        "356",
+        "1",
+        "0x15637"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "class_name",
+      "characters": 38,
+      "threshold": 25
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/char.dat",
+        "387",
+        "1",
+        "0x17401"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "class_name",
+      "characters": 28,
+      "threshold": 25
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/char.dat",
+        "392",
+        "1",
+        "0x178CF"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "class_name",
+      "characters": 30,
+      "threshold": 25
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/char.dat",
+        "398",
+        "1",
+        "0x17E93"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "class_name",
+      "characters": 31,
+      "threshold": 25
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/char.dat",
+        "400",
+        "1",
+        "0x1807F"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "class_name",
+      "characters": 39,
+      "threshold": 25
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/char.dat",
+        "403",
+        "1",
+        "0x18361"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "class_name",
+      "characters": 29,
+      "threshold": 25
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/char.dat",
+        "416",
+        "1",
+        "0x18FDF"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "class_name",
+      "characters": 34,
+      "threshold": 25
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/char.dat",
+        "420",
+        "1",
+        "0x193B7"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "class_name",
+      "characters": 30,
+      "threshold": 25
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/char.dat",
+        "425",
+        "1",
+        "0x19885"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "class_name",
+      "characters": 26,
+      "threshold": 25
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/char.dat",
+        "426",
+        "1",
+        "0x1997B"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "class_name",
+      "characters": 26,
+      "threshold": 25
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/char.dat",
+        "427",
+        "1",
+        "0x19A71"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "class_name",
+      "characters": 28,
+      "threshold": 25
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/char.dat",
+        "428",
+        "1",
+        "0x19B67"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "class_name",
+      "characters": 26,
+      "threshold": 25
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/char.dat",
+        "455",
+        "1",
+        "0x1B559"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "class_name",
+      "characters": 28,
+      "threshold": 25
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/char.dat",
+        "477",
+        "1",
+        "0x1CA7D"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "class_name",
+      "characters": 29,
+      "threshold": 25
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/char.dat",
+        "484",
+        "1",
+        "0x1D137"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "class_name",
+      "characters": 38,
+      "threshold": 25
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/char.dat",
+        "499",
+        "1",
+        "0x1DFA1"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "class_name",
+      "characters": 35,
+      "threshold": 25
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "3",
+        "0",
+        "0x162"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 26,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "5",
+        "0",
+        "0x242"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 38,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "6",
+        "0",
+        "0x2B2"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 37,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "7",
+        "0",
+        "0x322"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 23,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "13",
+        "0",
+        "0x5C2"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 25,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "15",
+        "0",
+        "0x6A2"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 25,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "16",
+        "0",
+        "0x712"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 22,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "20",
+        "0",
+        "0x8D2"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 25,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "21",
+        "0",
+        "0x942"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 29,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "26",
+        "0",
+        "0xB72"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 21,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "29",
+        "0",
+        "0xCC2"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 27,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "30",
+        "0",
+        "0xD32"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 22,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "38",
+        "0",
+        "0x10B2"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 22,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "40",
+        "0",
+        "0x1192"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 25,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "82",
+        "0",
+        "0x23F2"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 22,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "92",
+        "0",
+        "0x2852"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 22,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "93",
+        "0",
+        "0x28C2"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 23,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "96",
+        "0",
+        "0x2A12"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 25,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "97",
+        "0",
+        "0x2A82"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 32,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "98",
+        "0",
+        "0x2AF2"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 28,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "99",
+        "0",
+        "0x2B62"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 24,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "100",
+        "0",
+        "0x2BD2"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 26,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "101",
+        "0",
+        "0x2C42"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 22,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "102",
+        "0",
+        "0x2CB2"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 25,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "103",
+        "0",
+        "0x2D22"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 23,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "118",
+        "0",
+        "0x33B2"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 25,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "119",
+        "0",
+        "0x3422"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 27,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "120",
+        "0",
+        "0x3492"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 31,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "121",
+        "0",
+        "0x3502"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 27,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "123",
+        "0",
+        "0x35E2"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 21,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "125",
+        "0",
+        "0x36C2"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 22,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "131",
+        "0",
+        "0x3962"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 30,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "132",
+        "0",
+        "0x39D2"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 28,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "133",
+        "0",
+        "0x3A42"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 23,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "134",
+        "0",
+        "0x3AB2"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 40,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "135",
+        "0",
+        "0x3B22"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 25,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "136",
+        "0",
+        "0x3B92"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 28,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "137",
+        "0",
+        "0x3C02"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 25,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "138",
+        "0",
+        "0x3C72"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 22,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "142",
+        "0",
+        "0x3E32"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 23,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "146",
+        "0",
+        "0x3FF2"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 23,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "148",
+        "0",
+        "0x40D2"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 29,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "149",
+        "0",
+        "0x4142"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 23,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "154",
+        "0",
+        "0x4372"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 21,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "157",
+        "0",
+        "0x44C2"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 30,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "160",
+        "0",
+        "0x4612"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 22,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "162",
+        "0",
+        "0x46F2"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 24,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "163",
+        "0",
+        "0x4762"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 22,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "177",
+        "0",
+        "0x4D82"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 25,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "178",
+        "0",
+        "0x4DF2"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 23,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "186",
+        "0",
+        "0x5172"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 36,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "192",
+        "0",
+        "0x5412"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 23,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "193",
+        "0",
+        "0x5482"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 30,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "198",
+        "0",
+        "0x56B2"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 38,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "199",
+        "0",
+        "0x5722"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 31,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "201",
+        "0",
+        "0x5802"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 36,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "202",
+        "0",
+        "0x5872"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 36,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "203",
+        "0",
+        "0x58E2"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 44,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "204",
+        "0",
+        "0x5952"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 25,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "205",
+        "0",
+        "0x59C2"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 29,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "206",
+        "0",
+        "0x5A32"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 22,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "207",
+        "0",
+        "0x5AA2"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 22,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "208",
+        "0",
+        "0x5B12"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 27,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "209",
+        "0",
+        "0x5B82"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 28,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "210",
+        "0",
+        "0x5BF2"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 29,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "212",
+        "0",
+        "0x5CD2"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 27,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "213",
+        "0",
+        "0x5D42"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 28,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "220",
+        "0",
+        "0x6052"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 27,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "223",
+        "0",
+        "0x61A2"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 24,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "225",
+        "0",
+        "0x6282"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 36,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "234",
+        "0",
+        "0x6672"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 22,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "247",
+        "0",
+        "0x6C22"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 23,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "250",
+        "0",
+        "0x6D72"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 24,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "252",
+        "0",
+        "0x6E52"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 28,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "253",
+        "0",
+        "0x6EC2"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 29,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "258",
+        "0",
+        "0x70F2"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 32,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "270",
+        "0",
+        "0x7632"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 25,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "271",
+        "0",
+        "0x76A2"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 25,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "272",
+        "0",
+        "0x7712"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 25,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "276",
+        "0",
+        "0x78D2"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 28,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "282",
+        "0",
+        "0x7B72"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 26,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "283",
+        "0",
+        "0x7BE2"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 25,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "288",
+        "0",
+        "0x7E12"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 28,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "289",
+        "0",
+        "0x7E82"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 32,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "294",
+        "0",
+        "0x80B2"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 23,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "295",
+        "0",
+        "0x8122"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 21,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "313",
+        "0",
+        "0x8902"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 30,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "315",
+        "0",
+        "0x89E2"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 22,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "317",
+        "0",
+        "0x8AC2"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 23,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "319",
+        "0",
+        "0x8BA2"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 21,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "324",
+        "0",
+        "0x8DD2"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 21,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "325",
+        "0",
+        "0x8E42"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 30,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "330",
+        "0",
+        "0x9072"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 32,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "331",
+        "0",
+        "0x90E2"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 26,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "337",
+        "0",
+        "0x9382"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 35,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "342",
+        "0",
+        "0x95B2"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 22,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "343",
+        "0",
+        "0x9622"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 31,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "355",
+        "0",
+        "0x9B62"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 27,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "363",
+        "0",
+        "0x9EE2"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 33,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "364",
+        "0",
+        "0x9F52"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 33,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/magic.dat",
+        "365",
+        "0",
+        "0x9FC2"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 33,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "1",
+        "0",
+        "0x80"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 28,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "2",
+        "0",
+        "0xF8"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 24,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "5",
+        "0",
+        "0x260"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 21,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "12",
+        "0",
+        "0x5A8"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 26,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "43",
+        "0",
+        "0x1430"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 21,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "67",
+        "0",
+        "0x1F70"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 22,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "69",
+        "0",
+        "0x2060"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 27,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "74",
+        "0",
+        "0x22B8"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 23,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "75",
+        "0",
+        "0x2330"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 23,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "77",
+        "0",
+        "0x2420"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 22,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "79",
+        "0",
+        "0x2510"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 27,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "111",
+        "0",
+        "0x3410"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 21,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "115",
+        "0",
+        "0x35F0"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 21,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "119",
+        "0",
+        "0x37D0"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 21,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "120",
+        "0",
+        "0x3848"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 21,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "127",
+        "0",
+        "0x3B90"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 25,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "142",
+        "0",
+        "0x4298"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 26,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "149",
+        "0",
+        "0x45E0"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 23,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "151",
+        "0",
+        "0x46D0"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 24,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "152",
+        "0",
+        "0x4748"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 29,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "157",
+        "0",
+        "0x49A0"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 24,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "172",
+        "0",
+        "0x50A8"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 25,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "176",
+        "0",
+        "0x5288"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 21,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "197",
+        "0",
+        "0x5C60"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 27,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "199",
+        "0",
+        "0x5D50"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 21,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "204",
+        "0",
+        "0x5FA8"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 25,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "221",
+        "0",
+        "0x67A0"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 23,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "226",
+        "0",
+        "0x69F8"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 21,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "229",
+        "0",
+        "0x6B60"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 26,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "235",
+        "0",
+        "0x6E30"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 29,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "238",
+        "0",
+        "0x6F98"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 25,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "241",
+        "0",
+        "0x7100"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 27,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "261",
+        "0",
+        "0x7A60"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 23,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "269",
+        "0",
+        "0x7E20"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 23,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "271",
+        "0",
+        "0x7F10"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 31,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "272",
+        "0",
+        "0x7F88"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 22,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "276",
+        "0",
+        "0x8168"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 25,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "277",
+        "0",
+        "0x81E0"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 24,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "278",
+        "0",
+        "0x8258"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 25,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "280",
+        "0",
+        "0x8348"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 22,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "281",
+        "0",
+        "0x83C0"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 32,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "282",
+        "0",
+        "0x8438"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 23,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "292",
+        "0",
+        "0x88E8"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 23,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "297",
+        "0",
+        "0x8B40"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 23,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "308",
+        "0",
+        "0x9068"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 21,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "323",
+        "0",
+        "0x9770"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 24,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "324",
+        "0",
+        "0x97E8"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 23,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "325",
+        "0",
+        "0x9860"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 23,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "326",
+        "0",
+        "0x98D8"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 26,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "328",
+        "0",
+        "0x99C8"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 24,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "330",
+        "0",
+        "0x9AB8"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 22,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "331",
+        "0",
+        "0x9B30"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 23,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "332",
+        "0",
+        "0x9BA8"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 24,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "333",
+        "0",
+        "0x9C20"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 27,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "334",
+        "0",
+        "0x9C98"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 23,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "335",
+        "0",
+        "0x9D10"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 23,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "338",
+        "0",
+        "0x9E78"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 24,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "339",
+        "0",
+        "0x9EF0"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 21,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "340",
+        "0",
+        "0x9F68"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 23,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "341",
+        "0",
+        "0x9FE0"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 26,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "342",
+        "0",
+        "0xA058"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 35,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "343",
+        "0",
+        "0xA0D0"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 21,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "344",
+        "0",
+        "0xA148"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 34,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "345",
+        "0",
+        "0xA1C0"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 24,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "347",
+        "0",
+        "0xA2B0"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 25,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "348",
+        "0",
+        "0xA328"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 22,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "349",
+        "0",
+        "0xA3A0"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 23,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "350",
+        "0",
+        "0xA418"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 23,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "351",
+        "0",
+        "0xA490"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 25,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "353",
+        "0",
+        "0xA580"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 31,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "354",
+        "0",
+        "0xA5F8"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 22,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "355",
+        "0",
+        "0xA670"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 26,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "358",
+        "0",
+        "0xA7D8"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 25,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "359",
+        "0",
+        "0xA850"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 23,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "360",
+        "0",
+        "0xA8C8"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 25,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "367",
+        "0",
+        "0xAC10"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 22,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "391",
+        "0",
+        "0xB750"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 21,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "399",
+        "0",
+        "0xBB10"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 25,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "400",
+        "0",
+        "0xBB88"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 24,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "401",
+        "0",
+        "0xBC00"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 31,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "406",
+        "0",
+        "0xBE58"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 29,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "408",
+        "0",
+        "0xBF48"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 30,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "412",
+        "0",
+        "0xC128"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 30,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "414",
+        "0",
+        "0xC218"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 21,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "419",
+        "0",
+        "0xC470"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 22,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "430",
+        "0",
+        "0xC998"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 23,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "454",
+        "0",
+        "0xD4D8"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 23,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "455",
+        "0",
+        "0xD550"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 26,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "456",
+        "0",
+        "0xD5C8"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 26,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "460",
+        "0",
+        "0xD7A8"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 22,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "461",
+        "0",
+        "0xD820"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 24,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "462",
+        "0",
+        "0xD898"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 23,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "463",
+        "0",
+        "0xD910"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 22,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "464",
+        "0",
+        "0xD988"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 31,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "465",
+        "0",
+        "0xDA00"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 23,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "466",
+        "0",
+        "0xDA78"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 24,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "484",
+        "0",
+        "0xE2E8"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 33,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "488",
+        "0",
+        "0xE4C8"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 22,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "492",
+        "0",
+        "0xE6A8"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 26,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "512",
+        "0",
+        "0xF008"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 27,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "517",
+        "0",
+        "0xF260"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 23,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "519",
+        "0",
+        "0xF350"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 39,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "527",
+        "0",
+        "0xF710"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 35,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "530",
+        "0",
+        "0xF878"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 23,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "566",
+        "0",
+        "0x10958"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 23,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "567",
+        "0",
+        "0x109D0"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 21,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "568",
+        "0",
+        "0x10A48"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 23,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "570",
+        "0",
+        "0x10B38"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 25,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "575",
+        "0",
+        "0x10D90"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 23,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "576",
+        "0",
+        "0x10E08"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 25,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "577",
+        "0",
+        "0x10E80"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 23,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "579",
+        "0",
+        "0x10F70"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 21,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "581",
+        "0",
+        "0x11060"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 22,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "585",
+        "0",
+        "0x11240"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 28,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "589",
+        "0",
+        "0x11420"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 22,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "590",
+        "0",
+        "0x11498"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 23,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "591",
+        "0",
+        "0x11510"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 22,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "594",
+        "0",
+        "0x11678"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 27,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "595",
+        "0",
+        "0x116F0"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 32,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "597",
+        "0",
+        "0x117E0"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 26,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/mitem.dat",
+        "600",
+        "0",
+        "0x11948"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "item_name",
+      "characters": 28,
+      "threshold": 20
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/senator.dat",
+        "22",
+        "0",
+        "0x589"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "senator_name",
+      "characters": 26,
+      "threshold": 23
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/senator.dat",
+        "23",
+        "0",
+        "0x5C9"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "senator_name",
+      "characters": 32,
+      "threshold": 23
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/senator.dat",
+        "28",
+        "0",
+        "0x709"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "senator_name",
+      "characters": 35,
+      "threshold": 23
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/senator.dat",
+        "29",
+        "0",
+        "0x749"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "senator_name",
+      "characters": 44,
+      "threshold": 23
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/senator.dat",
+        "34",
+        "0",
+        "0x889"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "senator_name",
+      "characters": 29,
+      "threshold": 23
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/senator.dat",
+        "36",
+        "0",
+        "0x909"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "senator_name",
+      "characters": 28,
+      "threshold": 23
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/senator.dat",
+        "37",
+        "0",
+        "0x949"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "senator_name",
+      "characters": 24,
+      "threshold": 23
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/senator.dat",
+        "39",
+        "0",
+        "0x9C9"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "senator_name",
+      "characters": 28,
+      "threshold": 23
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/senator.dat",
+        "40",
+        "0",
+        "0xA09"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "senator_name",
+      "characters": 24,
+      "threshold": 23
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/senator.dat",
+        "41",
+        "0",
+        "0xA49"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "senator_name",
+      "characters": 29,
+      "threshold": 23
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/senator.dat",
+        "49",
+        "0",
+        "0xC49"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "senator_name",
+      "characters": 33,
+      "threshold": 23
+    },
+    {
+      "scope": "ISO",
+      "kind": "system",
+      "key": [
+        "base/senator.dat",
+        "57",
+        "0",
+        "0xE49"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "senator_name",
+      "characters": 33,
+      "threshold": 23
+    },
+    {
+      "scope": "DLC",
+      "kind": "system",
+      "key": [
+        "00/magic.dat",
+        "223",
+        "0",
+        "0x61A2"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 22,
+      "threshold": 20
+    },
+    {
+      "scope": "DLC",
+      "kind": "system",
+      "key": [
+        "05/magic.dat",
+        "217",
+        "0",
+        "0x5F02"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 24,
+      "threshold": 20
+    },
+    {
+      "scope": "DLC",
+      "kind": "system",
+      "key": [
+        "09/magic.dat",
+        "361",
+        "0",
+        "0x9E02"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 27,
+      "threshold": 20
+    },
+    {
+      "scope": "DLC",
+      "kind": "system",
+      "key": [
+        "09/magic.dat",
+        "362",
+        "0",
+        "0x9E72"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 27,
+      "threshold": 20
+    },
+    {
+      "scope": "DLC",
+      "kind": "system",
+      "key": [
+        "09/magic.dat",
+        "367",
+        "0",
+        "0xA0A2"
+      ],
+      "type": "WIDTH_SCREEN_CANDIDATE",
+      "category": "skill_name",
+      "characters": 21,
+      "threshold": 20
+    }
+  ],
+  "limitations": [
+    "Solo inventario editorial; no compara el renderizador ni los archivos finales.",
+    "Los límites de caracteres son un cribado, no medidas reales en píxeles ni fallos confirmados.",
+    "Los candidatos lingüísticos y de formato requieren revisión contextual."
+  ],
+  "editorial_validation": {
+    "applied_in_memory": 8,
+    "unique_records": 6,
+    "remaining_english_candidates": 0,
+    "inventory_preserved": true,
+    "source_not_modified": true
+  },
+  "source_commit": "2da3b22728d4aa261848ec35faf2593e7e671adc",
+  "source_master_blob": "8dcc32560219e8c4d3ff5291f1dcde363ea095e3",
+  "test_note": "Los candidatos de ancho son únicamente cribado por caracteres; no se han abierto ROMs ni EDAT."
+}
