@@ -1,0 +1,90 @@
+{
+  "schema": "release-qa-evidence/1",
+  "baseline": "A09P documented candidate, not a newly generated artifact",
+  "iso": {
+    "sha256": "fcd430b2609a2db859493d7cf1469a29d08bd76fc448b355d618c1982a76b519",
+    "files": 47
+  },
+  "dlc": [
+    {
+      "id": "DL_JP_00.EDAT",
+      "sha256": "fa1721c873ab2fb01cb627d2fcb43276bec2e9acb7fc46841b1ea85bcdc21ab5"
+    },
+    {
+      "id": "DL_JP_01.EDAT",
+      "sha256": "fa1721c873ab2fb01cb627d2fcb43276bec2e9acb7fc46841b1ea85bcdc21ab5"
+    },
+    {
+      "id": "DL_JP_02.EDAT",
+      "sha256": "fa1721c873ab2fb01cb627d2fcb43276bec2e9acb7fc46841b1ea85bcdc21ab5"
+    },
+    {
+      "id": "DL_JP_03.EDAT",
+      "sha256": "fa1721c873ab2fb01cb627d2fcb43276bec2e9acb7fc46841b1ea85bcdc21ab5"
+    },
+    {
+      "id": "DL_JP_04.EDAT",
+      "sha256": "fa1721c873ab2fb01cb627d2fcb43276bec2e9acb7fc46841b1ea85bcdc21ab5"
+    },
+    {
+      "id": "DL_JP_05.EDAT",
+      "sha256": "136ff2d56bbdb887a0a4016bcef5e746d74bf8cbbfc6f7f3484d87a5fba26207"
+    },
+    {
+      "id": "DL_JP_06.EDAT",
+      "sha256": "136ff2d56bbdb887a0a4016bcef5e746d74bf8cbbfc6f7f3484d87a5fba26207"
+    },
+    {
+      "id": "DL_JP_07.EDAT",
+      "sha256": "136ff2d56bbdb887a0a4016bcef5e746d74bf8cbbfc6f7f3484d87a5fba26207"
+    },
+    {
+      "id": "DL_JP_08.EDAT",
+      "sha256": "136ff2d56bbdb887a0a4016bcef5e746d74bf8cbbfc6f7f3484d87a5fba26207"
+    },
+    {
+      "id": "DL_JP_09.EDAT",
+      "sha256": "923dd0d800856096f023a14d64a820cfdaa116176932280a330fa1ac627f5191"
+    },
+    {
+      "id": "DL_JP_10.EDAT",
+      "sha256": "923dd0d800856096f023a14d64a820cfdaa116176932280a330fa1ac627f5191"
+    },
+    {
+      "id": "DL_JP_11.EDAT",
+      "sha256": "923dd0d800856096f023a14d64a820cfdaa116176932280a330fa1ac627f5191"
+    },
+    {
+      "id": "DL_JP_12.EDAT",
+      "sha256": "923dd0d800856096f023a14d64a820cfdaa116176932280a330fa1ac627f5191"
+    },
+    {
+      "id": "DL_JP_13.EDAT",
+      "sha256": "bbc402f96a90d112ef423b0f088ad96d6157801dd743b264cfcf24c99f6afcaa"
+    },
+    {
+      "id": "DL_JP_14.EDAT",
+      "sha256": "bbc402f96a90d112ef423b0f088ad96d6157801dd743b264cfcf24c99f6afcaa"
+    },
+    {
+      "id": "DL_JP_15.EDAT",
+      "sha256": "bbc402f96a90d112ef423b0f088ad96d6157801dd743b264cfcf24c99f6afcaa"
+    },
+    {
+      "id": "DL_JP_16.EDAT",
+      "sha256": "bbc402f96a90d112ef423b0f088ad96d6157801dd743b264cfcf24c99f6afcaa"
+    },
+    {
+      "id": "DL_JP_17.EDAT",
+      "sha256": "4e04edcb1af8fe447c011fcac20bda6127de33a8720ff4a852378619688e0675"
+    }
+  ],
+  "editorial": {
+    "screenedRecords": 7812,
+    "unresolvedLanguage": 6,
+    "unresolvedWidth": null,
+    "unresolvedPagination": null
+  },
+  "runs": [],
+  "notes": "Las identidades proceden del manifiesto A09P; no se inventan medidas ni ejecuciones. Seis residuos lingüísticos verificados en el inventario antes de las ocho sustituciones propuestas. El cribado por caracteres no certifica anchura."
+}
