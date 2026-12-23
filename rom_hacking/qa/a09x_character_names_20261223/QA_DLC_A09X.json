@@ -1,0 +1,1167 @@
+{
+  "base": "A09M; incorporates all A09W changes, replaces fullwidth placeholder only; runtime field safeguards in A09X ISO",
+  "entries": [
+    {
+      "file": "DL_JP_00.EDAT",
+      "patch": "DL_JP_00.xdelta",
+      "patch_sha256": "cb619f4342579369acdb6133c53d766c2896a575a3d0f7e92ffa14a6be1dfe44",
+      "source_sha256": "bf692aba029c7bf468f3c385d458bb8be3f2e1a7fcd7a46f1357fccfe5c2db6f",
+      "target_sha256": "dc8b3271564de9ef533b2572c4982feaac52bec30291743659041c9243885955",
+      "bytes": 5860855,
+      "A09W_narrative_commands": [
+        {
+          "offset": 2340047,
+          "command_size": 25,
+          "payload_bytes": 21
+        },
+        {
+          "offset": 2340108,
+          "command_size": 35,
+          "payload_bytes": 29
+        },
+        {
+          "offset": 2340143,
+          "command_size": 31,
+          "payload_bytes": 26
+        },
+        {
+          "offset": 2340174,
+          "command_size": 33,
+          "payload_bytes": 29
+        }
+      ],
+      "fixed_locked_name_title_fields": [
+        [
+          403,
+          0
+        ],
+        [
+          403,
+          23
+        ],
+        [
+          404,
+          0
+        ],
+        [
+          404,
+          23
+        ],
+        [
+          405,
+          0
+        ],
+        [
+          405,
+          23
+        ],
+        [
+          406,
+          0
+        ],
+        [
+          406,
+          23
+        ],
+        [
+          407,
+          0
+        ],
+        [
+          407,
+          23
+        ],
+        [
+          408,
+          0
+        ],
+        [
+          408,
+          23
+        ],
+        [
+          410,
+          0
+        ],
+        [
+          410,
+          23
+        ]
+      ],
+      "all_member_extents_preserved": true
+    },
+    {
+      "file": "DL_JP_01.EDAT",
+      "patch": "DL_JP_00.xdelta",
+      "patch_sha256": "cb619f4342579369acdb6133c53d766c2896a575a3d0f7e92ffa14a6be1dfe44",
+      "source_sha256": "bf692aba029c7bf468f3c385d458bb8be3f2e1a7fcd7a46f1357fccfe5c2db6f",
+      "target_sha256": "dc8b3271564de9ef533b2572c4982feaac52bec30291743659041c9243885955",
+      "bytes": 5860855,
+      "A09W_narrative_commands": [
+        {
+          "offset": 2340047,
+          "command_size": 25,
+          "payload_bytes": 21
+        },
+        {
+          "offset": 2340108,
+          "command_size": 35,
+          "payload_bytes": 29
+        },
+        {
+          "offset": 2340143,
+          "command_size": 31,
+          "payload_bytes": 26
+        },
+        {
+          "offset": 2340174,
+          "command_size": 33,
+          "payload_bytes": 29
+        }
+      ],
+      "fixed_locked_name_title_fields": [
+        [
+          403,
+          0
+        ],
+        [
+          403,
+          23
+        ],
+        [
+          404,
+          0
+        ],
+        [
+          404,
+          23
+        ],
+        [
+          405,
+          0
+        ],
+        [
+          405,
+          23
+        ],
+        [
+          406,
+          0
+        ],
+        [
+          406,
+          23
+        ],
+        [
+          407,
+          0
+        ],
+        [
+          407,
+          23
+        ],
+        [
+          408,
+          0
+        ],
+        [
+          408,
+          23
+        ],
+        [
+          410,
+          0
+        ],
+        [
+          410,
+          23
+        ]
+      ],
+      "all_member_extents_preserved": true
+    },
+    {
+      "file": "DL_JP_02.EDAT",
+      "patch": "DL_JP_00.xdelta",
+      "patch_sha256": "cb619f4342579369acdb6133c53d766c2896a575a3d0f7e92ffa14a6be1dfe44",
+      "source_sha256": "bf692aba029c7bf468f3c385d458bb8be3f2e1a7fcd7a46f1357fccfe5c2db6f",
+      "target_sha256": "dc8b3271564de9ef533b2572c4982feaac52bec30291743659041c9243885955",
+      "bytes": 5860855,
+      "A09W_narrative_commands": [
+        {
+          "offset": 2340047,
+          "command_size": 25,
+          "payload_bytes": 21
+        },
+        {
+          "offset": 2340108,
+          "command_size": 35,
+          "payload_bytes": 29
+        },
+        {
+          "offset": 2340143,
+          "command_size": 31,
+          "payload_bytes": 26
+        },
+        {
+          "offset": 2340174,
+          "command_size": 33,
+          "payload_bytes": 29
+        }
+      ],
+      "fixed_locked_name_title_fields": [
+        [
+          403,
+          0
+        ],
+        [
+          403,
+          23
+        ],
+        [
+          404,
+          0
+        ],
+        [
+          404,
+          23
+        ],
+        [
+          405,
+          0
+        ],
+        [
+          405,
+          23
+        ],
+        [
+          406,
+          0
+        ],
+        [
+          406,
+          23
+        ],
+        [
+          407,
+          0
+        ],
+        [
+          407,
+          23
+        ],
+        [
+          408,
+          0
+        ],
+        [
+          408,
+          23
+        ],
+        [
+          410,
+          0
+        ],
+        [
+          410,
+          23
+        ]
+      ],
+      "all_member_extents_preserved": true
+    },
+    {
+      "file": "DL_JP_03.EDAT",
+      "patch": "DL_JP_00.xdelta",
+      "patch_sha256": "cb619f4342579369acdb6133c53d766c2896a575a3d0f7e92ffa14a6be1dfe44",
+      "source_sha256": "bf692aba029c7bf468f3c385d458bb8be3f2e1a7fcd7a46f1357fccfe5c2db6f",
+      "target_sha256": "dc8b3271564de9ef533b2572c4982feaac52bec30291743659041c9243885955",
+      "bytes": 5860855,
+      "A09W_narrative_commands": [
+        {
+          "offset": 2340047,
+          "command_size": 25,
+          "payload_bytes": 21
+        },
+        {
+          "offset": 2340108,
+          "command_size": 35,
+          "payload_bytes": 29
+        },
+        {
+          "offset": 2340143,
+          "command_size": 31,
+          "payload_bytes": 26
+        },
+        {
+          "offset": 2340174,
+          "command_size": 33,
+          "payload_bytes": 29
+        }
+      ],
+      "fixed_locked_name_title_fields": [
+        [
+          403,
+          0
+        ],
+        [
+          403,
+          23
+        ],
+        [
+          404,
+          0
+        ],
+        [
+          404,
+          23
+        ],
+        [
+          405,
+          0
+        ],
+        [
+          405,
+          23
+        ],
+        [
+          406,
+          0
+        ],
+        [
+          406,
+          23
+        ],
+        [
+          407,
+          0
+        ],
+        [
+          407,
+          23
+        ],
+        [
+          408,
+          0
+        ],
+        [
+          408,
+          23
+        ],
+        [
+          410,
+          0
+        ],
+        [
+          410,
+          23
+        ]
+      ],
+      "all_member_extents_preserved": true
+    },
+    {
+      "file": "DL_JP_04.EDAT",
+      "patch": "DL_JP_00.xdelta",
+      "patch_sha256": "cb619f4342579369acdb6133c53d766c2896a575a3d0f7e92ffa14a6be1dfe44",
+      "source_sha256": "bf692aba029c7bf468f3c385d458bb8be3f2e1a7fcd7a46f1357fccfe5c2db6f",
+      "target_sha256": "dc8b3271564de9ef533b2572c4982feaac52bec30291743659041c9243885955",
+      "bytes": 5860855,
+      "A09W_narrative_commands": [
+        {
+          "offset": 2340047,
+          "command_size": 25,
+          "payload_bytes": 21
+        },
+        {
+          "offset": 2340108,
+          "command_size": 35,
+          "payload_bytes": 29
+        },
+        {
+          "offset": 2340143,
+          "command_size": 31,
+          "payload_bytes": 26
+        },
+        {
+          "offset": 2340174,
+          "command_size": 33,
+          "payload_bytes": 29
+        }
+      ],
+      "fixed_locked_name_title_fields": [
+        [
+          403,
+          0
+        ],
+        [
+          403,
+          23
+        ],
+        [
+          404,
+          0
+        ],
+        [
+          404,
+          23
+        ],
+        [
+          405,
+          0
+        ],
+        [
+          405,
+          23
+        ],
+        [
+          406,
+          0
+        ],
+        [
+          406,
+          23
+        ],
+        [
+          407,
+          0
+        ],
+        [
+          407,
+          23
+        ],
+        [
+          408,
+          0
+        ],
+        [
+          408,
+          23
+        ],
+        [
+          410,
+          0
+        ],
+        [
+          410,
+          23
+        ]
+      ],
+      "all_member_extents_preserved": true
+    },
+    {
+      "file": "DL_JP_05.EDAT",
+      "patch": "DL_JP_05.xdelta",
+      "patch_sha256": "f74c54bc4ab20cdf08a63f8a9a9f3541c93131d57e6408eae205471cc23b86f0",
+      "source_sha256": "6e1d8475a15a624f47bc41e3784efef45d5106638579c557f34dc6e93c7fb6e0",
+      "target_sha256": "80675c012b717d708cc9fc7191c9d9f8c27702c6a4202d04e3c2520e75c4ec27",
+      "bytes": 5932752,
+      "A09W_narrative_commands": [
+        {
+          "offset": 2341039,
+          "command_size": 25,
+          "payload_bytes": 21
+        },
+        {
+          "offset": 2341100,
+          "command_size": 35,
+          "payload_bytes": 29
+        },
+        {
+          "offset": 2341135,
+          "command_size": 31,
+          "payload_bytes": 26
+        },
+        {
+          "offset": 2341166,
+          "command_size": 33,
+          "payload_bytes": 29
+        }
+      ],
+      "fixed_locked_name_title_fields": [
+        [
+          405,
+          0
+        ],
+        [
+          405,
+          23
+        ],
+        [
+          406,
+          0
+        ],
+        [
+          406,
+          23
+        ],
+        [
+          407,
+          0
+        ],
+        [
+          407,
+          23
+        ],
+        [
+          408,
+          0
+        ],
+        [
+          408,
+          23
+        ],
+        [
+          410,
+          0
+        ],
+        [
+          410,
+          23
+        ]
+      ],
+      "all_member_extents_preserved": true
+    },
+    {
+      "file": "DL_JP_06.EDAT",
+      "patch": "DL_JP_05.xdelta",
+      "patch_sha256": "f74c54bc4ab20cdf08a63f8a9a9f3541c93131d57e6408eae205471cc23b86f0",
+      "source_sha256": "6e1d8475a15a624f47bc41e3784efef45d5106638579c557f34dc6e93c7fb6e0",
+      "target_sha256": "80675c012b717d708cc9fc7191c9d9f8c27702c6a4202d04e3c2520e75c4ec27",
+      "bytes": 5932752,
+      "A09W_narrative_commands": [
+        {
+          "offset": 2341039,
+          "command_size": 25,
+          "payload_bytes": 21
+        },
+        {
+          "offset": 2341100,
+          "command_size": 35,
+          "payload_bytes": 29
+        },
+        {
+          "offset": 2341135,
+          "command_size": 31,
+          "payload_bytes": 26
+        },
+        {
+          "offset": 2341166,
+          "command_size": 33,
+          "payload_bytes": 29
+        }
+      ],
+      "fixed_locked_name_title_fields": [
+        [
+          405,
+          0
+        ],
+        [
+          405,
+          23
+        ],
+        [
+          406,
+          0
+        ],
+        [
+          406,
+          23
+        ],
+        [
+          407,
+          0
+        ],
+        [
+          407,
+          23
+        ],
+        [
+          408,
+          0
+        ],
+        [
+          408,
+          23
+        ],
+        [
+          410,
+          0
+        ],
+        [
+          410,
+          23
+        ]
+      ],
+      "all_member_extents_preserved": true
+    },
+    {
+      "file": "DL_JP_07.EDAT",
+      "patch": "DL_JP_05.xdelta",
+      "patch_sha256": "f74c54bc4ab20cdf08a63f8a9a9f3541c93131d57e6408eae205471cc23b86f0",
+      "source_sha256": "6e1d8475a15a624f47bc41e3784efef45d5106638579c557f34dc6e93c7fb6e0",
+      "target_sha256": "80675c012b717d708cc9fc7191c9d9f8c27702c6a4202d04e3c2520e75c4ec27",
+      "bytes": 5932752,
+      "A09W_narrative_commands": [
+        {
+          "offset": 2341039,
+          "command_size": 25,
+          "payload_bytes": 21
+        },
+        {
+          "offset": 2341100,
+          "command_size": 35,
+          "payload_bytes": 29
+        },
+        {
+          "offset": 2341135,
+          "command_size": 31,
+          "payload_bytes": 26
+        },
+        {
+          "offset": 2341166,
+          "command_size": 33,
+          "payload_bytes": 29
+        }
+      ],
+      "fixed_locked_name_title_fields": [
+        [
+          405,
+          0
+        ],
+        [
+          405,
+          23
+        ],
+        [
+          406,
+          0
+        ],
+        [
+          406,
+          23
+        ],
+        [
+          407,
+          0
+        ],
+        [
+          407,
+          23
+        ],
+        [
+          408,
+          0
+        ],
+        [
+          408,
+          23
+        ],
+        [
+          410,
+          0
+        ],
+        [
+          410,
+          23
+        ]
+      ],
+      "all_member_extents_preserved": true
+    },
+    {
+      "file": "DL_JP_08.EDAT",
+      "patch": "DL_JP_05.xdelta",
+      "patch_sha256": "f74c54bc4ab20cdf08a63f8a9a9f3541c93131d57e6408eae205471cc23b86f0",
+      "source_sha256": "6e1d8475a15a624f47bc41e3784efef45d5106638579c557f34dc6e93c7fb6e0",
+      "target_sha256": "80675c012b717d708cc9fc7191c9d9f8c27702c6a4202d04e3c2520e75c4ec27",
+      "bytes": 5932752,
+      "A09W_narrative_commands": [
+        {
+          "offset": 2341039,
+          "command_size": 25,
+          "payload_bytes": 21
+        },
+        {
+          "offset": 2341100,
+          "command_size": 35,
+          "payload_bytes": 29
+        },
+        {
+          "offset": 2341135,
+          "command_size": 31,
+          "payload_bytes": 26
+        },
+        {
+          "offset": 2341166,
+          "command_size": 33,
+          "payload_bytes": 29
+        }
+      ],
+      "fixed_locked_name_title_fields": [
+        [
+          405,
+          0
+        ],
+        [
+          405,
+          23
+        ],
+        [
+          406,
+          0
+        ],
+        [
+          406,
+          23
+        ],
+        [
+          407,
+          0
+        ],
+        [
+          407,
+          23
+        ],
+        [
+          408,
+          0
+        ],
+        [
+          408,
+          23
+        ],
+        [
+          410,
+          0
+        ],
+        [
+          410,
+          23
+        ]
+      ],
+      "all_member_extents_preserved": true
+    },
+    {
+      "file": "DL_JP_09.EDAT",
+      "patch": "DL_JP_09.xdelta",
+      "patch_sha256": "0cccd320b1b532b1dff0048749edccf14b45490d48e70ae1621288229962b3a0",
+      "source_sha256": "9f432f3e9ae77ba05ca7cb8b48f07b592b89702d28bdf83622ef9959905abba4",
+      "target_sha256": "e9ebec6610adb20688529bb06c156775ffd849743a7ee8ab47fab6119907abbb",
+      "bytes": 5970569,
+      "A09W_narrative_commands": [
+        {
+          "offset": 2341495,
+          "command_size": 25,
+          "payload_bytes": 21
+        },
+        {
+          "offset": 2341556,
+          "command_size": 35,
+          "payload_bytes": 29
+        },
+        {
+          "offset": 2341591,
+          "command_size": 31,
+          "payload_bytes": 26
+        },
+        {
+          "offset": 2341622,
+          "command_size": 33,
+          "payload_bytes": 29
+        }
+      ],
+      "fixed_locked_name_title_fields": [
+        [
+          406,
+          0
+        ],
+        [
+          406,
+          23
+        ],
+        [
+          407,
+          0
+        ],
+        [
+          407,
+          23
+        ],
+        [
+          408,
+          0
+        ],
+        [
+          408,
+          23
+        ]
+      ],
+      "all_member_extents_preserved": true
+    },
+    {
+      "file": "DL_JP_10.EDAT",
+      "patch": "DL_JP_09.xdelta",
+      "patch_sha256": "0cccd320b1b532b1dff0048749edccf14b45490d48e70ae1621288229962b3a0",
+      "source_sha256": "9f432f3e9ae77ba05ca7cb8b48f07b592b89702d28bdf83622ef9959905abba4",
+      "target_sha256": "e9ebec6610adb20688529bb06c156775ffd849743a7ee8ab47fab6119907abbb",
+      "bytes": 5970569,
+      "A09W_narrative_commands": [
+        {
+          "offset": 2341495,
+          "command_size": 25,
+          "payload_bytes": 21
+        },
+        {
+          "offset": 2341556,
+          "command_size": 35,
+          "payload_bytes": 29
+        },
+        {
+          "offset": 2341591,
+          "command_size": 31,
+          "payload_bytes": 26
+        },
+        {
+          "offset": 2341622,
+          "command_size": 33,
+          "payload_bytes": 29
+        }
+      ],
+      "fixed_locked_name_title_fields": [
+        [
+          406,
+          0
+        ],
+        [
+          406,
+          23
+        ],
+        [
+          407,
+          0
+        ],
+        [
+          407,
+          23
+        ],
+        [
+          408,
+          0
+        ],
+        [
+          408,
+          23
+        ]
+      ],
+      "all_member_extents_preserved": true
+    },
+    {
+      "file": "DL_JP_11.EDAT",
+      "patch": "DL_JP_09.xdelta",
+      "patch_sha256": "0cccd320b1b532b1dff0048749edccf14b45490d48e70ae1621288229962b3a0",
+      "source_sha256": "9f432f3e9ae77ba05ca7cb8b48f07b592b89702d28bdf83622ef9959905abba4",
+      "target_sha256": "e9ebec6610adb20688529bb06c156775ffd849743a7ee8ab47fab6119907abbb",
+      "bytes": 5970569,
+      "A09W_narrative_commands": [
+        {
+          "offset": 2341495,
+          "command_size": 25,
+          "payload_bytes": 21
+        },
+        {
+          "offset": 2341556,
+          "command_size": 35,
+          "payload_bytes": 29
+        },
+        {
+          "offset": 2341591,
+          "command_size": 31,
+          "payload_bytes": 26
+        },
+        {
+          "offset": 2341622,
+          "command_size": 33,
+          "payload_bytes": 29
+        }
+      ],
+      "fixed_locked_name_title_fields": [
+        [
+          406,
+          0
+        ],
+        [
+          406,
+          23
+        ],
+        [
+          407,
+          0
+        ],
+        [
+          407,
+          23
+        ],
+        [
+          408,
+          0
+        ],
+        [
+          408,
+          23
+        ]
+      ],
+      "all_member_extents_preserved": true
+    },
+    {
+      "file": "DL_JP_12.EDAT",
+      "patch": "DL_JP_09.xdelta",
+      "patch_sha256": "0cccd320b1b532b1dff0048749edccf14b45490d48e70ae1621288229962b3a0",
+      "source_sha256": "9f432f3e9ae77ba05ca7cb8b48f07b592b89702d28bdf83622ef9959905abba4",
+      "target_sha256": "e9ebec6610adb20688529bb06c156775ffd849743a7ee8ab47fab6119907abbb",
+      "bytes": 5970569,
+      "A09W_narrative_commands": [
+        {
+          "offset": 2341495,
+          "command_size": 25,
+          "payload_bytes": 21
+        },
+        {
+          "offset": 2341556,
+          "command_size": 35,
+          "payload_bytes": 29
+        },
+        {
+          "offset": 2341591,
+          "command_size": 31,
+          "payload_bytes": 26
+        },
+        {
+          "offset": 2341622,
+          "command_size": 33,
+          "payload_bytes": 29
+        }
+      ],
+      "fixed_locked_name_title_fields": [
+        [
+          406,
+          0
+        ],
+        [
+          406,
+          23
+        ],
+        [
+          407,
+          0
+        ],
+        [
+          407,
+          23
+        ],
+        [
+          408,
+          0
+        ],
+        [
+          408,
+          23
+        ]
+      ],
+      "all_member_extents_preserved": true
+    },
+    {
+      "file": "DL_JP_13.EDAT",
+      "patch": "DL_JP_13.xdelta",
+      "patch_sha256": "5313a92c2e6ac47146ba71bd7fb66d93e68d76a073163289b5ad8fe996bd95ed",
+      "source_sha256": "0932e2ce9e1d3480feb4d11bba97d281e2824c465ff443838aa57760fef5f2f7",
+      "target_sha256": "b9d9d676c3dd1f2b152dd5f5b1e2e206dd46861e2fc043d72aa0f38ae6dec22d",
+      "bytes": 6017090,
+      "A09W_narrative_commands": [
+        {
+          "offset": 2342279,
+          "command_size": 25,
+          "payload_bytes": 21
+        },
+        {
+          "offset": 2342340,
+          "command_size": 35,
+          "payload_bytes": 29
+        },
+        {
+          "offset": 2342375,
+          "command_size": 31,
+          "payload_bytes": 26
+        },
+        {
+          "offset": 2342406,
+          "command_size": 33,
+          "payload_bytes": 29
+        }
+      ],
+      "fixed_locked_name_title_fields": [
+        [
+          408,
+          0
+        ],
+        [
+          408,
+          23
+        ]
+      ],
+      "all_member_extents_preserved": true
+    },
+    {
+      "file": "DL_JP_14.EDAT",
+      "patch": "DL_JP_13.xdelta",
+      "patch_sha256": "5313a92c2e6ac47146ba71bd7fb66d93e68d76a073163289b5ad8fe996bd95ed",
+      "source_sha256": "0932e2ce9e1d3480feb4d11bba97d281e2824c465ff443838aa57760fef5f2f7",
+      "target_sha256": "b9d9d676c3dd1f2b152dd5f5b1e2e206dd46861e2fc043d72aa0f38ae6dec22d",
+      "bytes": 6017090,
+      "A09W_narrative_commands": [
+        {
+          "offset": 2342279,
+          "command_size": 25,
+          "payload_bytes": 21
+        },
+        {
+          "offset": 2342340,
+          "command_size": 35,
+          "payload_bytes": 29
+        },
+        {
+          "offset": 2342375,
+          "command_size": 31,
+          "payload_bytes": 26
+        },
+        {
+          "offset": 2342406,
+          "command_size": 33,
+          "payload_bytes": 29
+        }
+      ],
+      "fixed_locked_name_title_fields": [
+        [
+          408,
+          0
+        ],
+        [
+          408,
+          23
+        ]
+      ],
+      "all_member_extents_preserved": true
+    },
+    {
+      "file": "DL_JP_15.EDAT",
+      "patch": "DL_JP_13.xdelta",
+      "patch_sha256": "5313a92c2e6ac47146ba71bd7fb66d93e68d76a073163289b5ad8fe996bd95ed",
+      "source_sha256": "0932e2ce9e1d3480feb4d11bba97d281e2824c465ff443838aa57760fef5f2f7",
+      "target_sha256": "b9d9d676c3dd1f2b152dd5f5b1e2e206dd46861e2fc043d72aa0f38ae6dec22d",
+      "bytes": 6017090,
+      "A09W_narrative_commands": [
+        {
+          "offset": 2342279,
+          "command_size": 25,
+          "payload_bytes": 21
+        },
+        {
+          "offset": 2342340,
+          "command_size": 35,
+          "payload_bytes": 29
+        },
+        {
+          "offset": 2342375,
+          "command_size": 31,
+          "payload_bytes": 26
+        },
+        {
+          "offset": 2342406,
+          "command_size": 33,
+          "payload_bytes": 29
+        }
+      ],
+      "fixed_locked_name_title_fields": [
+        [
+          408,
+          0
+        ],
+        [
+          408,
+          23
+        ]
+      ],
+      "all_member_extents_preserved": true
+    },
+    {
+      "file": "DL_JP_16.EDAT",
+      "patch": "DL_JP_13.xdelta",
+      "patch_sha256": "5313a92c2e6ac47146ba71bd7fb66d93e68d76a073163289b5ad8fe996bd95ed",
+      "source_sha256": "0932e2ce9e1d3480feb4d11bba97d281e2824c465ff443838aa57760fef5f2f7",
+      "target_sha256": "b9d9d676c3dd1f2b152dd5f5b1e2e206dd46861e2fc043d72aa0f38ae6dec22d",
+      "bytes": 6017090,
+      "A09W_narrative_commands": [
+        {
+          "offset": 2342279,
+          "command_size": 25,
+          "payload_bytes": 21
+        },
+        {
+          "offset": 2342340,
+          "command_size": 35,
+          "payload_bytes": 29
+        },
+        {
+          "offset": 2342375,
+          "command_size": 31,
+          "payload_bytes": 26
+        },
+        {
+          "offset": 2342406,
+          "command_size": 33,
+          "payload_bytes": 29
+        }
+      ],
+      "fixed_locked_name_title_fields": [
+        [
+          408,
+          0
+        ],
+        [
+          408,
+          23
+        ]
+      ],
+      "all_member_extents_preserved": true
+    },
+    {
+      "file": "DL_JP_17.EDAT",
+      "patch": "DL_JP_17.xdelta",
+      "patch_sha256": "18ee12ddc46eb46e9fef231c76035479ebf6b2c8d2b57c1d0250acf019408a2b",
+      "source_sha256": "26825a4e755a68009438e99adfda345510ce2fd48880923ffc170b157222f292",
+      "target_sha256": "5fa2b177d360394b76a2ec1784d97d23f45e8ec2b353bcc81b471bbe18cefc8e",
+      "bytes": 6058549,
+      "A09W_narrative_commands": [
+        {
+          "offset": 2342479,
+          "command_size": 25,
+          "payload_bytes": 21
+        },
+        {
+          "offset": 2342540,
+          "command_size": 35,
+          "payload_bytes": 29
+        },
+        {
+          "offset": 2342575,
+          "command_size": 31,
+          "payload_bytes": 26
+        },
+        {
+          "offset": 2342606,
+          "command_size": 33,
+          "payload_bytes": 29
+        }
+      ],
+      "fixed_locked_name_title_fields": [],
+      "all_member_extents_preserved": true
+    }
+  ],
+  "runtime_certified": false
+}
