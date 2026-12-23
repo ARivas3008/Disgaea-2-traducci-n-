@@ -1,0 +1,278 @@
+{
+  "01-ULJS00183_1.02_0.ppst": {
+    "state_sha256": "0eaa85c0495add4a83fc464e436ebdd8703610b0cf9fe62da9a312c22cf63cbc",
+    "raw_state_sha256": "1e50fa5447b14e59c18af72a708cf83d841661cb95fa8a16083317e261ecfdc7",
+    "emulator_version": "v2.0.1",
+    "old_title_field_addr": "0x08c56d15",
+    "title_field_len": 19,
+    "adjacent_internal_byte": 3,
+    "title_not_null_terminated_in_field": true,
+    "atrac": [
+      {
+        "id": 0,
+        "decode_pos": 0,
+        "end_sample": 0,
+        "status": 1,
+        "channels": 0,
+        "frame_bytes": 0,
+        "file_size": 0,
+        "file_offset": 0,
+        "loop": 0,
+        "stream_bytes": 0,
+        "buffer": 0,
+        "buffer_size": 0
+      },
+      {
+        "id": 1,
+        "decode_pos": 0,
+        "end_sample": 0,
+        "status": 1,
+        "channels": 0,
+        "frame_bytes": 0,
+        "file_size": 0,
+        "file_offset": 0,
+        "loop": 0,
+        "stream_bytes": 0,
+        "buffer": 0,
+        "buffer_size": 0
+      },
+      {
+        "id": 2,
+        "decode_pos": 104448,
+        "end_sample": 5076307,
+        "status": 6,
+        "channels": 2,
+        "frame_bytes": 280,
+        "file_size": 694284,
+        "file_offset": 14444,
+        "loop": -1,
+        "stream_bytes": 165780,
+        "buffer": 145239808,
+        "buffer_size": 262144
+      }
+    ],
+    "bank_track_offset": 125156420,
+    "queued_frames_compared": 592,
+    "queued_frames_mismatched": 0,
+    "psp_audio_channels": [
+      {
+        "channel": 0,
+        "reserved": false,
+        "queued_address": "0x0",
+        "sample_count": 0,
+        "volume_left": 0,
+        "volume_right": 0,
+        "remaining_samples": 0,
+        "waiting_thread": 0
+      },
+      {
+        "channel": 1,
+        "reserved": false,
+        "queued_address": "0x0",
+        "sample_count": 0,
+        "volume_left": 0,
+        "volume_right": 0,
+        "remaining_samples": 0,
+        "waiting_thread": 0
+      },
+      {
+        "channel": 2,
+        "reserved": false,
+        "queued_address": "0x0",
+        "sample_count": 0,
+        "volume_left": 0,
+        "volume_right": 0,
+        "remaining_samples": 0,
+        "waiting_thread": 0
+      },
+      {
+        "channel": 3,
+        "reserved": false,
+        "queued_address": "0x0",
+        "sample_count": 0,
+        "volume_left": 0,
+        "volume_right": 0,
+        "remaining_samples": 0,
+        "waiting_thread": 0
+      },
+      {
+        "channel": 4,
+        "reserved": true,
+        "queued_address": "0x0",
+        "sample_count": 256,
+        "volume_left": 32768,
+        "volume_right": 32768,
+        "remaining_samples": 0,
+        "waiting_thread": 0
+      },
+      {
+        "channel": 5,
+        "reserved": true,
+        "queued_address": "0x9f92f80",
+        "sample_count": 2048,
+        "volume_left": 6000,
+        "volume_right": 6000,
+        "remaining_samples": 192,
+        "waiting_thread": 0
+      },
+      {
+        "channel": 6,
+        "reserved": true,
+        "queued_address": "0x0",
+        "sample_count": 2048,
+        "volume_left": 32768,
+        "volume_right": 32768,
+        "remaining_samples": 0,
+        "waiting_thread": 0
+      },
+      {
+        "channel": 7,
+        "reserved": true,
+        "queued_address": "0x0",
+        "sample_count": 448,
+        "volume_left": 0,
+        "volume_right": 0,
+        "remaining_samples": 0,
+        "waiting_thread": 0
+      }
+    ]
+  },
+  "02-ULJS00183_1.02_1.ppst": {
+    "state_sha256": "900f21dcff8e0a9cd41ee4664d35c537164d17375392ef1f8f36aa2aa1807832",
+    "raw_state_sha256": "040ddc2042eb38a7aeab9aa5cf585ef0e8a88c134ebeb277275d9edc41f80467",
+    "emulator_version": "v2.0.1",
+    "old_title_field_addr": "0x08c56d15",
+    "title_field_len": 19,
+    "adjacent_internal_byte": 3,
+    "title_not_null_terminated_in_field": true,
+    "atrac": [
+      {
+        "id": 0,
+        "decode_pos": 250174,
+        "end_sample": 250173,
+        "status": 2,
+        "channels": 1,
+        "frame_bytes": 280,
+        "file_size": 34536,
+        "file_offset": 34536,
+        "loop": 0,
+        "stream_bytes": 34440,
+        "buffer": 144583936,
+        "buffer_size": 262144
+      },
+      {
+        "id": 1,
+        "decode_pos": 2416,
+        "end_sample": 302379,
+        "status": 2,
+        "channels": 1,
+        "frame_bytes": 280,
+        "file_size": 41536,
+        "file_offset": 376,
+        "loop": 0,
+        "stream_bytes": 41440,
+        "buffer": 144911872,
+        "buffer_size": 262144
+      },
+      {
+        "id": 2,
+        "decode_pos": 483328,
+        "end_sample": 5793137,
+        "status": 6,
+        "channels": 2,
+        "frame_bytes": 280,
+        "file_size": 792284,
+        "file_offset": 66244,
+        "loop": -1,
+        "stream_bytes": 193852,
+        "buffer": 145239808,
+        "buffer_size": 262144
+      }
+    ],
+    "bank_track_offset": 138926528,
+    "queued_frames_compared": 692,
+    "queued_frames_mismatched": 0,
+    "psp_audio_channels": [
+      {
+        "channel": 0,
+        "reserved": false,
+        "queued_address": "0x0",
+        "sample_count": 0,
+        "volume_left": 0,
+        "volume_right": 0,
+        "remaining_samples": 0,
+        "waiting_thread": 0
+      },
+      {
+        "channel": 1,
+        "reserved": false,
+        "queued_address": "0x0",
+        "sample_count": 0,
+        "volume_left": 0,
+        "volume_right": 0,
+        "remaining_samples": 0,
+        "waiting_thread": 0
+      },
+      {
+        "channel": 2,
+        "reserved": false,
+        "queued_address": "0x0",
+        "sample_count": 0,
+        "volume_left": 0,
+        "volume_right": 0,
+        "remaining_samples": 0,
+        "waiting_thread": 0
+      },
+      {
+        "channel": 3,
+        "reserved": false,
+        "queued_address": "0x0",
+        "sample_count": 0,
+        "volume_left": 0,
+        "volume_right": 0,
+        "remaining_samples": 0,
+        "waiting_thread": 0
+      },
+      {
+        "channel": 4,
+        "reserved": true,
+        "queued_address": "0x9f55e00",
+        "sample_count": 256,
+        "volume_left": 32768,
+        "volume_right": 32768,
+        "remaining_samples": 128,
+        "waiting_thread": 0
+      },
+      {
+        "channel": 5,
+        "reserved": true,
+        "queued_address": "0x9f8e080",
+        "sample_count": 2048,
+        "volume_left": 6900,
+        "volume_right": 6900,
+        "remaining_samples": 1152,
+        "waiting_thread": 0
+      },
+      {
+        "channel": 6,
+        "reserved": true,
+        "queued_address": "0x0",
+        "sample_count": 2048,
+        "volume_left": 8265,
+        "volume_right": 8265,
+        "remaining_samples": 0,
+        "waiting_thread": 0
+      },
+      {
+        "channel": 7,
+        "reserved": true,
+        "queued_address": "0x0",
+        "sample_count": 448,
+        "volume_left": 0,
+        "volume_right": 0,
+        "remaining_samples": 0,
+        "waiting_thread": 0
+      }
+    ]
+  }
+}

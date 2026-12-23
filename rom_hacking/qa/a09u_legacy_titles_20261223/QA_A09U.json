@@ -1,0 +1,266 @@
+{
+  "prefix_count": 53,
+  "prefix_ids": [
+    1630,
+    1631,
+    1632,
+    1633,
+    1634,
+    1635,
+    1636,
+    1637,
+    1638,
+    1639,
+    1640,
+    1641,
+    1642,
+    1643,
+    1644,
+    1645,
+    1646,
+    1647,
+    1648,
+    1649,
+    1650,
+    1651,
+    1652,
+    1653,
+    1654,
+    1655,
+    1656,
+    1657,
+    1658,
+    1659,
+    1660,
+    1661,
+    1662,
+    1663,
+    1664,
+    1665,
+    1666,
+    1667,
+    1668,
+    1669,
+    1670,
+    1671,
+    1672,
+    1673,
+    1674,
+    1675,
+    1676,
+    1677,
+    1678,
+    1679,
+    1680,
+    1681,
+    1682
+  ],
+  "table_offset": 288,
+  "code_bytes": 276,
+  "payload_va": "0x8d49000",
+  "payload_bytes": 1984,
+  "old_elf_sha256": "f78f38647160838f3ccd0345a1c49c1cf89805bb24d8fbb28ba908a2d0501544",
+  "new_elf_sha256": "06fdb3ab59a25b920b1749173a73b7d211a055675fd207dd6329a66dbbfb7297",
+  "hook_va": "0x8d45ac0",
+  "hook_file_off": "0x18ef90",
+  "program_header_count": 7,
+  "callsites": [
+    "0x08908138",
+    "0x089083c4",
+    "0x08908e40"
+  ],
+  "runtime_title_size": 19,
+  "nontext_bytes_preserved": true,
+  "legacy_adell_id": 1669,
+  "source_iso_sha256": "afe3475c3754cf1fc4170798ee36213b4434d5c4c2e585b91e3917962a6ddc55",
+  "base_iso_sha256": "f7857608ce2509318d04c2f4c3bc265870ec5633b8f34ac70e1eece15e03e8d5",
+  "target_iso_sha256": "489746302a182ebe04345f5bcd4bfbda3f07f458c1c41d5223fcf78b51110d8e",
+  "patch_sha256": "b296f21c17ac0777aff344c4af53e47ad34c75bac8996d1ff50aba504930e8c7",
+  "patch_bytes": 88795835,
+  "target_bytes": 864159744,
+  "iso_tree_identical": true,
+  "changed_iso_members": [
+    "/PSP_GAME/SYSDIR/EBOOT.BIN"
+  ],
+  "diff_ranges": 4,
+  "patch_filename": "Disgaea2_RC13D_P21_A09U_FULL_ISO_Experimental.xdelta",
+  "runtime": {
+    "ppsspp_version": "2.0.1",
+    "official_appimage_sha256": "410bb04b598ff084a469d9cd77885c1c03f190510e9b6875e6a4d9fecc534a78",
+    "state_0": "village, normal save created",
+    "state_1": "battle, loaded exact state on A09O",
+    "normal_save_original_level": 10,
+    "normal_save_chapter": 3,
+    "a09o_assembly_garbage_reproduced": true,
+    "a09t_normal_save_garbage_reproduced": true,
+    "a09t_live_marker_removes_garbage": true,
+    "a09u_fresh_boot_normal_save_verified": true,
+    "a09u_legacy_field_still_raw_with_adjacent_03": true,
+    "a09u_payload_exact_in_ram": true,
+    "a09u_adell_assembly_correct": true,
+    "a09u_rozy_assembly_correct": true,
+    "a09u_bill_list_adell_correct": true,
+    "dlc_installed_in_fresh_test": false,
+    "game_state_files_unchanged": true,
+    "capture_sha256": {
+      "save_0/assembly2.png": "ceb1b3e5a9e4689f4d0b2d2108a085f160ae94b233223d9ac91c42d6ed8de35e",
+      "fresh_T0/adell_check.png": "4f6975bf75c09c91c30c65250f0a5a026f30778ed2537afa9167c905a802ef32",
+      "fresh_T0/adell_live_fix.png": "239c9b1a593dfefe9123f1c2129abd095067f615d2522c2956aae7d4c880a0a1",
+      "fresh_T0/adell_native_fix.png": "239c9b1a593dfefe9123f1c2129abd095067f615d2522c2956aae7d4c880a0a1",
+      "final_T0/adell_final.png": "239c9b1a593dfefe9123f1c2129abd095067f615d2522c2956aae7d4c880a0a1",
+      "final_T0/rozy_final.png": "af352c1d0b1ccef3c8b58a8cf3b73074e2cf0b93aeef7e5c61baf58cf12c4a90",
+      "final_T0/bills_final.png": "9c5bf4ee141feba431f2d8b5ff3e56f2d28d94e1ad05f4b0943f6de18d6459b2",
+      "final_T0/vote_stage.png": "21ca741d29fb7f73dfd129c4f010cdd649dec7fea96e8934004e677980b1cd68"
+    },
+    "simulator_tests": [
+      "53 distinct long prefixes",
+      "short title",
+      "preexisting marker",
+      "unknown fixed field",
+      "orphan multibyte lead",
+      "complete multibyte pair"
+    ],
+    "audio": {
+      "state1_queued_atrac_blocks_compared": 692,
+      "state1_queued_atrac_blocks_mismatched": 0,
+      "host_pcm_windows": 20,
+      "near_perfect_windows": 16,
+      "windows_corr_above_0_96": 19,
+      "matched_track_gain_about": 0.2105,
+      "host_pcm_windows_summary": [
+        [
+          1.37,
+          0.7129,
+          34.1099,
+          0.0547
+        ],
+        [
+          5.666,
+          0.9931,
+          11.5105,
+          0.2079
+        ],
+        [
+          10.542,
+          0.965,
+          12.178,
+          0.1926
+        ],
+        [
+          18.576,
+          1.0,
+          13.2723,
+          0.2105
+        ],
+        [
+          23.359,
+          1.0,
+          13.9079,
+          0.2105
+        ],
+        [
+          28.305,
+          0.9673,
+          14.6132,
+          0.1967
+        ],
+        [
+          33.785,
+          1.0,
+          15.3708,
+          0.2106
+        ],
+        [
+          40.078,
+          1.0,
+          16.2444,
+          0.2105
+        ],
+        [
+          46.022,
+          1.0,
+          17.0426,
+          0.2105
+        ],
+        [
+          52.686,
+          1.0,
+          17.9105,
+          0.2105
+        ],
+        [
+          57.307,
+          1.0,
+          18.5722,
+          0.2105
+        ],
+        [
+          62.578,
+          1.0,
+          19.3066,
+          0.2105
+        ],
+        [
+          68.22,
+          1.0,
+          20.1135,
+          0.2105
+        ],
+        [
+          76.208,
+          1.0,
+          21.2077,
+          0.2105
+        ],
+        [
+          80.504,
+          1.0,
+          21.7476,
+          0.2105
+        ],
+        [
+          87.005,
+          1.0,
+          22.6444,
+          0.2106
+        ],
+        [
+          91.672,
+          1.0,
+          23.3178,
+          0.2105
+        ],
+        [
+          98.638,
+          1.0,
+          24.2785,
+          0.2105
+        ],
+        [
+          103.677,
+          1.0,
+          24.9519,
+          0.2105
+        ],
+        [
+          107.903,
+          1.0,
+          25.5527,
+          0.2105
+        ]
+      ],
+      "double_music_reproduced": false,
+      "audio_code_modified": false,
+      "scope": "isolated PPSSPP 2.0.1 playback of the supplied battle state A09O; no input during capture, headless gaps excluded"
+    },
+    "assembly": {
+      "proposal_title_clipped_in_A09O": true,
+      "proposal_title_clipped_in_A09U": true,
+      "verdict_banner_checked": true,
+      "graphics_modified": false,
+      "approved_banner_internal_gap_reproduced": true,
+      "verdict_observation": "APROB ADO has visible gap between B and A at final approval, A09U",
+      "verdict_screenshot_sha256": "aca9869080c4a46f1977ba8a44ee48f4666fa7a6f68ff89d15acda05d3bbbc38"
+    }
+  }
+}
