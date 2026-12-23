@@ -1,0 +1,294 @@
+{
+  "patch_sha256": "e195a8f145c962280b78d94e6f4ccb7fc875167545d00b60ac4ddf9723276982",
+  "patch_bytes": 88790995,
+  "source_sha256": "afe3475c3754cf1fc4170798ee36213b4434d5c4c2e585b91e3917962a6ddc55",
+  "base_target_sha256": "17634897e593eaa317ebfc2aa44ef88be41bff01af9fca34eba4eb184c24a547",
+  "target_sha256": "ecb79e507bb1b629ee61a4c39bfac5a517891b9a86dc4e16244cd665975d1d7f",
+  "target_bytes": 864159744,
+  "ranges": 8,
+  "active_narrative_rows": [
+    {
+      "row": 437,
+      "old_word": "UNDERSTAND",
+      "new_word": "ENTIENDES",
+      "width_before": 184,
+      "width_after": 172,
+      "references": [
+        [
+          "talk06_jp.dat",
+          553,
+          2002243
+        ],
+        [
+          "talk10_jp.dat",
+          553,
+          2002243
+        ],
+        [
+          "talk09_jp.dat",
+          553,
+          2002243
+        ],
+        [
+          "talk08_jp.dat",
+          553,
+          2002243
+        ],
+        [
+          "talk05_jp.dat",
+          553,
+          2002243
+        ],
+        [
+          "talk07_jp.dat",
+          553,
+          2002243
+        ],
+        [
+          "talk11_jp.dat",
+          553,
+          2002243
+        ],
+        [
+          "talk02_jp.dat",
+          553,
+          2002243
+        ],
+        [
+          "talk03_jp.dat",
+          553,
+          2002243
+        ],
+        [
+          "talk04_jp.dat",
+          553,
+          2002243
+        ],
+        [
+          "talk12_jp.dat",
+          553,
+          2002243
+        ],
+        [
+          "talk13_jp.dat",
+          553,
+          2002243
+        ],
+        [
+          "talk01_jp.dat",
+          553,
+          2002243
+        ]
+      ]
+    },
+    {
+      "row": 3448,
+      "old_word": "COUNTER",
+      "new_word": "CONTRA",
+      "width_before": 276,
+      "width_after": 268,
+      "references": [
+        [
+          "talk06_jp.dat",
+          900,
+          2002724
+        ],
+        [
+          "talk10_jp.dat",
+          900,
+          2002724
+        ],
+        [
+          "talk09_jp.dat",
+          900,
+          2002724
+        ],
+        [
+          "talk08_jp.dat",
+          900,
+          2002724
+        ],
+        [
+          "talk17_jp.dat",
+          412,
+          2003724
+        ],
+        [
+          "talk20_jp.dat",
+          412,
+          2003724
+        ],
+        [
+          "talk05_jp.dat",
+          900,
+          2002724
+        ],
+        [
+          "talk18_jp.dat",
+          412,
+          2003724
+        ],
+        [
+          "talk07_jp.dat",
+          900,
+          2002724
+        ],
+        [
+          "talk11_jp.dat",
+          900,
+          2002724
+        ],
+        [
+          "talk02_jp.dat",
+          900,
+          2002724
+        ],
+        [
+          "talk19_jp.dat",
+          412,
+          2003724
+        ],
+        [
+          "talk03_jp.dat",
+          900,
+          2002724
+        ],
+        [
+          "talk04_jp.dat",
+          900,
+          2002724
+        ],
+        [
+          "talk12_jp.dat",
+          900,
+          2002724
+        ],
+        [
+          "talk13_jp.dat",
+          900,
+          2002724
+        ],
+        [
+          "talk01_jp.dat",
+          900,
+          2002724
+        ]
+      ]
+    },
+    {
+      "row": 3483,
+      "old_word": "NEXT",
+      "new_word": "SIG.",
+      "width_before": 267,
+      "width_after": 258,
+      "references": [
+        [
+          "talk06_jp.dat",
+          900,
+          2002724
+        ],
+        [
+          "talk10_jp.dat",
+          900,
+          2002724
+        ],
+        [
+          "talk09_jp.dat",
+          900,
+          2002724
+        ],
+        [
+          "talk08_jp.dat",
+          900,
+          2002724
+        ],
+        [
+          "talk17_jp.dat",
+          412,
+          2003724
+        ],
+        [
+          "talk20_jp.dat",
+          412,
+          2003724
+        ],
+        [
+          "talk05_jp.dat",
+          900,
+          2002724
+        ],
+        [
+          "talk18_jp.dat",
+          412,
+          2003724
+        ],
+        [
+          "talk07_jp.dat",
+          900,
+          2002724
+        ],
+        [
+          "talk11_jp.dat",
+          900,
+          2002724
+        ],
+        [
+          "talk02_jp.dat",
+          900,
+          2002724
+        ],
+        [
+          "talk19_jp.dat",
+          412,
+          2003724
+        ],
+        [
+          "talk03_jp.dat",
+          900,
+          2002724
+        ],
+        [
+          "talk04_jp.dat",
+          900,
+          2002724
+        ],
+        [
+          "talk12_jp.dat",
+          900,
+          2002724
+        ],
+        [
+          "talk13_jp.dat",
+          900,
+          2002724
+        ],
+        [
+          "talk01_jp.dat",
+          900,
+          2002724
+        ]
+      ]
+    }
+  ],
+  "system_bank": [
+    {
+      "marker": 498,
+      "width_before": 139,
+      "width_after": 148
+    },
+    {
+      "marker": 1036,
+      "width_before": 139,
+      "width_after": 148
+    }
+  ],
+  "system_start_term": true,
+  "runtime_certified": false,
+  "scope": "partial; no new graphical, HUD, audio or pagination modifications",
+  "independent_compare": {
+    "outside_eight_ranges_equal": true,
+    "active_bank_english_residues_cleared": true,
+    "active_eboot_usagi_cleared": true,
+    "only_start_member_changed": "mitem.dat"
+  }
+}

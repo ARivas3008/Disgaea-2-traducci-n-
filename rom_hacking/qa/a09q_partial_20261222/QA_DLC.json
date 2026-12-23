@@ -1,0 +1,187 @@
+{
+  "source": "A09M DLC ZIP provided by user; applies to EDAT from A09M, not original Japanese EDAT",
+  "runtime_certified": false,
+  "entries": [
+    {
+      "file": "DL_JP_00.EDAT",
+      "patch": "DL_JP_00.xdelta",
+      "patch_sha256": "484649239805ed2de6d6eb218141f7616c1f1a61d113a36fa7ac030fac92939d",
+      "source_sha256": "bf692aba029c7bf468f3c385d458bb8be3f2e1a7fcd7a46f1357fccfe5c2db6f",
+      "target_sha256": "c99ce0a0bf90e9a32f987ba4875d038e45dfe9cacb91b28ef4d69168571e01a3",
+      "source_bytes": 5860855,
+      "target_bytes": 5740748,
+      "patch_bytes": 1378891
+    },
+    {
+      "file": "DL_JP_01.EDAT",
+      "patch": "DL_JP_00.xdelta",
+      "patch_sha256": "484649239805ed2de6d6eb218141f7616c1f1a61d113a36fa7ac030fac92939d",
+      "source_sha256": "bf692aba029c7bf468f3c385d458bb8be3f2e1a7fcd7a46f1357fccfe5c2db6f",
+      "target_sha256": "c99ce0a0bf90e9a32f987ba4875d038e45dfe9cacb91b28ef4d69168571e01a3",
+      "source_bytes": 5860855,
+      "target_bytes": 5740748,
+      "patch_bytes": 1378891
+    },
+    {
+      "file": "DL_JP_02.EDAT",
+      "patch": "DL_JP_00.xdelta",
+      "patch_sha256": "484649239805ed2de6d6eb218141f7616c1f1a61d113a36fa7ac030fac92939d",
+      "source_sha256": "bf692aba029c7bf468f3c385d458bb8be3f2e1a7fcd7a46f1357fccfe5c2db6f",
+      "target_sha256": "c99ce0a0bf90e9a32f987ba4875d038e45dfe9cacb91b28ef4d69168571e01a3",
+      "source_bytes": 5860855,
+      "target_bytes": 5740748,
+      "patch_bytes": 1378891
+    },
+    {
+      "file": "DL_JP_03.EDAT",
+      "patch": "DL_JP_00.xdelta",
+      "patch_sha256": "484649239805ed2de6d6eb218141f7616c1f1a61d113a36fa7ac030fac92939d",
+      "source_sha256": "bf692aba029c7bf468f3c385d458bb8be3f2e1a7fcd7a46f1357fccfe5c2db6f",
+      "target_sha256": "c99ce0a0bf90e9a32f987ba4875d038e45dfe9cacb91b28ef4d69168571e01a3",
+      "source_bytes": 5860855,
+      "target_bytes": 5740748,
+      "patch_bytes": 1378891
+    },
+    {
+      "file": "DL_JP_04.EDAT",
+      "patch": "DL_JP_00.xdelta",
+      "patch_sha256": "484649239805ed2de6d6eb218141f7616c1f1a61d113a36fa7ac030fac92939d",
+      "source_sha256": "bf692aba029c7bf468f3c385d458bb8be3f2e1a7fcd7a46f1357fccfe5c2db6f",
+      "target_sha256": "c99ce0a0bf90e9a32f987ba4875d038e45dfe9cacb91b28ef4d69168571e01a3",
+      "source_bytes": 5860855,
+      "target_bytes": 5740748,
+      "patch_bytes": 1378891
+    },
+    {
+      "file": "DL_JP_05.EDAT",
+      "patch": "DL_JP_05.xdelta",
+      "patch_sha256": "50582a0fc31ac8a7335fa4fc4f29bb1ecdc068220f818015e97caaa2728ff7c6",
+      "source_sha256": "6e1d8475a15a624f47bc41e3784efef45d5106638579c557f34dc6e93c7fb6e0",
+      "target_sha256": "9afa7c14f39645b17ee3db440b503a25b19a3731e8dcd1ad0245bcfc2095a237",
+      "source_bytes": 5932752,
+      "target_bytes": 5811685,
+      "patch_bytes": 1394991
+    },
+    {
+      "file": "DL_JP_06.EDAT",
+      "patch": "DL_JP_05.xdelta",
+      "patch_sha256": "50582a0fc31ac8a7335fa4fc4f29bb1ecdc068220f818015e97caaa2728ff7c6",
+      "source_sha256": "6e1d8475a15a624f47bc41e3784efef45d5106638579c557f34dc6e93c7fb6e0",
+      "target_sha256": "9afa7c14f39645b17ee3db440b503a25b19a3731e8dcd1ad0245bcfc2095a237",
+      "source_bytes": 5932752,
+      "target_bytes": 5811685,
+      "patch_bytes": 1394991
+    },
+    {
+      "file": "DL_JP_07.EDAT",
+      "patch": "DL_JP_05.xdelta",
+      "patch_sha256": "50582a0fc31ac8a7335fa4fc4f29bb1ecdc068220f818015e97caaa2728ff7c6",
+      "source_sha256": "6e1d8475a15a624f47bc41e3784efef45d5106638579c557f34dc6e93c7fb6e0",
+      "target_sha256": "9afa7c14f39645b17ee3db440b503a25b19a3731e8dcd1ad0245bcfc2095a237",
+      "source_bytes": 5932752,
+      "target_bytes": 5811685,
+      "patch_bytes": 1394991
+    },
+    {
+      "file": "DL_JP_08.EDAT",
+      "patch": "DL_JP_05.xdelta",
+      "patch_sha256": "50582a0fc31ac8a7335fa4fc4f29bb1ecdc068220f818015e97caaa2728ff7c6",
+      "source_sha256": "6e1d8475a15a624f47bc41e3784efef45d5106638579c557f34dc6e93c7fb6e0",
+      "target_sha256": "9afa7c14f39645b17ee3db440b503a25b19a3731e8dcd1ad0245bcfc2095a237",
+      "source_bytes": 5932752,
+      "target_bytes": 5811685,
+      "patch_bytes": 1394991
+    },
+    {
+      "file": "DL_JP_09.EDAT",
+      "patch": "DL_JP_09.xdelta",
+      "patch_sha256": "512bb3a669851740c6fc8446705bfc8552e185ee44607cf4dbd5a8ac31a09e3c",
+      "source_sha256": "9f432f3e9ae77ba05ca7cb8b48f07b592b89702d28bdf83622ef9959905abba4",
+      "target_sha256": "ff9c6c149c8fca1a44a7ead672f7cc4033099a144b257cf72f94090312797559",
+      "source_bytes": 5970569,
+      "target_bytes": 5849043,
+      "patch_bytes": 1403032
+    },
+    {
+      "file": "DL_JP_10.EDAT",
+      "patch": "DL_JP_09.xdelta",
+      "patch_sha256": "512bb3a669851740c6fc8446705bfc8552e185ee44607cf4dbd5a8ac31a09e3c",
+      "source_sha256": "9f432f3e9ae77ba05ca7cb8b48f07b592b89702d28bdf83622ef9959905abba4",
+      "target_sha256": "ff9c6c149c8fca1a44a7ead672f7cc4033099a144b257cf72f94090312797559",
+      "source_bytes": 5970569,
+      "target_bytes": 5849043,
+      "patch_bytes": 1403032
+    },
+    {
+      "file": "DL_JP_11.EDAT",
+      "patch": "DL_JP_09.xdelta",
+      "patch_sha256": "512bb3a669851740c6fc8446705bfc8552e185ee44607cf4dbd5a8ac31a09e3c",
+      "source_sha256": "9f432f3e9ae77ba05ca7cb8b48f07b592b89702d28bdf83622ef9959905abba4",
+      "target_sha256": "ff9c6c149c8fca1a44a7ead672f7cc4033099a144b257cf72f94090312797559",
+      "source_bytes": 5970569,
+      "target_bytes": 5849043,
+      "patch_bytes": 1403032
+    },
+    {
+      "file": "DL_JP_12.EDAT",
+      "patch": "DL_JP_09.xdelta",
+      "patch_sha256": "512bb3a669851740c6fc8446705bfc8552e185ee44607cf4dbd5a8ac31a09e3c",
+      "source_sha256": "9f432f3e9ae77ba05ca7cb8b48f07b592b89702d28bdf83622ef9959905abba4",
+      "target_sha256": "ff9c6c149c8fca1a44a7ead672f7cc4033099a144b257cf72f94090312797559",
+      "source_bytes": 5970569,
+      "target_bytes": 5849043,
+      "patch_bytes": 1403032
+    },
+    {
+      "file": "DL_JP_13.EDAT",
+      "patch": "DL_JP_13.xdelta",
+      "patch_sha256": "f51ae5982a922646b39c987bf0fba721095070df7bfd2eac6e9b6397bc9d7d94",
+      "source_sha256": "0932e2ce9e1d3480feb4d11bba97d281e2824c465ff443838aa57760fef5f2f7",
+      "target_sha256": "6a905e9986019a4e4e41a15e0e227dad90d768ba863b916b63d501fd4a6746fd",
+      "source_bytes": 6017090,
+      "target_bytes": 5895148,
+      "patch_bytes": 1409125
+    },
+    {
+      "file": "DL_JP_14.EDAT",
+      "patch": "DL_JP_13.xdelta",
+      "patch_sha256": "f51ae5982a922646b39c987bf0fba721095070df7bfd2eac6e9b6397bc9d7d94",
+      "source_sha256": "0932e2ce9e1d3480feb4d11bba97d281e2824c465ff443838aa57760fef5f2f7",
+      "target_sha256": "6a905e9986019a4e4e41a15e0e227dad90d768ba863b916b63d501fd4a6746fd",
+      "source_bytes": 6017090,
+      "target_bytes": 5895148,
+      "patch_bytes": 1409125
+    },
+    {
+      "file": "DL_JP_15.EDAT",
+      "patch": "DL_JP_13.xdelta",
+      "patch_sha256": "f51ae5982a922646b39c987bf0fba721095070df7bfd2eac6e9b6397bc9d7d94",
+      "source_sha256": "0932e2ce9e1d3480feb4d11bba97d281e2824c465ff443838aa57760fef5f2f7",
+      "target_sha256": "6a905e9986019a4e4e41a15e0e227dad90d768ba863b916b63d501fd4a6746fd",
+      "source_bytes": 6017090,
+      "target_bytes": 5895148,
+      "patch_bytes": 1409125
+    },
+    {
+      "file": "DL_JP_16.EDAT",
+      "patch": "DL_JP_13.xdelta",
+      "patch_sha256": "f51ae5982a922646b39c987bf0fba721095070df7bfd2eac6e9b6397bc9d7d94",
+      "source_sha256": "0932e2ce9e1d3480feb4d11bba97d281e2824c465ff443838aa57760fef5f2f7",
+      "target_sha256": "6a905e9986019a4e4e41a15e0e227dad90d768ba863b916b63d501fd4a6746fd",
+      "source_bytes": 6017090,
+      "target_bytes": 5895148,
+      "patch_bytes": 1409125
+    },
+    {
+      "file": "DL_JP_17.EDAT",
+      "patch": "DL_JP_17.xdelta",
+      "patch_sha256": "8e78523eceff35b00d23f914a4d18291252e81cea573d1fcc5d23275e72cc9f0",
+      "source_sha256": "26825a4e755a68009438e99adfda345510ce2fd48880923ffc170b157222f292",
+      "target_sha256": "06dd0211c58a80c3948224bc1e3b21a1a9e35fdf406c27b4a47dba4126e2493e",
+      "source_bytes": 6058549,
+      "target_bytes": 5936060,
+      "patch_bytes": 1416848
+    }
+  ],
+  "variants": 5
+}
