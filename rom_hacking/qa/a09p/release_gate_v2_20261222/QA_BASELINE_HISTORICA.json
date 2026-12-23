@@ -1,0 +1,97 @@
+{
+  "source": "rom_hacking/qa/a09m/QA_FONT.json",
+  "scope": "Medidas históricas de A09M en atlas, no nuevas medidas del renderer",
+  "runtime_certified": false,
+  "observations": [
+    {
+      "character": "Á",
+      "base": "A",
+      "plain_body_height": 12,
+      "accented_body_height": 12,
+      "plain_baseline": 12,
+      "accented_baseline": 13,
+      "delta_native_px": 1,
+      "advance_px": 8
+    },
+    {
+      "character": "É",
+      "base": "E",
+      "plain_body_height": 12,
+      "accented_body_height": 12,
+      "plain_baseline": 12,
+      "accented_baseline": 13,
+      "delta_native_px": 1,
+      "advance_px": 8
+    },
+    {
+      "character": "Í",
+      "base": "I",
+      "plain_body_height": 12,
+      "accented_body_height": 12,
+      "plain_baseline": 12,
+      "accented_baseline": 13,
+      "delta_native_px": 1,
+      "advance_px": 4
+    },
+    {
+      "character": "Ó",
+      "base": "O",
+      "plain_body_height": 12,
+      "accented_body_height": 12,
+      "plain_baseline": 12,
+      "accented_baseline": 13,
+      "delta_native_px": 1,
+      "advance_px": 8
+    },
+    {
+      "character": "Ú",
+      "base": "U",
+      "plain_body_height": 12,
+      "accented_body_height": 12,
+      "plain_baseline": 12,
+      "accented_baseline": 13,
+      "delta_native_px": 1,
+      "advance_px": 8
+    },
+    {
+      "character": "Ñ",
+      "base": "N",
+      "plain_body_height": 12,
+      "accented_body_height": 12,
+      "plain_baseline": 12,
+      "accented_baseline": 13,
+      "delta_native_px": 1,
+      "advance_px": 8
+    },
+    {
+      "character": "Ü",
+      "base": "U",
+      "plain_body_height": 12,
+      "accented_body_height": 12,
+      "plain_baseline": 12,
+      "accented_baseline": 13,
+      "delta_native_px": 1,
+      "advance_px": 8
+    }
+  ],
+  "user_reports": [
+    {
+      "id": "AD-01",
+      "scope": "ISO + DLC",
+      "status": "open",
+      "symptom": "Números inesperados junto al título de Adell; rastrear origen del campo y comparar con JP."
+    },
+    {
+      "id": "VIS-01",
+      "scope": "Todos los DLC",
+      "status": "open",
+      "symptom": "Rótulos o imágenes con japonés; inventariar variantes físicas y uso visible."
+    },
+    {
+      "id": "FONT-01",
+      "scope": "ISO + DLC",
+      "status": "confirmed_static_A09M",
+      "symptom": "Mayúsculas con diacrítico 1 px por debajo; corregir alineación en renderer o geometría de glifos, conservando cuerpo y avance."
+    }
+  ]
+}
