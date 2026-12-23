@@ -1,0 +1,526 @@
+{
+  "original_iso_sha256": "afe3475c3754cf1fc4170798ee36213b4434d5c4c2e585b91e3917962a6ddc55",
+  "tested_iso_sha256": "f7857608ce2509318d04c2f4c3bc265870ec5633b8f34ac70e1eece15e03e8d5",
+  "cumulative_patch_sha256": "e3d27c0d3cc808b3e7ede2796344a54fd87c0743c747d74697ba0067a385bceb",
+  "emulator": "PPSSPP 1.20.4 SDL Linux headless",
+  "stage": "El refugio del huraño",
+  "normal_save": true,
+  "full_dlc_installed_count": 18,
+  "full_dlc_load_no_missing_warning": true,
+  "audio_control_code_original_unchanged": true,
+  "old_stream_stop_observed_at_battle_entry": true,
+  "audio_host_capture_comparison_conclusive": false,
+  "audio_bug_reproduced": false,
+  "audio_fixed": false,
+  "adell_exact_level_4_fault_reproduced": false,
+  "hud_new_reproduction": {
+    "right_forecast_box_width_approx_px": 104,
+    "forecast_header_clipped": true,
+    "current_next_labels_overlap_descriptions": true,
+    "source_member": "START_JP.LZS/InProgramTxtDB.dat"
+  },
+  "delta_modified": false,
+  "tracks": {
+    "55": "title",
+    "46": "village",
+    "29": "area selection",
+    "25": "map load",
+    "2": "battle"
+  },
+  "trace": {
+    "JP": {
+      "log_sha256": "a4fdb0c5211ded8c905429d0f9935581a5fdff0c15f32cfebead251c2f69451b",
+      "host_secondary_instance_muted": true,
+      "atrac_decode_ids": {
+        "2": 2856
+      },
+      "atrac_buffer_start_ids": {
+        "2": 6
+      },
+      "events": [
+        {
+          "event": "FADE_START",
+          "pc": "088278f8",
+          "caller": "08948d0c",
+          "track_id": 55
+        },
+        {
+          "event": "SET_STREAM",
+          "pc": "0882638c",
+          "caller": "08827a68",
+          "channel": 2,
+          "bank_offset": 165943772,
+          "stream_bytes": 684204
+        },
+        {
+          "event": "FADE_START",
+          "pc": "088278f8",
+          "caller": "08948d0c",
+          "track_id": 55
+        },
+        {
+          "event": "SET_STREAM",
+          "pc": "0882638c",
+          "caller": "08827a68",
+          "channel": 2,
+          "bank_offset": 165943772,
+          "stream_bytes": 684204
+        },
+        {
+          "event": "STOP",
+          "pc": "08827b9c",
+          "caller": "08928f00"
+        },
+        {
+          "event": "MUSIC_WRAPPER",
+          "pc": "08948c04",
+          "caller": "08888208"
+        },
+        {
+          "event": "PLAY",
+          "pc": "088276a4",
+          "caller": "08948cb8",
+          "track_id": 46
+        },
+        {
+          "event": "SET_STREAM",
+          "pc": "0882638c",
+          "caller": "08827838",
+          "channel": 2,
+          "bank_offset": 158865296,
+          "stream_bytes": 724804
+        },
+        {
+          "event": "FADE_START",
+          "pc": "088278f8",
+          "caller": "08948d0c",
+          "track_id": 46
+        },
+        {
+          "event": "FADE",
+          "pc": "08827af4",
+          "caller": "08852fb0",
+          "enabled": 1,
+          "duration": 1
+        },
+        {
+          "event": "MUSIC_WRAPPER",
+          "pc": "08948c04",
+          "caller": "08888208"
+        },
+        {
+          "event": "PLAY",
+          "pc": "088276a4",
+          "caller": "08948cb8",
+          "track_id": 29
+        },
+        {
+          "event": "SET_STREAM",
+          "pc": "0882638c",
+          "caller": "08827760",
+          "channel": 2,
+          "bank_offset": 146860684,
+          "stream_bytes": 1027484
+        },
+        {
+          "event": "FADE_START",
+          "pc": "088278f8",
+          "caller": "08948d0c",
+          "track_id": 29
+        },
+        {
+          "event": "FADE",
+          "pc": "08827af4",
+          "caller": "08852fb0",
+          "enabled": 1,
+          "duration": 1
+        },
+        {
+          "event": "FADE",
+          "pc": "08827af4",
+          "caller": "088883b8",
+          "enabled": 0,
+          "duration": 30
+        },
+        {
+          "event": "MUSIC_WRAPPER",
+          "pc": "08948c04",
+          "caller": "08888208"
+        },
+        {
+          "event": "PLAY",
+          "pc": "088276a4",
+          "caller": "08948cb8",
+          "track_id": 25
+        },
+        {
+          "event": "SET_STREAM",
+          "pc": "0882638c",
+          "caller": "08827838",
+          "channel": 2,
+          "bank_offset": 143201548,
+          "stream_bytes": 946844
+        },
+        {
+          "event": "FADE",
+          "pc": "08827af4",
+          "caller": "088883b8",
+          "enabled": 0,
+          "duration": 0
+        },
+        {
+          "event": "FADE_START",
+          "pc": "088278f8",
+          "caller": "08948d0c",
+          "track_id": 2
+        },
+        {
+          "event": "SET_STREAM",
+          "pc": "0882638c",
+          "caller": "08827a68",
+          "channel": 2,
+          "bank_offset": 124208176,
+          "stream_bytes": 948244
+        },
+        {
+          "event": "FADE",
+          "pc": "08827af4",
+          "caller": "08852fb0",
+          "enabled": 1,
+          "duration": 1
+        },
+        {
+          "event": "FADE",
+          "pc": "08827af4",
+          "caller": "088883b8",
+          "enabled": 1,
+          "duration": 60
+        }
+      ]
+    },
+    "T": {
+      "log_sha256": "5fe1358040cfe9a693c3e0c457c50240e8a74870fe3e39b7d0a57a58e727d4d3",
+      "host_secondary_instance_muted": false,
+      "atrac_decode_ids": {
+        "2": 2682
+      },
+      "atrac_buffer_start_ids": {
+        "2": 6
+      },
+      "events": [
+        {
+          "event": "FADE_START",
+          "pc": "088278f8",
+          "caller": "08948d0c",
+          "track_id": 55
+        },
+        {
+          "event": "SET_STREAM",
+          "pc": "0882638c",
+          "caller": "08827a68",
+          "channel": 2,
+          "bank_offset": 165943772,
+          "stream_bytes": 684204
+        },
+        {
+          "event": "FADE_START",
+          "pc": "088278f8",
+          "caller": "08948d0c",
+          "track_id": 55
+        },
+        {
+          "event": "SET_STREAM",
+          "pc": "0882638c",
+          "caller": "08827a68",
+          "channel": 2,
+          "bank_offset": 165943772,
+          "stream_bytes": 684204
+        },
+        {
+          "event": "STOP",
+          "pc": "08827b9c",
+          "caller": "08928f00"
+        },
+        {
+          "event": "MUSIC_WRAPPER",
+          "pc": "08948c04",
+          "caller": "08888208"
+        },
+        {
+          "event": "PLAY",
+          "pc": "088276a4",
+          "caller": "08948cb8",
+          "track_id": 46
+        },
+        {
+          "event": "SET_STREAM",
+          "pc": "0882638c",
+          "caller": "08827838",
+          "channel": 2,
+          "bank_offset": 158865296,
+          "stream_bytes": 724804
+        },
+        {
+          "event": "FADE_START",
+          "pc": "088278f8",
+          "caller": "08948d0c",
+          "track_id": 46
+        },
+        {
+          "event": "FADE",
+          "pc": "08827af4",
+          "caller": "08852fb0",
+          "enabled": 1,
+          "duration": 1
+        },
+        {
+          "event": "MUSIC_WRAPPER",
+          "pc": "08948c04",
+          "caller": "08888208"
+        },
+        {
+          "event": "PLAY",
+          "pc": "088276a4",
+          "caller": "08948cb8",
+          "track_id": 29
+        },
+        {
+          "event": "SET_STREAM",
+          "pc": "0882638c",
+          "caller": "08827760",
+          "channel": 2,
+          "bank_offset": 146860684,
+          "stream_bytes": 1027484
+        },
+        {
+          "event": "FADE_START",
+          "pc": "088278f8",
+          "caller": "08948d0c",
+          "track_id": 29
+        },
+        {
+          "event": "FADE",
+          "pc": "08827af4",
+          "caller": "08852fb0",
+          "enabled": 1,
+          "duration": 1
+        },
+        {
+          "event": "FADE",
+          "pc": "08827af4",
+          "caller": "088883b8",
+          "enabled": 0,
+          "duration": 30
+        },
+        {
+          "event": "MUSIC_WRAPPER",
+          "pc": "08948c04",
+          "caller": "08888208"
+        },
+        {
+          "event": "PLAY",
+          "pc": "088276a4",
+          "caller": "08948cb8",
+          "track_id": 25
+        },
+        {
+          "event": "SET_STREAM",
+          "pc": "0882638c",
+          "caller": "08827838",
+          "channel": 2,
+          "bank_offset": 143201548,
+          "stream_bytes": 946844
+        },
+        {
+          "event": "FADE",
+          "pc": "08827af4",
+          "caller": "088883b8",
+          "enabled": 0,
+          "duration": 0
+        },
+        {
+          "event": "FADE_START",
+          "pc": "088278f8",
+          "caller": "08948d0c",
+          "track_id": 2
+        },
+        {
+          "event": "SET_STREAM",
+          "pc": "0882638c",
+          "caller": "08827a68",
+          "channel": 2,
+          "bank_offset": 124208176,
+          "stream_bytes": 948244
+        },
+        {
+          "event": "FADE",
+          "pc": "08827af4",
+          "caller": "08852fb0",
+          "enabled": 1,
+          "duration": 1
+        },
+        {
+          "event": "FADE",
+          "pc": "08827af4",
+          "caller": "088883b8",
+          "enabled": 1,
+          "duration": 60
+        }
+      ]
+    },
+    "DLC_AUDIO": {
+      "log_sha256": "de946a547111cc84c5be50dcc594fd943d8d2ac54b0559deca3450d155f8c49a",
+      "host_secondary_instance_muted": false,
+      "atrac_decode_ids": {
+        "2": 3830
+      },
+      "atrac_buffer_start_ids": {
+        "2": 6
+      },
+      "events": [
+        {
+          "event": "STOP",
+          "pc": "08827b9c",
+          "caller": "08928f00"
+        },
+        {
+          "event": "PLAY",
+          "pc": "088276a4",
+          "caller": "08948cb8",
+          "track_id": 46
+        },
+        {
+          "event": "STOP_CONFIRMED",
+          "pc": "08826470",
+          "caller": "08827838"
+        },
+        {
+          "event": "FADE_START",
+          "pc": "088278f8",
+          "caller": "08948d0c",
+          "track_id": 46
+        },
+        {
+          "event": "FADE",
+          "pc": "08827af4",
+          "caller": "08852fb0",
+          "enabled": 1,
+          "duration": 1
+        },
+        {
+          "event": "PLAY",
+          "pc": "088276a4",
+          "caller": "08948cb8",
+          "track_id": 29
+        },
+        {
+          "event": "SET_STREAM",
+          "pc": "0882638c",
+          "caller": "08827760",
+          "channel": 2,
+          "bank_offset": 146860684,
+          "stream_bytes": 1027484
+        },
+        {
+          "event": "STOP_OLD",
+          "pc": "08826444",
+          "caller": "08827760"
+        },
+        {
+          "event": "STOP_CONFIRMED",
+          "pc": "08826470",
+          "caller": "08826454"
+        },
+        {
+          "event": "FADE_START",
+          "pc": "088278f8",
+          "caller": "08948d0c",
+          "track_id": 29
+        },
+        {
+          "event": "FADE",
+          "pc": "08827af4",
+          "caller": "08852fb0",
+          "enabled": 1,
+          "duration": 1
+        },
+        {
+          "event": "FADE",
+          "pc": "08827af4",
+          "caller": "088883b8",
+          "enabled": 0,
+          "duration": 30
+        },
+        {
+          "event": "PLAY",
+          "pc": "088276a4",
+          "caller": "08948cb8",
+          "track_id": 25
+        },
+        {
+          "event": "SET_STREAM",
+          "pc": "0882638c",
+          "caller": "08827838",
+          "channel": 2,
+          "bank_offset": 143201548,
+          "stream_bytes": 946844
+        },
+        {
+          "event": "STOP_OLD",
+          "pc": "08826444",
+          "caller": "08827838"
+        },
+        {
+          "event": "STOP_CONFIRMED",
+          "pc": "08826470",
+          "caller": "08826454"
+        },
+        {
+          "event": "FADE",
+          "pc": "08827af4",
+          "caller": "088883b8",
+          "enabled": 0,
+          "duration": 0
+        },
+        {
+          "event": "FADE_START",
+          "pc": "088278f8",
+          "caller": "08948d0c",
+          "track_id": 2
+        },
+        {
+          "event": "SET_STREAM",
+          "pc": "0882638c",
+          "caller": "08827a68",
+          "channel": 2,
+          "bank_offset": 124208176,
+          "stream_bytes": 948244
+        },
+        {
+          "event": "STOP_OLD",
+          "pc": "08826444",
+          "caller": "08827a68"
+        },
+        {
+          "event": "STOP_CONFIRMED",
+          "pc": "08826470",
+          "caller": "08826454"
+        },
+        {
+          "event": "FADE",
+          "pc": "08827af4",
+          "caller": "08852fb0",
+          "enabled": 1,
+          "duration": 1
+        },
+        {
+          "event": "FADE",
+          "pc": "08827af4",
+          "caller": "088883b8",
+          "enabled": 1,
+          "duration": 60
+        }
+      ]
+    }
+  }
+}
