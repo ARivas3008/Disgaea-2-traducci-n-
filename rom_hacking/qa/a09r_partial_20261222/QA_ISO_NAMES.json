@@ -1,0 +1,52 @@
+{
+  "patch_sha256": "9f058fdc653feda109b5fe391164259852c27977803f85b27baca5f93238720e",
+  "patch_bytes": 88791011,
+  "source_sha256": "afe3475c3754cf1fc4170798ee36213b4434d5c4c2e585b91e3917962a6ddc55",
+  "base_target_sha256": "ecb79e507bb1b629ee61a4c39bfac5a517891b9a86dc4e16244cd665975d1d7f",
+  "target_sha256": "1cf8f86c80d8e08e26686ad515f50e1bbdbf281eeecb36f61659f8fe6f143c11",
+  "target_bytes": 864159744,
+  "ranges": 2,
+  "credit_name_corrections": [
+    {
+      "member": "anm8312.dat",
+      "block": 1,
+      "texture": 3,
+      "target_offset": 599943760,
+      "roi": [
+        191,
+        0,
+        7,
+        20
+      ],
+      "old": "Directora",
+      "new": "Director",
+      "before_sha256": "c8bf2dcc817fb69fad4a56acf2cf5caa21eb3ec25c7b271d957a7c027397c866",
+      "after_sha256": "31b75f3907363bd9796e3a7c35212d33c8fe04230046c200098e07cb564b33ea",
+      "outside_roi_same": true
+    },
+    {
+      "member": "anm8608.dat",
+      "block": 1,
+      "texture": 3,
+      "target_offset": 603406928,
+      "roi": [
+        191,
+        0,
+        7,
+        20
+      ],
+      "old": "Directora",
+      "new": "Director",
+      "before_sha256": "c8bf2dcc817fb69fad4a56acf2cf5caa21eb3ec25c7b271d957a7c027397c866",
+      "after_sha256": "31b75f3907363bd9796e3a7c35212d33c8fe04230046c200098e07cb564b33ea",
+      "outside_roi_same": true
+    }
+  ],
+  "audio_runtime_certified": false,
+  "font_runtime_certified": false,
+  "hud_runtime_certified": false,
+  "pagination_runtime_certified": false,
+  "japanese_graphics_runtime_certified": false,
+  "scope": "partial; restores native credit corrections only, preserves A09Q",
+  "outside_declared_ranges_equal": true
+}

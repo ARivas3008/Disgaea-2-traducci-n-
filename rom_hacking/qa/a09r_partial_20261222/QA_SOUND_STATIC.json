@@ -1,0 +1,21 @@
+{
+  "original_and_a09q_sound_banks": [
+    {
+      "file": "/PSP_GAME/USRDIR/SOUND_01_JP.DAT",
+      "original_bytes": 199557121,
+      "a09q_bytes": 199557121,
+      "equal": true,
+      "sha256_original": "21ff9ee1c89f2e531fe64a3cfbed55e7dd5fe4c6d3dd208ba4c1147411d5ce6f",
+      "sha256_a09q": "21ff9ee1c89f2e531fe64a3cfbed55e7dd5fe4c6d3dd208ba4c1147411d5ce6f"
+    },
+    {
+      "file": "/PSP_GAME/USRDIR/SOUND_02_JP.DAT",
+      "original_bytes": 16385,
+      "a09q_bytes": 16385,
+      "equal": true,
+      "sha256_original": "b45a109066fe5dc7b9932e0d3be775355f2c9859268878b41971d2204faef33b",
+      "sha256_a09q": "b45a109066fe5dc7b9932e0d3be775355f2c9859268878b41971d2204faef33b"
+    }
+  ],
+  "audio_runtime_certified": false
+}

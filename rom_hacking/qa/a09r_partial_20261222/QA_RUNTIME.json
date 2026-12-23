@@ -1,0 +1,27 @@
+{
+  "emulator": "PPSSPP 1.20.4 SDL GLES headless, SDL disk audio",
+  "captures": [
+    {
+      "capture": "jp2-audio.raw",
+      "bytes": 20153344,
+      "nonzero_i16_samples": 2999627,
+      "total_i16_samples": 10076672,
+      "sha256": "7a80e489b204047a7f7a3d9f1c96a4ccdfdfb2780c339a44bf180ec91213cab1"
+    },
+    {
+      "capture": "q-normal-audio.raw",
+      "bytes": 60640256,
+      "nonzero_i16_samples": 12818581,
+      "total_i16_samples": 30320128,
+      "sha256": "e94315bfeb62ec905edbc8fba5b3d6bf260dec514e6ee29cbf6f7de9397aff2a"
+    }
+  ],
+  "observations": {
+    "Japanese_original": "boot, audio nonzero; no matched save/combat sequence",
+    "A09Q": "boot, title, normal savedata load completed, reached village; no completed combat entry/exit transition",
+    "provided_save_state": "version 2.0.1; incompatible with PPSSPP 1.20.4",
+    "A09R": "binary delta validated; runtime not certified"
+  },
+  "audio_runtime_certified": false,
+  "note": "Nonzero PCM is not proof of correct music, voices, effects or transitions. Raw PCM and screenshots are not distributed."
+}
