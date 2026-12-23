@@ -1,0 +1,330 @@
+{
+  "historical_fix": "P21 A03, 8b0a557a10290ae9a8b79a15eb6ae188e6f036e4",
+  "old_limit": 19,
+  "candidate_direct_limit": 18,
+  "ids": [
+    {
+      "id": 1665,
+      "width": 114,
+      "records": 2
+    },
+    {
+      "id": 1666,
+      "width": 120,
+      "records": 6
+    },
+    {
+      "id": 1667,
+      "width": 111,
+      "records": 2
+    },
+    {
+      "id": 1668,
+      "width": 109,
+      "records": 2
+    },
+    {
+      "id": 1669,
+      "width": 124,
+      "records": 2
+    },
+    {
+      "id": 1670,
+      "width": 120,
+      "records": 7
+    },
+    {
+      "id": 1671,
+      "width": 123,
+      "records": 1
+    },
+    {
+      "id": 1672,
+      "width": 123,
+      "records": 4
+    },
+    {
+      "id": 1673,
+      "width": 118,
+      "records": 2
+    },
+    {
+      "id": 1674,
+      "width": 113,
+      "records": 2
+    },
+    {
+      "id": 1675,
+      "width": 113,
+      "records": 7
+    },
+    {
+      "id": 1676,
+      "width": 107,
+      "records": 8
+    },
+    {
+      "id": 1677,
+      "width": 126,
+      "records": 1
+    },
+    {
+      "id": 1678,
+      "width": 111,
+      "records": 1
+    },
+    {
+      "id": 1679,
+      "width": 110,
+      "records": 2
+    },
+    {
+      "id": 1680,
+      "width": 111,
+      "records": 1
+    },
+    {
+      "id": 1681,
+      "width": 116,
+      "records": 1
+    },
+    {
+      "id": 1682,
+      "width": 128,
+      "records": 0
+    }
+  ],
+  "adell_id": 1669,
+  "dlc_extra_id": 1682,
+  "inside": [
+    {
+      "record": 0,
+      "id": 1669
+    },
+    {
+      "record": 20,
+      "id": 1676
+    },
+    {
+      "record": 22,
+      "id": 1676
+    },
+    {
+      "record": 54,
+      "id": 1676
+    },
+    {
+      "record": 61,
+      "id": 1679
+    },
+    {
+      "record": 74,
+      "id": 1668
+    },
+    {
+      "record": 99,
+      "id": 1666
+    },
+    {
+      "record": 100,
+      "id": 1667
+    },
+    {
+      "record": 120,
+      "id": 1673
+    },
+    {
+      "record": 147,
+      "id": 1672
+    },
+    {
+      "record": 156,
+      "id": 1665
+    },
+    {
+      "record": 283,
+      "id": 1670
+    },
+    {
+      "record": 284,
+      "id": 1675
+    },
+    {
+      "record": 322,
+      "id": 1670
+    },
+    {
+      "record": 323,
+      "id": 1675
+    },
+    {
+      "record": 327,
+      "id": 1672
+    },
+    {
+      "record": 334,
+      "id": 1666
+    },
+    {
+      "record": 335,
+      "id": 1666
+    },
+    {
+      "record": 349,
+      "id": 1670
+    },
+    {
+      "record": 350,
+      "id": 1675
+    },
+    {
+      "record": 355,
+      "id": 1676
+    },
+    {
+      "record": 365,
+      "id": 1674
+    },
+    {
+      "record": 404,
+      "id": 1680
+    },
+    {
+      "record": 448,
+      "id": 1671
+    },
+    {
+      "record": 450,
+      "id": 1681
+    },
+    {
+      "record": 451,
+      "id": 1678
+    },
+    {
+      "record": 452,
+      "id": 1677
+    },
+    {
+      "record": 480,
+      "id": 1670
+    },
+    {
+      "record": 481,
+      "id": 1675
+    }
+  ],
+  "outside": [
+    {
+      "record": 0,
+      "id": 1669
+    },
+    {
+      "record": 20,
+      "id": 1676
+    },
+    {
+      "record": 22,
+      "id": 1676
+    },
+    {
+      "record": 54,
+      "id": 1676
+    },
+    {
+      "record": 61,
+      "id": 1679
+    },
+    {
+      "record": 74,
+      "id": 1668
+    },
+    {
+      "record": 99,
+      "id": 1666
+    },
+    {
+      "record": 100,
+      "id": 1667
+    },
+    {
+      "record": 120,
+      "id": 1673
+    },
+    {
+      "record": 147,
+      "id": 1672
+    },
+    {
+      "record": 156,
+      "id": 1665
+    },
+    {
+      "record": 283,
+      "id": 1670
+    },
+    {
+      "record": 284,
+      "id": 1675
+    },
+    {
+      "record": 320,
+      "id": 1670
+    },
+    {
+      "record": 321,
+      "id": 1675
+    },
+    {
+      "record": 325,
+      "id": 1672
+    },
+    {
+      "record": 332,
+      "id": 1666
+    },
+    {
+      "record": 333,
+      "id": 1666
+    },
+    {
+      "record": 347,
+      "id": 1670
+    },
+    {
+      "record": 348,
+      "id": 1675
+    },
+    {
+      "record": 353,
+      "id": 1676
+    },
+    {
+      "record": 363,
+      "id": 1674
+    }
+  ],
+  "rozy_id_preserved": 1656,
+  "prior_width_records": 62,
+  "new_width_records": 80,
+  "runtime_certified": false,
+  "dlc_variants_tested": false,
+  "patch_sha256": "e3d27c0d3cc808b3e7ede2796344a54fd87c0743c747d74697ba0067a385bceb",
+  "patch_bytes": 88795813,
+  "source_sha256": "afe3475c3754cf1fc4170798ee36213b4434d5c4c2e585b91e3917962a6ddc55",
+  "base_target_sha256": "6e9c1ddac7d7d2570a703b51eff6de84fb583d613a32a6e8ad7b2fc0478e7193",
+  "target_sha256": "f7857608ce2509318d04c2f4c3bc265870ec5633b8f34ac70e1eece15e03e8d5",
+  "target_bytes": 864159744,
+  "ranges": 3,
+  "changed_files": [
+    "/PSP_GAME/SYSDIR/EBOOT.BIN",
+    "/PSP_GAME/USRDIR/START_JP.LZS",
+    "/PSP_GAME/USRDIR/CHAR.DAT"
+  ],
+  "final_boot": {
+    "observed_title_menu": true,
+    "emulator": "PPSSPP 1.20.4",
+    "log_sha256": "92080a425d382ad825f28a9c2bb225a96af6a7b7bc05305fc930811ccdcbfc55"
+  },
+  "dlc_static_verified": 18
+}

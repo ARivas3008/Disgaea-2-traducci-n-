@@ -1,0 +1,95 @@
+{
+  "original_elf_sha256": "630631c2df14612c6e005920c128e655894f6f08787ab2a58f022775d6c47a77",
+  "ranges": {
+    "sas_audio_low_level": {
+      "start": "0x8815000",
+      "end": "0x881a000",
+      "bytes": 20480,
+      "same": true,
+      "sha256": "b7437ea79c6f116274b2a804e31d12e8f70d704cb1c802cb37f80b73045b14c9"
+    },
+    "atrac_play_thread_and_channel_control": {
+      "start": "0x8824000",
+      "end": "0x8829000",
+      "bytes": 20480,
+      "same": true,
+      "sha256": "3a3b08adacb359add77dd0494478d616b95c0f121e910a432cd1889eccc9495a"
+    },
+    "mpeg_audio_video": {
+      "start": "0x8847000",
+      "end": "0x8849000",
+      "bytes": 8192,
+      "same": true,
+      "sha256": "e643b486a62de33f1f993bfe18f2171db39fb73708355b9bd08326bf2df07ebd"
+    },
+    "playback_request": {
+      "start": "0x88276a4",
+      "end": "0x88278f8",
+      "bytes": 596,
+      "same": true,
+      "sha256": "9cf2f8e15f737077d554bc25f4cf1da3e691cf71c1046dfb4d4b8a5b9490b156"
+    },
+    "fade_and_track_control": {
+      "start": "0x88278f8",
+      "end": "0x8827b00",
+      "bytes": 520,
+      "same": true,
+      "sha256": "4fcbcc706483717c8bb9be1dbf6b3ab9a8570167e2f1ce86e05f17afd251c115"
+    },
+    "stop_music": {
+      "start": "0x8827b9c",
+      "end": "0x8827bd0",
+      "bytes": 52,
+      "same": true,
+      "sha256": "8135d5651a4fa2b0d6c0e7f3eb16da517497d75846a44ceb9b8d588537f36e05"
+    },
+    "other_audio_control": {
+      "start": "0x8827d40",
+      "end": "0x8827f10",
+      "bytes": 464,
+      "same": true,
+      "sha256": "505f84c6d5b9a0e5b8b87624d36678af76173a50bbfa0348542bc04f948df8e4"
+    },
+    "high_level_music_wrappers": {
+      "start": "0x8948c04",
+      "end": "0x8949000",
+      "bytes": 1020,
+      "same": true,
+      "sha256": "46f72098faae128bbdfd94db67a2542b3046567357c199b42bd325781afc3ae4"
+    },
+    "script_audio_dispatch": {
+      "start": "0x8888100",
+      "end": "0x8888700",
+      "bytes": 1536,
+      "same": true,
+      "sha256": "af791608b1c405a6cc6f9f28a732216c36b1a49174be52817dbc4694eb3eb2e7"
+    }
+  },
+  "script_members_unchanged": 18,
+  "music_records_numeric_fields_unchanged": 86,
+  "audio_banks_unchanged": true,
+  "runtime": {
+    "emulator": "PPSSPP 1.20.4 SDL",
+    "test_target_sha256": "fe14682339519ed4cb57d8654f04cb5b32c7d25cd18b729d75aeb3636816a44c",
+    "final_target_sha256": "f7857608ce2509318d04c2f4c3bc265870ec5633b8f34ac70e1eece15e03e8d5",
+    "final_boot_only": true,
+    "scope": "title, normal save load, village and status menu; DLC disabled by game warning, no battle transition",
+    "save_level": 3162,
+    "decodes_by_atrac_id": {
+      "2": 1846
+    },
+    "start_buffer_by_atrac_id": {
+      "2": 3
+    },
+    "release_by_atrac_id": {
+      "0": 1,
+      "1": 1,
+      "2": 1
+    },
+    "log_sha256": "eacbd99680c38dbd541727f69daa2fbfca48a603da0660744f5e62168682aec3",
+    "loaded_adell_class_different_from_reported": true
+  },
+  "audio_fixed": false,
+  "battle_double_music_reproduced": false,
+  "recommendation": "Trace controller 0x088276a4 and stop 0x08827b9c with both song IDs and timestamp or equivalent HLE trace at exact battle boundary; do not assume repeated initialization of one decoder means simultaneous music."
+}

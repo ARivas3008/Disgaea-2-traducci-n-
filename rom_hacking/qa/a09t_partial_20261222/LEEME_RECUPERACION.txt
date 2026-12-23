@@ -1,0 +1,13 @@
+DISGAEA 2 — A09T ACUMULATIVA EXPERIMENTAL
+Este ZIP es un respaldo pequeño que reconstruye el XDelta acumulativo a partir del XDelta A09O, no un parche directo de ISO.
+1. Fuente: Disgaea2_RC13D_P21_A09O_FULL_ISO_Experimental.xdelta
+   SHA256: 2f30069290082aefb0afb56511f3aa6e7e82fa35995a8ae4edc88566449a4221
+2. Con xdelta3:
+   xdelta3 -d -s Disgaea2_RC13D_P21_A09O_FULL_ISO_Experimental.xdelta A09O_a_A09T_SOLO_ARCHIVO_XDELTA.xdelta Disgaea2_A09T_PARCIAL_ACUMULATIVO_JP_ES.xdelta
+3. Nuevo XDelta: 88795813 bytes.
+   SHA256: e3d27c0d3cc808b3e7ede2796344a54fd87c0743c747d74697ba0067a385bceb
+4. Aplica el NUEVO XDelta directamente sobre la ISO japonesa limpia.
+   ISO fuente SHA256: afe3475c3754cf1fc4170798ee36213b4434d5c4c2e585b91e3917962a6ddc55
+   ISO A09T SHA256: f7857608ce2509318d04c2f4c3bc265870ec5633b8f34ac70e1eece15e03e8d5
+
+A09T: extensión de la solución A03 documentada para Rozy a los 51 títulos directos de 19 bytes, incluyendo Adell. Conserva el texto íntegro, 18 marcadores nuevos (17 base + 1 DLC), 80 medidas y todos los marcadores anteriores. Arranque de la compilación final en PPSSPP; en la precedente, carga de guardado normal, pueblo y menú Estado probados. Los 18 DLC se entregan como deltas acumulativos desde A09M en ZIP separado. La partida disponible es de nivel 3162 y tiene otro título de Adell; no se acredita el defecto visual exacto de nivel 4. Audio: inspección de código y trazas, sin modificación de la música o su controlador. No se reprodujo el doble BGM de combate. No incluye ISO ni DLC originales.
