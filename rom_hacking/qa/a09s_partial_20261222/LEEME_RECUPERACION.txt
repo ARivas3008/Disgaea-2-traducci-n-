@@ -1,0 +1,25 @@
+DISGAEA 2 — A09S ACUMULATIVA EXPERIMENTAL
+Este paquete contiene un actualizador DEL ARCHIVO XDELTA, no un parche directo para la ISO.
+
+1. Obtén de tus archivos la versión exacta A09O:
+   Disgaea2_RC13D_P21_A09O_FULL_ISO_Experimental.xdelta
+   SHA256: 2f30069290082aefb0afb56511f3aa6e7e82fa35995a8ae4edc88566449a4221
+2. Abre xdelta3 (o un parcheador compatible con VCDIFF). Como archivo fuente,
+   selecciona el XDelta A09O (NO la ISO), como parche selecciona
+   A09O_a_A09S_SOLO_ARCHIVO_XDELTA.xdelta, y como destino:
+   Disgaea2_A09S_PARCIAL_ACUMULATIVO_JP_ES.xdelta
+   Ejemplo de línea de comandos:
+   xdelta3 -d -s Disgaea2_RC13D_P21_A09O_FULL_ISO_Experimental.xdelta A09O_a_A09S_SOLO_ARCHIVO_XDELTA.xdelta Disgaea2_A09S_PARCIAL_ACUMULATIVO_JP_ES.xdelta
+3. Comprueba que el XDelta generado tiene 88 791 028 bytes y SHA256:
+   3b6d3e32ff3a9430fd53c98e521257410cda9c87028f3ef6b99c4ffc6c02ee70
+4. Aplica ese NUEVO XDelta A09S directamente sobre la ISO japonesa limpia.
+   SHA256 ISO japonesa: afe3475c3754cf1fc4170798ee36213b4434d5c4c2e585b91e3917962a6ddc55
+   SHA256 ISO A09S: 6e9c1ddac7d7d2570a703b51eff6de84fb583d613a32a6e8ad7b2fc0478e7193
+
+DLC: se conserva la actualización A09R desde A09M. No necesita cambios de fuente:
+el ajuste tipográfico se realiza en la rutina de dibujo del ejecutable.
+
+Alcance: siete mayúsculas acentuadas (Á É Í Ó Ú Ñ Ü) recuperan su línea base
+a escala nativa sin alterar los glifos. No certifica todas las fuentes.
+El diagnóstico de audio e indicador 3D de Adell todavía no está cerrado.
+No contiene ISO, EDAT, audio ni imágenes comerciales.

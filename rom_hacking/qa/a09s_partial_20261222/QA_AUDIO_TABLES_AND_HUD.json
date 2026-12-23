@@ -1,0 +1,54 @@
+{
+  "original": {
+    "SOUND_01_JP.DAT": {
+      "bytes": 199557121,
+      "sha256": "21ff9ee1c89f2e531fe64a3cfbed55e7dd5fe4c6d3dd208ba4c1147411d5ce6f"
+    },
+    "SOUND_02_JP.DAT": {
+      "bytes": 16385,
+      "sha256": "b45a109066fe5dc7b9932e0d3be775355f2c9859268878b41971d2204faef33b"
+    },
+    "START_JP.LZS": {
+      "bytes": 5012594,
+      "sha256": "16ee1a4d54e714a4583db53b88574573f3a11074506fb31f77ee822840860b18"
+    }
+  },
+  "a09s": {
+    "SOUND_01_JP.DAT": {
+      "bytes": 199557121,
+      "sha256": "21ff9ee1c89f2e531fe64a3cfbed55e7dd5fe4c6d3dd208ba4c1147411d5ce6f"
+    },
+    "SOUND_02_JP.DAT": {
+      "bytes": 16385,
+      "sha256": "b45a109066fe5dc7b9932e0d3be775355f2c9859268878b41971d2204faef33b"
+    },
+    "START_JP.LZS": {
+      "bytes": 4912702,
+      "sha256": "cf74d77d2bbbf476b977ad2110e45a3d89ccff46ceb6fb17bf97a97a73ba545d"
+    }
+  },
+  "music_table": {
+    "records": 86,
+    "record_bytes": 104,
+    "text_fields_ranges": [
+      [
+        16,
+        40
+      ],
+      [
+        40,
+        96
+      ]
+    ],
+    "changed_records": 86,
+    "all_nontext_fields_identical": true,
+    "trailing_padding_equal": true
+  },
+  "script00_unchanged": true,
+  "adell_record": {
+    "name_and_class_correct": true,
+    "record_nontext_range_46_246_equal": true,
+    "nontext_different_offsets": [],
+    "exact_hud_label_identified": false
+  }
+}

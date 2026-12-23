@@ -1,0 +1,79 @@
+{
+  "patch_sha256": "3b6d3e32ff3a9430fd53c98e521257410cda9c87028f3ef6b99c4ffc6c02ee70",
+  "patch_bytes": 88791028,
+  "source_sha256": "afe3475c3754cf1fc4170798ee36213b4434d5c4c2e585b91e3917962a6ddc55",
+  "base_target_sha256": "1cf8f86c80d8e08e26686ad515f50e1bbdbf281eeecb36f61659f8fe6f143c11",
+  "target_sha256": "6e9c1ddac7d7d2570a703b51eff6de84fb583d613a32a6e8ad7b2fc0478e7193",
+  "target_bytes": 864159744,
+  "ranges": 3,
+  "scope": "FontB accent baseline correction only; preserves A09R DLC data and other ISO edits",
+  "glyphs": [
+    {
+      "character": "Á",
+      "glyph": 2495,
+      "native_body_identical": true,
+      "old_baseline": 13,
+      "adjusted_baseline_1x": 12,
+      "glyph_shift_y": -1
+    },
+    {
+      "character": "É",
+      "glyph": 2496,
+      "native_body_identical": true,
+      "old_baseline": 13,
+      "adjusted_baseline_1x": 12,
+      "glyph_shift_y": -1
+    },
+    {
+      "character": "Í",
+      "glyph": 2536,
+      "native_body_identical": true,
+      "old_baseline": 13,
+      "adjusted_baseline_1x": 12,
+      "glyph_shift_y": -1
+    },
+    {
+      "character": "Ó",
+      "glyph": 2498,
+      "native_body_identical": true,
+      "old_baseline": 13,
+      "adjusted_baseline_1x": 12,
+      "glyph_shift_y": -1
+    },
+    {
+      "character": "Ú",
+      "glyph": 2499,
+      "native_body_identical": true,
+      "old_baseline": 13,
+      "adjusted_baseline_1x": 12,
+      "glyph_shift_y": -1
+    },
+    {
+      "character": "Ñ",
+      "glyph": 2501,
+      "native_body_identical": true,
+      "old_baseline": 13,
+      "adjusted_baseline_1x": 12,
+      "glyph_shift_y": -1
+    },
+    {
+      "character": "Ü",
+      "glyph": 2503,
+      "native_body_identical": true,
+      "old_baseline": 13,
+      "adjusted_baseline_1x": 12,
+      "glyph_shift_y": -1
+    }
+  ],
+  "mips_all_65536_codepoints_verified": true,
+  "non_target_codepoints_unchanged": 65529,
+  "calls_before": "0x88a7f78",
+  "hook_va": "0x8d40704",
+  "hook_return": "0x88a7f80",
+  "font_assets_changed": false,
+  "dlc_update_needed": false,
+  "runtime_certified": false,
+  "sound_certified": false,
+  "hud_certified": false,
+  "outside_declared_ranges_equal": true
+}
