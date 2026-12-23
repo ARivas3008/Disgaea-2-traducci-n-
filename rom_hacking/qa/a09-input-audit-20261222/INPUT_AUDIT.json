@@ -1,0 +1,187 @@
+{
+  "schema": "a09-input-audit/1",
+  "release_status": "BLOCKED_NOT_TESTED",
+  "delta": {
+    "status": "STRUCTURE_ONLY",
+    "file": "01-Disgaea2_RC13D_P21_A09O_FULL_ISO_Experimental.xdelta",
+    "bytes": 88790949,
+    "sha256": "2f30069290082aefb0afb56511f3aa6e7e82fa35995a8ae4edc88566449a4221",
+    "windows": 207,
+    "source_windows": 200,
+    "checksum_windows": 0,
+    "declared_target_bytes": 864159744,
+    "source_bound_bytes": 854360064,
+    "limitations": "Instructions, source identity, decoded bytes, and checksum correctness are not verified."
+  },
+  "dlc": {
+    "status": "ZIP_CRC_AND_INVENTORY_OK",
+    "file": "02-Disgaea2_A09M_DLC_ES_18_EDAT.zip",
+    "sha256": "d11950a49e0f8ecb769793e465884fbab3c256207c33c6a25354db46236a05aa",
+    "bytes": 68159756,
+    "count": 18,
+    "unique_payloads": 5,
+    "groups": [
+      {
+        "sha256": "bf692aba029c7bf468f3c385d458bb8be3f2e1a7fcd7a46f1357fccfe5c2db6f",
+        "members": [
+          "DL_JP_00.EDAT",
+          "DL_JP_01.EDAT",
+          "DL_JP_02.EDAT",
+          "DL_JP_03.EDAT",
+          "DL_JP_04.EDAT"
+        ]
+      },
+      {
+        "sha256": "6e1d8475a15a624f47bc41e3784efef45d5106638579c557f34dc6e93c7fb6e0",
+        "members": [
+          "DL_JP_05.EDAT",
+          "DL_JP_06.EDAT",
+          "DL_JP_07.EDAT",
+          "DL_JP_08.EDAT"
+        ]
+      },
+      {
+        "sha256": "9f432f3e9ae77ba05ca7cb8b48f07b592b89702d28bdf83622ef9959905abba4",
+        "members": [
+          "DL_JP_09.EDAT",
+          "DL_JP_10.EDAT",
+          "DL_JP_11.EDAT",
+          "DL_JP_12.EDAT"
+        ]
+      },
+      {
+        "sha256": "0932e2ce9e1d3480feb4d11bba97d281e2824c465ff443838aa57760fef5f2f7",
+        "members": [
+          "DL_JP_13.EDAT",
+          "DL_JP_14.EDAT",
+          "DL_JP_15.EDAT",
+          "DL_JP_16.EDAT"
+        ]
+      },
+      {
+        "sha256": "26825a4e755a68009438e99adfda345510ce2fd48880923ffc170b157222f292",
+        "members": [
+          "DL_JP_17.EDAT"
+        ]
+      }
+    ],
+    "entries": [
+      {
+        "id": "DL_JP_00.EDAT",
+        "sha256": "bf692aba029c7bf468f3c385d458bb8be3f2e1a7fcd7a46f1357fccfe5c2db6f",
+        "bytes": 5860855
+      },
+      {
+        "id": "DL_JP_01.EDAT",
+        "sha256": "bf692aba029c7bf468f3c385d458bb8be3f2e1a7fcd7a46f1357fccfe5c2db6f",
+        "bytes": 5860855
+      },
+      {
+        "id": "DL_JP_02.EDAT",
+        "sha256": "bf692aba029c7bf468f3c385d458bb8be3f2e1a7fcd7a46f1357fccfe5c2db6f",
+        "bytes": 5860855
+      },
+      {
+        "id": "DL_JP_03.EDAT",
+        "sha256": "bf692aba029c7bf468f3c385d458bb8be3f2e1a7fcd7a46f1357fccfe5c2db6f",
+        "bytes": 5860855
+      },
+      {
+        "id": "DL_JP_04.EDAT",
+        "sha256": "bf692aba029c7bf468f3c385d458bb8be3f2e1a7fcd7a46f1357fccfe5c2db6f",
+        "bytes": 5860855
+      },
+      {
+        "id": "DL_JP_05.EDAT",
+        "sha256": "6e1d8475a15a624f47bc41e3784efef45d5106638579c557f34dc6e93c7fb6e0",
+        "bytes": 5932752
+      },
+      {
+        "id": "DL_JP_06.EDAT",
+        "sha256": "6e1d8475a15a624f47bc41e3784efef45d5106638579c557f34dc6e93c7fb6e0",
+        "bytes": 5932752
+      },
+      {
+        "id": "DL_JP_07.EDAT",
+        "sha256": "6e1d8475a15a624f47bc41e3784efef45d5106638579c557f34dc6e93c7fb6e0",
+        "bytes": 5932752
+      },
+      {
+        "id": "DL_JP_08.EDAT",
+        "sha256": "6e1d8475a15a624f47bc41e3784efef45d5106638579c557f34dc6e93c7fb6e0",
+        "bytes": 5932752
+      },
+      {
+        "id": "DL_JP_09.EDAT",
+        "sha256": "9f432f3e9ae77ba05ca7cb8b48f07b592b89702d28bdf83622ef9959905abba4",
+        "bytes": 5970569
+      },
+      {
+        "id": "DL_JP_10.EDAT",
+        "sha256": "9f432f3e9ae77ba05ca7cb8b48f07b592b89702d28bdf83622ef9959905abba4",
+        "bytes": 5970569
+      },
+      {
+        "id": "DL_JP_11.EDAT",
+        "sha256": "9f432f3e9ae77ba05ca7cb8b48f07b592b89702d28bdf83622ef9959905abba4",
+        "bytes": 5970569
+      },
+      {
+        "id": "DL_JP_12.EDAT",
+        "sha256": "9f432f3e9ae77ba05ca7cb8b48f07b592b89702d28bdf83622ef9959905abba4",
+        "bytes": 5970569
+      },
+      {
+        "id": "DL_JP_13.EDAT",
+        "sha256": "0932e2ce9e1d3480feb4d11bba97d281e2824c465ff443838aa57760fef5f2f7",
+        "bytes": 6017090
+      },
+      {
+        "id": "DL_JP_14.EDAT",
+        "sha256": "0932e2ce9e1d3480feb4d11bba97d281e2824c465ff443838aa57760fef5f2f7",
+        "bytes": 6017090
+      },
+      {
+        "id": "DL_JP_15.EDAT",
+        "sha256": "0932e2ce9e1d3480feb4d11bba97d281e2824c465ff443838aa57760fef5f2f7",
+        "bytes": 6017090
+      },
+      {
+        "id": "DL_JP_16.EDAT",
+        "sha256": "0932e2ce9e1d3480feb4d11bba97d281e2824c465ff443838aa57760fef5f2f7",
+        "bytes": 6017090
+      },
+      {
+        "id": "DL_JP_17.EDAT",
+        "sha256": "26825a4e755a68009438e99adfda345510ce2fd48880923ffc170b157222f292",
+        "bytes": 6058549
+      }
+    ],
+    "limitations": "Equal hashes prove byte identity, not whether the variant assignment, language, or functionality is correct."
+  },
+  "comparison": {
+    "matches_historical": 0,
+    "differs_from_historical": [
+      "DL_JP_00.EDAT",
+      "DL_JP_01.EDAT",
+      "DL_JP_02.EDAT",
+      "DL_JP_03.EDAT",
+      "DL_JP_04.EDAT",
+      "DL_JP_05.EDAT",
+      "DL_JP_06.EDAT",
+      "DL_JP_07.EDAT",
+      "DL_JP_08.EDAT",
+      "DL_JP_09.EDAT",
+      "DL_JP_10.EDAT",
+      "DL_JP_11.EDAT",
+      "DL_JP_12.EDAT",
+      "DL_JP_13.EDAT",
+      "DL_JP_14.EDAT",
+      "DL_JP_15.EDAT",
+      "DL_JP_16.EDAT",
+      "DL_JP_17.EDAT"
+    ],
+    "historical_label": "A09P documented candidate, not a newly generated artifact",
+    "limitations": "Historical hashes are claims from a manifest, not reconstructed or runtime-verified bytes."
+  }
+}
