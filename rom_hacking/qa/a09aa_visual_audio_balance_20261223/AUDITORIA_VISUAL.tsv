@@ -1,0 +1,20 @@
+recurso	rotulo_observado	referencia_resultado	estado
+state2.txp	CADENA / COLOR	CADENA DE COLOR (solicitud del usuario)	CORREGIDO EN A09AA; prueba en batalla pendiente
+state2.txp	RAREZA, POB., CONTRA	Catálogo visual02	COINCIDE
+state2.txp	PV, PH, ATQ, INT, PRE, DEF, RES, VEL, NV, MV, SL, LZ	Abreviaturas HUD instaladas	CONSERVADO
+sys5.txp	TOTAL COMBO	COMBO TOTAL (visual02)	CORREGIDO EN A09AA
+sys5.txp	ATAQUES, DAÑO, turno	Catálogo visual02	COINCIDE
+sys2.txp	SALTAR	OMITIR (visual02 y maestro de sistema)	DIFERENCIA; preservar decisión manual hasta validación del rótulo
+number.txp	ANT., DEL., A FAVOR, EN CONTRA, SIG., RAREZA, POB., POD.	Catálogo visual02	COINCIDE
+item.txp	BONIF., SOL	Catálogo visual03	COINCIDE
+bg001.txp	NIPPON ICHI SOFTWARE PRESENTA	Catálogo visual02	COINCIDE
+name.txp	Placas de personajes en español	Nombres del máster y decisiones previas	INSPECCIÓN VISUAL; no reconciliación de todos los nombres
+bg110–bg230, bg810–bg840	Carteles de capítulos españoles	Catálogo de capítulos instalado	INSPECCIÓN VISUAL; no verificación de cada episodio en ejecución
+bg302.txp	Rostro aterrador, símbolo misterioso, etc.	Gráfico traducido en español	INSPECCIÓN VISUAL
+bg307.txp	Por favor, permanezcan a la espera	Gráfico traducido en español	INSPECCIÓN VISUAL
+bg315.txp	CONCURSO DEL BOLSILLO LLENO / SUBE Y BAJA	Gráfico traducido en español	INSPECCIÓN VISUAL
+bg312.txp	Escritura japonesa de pared	Audit A09I	RESIDUAL CONFIRMADO; transcripción precisa pendiente
+bg121.txp, bg621.txp, bg313.txp, bg813.txp, tcg0003.txp	Ilustraciones/inscripciones diminutas	Audit A09I	INSPECCIONADOS; no se identifica texto inequívoco para traducir
+TXPPACK.DAT	131 texturas no bup / 89 bup	220 entradas	CONTACTOS VISUALES DE 131; retratos excluidos
+ANMPACK.DAT	Rótulos japoneses en planos candidatos	Audit A09I	VALIDACIÓN DE UV/PLANO PENDIENTE
+ICON0/PIC0/PARAM.SFO y PMF	Logotipos/textos originales	Audit A09I	PENDIENTE SEGÚN DECISIONES PREVIAS

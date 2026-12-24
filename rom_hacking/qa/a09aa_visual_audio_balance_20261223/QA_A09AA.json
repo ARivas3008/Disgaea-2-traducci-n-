@@ -1,0 +1,87 @@
+{
+  "audio_defaults": {
+    "before": [
+      6,
+      6,
+      6,
+      6
+    ],
+    "after": [
+      4,
+      7,
+      7,
+      6
+    ],
+    "addresses": {
+      "0x8948880": [
+        "0x24030006",
+        "0x24030004"
+      ],
+      "0x894888c": [
+        "0x3c0208cd",
+        "0x24030007"
+      ],
+      "0x894889c": [
+        "0x3c0208cd",
+        "0x24030006"
+      ]
+    },
+    "settings_range_unchanged": [
+      0,
+      9
+    ],
+    "saved_settings_not_overwritten": true,
+    "mixer_code_unchanged": true
+  },
+  "visual": {
+    "state2.txp": {
+      "before": "502289190b1d89ddd10aad604c36859726171da134cc02040f2af0d0e3568935",
+      "after": "2dac7db640d3e6547c9c679ac3b077a025d12d04061c6c2fc87223ea83986a8c",
+      "same_size": true,
+      "palette_identical": true
+    },
+    "sys5.txp": {
+      "before": "dc466cb9443b8ee70610f34fca04a99c64215a9ee840561a3d78302aef69b369",
+      "after": "b96d1f60ac40a28d29aad58bd4197a9a8e04a61f168bd8fa3d5b8444ebe68477",
+      "same_size": true,
+      "palette_identical": true
+    }
+  },
+  "source_iso_sha256": "afe3475c3754cf1fc4170798ee36213b4434d5c4c2e585b91e3917962a6ddc55",
+  "base_iso_sha256": "612f0ec115f7dce648814822e91135e18540aaa41cb54d745dcc67c28ccce83e",
+  "target_iso_sha256": "82c4b833fd1426365383657e2d7c3816fd83fcad71f76dbbd026a5a299bec32d",
+  "patch_sha256": "dd9d4fd4aca7289f280219e3cbb3fdd7174633df568bddc175eb29098c8b4b78",
+  "patch_bytes": 88796394,
+  "target_bytes": 864159744,
+  "iso_tree_identical": true,
+  "changed_iso_members": [
+    "/PSP_GAME/SYSDIR/EBOOT.BIN",
+    "/PSP_GAME/USRDIR/START_VM_JP.LZS"
+  ],
+  "sound_banks_preserved": {
+    "/PSP_GAME/USRDIR/SOUND_01_JP.DAT": "21ff9ee1c89f2e531fe64a3cfbed55e7dd5fe4c6d3dd208ba4c1147411d5ce6f",
+    "/PSP_GAME/USRDIR/SOUND_02_JP.DAT": "b45a109066fe5dc7b9932e0d3be775355f2c9859268878b41971d2204faef33b"
+  },
+  "patch_filename": "Disgaea2_RC13D_P21_A09AA_FULL_ISO_Experimental.xdelta",
+  "sound_banks_original_match": {
+    "/PSP_GAME/USRDIR/SOUND_01_JP.DAT": true,
+    "/PSP_GAME/USRDIR/SOUND_02_JP.DAT": true
+  },
+  "native_audio_initializer_emulation": [
+    4,
+    7,
+    7,
+    6
+  ],
+  "runtime": {
+    "emulator": "PPSSPP 1.20.4 SDL",
+    "duration_seconds": 16,
+    "test_scope": "clean boot, SAS/ATRAC initialization; dummy audio, not acoustic listening or battle",
+    "sfx_thread_created": true,
+    "atrac_threads_created": 3,
+    "sfx_successful_calls": 786,
+    "fatal_no_memory": false,
+    "log_sha256": "831f5daaaac36db5f139bc5d14b878934dafaa2516d4f4f767749e70128337b9"
+  },
+  "independent_delta_decode_sha256": "82c4b833fd1426365383657e2d7c3816fd83fcad71f76dbbd026a5a299bec32d"
+}
