@@ -1,0 +1,675 @@
+{
+  "source_sha256": "afe3475c3754cf1fc4170798ee36213b4434d5c4c2e585b91e3917962a6ddc55",
+  "target_sha256": "739165e1cdcc2cd4be2423cc51cbd6e9e0a798eefc94fa6803de58856696d6d3",
+  "patch_sha256": "76dc4831e7f21c5bf18dfb42f0d1c9700382d69a22fba37f13cf378e701ee6d9",
+  "patch_bytes": 88799270,
+  "target_bytes": 864159744,
+  "iso_tree_identical": true,
+  "A09AB_iso_sha256": "866860224c58ae37a26350c6679d86de7089967e2cceb5fda415a31fdff404b6",
+  "cartelas": {
+    "commands_scanned": 397,
+    "commands_translated": 393,
+    "distinct_final_lines": 20,
+    "counts": {
+      "魔界戦記ディスガイア２＋３": 4,
+      "やり込み天王山！　三大凶師超血戦！": 3,
+      "───そして、戦いは三日三晩続いた───": 1,
+      "おしまい": 1,
+      "魔界暦　某年　某月　某日　某時刻": 12,
+      "なんとなく集まった史上最高の頭脳と": 48,
+      "魔力と技術がおもむろに生み出した": 30,
+      "歴史的スペクタクル超大作！！": 14,
+      "その作品がついに秘密のベールを": 27,
+      "脱ごうとしていた───": 11,
+      "その真の最凶キャラの名は───": 32,
+      "『プリニガーＸ・轟（ゴー）』！！": 16,
+      "こうして、アデルたちの戦いは": 34,
+      "全宇宙で最強の敵を倒すことに成功した。": 19,
+      "名実共に、アデルたちこそが": 28,
+      "宇宙最強の戦士となったのだ。": 14,
+      "しかし、戦いは終わらない……": 14,
+      "なぜなら、そのうち必ずや": 42,
+      "さらなる強敵があらわれるのが": 29,
+      "お約束というものだからだ！！": 14
+    },
+    "target_width_by_slot": {
+      "32": 178,
+      "34": 197,
+      "30": 162,
+      "38": 225,
+      "28": 158
+    },
+    "max_width_error": 8,
+    "max_visible_width": 212,
+    "script_before_sha256": "abe4cacbe51ac9fc4bce8ace3758595bed0b3e2e5d79bd19cde3b48b693f01c8",
+    "script_after_sha256": "be2cccf7608b32f2cbbd3b823ac2594eaca25fec9d93cdaee94d5d24311fa67f",
+    "other_START_members_identical": true
+  },
+  "only_member_changed": "START_JP.LZS/script00.dat",
+  "EBOOT_and_audio_unchanged": true,
+  "runtime_certified": false,
+  "DLC_file_mapping": [
+    {
+      "file": "DL_JP_00.EDAT",
+      "patch": "DL_JP_00.xdelta",
+      "source_sha256": "bf692aba029c7bf468f3c385d458bb8be3f2e1a7fcd7a46f1357fccfe5c2db6f",
+      "target_sha256": "5c70da8b7ebeac20eb40d7bcc8b620cded4afed4eda89aa81fb202f20d9a9773",
+      "patch_sha256": "66ff550ce44e06db39ac9f10a4bf0728f72afd5fd96a29c37bf7b7e651d19dc6",
+      "bytes": 5860855
+    },
+    {
+      "file": "DL_JP_01.EDAT",
+      "patch": "DL_JP_00.xdelta",
+      "source_sha256": "bf692aba029c7bf468f3c385d458bb8be3f2e1a7fcd7a46f1357fccfe5c2db6f",
+      "target_sha256": "5c70da8b7ebeac20eb40d7bcc8b620cded4afed4eda89aa81fb202f20d9a9773",
+      "patch_sha256": "66ff550ce44e06db39ac9f10a4bf0728f72afd5fd96a29c37bf7b7e651d19dc6",
+      "bytes": 5860855
+    },
+    {
+      "file": "DL_JP_02.EDAT",
+      "patch": "DL_JP_00.xdelta",
+      "source_sha256": "bf692aba029c7bf468f3c385d458bb8be3f2e1a7fcd7a46f1357fccfe5c2db6f",
+      "target_sha256": "5c70da8b7ebeac20eb40d7bcc8b620cded4afed4eda89aa81fb202f20d9a9773",
+      "patch_sha256": "66ff550ce44e06db39ac9f10a4bf0728f72afd5fd96a29c37bf7b7e651d19dc6",
+      "bytes": 5860855
+    },
+    {
+      "file": "DL_JP_03.EDAT",
+      "patch": "DL_JP_00.xdelta",
+      "source_sha256": "bf692aba029c7bf468f3c385d458bb8be3f2e1a7fcd7a46f1357fccfe5c2db6f",
+      "target_sha256": "5c70da8b7ebeac20eb40d7bcc8b620cded4afed4eda89aa81fb202f20d9a9773",
+      "patch_sha256": "66ff550ce44e06db39ac9f10a4bf0728f72afd5fd96a29c37bf7b7e651d19dc6",
+      "bytes": 5860855
+    },
+    {
+      "file": "DL_JP_04.EDAT",
+      "patch": "DL_JP_00.xdelta",
+      "source_sha256": "bf692aba029c7bf468f3c385d458bb8be3f2e1a7fcd7a46f1357fccfe5c2db6f",
+      "target_sha256": "5c70da8b7ebeac20eb40d7bcc8b620cded4afed4eda89aa81fb202f20d9a9773",
+      "patch_sha256": "66ff550ce44e06db39ac9f10a4bf0728f72afd5fd96a29c37bf7b7e651d19dc6",
+      "bytes": 5860855
+    },
+    {
+      "file": "DL_JP_05.EDAT",
+      "patch": "DL_JP_05.xdelta",
+      "source_sha256": "6e1d8475a15a624f47bc41e3784efef45d5106638579c557f34dc6e93c7fb6e0",
+      "target_sha256": "00592e314a82677faa18123a85fda9bbab07e0c19be6bdd076ef0d9219b0e27e",
+      "patch_sha256": "f05bc21ae517c6c03b7b48b4ba8fa6f04a4c67dc7603d5362b27d5319ff2749f",
+      "bytes": 5932752
+    },
+    {
+      "file": "DL_JP_06.EDAT",
+      "patch": "DL_JP_05.xdelta",
+      "source_sha256": "6e1d8475a15a624f47bc41e3784efef45d5106638579c557f34dc6e93c7fb6e0",
+      "target_sha256": "00592e314a82677faa18123a85fda9bbab07e0c19be6bdd076ef0d9219b0e27e",
+      "patch_sha256": "f05bc21ae517c6c03b7b48b4ba8fa6f04a4c67dc7603d5362b27d5319ff2749f",
+      "bytes": 5932752
+    },
+    {
+      "file": "DL_JP_07.EDAT",
+      "patch": "DL_JP_05.xdelta",
+      "source_sha256": "6e1d8475a15a624f47bc41e3784efef45d5106638579c557f34dc6e93c7fb6e0",
+      "target_sha256": "00592e314a82677faa18123a85fda9bbab07e0c19be6bdd076ef0d9219b0e27e",
+      "patch_sha256": "f05bc21ae517c6c03b7b48b4ba8fa6f04a4c67dc7603d5362b27d5319ff2749f",
+      "bytes": 5932752
+    },
+    {
+      "file": "DL_JP_08.EDAT",
+      "patch": "DL_JP_05.xdelta",
+      "source_sha256": "6e1d8475a15a624f47bc41e3784efef45d5106638579c557f34dc6e93c7fb6e0",
+      "target_sha256": "00592e314a82677faa18123a85fda9bbab07e0c19be6bdd076ef0d9219b0e27e",
+      "patch_sha256": "f05bc21ae517c6c03b7b48b4ba8fa6f04a4c67dc7603d5362b27d5319ff2749f",
+      "bytes": 5932752
+    },
+    {
+      "file": "DL_JP_09.EDAT",
+      "patch": "DL_JP_09.xdelta",
+      "source_sha256": "9f432f3e9ae77ba05ca7cb8b48f07b592b89702d28bdf83622ef9959905abba4",
+      "target_sha256": "6890553da7f2c5b3cabad052a13831e571ec5c8d92d329f50bd1ef273760d2bb",
+      "patch_sha256": "d6358419ca3b40d945952d7b21a24ea946b8a6e4416ffcd34f0dc2f4b63ac5e6",
+      "bytes": 5970569
+    },
+    {
+      "file": "DL_JP_10.EDAT",
+      "patch": "DL_JP_09.xdelta",
+      "source_sha256": "9f432f3e9ae77ba05ca7cb8b48f07b592b89702d28bdf83622ef9959905abba4",
+      "target_sha256": "6890553da7f2c5b3cabad052a13831e571ec5c8d92d329f50bd1ef273760d2bb",
+      "patch_sha256": "d6358419ca3b40d945952d7b21a24ea946b8a6e4416ffcd34f0dc2f4b63ac5e6",
+      "bytes": 5970569
+    },
+    {
+      "file": "DL_JP_11.EDAT",
+      "patch": "DL_JP_09.xdelta",
+      "source_sha256": "9f432f3e9ae77ba05ca7cb8b48f07b592b89702d28bdf83622ef9959905abba4",
+      "target_sha256": "6890553da7f2c5b3cabad052a13831e571ec5c8d92d329f50bd1ef273760d2bb",
+      "patch_sha256": "d6358419ca3b40d945952d7b21a24ea946b8a6e4416ffcd34f0dc2f4b63ac5e6",
+      "bytes": 5970569
+    },
+    {
+      "file": "DL_JP_12.EDAT",
+      "patch": "DL_JP_09.xdelta",
+      "source_sha256": "9f432f3e9ae77ba05ca7cb8b48f07b592b89702d28bdf83622ef9959905abba4",
+      "target_sha256": "6890553da7f2c5b3cabad052a13831e571ec5c8d92d329f50bd1ef273760d2bb",
+      "patch_sha256": "d6358419ca3b40d945952d7b21a24ea946b8a6e4416ffcd34f0dc2f4b63ac5e6",
+      "bytes": 5970569
+    },
+    {
+      "file": "DL_JP_13.EDAT",
+      "patch": "DL_JP_13.xdelta",
+      "source_sha256": "0932e2ce9e1d3480feb4d11bba97d281e2824c465ff443838aa57760fef5f2f7",
+      "target_sha256": "3169c1f5fea3600c56b62bb007b2e6841dcb3b97a46f05c89a27274e46d70fbb",
+      "patch_sha256": "bb4d9c599fb47196e57177242fdc0b02d0faa11a207a650d715cc82f5c630e1c",
+      "bytes": 6017090
+    },
+    {
+      "file": "DL_JP_14.EDAT",
+      "patch": "DL_JP_13.xdelta",
+      "source_sha256": "0932e2ce9e1d3480feb4d11bba97d281e2824c465ff443838aa57760fef5f2f7",
+      "target_sha256": "3169c1f5fea3600c56b62bb007b2e6841dcb3b97a46f05c89a27274e46d70fbb",
+      "patch_sha256": "bb4d9c599fb47196e57177242fdc0b02d0faa11a207a650d715cc82f5c630e1c",
+      "bytes": 6017090
+    },
+    {
+      "file": "DL_JP_15.EDAT",
+      "patch": "DL_JP_13.xdelta",
+      "source_sha256": "0932e2ce9e1d3480feb4d11bba97d281e2824c465ff443838aa57760fef5f2f7",
+      "target_sha256": "3169c1f5fea3600c56b62bb007b2e6841dcb3b97a46f05c89a27274e46d70fbb",
+      "patch_sha256": "bb4d9c599fb47196e57177242fdc0b02d0faa11a207a650d715cc82f5c630e1c",
+      "bytes": 6017090
+    },
+    {
+      "file": "DL_JP_16.EDAT",
+      "patch": "DL_JP_13.xdelta",
+      "source_sha256": "0932e2ce9e1d3480feb4d11bba97d281e2824c465ff443838aa57760fef5f2f7",
+      "target_sha256": "3169c1f5fea3600c56b62bb007b2e6841dcb3b97a46f05c89a27274e46d70fbb",
+      "patch_sha256": "bb4d9c599fb47196e57177242fdc0b02d0faa11a207a650d715cc82f5c630e1c",
+      "bytes": 6017090
+    },
+    {
+      "file": "DL_JP_17.EDAT",
+      "patch": "DL_JP_17.xdelta",
+      "source_sha256": "26825a4e755a68009438e99adfda345510ce2fd48880923ffc170b157222f292",
+      "target_sha256": "15c5fb92d47e0942e6c2f421d748582f544990794e8c4927b1bcb9a230a92e48",
+      "patch_sha256": "2d4905930f00a2dc7637ded36f65e1952f2174aff73d92a4591769a1eeb16504",
+      "bytes": 6058549
+    }
+  ],
+  "DLC_variants": [
+    {
+      "file": "DL_JP_00.EDAT",
+      "patch": "DL_JP_00.xdelta",
+      "source_sha256": "bf692aba029c7bf468f3c385d458bb8be3f2e1a7fcd7a46f1357fccfe5c2db6f",
+      "target_sha256": "5c70da8b7ebeac20eb40d7bcc8b620cded4afed4eda89aa81fb202f20d9a9773",
+      "patch_sha256": "66ff550ce44e06db39ac9f10a4bf0728f72afd5fd96a29c37bf7b7e651d19dc6",
+      "previous_target_sha256": "9ec729c302bb8f2e55aad52c452fdf6a1791079522ed0e46a6b97aca6cc6b41d",
+      "cartelas": {
+        "commands_scanned": 403,
+        "commands_translated": 399,
+        "distinct_final_lines": 23,
+        "counts": {
+          "魔界戦記ディスガイア２＋３": 4,
+          "やり込み天王山！　三大凶師超血戦！": 3,
+          "───そして、戦いは三日三晩続いた───": 1,
+          "おしまい": 1,
+          "魔界暦　某年　某月　某日　某時刻": 12,
+          "なんとなく集まった史上最高の頭脳と": 48,
+          "魔力と技術がおもむろに生み出した": 30,
+          "歴史的スペクタクル超大作！！": 14,
+          "その作品がついに秘密のベールを": 27,
+          "脱ごうとしていた───": 11,
+          "その真の最凶キャラの名は───": 32,
+          "『プリニガーＸ・轟（ゴー）』！！": 16,
+          "こうして、アデルたちの戦いは": 34,
+          "全宇宙で最強の敵を倒すことに成功した。": 19,
+          "名実共に、アデルたちこそが": 28,
+          "宇宙最強の戦士となったのだ。": 14,
+          "しかし、戦いは終わらない……": 14,
+          "なぜなら、そのうち必ずや": 42,
+          "さらなる強敵があらわれるのが": 29,
+          "お約束というものだからだ！！": 14,
+          "良い子の皆さんへ": 2,
+          "ゲームソフトは煮込んではいけません。": 2,
+          "くれぐれもご注意ください。": 2
+        },
+        "target_width_by_slot": {
+          "32": 178,
+          "34": 197,
+          "30": 162,
+          "38": 225,
+          "28": 158
+        },
+        "max_width_error": 8,
+        "max_visible_width": 212,
+        "script_before_sha256": "18b084fc36d518b0d2bb058ef4dbf4ad3eca2a5df98bcd4d76f9acae7cc3cb53",
+        "script_after_sha256": "a0a504b470e26119c722c2431ee5daa2a1c9b5f31a621c4aa7b40e7311e14e8e",
+        "other_START_members_identical": true
+      },
+      "audio_and_other_members_unchanged": true
+    },
+    {
+      "file": "DL_JP_05.EDAT",
+      "patch": "DL_JP_05.xdelta",
+      "source_sha256": "6e1d8475a15a624f47bc41e3784efef45d5106638579c557f34dc6e93c7fb6e0",
+      "target_sha256": "00592e314a82677faa18123a85fda9bbab07e0c19be6bdd076ef0d9219b0e27e",
+      "patch_sha256": "f05bc21ae517c6c03b7b48b4ba8fa6f04a4c67dc7603d5362b27d5319ff2749f",
+      "previous_target_sha256": "95c50336839822a13d919d76486a40d6bb2544c951093c8063b32f1092574b6e",
+      "cartelas": {
+        "commands_scanned": 403,
+        "commands_translated": 399,
+        "distinct_final_lines": 23,
+        "counts": {
+          "魔界戦記ディスガイア２＋３": 4,
+          "やり込み天王山！　三大凶師超血戦！": 3,
+          "───そして、戦いは三日三晩続いた───": 1,
+          "おしまい": 1,
+          "魔界暦　某年　某月　某日　某時刻": 12,
+          "なんとなく集まった史上最高の頭脳と": 48,
+          "魔力と技術がおもむろに生み出した": 30,
+          "歴史的スペクタクル超大作！！": 14,
+          "その作品がついに秘密のベールを": 27,
+          "脱ごうとしていた───": 11,
+          "その真の最凶キャラの名は───": 32,
+          "『プリニガーＸ・轟（ゴー）』！！": 16,
+          "こうして、アデルたちの戦いは": 34,
+          "全宇宙で最強の敵を倒すことに成功した。": 19,
+          "名実共に、アデルたちこそが": 28,
+          "宇宙最強の戦士となったのだ。": 14,
+          "しかし、戦いは終わらない……": 14,
+          "なぜなら、そのうち必ずや": 42,
+          "さらなる強敵があらわれるのが": 29,
+          "お約束というものだからだ！！": 14,
+          "良い子の皆さんへ": 2,
+          "ゲームソフトは煮込んではいけません。": 2,
+          "くれぐれもご注意ください。": 2
+        },
+        "target_width_by_slot": {
+          "32": 178,
+          "34": 197,
+          "30": 162,
+          "38": 225,
+          "28": 158
+        },
+        "max_width_error": 8,
+        "max_visible_width": 212,
+        "script_before_sha256": "bc01158b5413eed81943b7dec1f8ab74d759841d73578972ce810c18622fa9df",
+        "script_after_sha256": "1fbe2a695541df0cb9b2c1f6035ccf0802840d1f34f365e8f10dea0964d1f050",
+        "other_START_members_identical": true
+      },
+      "audio_and_other_members_unchanged": true
+    },
+    {
+      "file": "DL_JP_09.EDAT",
+      "patch": "DL_JP_09.xdelta",
+      "source_sha256": "9f432f3e9ae77ba05ca7cb8b48f07b592b89702d28bdf83622ef9959905abba4",
+      "target_sha256": "6890553da7f2c5b3cabad052a13831e571ec5c8d92d329f50bd1ef273760d2bb",
+      "patch_sha256": "d6358419ca3b40d945952d7b21a24ea946b8a6e4416ffcd34f0dc2f4b63ac5e6",
+      "previous_target_sha256": "5d61c5bb612ea0b101448d7e0de58e62a676341511fde39362166cafbeebd5dc",
+      "cartelas": {
+        "commands_scanned": 403,
+        "commands_translated": 399,
+        "distinct_final_lines": 23,
+        "counts": {
+          "魔界戦記ディスガイア２＋３": 4,
+          "やり込み天王山！　三大凶師超血戦！": 3,
+          "───そして、戦いは三日三晩続いた───": 1,
+          "おしまい": 1,
+          "魔界暦　某年　某月　某日　某時刻": 12,
+          "なんとなく集まった史上最高の頭脳と": 48,
+          "魔力と技術がおもむろに生み出した": 30,
+          "歴史的スペクタクル超大作！！": 14,
+          "その作品がついに秘密のベールを": 27,
+          "脱ごうとしていた───": 11,
+          "その真の最凶キャラの名は───": 32,
+          "『プリニガーＸ・轟（ゴー）』！！": 16,
+          "こうして、アデルたちの戦いは": 34,
+          "全宇宙で最強の敵を倒すことに成功した。": 19,
+          "名実共に、アデルたちこそが": 28,
+          "宇宙最強の戦士となったのだ。": 14,
+          "しかし、戦いは終わらない……": 14,
+          "なぜなら、そのうち必ずや": 42,
+          "さらなる強敵があらわれるのが": 29,
+          "お約束というものだからだ！！": 14,
+          "良い子の皆さんへ": 2,
+          "ゲームソフトは煮込んではいけません。": 2,
+          "くれぐれもご注意ください。": 2
+        },
+        "target_width_by_slot": {
+          "32": 178,
+          "34": 197,
+          "30": 162,
+          "38": 225,
+          "28": 158
+        },
+        "max_width_error": 8,
+        "max_visible_width": 212,
+        "script_before_sha256": "5a77549784683994976ba7feae1db52168803ecab654fc3e2ef08e6e0957b7f2",
+        "script_after_sha256": "d25b85afd089f4a62505deef7733fa90f77dffb730edf01e6771a5a6eb27816e",
+        "other_START_members_identical": true
+      },
+      "audio_and_other_members_unchanged": true
+    },
+    {
+      "file": "DL_JP_13.EDAT",
+      "patch": "DL_JP_13.xdelta",
+      "source_sha256": "0932e2ce9e1d3480feb4d11bba97d281e2824c465ff443838aa57760fef5f2f7",
+      "target_sha256": "3169c1f5fea3600c56b62bb007b2e6841dcb3b97a46f05c89a27274e46d70fbb",
+      "patch_sha256": "bb4d9c599fb47196e57177242fdc0b02d0faa11a207a650d715cc82f5c630e1c",
+      "previous_target_sha256": "8992f26aee1b04ea326539b6c769d8b17377dcb0e58533692afba80d3915e635",
+      "cartelas": {
+        "commands_scanned": 403,
+        "commands_translated": 399,
+        "distinct_final_lines": 23,
+        "counts": {
+          "魔界戦記ディスガイア２＋３": 4,
+          "やり込み天王山！　三大凶師超血戦！": 3,
+          "───そして、戦いは三日三晩続いた───": 1,
+          "おしまい": 1,
+          "魔界暦　某年　某月　某日　某時刻": 12,
+          "なんとなく集まった史上最高の頭脳と": 48,
+          "魔力と技術がおもむろに生み出した": 30,
+          "歴史的スペクタクル超大作！！": 14,
+          "その作品がついに秘密のベールを": 27,
+          "脱ごうとしていた───": 11,
+          "その真の最凶キャラの名は───": 32,
+          "『プリニガーＸ・轟（ゴー）』！！": 16,
+          "こうして、アデルたちの戦いは": 34,
+          "全宇宙で最強の敵を倒すことに成功した。": 19,
+          "名実共に、アデルたちこそが": 28,
+          "宇宙最強の戦士となったのだ。": 14,
+          "しかし、戦いは終わらない……": 14,
+          "なぜなら、そのうち必ずや": 42,
+          "さらなる強敵があらわれるのが": 29,
+          "お約束というものだからだ！！": 14,
+          "良い子の皆さんへ": 2,
+          "ゲームソフトは煮込んではいけません。": 2,
+          "くれぐれもご注意ください。": 2
+        },
+        "target_width_by_slot": {
+          "32": 178,
+          "34": 197,
+          "30": 162,
+          "38": 225,
+          "28": 158
+        },
+        "max_width_error": 8,
+        "max_visible_width": 212,
+        "script_before_sha256": "4b349f2f24450a5437d1b7931ec548b2647e036288f2bf09d0541f670886f857",
+        "script_after_sha256": "02513e5ea27343ef9309bad2df5f7fd01b41d81dbef93727975a8ea9af70ef71",
+        "other_START_members_identical": true
+      },
+      "audio_and_other_members_unchanged": true
+    },
+    {
+      "file": "DL_JP_17.EDAT",
+      "patch": "DL_JP_17.xdelta",
+      "source_sha256": "26825a4e755a68009438e99adfda345510ce2fd48880923ffc170b157222f292",
+      "target_sha256": "15c5fb92d47e0942e6c2f421d748582f544990794e8c4927b1bcb9a230a92e48",
+      "patch_sha256": "2d4905930f00a2dc7637ded36f65e1952f2174aff73d92a4591769a1eeb16504",
+      "previous_target_sha256": "b96fc12ba0a0761007630588cb0713dfc3bf08608034fc44427d1b1bf8184367",
+      "cartelas": {
+        "commands_scanned": 403,
+        "commands_translated": 399,
+        "distinct_final_lines": 23,
+        "counts": {
+          "魔界戦記ディスガイア２＋３": 4,
+          "やり込み天王山！　三大凶師超血戦！": 3,
+          "───そして、戦いは三日三晩続いた───": 1,
+          "おしまい": 1,
+          "魔界暦　某年　某月　某日　某時刻": 12,
+          "なんとなく集まった史上最高の頭脳と": 48,
+          "魔力と技術がおもむろに生み出した": 30,
+          "歴史的スペクタクル超大作！！": 14,
+          "その作品がついに秘密のベールを": 27,
+          "脱ごうとしていた───": 11,
+          "その真の最凶キャラの名は───": 32,
+          "『プリニガーＸ・轟（ゴー）』！！": 16,
+          "こうして、アデルたちの戦いは": 34,
+          "全宇宙で最強の敵を倒すことに成功した。": 19,
+          "名実共に、アデルたちこそが": 28,
+          "宇宙最強の戦士となったのだ。": 14,
+          "しかし、戦いは終わらない……": 14,
+          "なぜなら、そのうち必ずや": 42,
+          "さらなる強敵があらわれるのが": 29,
+          "お約束というものだからだ！！": 14,
+          "良い子の皆さんへ": 2,
+          "ゲームソフトは煮込んではいけません。": 2,
+          "くれぐれもご注意ください。": 2
+        },
+        "target_width_by_slot": {
+          "32": 178,
+          "34": 197,
+          "30": 162,
+          "38": 225,
+          "28": 158
+        },
+        "max_width_error": 8,
+        "max_visible_width": 212,
+        "script_before_sha256": "5fa7f5bb85fa5ecec0027c0348a69ee844c17f02acdefccb8107d06036ea3b83",
+        "script_after_sha256": "6a6ced98266c7e240fb481bff0ff97660d6e122ca4f7c2ced32100def0b9b66c",
+        "other_START_members_identical": true
+      },
+      "audio_and_other_members_unchanged": true
+    }
+  ],
+  "DLC_zip_sha256": "b4f33f67ed757c592132b34b42e12e86858c9e7cb03e1dcfa92a41256c8c0080",
+  "DLC_verified_count": 18,
+  "DLC_independent_roundtrip": true,
+  "names": {
+    "latin_fullwidth_tested": 52,
+    "width_and_render_paths_pass": true,
+    "mappings": [
+      {
+        "source_cp932": "8260",
+        "ascii": "A"
+      },
+      {
+        "source_cp932": "8261",
+        "ascii": "B"
+      },
+      {
+        "source_cp932": "8262",
+        "ascii": "C"
+      },
+      {
+        "source_cp932": "8263",
+        "ascii": "D"
+      },
+      {
+        "source_cp932": "8264",
+        "ascii": "E"
+      },
+      {
+        "source_cp932": "8265",
+        "ascii": "F"
+      },
+      {
+        "source_cp932": "8266",
+        "ascii": "G"
+      },
+      {
+        "source_cp932": "8267",
+        "ascii": "H"
+      },
+      {
+        "source_cp932": "8268",
+        "ascii": "I"
+      },
+      {
+        "source_cp932": "8269",
+        "ascii": "J"
+      },
+      {
+        "source_cp932": "826a",
+        "ascii": "K"
+      },
+      {
+        "source_cp932": "826b",
+        "ascii": "L"
+      },
+      {
+        "source_cp932": "826c",
+        "ascii": "M"
+      },
+      {
+        "source_cp932": "826d",
+        "ascii": "N"
+      },
+      {
+        "source_cp932": "826e",
+        "ascii": "O"
+      },
+      {
+        "source_cp932": "826f",
+        "ascii": "P"
+      },
+      {
+        "source_cp932": "8270",
+        "ascii": "Q"
+      },
+      {
+        "source_cp932": "8271",
+        "ascii": "R"
+      },
+      {
+        "source_cp932": "8272",
+        "ascii": "S"
+      },
+      {
+        "source_cp932": "8273",
+        "ascii": "T"
+      },
+      {
+        "source_cp932": "8274",
+        "ascii": "U"
+      },
+      {
+        "source_cp932": "8275",
+        "ascii": "V"
+      },
+      {
+        "source_cp932": "8276",
+        "ascii": "W"
+      },
+      {
+        "source_cp932": "8277",
+        "ascii": "X"
+      },
+      {
+        "source_cp932": "8278",
+        "ascii": "Y"
+      },
+      {
+        "source_cp932": "8279",
+        "ascii": "Z"
+      },
+      {
+        "source_cp932": "8281",
+        "ascii": "a"
+      },
+      {
+        "source_cp932": "8282",
+        "ascii": "b"
+      },
+      {
+        "source_cp932": "8283",
+        "ascii": "c"
+      },
+      {
+        "source_cp932": "8284",
+        "ascii": "d"
+      },
+      {
+        "source_cp932": "8285",
+        "ascii": "e"
+      },
+      {
+        "source_cp932": "8286",
+        "ascii": "f"
+      },
+      {
+        "source_cp932": "8287",
+        "ascii": "g"
+      },
+      {
+        "source_cp932": "8288",
+        "ascii": "h"
+      },
+      {
+        "source_cp932": "8289",
+        "ascii": "i"
+      },
+      {
+        "source_cp932": "828a",
+        "ascii": "j"
+      },
+      {
+        "source_cp932": "828b",
+        "ascii": "k"
+      },
+      {
+        "source_cp932": "828c",
+        "ascii": "l"
+      },
+      {
+        "source_cp932": "828d",
+        "ascii": "m"
+      },
+      {
+        "source_cp932": "828e",
+        "ascii": "n"
+      },
+      {
+        "source_cp932": "828f",
+        "ascii": "o"
+      },
+      {
+        "source_cp932": "8290",
+        "ascii": "p"
+      },
+      {
+        "source_cp932": "8291",
+        "ascii": "q"
+      },
+      {
+        "source_cp932": "8292",
+        "ascii": "r"
+      },
+      {
+        "source_cp932": "8293",
+        "ascii": "s"
+      },
+      {
+        "source_cp932": "8294",
+        "ascii": "t"
+      },
+      {
+        "source_cp932": "8295",
+        "ascii": "u"
+      },
+      {
+        "source_cp932": "8296",
+        "ascii": "v"
+      },
+      {
+        "source_cp932": "8297",
+        "ascii": "w"
+      },
+      {
+        "source_cp932": "8298",
+        "ascii": "x"
+      },
+      {
+        "source_cp932": "8299",
+        "ascii": "y"
+      },
+      {
+        "source_cp932": "829a",
+        "ascii": "z"
+      }
+    ],
+    "EBOOT_sha256": "23e1863bb8db382c8426d676add41fce3cc8bc1c3448b777fefb946c3dcc3d1a",
+    "savedata_untouched": true,
+    "savedata_load_tested": false
+  },
+  "EBOOT_AC_AB_byte_identical": true
+}
