@@ -1,0 +1,97 @@
+{
+  "base_elf_sha256": "6af48384317e234d116571fb3952cea7c13ffe0974583a457a9930723ada0a58",
+  "target_elf_sha256": "13c63c65f0229e50912ca6efeb2ddbe4aaf1a8572fb6f5682ffc81a55403b902",
+  "boot_heap_address": "0x8814008",
+  "file_offset": "0x1005c",
+  "old_instructions": [
+    "0x3c0208d4",
+    "0x2442f800"
+  ],
+  "new_instructions": [
+    "0x3c0208d5",
+    "0x2442aebc"
+  ],
+  "old_program_end": "0x8d3f800",
+  "actual_program_end": "0x8d4aebc",
+  "old_aligned_bound": "0x8d40000",
+  "new_aligned_bound": "0x8d4b000",
+  "restored_thread_reservation_bytes": 45056,
+  "old_fixed_pool_bytes": 18886656,
+  "new_fixed_pool_bytes": 18841600,
+  "source_iso_sha256": "afe3475c3754cf1fc4170798ee36213b4434d5c4c2e585b91e3917962a6ddc55",
+  "base_iso_sha256": "9a0c61cbc45c3dce4d3583f6ee890d8c82cb5e61a61550fcb869cd38d2e57ec4",
+  "target_iso_sha256": "e2efc6b1b1e3240b7c0a1f7360ebecbb01c238e2f576a369caf525d3d7ba8d23",
+  "patch_sha256": "83fd06889ef2810d4f4780b5f893070ad557b8cb8112196b687ca5793d3b71e5",
+  "patch_bytes": 88796348,
+  "target_bytes": 864159744,
+  "iso_tree_identical": true,
+  "changed_iso_members": [
+    "/PSP_GAME/SYSDIR/EBOOT.BIN"
+  ],
+  "diff_ranges": 1,
+  "patch_filename": "Disgaea2_RC13D_P21_A09Y_FULL_ISO_Experimental.xdelta",
+  "runtime": {
+    "JP original": {
+      "thread_create": "16:30:614 user_main    I[SCEKERNEL]: HLE/sceKernelThread.cpp:1902 317=sceKernelCreateThread(Ss PlayThread, 08824b60, 00000010, 81920, 00000000, 00000000)",
+      "fixed_pool_create": "16:29:998 user_main    D[SCEKERNEL]: HLE/sceKernelMemory.cpp:583 284=sceKernelCreateFpl(dg, 2, 00000000, 01203000, 00000001, 00000000[invalid])",
+      "successful_sfx_audio_buffers": 582,
+      "successful_sas_envelope_calls": 583,
+      "no_memory": false,
+      "voice_keyon_calls_logged": 0
+    },
+    "A09O": {
+      "thread_create": "16:30:550 user_main    I[SCEKERNEL]: HLE/sceKernelThread.cpp:1902 317=sceKernelCreateThread(Ss PlayThread, 08824b60, 00000010, 81920, 00000000, 00000000)",
+      "fixed_pool_create": "16:29:985 user_main    D[SCEKERNEL]: HLE/sceKernelMemory.cpp:583 284=sceKernelCreateFpl(dg, 2, 00000000, 01203000, 00000001, 00000000[invalid])",
+      "successful_sfx_audio_buffers": 582,
+      "successful_sas_envelope_calls": 583,
+      "no_memory": false,
+      "voice_keyon_calls_logged": 0
+    },
+    "A09X": {
+      "thread_create": "16:30:641 user_main    E[SCEKERNEL]: HLE/sceKernelThread.cpp:1900 NO_MEMORY=sceKernelCreateThread(Ss PlayThread, 08824b60, 00000010, 81920, 00000000, 00000000)",
+      "fixed_pool_create": "16:29:957 user_main    D[SCEKERNEL]: HLE/sceKernelMemory.cpp:583 284=sceKernelCreateFpl(dg, 2, 00000000, 01203000, 00000001, 00000000[invalid])",
+      "successful_sfx_audio_buffers": 0,
+      "successful_sas_envelope_calls": 0,
+      "no_memory": true,
+      "voice_keyon_calls_logged": 0
+    },
+    "A09Y boot": {
+      "thread_create": "19:05:327 user_main    I[SCEKERNEL]: HLE/sceKernelThread.cpp:1902 317=sceKernelCreateThread(Ss PlayThread, 08824b60, 00000010, 81920, 00000000, 00000000)",
+      "fixed_pool_create": "19:04:728 user_main    D[SCEKERNEL]: HLE/sceKernelMemory.cpp:583 284=sceKernelCreateFpl(dg, 2, 00000000, 011f8000, 00000001, 00000000[invalid])",
+      "successful_sfx_audio_buffers": 804,
+      "successful_sas_envelope_calls": 804,
+      "no_memory": false,
+      "voice_keyon_calls_logged": 0
+    },
+    "A09Y keyboard smoke": {
+      "thread_create": "19:47:300 user_main    I[SCEKERNEL]: HLE/sceKernelThread.cpp:1902 317=sceKernelCreateThread(Ss PlayThread, 08824b60, 00000010, 81920, 00000000, 00000000)",
+      "fixed_pool_create": "19:46:727 user_main    D[SCEKERNEL]: HLE/sceKernelMemory.cpp:583 284=sceKernelCreateFpl(dg, 2, 00000000, 011f8000, 00000001, 00000000[invalid])",
+      "successful_sfx_audio_buffers": 1152,
+      "successful_sas_envelope_calls": 1152,
+      "no_memory": false,
+      "voice_keyon_calls_logged": 0
+    }
+  },
+  "emulator": "PPSSPP 1.20.4 user-provided AppImage, clean boots, SDL dummy audio, HLE log level 5",
+  "runtime_limit": "No audible listening; successful SAS processing and channel buffer submissions demonstrated, no battle or specific actual audible effect certified. Keyboard smoke test sent 20 events but no title/menu interaction verified.",
+  "independently_decoded_iso_matches": true,
+  "dlc": {
+    "filename": "Disgaea2_A09X_DLC_ES_ACUMULATIVOS_DESDE_A09M.zip",
+    "sha256": "bf30267e037073363fb084ee77f5f572dceca60eca71bf9fea324319b29ea797",
+    "unchanged": true
+  },
+  "sound_banks": [
+    {
+      "path": "/PSP_GAME/USRDIR/SOUND_01_JP.DAT",
+      "size": 199557121,
+      "sha256": "21ff9ee1c89f2e531fe64a3cfbed55e7dd5fe4c6d3dd208ba4c1147411d5ce6f",
+      "original_identical": true
+    },
+    {
+      "path": "/PSP_GAME/USRDIR/SOUND_02_JP.DAT",
+      "size": 16385,
+      "sha256": "b45a109066fe5dc7b9932e0d3be775355f2c9859268878b41971d2204faef33b",
+      "original_identical": true
+    }
+  ]
+}
