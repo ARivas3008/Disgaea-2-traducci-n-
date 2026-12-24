@@ -1,0 +1,536 @@
+{
+  "ISO_reflow_count": 174,
+  "ISO_page_orphans": 32,
+  "source_sha256": "afe3475c3754cf1fc4170798ee36213b4434d5c4c2e585b91e3917962a6ddc55",
+  "A09AA_iso_sha256": "82c4b833fd1426365383657e2d7c3816fd83fcad71f76dbbd026a5a299bec32d",
+  "target_sha256": "866860224c58ae37a26350c6679d86de7089967e2cceb5fda415a31fdff404b6",
+  "patch_sha256": "f270d5f56d561fde467d3c9959b5cca457b380dc3e487826640be1c9faa2fd51",
+  "patch_bytes": 88799270,
+  "target_bytes": 864159744,
+  "iso_tree_identical": true,
+  "only_members_changed": [
+    "/PSP_GAME/USRDIR/ANMPACK.DAT",
+    "/PSP_GAME/USRDIR/START_JP.LZS",
+    "/PSP_GAME/USRDIR/SCRIPTPACK.DAT"
+  ],
+  "audio_banks_unchanged": true,
+  "EBOOT_unchanged": true,
+  "runtime_certified": false,
+  "ISO_reflow_by_member": {
+    "talk00.dat": {
+      "page_orphan": 6,
+      "line_orphan": 8
+    },
+    "talk06_jp.dat": {
+      "line_orphan": 7,
+      "page_orphan": 1
+    },
+    "talk10_jp.dat": {
+      "line_orphan": 12,
+      "page_orphan": 1
+    },
+    "talk09_jp.dat": {
+      "line_orphan": 8,
+      "page_orphan": 2
+    },
+    "talk08_jp.dat": {
+      "line_orphan": 7,
+      "page_orphan": 1
+    },
+    "talk17_jp.dat": {
+      "line_orphan": 10,
+      "page_orphan": 3
+    },
+    "talk20_jp.dat": {
+      "line_orphan": 7,
+      "page_orphan": 1
+    },
+    "talk05_jp.dat": {
+      "line_orphan": 6,
+      "page_orphan": 1
+    },
+    "talk18_jp.dat": {
+      "line_orphan": 5,
+      "page_orphan": 1
+    },
+    "talk07_jp.dat": {
+      "line_orphan": 7,
+      "page_orphan": 1
+    },
+    "talk11_jp.dat": {
+      "line_orphan": 7,
+      "page_orphan": 1
+    },
+    "talk02_jp.dat": {
+      "line_orphan": 8,
+      "page_orphan": 1
+    },
+    "talk19_jp.dat": {
+      "line_orphan": 5,
+      "page_orphan": 3
+    },
+    "talk03_jp.dat": {
+      "line_orphan": 8,
+      "page_orphan": 1
+    },
+    "talk04_jp.dat": {
+      "line_orphan": 6,
+      "page_orphan": 1
+    },
+    "talk12_jp.dat": {
+      "line_orphan": 8,
+      "page_orphan": 2
+    },
+    "talk13_jp.dat": {
+      "line_orphan": 9,
+      "page_orphan": 2
+    },
+    "talk01_jp.dat": {
+      "line_orphan": 14,
+      "page_orphan": 3
+    }
+  },
+  "vote_transform_count": 32,
+  "DLC_entries": 18,
+  "DLC_variants": 5,
+  "DLC_reflow_per_variant": 90,
+  "DLC_line_orphans": 69,
+  "DLC_page_orphans": 21,
+  "DLC_package_sha256": "f6db2c40674fba4ba40f008087218ad68b8ba9f8d5abf4ef764eea92b385ff8b",
+  "DLC_files": [
+    {
+      "file": "DL_JP_00.EDAT",
+      "patch": "DL_JP_00.xdelta",
+      "source_sha256": "bf692aba029c7bf468f3c385d458bb8be3f2e1a7fcd7a46f1357fccfe5c2db6f",
+      "target_sha256": "9ec729c302bb8f2e55aad52c452fdf6a1791079522ed0e46a6b97aca6cc6b41d",
+      "patch_sha256": "3c8635920bcb2449d510e0a269452c4b67cac0ca65330ea40c149613594258d9",
+      "bytes": 5860855
+    },
+    {
+      "file": "DL_JP_01.EDAT",
+      "patch": "DL_JP_00.xdelta",
+      "source_sha256": "bf692aba029c7bf468f3c385d458bb8be3f2e1a7fcd7a46f1357fccfe5c2db6f",
+      "target_sha256": "9ec729c302bb8f2e55aad52c452fdf6a1791079522ed0e46a6b97aca6cc6b41d",
+      "patch_sha256": "3c8635920bcb2449d510e0a269452c4b67cac0ca65330ea40c149613594258d9",
+      "bytes": 5860855
+    },
+    {
+      "file": "DL_JP_02.EDAT",
+      "patch": "DL_JP_00.xdelta",
+      "source_sha256": "bf692aba029c7bf468f3c385d458bb8be3f2e1a7fcd7a46f1357fccfe5c2db6f",
+      "target_sha256": "9ec729c302bb8f2e55aad52c452fdf6a1791079522ed0e46a6b97aca6cc6b41d",
+      "patch_sha256": "3c8635920bcb2449d510e0a269452c4b67cac0ca65330ea40c149613594258d9",
+      "bytes": 5860855
+    },
+    {
+      "file": "DL_JP_03.EDAT",
+      "patch": "DL_JP_00.xdelta",
+      "source_sha256": "bf692aba029c7bf468f3c385d458bb8be3f2e1a7fcd7a46f1357fccfe5c2db6f",
+      "target_sha256": "9ec729c302bb8f2e55aad52c452fdf6a1791079522ed0e46a6b97aca6cc6b41d",
+      "patch_sha256": "3c8635920bcb2449d510e0a269452c4b67cac0ca65330ea40c149613594258d9",
+      "bytes": 5860855
+    },
+    {
+      "file": "DL_JP_04.EDAT",
+      "patch": "DL_JP_00.xdelta",
+      "source_sha256": "bf692aba029c7bf468f3c385d458bb8be3f2e1a7fcd7a46f1357fccfe5c2db6f",
+      "target_sha256": "9ec729c302bb8f2e55aad52c452fdf6a1791079522ed0e46a6b97aca6cc6b41d",
+      "patch_sha256": "3c8635920bcb2449d510e0a269452c4b67cac0ca65330ea40c149613594258d9",
+      "bytes": 5860855
+    },
+    {
+      "file": "DL_JP_05.EDAT",
+      "patch": "DL_JP_05.xdelta",
+      "source_sha256": "6e1d8475a15a624f47bc41e3784efef45d5106638579c557f34dc6e93c7fb6e0",
+      "target_sha256": "95c50336839822a13d919d76486a40d6bb2544c951093c8063b32f1092574b6e",
+      "patch_sha256": "a2f0b07b275608b840647e6a040b92b8ca05743cf551b52af3d848ca7550eef7",
+      "bytes": 5932752
+    },
+    {
+      "file": "DL_JP_06.EDAT",
+      "patch": "DL_JP_05.xdelta",
+      "source_sha256": "6e1d8475a15a624f47bc41e3784efef45d5106638579c557f34dc6e93c7fb6e0",
+      "target_sha256": "95c50336839822a13d919d76486a40d6bb2544c951093c8063b32f1092574b6e",
+      "patch_sha256": "a2f0b07b275608b840647e6a040b92b8ca05743cf551b52af3d848ca7550eef7",
+      "bytes": 5932752
+    },
+    {
+      "file": "DL_JP_07.EDAT",
+      "patch": "DL_JP_05.xdelta",
+      "source_sha256": "6e1d8475a15a624f47bc41e3784efef45d5106638579c557f34dc6e93c7fb6e0",
+      "target_sha256": "95c50336839822a13d919d76486a40d6bb2544c951093c8063b32f1092574b6e",
+      "patch_sha256": "a2f0b07b275608b840647e6a040b92b8ca05743cf551b52af3d848ca7550eef7",
+      "bytes": 5932752
+    },
+    {
+      "file": "DL_JP_08.EDAT",
+      "patch": "DL_JP_05.xdelta",
+      "source_sha256": "6e1d8475a15a624f47bc41e3784efef45d5106638579c557f34dc6e93c7fb6e0",
+      "target_sha256": "95c50336839822a13d919d76486a40d6bb2544c951093c8063b32f1092574b6e",
+      "patch_sha256": "a2f0b07b275608b840647e6a040b92b8ca05743cf551b52af3d848ca7550eef7",
+      "bytes": 5932752
+    },
+    {
+      "file": "DL_JP_09.EDAT",
+      "patch": "DL_JP_09.xdelta",
+      "source_sha256": "9f432f3e9ae77ba05ca7cb8b48f07b592b89702d28bdf83622ef9959905abba4",
+      "target_sha256": "5d61c5bb612ea0b101448d7e0de58e62a676341511fde39362166cafbeebd5dc",
+      "patch_sha256": "9a180373d00b54c776b1c0e6e6ad86c866a675a66d92647218e8c5202c572d9e",
+      "bytes": 5970569
+    },
+    {
+      "file": "DL_JP_10.EDAT",
+      "patch": "DL_JP_09.xdelta",
+      "source_sha256": "9f432f3e9ae77ba05ca7cb8b48f07b592b89702d28bdf83622ef9959905abba4",
+      "target_sha256": "5d61c5bb612ea0b101448d7e0de58e62a676341511fde39362166cafbeebd5dc",
+      "patch_sha256": "9a180373d00b54c776b1c0e6e6ad86c866a675a66d92647218e8c5202c572d9e",
+      "bytes": 5970569
+    },
+    {
+      "file": "DL_JP_11.EDAT",
+      "patch": "DL_JP_09.xdelta",
+      "source_sha256": "9f432f3e9ae77ba05ca7cb8b48f07b592b89702d28bdf83622ef9959905abba4",
+      "target_sha256": "5d61c5bb612ea0b101448d7e0de58e62a676341511fde39362166cafbeebd5dc",
+      "patch_sha256": "9a180373d00b54c776b1c0e6e6ad86c866a675a66d92647218e8c5202c572d9e",
+      "bytes": 5970569
+    },
+    {
+      "file": "DL_JP_12.EDAT",
+      "patch": "DL_JP_09.xdelta",
+      "source_sha256": "9f432f3e9ae77ba05ca7cb8b48f07b592b89702d28bdf83622ef9959905abba4",
+      "target_sha256": "5d61c5bb612ea0b101448d7e0de58e62a676341511fde39362166cafbeebd5dc",
+      "patch_sha256": "9a180373d00b54c776b1c0e6e6ad86c866a675a66d92647218e8c5202c572d9e",
+      "bytes": 5970569
+    },
+    {
+      "file": "DL_JP_13.EDAT",
+      "patch": "DL_JP_13.xdelta",
+      "source_sha256": "0932e2ce9e1d3480feb4d11bba97d281e2824c465ff443838aa57760fef5f2f7",
+      "target_sha256": "8992f26aee1b04ea326539b6c769d8b17377dcb0e58533692afba80d3915e635",
+      "patch_sha256": "6967e889b0c41627978a2c1809dcf807d91a8a18dd7cf3ee2ee41b670638f47b",
+      "bytes": 6017090
+    },
+    {
+      "file": "DL_JP_14.EDAT",
+      "patch": "DL_JP_13.xdelta",
+      "source_sha256": "0932e2ce9e1d3480feb4d11bba97d281e2824c465ff443838aa57760fef5f2f7",
+      "target_sha256": "8992f26aee1b04ea326539b6c769d8b17377dcb0e58533692afba80d3915e635",
+      "patch_sha256": "6967e889b0c41627978a2c1809dcf807d91a8a18dd7cf3ee2ee41b670638f47b",
+      "bytes": 6017090
+    },
+    {
+      "file": "DL_JP_15.EDAT",
+      "patch": "DL_JP_13.xdelta",
+      "source_sha256": "0932e2ce9e1d3480feb4d11bba97d281e2824c465ff443838aa57760fef5f2f7",
+      "target_sha256": "8992f26aee1b04ea326539b6c769d8b17377dcb0e58533692afba80d3915e635",
+      "patch_sha256": "6967e889b0c41627978a2c1809dcf807d91a8a18dd7cf3ee2ee41b670638f47b",
+      "bytes": 6017090
+    },
+    {
+      "file": "DL_JP_16.EDAT",
+      "patch": "DL_JP_13.xdelta",
+      "source_sha256": "0932e2ce9e1d3480feb4d11bba97d281e2824c465ff443838aa57760fef5f2f7",
+      "target_sha256": "8992f26aee1b04ea326539b6c769d8b17377dcb0e58533692afba80d3915e635",
+      "patch_sha256": "6967e889b0c41627978a2c1809dcf807d91a8a18dd7cf3ee2ee41b670638f47b",
+      "bytes": 6017090
+    },
+    {
+      "file": "DL_JP_17.EDAT",
+      "patch": "DL_JP_17.xdelta",
+      "source_sha256": "26825a4e755a68009438e99adfda345510ce2fd48880923ffc170b157222f292",
+      "target_sha256": "b96fc12ba0a0761007630588cb0713dfc3bf08608034fc44427d1b1bf8184367",
+      "patch_sha256": "b93dc9521de234646b4cdbfd931171c33664ef929396772d8bca85f3e8eca006",
+      "bytes": 6058549
+    }
+  ],
+  "DLC_variant_details": [
+    {
+      "patch": "DL_JP_00.xdelta",
+      "source_sha256": "bf692aba029c7bf468f3c385d458bb8be3f2e1a7fcd7a46f1357fccfe5c2db6f",
+      "target_sha256": "9ec729c302bb8f2e55aad52c452fdf6a1791079522ed0e46a6b97aca6cc6b41d",
+      "patch_sha256": "3c8635920bcb2449d510e0a269452c4b67cac0ca65330ea40c149613594258d9",
+      "previous_target_sha256": "dc8b3271564de9ef533b2572c4982feaac52bec30291743659041c9243885955",
+      "A09W_narrative_commands": [
+        {
+          "offset": 2340047,
+          "command_size": 25,
+          "payload_bytes": 21
+        },
+        {
+          "offset": 2340108,
+          "command_size": 35,
+          "payload_bytes": 29
+        },
+        {
+          "offset": 2340143,
+          "command_size": 31,
+          "payload_bytes": 26
+        },
+        {
+          "offset": 2340174,
+          "command_size": 33,
+          "payload_bytes": 29
+        }
+      ],
+      "fixed_locked_name_title_fields": [
+        [
+          403,
+          0
+        ],
+        [
+          403,
+          23
+        ],
+        [
+          404,
+          0
+        ],
+        [
+          404,
+          23
+        ],
+        [
+          405,
+          0
+        ],
+        [
+          405,
+          23
+        ],
+        [
+          406,
+          0
+        ],
+        [
+          406,
+          23
+        ],
+        [
+          407,
+          0
+        ],
+        [
+          407,
+          23
+        ],
+        [
+          408,
+          0
+        ],
+        [
+          408,
+          23
+        ],
+        [
+          410,
+          0
+        ],
+        [
+          410,
+          23
+        ]
+      ],
+      "reflow_count": 90
+    },
+    {
+      "patch": "DL_JP_05.xdelta",
+      "source_sha256": "6e1d8475a15a624f47bc41e3784efef45d5106638579c557f34dc6e93c7fb6e0",
+      "target_sha256": "95c50336839822a13d919d76486a40d6bb2544c951093c8063b32f1092574b6e",
+      "patch_sha256": "a2f0b07b275608b840647e6a040b92b8ca05743cf551b52af3d848ca7550eef7",
+      "previous_target_sha256": "80675c012b717d708cc9fc7191c9d9f8c27702c6a4202d04e3c2520e75c4ec27",
+      "A09W_narrative_commands": [
+        {
+          "offset": 2341039,
+          "command_size": 25,
+          "payload_bytes": 21
+        },
+        {
+          "offset": 2341100,
+          "command_size": 35,
+          "payload_bytes": 29
+        },
+        {
+          "offset": 2341135,
+          "command_size": 31,
+          "payload_bytes": 26
+        },
+        {
+          "offset": 2341166,
+          "command_size": 33,
+          "payload_bytes": 29
+        }
+      ],
+      "fixed_locked_name_title_fields": [
+        [
+          405,
+          0
+        ],
+        [
+          405,
+          23
+        ],
+        [
+          406,
+          0
+        ],
+        [
+          406,
+          23
+        ],
+        [
+          407,
+          0
+        ],
+        [
+          407,
+          23
+        ],
+        [
+          408,
+          0
+        ],
+        [
+          408,
+          23
+        ],
+        [
+          410,
+          0
+        ],
+        [
+          410,
+          23
+        ]
+      ],
+      "reflow_count": 90
+    },
+    {
+      "patch": "DL_JP_09.xdelta",
+      "source_sha256": "9f432f3e9ae77ba05ca7cb8b48f07b592b89702d28bdf83622ef9959905abba4",
+      "target_sha256": "5d61c5bb612ea0b101448d7e0de58e62a676341511fde39362166cafbeebd5dc",
+      "patch_sha256": "9a180373d00b54c776b1c0e6e6ad86c866a675a66d92647218e8c5202c572d9e",
+      "previous_target_sha256": "e9ebec6610adb20688529bb06c156775ffd849743a7ee8ab47fab6119907abbb",
+      "A09W_narrative_commands": [
+        {
+          "offset": 2341495,
+          "command_size": 25,
+          "payload_bytes": 21
+        },
+        {
+          "offset": 2341556,
+          "command_size": 35,
+          "payload_bytes": 29
+        },
+        {
+          "offset": 2341591,
+          "command_size": 31,
+          "payload_bytes": 26
+        },
+        {
+          "offset": 2341622,
+          "command_size": 33,
+          "payload_bytes": 29
+        }
+      ],
+      "fixed_locked_name_title_fields": [
+        [
+          406,
+          0
+        ],
+        [
+          406,
+          23
+        ],
+        [
+          407,
+          0
+        ],
+        [
+          407,
+          23
+        ],
+        [
+          408,
+          0
+        ],
+        [
+          408,
+          23
+        ]
+      ],
+      "reflow_count": 90
+    },
+    {
+      "patch": "DL_JP_13.xdelta",
+      "source_sha256": "0932e2ce9e1d3480feb4d11bba97d281e2824c465ff443838aa57760fef5f2f7",
+      "target_sha256": "8992f26aee1b04ea326539b6c769d8b17377dcb0e58533692afba80d3915e635",
+      "patch_sha256": "6967e889b0c41627978a2c1809dcf807d91a8a18dd7cf3ee2ee41b670638f47b",
+      "previous_target_sha256": "b9d9d676c3dd1f2b152dd5f5b1e2e206dd46861e2fc043d72aa0f38ae6dec22d",
+      "A09W_narrative_commands": [
+        {
+          "offset": 2342279,
+          "command_size": 25,
+          "payload_bytes": 21
+        },
+        {
+          "offset": 2342340,
+          "command_size": 35,
+          "payload_bytes": 29
+        },
+        {
+          "offset": 2342375,
+          "command_size": 31,
+          "payload_bytes": 26
+        },
+        {
+          "offset": 2342406,
+          "command_size": 33,
+          "payload_bytes": 29
+        }
+      ],
+      "fixed_locked_name_title_fields": [
+        [
+          408,
+          0
+        ],
+        [
+          408,
+          23
+        ]
+      ],
+      "reflow_count": 90
+    },
+    {
+      "patch": "DL_JP_17.xdelta",
+      "source_sha256": "26825a4e755a68009438e99adfda345510ce2fd48880923ffc170b157222f292",
+      "target_sha256": "b96fc12ba0a0761007630588cb0713dfc3bf08608034fc44427d1b1bf8184367",
+      "patch_sha256": "b93dc9521de234646b4cdbfd931171c33664ef929396772d8bca85f3e8eca006",
+      "previous_target_sha256": "5fa2b177d360394b76a2ec1784d97d23f45e8ec2b353bcc81b471bbe18cefc8e",
+      "A09W_narrative_commands": [
+        {
+          "offset": 2342479,
+          "command_size": 25,
+          "payload_bytes": 21
+        },
+        {
+          "offset": 2342540,
+          "command_size": 35,
+          "payload_bytes": 29
+        },
+        {
+          "offset": 2342575,
+          "command_size": 31,
+          "payload_bytes": 26
+        },
+        {
+          "offset": 2342606,
+          "command_size": 33,
+          "payload_bytes": 29
+        }
+      ],
+      "fixed_locked_name_title_fields": [],
+      "reflow_count": 90
+    }
+  ],
+  "limits": "Static validation; no PPSSPP playback. Multiple other probable Japanese script strings, including incremental animation frames, still require manual master alignment. Exact audio retained from A09AA and A09X DLC."
+}
