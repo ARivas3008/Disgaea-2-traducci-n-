@@ -1,0 +1,62 @@
+{
+  "source_sha256": "afe3475c3754cf1fc4170798ee36213b4434d5c4c2e585b91e3917962a6ddc55",
+  "target_sha256": "6375e41e64eac993a1e4281f4ccc26a2212626a69c774261dc48ae13af31ecce",
+  "patch_sha256": "f5abcbff81af43444b14a6d69d6d79e0459529209f4bd2dd1203060392aa2965",
+  "patch_bytes": 88799270,
+  "target_bytes": 864159744,
+  "iso_tree_identical": true,
+  "A09AD_iso_sha256": "cdf262bb19f50e54f5b28f7f98f59eefad40e8699b433f99ae3843fb569a36e1",
+  "changed_member": "/PSP_GAME/USRDIR/START_VM_JP.LZS/state2.txp",
+  "base_state2_sha256": "2dac7db640d3e6547c9c679ac3b077a025d12d04061c6c2fc87223ea83986a8c",
+  "new_state2_sha256": "5444eb70820b479e0ad0cd6e41bf66e1e1f946f67eeeee4b0368c515106b4100",
+  "left": {
+    "text": "CADENA",
+    "uv": [
+      261,
+      216,
+      112,
+      40
+    ],
+    "dest": [
+      10,
+      5,
+      56,
+      20
+    ],
+    "bbox": [
+      262,
+      219,
+      371,
+      253
+    ],
+    "source": "A09O exact pixels of CADENA"
+  },
+  "right": {
+    "text": "DE COLOR",
+    "uv": [
+      400,
+      216,
+      112,
+      40
+    ],
+    "dest": [
+      414,
+      245,
+      56,
+      20
+    ],
+    "bbox": [
+      402,
+      219,
+      509,
+      254
+    ],
+    "source": "A09O D/E and COLOR pixels, horizontally condensed; same height"
+  },
+  "changed_pixels": 5990,
+  "all_16_palettes_identical": true,
+  "outside_two_cells_identical": true,
+  "EBOOT_and_other_START_and_ISO_members_unchanged": true,
+  "DLC_changes": false,
+  "runtime_certified": false
+}
