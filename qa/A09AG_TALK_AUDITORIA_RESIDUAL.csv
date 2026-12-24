@@ -1,0 +1,711 @@
+﻿recurso,registro,evento,desplazamiento,filas_por_pagina,opcode_final,anchos_px,pendiente
+talk00.dat,907,2690001,0x1c,3,03,283;?;229,control_o_glifo_no_certificado
+talk00.dat,996,2681011,0xe5,3/3/1,03,300;272;?;294;316;270;132,control_o_glifo_no_certificado
+talk00.dat,1032,2800001,0x68,3,03,148;?;?,control_o_glifo_no_certificado
+talk00.dat,1033,2800002,0x68,3,03,148;?;?,control_o_glifo_no_certificado
+talk00.dat,1034,2801001,0x8b,3,03,148;?;?,control_o_glifo_no_certificado
+talk00.dat,1035,2801002,0x8b,3,03,148;?;?,control_o_glifo_no_certificado
+talk00.dat,1036,2802001,0x99,3,03,?;?;189,control_o_glifo_no_certificado
+talk00.dat,1037,2802002,0x99,3,03,?;?;189,control_o_glifo_no_certificado
+talk00.dat,1038,2803001,0xa7,3,03,?;?;189,control_o_glifo_no_certificado
+talk00.dat,1039,2803002,0xa7,3,03,?;?;189,control_o_glifo_no_certificado
+talk00.dat,1040,2810001,0x84,3/2,03,148;?;250;265;115,control_o_glifo_no_certificado
+talk00.dat,1041,2811001,0xa7,3/2,03,148;?;250;265;115,control_o_glifo_no_certificado
+talk00.dat,1042,2812001,0xbc,3/1,03,?;?;291;257,control_o_glifo_no_certificado
+talk00.dat,1043,2813001,0xca,3/1,03,?;?;291;257,control_o_glifo_no_certificado
+talk00.dat,1044,2820001,0x8b,3/1,03,148;?;?;236,control_o_glifo_no_certificado
+talk00.dat,1045,2821001,0xae,3/1,03,148;?;?;236,control_o_glifo_no_certificado
+talk00.dat,1046,2822001,0xbc,3/1,03,?;284;?;130,control_o_glifo_no_certificado
+talk00.dat,1047,2823001,0xca,3/1,03,?;284;?;130,control_o_glifo_no_certificado
+talk00.dat,1048,2830001,0xa8,3/2,03,148;?;?;249;236,control_o_glifo_no_certificado
+talk00.dat,1049,2831001,0xcb,3/2,03,148;?;?;249;236,control_o_glifo_no_certificado
+talk00.dat,1050,2832001,0xd9,3/2,03,?;220;?;249;236,control_o_glifo_no_certificado
+talk00.dat,1051,2833001,0xe7,3/2,03,?;220;?;249;236,control_o_glifo_no_certificado
+talk00.dat,1052,2840001,0x7e,3/2,03,223;?;?;259;116,control_o_glifo_no_certificado
+talk00.dat,1052,2840001,0x125,3,02,126;?;?,control_o_glifo_no_certificado
+talk00.dat,1053,2841001,0x93,3/2,03,223;?;?;259;116,control_o_glifo_no_certificado
+talk00.dat,1053,2841001,0x13a,3,02,126;?;?,control_o_glifo_no_certificado
+talk00.dat,1054,2842001,0x9a,3/2,03,223;?;262;?;216,control_o_glifo_no_certificado
+talk00.dat,1054,2842001,0x147,3,02,126;?;?,control_o_glifo_no_certificado
+talk00.dat,1055,2843001,0x9a,3/2,03,223;?;262;?;216,control_o_glifo_no_certificado
+talk00.dat,1055,2843001,0x147,3,02,126;?;?,control_o_glifo_no_certificado
+talk00.dat,1080,2900001,0x1c,3/3/3/2,03,263;227;281;282;106;61;130;?;?;277;67,control_o_glifo_no_certificado
+talk00.dat,1081,2900002,0x1c,3/3/3/2,03,263;227;281;282;106;61;130;?;?;277;67,control_o_glifo_no_certificado
+talk00.dat,1082,2901001,0x1c,3/3/3/3/2,03,263;227;281;252;243;274;246;106;61;130;?;?;277;67,control_o_glifo_no_certificado
+talk00.dat,1083,2901002,0x1c,3/3/3/3/2,03,263;227;281;252;243;274;246;106;61;130;?;?;277;67,control_o_glifo_no_certificado
+talk00.dat,1084,2902001,0x1c,3/3/3/3/2,03,263;227;281;244;290;278;297;272;101;?;?;174;277;67,control_o_glifo_no_certificado
+talk00.dat,1085,2902002,0x1c,3/3/3/3/2,03,263;227;281;244;290;278;297;272;101;?;?;174;277;67,control_o_glifo_no_certificado
+talk00.dat,1086,2903001,0x1c,3/3/3/3/3/1,03,263;227;281;252;243;248;289;279;237;106;101;?;?;174;277;67,control_o_glifo_no_certificado
+talk00.dat,1087,2903002,0x1c,3/3/3/3/3/1,03,263;227;281;252;243;248;289;279;237;106;101;?;?;174;277;67,control_o_glifo_no_certificado
+talk00.dat,1088,2910001,0x1c,3/3/3/3/3,03,263;227;281;269;271;278;241;61;130;?;250;270;288;274;71,control_o_glifo_no_certificado
+talk00.dat,1089,2911001,0x1c,3/3/3/3/3/3,03,263;227;281;252;243;274;233;271;278;241;61;130;?;250;270;288;274;71,control_o_glifo_no_certificado
+talk00.dat,1090,2912001,0x1c,3/3/3/3/3/3,03,263;227;281;244;290;278;297;282;281;285;124;101;?;?;274;276;269;175,control_o_glifo_no_certificado
+talk00.dat,1091,2913001,0x1c,3/3/3/3/3/3/1,03,263;227;281;252;243;248;289;279;247;285;273;241;101;?;?;274;276;269;175,control_o_glifo_no_certificado
+talk00.dat,1092,2920001,0x1c,3/3/3/3/3,03,263;227;281;255;296;270;292;124;61;130;?;?;276;259;115,control_o_glifo_no_certificado
+talk00.dat,1093,2921001,0x1c,3/3/3/3/3/3,03,263;227;281;252;243;274;289;270;286;250;106;61;130;?;?;276;259;115,control_o_glifo_no_certificado
+talk00.dat,1094,2922001,0x1c,3/3/3/3/3/2,03,263;227;281;244;290;278;297;268;269;274;292;61;?;284;?;235;293,control_o_glifo_no_certificado
+talk00.dat,1095,2923001,0x1c,3/3/3/3/3/3/1,03,263;227;281;252;243;248;289;279;280;270;286;250;106;101;?;237;?;235;293,control_o_glifo_no_certificado
+talk00.dat,1096,2930001,0x1c,3/3/3/3/3/3/1,03,222;299;281;249;257;274;283;296;294;253;192;61;130;?;?;249;279;277;94,control_o_glifo_no_certificado
+talk00.dat,1097,2931001,0x1c,3/3/3/3/3/3/3/1,03,222;299;281;252;243;274;248;286;228;265;296;294;253;192;61;130;?;?;249;279;277;94,control_o_glifo_no_certificado
+talk00.dat,1098,2932001,0x1c,3/3/3/3/3/3/3/1,03,222;299;281;244;290;278;297;268;279;251;288;288;288;237;106;101;?;282;?;253;269;241,control_o_glifo_no_certificado
+talk00.dat,1099,2933001,0x1c,3/3/3/3/3/3/3/2,03,222;299;281;252;243;248;289;279;239;286;228;296;291;294;253;192;101;?;282;?;253;269;241,control_o_glifo_no_certificado
+talk00.dat,1100,2940001,0x1c,3/3/3/3/3/2,03,282;265;243;270;295;239;237;201;99;171;?;?;259;277;261;291;121,control_o_glifo_no_certificado
+talk00.dat,1100,2940001,0x12c,3/1,03,126;?;?;92,control_o_glifo_no_certificado
+talk00.dat,1101,2941001,0x1c,3/3/3/3/3/3/1,03,282;265;243;270;295;239;261;276;254;201;99;171;?;?;259;277;261;291;121,control_o_glifo_no_certificado
+talk00.dat,1101,2941001,0x13b,3/1,03,126;?;?;92,control_o_glifo_no_certificado
+talk00.dat,1102,2942001,0x1c,3/3/3/3/3/3/2,03,282;265;243;270;295;239;296;256;260;228;152;99;171;?;262;?;286;266;279;219,control_o_glifo_no_certificado
+talk00.dat,1102,2942001,0x148,3/1,03,126;?;?;92,control_o_glifo_no_certificado
+talk00.dat,1103,2943001,0x1c,3/3/3/3/3/3/1,03,282;265;243;270;295;239;265;294;242;275;99;171;?;262;?;286;266;279;219,control_o_glifo_no_certificado
+talk00.dat,1103,2943001,0x141,3/1,03,126;?;?;92,control_o_glifo_no_certificado
+talk00.dat,1128,2904001,0x1c,3/3/3/2,03,263;227;281;282;106;61;130;?;?;277;67,control_o_glifo_no_certificado
+talk00.dat,1129,2904002,0x1c,3/3/3/2,03,263;227;281;282;106;61;130;?;?;277;67,control_o_glifo_no_certificado
+talk00.dat,1130,2905001,0x1c,3/3/3/3/2,03,263;227;281;252;243;274;246;106;61;130;?;?;277;67,control_o_glifo_no_certificado
+talk00.dat,1131,2905002,0x1c,3/3/3/3/2,03,263;227;281;252;243;274;246;106;61;130;?;?;277;67,control_o_glifo_no_certificado
+talk00.dat,1132,2906001,0x1c,3/3/3/3/2,03,263;227;281;244;290;278;297;272;101;?;?;174;277;67,control_o_glifo_no_certificado
+talk00.dat,1133,2906002,0x1c,3/3/3/3/2,03,263;227;281;244;290;278;297;272;101;?;?;174;277;67,control_o_glifo_no_certificado
+talk00.dat,1134,2907001,0x1c,3/3/3/3/3/1,03,263;227;281;252;243;248;289;279;237;106;101;?;?;174;277;67,control_o_glifo_no_certificado
+talk00.dat,1135,2907002,0x1c,3/3/3/3/3/1,03,263;227;281;252;243;248;289;279;237;106;101;?;?;174;277;67,control_o_glifo_no_certificado
+talk00.dat,1136,2914001,0x1c,3/3/3/3/3,03,263;227;281;269;271;278;241;61;130;?;250;270;288;274;71,control_o_glifo_no_certificado
+talk00.dat,1137,2915001,0x1c,3/3/3/3/3/3,03,263;227;281;252;243;274;233;271;278;241;61;130;?;250;270;288;274;71,control_o_glifo_no_certificado
+talk00.dat,1138,2916001,0x1c,3/3/3/3/3/3,03,263;227;281;244;290;278;297;282;281;285;124;101;?;?;274;276;269;175,control_o_glifo_no_certificado
+talk00.dat,1139,2917001,0x1c,3/3/3/3/3/3/1,03,263;227;281;252;243;248;289;279;247;285;273;241;101;?;?;274;276;269;175,control_o_glifo_no_certificado
+talk00.dat,1140,2924001,0x1c,3/3/3/3/3,03,263;227;281;255;296;270;292;124;61;130;?;?;276;259;115,control_o_glifo_no_certificado
+talk00.dat,1141,2925001,0x1c,3/3/3/3/3/3,03,263;227;281;252;243;274;289;270;286;250;106;61;130;?;?;276;259;115,control_o_glifo_no_certificado
+talk00.dat,1142,2926001,0x1c,3/3/3/3/3/2,03,263;227;281;244;290;278;297;268;269;274;292;61;?;284;?;235;293,control_o_glifo_no_certificado
+talk00.dat,1143,2927001,0x1c,3/3/3/3/3/3/1,03,263;227;281;252;243;248;289;279;280;270;286;250;106;101;?;237;?;235;293,control_o_glifo_no_certificado
+talk00.dat,1144,2934001,0x1c,3/3/3/3/3/3/1,03,222;299;281;249;257;274;283;296;294;253;192;61;130;?;?;249;279;277;94,control_o_glifo_no_certificado
+talk00.dat,1145,2935001,0x1c,3/3/3/3/3/3/3/1,03,222;299;281;252;243;274;248;286;228;265;296;294;253;192;61;130;?;?;249;279;277;94,control_o_glifo_no_certificado
+talk00.dat,1146,2936001,0x1c,3/3/3/3/3/3/3/1,03,222;299;281;244;290;278;297;268;279;251;288;288;288;237;106;101;?;282;?;253;269;241,control_o_glifo_no_certificado
+talk00.dat,1147,2937001,0x1c,3/3/3/3/3/3/3/2,03,222;299;281;252;243;248;289;279;239;286;228;296;291;294;253;192;101;?;282;?;253;269;241,control_o_glifo_no_certificado
+talk00.dat,1148,2944001,0x1c,3/3/3/3/3/2,03,282;265;243;270;295;239;237;201;99;171;?;?;259;277;261;291;121,control_o_glifo_no_certificado
+talk00.dat,1148,2944001,0x12c,3/1,03,126;?;?;92,control_o_glifo_no_certificado
+talk00.dat,1149,2945001,0x1c,3/3/3/3/3/3/1,03,282;265;243;270;295;239;261;276;254;201;99;171;?;?;259;277;261;291;121,control_o_glifo_no_certificado
+talk00.dat,1149,2945001,0x13b,3/1,03,126;?;?;92,control_o_glifo_no_certificado
+talk00.dat,1150,2946001,0x1c,3/3/3/3/3/3/2,03,282;265;243;270;295;239;296;256;260;228;152;99;171;?;262;?;286;266;279;219,control_o_glifo_no_certificado
+talk00.dat,1150,2946001,0x148,3/1,03,126;?;?;92,control_o_glifo_no_certificado
+talk00.dat,1151,2947001,0x1c,3/3/3/3/3/3/1,03,282;265;243;270;295;239;265;294;242;275;99;171;?;262;?;286;266;279;219,control_o_glifo_no_certificado
+talk00.dat,1151,2947001,0x141,3/1,03,126;?;?;92,control_o_glifo_no_certificado
+talk00.dat,1469,4800008,0x4e,3,03,280;?;?,control_o_glifo_no_certificado
+talk00.dat,1588,1406,0x186,2/2,03,15;296;129;15,pagina_intermedia_incompleta
+talk00.dat,1657,1441,0x1d8,4,03,283;72;15;15,grupo_con_mas_de_tres_filas
+talk00.dat,1715,1471,0x2a,3,03,61;?;169,control_o_glifo_no_certificado
+talk00.dat,1717,1472,0x2a,3,03,64;?;191,control_o_glifo_no_certificado
+talk00.dat,1719,1473,0x2a,3,03,64;?;169,control_o_glifo_no_certificado
+talk00.dat,1721,1474,0x2a,3,03,64;?;191,control_o_glifo_no_certificado
+talk00.dat,1723,1475,0x2a,3,03,64;?;169,control_o_glifo_no_certificado
+talk00.dat,1725,1476,0x2a,3,03,64;?;191,control_o_glifo_no_certificado
+talk00.dat,1727,1477,0x2a,3,03,64;?;169,control_o_glifo_no_certificado
+talk00.dat,1729,1478,0x2a,3,03,64;?;191,control_o_glifo_no_certificado
+talk00.dat,1731,1479,0x2a,3,03,64;?;169,control_o_glifo_no_certificado
+talk00.dat,1733,1480,0x2a,3,03,64;?;191,control_o_glifo_no_certificado
+talk00.dat,1735,1481,0x2a,3,03,61;?;169,control_o_glifo_no_certificado
+talk00.dat,1737,1482,0x2a,3,03,64;?;191,control_o_glifo_no_certificado
+talk00.dat,1739,1483,0x2a,3,03,64;?;169,control_o_glifo_no_certificado
+talk00.dat,1741,1484,0x2a,3,03,64;?;191,control_o_glifo_no_certificado
+talk00.dat,1743,1485,0x2a,3,03,64;?;169,control_o_glifo_no_certificado
+talk00.dat,1745,1486,0x2a,3,03,64;?;191,control_o_glifo_no_certificado
+talk06_jp.dat,187,2002056,0x1c,2/2/2/2,09,262;246;257;292;285;284;289;52,pagina_intermedia_incompleta
+talk06_jp.dat,858,2002446,0x6a,2/2,03,281;290;38;15,pagina_intermedia_incompleta
+talk06_jp.dat,883,2002701,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk06_jp.dat,884,2002702,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk06_jp.dat,885,2002703,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk06_jp.dat,886,2002704,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk06_jp.dat,887,2002706,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk06_jp.dat,888,2002705,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk06_jp.dat,889,2002708,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk06_jp.dat,889,2002708,0x1da,1,0c,?,control_o_glifo_no_certificado
+talk06_jp.dat,890,2002707,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk06_jp.dat,890,2002707,0x20c,1,0c,?,control_o_glifo_no_certificado
+talk06_jp.dat,892,2002709,0x102,1,0c,?,control_o_glifo_no_certificado
+talk06_jp.dat,893,2002709,0x128,1,0c,?,control_o_glifo_no_certificado
+talk06_jp.dat,894,2002710,0x102,1,0c,?,control_o_glifo_no_certificado
+talk06_jp.dat,895,2002710,0x128,1,0c,?,control_o_glifo_no_certificado
+talk06_jp.dat,897,2002721,0x20,3/3/3/3/3/3/3/2,03,287;272;259;250;272;255;292;267;312;284;?;243;251;230;282;275;281;285;270;292;294;280;252,control_o_glifo_no_certificado
+talk06_jp.dat,901,2002725,0x20,3/3/3/3/3/3/3/1,03,274;262;266;247;259;?;?;277;?;271;?;?;?;273;289;294;250;255;261;229;249;230,control_o_glifo_no_certificado
+talk06_jp.dat,910,2002733,0x20,3/3/3/3/3/3/3/3/3/3/3/3/2,03,289;271;222;261;?;296;288;283;283;291;278;260;265;286;255;290;268;?;285;279;286;255;282;287;281;288;264;?;267;265;218;243;276;257;251;277;285;147,control_o_glifo_no_certificado
+talk06_jp.dat,920,601,0x35c,1,0b,?,control_o_glifo_no_certificado
+talk06_jp.dat,922,602,0x862,1,0b,?,control_o_glifo_no_certificado
+talk06_jp.dat,926,604,0x227,1,07,?,control_o_glifo_no_certificado
+talk06_jp.dat,940,611,0x76,1,0b,?,control_o_glifo_no_certificado
+talk10_jp.dat,187,2002056,0x1c,2/2/2/2,09,262;246;257;292;285;284;289;52,pagina_intermedia_incompleta
+talk10_jp.dat,858,2002446,0x6a,2/2,03,281;290;38;15,pagina_intermedia_incompleta
+talk10_jp.dat,883,2002701,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk10_jp.dat,884,2002702,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk10_jp.dat,885,2002703,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk10_jp.dat,886,2002704,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk10_jp.dat,887,2002706,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk10_jp.dat,888,2002705,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk10_jp.dat,889,2002708,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk10_jp.dat,889,2002708,0x1da,1,0c,?,control_o_glifo_no_certificado
+talk10_jp.dat,890,2002707,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk10_jp.dat,890,2002707,0x20c,1,0c,?,control_o_glifo_no_certificado
+talk10_jp.dat,892,2002709,0x102,1,0c,?,control_o_glifo_no_certificado
+talk10_jp.dat,893,2002709,0x128,1,0c,?,control_o_glifo_no_certificado
+talk10_jp.dat,894,2002710,0x102,1,0c,?,control_o_glifo_no_certificado
+talk10_jp.dat,895,2002710,0x128,1,0c,?,control_o_glifo_no_certificado
+talk10_jp.dat,897,2002721,0x20,3/3/3/3/3/3/3/2,03,287;272;259;250;272;255;292;267;312;284;?;243;251;230;282;275;281;285;270;292;294;280;252,control_o_glifo_no_certificado
+talk10_jp.dat,901,2002725,0x20,3/3/3/3/3/3/3/1,03,274;262;266;247;259;?;?;277;?;271;?;?;?;273;289;294;250;255;261;229;249;230,control_o_glifo_no_certificado
+talk10_jp.dat,910,2002733,0x20,3/3/3/3/3/3/3/3/3/3/3/3/2,03,289;271;222;261;?;296;288;283;283;291;278;260;265;286;255;290;268;?;285;279;286;255;282;287;281;288;264;?;267;265;218;243;276;257;251;277;285;147,control_o_glifo_no_certificado
+talk10_jp.dat,930,1006,0x33,1,0b,?,control_o_glifo_no_certificado
+talk10_jp.dat,930,1006,0x6c2,1,0b,?,control_o_glifo_no_certificado
+talk10_jp.dat,938,1010,0x33,1,0b,?,control_o_glifo_no_certificado
+talk09_jp.dat,187,2002056,0x1c,2/2/2/2,09,262;246;257;292;285;284;289;52,pagina_intermedia_incompleta
+talk09_jp.dat,858,2002446,0x6a,2/2,03,281;290;38;15,pagina_intermedia_incompleta
+talk09_jp.dat,883,2002701,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk09_jp.dat,884,2002702,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk09_jp.dat,885,2002703,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk09_jp.dat,886,2002704,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk09_jp.dat,887,2002706,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk09_jp.dat,888,2002705,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk09_jp.dat,889,2002708,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk09_jp.dat,889,2002708,0x1da,1,0c,?,control_o_glifo_no_certificado
+talk09_jp.dat,890,2002707,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk09_jp.dat,890,2002707,0x20c,1,0c,?,control_o_glifo_no_certificado
+talk09_jp.dat,892,2002709,0x102,1,0c,?,control_o_glifo_no_certificado
+talk09_jp.dat,893,2002709,0x128,1,0c,?,control_o_glifo_no_certificado
+talk09_jp.dat,894,2002710,0x102,1,0c,?,control_o_glifo_no_certificado
+talk09_jp.dat,895,2002710,0x128,1,0c,?,control_o_glifo_no_certificado
+talk09_jp.dat,897,2002721,0x20,3/3/3/3/3/3/3/2,03,287;272;259;250;272;255;292;267;312;284;?;243;251;230;282;275;281;285;270;292;294;280;252,control_o_glifo_no_certificado
+talk09_jp.dat,901,2002725,0x20,3/3/3/3/3/3/3/1,03,274;262;266;247;259;?;?;277;?;271;?;?;?;273;289;294;250;255;261;229;249;230,control_o_glifo_no_certificado
+talk09_jp.dat,910,2002733,0x20,3/3/3/3/3/3/3/3/3/3/3/3/2,03,289;271;222;261;?;296;288;283;283;291;278;260;265;286;255;290;268;?;285;279;286;255;282;287;281;288;264;?;267;265;218;243;276;257;251;277;285;147,control_o_glifo_no_certificado
+talk09_jp.dat,924,903,0xad,1,0b,?,control_o_glifo_no_certificado
+talk09_jp.dat,926,904,0x33,1,0b,?,control_o_glifo_no_certificado
+talk09_jp.dat,930,906,0x1a,1,0b,?,control_o_glifo_no_certificado
+talk08_jp.dat,187,2002056,0x1c,2/2/2/2,09,262;246;257;292;285;284;289;52,pagina_intermedia_incompleta
+talk08_jp.dat,858,2002446,0x6a,2/2,03,281;290;38;15,pagina_intermedia_incompleta
+talk08_jp.dat,883,2002701,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk08_jp.dat,884,2002702,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk08_jp.dat,885,2002703,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk08_jp.dat,886,2002704,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk08_jp.dat,887,2002706,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk08_jp.dat,888,2002705,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk08_jp.dat,889,2002708,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk08_jp.dat,889,2002708,0x1da,1,0c,?,control_o_glifo_no_certificado
+talk08_jp.dat,890,2002707,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk08_jp.dat,890,2002707,0x20c,1,0c,?,control_o_glifo_no_certificado
+talk08_jp.dat,892,2002709,0x102,1,0c,?,control_o_glifo_no_certificado
+talk08_jp.dat,893,2002709,0x128,1,0c,?,control_o_glifo_no_certificado
+talk08_jp.dat,894,2002710,0x102,1,0c,?,control_o_glifo_no_certificado
+talk08_jp.dat,895,2002710,0x128,1,0c,?,control_o_glifo_no_certificado
+talk08_jp.dat,897,2002721,0x20,3/3/3/3/3/3/3/2,03,287;272;259;250;272;255;292;267;312;284;?;243;251;230;282;275;281;285;270;292;294;280;252,control_o_glifo_no_certificado
+talk08_jp.dat,901,2002725,0x20,3/3/3/3/3/3/3/1,03,274;262;266;247;259;?;?;277;?;271;?;?;?;273;289;294;250;255;261;229;249;230,control_o_glifo_no_certificado
+talk08_jp.dat,910,2002733,0x20,3/3/3/3/3/3/3/3/3/3/3/3/2,03,289;271;222;261;?;296;288;283;283;291;278;260;265;286;255;290;268;?;285;279;286;255;282;287;281;288;264;?;267;265;218;243;276;257;251;277;285;147,control_o_glifo_no_certificado
+talk08_jp.dat,920,801,0x33,1,0b,?,control_o_glifo_no_certificado
+talk08_jp.dat,920,801,0x26e,1,0b,?,control_o_glifo_no_certificado
+talk08_jp.dat,920,801,0x32c,1,0b,?,control_o_glifo_no_certificado
+talk08_jp.dat,920,801,0x371,1,0b,?,control_o_glifo_no_certificado
+talk08_jp.dat,922,802,0x33,1,0b,?,control_o_glifo_no_certificado
+talk08_jp.dat,926,804,0xaf,1,0b,?,control_o_glifo_no_certificado
+talk08_jp.dat,932,805,0x33,1,0b,?,control_o_glifo_no_certificado
+talk08_jp.dat,932,805,0x244,1,0b,?,control_o_glifo_no_certificado
+talk08_jp.dat,934,806,0x23e,1,0b,?,control_o_glifo_no_certificado
+talk17_jp.dat,402,2003710,0x130,1,0c,?,control_o_glifo_no_certificado
+talk17_jp.dat,403,2003710,0x130,1,0c,?,control_o_glifo_no_certificado
+talk17_jp.dat,404,2003710,0x130,1,0c,?,control_o_glifo_no_certificado
+talk17_jp.dat,404,2003710,0x1ee,1,0c,?,control_o_glifo_no_certificado
+talk17_jp.dat,405,2003710,0x130,1,0c,?,control_o_glifo_no_certificado
+talk17_jp.dat,405,2003710,0x220,1,0c,?,control_o_glifo_no_certificado
+talk17_jp.dat,407,2003728,0x116,1,0c,?,control_o_glifo_no_certificado
+talk17_jp.dat,408,2003728,0x13c,1,0c,?,control_o_glifo_no_certificado
+talk17_jp.dat,409,2003721,0x20,3/3/3/3/3/3/3/2,03,287;272;259;250;272;255;292;267;312;284;?;243;251;230;282;275;281;285;270;292;294;280;252,control_o_glifo_no_certificado
+talk17_jp.dat,413,2003725,0x20,3/3/3/3/3/3/3/1,03,274;262;266;247;259;?;?;277;?;271;?;?;?;273;289;294;250;255;261;229;249;277,control_o_glifo_no_certificado
+talk17_jp.dat,422,2003733,0x20,3/3/3/3/3/3/3/3/3/3/3/3/2,03,289;271;222;261;?;296;288;283;283;291;278;260;268;254;277;257;281;?;288;250;263;241;267;282;279;246;271;?;265;277;253;275;282;284;273;279;291;236,control_o_glifo_no_certificado
+talk17_jp.dat,447,1701,0xb0,2,02,261;?,control_o_glifo_no_certificado
+talk17_jp.dat,449,1702,0x76,2/2,03,243;282;287;121,pagina_intermedia_incompleta
+talk17_jp.dat,462,1725,0x12c,1/3,02,276;49;15;15,pagina_intermedia_incompleta
+talk20_jp.dat,402,2003710,0x130,1,0c,?,control_o_glifo_no_certificado
+talk20_jp.dat,403,2003710,0x130,1,0c,?,control_o_glifo_no_certificado
+talk20_jp.dat,404,2003710,0x130,1,0c,?,control_o_glifo_no_certificado
+talk20_jp.dat,404,2003710,0x1ee,1,0c,?,control_o_glifo_no_certificado
+talk20_jp.dat,405,2003710,0x130,1,0c,?,control_o_glifo_no_certificado
+talk20_jp.dat,405,2003710,0x220,1,0c,?,control_o_glifo_no_certificado
+talk20_jp.dat,407,2003728,0x116,1,0c,?,control_o_glifo_no_certificado
+talk20_jp.dat,408,2003728,0x13c,1,0c,?,control_o_glifo_no_certificado
+talk20_jp.dat,409,2003721,0x20,3/3/3/3/3/3/3/2,03,287;272;259;250;272;255;292;267;312;284;?;243;251;230;282;275;281;285;270;292;294;280;252,control_o_glifo_no_certificado
+talk20_jp.dat,413,2003725,0x20,3/3/3/3/3/3/3/1,03,274;262;266;247;259;?;?;277;?;271;?;?;?;273;289;294;250;255;261;229;249;277,control_o_glifo_no_certificado
+talk20_jp.dat,422,2003733,0x20,3/3/3/3/3/3/3/3/3/3/3/3/2,03,289;271;222;261;?;296;288;283;283;291;278;260;268;254;277;257;281;?;288;250;263;241;267;282;279;246;271;?;265;277;253;275;282;284;273;279;291;236,control_o_glifo_no_certificado
+talk20_jp.dat,453,2004,0xdc,1/3,03,265;39;15;15,pagina_intermedia_incompleta
+talk20_jp.dat,453,2004,0x3f6,2,03,302;?,control_o_glifo_no_certificado
+talk20_jp.dat,457,2006,0x6f,2,03,?;134,control_o_glifo_no_certificado
+talk20_jp.dat,457,2006,0x100,1/3,03,266;118;15;15,pagina_intermedia_incompleta
+talk20_jp.dat,457,2006,0x1d4,1/3,03,278;51;15;15,pagina_intermedia_incompleta
+talk20_jp.dat,457,2006,0x3d6,1/3,03,249;153;15;15,pagina_intermedia_incompleta
+talk20_jp.dat,457,2006,0x3fe,1/3,03,273;?;15;15,control_o_glifo_no_certificado;pagina_intermedia_incompleta
+talk20_jp.dat,459,2007,0x30,1/3,03,269;95;15;15,pagina_intermedia_incompleta
+talk20_jp.dat,459,2007,0x16a,1/3,03,257;32;15;15,pagina_intermedia_incompleta
+talk20_jp.dat,459,2007,0x278,1/3,03,265;231;15;15,pagina_intermedia_incompleta
+talk20_jp.dat,459,2007,0x386,1/3,03,237;?;15;15,control_o_glifo_no_certificado;pagina_intermedia_incompleta
+talk05_jp.dat,187,2002056,0x1c,2/2/2/2,09,262;246;257;292;285;284;289;52,pagina_intermedia_incompleta
+talk05_jp.dat,858,2002446,0x6a,2/2,03,281;290;38;15,pagina_intermedia_incompleta
+talk05_jp.dat,883,2002701,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk05_jp.dat,884,2002702,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk05_jp.dat,885,2002703,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk05_jp.dat,886,2002704,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk05_jp.dat,887,2002706,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk05_jp.dat,888,2002705,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk05_jp.dat,889,2002708,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk05_jp.dat,889,2002708,0x1da,1,0c,?,control_o_glifo_no_certificado
+talk05_jp.dat,890,2002707,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk05_jp.dat,890,2002707,0x20c,1,0c,?,control_o_glifo_no_certificado
+talk05_jp.dat,892,2002709,0x102,1,0c,?,control_o_glifo_no_certificado
+talk05_jp.dat,893,2002709,0x128,1,0c,?,control_o_glifo_no_certificado
+talk05_jp.dat,894,2002710,0x102,1,0c,?,control_o_glifo_no_certificado
+talk05_jp.dat,895,2002710,0x128,1,0c,?,control_o_glifo_no_certificado
+talk05_jp.dat,897,2002721,0x20,3/3/3/3/3/3/3/2,03,287;272;259;250;272;255;292;267;312;284;?;243;251;230;282;275;281;285;270;292;294;280;252,control_o_glifo_no_certificado
+talk05_jp.dat,901,2002725,0x20,3/3/3/3/3/3/3/1,03,274;262;266;247;259;?;?;277;?;271;?;?;?;273;289;294;250;255;261;229;249;230,control_o_glifo_no_certificado
+talk05_jp.dat,910,2002733,0x20,3/3/3/3/3/3/3/3/3/3/3/3/2,03,289;271;222;261;?;296;288;283;283;291;278;260;265;286;255;290;268;?;285;279;286;255;282;287;281;288;264;?;267;265;218;243;276;257;251;277;285;147,control_o_glifo_no_certificado
+talk18_jp.dat,402,2003710,0x130,1,0c,?,control_o_glifo_no_certificado
+talk18_jp.dat,403,2003710,0x130,1,0c,?,control_o_glifo_no_certificado
+talk18_jp.dat,404,2003710,0x130,1,0c,?,control_o_glifo_no_certificado
+talk18_jp.dat,404,2003710,0x1ee,1,0c,?,control_o_glifo_no_certificado
+talk18_jp.dat,405,2003710,0x130,1,0c,?,control_o_glifo_no_certificado
+talk18_jp.dat,405,2003710,0x220,1,0c,?,control_o_glifo_no_certificado
+talk18_jp.dat,407,2003728,0x116,1,0c,?,control_o_glifo_no_certificado
+talk18_jp.dat,408,2003728,0x13c,1,0c,?,control_o_glifo_no_certificado
+talk18_jp.dat,409,2003721,0x20,3/3/3/3/3/3/3/2,03,287;272;259;250;272;255;292;267;312;284;?;243;251;230;282;275;281;285;270;292;294;280;252,control_o_glifo_no_certificado
+talk18_jp.dat,413,2003725,0x20,3/3/3/3/3/3/3/1,03,274;262;266;247;259;?;?;277;?;271;?;?;?;273;289;294;250;255;261;229;249;277,control_o_glifo_no_certificado
+talk18_jp.dat,422,2003733,0x20,3/3/3/3/3/3/3/3/3/3/3/3/2,03,289;271;222;261;?;296;288;283;283;291;278;260;268;254;277;257;281;?;288;250;263;241;267;282;279;246;271;?;265;277;253;275;282;284;273;279;291;236,control_o_glifo_no_certificado
+talk18_jp.dat,453,1804,0x30,1/3,03,276;57;15;15,pagina_intermedia_incompleta
+talk18_jp.dat,455,1805,0x6e,1/3,03,292;60;15;15,pagina_intermedia_incompleta
+talk18_jp.dat,457,1806,0x6e,1/3,03,267;110;15;15,pagina_intermedia_incompleta
+talk18_jp.dat,457,1806,0x1f5,3,03,288;219;?,control_o_glifo_no_certificado
+talk18_jp.dat,459,1807,0x4f,1/3,03,284;88;15;15,pagina_intermedia_incompleta
+talk07_jp.dat,187,2002056,0x1c,2/2/2/2,09,262;246;257;292;285;284;289;52,pagina_intermedia_incompleta
+talk07_jp.dat,858,2002446,0x6a,2/2,03,281;290;38;15,pagina_intermedia_incompleta
+talk07_jp.dat,883,2002701,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk07_jp.dat,884,2002702,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk07_jp.dat,885,2002703,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk07_jp.dat,886,2002704,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk07_jp.dat,887,2002706,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk07_jp.dat,888,2002705,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk07_jp.dat,889,2002708,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk07_jp.dat,889,2002708,0x1da,1,0c,?,control_o_glifo_no_certificado
+talk07_jp.dat,890,2002707,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk07_jp.dat,890,2002707,0x20c,1,0c,?,control_o_glifo_no_certificado
+talk07_jp.dat,892,2002709,0x102,1,0c,?,control_o_glifo_no_certificado
+talk07_jp.dat,893,2002709,0x128,1,0c,?,control_o_glifo_no_certificado
+talk07_jp.dat,894,2002710,0x102,1,0c,?,control_o_glifo_no_certificado
+talk07_jp.dat,895,2002710,0x128,1,0c,?,control_o_glifo_no_certificado
+talk07_jp.dat,897,2002721,0x20,3/3/3/3/3/3/3/2,03,287;272;259;250;272;255;292;267;312;284;?;243;251;230;282;275;281;285;270;292;294;280;252,control_o_glifo_no_certificado
+talk07_jp.dat,901,2002725,0x20,3/3/3/3/3/3/3/1,03,274;262;266;247;259;?;?;277;?;271;?;?;?;273;289;294;250;255;261;229;249;230,control_o_glifo_no_certificado
+talk07_jp.dat,910,2002733,0x20,3/3/3/3/3/3/3/3/3/3/3/3/2,03,289;271;222;261;?;296;288;283;283;291;278;260;265;286;255;290;268;?;285;279;286;255;282;287;281;288;264;?;267;265;218;243;276;257;251;277;285;147,control_o_glifo_no_certificado
+talk07_jp.dat,920,701,0x1a,1,0b,?,control_o_glifo_no_certificado
+talk07_jp.dat,920,701,0x854,1,0b,?,control_o_glifo_no_certificado
+talk07_jp.dat,922,702,0x22,1,0b,?,control_o_glifo_no_certificado
+talk07_jp.dat,930,706,0x27,1,0b,?,control_o_glifo_no_certificado
+talk07_jp.dat,934,708,0x147,2/2,03,251;285;294;183,pagina_intermedia_incompleta
+talk11_jp.dat,187,2002056,0x1c,2/2/2/2,09,262;246;257;292;285;284;289;52,pagina_intermedia_incompleta
+talk11_jp.dat,858,2002446,0x6a,2/2,03,281;290;38;15,pagina_intermedia_incompleta
+talk11_jp.dat,883,2002701,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk11_jp.dat,884,2002702,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk11_jp.dat,885,2002703,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk11_jp.dat,886,2002704,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk11_jp.dat,887,2002706,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk11_jp.dat,888,2002705,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk11_jp.dat,889,2002708,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk11_jp.dat,889,2002708,0x1da,1,0c,?,control_o_glifo_no_certificado
+talk11_jp.dat,890,2002707,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk11_jp.dat,890,2002707,0x20c,1,0c,?,control_o_glifo_no_certificado
+talk11_jp.dat,892,2002709,0x102,1,0c,?,control_o_glifo_no_certificado
+talk11_jp.dat,893,2002709,0x128,1,0c,?,control_o_glifo_no_certificado
+talk11_jp.dat,894,2002710,0x102,1,0c,?,control_o_glifo_no_certificado
+talk11_jp.dat,895,2002710,0x128,1,0c,?,control_o_glifo_no_certificado
+talk11_jp.dat,897,2002721,0x20,3/3/3/3/3/3/3/2,03,287;272;259;250;272;255;292;267;312;284;?;243;251;230;282;275;281;285;270;292;294;280;252,control_o_glifo_no_certificado
+talk11_jp.dat,901,2002725,0x20,3/3/3/3/3/3/3/1,03,274;262;266;247;259;?;?;277;?;271;?;?;?;273;289;294;250;255;261;229;249;230,control_o_glifo_no_certificado
+talk11_jp.dat,910,2002733,0x20,3/3/3/3/3/3/3/3/3/3/3/3/2,03,289;271;222;261;?;296;288;283;283;291;278;260;265;286;255;290;268;?;285;279;286;255;282;287;281;288;264;?;267;265;218;243;276;257;251;277;285;147,control_o_glifo_no_certificado
+talk11_jp.dat,922,1102,0x2f,1,0b,?,control_o_glifo_no_certificado
+talk11_jp.dat,922,1102,0x148,1,0b,?,control_o_glifo_no_certificado
+talk11_jp.dat,924,1103,0x15b,1,0b,?,control_o_glifo_no_certificado
+talk11_jp.dat,932,1109,0x113,1,0b,?,control_o_glifo_no_certificado
+talk11_jp.dat,932,1109,0x8ed,1,0b,?,control_o_glifo_no_certificado
+talk11_jp.dat,940,1113,0x37,1,0b,?,control_o_glifo_no_certificado
+talk02_jp.dat,187,2002056,0x1c,2/2/2/2,09,262;246;257;292;285;284;289;52,pagina_intermedia_incompleta
+talk02_jp.dat,858,2002446,0x6a,2/2,03,281;290;38;15,pagina_intermedia_incompleta
+talk02_jp.dat,883,2002701,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk02_jp.dat,884,2002702,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk02_jp.dat,885,2002703,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk02_jp.dat,886,2002704,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk02_jp.dat,887,2002706,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk02_jp.dat,888,2002705,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk02_jp.dat,889,2002708,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk02_jp.dat,889,2002708,0x1da,1,0c,?,control_o_glifo_no_certificado
+talk02_jp.dat,890,2002707,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk02_jp.dat,890,2002707,0x20c,1,0c,?,control_o_glifo_no_certificado
+talk02_jp.dat,892,2002709,0x102,1,0c,?,control_o_glifo_no_certificado
+talk02_jp.dat,893,2002709,0x128,1,0c,?,control_o_glifo_no_certificado
+talk02_jp.dat,894,2002710,0x102,1,0c,?,control_o_glifo_no_certificado
+talk02_jp.dat,895,2002710,0x128,1,0c,?,control_o_glifo_no_certificado
+talk02_jp.dat,897,2002721,0x20,3/3/3/3/3/3/3/2,03,287;272;259;250;272;255;292;267;312;284;?;243;251;230;282;275;281;285;270;292;294;280;252,control_o_glifo_no_certificado
+talk02_jp.dat,901,2002725,0x20,3/3/3/3/3/3/3/1,03,274;262;266;247;259;?;?;277;?;271;?;?;?;273;289;294;250;255;261;229;249;230,control_o_glifo_no_certificado
+talk02_jp.dat,910,2002733,0x20,3/3/3/3/3/3/3/3/3/3/3/3/2,03,289;271;222;261;?;296;288;283;283;291;278;260;265;286;255;290;268;?;285;279;286;255;282;287;281;288;264;?;267;265;218;243;276;257;251;277;285;147,control_o_glifo_no_certificado
+talk19_jp.dat,402,2003710,0x130,1,0c,?,control_o_glifo_no_certificado
+talk19_jp.dat,403,2003710,0x130,1,0c,?,control_o_glifo_no_certificado
+talk19_jp.dat,404,2003710,0x130,1,0c,?,control_o_glifo_no_certificado
+talk19_jp.dat,404,2003710,0x1ee,1,0c,?,control_o_glifo_no_certificado
+talk19_jp.dat,405,2003710,0x130,1,0c,?,control_o_glifo_no_certificado
+talk19_jp.dat,405,2003710,0x220,1,0c,?,control_o_glifo_no_certificado
+talk19_jp.dat,407,2003728,0x116,1,0c,?,control_o_glifo_no_certificado
+talk19_jp.dat,408,2003728,0x13c,1,0c,?,control_o_glifo_no_certificado
+talk19_jp.dat,409,2003721,0x20,3/3/3/3/3/3/3/2,03,287;272;259;250;272;255;292;267;312;284;?;243;251;230;282;275;281;285;270;292;294;280;252,control_o_glifo_no_certificado
+talk19_jp.dat,413,2003725,0x20,3/3/3/3/3/3/3/1,03,274;262;266;247;259;?;?;277;?;271;?;?;?;273;289;294;250;255;261;229;249;277,control_o_glifo_no_certificado
+talk19_jp.dat,422,2003733,0x20,3/3/3/3/3/3/3/3/3/3/3/3/2,03,289;271;222;261;?;296;288;283;283;291;278;260;268;254;277;257;281;?;288;250;263;241;267;282;279;246;271;?;265;277;253;275;282;284;273;279;291;236,control_o_glifo_no_certificado
+talk19_jp.dat,457,1906,0x9f,1/3,03,272;82;15;15,pagina_intermedia_incompleta
+talk19_jp.dat,457,1906,0xf5,1/3,03,269;80;15;15,pagina_intermedia_incompleta
+talk19_jp.dat,457,1906,0x15c,1/3,03,295;15;15;15,pagina_intermedia_incompleta
+talk19_jp.dat,459,1907,0x155,1/3,03,276;111;15;15,pagina_intermedia_incompleta
+talk19_jp.dat,459,1907,0x199,3/1,03,283;280;283;?,control_o_glifo_no_certificado
+talk19_jp.dat,461,1908,0x165,1/3,03,274;42;15;15,pagina_intermedia_incompleta
+talk03_jp.dat,187,2002056,0x1c,2/2/2/2,09,262;246;257;292;285;284;289;52,pagina_intermedia_incompleta
+talk03_jp.dat,858,2002446,0x6a,2/2,03,281;290;38;15,pagina_intermedia_incompleta
+talk03_jp.dat,883,2002701,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk03_jp.dat,884,2002702,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk03_jp.dat,885,2002703,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk03_jp.dat,886,2002704,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk03_jp.dat,887,2002706,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk03_jp.dat,888,2002705,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk03_jp.dat,889,2002708,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk03_jp.dat,889,2002708,0x1da,1,0c,?,control_o_glifo_no_certificado
+talk03_jp.dat,890,2002707,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk03_jp.dat,890,2002707,0x20c,1,0c,?,control_o_glifo_no_certificado
+talk03_jp.dat,892,2002709,0x102,1,0c,?,control_o_glifo_no_certificado
+talk03_jp.dat,893,2002709,0x128,1,0c,?,control_o_glifo_no_certificado
+talk03_jp.dat,894,2002710,0x102,1,0c,?,control_o_glifo_no_certificado
+talk03_jp.dat,895,2002710,0x128,1,0c,?,control_o_glifo_no_certificado
+talk03_jp.dat,897,2002721,0x20,3/3/3/3/3/3/3/2,03,287;272;259;250;272;255;292;267;312;284;?;243;251;230;282;275;281;285;270;292;294;280;252,control_o_glifo_no_certificado
+talk03_jp.dat,901,2002725,0x20,3/3/3/3/3/3/3/1,03,274;262;266;247;259;?;?;277;?;271;?;?;?;273;289;294;250;255;261;229;249;230,control_o_glifo_no_certificado
+talk03_jp.dat,910,2002733,0x20,3/3/3/3/3/3/3/3/3/3/3/3/2,03,289;271;222;261;?;296;288;283;283;291;278;260;265;286;255;290;268;?;285;279;286;255;282;287;281;288;264;?;267;265;218;243;276;257;251;277;285;147,control_o_glifo_no_certificado
+talk03_jp.dat,920,301,0x1eb,1,0b,?,control_o_glifo_no_certificado
+talk03_jp.dat,922,302,0x6ba,1,0b,?,control_o_glifo_no_certificado
+talk03_jp.dat,932,307,0x281,1,07,?,control_o_glifo_no_certificado
+talk04_jp.dat,187,2002056,0x1c,2/2/2/2,09,262;246;257;292;285;284;289;52,pagina_intermedia_incompleta
+talk04_jp.dat,858,2002446,0x6a,2/2,03,281;290;38;15,pagina_intermedia_incompleta
+talk04_jp.dat,883,2002701,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk04_jp.dat,884,2002702,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk04_jp.dat,885,2002703,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk04_jp.dat,886,2002704,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk04_jp.dat,887,2002706,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk04_jp.dat,888,2002705,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk04_jp.dat,889,2002708,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk04_jp.dat,889,2002708,0x1da,1,0c,?,control_o_glifo_no_certificado
+talk04_jp.dat,890,2002707,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk04_jp.dat,890,2002707,0x20c,1,0c,?,control_o_glifo_no_certificado
+talk04_jp.dat,892,2002709,0x102,1,0c,?,control_o_glifo_no_certificado
+talk04_jp.dat,893,2002709,0x128,1,0c,?,control_o_glifo_no_certificado
+talk04_jp.dat,894,2002710,0x102,1,0c,?,control_o_glifo_no_certificado
+talk04_jp.dat,895,2002710,0x128,1,0c,?,control_o_glifo_no_certificado
+talk04_jp.dat,897,2002721,0x20,3/3/3/3/3/3/3/2,03,287;272;259;250;272;255;292;267;312;284;?;243;251;230;282;275;281;285;270;292;294;280;252,control_o_glifo_no_certificado
+talk04_jp.dat,901,2002725,0x20,3/3/3/3/3/3/3/1,03,274;262;266;247;259;?;?;277;?;271;?;?;?;273;289;294;250;255;261;229;249;230,control_o_glifo_no_certificado
+talk04_jp.dat,910,2002733,0x20,3/3/3/3/3/3/3/3/3/3/3/3/2,03,289;271;222;261;?;296;288;283;283;291;278;260;265;286;255;290;268;?;285;279;286;255;282;287;281;288;264;?;267;265;218;243;276;257;251;277;285;147,control_o_glifo_no_certificado
+talk04_jp.dat,922,402,0xac,1,0b,?,control_o_glifo_no_certificado
+talk04_jp.dat,932,407,0x15f,1,07,?,control_o_glifo_no_certificado
+talk12_jp.dat,187,2002056,0x1c,2/2/2/2,09,262;246;257;292;285;284;289;52,pagina_intermedia_incompleta
+talk12_jp.dat,858,2002446,0x6a,2/2,03,281;290;38;15,pagina_intermedia_incompleta
+talk12_jp.dat,883,2002701,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk12_jp.dat,884,2002702,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk12_jp.dat,885,2002703,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk12_jp.dat,886,2002704,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk12_jp.dat,887,2002706,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk12_jp.dat,888,2002705,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk12_jp.dat,889,2002708,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk12_jp.dat,889,2002708,0x1da,1,0c,?,control_o_glifo_no_certificado
+talk12_jp.dat,890,2002707,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk12_jp.dat,890,2002707,0x20c,1,0c,?,control_o_glifo_no_certificado
+talk12_jp.dat,892,2002709,0x102,1,0c,?,control_o_glifo_no_certificado
+talk12_jp.dat,893,2002709,0x128,1,0c,?,control_o_glifo_no_certificado
+talk12_jp.dat,894,2002710,0x102,1,0c,?,control_o_glifo_no_certificado
+talk12_jp.dat,895,2002710,0x128,1,0c,?,control_o_glifo_no_certificado
+talk12_jp.dat,897,2002721,0x20,3/3/3/3/3/3/3/2,03,287;272;259;250;272;255;292;267;312;284;?;243;251;230;282;275;281;285;270;292;294;280;252,control_o_glifo_no_certificado
+talk12_jp.dat,901,2002725,0x20,3/3/3/3/3/3/3/1,03,274;262;266;247;259;?;?;277;?;271;?;?;?;273;289;294;250;255;261;229;249;230,control_o_glifo_no_certificado
+talk12_jp.dat,910,2002733,0x20,3/3/3/3/3/3/3/3/3/3/3/3/2,03,289;271;222;261;?;296;288;283;283;291;278;260;265;286;255;290;268;?;285;279;286;255;282;287;281;288;264;?;267;265;218;243;276;257;251;277;285;147,control_o_glifo_no_certificado
+talk12_jp.dat,920,1201,0x391,1,0b,?,control_o_glifo_no_certificado
+talk12_jp.dat,920,1201,0x532,1,0b,?,control_o_glifo_no_certificado
+talk12_jp.dat,922,1202,0xc7,1,0b,?,control_o_glifo_no_certificado
+talk12_jp.dat,922,1202,0x245,1,0b,?,control_o_glifo_no_certificado
+talk12_jp.dat,924,1203,0x6d,1,0b,?,control_o_glifo_no_certificado
+talk12_jp.dat,924,1203,0x209,1,0b,?,control_o_glifo_no_certificado
+talk12_jp.dat,925,1203,0x6,1,0b,?,control_o_glifo_no_certificado
+talk12_jp.dat,926,1204,0xc3,1,0b,?,control_o_glifo_no_certificado
+talk12_jp.dat,926,1204,0x4af,1,0b,?,control_o_glifo_no_certificado
+talk12_jp.dat,936,1209,0x240,1,0b,?,control_o_glifo_no_certificado
+talk12_jp.dat,950,1216,0x55,1,03,?,control_o_glifo_no_certificado
+talk12_jp.dat,950,1216,0x82,1,03,?,control_o_glifo_no_certificado
+talk13_jp.dat,187,2002056,0x1c,2/2/2/2,09,262;246;257;292;285;284;289;52,pagina_intermedia_incompleta
+talk13_jp.dat,858,2002446,0x6a,2/2,03,281;290;38;15,pagina_intermedia_incompleta
+talk13_jp.dat,883,2002701,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk13_jp.dat,884,2002702,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk13_jp.dat,885,2002703,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk13_jp.dat,886,2002704,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk13_jp.dat,887,2002706,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk13_jp.dat,888,2002705,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk13_jp.dat,889,2002708,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk13_jp.dat,889,2002708,0x1da,1,0c,?,control_o_glifo_no_certificado
+talk13_jp.dat,890,2002707,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk13_jp.dat,890,2002707,0x20c,1,0c,?,control_o_glifo_no_certificado
+talk13_jp.dat,892,2002709,0x102,1,0c,?,control_o_glifo_no_certificado
+talk13_jp.dat,893,2002709,0x128,1,0c,?,control_o_glifo_no_certificado
+talk13_jp.dat,894,2002710,0x102,1,0c,?,control_o_glifo_no_certificado
+talk13_jp.dat,895,2002710,0x128,1,0c,?,control_o_glifo_no_certificado
+talk13_jp.dat,897,2002721,0x20,3/3/3/3/3/3/3/2,03,287;272;259;250;272;255;292;267;312;284;?;243;251;230;282;275;281;285;270;292;294;280;252,control_o_glifo_no_certificado
+talk13_jp.dat,901,2002725,0x20,3/3/3/3/3/3/3/1,03,274;262;266;247;259;?;?;277;?;271;?;?;?;273;289;294;250;255;261;229;249;230,control_o_glifo_no_certificado
+talk13_jp.dat,910,2002733,0x20,3/3/3/3/3/3/3/3/3/3/3/3/2,03,289;271;222;261;?;296;288;283;283;291;278;260;265;286;255;290;268;?;285;279;286;255;282;287;281;288;264;?;267;265;218;243;276;257;251;277;285;147,control_o_glifo_no_certificado
+talk13_jp.dat,920,1301,0x3e,1,0b,?,control_o_glifo_no_certificado
+talk13_jp.dat,932,1307,0x37,1,0b,?,control_o_glifo_no_certificado
+talk13_jp.dat,932,1307,0x362,1,0b,?,control_o_glifo_no_certificado
+talk01_jp.dat,187,2002056,0x1c,2/2/2/2,09,262;246;257;292;285;284;289;52,pagina_intermedia_incompleta
+talk01_jp.dat,858,2002446,0x6a,2/2,03,281;290;38;15,pagina_intermedia_incompleta
+talk01_jp.dat,883,2002701,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk01_jp.dat,884,2002702,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk01_jp.dat,885,2002703,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk01_jp.dat,886,2002704,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk01_jp.dat,887,2002706,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk01_jp.dat,888,2002705,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk01_jp.dat,889,2002708,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk01_jp.dat,889,2002708,0x1da,1,0c,?,control_o_glifo_no_certificado
+talk01_jp.dat,890,2002707,0x11c,1,0c,?,control_o_glifo_no_certificado
+talk01_jp.dat,890,2002707,0x20c,1,0c,?,control_o_glifo_no_certificado
+talk01_jp.dat,892,2002709,0x102,1,0c,?,control_o_glifo_no_certificado
+talk01_jp.dat,893,2002709,0x128,1,0c,?,control_o_glifo_no_certificado
+talk01_jp.dat,894,2002710,0x102,1,0c,?,control_o_glifo_no_certificado
+talk01_jp.dat,895,2002710,0x128,1,0c,?,control_o_glifo_no_certificado
+talk01_jp.dat,897,2002721,0x20,3/3/3/3/3/3/3/2,03,287;272;259;250;272;255;292;267;312;284;?;243;251;230;282;275;281;285;270;292;294;280;252,control_o_glifo_no_certificado
+talk01_jp.dat,901,2002725,0x20,3/3/3/3/3/3/3/1,03,274;262;266;247;259;?;?;277;?;271;?;?;?;273;289;294;250;255;261;229;249;230,control_o_glifo_no_certificado
+talk01_jp.dat,910,2002733,0x20,3/3/3/3/3/3/3/3/3/3/3/3/2,03,289;271;222;261;?;296;288;283;283;291;278;260;265;286;255;290;268;?;285;279;286;255;282;287;281;288;264;?;267;265;218;243;276;257;251;277;285;147,control_o_glifo_no_certificado
+talk01_jp.dat,946,110,0x123,1,07,?,control_o_glifo_no_certificado
+talk01_jp.dat,951,121,0x12c,3,03,250;?;138,control_o_glifo_no_certificado
+talk01_jp.dat,951,121,0x288,3,03,282;?;163,control_o_glifo_no_certificado
+DLC:DL_JP_00.EDAT (variante TALK),863,2690001,0x1c,3,03,283;?;229,control_o_glifo_no_certificado
+DLC:DL_JP_00.EDAT (variante TALK),952,2681011,0xe5,3/3/1,03,300;272;?;294;316;270;132,control_o_glifo_no_certificado
+DLC:DL_JP_00.EDAT (variante TALK),988,2800001,0x68,3,03,148;?;?,control_o_glifo_no_certificado
+DLC:DL_JP_00.EDAT (variante TALK),989,2800002,0x68,3,03,148;?;?,control_o_glifo_no_certificado
+DLC:DL_JP_00.EDAT (variante TALK),990,2801001,0x8b,3,03,148;?;?,control_o_glifo_no_certificado
+DLC:DL_JP_00.EDAT (variante TALK),991,2801002,0x8b,3,03,148;?;?,control_o_glifo_no_certificado
+DLC:DL_JP_00.EDAT (variante TALK),992,2802001,0x99,3,03,?;?;189,control_o_glifo_no_certificado
+DLC:DL_JP_00.EDAT (variante TALK),993,2802002,0x99,3,03,?;?;189,control_o_glifo_no_certificado
+DLC:DL_JP_00.EDAT (variante TALK),994,2803001,0xa7,3,03,?;?;189,control_o_glifo_no_certificado
+DLC:DL_JP_00.EDAT (variante TALK),995,2803002,0xa7,3,03,?;?;189,control_o_glifo_no_certificado
+DLC:DL_JP_00.EDAT (variante TALK),996,2810001,0x84,3/2,03,148;?;250;265;115,control_o_glifo_no_certificado
+DLC:DL_JP_00.EDAT (variante TALK),997,2811001,0xa7,3/2,03,148;?;250;265;115,control_o_glifo_no_certificado
+DLC:DL_JP_00.EDAT (variante TALK),998,2812001,0xbc,3/1,03,?;?;291;257,control_o_glifo_no_certificado
+DLC:DL_JP_00.EDAT (variante TALK),999,2813001,0xca,3/1,03,?;?;291;257,control_o_glifo_no_certificado
+DLC:DL_JP_00.EDAT (variante TALK),1000,2820001,0x8b,3/1,03,148;?;?;236,control_o_glifo_no_certificado
+DLC:DL_JP_00.EDAT (variante TALK),1001,2821001,0xae,3/1,03,148;?;?;236,control_o_glifo_no_certificado
+DLC:DL_JP_00.EDAT (variante TALK),1002,2822001,0xbc,3/1,03,?;284;?;130,control_o_glifo_no_certificado
+DLC:DL_JP_00.EDAT (variante TALK),1003,2823001,0xca,3/1,03,?;284;?;130,control_o_glifo_no_certificado
+DLC:DL_JP_00.EDAT (variante TALK),1004,2830001,0xa8,3/2,03,148;?;?;249;236,control_o_glifo_no_certificado
+DLC:DL_JP_00.EDAT (variante TALK),1005,2831001,0xcb,3/2,03,148;?;?;249;236,control_o_glifo_no_certificado
+DLC:DL_JP_00.EDAT (variante TALK),1006,2832001,0xd9,3/2,03,?;220;?;249;236,control_o_glifo_no_certificado
+DLC:DL_JP_00.EDAT (variante TALK),1007,2833001,0xe7,3/2,03,?;220;?;249;236,control_o_glifo_no_certificado
+DLC:DL_JP_00.EDAT (variante TALK),1008,2840001,0x7e,3/2,03,223;?;?;259;116,control_o_glifo_no_certificado
+DLC:DL_JP_00.EDAT (variante TALK),1008,2840001,0x125,3,02,126;?;?,control_o_glifo_no_certificado
+DLC:DL_JP_00.EDAT (variante TALK),1009,2841001,0x93,3/2,03,223;?;?;259;116,control_o_glifo_no_certificado
+DLC:DL_JP_00.EDAT (variante TALK),1009,2841001,0x13a,3,02,126;?;?,control_o_glifo_no_certificado
+DLC:DL_JP_00.EDAT (variante TALK),1010,2842001,0x9a,3/2,03,223;?;262;?;216,control_o_glifo_no_certificado
+DLC:DL_JP_00.EDAT (variante TALK),1010,2842001,0x147,3,02,126;?;?,control_o_glifo_no_certificado
+DLC:DL_JP_00.EDAT (variante TALK),1011,2843001,0x9a,3/2,03,223;?;262;?;216,control_o_glifo_no_certificado
+DLC:DL_JP_00.EDAT (variante TALK),1011,2843001,0x147,3,02,126;?;?,control_o_glifo_no_certificado
+DLC:DL_JP_00.EDAT (variante TALK),1036,2900001,0x1e2,3/2,03,148;?;?;306;96,control_o_glifo_no_certificado
+DLC:DL_JP_00.EDAT (variante TALK),1037,2900002,0x1e2,3/2,03,148;?;?;306;96,control_o_glifo_no_certificado
+DLC:DL_JP_00.EDAT (variante TALK),1038,2901001,0x30d,3/2,03,148;?;?;306;96,control_o_glifo_no_certificado
+DLC:DL_JP_00.EDAT (variante TALK),1039,2901002,0x30d,3/2,03,148;?;?;306;96,control_o_glifo_no_certificado
+DLC:DL_JP_00.EDAT (variante TALK),1040,2902001,0x311,3/2,03,148;?;?;306;96,control_o_glifo_no_certificado
+DLC:DL_JP_00.EDAT (variante TALK),1041,2902002,0x311,3/2,03,148;?;?;306;96,control_o_glifo_no_certificado
+DLC:DL_JP_00.EDAT (variante TALK),1042,2903001,0x3b6,3/2,03,148;?;?;306;96,control_o_glifo_no_certificado
+DLC:DL_JP_00.EDAT (variante TALK),1043,2903002,0x3b6,3/2,03,148;?;?;306;96,control_o_glifo_no_certificado
+DLC:DL_JP_00.EDAT (variante TALK),1044,2910001,0x2c3,3/3/1,03,148;?;278;280;317;324;210,control_o_glifo_no_certificado;ancho_mayor_320
+DLC:DL_JP_00.EDAT (variante TALK),1045,2911001,0x3f4,3/3/1,03,148;?;278;280;317;324;210,control_o_glifo_no_certificado;ancho_mayor_320
+DLC:DL_JP_00.EDAT (variante TALK),1046,2912001,0x3ba,3/3/1,03,148;?;278;280;317;324;210,control_o_glifo_no_certificado;ancho_mayor_320
+DLC:DL_JP_00.EDAT (variante TALK),1047,2913001,0x4cb,3/3/1,03,148;?;278;280;317;324;210,control_o_glifo_no_certificado;ancho_mayor_320
+DLC:DL_JP_00.EDAT (variante TALK),1048,2920001,0x351,3/3,03,148;?;?;294;303;178,control_o_glifo_no_certificado
+DLC:DL_JP_00.EDAT (variante TALK),1049,2921001,0x4a1,3/3,03,148;?;?;294;303;178,control_o_glifo_no_certificado
+DLC:DL_JP_00.EDAT (variante TALK),1050,2922001,0x462,3/3,03,148;?;?;294;303;178,control_o_glifo_no_certificado
+DLC:DL_JP_00.EDAT (variante TALK),1051,2923001,0x50f,3/3,03,148;?;?;294;303;178,control_o_glifo_no_certificado
+DLC:DL_JP_00.EDAT (variante TALK),1052,2930001,0x414,3/1,02,148;?;322;260,control_o_glifo_no_certificado;ancho_mayor_320
+DLC:DL_JP_00.EDAT (variante TALK),1053,2931001,0x529,3/1,02,148;?;322;260,control_o_glifo_no_certificado;ancho_mayor_320
+DLC:DL_JP_00.EDAT (variante TALK),1054,2932001,0x525,3/1,02,148;?;322;260,control_o_glifo_no_certificado;ancho_mayor_320
+DLC:DL_JP_00.EDAT (variante TALK),1055,2933001,0x608,3/1,02,148;?;322;260,control_o_glifo_no_certificado;ancho_mayor_320
+DLC:DL_JP_00.EDAT (variante TALK),1056,2940001,0x35d,3/3/2,03,316;139;?;?;302;300;316;36,control_o_glifo_no_certificado
+DLC:DL_JP_00.EDAT (variante TALK),1056,2940001,0x5ba,3,02,?;280;?,control_o_glifo_no_certificado
+DLC:DL_JP_00.EDAT (variante TALK),1057,2941001,0x452,3/3/2,03,316;139;?;?;302;300;316;36,control_o_glifo_no_certificado
+DLC:DL_JP_00.EDAT (variante TALK),1057,2941001,0x6af,3,02,?;280;?,control_o_glifo_no_certificado
+DLC:DL_JP_00.EDAT (variante TALK),1058,2942001,0x454,3/3/2,03,316;139;?;?;302;300;316;36,control_o_glifo_no_certificado
+DLC:DL_JP_00.EDAT (variante TALK),1058,2942001,0x6b1,3,02,?;280;?,control_o_glifo_no_certificado
+DLC:DL_JP_00.EDAT (variante TALK),1059,2943001,0x464,3/3/2,03,316;139;?;?;302;300;316;36,control_o_glifo_no_certificado
+DLC:DL_JP_00.EDAT (variante TALK),1059,2943001,0x6c1,3,02,?;280;?,control_o_glifo_no_certificado
+DLC:DL_JP_00.EDAT (variante TALK),1084,2904001,0x1a4,3/2,03,148;?;?;287;196,control_o_glifo_no_certificado
+DLC:DL_JP_00.EDAT (variante TALK),1085,2904002,0x1a4,3/2,03,148;?;?;287;196,control_o_glifo_no_certificado
+DLC:DL_JP_00.EDAT (variante TALK),1086,2905001,0x2df,3/2,03,148;?;?;287;196,control_o_glifo_no_certificado
+DLC:DL_JP_00.EDAT (variante TALK),1087,2905002,0x2df,3/2,03,148;?;?;287;196,control_o_glifo_no_certificado
+DLC:DL_JP_00.EDAT (variante TALK),1088,2906001,0x2d1,3/2,03,148;?;?;287;196,control_o_glifo_no_certificado
+DLC:DL_JP_00.EDAT (variante TALK),1089,2906002,0x2d1,3/2,03,148;?;?;287;196,control_o_glifo_no_certificado
+DLC:DL_JP_00.EDAT (variante TALK),1090,2907001,0x382,3/2,03,148;?;?;287;196,control_o_glifo_no_certificado
+DLC:DL_JP_00.EDAT (variante TALK),1091,2907002,0x382,3/2,03,148;?;?;287;196,control_o_glifo_no_certificado
+DLC:DL_JP_00.EDAT (variante TALK),1092,2914001,0x261,3/3/1,03,148;?;278;280;317;324;214,control_o_glifo_no_certificado;ancho_mayor_320
+DLC:DL_JP_00.EDAT (variante TALK),1093,2915001,0x382,3/3/1,03,148;?;278;280;317;324;214,control_o_glifo_no_certificado;ancho_mayor_320
+DLC:DL_JP_00.EDAT (variante TALK),1094,2916001,0x3a6,3/3/1,03,148;?;278;280;317;324;214,control_o_glifo_no_certificado;ancho_mayor_320
+DLC:DL_JP_00.EDAT (variante TALK),1095,2917001,0x3fa,3/3/1,03,148;?;278;280;317;324;214,control_o_glifo_no_certificado;ancho_mayor_320
+DLC:DL_JP_00.EDAT (variante TALK),1096,2924001,0x317,3/3,03,148;?;?;204;224;218,control_o_glifo_no_certificado
+DLC:DL_JP_00.EDAT (variante TALK),1097,2925001,0x48d,3/3,03,148;?;?;204;224;218,control_o_glifo_no_certificado
+DLC:DL_JP_00.EDAT (variante TALK),1098,2926001,0x44a,3/3,03,148;?;?;204;224;218,control_o_glifo_no_certificado
+DLC:DL_JP_00.EDAT (variante TALK),1099,2927001,0x4b7,3/3,03,148;?;?;204;224;218,control_o_glifo_no_certificado
+DLC:DL_JP_00.EDAT (variante TALK),1100,2934001,0x3f2,3/1,02,148;?;322;260,control_o_glifo_no_certificado;ancho_mayor_320
+DLC:DL_JP_00.EDAT (variante TALK),1101,2935001,0x50d,3/1,02,148;?;322;260,control_o_glifo_no_certificado;ancho_mayor_320
+DLC:DL_JP_00.EDAT (variante TALK),1102,2936001,0x4ef,3/1,02,148;?;322;260,control_o_glifo_no_certificado;ancho_mayor_320
+DLC:DL_JP_00.EDAT (variante TALK),1103,2937001,0x5ae,3/1,02,148;?;322;260,control_o_glifo_no_certificado;ancho_mayor_320
+DLC:DL_JP_00.EDAT (variante TALK),1104,2944001,0x38e,3/3/1,03,316;139;?;?;321;313;277,control_o_glifo_no_certificado;ancho_mayor_320
+DLC:DL_JP_00.EDAT (variante TALK),1104,2944001,0x5df,3,02,?;?;192,control_o_glifo_no_certificado
+DLC:DL_JP_00.EDAT (variante TALK),1105,2945001,0x493,3/3/1,03,316;139;?;?;321;313;277,control_o_glifo_no_certificado;ancho_mayor_320
+DLC:DL_JP_00.EDAT (variante TALK),1105,2945001,0x6e4,3,02,?;?;192,control_o_glifo_no_certificado
+DLC:DL_JP_00.EDAT (variante TALK),1106,2946001,0x497,3/3/1,03,316;139;?;?;321;313;277,control_o_glifo_no_certificado;ancho_mayor_320
+DLC:DL_JP_00.EDAT (variante TALK),1106,2946001,0x6e8,3,02,?;?;192,control_o_glifo_no_certificado
+DLC:DL_JP_00.EDAT (variante TALK),1107,2947001,0x493,3/3/1,03,316;139;?;?;321;313;277,control_o_glifo_no_certificado;ancho_mayor_320
+DLC:DL_JP_00.EDAT (variante TALK),1107,2947001,0x6e4,3,02,?;?;192,control_o_glifo_no_certificado
+DLC:DL_JP_00.EDAT (variante TALK),1425,4800008,0x4e,3,03,280;?;?,control_o_glifo_no_certificado
+DLC:DL_JP_00.EDAT (variante TALK),1544,1406,0x186,2/2,03,15;296;129;15,pagina_intermedia_incompleta
+DLC:DL_JP_00.EDAT (variante TALK),1613,1441,0x1d8,4,03,283;72;15;15,grupo_con_mas_de_tres_filas
+DLC:DL_JP_00.EDAT (variante TALK),1631,1450,0xdb8,2,03,321;?,control_o_glifo_no_certificado;ancho_mayor_320
+DLC:DL_JP_00.EDAT (variante TALK),1643,1451,0x2d6,1/3,03,252;83;15;15,pagina_intermedia_incompleta
+DLC:DL_JP_00.EDAT (variante TALK),1643,1451,0x3f1,1/3,03,319;69;15;15,pagina_intermedia_incompleta
+DLC:DL_JP_00.EDAT (variante TALK),1643,1451,0x84a,1/3,03,283;56;15;15,pagina_intermedia_incompleta
+DLC:DL_JP_00.EDAT (variante TALK),1643,1451,0xe52,1/3,03,276;57;15;15,pagina_intermedia_incompleta
+DLC:DL_JP_00.EDAT (variante TALK),1646,1453,0x31c,1/3,03,298;44;15;15,pagina_intermedia_incompleta
+DLC:DL_JP_00.EDAT (variante TALK),1648,1453,0x31c,1/3,03,298;44;15;15,pagina_intermedia_incompleta
+DLC:DL_JP_00.EDAT (variante TALK),1653,1472,0x4ab,1/3,03,270;125;15;15,pagina_intermedia_incompleta
+DLC:DL_JP_00.EDAT (variante TALK),1657,1454,0x5f5,2,03,307;?,control_o_glifo_no_certificado
+DLC:DL_JP_00.EDAT (variante TALK),1660,1473,0xdf,1/3,03,233;80;15;15,pagina_intermedia_incompleta
+DLC:DL_JP_00.EDAT (variante TALK),1667,1474,0xb8,1/3,03,256;66;15;15,pagina_intermedia_incompleta
+DLC:DL_JP_00.EDAT (variante TALK),1669,1474,0x363,1/3,03,311;54;15;15,pagina_intermedia_incompleta
+DLC:DL_JP_00.EDAT (variante TALK),1671,1474,0x3d8,1/3,03,311;54;15;15,pagina_intermedia_incompleta
+DLC:DL_JP_00.EDAT (variante TALK),1677,1456,0x6ad,1/3,03,302;62;15;15,pagina_intermedia_incompleta
+DLC:DL_JP_00.EDAT (variante TALK),1679,1456,0xf2c,1/3,03,302;62;15;15,pagina_intermedia_incompleta
+DLC:DL_JP_00.EDAT (variante TALK),1679,1456,0x1178,1/3,03,300;119;15;15,pagina_intermedia_incompleta
+DLC:DL_JP_00.EDAT (variante TALK),1684,1476,0xf4,1/3,03,277;74;15;15,pagina_intermedia_incompleta
+DLC:DL_JP_00.EDAT (variante TALK),1692,1478,0x95b,1/3,03,244;75;15;15,pagina_intermedia_incompleta
+DLC:DL_JP_00.EDAT (variante TALK),1697,1459,0xbd7,2,03,?;185,control_o_glifo_no_certificado
+DLC:DL_JP_00.EDAT (variante TALK),1702,1461,0x95e,1/3,03,278;49;15;15,pagina_intermedia_incompleta
+DLC:DL_JP_00.EDAT (variante TALK),1706,1462,0x440,1/3,03,313;224;15;15,pagina_intermedia_incompleta
+DLC:DL_JP_00.EDAT (variante TALK),1713,1464,0x58d,3,03,321;15;15,ancho_mayor_320
+DLC:DL_JP_00.EDAT (variante TALK),1719,1467,0x149,2,03,296;?,control_o_glifo_no_certificado
+DLC:DL_JP_00.EDAT (variante TALK),1724,1469,0xc55,1/3,03,306;64;15;15,pagina_intermedia_incompleta
+DLC:DL_JP_00.EDAT (variante TALK),1726,1470,0x6ce,1/3,03,311;31;15;15,pagina_intermedia_incompleta
+DLC:DL_JP_00.EDAT (variante TALK),1726,1470,0x750,3,03,321;15;15,ancho_mayor_320
+DLC:DL_JP_00.EDAT (variante TALK),1726,1470,0x10fe,1/3,03,309;126;15;15,pagina_intermedia_incompleta
+DLC:DL_JP_00.EDAT (variante TALK),1726,1470,0x11df,1/3,03,321;148;15;15,ancho_mayor_320;pagina_intermedia_incompleta
+DLC:DL_JP_00.EDAT (variante TALK),1726,1470,0x134f,1/3,03,242;109;15;15,pagina_intermedia_incompleta
+DLC:DL_JP_09.EDAT (variante TALK),863,2690001,0x1c,3,03,283;?;229,control_o_glifo_no_certificado
+DLC:DL_JP_09.EDAT (variante TALK),952,2681011,0xe5,3/3/1,03,300;272;?;294;316;270;132,control_o_glifo_no_certificado
+DLC:DL_JP_09.EDAT (variante TALK),988,2800001,0x68,3,03,148;?;?,control_o_glifo_no_certificado
+DLC:DL_JP_09.EDAT (variante TALK),989,2800002,0x68,3,03,148;?;?,control_o_glifo_no_certificado
+DLC:DL_JP_09.EDAT (variante TALK),990,2801001,0x8b,3,03,148;?;?,control_o_glifo_no_certificado
+DLC:DL_JP_09.EDAT (variante TALK),991,2801002,0x8b,3,03,148;?;?,control_o_glifo_no_certificado
+DLC:DL_JP_09.EDAT (variante TALK),992,2802001,0x99,3,03,?;?;189,control_o_glifo_no_certificado
+DLC:DL_JP_09.EDAT (variante TALK),993,2802002,0x99,3,03,?;?;189,control_o_glifo_no_certificado
+DLC:DL_JP_09.EDAT (variante TALK),994,2803001,0xa7,3,03,?;?;189,control_o_glifo_no_certificado
+DLC:DL_JP_09.EDAT (variante TALK),995,2803002,0xa7,3,03,?;?;189,control_o_glifo_no_certificado
+DLC:DL_JP_09.EDAT (variante TALK),996,2810001,0x84,3/2,03,148;?;250;265;115,control_o_glifo_no_certificado
+DLC:DL_JP_09.EDAT (variante TALK),997,2811001,0xa7,3/2,03,148;?;250;265;115,control_o_glifo_no_certificado
+DLC:DL_JP_09.EDAT (variante TALK),998,2812001,0xbc,3/1,03,?;?;291;257,control_o_glifo_no_certificado
+DLC:DL_JP_09.EDAT (variante TALK),999,2813001,0xca,3/1,03,?;?;291;257,control_o_glifo_no_certificado
+DLC:DL_JP_09.EDAT (variante TALK),1000,2820001,0x8b,3/1,03,148;?;?;236,control_o_glifo_no_certificado
+DLC:DL_JP_09.EDAT (variante TALK),1001,2821001,0xae,3/1,03,148;?;?;236,control_o_glifo_no_certificado
+DLC:DL_JP_09.EDAT (variante TALK),1002,2822001,0xbc,3/1,03,?;284;?;130,control_o_glifo_no_certificado
+DLC:DL_JP_09.EDAT (variante TALK),1003,2823001,0xca,3/1,03,?;284;?;130,control_o_glifo_no_certificado
+DLC:DL_JP_09.EDAT (variante TALK),1004,2830001,0xa8,3/2,03,148;?;?;249;236,control_o_glifo_no_certificado
+DLC:DL_JP_09.EDAT (variante TALK),1005,2831001,0xcb,3/2,03,148;?;?;249;236,control_o_glifo_no_certificado
+DLC:DL_JP_09.EDAT (variante TALK),1006,2832001,0xd9,3/2,03,?;220;?;249;236,control_o_glifo_no_certificado
+DLC:DL_JP_09.EDAT (variante TALK),1007,2833001,0xe7,3/2,03,?;220;?;249;236,control_o_glifo_no_certificado
+DLC:DL_JP_09.EDAT (variante TALK),1008,2840001,0x7e,3/2,03,223;?;?;259;116,control_o_glifo_no_certificado
+DLC:DL_JP_09.EDAT (variante TALK),1008,2840001,0x125,3,02,126;?;?,control_o_glifo_no_certificado
+DLC:DL_JP_09.EDAT (variante TALK),1009,2841001,0x93,3/2,03,223;?;?;259;116,control_o_glifo_no_certificado
+DLC:DL_JP_09.EDAT (variante TALK),1009,2841001,0x13a,3,02,126;?;?,control_o_glifo_no_certificado
+DLC:DL_JP_09.EDAT (variante TALK),1010,2842001,0x9a,3/2,03,223;?;262;?;216,control_o_glifo_no_certificado
+DLC:DL_JP_09.EDAT (variante TALK),1010,2842001,0x147,3,02,126;?;?,control_o_glifo_no_certificado
+DLC:DL_JP_09.EDAT (variante TALK),1011,2843001,0x9a,3/2,03,223;?;262;?;216,control_o_glifo_no_certificado
+DLC:DL_JP_09.EDAT (variante TALK),1011,2843001,0x147,3,02,126;?;?,control_o_glifo_no_certificado
+DLC:DL_JP_09.EDAT (variante TALK),1036,2900001,0x1e2,3/2,03,148;?;?;306;96,control_o_glifo_no_certificado
+DLC:DL_JP_09.EDAT (variante TALK),1037,2900002,0x1e2,3/2,03,148;?;?;306;96,control_o_glifo_no_certificado
+DLC:DL_JP_09.EDAT (variante TALK),1038,2901001,0x30d,3/2,03,148;?;?;306;96,control_o_glifo_no_certificado
+DLC:DL_JP_09.EDAT (variante TALK),1039,2901002,0x30d,3/2,03,148;?;?;306;96,control_o_glifo_no_certificado
+DLC:DL_JP_09.EDAT (variante TALK),1040,2902001,0x311,3/2,03,148;?;?;306;96,control_o_glifo_no_certificado
+DLC:DL_JP_09.EDAT (variante TALK),1041,2902002,0x311,3/2,03,148;?;?;306;96,control_o_glifo_no_certificado
+DLC:DL_JP_09.EDAT (variante TALK),1042,2903001,0x3b6,3/2,03,148;?;?;306;96,control_o_glifo_no_certificado
+DLC:DL_JP_09.EDAT (variante TALK),1043,2903002,0x3b6,3/2,03,148;?;?;306;96,control_o_glifo_no_certificado
+DLC:DL_JP_09.EDAT (variante TALK),1044,2910001,0x2c3,3/3/1,03,148;?;278;280;317;324;210,control_o_glifo_no_certificado;ancho_mayor_320
+DLC:DL_JP_09.EDAT (variante TALK),1045,2911001,0x3f4,3/3/1,03,148;?;278;280;317;324;210,control_o_glifo_no_certificado;ancho_mayor_320
+DLC:DL_JP_09.EDAT (variante TALK),1046,2912001,0x3ba,3/3/1,03,148;?;278;280;317;324;210,control_o_glifo_no_certificado;ancho_mayor_320
+DLC:DL_JP_09.EDAT (variante TALK),1047,2913001,0x4cb,3/3/1,03,148;?;278;280;317;324;210,control_o_glifo_no_certificado;ancho_mayor_320
+DLC:DL_JP_09.EDAT (variante TALK),1048,2920001,0x351,3/3,03,148;?;?;294;303;178,control_o_glifo_no_certificado
+DLC:DL_JP_09.EDAT (variante TALK),1049,2921001,0x4a1,3/3,03,148;?;?;294;303;178,control_o_glifo_no_certificado
+DLC:DL_JP_09.EDAT (variante TALK),1050,2922001,0x462,3/3,03,148;?;?;294;303;178,control_o_glifo_no_certificado
+DLC:DL_JP_09.EDAT (variante TALK),1051,2923001,0x50f,3/3,03,148;?;?;294;303;178,control_o_glifo_no_certificado
+DLC:DL_JP_09.EDAT (variante TALK),1052,2930001,0x414,3/1,02,148;?;322;260,control_o_glifo_no_certificado;ancho_mayor_320
+DLC:DL_JP_09.EDAT (variante TALK),1053,2931001,0x529,3/1,02,148;?;322;260,control_o_glifo_no_certificado;ancho_mayor_320
+DLC:DL_JP_09.EDAT (variante TALK),1054,2932001,0x525,3/1,02,148;?;322;260,control_o_glifo_no_certificado;ancho_mayor_320
+DLC:DL_JP_09.EDAT (variante TALK),1055,2933001,0x608,3/1,02,148;?;322;260,control_o_glifo_no_certificado;ancho_mayor_320
+DLC:DL_JP_09.EDAT (variante TALK),1056,2940001,0x35d,3/3/2,03,316;139;?;?;302;300;316;36,control_o_glifo_no_certificado
+DLC:DL_JP_09.EDAT (variante TALK),1056,2940001,0x5ba,3,02,?;280;?,control_o_glifo_no_certificado
+DLC:DL_JP_09.EDAT (variante TALK),1057,2941001,0x452,3/3/2,03,316;139;?;?;302;300;316;36,control_o_glifo_no_certificado
+DLC:DL_JP_09.EDAT (variante TALK),1057,2941001,0x6af,3,02,?;280;?,control_o_glifo_no_certificado
+DLC:DL_JP_09.EDAT (variante TALK),1058,2942001,0x454,3/3/2,03,316;139;?;?;302;300;316;36,control_o_glifo_no_certificado
+DLC:DL_JP_09.EDAT (variante TALK),1058,2942001,0x6b1,3,02,?;280;?,control_o_glifo_no_certificado
+DLC:DL_JP_09.EDAT (variante TALK),1059,2943001,0x464,3/3/2,03,316;139;?;?;302;300;316;36,control_o_glifo_no_certificado
+DLC:DL_JP_09.EDAT (variante TALK),1059,2943001,0x6c1,3,02,?;280;?,control_o_glifo_no_certificado
+DLC:DL_JP_09.EDAT (variante TALK),1084,2904001,0x1a4,3/2,03,148;?;?;287;196,control_o_glifo_no_certificado
+DLC:DL_JP_09.EDAT (variante TALK),1085,2904002,0x1a4,3/2,03,148;?;?;287;196,control_o_glifo_no_certificado
+DLC:DL_JP_09.EDAT (variante TALK),1086,2905001,0x2df,3/2,03,148;?;?;287;196,control_o_glifo_no_certificado
+DLC:DL_JP_09.EDAT (variante TALK),1087,2905002,0x2df,3/2,03,148;?;?;287;196,control_o_glifo_no_certificado
+DLC:DL_JP_09.EDAT (variante TALK),1088,2906001,0x2d1,3/2,03,148;?;?;287;196,control_o_glifo_no_certificado
+DLC:DL_JP_09.EDAT (variante TALK),1089,2906002,0x2d1,3/2,03,148;?;?;287;196,control_o_glifo_no_certificado
+DLC:DL_JP_09.EDAT (variante TALK),1090,2907001,0x382,3/2,03,148;?;?;287;196,control_o_glifo_no_certificado
+DLC:DL_JP_09.EDAT (variante TALK),1091,2907002,0x382,3/2,03,148;?;?;287;196,control_o_glifo_no_certificado
+DLC:DL_JP_09.EDAT (variante TALK),1092,2914001,0x261,3/3/1,03,148;?;278;280;317;324;214,control_o_glifo_no_certificado;ancho_mayor_320
+DLC:DL_JP_09.EDAT (variante TALK),1093,2915001,0x382,3/3/1,03,148;?;278;280;317;324;214,control_o_glifo_no_certificado;ancho_mayor_320
+DLC:DL_JP_09.EDAT (variante TALK),1094,2916001,0x3a6,3/3/1,03,148;?;278;280;317;324;214,control_o_glifo_no_certificado;ancho_mayor_320
+DLC:DL_JP_09.EDAT (variante TALK),1095,2917001,0x3fa,3/3/1,03,148;?;278;280;317;324;214,control_o_glifo_no_certificado;ancho_mayor_320
+DLC:DL_JP_09.EDAT (variante TALK),1096,2924001,0x317,3/3,03,148;?;?;204;224;218,control_o_glifo_no_certificado
+DLC:DL_JP_09.EDAT (variante TALK),1097,2925001,0x48d,3/3,03,148;?;?;204;224;218,control_o_glifo_no_certificado
+DLC:DL_JP_09.EDAT (variante TALK),1098,2926001,0x44a,3/3,03,148;?;?;204;224;218,control_o_glifo_no_certificado
+DLC:DL_JP_09.EDAT (variante TALK),1099,2927001,0x4b7,3/3,03,148;?;?;204;224;218,control_o_glifo_no_certificado
+DLC:DL_JP_09.EDAT (variante TALK),1100,2934001,0x3f2,3/1,02,148;?;322;260,control_o_glifo_no_certificado;ancho_mayor_320
+DLC:DL_JP_09.EDAT (variante TALK),1101,2935001,0x50d,3/1,02,148;?;322;260,control_o_glifo_no_certificado;ancho_mayor_320
+DLC:DL_JP_09.EDAT (variante TALK),1102,2936001,0x4ef,3/1,02,148;?;322;260,control_o_glifo_no_certificado;ancho_mayor_320
+DLC:DL_JP_09.EDAT (variante TALK),1103,2937001,0x5ae,3/1,02,148;?;322;260,control_o_glifo_no_certificado;ancho_mayor_320
+DLC:DL_JP_09.EDAT (variante TALK),1104,2944001,0x38e,3/3/1,03,316;139;?;?;321;313;277,control_o_glifo_no_certificado;ancho_mayor_320
+DLC:DL_JP_09.EDAT (variante TALK),1104,2944001,0x5df,3,02,?;?;192,control_o_glifo_no_certificado
+DLC:DL_JP_09.EDAT (variante TALK),1105,2945001,0x493,3/3/1,03,316;139;?;?;321;313;277,control_o_glifo_no_certificado;ancho_mayor_320
+DLC:DL_JP_09.EDAT (variante TALK),1105,2945001,0x6e4,3,02,?;?;192,control_o_glifo_no_certificado
+DLC:DL_JP_09.EDAT (variante TALK),1106,2946001,0x497,3/3/1,03,316;139;?;?;321;313;277,control_o_glifo_no_certificado;ancho_mayor_320
+DLC:DL_JP_09.EDAT (variante TALK),1106,2946001,0x6e8,3,02,?;?;192,control_o_glifo_no_certificado
+DLC:DL_JP_09.EDAT (variante TALK),1107,2947001,0x493,3/3/1,03,316;139;?;?;321;313;277,control_o_glifo_no_certificado;ancho_mayor_320
+DLC:DL_JP_09.EDAT (variante TALK),1107,2947001,0x6e4,3,02,?;?;192,control_o_glifo_no_certificado
+DLC:DL_JP_09.EDAT (variante TALK),1425,4800008,0x4e,3,03,280;?;?,control_o_glifo_no_certificado
+DLC:DL_JP_09.EDAT (variante TALK),1544,1406,0x186,2/2,03,15;296;129;15,pagina_intermedia_incompleta
+DLC:DL_JP_09.EDAT (variante TALK),1613,1441,0x1d8,4,03,283;72;15;15,grupo_con_mas_de_tres_filas
+DLC:DL_JP_09.EDAT (variante TALK),1631,1450,0xdb8,2,03,321;?,control_o_glifo_no_certificado;ancho_mayor_320
+DLC:DL_JP_09.EDAT (variante TALK),1643,1451,0x2d6,1/3,03,252;83;15;15,pagina_intermedia_incompleta
+DLC:DL_JP_09.EDAT (variante TALK),1643,1451,0x3f1,1/3,03,319;69;15;15,pagina_intermedia_incompleta
+DLC:DL_JP_09.EDAT (variante TALK),1643,1451,0x84a,1/3,03,283;56;15;15,pagina_intermedia_incompleta
+DLC:DL_JP_09.EDAT (variante TALK),1643,1451,0xe52,1/3,03,276;57;15;15,pagina_intermedia_incompleta
+DLC:DL_JP_09.EDAT (variante TALK),1646,1453,0x31c,1/3,03,298;44;15;15,pagina_intermedia_incompleta
+DLC:DL_JP_09.EDAT (variante TALK),1648,1453,0x31c,1/3,03,298;44;15;15,pagina_intermedia_incompleta
+DLC:DL_JP_09.EDAT (variante TALK),1653,1472,0x4ae,1/3,03,270;125;15;15,pagina_intermedia_incompleta
+DLC:DL_JP_09.EDAT (variante TALK),1657,1454,0x5f5,2,03,307;?,control_o_glifo_no_certificado
+DLC:DL_JP_09.EDAT (variante TALK),1660,1473,0xdf,1/3,03,233;80;15;15,pagina_intermedia_incompleta
+DLC:DL_JP_09.EDAT (variante TALK),1667,1474,0xb8,1/3,03,256;66;15;15,pagina_intermedia_incompleta
+DLC:DL_JP_09.EDAT (variante TALK),1669,1474,0x363,1/3,03,311;54;15;15,pagina_intermedia_incompleta
+DLC:DL_JP_09.EDAT (variante TALK),1671,1474,0x3d8,1/3,03,311;54;15;15,pagina_intermedia_incompleta
+DLC:DL_JP_09.EDAT (variante TALK),1677,1456,0x6ad,1/3,03,302;62;15;15,pagina_intermedia_incompleta
+DLC:DL_JP_09.EDAT (variante TALK),1679,1456,0xf2c,1/3,03,302;62;15;15,pagina_intermedia_incompleta
+DLC:DL_JP_09.EDAT (variante TALK),1679,1456,0x1178,1/3,03,300;119;15;15,pagina_intermedia_incompleta
+DLC:DL_JP_09.EDAT (variante TALK),1684,1476,0xf4,1/3,03,277;74;15;15,pagina_intermedia_incompleta
+DLC:DL_JP_09.EDAT (variante TALK),1692,1478,0x95b,1/3,03,244;75;15;15,pagina_intermedia_incompleta
+DLC:DL_JP_09.EDAT (variante TALK),1697,1459,0xbd7,2,03,?;185,control_o_glifo_no_certificado
+DLC:DL_JP_09.EDAT (variante TALK),1702,1461,0x95e,1/3,03,278;49;15;15,pagina_intermedia_incompleta
+DLC:DL_JP_09.EDAT (variante TALK),1706,1462,0x440,1/3,03,313;224;15;15,pagina_intermedia_incompleta
+DLC:DL_JP_09.EDAT (variante TALK),1713,1464,0x58d,3,03,321;15;15,ancho_mayor_320
+DLC:DL_JP_09.EDAT (variante TALK),1719,1467,0x149,2,03,296;?,control_o_glifo_no_certificado
+DLC:DL_JP_09.EDAT (variante TALK),1724,1469,0xc55,1/3,03,306;64;15;15,pagina_intermedia_incompleta
+DLC:DL_JP_09.EDAT (variante TALK),1726,1470,0x6ce,1/3,03,311;31;15;15,pagina_intermedia_incompleta
+DLC:DL_JP_09.EDAT (variante TALK),1726,1470,0x750,3,03,321;15;15,ancho_mayor_320
+DLC:DL_JP_09.EDAT (variante TALK),1726,1470,0x10fe,1/3,03,309;126;15;15,pagina_intermedia_incompleta
+DLC:DL_JP_09.EDAT (variante TALK),1726,1470,0x11df,1/3,03,321;148;15;15,ancho_mayor_320;pagina_intermedia_incompleta
+DLC:DL_JP_09.EDAT (variante TALK),1726,1470,0x134f,1/3,03,242;109;15;15,pagina_intermedia_incompleta
