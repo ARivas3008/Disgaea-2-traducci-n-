@@ -1,0 +1,91 @@
+{
+  "exhaustive_cases": {
+    "render": 65536,
+    "measure": 65536,
+    "kerning": 65536
+  },
+  "other_font_all_256_trails_unchanged": true,
+  "native_width_and_cursor_strings": 263,
+  "example_widths": [
+    {
+      "sample": "Adell",
+      "old_width_px": 75,
+      "new_width_px": 28,
+      "ascii_reference_px": 28
+    },
+    {
+      "sample": "Rozalin",
+      "old_width_px": 105,
+      "new_width_px": 41,
+      "ascii_reference_px": 41
+    },
+    {
+      "sample": "IIIIIIII",
+      "old_width_px": 120,
+      "new_width_px": 25,
+      "ascii_reference_px": 25
+    },
+    {
+      "sample": "WWWWWWWW",
+      "old_width_px": 120,
+      "new_width_px": 64,
+      "ascii_reference_px": 64
+    },
+    {
+      "sample": "AVATAR",
+      "old_width_px": 90,
+      "new_width_px": 40,
+      "ascii_reference_px": 40
+    },
+    {
+      "sample": "Alba",
+      "old_width_px": 60,
+      "new_width_px": 25,
+      "ascii_reference_px": 25
+    },
+    {
+      "sample": "Mariana",
+      "old_width_px": 105,
+      "new_width_px": 43,
+      "ascii_reference_px": 43
+    },
+    {
+      "sample": "Ana",
+      "old_width_px": 45,
+      "new_width_px": 22,
+      "ascii_reference_px": 22
+    },
+    {
+      "sample": "Smith",
+      "old_width_px": 75,
+      "new_width_px": 31,
+      "ascii_reference_px": 31
+    },
+    {
+      "sample": "Zed",
+      "old_width_px": 45,
+      "new_width_px": 22,
+      "ascii_reference_px": 22
+    },
+    {
+      "sample": "AあB",
+      "old_width_px": 45,
+      "new_width_px": 31,
+      "ascii_reference_px": 31
+    },
+    {
+      "sample": "Ab１２",
+      "old_width_px": 60,
+      "new_width_px": 46,
+      "ascii_reference_px": 46
+    },
+    {
+      "sample": "",
+      "old_width_px": 0,
+      "new_width_px": 0,
+      "ascii_reference_px": 0
+    }
+  ],
+  "raw_buffer_unchanged": true,
+  "scope": "52 Latin letters; kana, punctuation, fullwidth digits and existing F0 accent encoding untouched"
+}

@@ -1,0 +1,168 @@
+{
+  "base_elf_sha256": "13c63c65f0229e50912ca6efeb2ddbe4aaf1a8572fb6f5682ffc81a55403b902",
+  "target_elf_sha256": "5b7aa6b815a5b67deb986c0c9fe7409e0e814759bf47c95c25c2f9c220f8bc09",
+  "payload_bytes": 588,
+  "old_end": "0x8d4aebc",
+  "new_end": "0x8d4b10c",
+  "old_aligned_end": "0x8d4b000",
+  "new_aligned_end": "0x8d4c000",
+  "routines": {
+    "render_fullwidth_latin": "0x8d4aec0",
+    "measure_fullwidth_latin": "0x8d4af40",
+    "kerning_fullwidth_latin": "0x8d4afa0",
+    "editor_cursor": "0x8d4aff8"
+  },
+  "sites": {
+    "0x8d44634": {
+      "before": "0x27de0001",
+      "after": "0xa352bb0"
+    },
+    "0x89122c8": {
+      "before": "0x240b00f0",
+      "after": "0xa352bd0"
+    },
+    "0x89122cc": {
+      "before": "0x150b001b",
+      "after": "0x0"
+    },
+    "0x8d437a0": {
+      "before": "0x93ca0000",
+      "after": "0xa352be8"
+    },
+    "0x8d437a4": {
+      "before": "0x240800f0",
+      "after": "0x0"
+    },
+    "0x892d2d4": {
+      "before": "0xe229efb",
+      "after": "0xe352bfe"
+    },
+    "0x8814008": {
+      "before": "0x3c0208d5",
+      "after": "0x3c0208d5"
+    },
+    "0x881400c": {
+      "before": "0x2442aebc",
+      "after": "0x2442b10c"
+    }
+  },
+  "raw_save_format_unchanged": true,
+  "mapped_codepoints": 52,
+  "unmapped_codepoints": 65484,
+  "font_assets_unchanged": true,
+  "source_iso_sha256": "afe3475c3754cf1fc4170798ee36213b4434d5c4c2e585b91e3917962a6ddc55",
+  "base_iso_sha256": "e2efc6b1b1e3240b7c0a1f7360ebecbb01c238e2f576a369caf525d3d7ba8d23",
+  "target_iso_sha256": "612f0ec115f7dce648814822e91135e18540aaa41cb54d745dcc67c28ccce83e",
+  "patch_sha256": "da907679b9dcbc80758dc8f0969207301b32e45a377ee2c241790cc381bb3478",
+  "patch_bytes": 88796380,
+  "target_bytes": 864159744,
+  "iso_tree_identical": true,
+  "changed_iso_members": [
+    "/PSP_GAME/SYSDIR/EBOOT.BIN"
+  ],
+  "diff_ranges": 8,
+  "patch_filename": "Disgaea2_RC13D_P21_A09Z_FULL_ISO_Experimental.xdelta",
+  "spacing_tests": {
+    "exhaustive_cases": {
+      "render": 65536,
+      "measure": 65536,
+      "kerning": 65536
+    },
+    "other_font_all_256_trails_unchanged": true,
+    "native_width_and_cursor_strings": 263,
+    "example_widths": [
+      {
+        "sample": "Adell",
+        "old_width_px": 75,
+        "new_width_px": 28,
+        "ascii_reference_px": 28
+      },
+      {
+        "sample": "Rozalin",
+        "old_width_px": 105,
+        "new_width_px": 41,
+        "ascii_reference_px": 41
+      },
+      {
+        "sample": "IIIIIIII",
+        "old_width_px": 120,
+        "new_width_px": 25,
+        "ascii_reference_px": 25
+      },
+      {
+        "sample": "WWWWWWWW",
+        "old_width_px": 120,
+        "new_width_px": 64,
+        "ascii_reference_px": 64
+      },
+      {
+        "sample": "AVATAR",
+        "old_width_px": 90,
+        "new_width_px": 40,
+        "ascii_reference_px": 40
+      },
+      {
+        "sample": "Alba",
+        "old_width_px": 60,
+        "new_width_px": 25,
+        "ascii_reference_px": 25
+      },
+      {
+        "sample": "Mariana",
+        "old_width_px": 105,
+        "new_width_px": 43,
+        "ascii_reference_px": 43
+      },
+      {
+        "sample": "Ana",
+        "old_width_px": 45,
+        "new_width_px": 22,
+        "ascii_reference_px": 22
+      },
+      {
+        "sample": "Smith",
+        "old_width_px": 75,
+        "new_width_px": 31,
+        "ascii_reference_px": 31
+      },
+      {
+        "sample": "Zed",
+        "old_width_px": 45,
+        "new_width_px": 22,
+        "ascii_reference_px": 22
+      },
+      {
+        "sample": "AあB",
+        "old_width_px": 45,
+        "new_width_px": 31,
+        "ascii_reference_px": 31
+      },
+      {
+        "sample": "Ab１２",
+        "old_width_px": 60,
+        "new_width_px": 46,
+        "ascii_reference_px": 46
+      },
+      {
+        "sample": "",
+        "old_width_px": 0,
+        "new_width_px": 0,
+        "ascii_reference_px": 0
+      }
+    ],
+    "raw_buffer_unchanged": true,
+    "scope": "52 Latin letters; kana, punctuation, fullwidth digits and existing F0 accent encoding untouched"
+  },
+  "runtime": {
+    "emulator": "PPSSPP 1.20.4, clean boot, SDL dummy audio, HLE loglevel 5",
+    "fixed_pool": "59:46:165 user_main    D[SCEKERNEL]: HLE/sceKernelMemory.cpp:583 284=sceKernelCreateFpl(dg, 2, 00000000, 011f7000, 00000001, 00000000[invalid])",
+    "sfx_thread": "59:47:050 user_main    I[SCEKERNEL]: HLE/sceKernelThread.cpp:1902 317=sceKernelCreateThread(Ss PlayThread, 08824b60, 00000010, 81920, 00000000, 00000000)",
+    "successful_sfx_buffers": 947,
+    "sfx_no_memory": false,
+    "name_editor_visual_certified": false,
+    "audible_effects_certified": false
+  },
+  "independent_decode_matches_candidate": true,
+  "dlc_update_needed": false,
+  "scope": "Fullwidth Latin A-Z/a-z mapped to their proportional FontB counterparts for rendering, width and lookahead kerning; cursor aligned with glyphs in character name editor; original fixed-pair name storage preserved and all other font assets untouched."
+}
