@@ -1,0 +1,78 @@
+{
+  "source_sha256": "afe3475c3754cf1fc4170798ee36213b4434d5c4c2e585b91e3917962a6ddc55",
+  "target_sha256": "f9487288f69a63107b0172079b1270b293331e0503359a00458514945067c421",
+  "patch_sha256": "c0ee878e6e432c5b9f4030f992be28d9abf096d2db03f91df77b1206a389c1bb",
+  "patch_bytes": 88805314,
+  "target_bytes": 864159744,
+  "iso_tree_identical": true,
+  "A09AE_iso_sha256": "6375e41e64eac993a1e4281f4ccc26a2212626a69c774261dc48ae13af31ecce",
+  "modified_iso_members": [
+    "EBOOT.BIN",
+    "START_JP.LZS",
+    "SCRIPTPACK.DAT",
+    "ANMPACK.DAT"
+  ],
+  "deployment": {
+    "old_width": 106,
+    "new_width": 172,
+    "text_max_width": 154,
+    "right_panel_x": 325
+  },
+  "item_world": {
+    "numeric_cell_width": 15,
+    "right_anchor": 282,
+    "popup_measures_kerned_text": true,
+    "right_margin": 12,
+    "judicial_popup_width": 192,
+    "percentage_label_width": 156
+  },
+  "pagination": {
+    "fixed_groups": 1298,
+    "per_table": {
+      "talk00.dat": 116,
+      "talk06_jp.dat": 83,
+      "talk10_jp.dat": 77,
+      "talk09_jp.dat": 77,
+      "talk08_jp.dat": 76,
+      "talk17_jp.dat": 39,
+      "talk20_jp.dat": 30,
+      "talk05_jp.dat": 81,
+      "talk18_jp.dat": 31,
+      "talk07_jp.dat": 81,
+      "talk11_jp.dat": 79,
+      "talk02_jp.dat": 83,
+      "talk19_jp.dat": 30,
+      "talk03_jp.dat": 85,
+      "talk04_jp.dat": 84,
+      "talk12_jp.dat": 77,
+      "talk13_jp.dat": 78,
+      "talk01_jp.dat": 91
+    },
+    "reported_event_309": true,
+    "preserves_every_row_and_page_count": true
+  },
+  "locations": {
+    "asset": "anm7151.dat",
+    "rows": 12,
+    "removed_outline_pixels": 14589,
+    "native_palette_and_background_unchanged": true
+  },
+  "guilty": {
+    "assets": [
+      "anm9004.dat",
+      "anm9004.lzs"
+    ],
+    "native_pixels_unchanged": true,
+    "transforms_before": [
+      -40,
+      36
+    ],
+    "transforms_after": [
+      -46,
+      22
+    ],
+    "seam_gap_removed": 8
+  },
+  "audio_unchanged": true,
+  "runtime_certified": false
+}
