@@ -1,0 +1,30 @@
+{
+  "A09O": {
+    "patch_sha256": "2f30069290082aefb0afb56511f3aa6e7e82fa35995a8ae4edc88566449a4221",
+    "sys5_sha256": "dc466cb9443b8ee70610f34fca04a99c64215a9ee840561a3d78302aef69b369",
+    "sys5_bytes": 16464,
+    "hud_draw_code_sha256": "3c79c198da5b57415de148b414d55afc5b7a57bc901bc532e2a3a239e6e59138"
+  },
+  "A09AD": {
+    "patch_sha256": "d4016793001c38af612bac46a08b5c12ef46489c84dcbca24a9ac808b3c3f799",
+    "sys5_sha256": "dc466cb9443b8ee70610f34fca04a99c64215a9ee840561a3d78302aef69b369",
+    "sys5_bytes": 16464,
+    "hud_draw_code_sha256": "3c79c198da5b57415de148b414d55afc5b7a57bc901bc532e2a3a239e6e59138"
+  },
+  "A09AC": {
+    "patch_sha256": "76dc4831e7f21c5bf18dfb42f0d1c9700382d69a22fba37f13cf378e701ee6d9",
+    "sys5_sha256": "b96d1f60ac40a28d29aad58bd4197a9a8e04a61f168bd8fa3d5b8444ebe68477",
+    "sys5_bytes": 16464,
+    "hud_draw_code_sha256": "3c79c198da5b57415de148b414d55afc5b7a57bc901bc532e2a3a239e6e59138"
+  },
+  "comparison": {
+    "texture_bytes_identical": true,
+    "palette_identical": true,
+    "pixel_differences": 0,
+    "hud_draw_code_identical": true,
+    "other_START_members_that_differ": [
+      "state2.txp"
+    ],
+    "runtime_certified": false
+  }
+}
