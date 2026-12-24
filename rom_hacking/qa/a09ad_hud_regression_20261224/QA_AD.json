@@ -1,0 +1,67 @@
+{
+  "source_sha256": "afe3475c3754cf1fc4170798ee36213b4434d5c4c2e585b91e3917962a6ddc55",
+  "target_sha256": "cdf262bb19f50e54f5b28f7f98f59eefad40e8699b433f99ae3843fb569a36e1",
+  "patch_sha256": "d4016793001c38af612bac46a08b5c12ef46489c84dcbca24a9ac808b3c3f799",
+  "patch_bytes": 88799270,
+  "target_bytes": 864159744,
+  "iso_tree_identical": true,
+  "A09AC_iso_sha256": "739165e1cdcc2cd4be2423cc51cbd6e9e0a798eefc94fa6803de58856696d6d3",
+  "changed_member": "/PSP_GAME/USRDIR/START_VM_JP.LZS/sys5.txp",
+  "texture_A09AC_sha256": "b96d1f60ac40a28d29aad58bd4197a9a8e04a61f168bd8fa3d5b8444ebe68477",
+  "restored_texture_A09Z_sha256": "dc466cb9443b8ee70610f34fca04a99c64215a9ee840561a3d78302aef69b369",
+  "changed_pixels": 3183,
+  "changed_bbox": [
+    3,
+    36,
+    252,
+    53
+  ],
+  "palette_identical": true,
+  "native_sample_cells": {
+    "TOTAL": {
+      "uv": [
+        0,
+        36,
+        120,
+        18
+      ],
+      "bbox": [
+        3,
+        36,
+        118,
+        53
+      ]
+    },
+    "COMBO": {
+      "uv": [
+        120,
+        36,
+        136,
+        18
+      ],
+      "bbox": [
+        121,
+        36,
+        252,
+        53
+      ]
+    },
+    "DAÑO": {
+      "uv": [
+        98,
+        67,
+        100,
+        27
+      ],
+      "bbox": [
+        99,
+        68,
+        196,
+        93
+      ]
+    }
+  },
+  "EBOOT_and_other_START_and_ISO_members_unchanged": true,
+  "DLC_changes": false,
+  "runtime_certified": false
+}

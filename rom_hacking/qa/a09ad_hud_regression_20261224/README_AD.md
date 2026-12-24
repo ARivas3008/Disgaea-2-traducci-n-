@@ -1,0 +1,5 @@
+# A09AD — regresión de HUD de batalla
+
+Base: A09AC. Se restaura exclusivamente sys5.txp de A09Z; A09AA había intercambiado TOTAL y COMBO, pero EBOOT toma rectángulos distintos del atlas. TOTAL vuelve a x=0, y=36, ancho 120; COMBO a x=120, y=36, ancho 136; DAÑO no cambia. Se preservan paleta, dimensiones, todos los demás miembros y el ejecutable. 3183 píxeles modificados exclusivamente en la franja y=36..53. DLC A09AC sin cambios.
+
+Reproducción: preparar los helpers ac_work (probe.py, native_b.py, fix_vote.py y compilador exact_lzs de las reconstrucciones anteriores, incluidos en rom_hacking/qa/a09ab_vote_pagination_20261223); colocar este generador en una carpeta hermana y ejecutar Python con los argumentos ISO JP original, XDelta A09AC, XDelta A09Z y ruta de salida. QA_AD.json registra las verificaciones. El delta se aplica directamente a la ISO original japonesa; pruebas binarias y coordenadas nativas aprobadas, falta comprobar visualmente en PPSSPP. No se incluyen ISO, texturas o DLC en este commit.
