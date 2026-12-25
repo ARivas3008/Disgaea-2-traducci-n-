@@ -1,0 +1,317 @@
+{
+  "source_sha256": "afe3475c3754cf1fc4170798ee36213b4434d5c4c2e585b91e3917962a6ddc55",
+  "target_sha256": "3529b6dfe4dd577f9740babb69cf32315bbf26d246cdf902e0d1d583a4d1c9a8",
+  "patch_sha256": "2edaf6735d52d8591bf0357427026483bfeea0f180871b99e58f621969d6e070",
+  "patch_bytes": 89206254,
+  "target_bytes": 864159744,
+  "iso_tree_identical": true,
+  "A09AG_iso_sha256": "83ccd6f099cb2bb18d89444ac08e7a5fb1df125f39ff4b9bdaa19099b49cad3a",
+  "assembly_label": {
+    "record": 575,
+    "before_px": 122,
+    "after_px": 77,
+    "other_entries_unchanged": true
+  },
+  "yukimaru": {
+    "table": "talk06_jp.dat",
+    "record": 922,
+    "event": 602,
+    "previous_slots": [
+      1257,
+      710,
+      6482,
+      1727
+    ],
+    "inline_widths": [
+      299,
+      270,
+      309,
+      200
+    ],
+    "rows": [
+      "Para un ninja, lo más importante es el espíritu,",
+      "gozaru. Especialmente para una ninja tan",
+      "inexperta como servidora, lo primero es cultivar",
+      "la actitud adecuada cada día..."
+    ],
+    "all_words_preserved": true,
+    "other_records_unchanged": true,
+    "pages": [
+      3,
+      1
+    ]
+  },
+  "vote": {
+    "transforms": [
+      {
+        "transform": 39,
+        "uv": 11,
+        "x_before": -133,
+        "x_after": -84,
+        "scale_x": 375,
+        "scale_y": 300
+      },
+      {
+        "transform": 40,
+        "uv": 11,
+        "x_before": -115,
+        "x_after": -69,
+        "scale_x": 325,
+        "scale_y": 260
+      },
+      {
+        "transform": 41,
+        "uv": 11,
+        "x_before": -89,
+        "x_after": -47,
+        "scale_x": 250,
+        "scale_y": 200
+      },
+      {
+        "transform": 42,
+        "uv": 11,
+        "x_before": -71,
+        "x_after": -32,
+        "scale_x": 200,
+        "scale_y": 160
+      },
+      {
+        "transform": 43,
+        "uv": 11,
+        "x_before": -67,
+        "x_after": -28,
+        "scale_x": 188,
+        "scale_y": 150
+      },
+      {
+        "transform": 44,
+        "uv": 12,
+        "x_before": 133,
+        "x_after": 197,
+        "scale_x": 375,
+        "scale_y": 300
+      },
+      {
+        "transform": 45,
+        "uv": 12,
+        "x_before": 115,
+        "x_after": 174,
+        "scale_x": 325,
+        "scale_y": 260
+      },
+      {
+        "transform": 46,
+        "uv": 12,
+        "x_before": 89,
+        "x_after": 141,
+        "scale_x": 250,
+        "scale_y": 200
+      },
+      {
+        "transform": 47,
+        "uv": 12,
+        "x_before": 71,
+        "x_after": 118,
+        "scale_x": 200,
+        "scale_y": 160
+      },
+      {
+        "transform": 48,
+        "uv": 12,
+        "x_before": 67,
+        "x_after": 113,
+        "scale_x": 188,
+        "scale_y": 150
+      },
+      {
+        "transform": 49,
+        "uv": 11,
+        "x_before": -80,
+        "x_after": -39,
+        "scale_x": 225,
+        "scale_y": 180
+      },
+      {
+        "transform": 50,
+        "uv": 11,
+        "x_before": -111,
+        "x_after": -65,
+        "scale_x": 312,
+        "scale_y": 250
+      },
+      {
+        "transform": 51,
+        "uv": 12,
+        "x_before": 80,
+        "x_after": 129,
+        "scale_x": 225,
+        "scale_y": 180
+      },
+      {
+        "transform": 52,
+        "uv": 12,
+        "x_before": 111,
+        "x_after": 169,
+        "scale_x": 312,
+        "scale_y": 250
+      },
+      {
+        "transform": 53,
+        "uv": 13,
+        "x_before": -133,
+        "x_after": -126,
+        "scale_x": 375,
+        "scale_y": 300
+      },
+      {
+        "transform": 54,
+        "uv": 13,
+        "x_before": -124,
+        "x_after": -115,
+        "scale_x": 350,
+        "scale_y": 280
+      },
+      {
+        "transform": 55,
+        "uv": 13,
+        "x_before": -102,
+        "x_after": -87,
+        "scale_x": 288,
+        "scale_y": 230
+      },
+      {
+        "transform": 56,
+        "uv": 13,
+        "x_before": -63,
+        "x_after": -36,
+        "scale_x": 175,
+        "scale_y": 140
+      },
+      {
+        "transform": 57,
+        "uv": 13,
+        "x_before": -67,
+        "x_after": -42,
+        "scale_x": 188,
+        "scale_y": 150
+      },
+      {
+        "transform": 58,
+        "uv": 13,
+        "x_before": -67,
+        "x_after": -42,
+        "scale_x": 188,
+        "scale_y": 150
+      },
+      {
+        "transform": 59,
+        "uv": 13,
+        "x_before": -67,
+        "x_after": -42,
+        "scale_x": 188,
+        "scale_y": 150
+      },
+      {
+        "transform": 60,
+        "uv": 13,
+        "x_before": -67,
+        "x_after": -42,
+        "scale_x": 188,
+        "scale_y": 150
+      },
+      {
+        "transform": 61,
+        "uv": 13,
+        "x_before": -67,
+        "x_after": -42,
+        "scale_x": 188,
+        "scale_y": 150
+      },
+      {
+        "transform": 62,
+        "uv": 12,
+        "x_before": 133,
+        "x_after": 211,
+        "scale_x": 375,
+        "scale_y": 300
+      },
+      {
+        "transform": 63,
+        "uv": 12,
+        "x_before": 124,
+        "x_after": 200,
+        "scale_x": 350,
+        "scale_y": 280
+      },
+      {
+        "transform": 64,
+        "uv": 12,
+        "x_before": 102,
+        "x_after": 172,
+        "scale_x": 288,
+        "scale_y": 230
+      },
+      {
+        "transform": 65,
+        "uv": 12,
+        "x_before": 63,
+        "x_after": 121,
+        "scale_x": 175,
+        "scale_y": 140
+      },
+      {
+        "transform": 66,
+        "uv": 12,
+        "x_before": 67,
+        "x_after": 127,
+        "scale_x": 188,
+        "scale_y": 150
+      },
+      {
+        "transform": 67,
+        "uv": 12,
+        "x_before": 67,
+        "x_after": 127,
+        "scale_x": 188,
+        "scale_y": 150
+      },
+      {
+        "transform": 68,
+        "uv": 12,
+        "x_before": 67,
+        "x_after": 127,
+        "scale_x": 188,
+        "scale_y": 150
+      },
+      {
+        "transform": 69,
+        "uv": 12,
+        "x_before": 67,
+        "x_after": 127,
+        "scale_x": 188,
+        "scale_y": 150
+      },
+      {
+        "transform": 70,
+        "uv": 12,
+        "x_before": 67,
+        "x_after": 127,
+        "scale_x": 188,
+        "scale_y": 150
+      }
+    ],
+    "widths": {
+      "11": 73,
+      "12": 43,
+      "13": 88
+    },
+    "glyph_width": 13,
+    "glyph_height": 37,
+    "native_gap": 2,
+    "palette_unchanged": true,
+    "atlas_outside_three_tiles_unchanged": true
+  },
+  "audio_eboot_and_other_members_unchanged": true,
+  "zombie_runtime_pending": true,
+  "runtime_certified": false
+}

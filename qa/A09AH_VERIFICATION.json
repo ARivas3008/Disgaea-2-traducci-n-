@@ -1,0 +1,49 @@
+{
+  "changed_iso_entries": [
+    "/PSP_GAME/USRDIR/ANMPACK.DAT",
+    "/PSP_GAME/USRDIR/SCRIPTPACK.DAT",
+    "/PSP_GAME/USRDIR/START_JP.LZS"
+  ],
+  "unchanged_iso_entries_count": 44,
+  "start_only_member": "InProgramTxtDB.dat",
+  "script_only_member": "talk06_jp.dat",
+  "anm_only_member": "anm9003.lzs",
+  "zombie_animations": {
+    "/PSP_GAME/USRDIR/ANMPACK.DAT/anm2031.lzs": {
+      "sha256": "0d85db719ceec41786c6910a70b1a2aa25f1b0b610a4410f376bbdb247aa13ad",
+      "bytes": 38614,
+      "jp_ag_ah_identical": true
+    },
+    "/PSP_GAME/USRDIR/SHORTANIMEPACK.DAT/anm2031.lzs": {
+      "sha256": "0d85db719ceec41786c6910a70b1a2aa25f1b0b610a4410f376bbdb247aa13ad",
+      "bytes": 38614,
+      "jp_ag_ah_identical": true
+    },
+    "/PSP_GAME/USRDIR/SHORTANIMEPACK.DAT/anm2032.lzs": {
+      "sha256": "304611a75513f6ab06989274dfa2c6df24b4a09837e739dbb5072a0f01f69023",
+      "bytes": 9749,
+      "jp_ag_ah_identical": true
+    }
+  },
+  "zombie_class_data": {
+    "CHAR.DAT": {
+      "zombie_records": [
+        165,
+        276,
+        327,
+        368
+      ],
+      "bytes_48_to_end_match_jp": true
+    },
+    "START/char.dat": {
+      "zombie_records": [
+        165,
+        276,
+        329,
+        370
+      ],
+      "bytes_48_to_end_match_jp": true
+    }
+  },
+  "runtime_certified": false
+}
