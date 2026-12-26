@@ -1,0 +1,11 @@
+{
+  "emulator": "PPSSPP 1.20.4",
+  "candidate": "A09AL",
+  "candidate_iso_sha256": "9b50dfcc9ee151c3f014b72ed068138b1604fa2087f9cdbc22180dcfef76f6b1",
+  "cold_boot_success": true,
+  "selector_ram_address": "0x08934310",
+  "selector_ram_size": 672,
+  "selector_ram_matches_a09ak": true,
+  "selector_ram_sha256": "12736dc2ba26f682e15b6077fe41c9f61b35e7967038c31dfd381703bc8d8d0c",
+  "visual_selector_test": "pending"
+}
