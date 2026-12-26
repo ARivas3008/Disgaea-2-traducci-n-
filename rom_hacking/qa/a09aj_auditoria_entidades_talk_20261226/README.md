@@ -39,7 +39,7 @@ Se recorrieron 1704 registros narrativos del máster (1584 base y 120 DLC; 154 s
 
 El primer filtro de expresiones japonesas y marcas de voz obtuvo 1058 candidatos; una segunda búsqueda de modismos adicionales añadió 33 sin duplicar claves. Resultado: 1091 ocurrencias candidatas en 525 registros, 48 de ellas en DLC (35 registros DLC). No representan 1091 errores. Hay 214 candidatos prioritarios por construcción idiomática, ironía/cortesía, retórica/amenaza, pragmática o crianza; los otros 877 son marcas de registro/voz/coloquialidad. El índice conserva los casos que requieren alinear y cotejar. Los filtros no detectan todos los matices posibles.
 
-### Revisión humana contextual hecha en esta pasada
+### Revisión individual contextual hecha en esta pasada
 56 intervenciones seleccionadas, con localizador nativo y notas; 43 conservar, 4 ajustes de prioridad alta, 5 ajustes medios, 4 casos a revisar por voz/contexto. 1035 candidatas no tienen aún dictamen. De las 214 prioritarias, quedan 158 por dictaminar. No hay equivalencia entre candidato, expresión única y error; variantes se mantienen con su ubicación. Las propuestas son editoriales, no integradas y no verificadas todavía contra el ancho nativo de 3 líneas. No se reescribe masivamente el TALK.
 
 Caso de la captura: CM621, evento 604, talk06_jp.dat, registro 926, offset 0x2BE07, turno JP 28. Rozalin reprocha a Adell su obsesión por el combate inmediatamente después de defender el ataque frontal como estrategia. 親の顔が見てみたい no significa literalmente querer conocer a los padres: es un reproche a los modales, carácter o crianza. «Quisiera saber cómo te han criado» mantiene la ironía sin inventar que los padres debieran haberle hecho algo malo. Es una propuesta de revisión, no una modificación aplicada.
