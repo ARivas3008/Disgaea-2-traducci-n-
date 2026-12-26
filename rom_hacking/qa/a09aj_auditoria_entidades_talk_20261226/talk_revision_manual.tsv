@@ -1,0 +1,57 @@
+id_candidato	seccion	evento	recurso	registro	offset	turno_jp	personaje	estado	expresion_jp	traduccion_actual_fragmento	propuesta_no_integrada	fundamento
+P39	CM124	124	talk01_jp.dat	968	0x30F5B	11	Rozalin	REVISAR_VOZ	事細かな説明ご苦労。貴様、意外にマメなやつじゃな。	Te agradezco tan minuciosas explicaciones. Eres sorprendentemente meticuloso.	Bien. Has cumplido con explicármelo todo. Eres más aplicado de lo que creía.	ご苦労 es fórmula jerárquica; Adell se irrita en la réplica. No es necesariamente sarcasmo pleno; matiz de condescendencia.
+P48	CM132	108	talk01_jp.dat	942	0x2D01D	15	Rozalin	CONSERVAR	その暖かいオツムのせいで	por lo poco que te funciona la sesera		No traduce literalmente «cabeza caliente»; conserva el desprecio jocoso de Rozalin.
+P80	CM222	206	talk02_jp.dat	930	0x2B87B	5	Adell	CONSERVAR	さすがは悪魔	Típico de un demonio.		El supuesto elogio es reproche; «típico» lo resuelve.
+P92	CM224	209	talk02_jp.dat	936	0x2C58D	11	Rozalin	CONSERVAR	紋章が目に入らぬか	¡¿No ves este blasón con un trébol de cuatro hojas?!		Fórmula de autoridad, el blasón se muestra; la pregunta retórica funciona en español.
+P102	CM300	301	talk03_jp.dat	920	0x299EB	8	Tink	CONSERVAR	しっぽり手取り足取り	unas lecciones muy íntimas, cuerpo a cuerpo		Insinuación de Tink preservada; no traducir como instrucción literal.
+P106	CM310	2002283	talk01_jp.dat	626	0x1C1E4	1	Interlocutor no identificado (rostro 2905)	CONSERVAR	頭に来る	¡Hay que ver la rabia que da!		Modismo de enfado bien trasladado.
+P147	CM400	401	talk04_jp.dat	920	0x2996B	3	Adell	CONSERVAR	口先だけ	¡No soy más que un bocazas!		Autorreproche directo de Adell.
+P180	CM424	410	talk04_jp.dat	938	0x2DB95	2	Adell	CONSERVAR	目を覚ませ	madures y abras los ojos		La expresión española significa darse cuenta; adecuado aquí.
+P198	CM522	504	talk05_jp.dat	926	0x2AA0A	4	Axel	CONSERVAR	ヤラセも手の内だ	los montajes televisivos forman parte de mi repertorio		Axel habla de recursos y trampas televisivas.
+P207	CM522	505	talk05_jp.dat	928	0x2AE05	21	Adell	CONSERVAR	よく言うぜ	Hay que ver quién lo dice.		Réproche hipócrita correctamente expresado.
+P220	CM523	507	talk05_jp.dat	932	0x2C336	10	Axel	AJUSTAR_ALTA	血で血を洗う親子の仁義なき闘い	en la que la sangre se lava con sangre	¡Una lucha a muerte, sin cuartel, entre padre e hija!	La imagen literal resulta opaca; Axel lo presenta como un titular sensacionalista.
+P241	CM620	602	talk06_jp.dat	922	0x2A0A4	8	Yukimaru	CONSERVAR	ぶしつけではゴザルが	Perdonad mi impertinencia, gozaru		Fórmula de cortesía; se conserva el registro de Yukimaru.
+P259	CM620	603	talk06_jp.dat	924	0x2B316	12	Etna	CONSERVAR	根に持つ／水に流す	guardan rencor / olvida lo pasado		Etna minimiza el agravio con tono informal.
+P266	CM621	604	talk06_jp.dat	926	0x2BE07	17	Rozalin	CONSERVAR	口では何とでも言える	de palabra se puede decir cualquier cosa		Desconfianza y reto de Rozalin inteligibles.
+P268	CM621	604	talk06_jp.dat	926	0x2BE07	28	Rozalin	AJUSTAR_ALTA	親の顔が見てみたい	Me gustaría conocer a tus padres.	Hum... Fanático de los combates. Quisiera saber cómo te han criado.	Reproche idiomático a la crianza; conserva el desdén aristocrático. No implica necesariamente maltrato de los padres.
+P273	CM62B	2002362	talk01_jp.dat	775	0x1FEAE	1	Interlocutor no identificado (rostro 2949)	CONSERVAR	血も涙もない	No tienen corazón ni compasión, colega.		Deshumanización figurada, no traducción anatómica.
+P395	CM824	805	talk08_jp.dat	932	0x2C272	2	Adell	CONSERVAR	さすがだな、雪丸	Es admirable, Yukimaru.		Elogio sincero, no hay motivo para introducir ironía.
+P415	CM921	903	talk09_jp.dat	924	0x2A83A	6	Prinny	CONSERVAR	血も涙もない	¡No tiene corazón, colega!		Queja de Prinny con marca de voz.
+P433	CM1000	1001	talk10_jp.dat	920	0x2996B	19	Etna	CONSERVAR	自業自得	¿No será que estoy recogiendo lo que sembré?		Equivalente proverbial adecuado.
+P443	CM1020	1002	talk10_jp.dat	922	0x2A449	5	Tink	REVISAR_VOZ	ご苦労ですねぇ	Cuánto mérito tiene eso de guardar lealtad a un ama cuyo nivel ha descendido.	¡Qué abnegados, seguir sirviendo a su ama después de que haya perdido niveles!	Puede ser ironía cortés; la reacción posterior muestra que Tink revela involuntariamente el descenso. No convertirlo en hostilidad categórica sin cotejar escena/voz.
+P470	CM1030	1011	talk10_jp.dat	940	0x2D14F	4	Director	AJUSTAR_MEDIA	目を覚まさせる	hacer que Axel despierte de nuevo	hacer que Axel entre en razón	No está dormido: la Directora quiere que vuelva a su papel de héroe oscuro.
+P494	CM1127	1110	talk11_jp.dat	934	0x2BD01	19	Laharl	CONSERVAR	顔色が悪い	Tienes mala cara		El modismo funciona naturalmente en español.
+P503	CM1127	1112	talk11_jp.dat	938	0x2CBEB	14	Adell	CONSERVAR	目を覚ますんだ	Despierta... Rozy.		Aquí despertar tiene sentido de recuperar conciencia/identidad; conservar según contexto.
+P535	CM1301	1302	talk13_jp.dat	922	0x29C88	14	Adell	CONSERVAR	口先だけじゃなく心で	con el corazón, no solo de palabra		Contraste entre palabras y afecto real preservado.
+P542	CM1302	1304	talk13_jp.dat	926	0x2A888	2	Director	CONSERVAR	さすがだわ	No esperaba menos de ti, Axel, cariño.		La Directora admira de forma retorcida la conducta; la explicación siguiente conserva la paradoja.
+P624	CMHFG	1404	talk00.dat	1584	0x315F5	2	Rozalin	CONSERVAR	血も涙もないのか	¿Es que no tienes corazón?		El modismo mantiene el reproche.
+P627	CMHFG	1404	talk00.dat	1584	0x315F5	9	Asagi	REVISAR_VOZ	ありがとう、血も涙もない人	Gracias, insensible.	Gracias, hombre sin corazón.	Mantiene la referencia a la pregunta inmediatamente anterior de Rozalin y la repetición cómica; el español actual también comunica el reproche.
+P673	PSP	1701	talk17_jp.dat	447	0x1A5D5	8	Madre de Axel	CONSERVAR	さすが人気のダークヒーロー	no esperaba menos de un héroe oscuro tan popular		La madre aparenta elogio genuino; no forzar sarcasmo.
+P674	PSP	1701	talk17_jp.dat	447	0x1A5D5	12	Axel	CONSERVAR	腰を抜かす	se caen de espaldas		Equivalente español de estupor.
+P690	PSP	1722	talk17_jp.dat	458	0x1C5C5	2	Interlocutor no identificado (rostro 3020)	CONSERVAR	さすがアクターレ様／バレバレ	No esperaba menos del señor Axel, miau. Solo por el nombre ya se nota a la legua		La burla queda explícita en la segunda oración.
+P693	PSP	1725	talk17_jp.dat	462	0x1C798	9	Interlocutor no identificado (rostro 3020)	CONSERVAR	いきなり逃げようとするなんて、さすが	Intentar huir de repente... No esperaba menos del señor Axel		Contraste con el título de héroe conserva la ironía.
+P694	PSP	1725	talk17_jp.dat	462	0x1C798	14	Axel	AJUSTAR_MEDIA	さすがオレ様！	¡No esperaba menos de mí!	¡Como era de esperar del gran Axel!	Autobombo teatral, no una valoración neutra de su desempeño; la propuesta reproduce la voz del personaje.
+P695	PSP	1725	talk17_jp.dat	462	0x1C798	19	Interlocutor no identificado (rostro 3020)	CONSERVAR	弱った敵にも容赦なく／さすが	Atacar sin piedad hasta a un enemigo debilitado... ¡No esperaba menos del señor Axel		La yuxtaposición conserva el sarcasmo.
+P697	PSP	1705	talk17_jp.dat	465	0x1D5F7	4	Interlocutor no identificado (rostro 3020)	CONSERVAR	自分のファンだと思い込んでる／さすが	Dar por hecho que son admiradoras suyas... No esperaba menos del señor Axel		Desenmascara el narcisismo de Axel.
+P705	PSP	1707	talk17_jp.dat	469	0x1DC41	5	Interlocutor no identificado (rostro 3020)	CONSERVAR	異次元の妄想力／さすが	capacidad de delirar de otra dimensión... No esperaba menos		La exageración burlesca se entiende.
+P707	PSP	1708	talk17_jp.dat	471	0x1DFEA	7	Interlocutor no identificado (rostro 3020)	CONSERVAR	根拠なく前向き／素敵	Qué maravilloso es que pueda ser optimista sin motivo alguno		La contradicción hace perceptible el sarcasmo.
+P710	PSP	1709	talk17_jp.dat	473	0x1E340	13	Axel	AJUSTAR_MEDIA	さすがはオレ様！	¡No esperaba menos de mí!	¡Como era de esperar del gran Axel!	Misma fórmula de autoelogio y registro, en otro evento; preservar coherencia.
+P716	PSP	1802	talk18_jp.dat	449	0x1A7E5	11	Axel	CONSERVAR	さすが世界のグロサワ／汚くてセコイ	¡No esperaba menos del mundialmente famoso Gurosawa! ¡Qué artimañas tan rastreras y mezquinas!		Ironía explicitada por la segunda frase.
+P723	PSP	1805	talk18_jp.dat	455	0x1B419	16	Axel	AJUSTAR_ALTA	両手に花……、とは言いがたい	No diría precisamente que tengo una flor en cada mano...	Je. Rodeado de bellezas... Bueno, tampoco diría tanto.	La frase significa estar acompañado por dos mujeres atractivas; el chiste es que Axel niega que sea exactamente su caso.
+P745	PSP	2002	talk20_jp.dat	449	0x1AD40	6	Interlocutor no identificado (rostro 3020)	AJUSTAR_ALTA	斜め上のセンス	una muestra de ingenio que nadie habría previsto	¡Qué ocurrencia tan disparatada, miau: mentir y delatarse enseguida!	El elogio aparente señala lo absurdo de su conducta, no una creatividad admirable.
+P884	EXTRA	1443	talk00.dat	1662	0x3BEBB	9	Raspberyl	CONSERVAR	いい度胸	¡Hay que tener descaro		Correcto en contexto de reprimenda, no elogio de la valentía.
+P940	EXTRA	2002680	talk01_jp.dat	250	0x123AC	1	Interlocutor no identificado (rostro 2930)	CONSERVAR	おせっかい／遠慮はいりません	Me he tomado esa libertad		Matiza intromisión benevolente; no generalizar «entrometido».
+P990	EXTRA	2003052	talk17_jp.dat	74	0x57A4	3	Axel	CONSERVAR	さすがオレの母	Se nota que eres mi madre.		Axel se reconoce cómicamente en su madre.
+P1013	DLC02	1451	talk00.dat	1643	0x3F34C	14	Hanako	CONSERVAR	格闘バカ一代	loco de las artes marciales de toda una vida		La réplica de Adell recoge el mismo apodo; mantener la correspondencia. Referencia paródica posible; no generar otra sin revisión.
+P1017	DLC03	1454	talk00.dat	1657	0x41741	1	Adell	CONSERVAR	さすが、姫様を守る勇者	¡Digno del héroe que protege a una princesa!		Elogio sincero de Adell al rival honorable.
+P1043	DLC10	1468	talk00.dat	1721	0x49E78	14	Pram	CONSERVAR	バカオヤジのおかげで	por culpa de ese viejo imbécil		おかげで es irónico; «por culpa» transmite la responsabilidad.
+P1045	DLC13	2674011	talk00.dat	907	0x175BF	1	Kuro	AJUSTAR_MEDIA	ガンガン使ってほしいみャ	¡Úsalo a todas horas, miau!	¡Espero que me uses mucho, miau!	Kuro acaba de unirse al grupo y habla de sí mismo; «úsalo» pierde el referente. Verificar el bloque de incorporación antes de integrar.
+E1	CM124	105	talk01_jp.dat	932	0x2C4A9	3	Adell	CONSERVAR	箱入り娘	La hija sobreprotegida de un rey demonio.		Se transmite la crianza protegida sin calco.
+E14	CM1301	1302	talk13_jp.dat	922	0x29C88	12	Adell	CONSERVAR	何が愛情だ、笑わせてくれるぜ	¿A eso llamas amor? No me hagas reír.		Desprecio marcado inequívocamente.
+E16	CM1305	1309	talk13_jp.dat	936	0x2C1DF	2	Adell	REVISAR_VOZ	食い物にしてきた	de los que te has alimentado	de los que te has aprovechado	El modismo es explotar; la trama también puede justificar el doble sentido de alimentarse de otros. No cambiar sin confirmar el sentido diegético.
+E25	EXTRA	3015100	talk00.dat	1294	0x2874D	1	Interlocutor no identificado (rostro 3512)	AJUSTAR_MEDIA	二度と、そのツラ見せるんじゃねぇぞ	¡No vuelvas a mostrarnos esa cara!	¡Que no te volvamos a ver por aquí!	Amenaza coloquial de destierro, no instrucción respecto al rostro.
+E28	EXTRA	1447	talk00.dat	1671	0x3D562	8	Mao	CONSERVAR	お約束の暴発	¡El típico accidente de estos experimentos!		Convención cómica de la escena de laboratorio.
+E29	EXTRA	2002681	talk01_jp.dat	251	0x124B9	1	Interlocutor no identificado (rostro 2930)	CONSERVAR	胸を張って	con la cabeza bien alta		Equivalente de orgullo y resolución.
+E30	DLC01	1450	talk00.dat	1631	0x3EB10	10	Rozalin	CONSERVAR	兄想いの見上げた妹	Qué hermana tan admirable y tan preocupada por su hermano.		Elogio coherente con Rozalin; guardarlo salvo que se detecte ironía en escena.
+E31	DLC03	1453	talk00.dat	1646	0x3FADB	19	Almaz	CONSERVAR	余計なこと言っちゃった	¡He hablado de más!		Expresa la indiscreción accidental.
+E32	DLC11	1469	talk00.dat	1724	0x4A59C	6	Hanako	CONSERVAR	建前／本音	¡Eso era solo la excusa! ¡La verdad es que lo hago exclusivamente por Hanako!		La oposición entre pretexto y motivo real permanece.

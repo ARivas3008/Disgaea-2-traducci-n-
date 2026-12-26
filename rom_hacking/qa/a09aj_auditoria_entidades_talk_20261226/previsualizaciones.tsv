@@ -1,0 +1,490 @@
+help_id	help_index	linea	clases	entidades_asociadas	ids_entidad	bytes	caracteres	banco	offset_eboot	riesgo	texto	texto_jp_bytes
+1	0	1	Cazador de demonios	1	10	47	46	33	0x18fe70	DENTRO_<=56		28
+1	0	2	Cazador de demonios	1	10	52	52	34	0x18fee0	DENTRO_<=56		38
+1	0	3	Cazador de demonios	1	10	45	43	35	0x18ff50	DENTRO_<=56		44
+2	1	1	Hija del rey demonio	1	20	34	33			DENTRO_<=56		20
+2	1	2	Hija del rey demonio	1	20	54	53	36	0x18ffc0	DENTRO_<=56		38
+2	1	3	Hija del rey demonio	1	20	46	46			DENTRO_<=56		34
+3	2	1	Héroe oscuro	5	30,510,520,530,540	42	41			DENTRO_<=56		24
+3	2	2	Héroe oscuro	5	30,510,520,530,540	44	43			DENTRO_<=56		38
+3	2	3	Héroe oscuro	5	30,510,520,530,540	50	49	37	0x190030	DENTRO_<=56		42
+4	3	1	Deidad demoníaca	3	40,550,2971	67	64	38	0x1900a0	ALTO_>=66	Deidad demoníaca que busca el título del rey demonio más fuerte.	34
+4	3	2	Deidad demoníaca	3	40,550,2971	56	55	39	0x190110	DENTRO_<=56		34
+4	3	3	Deidad demoníaca	3	40,550,2971	36	36			DENTRO_<=56		28
+5	4	1	Kunoichi	3	50,560,570	43	42			DENTRO_<=56		24
+5	4	2	Kunoichi	3	50,560,570	61	58	40	0x190180	REVISAR_57-65	Su rasgo más distintivo es acabar las frases con «gozaru».	40
+5	4	3	Kunoichi	3	50,560,570	49	49			DENTRO_<=56		44
+6	5	1	General demoníaco	1	60	50	50	41	0x1901f0	DENTRO_<=56		34
+6	5	2	General demoníaco	1	60	50	49	42	0x190260	DENTRO_<=56		28
+6	5	3	General demoníaco	1	60	27	26			DENTRO_<=56		22
+7	6	1	Maestro ninja	2	70,580	38	38			DENTRO_<=56		24
+7	6	2	Maestro ninja	2	70,580	55	54	43	0x1902d0	DENTRO_<=56		38
+7	6	3	Maestro ninja	2	70,580	54	52	44	0x190340	DENTRO_<=56		40
+8	7	1	Rey demonio	4	80,590,600,610	47	46			DENTRO_<=56		22
+8	7	2	Rey demonio	4	80,590,600,610	64	63	45	0x1903b0	REVISAR_57-65	Egocéntrico y caprichoso, convencido de su propia superioridad.	38
+8	7	3	Rey demonio	4	80,590,600,610	50	49	46	0x190420	DENTRO_<=56		42
+9	8	1	Ángel caído	2	90,620	63	58	47	0x190490	REVISAR_57-65	Ángel en prácticas en el mundo demoníaco como ángel caído.	32
+9	8	2	Ángel caído	2	90,620	58	57	48	0x190500	REVISAR_57-65	Fanática del amor que pretende envolverlo todo en afecto.	38
+9	8	3	Ángel caído	2	90,620	42	42			DENTRO_<=56		34
+10	9	1	Hermano menor de Adell	1	100	55	55	49	0x190570	DENTRO_<=56		30
+10	9	2	Hermano menor de Adell	1	100	72	71	50	0x1905e0	ALTO_>=66	La maldición del rey demonio Zenon le hizo crecer cuernos en la cabeza.	40
+10	9	3	Hermano menor de Adell	1	100	31	31			DENTRO_<=56		38
+11	10	1	Hermana menor de Adell	1	110	41	40			DENTRO_<=56		32
+11	10	2	Hermana menor de Adell	1	110	48	46			DENTRO_<=56		36
+11	10	3	Hermana menor de Adell	1	110	56	55	51	0x190650	DENTRO_<=56		42
+12	11	1	Rana extravagante	1	120	37	37			DENTRO_<=56		26
+12	11	2	Rana extravagante	1	120	42	41			DENTRO_<=56		38
+12	11	3	Rana extravagante	1	120	35	35			DENTRO_<=56		24
+15	12	1	Rana extravagante	1	630	37	37			DENTRO_<=56		26
+15	12	2	Rana extravagante	1	630	42	41			DENTRO_<=56		38
+15	12	3	Rana extravagante	1	630	48	48			DENTRO_<=56		40
+13	13	1	Sacerdotisa demoníaca	1	130	50	50	41	0x1901f0	DENTRO_<=56		34
+13	13	2	Sacerdotisa demoníaca	1	130	50	48	52	0x1906c0	DENTRO_<=56		40
+13	13	3	Sacerdotisa demoníaca	1	130	27	26			DENTRO_<=56		22
+14	14	1	Rey demonio	1	140	62	62	53	0x190730	REVISAR_57-65	Rey demonio legendario, temido como Dios de los Reyes Demonio.	30
+14	14	2	Rey demonio	1	140	58	57	54	0x1907a0	REVISAR_57-65	Responsable de transformar Veldime en un mundo demoníaco.	30
+14	14	3	Rey demonio	1	140	51	50	55	0x190810	DENTRO_<=56		38
+16	15	1		0		62	62	53	0x190730	REVISAR_57-65	Rey demonio legendario, temido como Dios de los Reyes Demonio.	30
+16	15	2		0		58	57	54	0x1907a0	REVISAR_57-65	Responsable de transformar Veldime en un mundo demoníaco.	30
+16	15	3		0		24	24			DENTRO_<=56		30
+20	16	1	Protagonista de otro juego	1	200	57	55	56	0x190880	REVISAR_57-65	Protagonista trágica que aún no logra ser protagonista.	36
+20	16	2	Protagonista de otro juego	1	200	68	64	57	0x1908f0	ALTO_>=66	Según su popularidad, quizá algún día salga su juego a la venta.	36
+20	16	3	Protagonista de otro juego	1	200	61	61	58	0x190960	REVISAR_57-65	Aumenta sus capacidades por cada aliado masculino en el mapa.	42
+21	17	1	Rey demonio más fuerte del universo	2	210,420	59	58	59	0x1909d0	REVISAR_57-65	El desdichado rey demonio más fuerte, convertido en libro.	34
+21	17	2	Rey demonio más fuerte del universo	2	210,420	47	46			DENTRO_<=56		40
+21	17	3	Rey demonio más fuerte del universo	2	210,420	44	43			DENTRO_<=56		42
+22	18	1	Bruja legendaria	1	220	59	59	60	0x190a40	REVISAR_57-65	Legendaria bruja de mala fama, especializada en la comedia.	32
+22	18	2	Bruja legendaria	1	220	50	47	61	0x190ab0	DENTRO_<=56		38
+22	18	3	Bruja legendaria	1	220	49	48			DENTRO_<=56		40
+23	19	1	Reina demonio	1	230	59	57	62	0x190b20	REVISAR_57-65	Antigua exorcista que cayó y se convirtió en rey demonio.	36
+23	19	2	Reina demonio	1	230	35	32			DENTRO_<=56		38
+23	19	3	Reina demonio	1	230	71	69	63	0x190b90	ALTO_>=66	El daño aumenta por cada casilla vacía dentro del alcance del ataque.	44
+24	20	1	Superrey Demonio	1	240	38	36			DENTRO_<=56		20
+24	20	2	Superrey Demonio	1	240	50	46	64	0x190c00	DENTRO_<=56		38
+24	20	3	Superrey Demonio	1	240	60	57	65	0x190c70	REVISAR_57-65	¿Despertará su verdadero poder bajo ciertas condiciones…?	30
+25	21	1	Aliado de la justicia	1	250	39	37			DENTRO_<=56		26
+25	21	2	Aliado de la justicia	1	250	63	61	66	0x190ce0	REVISAR_57-65	¡Su corazón justiciero, que no tolera el mal, arde de fervor!	34
+25	21	3	Aliado de la justicia	1	250	24	24			DENTRO_<=56		30
+26	22	1	Héroe de la Tierra	1	260	44	43			DENTRO_<=56		34
+26	22	2	Héroe de la Tierra	1	260	50	49	67	0x190d50	DENTRO_<=56		40
+26	22	3	Héroe de la Tierra	1	260	46	45			DENTRO_<=56		42
+27	23	1	Barón de la belleza	1	270	50	49	68	0x190dc0	DENTRO_<=56		34
+27	23	2	Barón de la belleza	1	270	56	55	69	0x190e30	DENTRO_<=56		40
+27	23	3	Barón de la belleza	1	270	50	49	70	0x190ea0	DENTRO_<=56		40
+28	24	1	Héroe de la Tierra	1	280	42	40			DENTRO_<=56		28
+28	24	2	Héroe de la Tierra	1	280	50	48	71	0x190f10	DENTRO_<=56		42
+28	24	3	Héroe de la Tierra	1	280	52	52	72	0x190f80	DENTRO_<=56		42
+50	25	1	Hija del rey demonio	1	500	35	34			DENTRO_<=56		24
+50	25	2	Hija del rey demonio	1	500	27	24			DENTRO_<=56		32
+50	25	3	Hija del rey demonio	1	500	50	49	37	0x190030	DENTRO_<=56		42
+64	26	1	Aliado de la justicia / Amigo de Adell	2	640,2923	43	40			DENTRO_<=56		34
+64	26	2	Aliado de la justicia / Amigo de Adell	2	640,2923	59	58	73	0x190ff0	REVISAR_57-65	Apasionado, rebosante de justicia y entregado a su misión.	36
+64	26	3	Aliado de la justicia / Amigo de Adell	2	640,2923	24	24			DENTRO_<=56		30
+65	27	1	Aliado de la justicia / Amigo de Adell	2	650,2924	44	42			DENTRO_<=56		30
+65	27	2	Aliado de la justicia / Amigo de Adell	2	650,2924	44	44			DENTRO_<=56		40
+65	27	3	Aliado de la justicia / Amigo de Adell	2	650,2924	24	24			DENTRO_<=56		30
+66	28	1	Aliado de la justicia / Amigo de Adell	2	660,2925	44	42			DENTRO_<=56		30
+66	28	2	Aliado de la justicia / Amigo de Adell	2	660,2925	35	34			DENTRO_<=56		28
+66	28	3	Aliado de la justicia / Amigo de Adell	2	660,2925	24	24			DENTRO_<=56		30
+67	29	1	Aliado de la justicia / Amigo de Adell	2	670,2926	44	42			DENTRO_<=56		30
+67	29	2	Aliado de la justicia / Amigo de Adell	2	670,2926	51	51	74	0x191060	DENTRO_<=56		34
+67	29	3	Aliado de la justicia / Amigo de Adell	2	670,2926	24	24			DENTRO_<=56		30
+68	30	1	Aliado de la justicia / Amigo de Adell	2	680,2927	44	42			DENTRO_<=56		30
+68	30	2	Aliado de la justicia / Amigo de Adell	2	680,2927	55	54	75	0x1910d0	DENTRO_<=56		32
+68	30	3	Aliado de la justicia / Amigo de Adell	2	680,2927	24	24			DENTRO_<=56		30
+69	31	1	Aliado de la justicia	1	690	50	48	76	0x191140	DENTRO_<=56		36
+69	31	2	Aliado de la justicia	1	690	64	63	77	0x1911b0	REVISAR_57-65	Invitaron a un alegre viajero extranjero, que aceptó encantado.	38
+69	31	3	Aliado de la justicia	1	690	24	24			DENTRO_<=56		30
+70	32	1	Aliado de la justicia	1	700	50	48	76	0x191140	DENTRO_<=56		36
+70	32	2	Aliado de la justicia	1	700	44	44			DENTRO_<=56		30
+70	32	3	Aliado de la justicia	1	700	60	57	65	0x190c70	REVISAR_57-65	¿Despertará su verdadero poder bajo ciertas condiciones…?	30
+71	33	1	Copia del héroe de la Tierra	1	710	37	36			DENTRO_<=56		26
+71	33	2	Copia del héroe de la Tierra	1	710	42	42			DENTRO_<=56		40
+71	33	3	Copia del héroe de la Tierra	1	710	37	37			DENTRO_<=56		28
+72	34	1	Copia del héroe de la Tierra	3	720,730,740	37	36			DENTRO_<=56		26
+72	34	2	Copia del héroe de la Tierra	3	720,730,740	42	42			DENTRO_<=56		40
+72	34	3	Copia del héroe de la Tierra	3	720,730,740	37	37			DENTRO_<=56		28
+75	35	1	Héroe	1	750	47	46			DENTRO_<=56		22
+75	35	2	Héroe	1	750	41	41			DENTRO_<=56		32
+75	35	3	Héroe	1	750	48	45			DENTRO_<=56		36
+76	36	1	Maestro Geo	1	760	47	46			DENTRO_<=56		32
+76	36	2	Maestro Geo	1	760	62	62	78	0x191220	REVISAR_57-65	Autoridad que ha investigado en la Torre de la Espiral Divina.	36
+76	36	3	Maestro Geo	1	760	47	45			DENTRO_<=56		40
+77	37	1	Profetisa	1	770	44	44			DENTRO_<=56		30
+77	37	2	Profetisa	1	770	47	47			DENTRO_<=56		26
+77	37	3	Profetisa	1	770	44	43			DENTRO_<=56		40
+81	38	1	Superrey Demonio	1	810	62	61	79	0x191290	REVISAR_57-65	La criatura más fuerte en el verdadero sentido de la palabra.	26
+81	38	2	Superrey Demonio	1	810	19	18			DENTRO_<=56		16
+81	38	3	Superrey Demonio	1	810	60	57	65	0x190c70	REVISAR_57-65	¿Despertará su verdadero poder bajo ciertas condiciones…?	30
+82	39	1		0		28	28			DENTRO_<=56		20
+82	39	2		0		44	41			DENTRO_<=56		28
+82	39	3		0		47	45			DENTRO_<=56		40
+83	40	1	Héroe de la Tierra	1	820	39	39			DENTRO_<=56		30
+83	40	2	Héroe de la Tierra	1	820	37	36			DENTRO_<=56		24
+83	40	3	Héroe de la Tierra	1	820	46	45			DENTRO_<=56		42
+1010	41	1	Luchador / Combatiente / Destructor / Gladiador / Señor de la guerra / Maestro de batalla / Vendedor de armas	9	1010,1011,1012,1013,1014,1015,2910,2945,2955	55	54	80	0x191300	DENTRO_<=56		34
+1010	41	2	Luchador / Combatiente / Destructor / Gladiador / Señor de la guerra / Maestro de batalla / Vendedor de armas	9	1010,1011,1012,1013,1014,1015,2910,2945,2955	42	42			DENTRO_<=56		30
+1010	41	3	Luchador / Combatiente / Destructor / Gladiador / Señor de la guerra / Maestro de batalla / Vendedor de armas	9	1010,1011,1012,1013,1014,1015,2910,2945,2955	53	51	81	0x191370	DENTRO_<=56		44
+1020	42	1	Luchadora / Combatiente femenina / Doncella de hierro / Valquiria / Señora de Minerva / Vanadis / Vendedora de armaduras	9	1020,1021,1022,1023,1024,1025,2911,2946,2956	35	34			DENTRO_<=56		28
+1020	42	2	Luchadora / Combatiente femenina / Doncella de hierro / Valquiria / Señora de Minerva / Vanadis / Vendedora de armaduras	9	1020,1021,1022,1023,1024,1025,2911,2946,2956	41	41			DENTRO_<=56		34
+1020	42	3	Luchadora / Combatiente femenina / Doncella de hierro / Valquiria / Señora de Minerva / Vanadis / Vendedora de armaduras	9	1020,1021,1022,1023,1024,1025,2911,2946,2956	54	53	82	0x1913e0	DENTRO_<=56		42
+1030	43	1	Calavera roja / Calavera verde / Calavera azul / Calavera estelar / Calavera arcoíris / Calavera galáctica / Cartero / Gerente mágico	11	1030,1031,1032,1033,1034,1035,2915,2953,2960,2967,3507	53	53	83	0x191450	DENTRO_<=56		36
+1030	43	2	Calavera roja / Calavera verde / Calavera azul / Calavera estelar / Calavera arcoíris / Calavera galáctica / Cartero / Gerente mágico	11	1030,1031,1032,1033,1034,1035,2915,2953,2960,2967,3507	45	44			DENTRO_<=56		36
+1030	43	3	Calavera roja / Calavera verde / Calavera azul / Calavera estelar / Calavera arcoíris / Calavera galáctica / Cartero / Gerente mágico	11	1030,1031,1032,1033,1034,1035,2915,2953,2960,2967,3507	60	59	84	0x1914c0	REVISAR_57-65	Su diligencia acelera el desarrollo de habilidades mágicas.	40
+1040	44	1	Maga roja / Maga verde / Maga azul / Maga estelar / Maga arcoíris / Maga galáctica / Comerciante general / Maga	9	1040,1041,1042,1043,1044,1045,2912,2947,2957	45	45			DENTRO_<=56		38
+1040	44	2	Maga roja / Maga verde / Maga azul / Maga estelar / Maga arcoíris / Maga galáctica / Comerciante general / Maga	9	1040,1041,1042,1043,1044,1045,2912,2947,2957	40	40			DENTRO_<=56		28
+1040	44	3	Maga roja / Maga verde / Maga azul / Maga estelar / Maga arcoíris / Maga galáctica / Comerciante general / Maga	9	1040,1041,1042,1043,1044,1045,2912,2947,2957	61	60	85	0x191530	REVISAR_57-65	Un poder misterioso reduce el consumo de PH de las técnicas.	38
+1050	45	1	Ninja inferior / Ninja intermedio / Ninja superior / Guardián secreto / Jefe ninja / Maestro de las sombras / Responsable de registros / Jugador de apuestas	8	1050,1051,1052,1053,1054,1055,2933,2989	60	60	86	0x1915a0	REVISAR_57-65	Profesional del asesinato que atraviesa el campo de batalla.	42
+1050	45	2	Ninja inferior / Ninja intermedio / Ninja superior / Guardián secreto / Jefe ninja / Maestro de las sombras / Responsable de registros / Jugador de apuestas	8	1050,1051,1052,1053,1054,1055,2933,2989	44	43			DENTRO_<=56		40
+1050	45	3	Ninja inferior / Ninja intermedio / Ninja superior / Guardián secreto / Jefe ninja / Maestro de las sombras / Responsable de registros / Jugador de apuestas	8	1050,1051,1052,1053,1054,1055,2933,2989	60	59	87	0x191610	REVISAR_57-65	En peligro, activa una capacidad de evasión extraordinaria.	34
+1060	46	1	Sombra floral / Sombra nevada / Sombra estelar / Sombra lunar / Sombra celeste / Maestra kunoichi	6	1060,1061,1062,1063,1064,1065	68	66	88	0x191680	ALTO_>=66	Ninja femenina experta en tácticas de confusión mediante ninjutsu.	42
+1060	46	2	Sombra floral / Sombra nevada / Sombra estelar / Sombra lunar / Sombra celeste / Maestra kunoichi	6	1060,1061,1062,1063,1064,1065	60	59	89	0x1916f0	REVISAR_57-65	Destaca en velocidad, inteligencia y adaptación al terreno.	40
+1060	46	3	Sombra floral / Sombra nevada / Sombra estelar / Sombra lunar / Sombra celeste / Maestra kunoichi	6	1060,1061,1062,1063,1064,1065	35	35			DENTRO_<=56		40
+1070	47	1	Soldado del caos / Vengador de la muerte / Transgresor / Último batallón / Ejército divino / Centinela omega	6	1070,1071,1072,1073,1074,1075	53	53	90	0x191760	DENTRO_<=56		26
+1070	47	2	Soldado del caos / Vengador de la muerte / Transgresor / Último batallón / Ejército divino / Centinela omega	6	1070,1071,1072,1073,1074,1075	31	31			DENTRO_<=56		20
+1070	47	3	Soldado del caos / Vengador de la muerte / Transgresor / Último batallón / Ejército divino / Centinela omega	6	1070,1071,1072,1073,1074,1075	60	57	65	0x190c70	REVISAR_57-65	¿Despertará su verdadero poder bajo ciertas condiciones…?	30
+1090	48	1	Caballero acorazado / Caballero de hierro / Caballero de acero / Caballero de mitrilo / Caballero de adamantio / Caballero égida / Cazador solitario	9	1090,1091,1092,1093,1094,1095,2969,2970,3532	64	64	91	0x1917d0	REVISAR_57-65	Defensor que protege a sus aliados con una defensa impenetrable.	38
+1090	48	2	Caballero acorazado / Caballero de hierro / Caballero de acero / Caballero de mitrilo / Caballero de adamantio / Caballero égida / Cazador solitario	9	1090,1091,1092,1093,1094,1095,2969,2970,3532	60	60	92	0x191840	REVISAR_57-65	Destaca en vitalidad y defensa; soporta muy bien los golpes.	40
+1090	48	3	Caballero acorazado / Caballero de hierro / Caballero de acero / Caballero de mitrilo / Caballero de adamantio / Caballero égida / Cazador solitario	9	1090,1091,1092,1093,1094,1095,2969,2970,3532	24	24			DENTRO_<=56		30
+1100	49	1	Pecador / Yaksha / Shura / Rakshasa / Dios marcial / Dios encarnado / Administrador de la pensión	8	1100,1101,1102,1103,1104,1105,3529,2992	53	52	93	0x1918b0	DENTRO_<=56		26
+1100	49	2	Pecador / Yaksha / Shura / Rakshasa / Dios marcial / Dios encarnado / Administrador de la pensión	8	1100,1101,1102,1103,1104,1105,3529,2992	54	54	94	0x191920	DENTRO_<=56		32
+1100	49	3	Pecador / Yaksha / Shura / Rakshasa / Dios marcial / Dios encarnado / Administrador de la pensión	8	1100,1101,1102,1103,1104,1105,3529,2992	45	44			DENTRO_<=56		36
+1110	50	1	Druida / Místico / Erudito / Ermitaño / Profeta / Maestro Geo / Adivino	7	1110,1111,1112,1113,1114,1115,3506	50	50	95	0x191990	DENTRO_<=56		26
+1110	50	2	Druida / Místico / Erudito / Ermitaño / Profeta / Maestro Geo / Adivino	7	1110,1111,1112,1113,1114,1115,3506	30	30			DENTRO_<=56		30
+1110	50	3	Druida / Místico / Erudito / Ermitaño / Profeta / Maestro Geo / Adivino	7	1110,1111,1112,1113,1114,1115,3506	47	45			DENTRO_<=56		40
+1120	51	1	Rōnin / Samurái / Guerrero marcial / Espadachín experto / Santo de la espada / Maestro de la espada / Exmiembro de la pandilla	8	1120,1121,1122,1123,1124,1125,2961,3021	50	50	96	0x191a00	DENTRO_<=56		26
+1120	51	2	Rōnin / Samurái / Guerrero marcial / Espadachín experto / Santo de la espada / Maestro de la espada / Exmiembro de la pandilla	8	1120,1121,1122,1123,1124,1125,2961,3021	44	44			DENTRO_<=56		26
+1120	51	3	Rōnin / Samurái / Guerrero marcial / Espadachín experto / Santo de la espada / Maestro de la espada / Exmiembro de la pandilla	8	1120,1121,1122,1123,1124,1125,2961,3021	48	45			DENTRO_<=56		36
+1130	52	1	Pistolero / Tirador / Forajido / Sicario / Limpiador / Desperado / Aventurero	9	1130,1131,1132,1133,1134,1135,2930,2966,3060	55	55	97	0x191a70	DENTRO_<=56		38
+1130	52	2	Pistolero / Tirador / Forajido / Sicario / Limpiador / Desperado / Aventurero	9	1130,1131,1132,1133,1134,1135,2930,2966,3060	34	33			DENTRO_<=56		26
+1130	52	3	Pistolero / Tirador / Forajido / Sicario / Limpiador / Desperado / Aventurero	9	1130,1131,1132,1133,1134,1135,2930,2966,3060	53	52	98	0x191ae0	DENTRO_<=56		36
+1140	53	1	Ratero / Pícaro / Explorador / Bandido / Embaucador / Maestro ladrón / Guía del Mundo de los Objetos	8	1140,1141,1142,1143,1144,1145,2909,2954	51	50	99	0x191b50	DENTRO_<=56		30
+1140	53	2	Ratero / Pícaro / Explorador / Bandido / Embaucador / Maestro ladrón / Guía del Mundo de los Objetos	8	1140,1141,1142,1143,1144,1145,2909,2954	45	43			DENTRO_<=56		40
+1140	53	3	Ratero / Pícaro / Explorador / Bandido / Embaucador / Maestro ladrón / Guía del Mundo de los Objetos	8	1140,1141,1142,1143,1144,1145,2909,2954	53	53	100	0x191bc0	DENTRO_<=56		32
+1150	54	1	Curandera / Acólita / Sacerdotisa / Obispa / Cardenal / Santa / Hospital demoníaco	8	1150,1151,1152,1153,1154,1155,2913,2958	39	39			DENTRO_<=56		34
+1150	54	2	Curandera / Acólita / Sacerdotisa / Obispa / Cardenal / Santa / Hospital demoníaco	8	1150,1151,1152,1153,1154,1155,2913,2958	63	63	101	0x191c30	REVISAR_57-65	Poca capacidad de combate, pero resistente a estados alterados.	42
+1150	54	3	Curandera / Acólita / Sacerdotisa / Obispa / Cardenal / Santa / Hospital demoníaco	8	1150,1151,1152,1153,1154,1155,2913,2958	48	47			DENTRO_<=56		38
+1160	55	1	Arquera / Cazadora / Francotiradora / Maestra del arco / Cupido / Priora / Guía dimensional / Dependienta de almacenes	10	1160,1161,1162,1163,1164,1165,2907,2952,2968,3533	51	51	102	0x191ca0	DENTRO_<=56		26
+1160	55	2	Arquera / Cazadora / Francotiradora / Maestra del arco / Cupido / Priora / Guía dimensional / Dependienta de almacenes	10	1160,1161,1162,1163,1164,1165,2907,2952,2968,3533	47	46			DENTRO_<=56		38
+1160	55	3	Arquera / Cazadora / Francotiradora / Maestra del arco / Cupido / Priora / Guía dimensional / Dependienta de almacenes	10	1160,1161,1162,1163,1164,1165,2907,2952,2968,3533	61	61	103	0x191d10	REVISAR_57-65	Con arco equipado, el alcance del ataque normal aumenta en 1.	42
+1170	56	1	Domadora de bestias / Jefa de bestias / Señora de bestias / Reina de bestias / Maestra de bestias / Salvadora de bestias / Seguidora de modas	8	1170,1171,1172,1173,1174,1175,2962,2990	62	62	104	0x191d80	REVISAR_57-65	Clase especial que destaca en ataques en equipo con monstruos.	32
+1170	56	2	Domadora de bestias / Jefa de bestias / Señora de bestias / Reina de bestias / Maestra de bestias / Salvadora de bestias / Seguidora de modas	8	1170,1171,1172,1173,1174,1175,2962,2990	63	62	105	0x191df0	REVISAR_57-65	Aprende técnicas que fortalecen a personajes de tipo monstruo.	36
+1170	56	3	Domadora de bestias / Jefa de bestias / Señora de bestias / Reina de bestias / Maestra de bestias / Salvadora de bestias / Seguidora de modas	8	1170,1171,1172,1173,1174,1175,2962,2990	43	43			DENTRO_<=56		36
+1180	57	1	Caballera mágica / Caballera oscura / Caballera rúnica / Caballera ancestral / Caballera de la fuerza / Caballera espacial / Secretaria de la Asamblea	8	1180,1181,1182,1183,1184,1185,2914,2959	61	58	106	0x191e60	REVISAR_57-65	Guerrera que emplea la habilidad especial «Espada mágica».	40
+1180	57	2	Caballera mágica / Caballera oscura / Caballera rúnica / Caballera ancestral / Caballera de la fuerza / Caballera espacial / Secretaria de la Asamblea	8	1180,1181,1182,1183,1184,1185,2914,2959	56	56	107	0x191ed0	DENTRO_<=56		44
+1180	57	3	Caballera mágica / Caballera oscura / Caballera rúnica / Caballera ancestral / Caballera de la fuerza / Caballera espacial / Secretaria de la Asamblea	8	1180,1181,1182,1183,1184,1185,2914,2959	66	64	108	0x191f40	ALTO_>=66	La protección de los espíritus potencia los ataques elementales.	42
+2010	58	1	Fantasma / Boggart / Espectro / Aparición / Demonio / Fantasma errante / Títere articulado / Guía dimensional / Guía del Mundo de los Objetos	12	2010,2011,2012,2013,2014,2015,2921,2941,2963,3500,3512,3051	66	64	109	0x191fb0	ALTO_>=66	Espíritu maligno que aún tiene asuntos pendientes en este mundo.	24
+2010	58	2	Fantasma / Boggart / Espectro / Aparición / Demonio / Fantasma errante / Títere articulado / Guía dimensional / Guía del Mundo de los Objetos	12	2010,2011,2012,2013,2014,2015,2921,2941,2963,3500,3512,3051	54	53	110	0x192020	DENTRO_<=56		36
+2010	58	3	Fantasma / Boggart / Espectro / Aparición / Demonio / Fantasma errante / Títere articulado / Guía dimensional / Guía del Mundo de los Objetos	12	2010,2011,2012,2013,2014,2015,2921,2941,2963,3500,3512,3051	44	44			DENTRO_<=56		30
+2030	59	1	Zombi / Ghoul / Cadáver animado / Ghast / Wight / Rey zombi / Mercader oscuro	10	2030,2031,2032,2033,2034,2035,2905,2964,3504,3513	56	54	111	0x192090	DENTRO_<=56	Cadáver putrefacto que vaga incluso después de muerto.	28
+2030	59	2	Zombi / Ghoul / Cadáver animado / Ghast / Wight / Rey zombi / Mercader oscuro	10	2030,2031,2032,2033,2034,2035,2905,2964,3504,3513	53	53	112	0x192100	DENTRO_<=56	Lento, pero de gran vitalidad y resistencia a golpes.	34
+2030	59	3	Zombi / Ghoul / Cadáver animado / Ghast / Wight / Rey zombi / Mercader oscuro	10	2030,2031,2032,2033,2034,2035,2905,2964,3504,3513	56	56	113	0x192170	DENTRO_<=56	Se recupera por completo al vencer con un ataque normal.	40
+2040	60	1	Empusa / Lilim / Súcubo / Carmilla / Hécate / Lilith / Vendedora de música / Bar de estafadores	11	2040,2041,2042,2043,2044,2045,2932,3505,3509,3514,3061	55	54	114	0x1921e0	DENTRO_<=56		28
+2040	60	2	Empusa / Lilim / Súcubo / Carmilla / Hécate / Lilith / Vendedora de música / Bar de estafadores	11	2040,2041,2042,2043,2044,2045,2932,3505,3509,3514,3061	43	43			DENTRO_<=56		30
+2040	60	3	Empusa / Lilim / Súcubo / Carmilla / Hécate / Lilith / Vendedora de música / Bar de estafadores	11	2040,2041,2042,2043,2044,2045,2932,3505,3509,3514,3061	44	43			DENTRO_<=56		40
+2050	61	1	Nekomata / Cait Sith / Gato cambiaformas / Tail Ring / Elbakky / Bastet / Vendedora de armas / Vendedora de armaduras / Comerciante general	13	2050,2051,2052,2053,2054,2055,2903,2944,3510,3515,3052,3053,3054	36	36			DENTRO_<=56		26
+2050	61	2	Nekomata / Cait Sith / Gato cambiaformas / Tail Ring / Elbakky / Bastet / Vendedora de armas / Vendedora de armaduras / Comerciante general	13	2050,2051,2052,2053,2054,2055,2903,2944,3510,3515,3052,3053,3054	53	53	115	0x192250	DENTRO_<=56		40
+2050	61	3	Nekomata / Cait Sith / Gato cambiaformas / Tail Ring / Elbakky / Bastet / Vendedora de armas / Vendedora de armaduras / Comerciante general	13	2050,2051,2052,2053,2054,2055,2903,2944,3510,3515,3052,3053,3054	43	42			DENTRO_<=56		34
+2060	62	1	Dragón / Fafnir / Nidhogg / Azi Dahaka / Tiamat / Bahamut / Guardián de tesoro	8	2060,2061,2062,2063,2064,2065,3508,3516	65	64	116	0x1922c0	REVISAR_57-65	Linaje orgulloso que existe desde antiguo en el mundo demoníaco.	36
+2060	62	2	Dragón / Fafnir / Nidhogg / Azi Dahaka / Tiamat / Bahamut / Guardián de tesoro	8	2060,2061,2062,2063,2064,2065,3508,3516	48	48			DENTRO_<=56		32
+2060	62	3	Dragón / Fafnir / Nidhogg / Azi Dahaka / Tiamat / Bahamut / Guardián de tesoro	8	2060,2061,2062,2063,2064,2065,3508,3516	36	36			DENTRO_<=56		26
+2070	63	1	Hermano Prinny / Escuadrón Prinny / Capitán Prinny / Estratega Prinny / General Prinny / Rey Prinny / Dios Prinny / Prinny misterioso / Sirviente de Etna / Guía dimensional / Guía del Mundo de los Objetos / Vendedor de armas / Vendedor de armaduras / Comerciante general / Hospital demoníaco / Secretario de la Asamblea / Cartero / Prinny / Héroe de la Tierra / Guía dimensional de mapas alternativos / Tienda de móviles / Mozo de la pensión / Vendedora de música / Responsable de registros / Encargado de recolorear	37	800,2070,2071,2072,2073,2074,2075,2906,2949,2950,2951,3000,3001,3002,3003,3004,3005,3006,3007,3008,3009,3010,3011,3012,3013,3014,3015,3016,3017,3018,3019,3503,3517,2988,3037,3038,3039	59	57	117	0x192330	REVISAR_57-65	Habitante del mundo demoníaco muy parecido a un pingüino.	30
+2070	63	2	Hermano Prinny / Escuadrón Prinny / Capitán Prinny / Estratega Prinny / General Prinny / Rey Prinny / Dios Prinny / Prinny misterioso / Sirviente de Etna / Guía dimensional / Guía del Mundo de los Objetos / Vendedor de armas / Vendedor de armaduras / Comerciante general / Hospital demoníaco / Secretario de la Asamblea / Cartero / Prinny / Héroe de la Tierra / Guía dimensional de mapas alternativos / Tienda de móviles / Mozo de la pensión / Vendedora de música / Responsable de registros / Encargado de recolorear	37	800,2070,2071,2072,2073,2074,2075,2906,2949,2950,2951,3000,3001,3002,3003,3004,3005,3006,3007,3008,3009,3010,3011,3012,3013,3014,3015,3016,3017,3018,3019,3503,3517,2988,3037,3038,3039	39	39			DENTRO_<=56		26
+2070	63	3	Hermano Prinny / Escuadrón Prinny / Capitán Prinny / Estratega Prinny / General Prinny / Rey Prinny / Dios Prinny / Prinny misterioso / Sirviente de Etna / Guía dimensional / Guía del Mundo de los Objetos / Vendedor de armas / Vendedor de armaduras / Comerciante general / Hospital demoníaco / Secretario de la Asamblea / Cartero / Prinny / Héroe de la Tierra / Guía dimensional de mapas alternativos / Tienda de móviles / Mozo de la pensión / Vendedora de música / Responsable de registros / Encargado de recolorear	37	800,2070,2071,2072,2073,2074,2075,2906,2949,2950,2951,3000,3001,3002,3003,3004,3005,3006,3007,3008,3009,3010,3011,3012,3013,3014,3015,3016,3017,3018,3019,3503,3517,2988,3037,3038,3039	49	48			DENTRO_<=56		44
+2090	64	1	Pequeño orco / Hermano orco / Maestro orco / Oficial orco / Jefe orco / Cabecilla orco / Capitán de los piratas orcos / Pirata orco	12	2090,2091,2092,2093,2094,2095,2902,2940,2943,3518,3530,3531	58	56	118	0x1923a0	REVISAR_57-65	Pueblo bárbaro de pequeña estatura y temperamento feroz.	32
+2090	64	2	Pequeño orco / Hermano orco / Maestro orco / Oficial orco / Jefe orco / Cabecilla orco / Capitán de los piratas orcos / Pirata orco	12	2090,2091,2092,2093,2094,2095,2902,2940,2943,3518,3530,3531	56	55	119	0x192410	DENTRO_<=56		44
+2090	64	3	Pequeño orco / Hermano orco / Maestro orco / Oficial orco / Jefe orco / Cabecilla orco / Capitán de los piratas orcos / Pirata orco	12	2090,2091,2092,2093,2094,2095,2902,2940,2943,3518,3530,3531	24	24			DENTRO_<=56		30
+2120	65	1	Hombre polilla / Mensajero / Vigilante / Observador / Portador / Desconocido / Cartero	9	2120,2121,2122,2123,2124,2125,2920,3519,3057	43	42			DENTRO_<=56		20
+2120	65	2	Hombre polilla / Mensajero / Vigilante / Observador / Portador / Desconocido / Cartero	9	2120,2121,2122,2123,2124,2125,2920,3519,3057	35	35			DENTRO_<=56		34
+2120	65	3	Hombre polilla / Mensajero / Vigilante / Observador / Portador / Desconocido / Cartero	9	2120,2121,2122,2123,2124,2125,2920,3519,3057	34	34			DENTRO_<=56		30
+2130	66	1	Warslug / Vodyanói / Monje marino / Profundo / Caribdis / Dagon	7	2130,2131,2132,2133,2134,2135,3520	63	63	120	0x192480	REVISAR_57-65	Habitante de las profundidades que ha despertado de su letargo.	32
+2130	66	2	Warslug / Vodyanói / Monje marino / Profundo / Caribdis / Dagon	7	2130,2131,2132,2133,2134,2135,3520	58	58	121	0x1924f0	REVISAR_57-65	Inteligencia y resistencia a golpes superiores a la media.	34
+2130	66	3	Warslug / Vodyanói / Monje marino / Profundo / Caribdis / Dagon	7	2130,2131,2132,2133,2134,2135,3520	35	35			DENTRO_<=56		26
+2140	67	1	Alraune / Nemophila / Pharbitis / Belladona / Photinia / Parthenocissus / Sanitaria / Responsable de registros	12	2140,2141,2142,2143,2144,2145,2900,2942,3501,3511,3521,3062	55	53	122	0x192560	DENTRO_<=56		24
+2140	67	2	Alraune / Nemophila / Pharbitis / Belladona / Photinia / Parthenocissus / Sanitaria / Responsable de registros	12	2140,2141,2142,2143,2144,2145,2900,2942,3501,3511,3521,3062	47	47			DENTRO_<=56		36
+2140	67	3	Alraune / Nemophila / Pharbitis / Belladona / Photinia / Parthenocissus / Sanitaria / Responsable de registros	12	2140,2141,2142,2143,2144,2145,2900,2942,3501,3511,3521,3062	44	42			DENTRO_<=56		42
+2150	68	1	Cù Sìth / Sabueso infernal / Perro negro / Garm / Ortro / Fenrir / Fanático de las armas	9	2150,2151,2152,2153,2154,2155,2965,3522,3063	51	49	123	0x1925d0	DENTRO_<=56		26
+2150	68	2	Cù Sìth / Sabueso infernal / Perro negro / Garm / Ortro / Fenrir / Fanático de las armas	9	2150,2151,2152,2153,2154,2155,2965,3522,3063	42	42			DENTRO_<=56		40
+2150	68	3	Cù Sìth / Sabueso infernal / Perro negro / Garm / Ortro / Fenrir / Fanático de las armas	9	2150,2151,2152,2153,2154,2155,2965,3522,3063	37	37			DENTRO_<=56		26
+2160	69	1	Títere articulado / Títere asesino / Muñeca asesina / Coppelia de la muerte / Bufón loco / Bufón infernal / Vendedor ambulante	9	2160,2161,2162,2163,2164,2165,2901,3502,3523	45	44			DENTRO_<=56		34
+2160	69	2	Títere articulado / Títere asesino / Muñeca asesina / Coppelia de la muerte / Bufón loco / Bufón infernal / Vendedor ambulante	9	2160,2161,2162,2163,2164,2165,2901,3502,3523	45	45			DENTRO_<=56		34
+2160	69	3	Títere articulado / Títere asesino / Muñeca asesina / Coppelia de la muerte / Bufón loco / Bufón infernal / Vendedor ambulante	9	2160,2161,2162,2163,2164,2165,2901,3502,3523	37	37			DENTRO_<=56		28
+2170	70	1	Dragón blanco / Dragón inmortal / Dragón santo / Dragón celestial / Dragón luminoso / Dragón divino / Encargada de recolorear	8	2170,2171,2172,2173,2174,2175,3524,3535	43	42			DENTRO_<=56		24
+2170	70	2	Dragón blanco / Dragón inmortal / Dragón santo / Dragón celestial / Dragón luminoso / Dragón divino / Encargada de recolorear	8	2170,2171,2172,2173,2174,2175,3524,3535	45	45			DENTRO_<=56		34
+2170	70	3	Dragón blanco / Dragón inmortal / Dragón santo / Dragón celestial / Dragón luminoso / Dragón divino / Encargada de recolorear	8	2170,2171,2172,2173,2174,2175,3524,3535	50	50	124	0x192640	DENTRO_<=56		40
+2180	71	1	Gólem de madera / Pueblo arbóreo / Guardián del bosque / Gigante verde / Titán de Gaia / Dreadnought / Secretario de la Asamblea	9	2180,2181,2182,2183,2184,2185,2904,3525,3056	48	47			DENTRO_<=56		26
+2180	71	2	Gólem de madera / Pueblo arbóreo / Guardián del bosque / Gigante verde / Titán de Gaia / Dreadnought / Secretario de la Asamblea	9	2180,2181,2182,2183,2184,2185,2904,3525,3056	41	40			DENTRO_<=56		36
+2180	71	3	Gólem de madera / Pueblo arbóreo / Guardián del bosque / Gigante verde / Titán de Gaia / Dreadnought / Secretario de la Asamblea	9	2180,2181,2182,2183,2184,2185,2904,3525,3056	44	44			DENTRO_<=56		30
+2190	72	1	Bakiel / Gambiel / Adnachiel / Verchiel / Ambriel / Malchidael	7	2190,2191,2192,2193,2194,2195,3526	46	45			DENTRO_<=56		20
+2190	72	2	Bakiel / Gambiel / Adnachiel / Verchiel / Ambriel / Malchidael	7	2190,2191,2192,2193,2194,2195,3526	51	51	125	0x1926b0	DENTRO_<=56		36
+2190	72	3	Bakiel / Gambiel / Adnachiel / Verchiel / Ambriel / Malchidael	7	2190,2191,2192,2193,2194,2195,3526	50	50	126	0x192720	DENTRO_<=56		34
+2200	73	1	Dragón esquelético / Dragón de la muerte / Dragón maldito / Dragón perverso / Dragón oscuro / Dragón del inframundo	7	2200,2201,2202,2203,2204,2205,3527	47	46			DENTRO_<=56		22
+2200	73	2	Dragón esquelético / Dragón de la muerte / Dragón maldito / Dragón perverso / Dragón oscuro / Dragón del inframundo	7	2200,2201,2202,2203,2204,2205,3527	52	50	127	0x192790	DENTRO_<=56		38
+2200	73	3	Dragón esquelético / Dragón de la muerte / Dragón maldito / Dragón perverso / Dragón oscuro / Dragón del inframundo	7	2200,2201,2202,2203,2204,2205,3527	52	50	128	0x192800	DENTRO_<=56		44
+2210	74	1	Cocatriz / Basilicock / Peritón / Malphas / Furfur / Abraxas / Portal dimensional / Interruptor / Secretario de la Asamblea / Nave dimensional / Antiguo ricachón	13	2210,2211,2212,2213,2214,2215,2929,2931,3528,3550,4000,2991,3059	49	47			DENTRO_<=56		28
+2210	74	2	Cocatriz / Basilicock / Peritón / Malphas / Furfur / Abraxas / Portal dimensional / Interruptor / Secretario de la Asamblea / Nave dimensional / Antiguo ricachón	13	2210,2211,2212,2213,2214,2215,2929,2931,3528,3550,4000,2991,3059	65	63	129	0x192870	REVISAR_57-65	Sin atributos destacados, pero aprende muchas técnicas de área.	42
+2210	74	3	Cocatriz / Basilicock / Peritón / Malphas / Furfur / Abraxas / Portal dimensional / Interruptor / Secretario de la Asamblea / Nave dimensional / Antiguo ricachón	13	2210,2211,2212,2213,2214,2215,2929,2931,3528,3550,4000,2991,3059	56	56	130	0x1928e0	DENTRO_<=56		36
+2300	75	1		0		14	14			DENTRO_<=56		4
+2300	75	2		0		14	14			DENTRO_<=56		4
+2300	75	3		0		14	14			DENTRO_<=56		4
+2400	76	1	Cofre del tesoro / Tumba	2	2400,2928	30	30			DENTRO_<=56		20
+2400	76	2	Cofre del tesoro / Tumba	2	2400,2928	37	35			DENTRO_<=56		38
+2400	76	3	Cofre del tesoro / Tumba	2	2400,2928	0	0			DENTRO_<=56		0
+2700	77	1	Dios de objeto	1	2700	42	42			DENTRO_<=56		24
+2700	77	2	Dios de objeto	1	2700	50	50	131	0x192950	DENTRO_<=56		38
+2700	77	3	Dios de objeto	1	2700	60	57	65	0x190c70	REVISAR_57-65	¿Despertará su verdadero poder bajo ciertas condiciones…?	30
+2800	78	1	Geosímbolo	2	2800,2801	14	14			DENTRO_<=56		4
+2800	78	2	Geosímbolo	2	2800,2801	14	14			DENTRO_<=56		4
+2800	78	3	Geosímbolo	2	2800,2801	14	14			DENTRO_<=56		4
+2801	79	1		0		14	14			DENTRO_<=56		4
+2801	79	2		0		14	14			DENTRO_<=56		4
+2801	79	3		0		14	14			DENTRO_<=56		4
+2922	80	1	Guía dimensional de mapas alternativos	2	2922,3058	24	23			DENTRO_<=56		18
+2922	80	2	Guía dimensional de mapas alternativos	2	2922,3058	34	33			DENTRO_<=56		26
+2922	80	3	Guía dimensional de mapas alternativos	2	2922,3058	61	61	103	0x191d10	REVISAR_57-65	Con arco equipado, el alcance del ataque normal aumenta en 1.	42
+3700	81	1	Fuerza de Defensa de la Tierra	1	3700	28	28			DENTRO_<=56		20
+3700	81	2	Fuerza de Defensa de la Tierra	1	3700	44	41			DENTRO_<=56		28
+3700	81	3	Fuerza de Defensa de la Tierra	1	3700	47	45			DENTRO_<=56		40
+3701	82	1	Herrero errante	1	3701	19	19			DENTRO_<=56		16
+3701	82	2	Herrero errante	1	3701	55	54	132	0x1929c0	DENTRO_<=56		38
+3701	82	3	Herrero errante	1	3701	47	45			DENTRO_<=56		40
+3702	83	1	Autoproclamado héroe / Princesa hermanita / Subinspectora / Sirviente de Etna / Habitante del mundo de los faroles	5	3702,3710,3711,3712,3713	62	62	133	0x192a30	REVISAR_57-65	Guerrero acorazado que aspira a derrotar al rey demonio Zenon.	30
+3702	83	2	Autoproclamado héroe / Princesa hermanita / Subinspectora / Sirviente de Etna / Habitante del mundo de los faroles	5	3702,3710,3711,3712,3713	31	31			DENTRO_<=56		40
+3702	83	3	Autoproclamado héroe / Princesa hermanita / Subinspectora / Sirviente de Etna / Habitante del mundo de los faroles	5	3702,3710,3711,3712,3713	24	24			DENTRO_<=56		30
+9001	84	1		0		31	31			DENTRO_<=56		18
+9001	84	2		0		29	28			DENTRO_<=56		30
+9001	84	3		0		0	0			DENTRO_<=56		0
+9002	85	1		0		39	39			DENTRO_<=56		24
+9002	85	2		0		24	24			DENTRO_<=56		20
+9002	85	3		0		0	0			DENTRO_<=56		0
+9003	86	1		0		43	43			DENTRO_<=56		18
+9003	86	2		0		32	32			DENTRO_<=56		32
+9003	86	3		0		0	0			DENTRO_<=56		0
+9004	87	1		0		43	43			DENTRO_<=56		18
+9004	87	2		0		26	26			DENTRO_<=56		30
+9004	87	3		0		0	0			DENTRO_<=56		0
+9005	88	1		0		51	51	134	0x192aa0	DENTRO_<=56		36
+9005	88	2		0		0	0			DENTRO_<=56		0
+9005	88	3		0		0	0			DENTRO_<=56		0
+9006	89	1		0		50	50	135	0x192b10	DENTRO_<=56		36
+9006	89	2		0		0	0			DENTRO_<=56		0
+9006	89	3		0		0	0			DENTRO_<=56		0
+9007	90	1		0		52	52	136	0x192b80	DENTRO_<=56		36
+9007	90	2		0		0	0			DENTRO_<=56		0
+9007	90	3		0		0	0			DENTRO_<=56		0
+9008	91	1		0		51	51	137	0x192bf0	DENTRO_<=56		36
+9008	91	2		0		0	0			DENTRO_<=56		0
+9008	91	3		0		0	0			DENTRO_<=56		0
+9009	92	1		0		63	62	138	0x192c60	REVISAR_57-65	Aumenta el número de ataques de los personajes sobre el panel.	40
+9009	92	2		0		0	0			DENTRO_<=56		0
+9009	92	3		0		0	0			DENTRO_<=56		0
+9010	93	1		0		53	52	139	0x192cd0	DENTRO_<=56		36
+9010	93	2		0		0	0			DENTRO_<=56		0
+9010	93	3		0		0	0			DENTRO_<=56		0
+9011	94	1		0		40	39			DENTRO_<=56		28
+9011	94	2		0		18	16			DENTRO_<=56		18
+9011	94	3		0		0	0			DENTRO_<=56		0
+9012	95	1		0		29	29			DENTRO_<=56		20
+9012	95	2		0		32	32			DENTRO_<=56		24
+9012	95	3		0		0	0			DENTRO_<=56		0
+9013	96	1		0		29	29			DENTRO_<=56		20
+9013	96	2		0		44	44			DENTRO_<=56		26
+9013	96	3		0		0	0			DENTRO_<=56		0
+9014	97	1		0		46	46			DENTRO_<=56		36
+9014	97	2		0		38	38			DENTRO_<=56		28
+9014	97	3		0		0	0			DENTRO_<=56		0
+9015	98	1		0		29	29			DENTRO_<=56		18
+9015	98	2		0		38	38			DENTRO_<=56		34
+9015	98	3		0		0	0			DENTRO_<=56		0
+9016	99	1		0		31	31			DENTRO_<=56		32
+9016	99	2		0		47	47			DENTRO_<=56		20
+9016	99	3		0		0	0			DENTRO_<=56		0
+9017	100	1		0		29	29			DENTRO_<=56		18
+9017	100	2		0		22	22			DENTRO_<=56		34
+9017	100	3		0		0	0			DENTRO_<=56		0
+9018	101	1		0		38	37			DENTRO_<=56		32
+9018	101	2		0		0	0			DENTRO_<=56		0
+9018	101	3		0		0	0			DENTRO_<=56		0
+9019	102	1		0		33	33			DENTRO_<=56		26
+9019	102	2		0		29	28			DENTRO_<=56		30
+9019	102	3		0		0	0			DENTRO_<=56		0
+9020	103	1		0		29	29			DENTRO_<=56		18
+9020	103	2		0		38	37			DENTRO_<=56		38
+9020	103	3		0		0	0			DENTRO_<=56		0
+9021	104	1		0		55	55	140	0x192d40	DENTRO_<=56		36
+9021	104	2		0		0	0			DENTRO_<=56		0
+9021	104	3		0		0	0			DENTRO_<=56		0
+9022	105	1		0		54	54	141	0x192db0	DENTRO_<=56		36
+9022	105	2		0		0	0			DENTRO_<=56		0
+9022	105	3		0		0	0			DENTRO_<=56		0
+9023	106	1		0		61	60	142	0x192e20	REVISAR_57-65	Prohíbe los ataques adyacentes de personajes sobre el panel.	40
+9023	106	2		0		0	0			DENTRO_<=56		0
+9023	106	3		0		0	0			DENTRO_<=56		0
+9024	107	1		0		52	52	143	0x192e90	DENTRO_<=56		30
+9024	107	2		0		18	18			DENTRO_<=56		12
+9024	107	3		0		0	0			DENTRO_<=56		0
+9025	108	1		0		62	62	144	0x192f00	REVISAR_57-65	Aumenta la afinidad al fuego de los personajes sobre el panel.	36
+9025	108	2		0		0	0			DENTRO_<=56		0
+9025	108	3		0		0	0			DENTRO_<=56		0
+9026	109	1		0		61	61	145	0x192f70	REVISAR_57-65	Reduce la afinidad al fuego de los personajes sobre el panel.	36
+9026	109	2		0		0	0			DENTRO_<=56		0
+9026	109	3		0		0	0			DENTRO_<=56		0
+9027	110	1		0		63	63	146	0x192fe0	REVISAR_57-65	Aumenta la afinidad al viento de los personajes sobre el panel.	36
+9027	110	2		0		0	0			DENTRO_<=56		0
+9027	110	3		0		0	0			DENTRO_<=56		0
+9028	111	1		0		62	62	147	0x193050	REVISAR_57-65	Reduce la afinidad al viento de los personajes sobre el panel.	36
+9028	111	2		0		0	0			DENTRO_<=56		0
+9028	111	3		0		0	0			DENTRO_<=56		0
+9029	112	1		0		61	61	148	0x1930c0	REVISAR_57-65	Aumenta la afinidad al agua de los personajes sobre el panel.	36
+9029	112	2		0		0	0			DENTRO_<=56		0
+9029	112	3		0		0	0			DENTRO_<=56		0
+9030	113	1		0		60	60	149	0x193130	REVISAR_57-65	Reduce la afinidad al agua de los personajes sobre el panel.	36
+9030	113	2		0		0	0			DENTRO_<=56		0
+9030	113	3		0		0	0			DENTRO_<=56		0
+9031	114	1		0		48	48			DENTRO_<=56		36
+9031	114	2		0		18	18			DENTRO_<=56		16
+9031	114	3		0		0	0			DENTRO_<=56		0
+9032	115	1		0		53	53	150	0x1931a0	DENTRO_<=56		30
+9032	115	2		0		18	18			DENTRO_<=56		12
+9032	115	3		0		0	0			DENTRO_<=56		0
+9033	116	1		0		38	37			DENTRO_<=56		24
+9033	116	2		0		18	18			DENTRO_<=56		18
+9033	116	3		0		0	0			DENTRO_<=56		0
+9034	117	1		0		29	29			DENTRO_<=56		18
+9034	117	2		0		26	26			DENTRO_<=56		30
+9034	117	3		0		0	0			DENTRO_<=56		0
+9035	118	1		0		53	53	151	0x193210	DENTRO_<=56		36
+9035	118	2		0		23	23			DENTRO_<=56		34
+9035	118	3		0		0	0			DENTRO_<=56		0
+9036	119	1		0		56	56	152	0x193280	DENTRO_<=56		38
+9036	119	2		0		19	19			DENTRO_<=56		26
+9036	119	3		0		0	0			DENTRO_<=56		0
+9037	120	1		0		40	40			DENTRO_<=56		32
+9037	120	2		0		0	0			DENTRO_<=56		0
+9037	120	3		0		0	0			DENTRO_<=56		0
+9038	121	1		0		51	50	153	0x1932f0	DENTRO_<=56		34
+9038	121	2		0		37	37			DENTRO_<=56		22
+9038	121	3		0		0	0			DENTRO_<=56		0
+9039	122	1		0		55	54	154	0x193360	DENTRO_<=56		36
+9039	122	2		0		8	8			DENTRO_<=56		12
+9039	122	3		0		0	0			DENTRO_<=56		0
+9040	123	1		0		51	50	153	0x1932f0	DENTRO_<=56		28
+9040	123	2		0		47	47			DENTRO_<=56		32
+9040	123	3		0		0	0			DENTRO_<=56		0
+290	124	1	Director de la Academia Maligna / Taller de modificaciones	2	290,3534	76	74	155	0x1933d0	ALTO_>=66	Alumno modelo del mundo demoníaco con un índice de maldad de 1,8 millones.	36
+290	124	2	Director de la Academia Maligna / Taller de modificaciones	2	290,3534	61	61	156	0x193440	REVISAR_57-65	Investigador entusiasta y obsesionado con las modificaciones.	26
+290	124	3	Director de la Academia Maligna / Taller de modificaciones	2	290,3534	46	46			DENTRO_<=56		38
+300	125	1	Delincuente n.º 1	1	300	43	43			DENTRO_<=56		30
+300	125	2	Delincuente n.º 1	1	300	74	74	157	0x1934b0	ALTO_>=66	Al no faltar ni llegar tarde, altera la disciplina de la Academia Maligna.	36
+300	125	3	Delincuente n.º 1	1	300	54	52	158	0x193520	DENTRO_<=56		38
+310	126	1	Profesor infernal de economía doméstica	1	310	52	50	159	0x193590	DENTRO_<=56		26
+310	126	2	Profesor infernal de economía doméstica	1	310	51	51	160	0x193600	DENTRO_<=56		34
+310	126	3	Profesor infernal de economía doméstica	1	310	44	42			DENTRO_<=56		36
+320	127	1	Autoproclamado héroe	1	320	48	47			DENTRO_<=56		26
+320	127	2	Autoproclamado héroe	1	320	30	30			DENTRO_<=56		22
+320	127	3	Autoproclamado héroe	1	320	54	52	161	0x193670	DENTRO_<=56		36
+330	128	1	Princesa de armas tomar	1	330	54	54	162	0x1936e0	DENTRO_<=56		38
+330	128	2	Princesa de armas tomar	1	330	48	46			DENTRO_<=56		26
+330	128	3	Princesa de armas tomar	1	330	54	53	163	0x193750	DENTRO_<=56		38
+340	129	1	Princesa del reino de Paprika	1	340	49	48			DENTRO_<=56		36
+340	129	2	Princesa del reino de Paprika	1	340	44	43			DENTRO_<=56		30
+340	129	3	Princesa del reino de Paprika	1	340	66	65	164	0x1937c0	ALTO_>=66	Los ataques de técnicas especiales adquieren el elemento estelar.	30
+350	130	1	Señor de la muerte	1	350	72	69	165	0x193830	ALTO_>=66	Dios de la destrucción que dirigió a los gigantes y devastó el mundo.	40
+350	130	2	Señor de la muerte	1	350	53	53	166	0x1938a0	DENTRO_<=56		38
+350	130	3	Señor de la muerte	1	350	50	50	167	0x193910	DENTRO_<=56		38
+360	131	1	Fantasma errante	1	360	49	49			DENTRO_<=56		44
+360	131	2	Fantasma errante	1	360	39	38			DENTRO_<=56		40
+360	131	3	Fantasma errante	1	360	55	55	168	0x193980	DENTRO_<=56		44
+370	132	1	Profetisa	1	370	35	35			DENTRO_<=56		30
+370	132	2	Profetisa	1	370	34	33			DENTRO_<=56		22
+370	132	3	Profetisa	1	370	40	39			DENTRO_<=56		34
+380	133	1	Miembro de Celesta	1	380	37	34			DENTRO_<=56		38
+380	133	2	Miembro de Celesta	1	380	47	45			DENTRO_<=56		24
+380	133	3	Miembro de Celesta	1	380	49	49			DENTRO_<=56		42
+390	134	1	Deidad demoníaca	1	390	74	72	169	0x1939f0	ALTO_>=66	Hermana menor de Adell que por fin obtuvo el título de deidad demoníaca.	34
+390	134	2	Deidad demoníaca	1	390	65	65	170	0x193a60	REVISAR_57-65	Sigue su propio camino sin atender las preocupaciones familiares.	34
+390	134	3	Deidad demoníaca	1	390	78	78	171	0x193ad0	ALTO_>=66	Aumenta capacidades de aliados masculinos adyacentes y reduce las de enemigos.	42
+400	135	1	Imagen de la casa	1	400	31	29			DENTRO_<=56		20
+400	135	2	Imagen de la casa	1	400	60	58	172	0x193b40	REVISAR_57-65	Se rumorea que últimamente aparece con extraña frecuencia.	36
+400	135	3	Imagen de la casa	1	400	51	51	173	0x193bb0	DENTRO_<=56		36
+410	136	1	Chroma	1	410	60	60	174	0x193c20	REVISAR_57-65	Bondadosa contratista (Chroma) que vive en la Isla Fantasma.	42
+410	136	2	Chroma	1	410	52	52	175	0x193c90	DENTRO_<=56		34
+410	136	3	Chroma	1	410	58	58	176	0x193d00	REVISAR_57-65	Sus atributos aumentan por cada vez que recibe Magichange.	44
+1190	137	1	Exorcista / Adepta de las artes demoníacas / Espadachina divina / Sacerdotisa guerrera / Princesa Shura / Maestra de la espada	6	1190,1191,1192,1193,1194,1195	45	45			DENTRO_<=56		18
+1190	137	2	Exorcista / Adepta de las artes demoníacas / Espadachina divina / Sacerdotisa guerrera / Princesa Shura / Maestra de la espada	6	1190,1191,1192,1193,1194,1195	44	43			DENTRO_<=56		38
+1190	137	3	Exorcista / Adepta de las artes demoníacas / Espadachina divina / Sacerdotisa guerrera / Princesa Shura / Maestra de la espada	6	1190,1191,1192,1193,1194,1195	57	57	177	0x193d70	REVISAR_57-65	Despliega su verdadero poder en duelos de uno contra uno.	36
+1200	138	1	Soldado angelical aprendiz / Soldado angelical inferior / Soldado angelical intermedio / Soldado angelical superior / Gran soldado angelical / Supersoldado angelical	6	1200,1201,1202,1203,1204,1205	29	29			DENTRO_<=56		16
+1200	138	2	Soldado angelical aprendiz / Soldado angelical inferior / Soldado angelical intermedio / Soldado angelical superior / Gran soldado angelical / Supersoldado angelical	6	1200,1201,1202,1203,1204,1205	55	55	178	0x193de0	DENTRO_<=56		38
+1200	138	3	Soldado angelical aprendiz / Soldado angelical inferior / Soldado angelical intermedio / Soldado angelical superior / Gran soldado angelical / Supersoldado angelical	6	1200,1201,1202,1203,1204,1205	79	78	179	0x193e50	ALTO_>=66	Reduce el daño de los ataques sin elemento que reciben los aliados adyacentes.	38
+2220	139	1	Sable de la muerte / Xiaomao / Caracal / Ocelote / Abisinio / Devon Rex	7	3536,2220,2221,2222,2223,2224,2225	40	40			DENTRO_<=56		26
+2220	139	2	Sable de la muerte / Xiaomao / Caracal / Ocelote / Abisinio / Devon Rex	7	3536,2220,2221,2222,2223,2224,2225	60	60	180	0x193ec0	REVISAR_57-65	Su aspecto adorable apacigua la hostilidad de los monstruos.	36
+2220	139	3	Sable de la muerte / Xiaomao / Caracal / Ocelote / Abisinio / Devon Rex	7	3536,2220,2221,2222,2223,2224,2225	44	43			DENTRO_<=56		36
+2230	140	1	Ifrit / Shaitán / Marid / Flamberge / Surtr / Hinokagutsuchi	7	3537,2230,2231,2232,2233,2234,2235	51	50	181	0x193f30	DENTRO_<=56		26
+2230	140	2	Ifrit / Shaitán / Marid / Flamberge / Surtr / Hinokagutsuchi	7	3537,2230,2231,2232,2233,2234,2235	44	43			DENTRO_<=56		28
+2230	140	3	Ifrit / Shaitán / Marid / Flamberge / Surtr / Hinokagutsuchi	7	3537,2230,2231,2232,2233,2234,2235	71	71	182	0x193fa0	ALTO_>=66	Aumenta capacidades por cada emperador de las llamas aliado en el mapa.	38
+2240	141	1	Robot de copia / Androide / Cíborg / Homúnculo / Bioroide / Gene Rich / Juntos en cualquier lugar / Juntos en todo momento	8	2240,2241,2242,2243,2244,2245,850,860	70	69	183	0x194010	ALTO_>=66	Robot construido con tecnología de la Fuerza de Defensa de la Tierra.	36
+2240	141	2	Robot de copia / Androide / Cíborg / Homúnculo / Bioroide / Gene Rich / Juntos en cualquier lugar / Juntos en todo momento	8	2240,2241,2242,2243,2244,2245,850,860	71	70	184	0x194080	ALTO_>=66	Obedece fielmente las órdenes sin importarle las condiciones adversas.	40
+2240	141	3	Robot de copia / Androide / Cíborg / Homúnculo / Bioroide / Gene Rich / Juntos en cualquier lugar / Juntos en todo momento	8	2240,2241,2242,2243,2244,2245,850,860	50	50	185	0x1940f0	DENTRO_<=56		40
+2410	142	1	Esfera de nivel	1	2410	50	50	186	0x194160	DENTRO_<=56		38
+2410	142	2	Esfera de nivel	1	2410	55	55	187	0x1941d0	DENTRO_<=56		40
+2410	142	3	Esfera de nivel	1	2410	24	24			DENTRO_<=56		38
+3020	143	1	Akuranger	1	3020	39	37			DENTRO_<=56		34
+3020	143	2	Akuranger	1	3020	47	47			DENTRO_<=56		30
+3020	143	3	Akuranger	1	3020	44	43			DENTRO_<=56		36
+3022	144	1	Personal	1	3022	40	39			DENTRO_<=56		26
+3022	144	2	Personal	1	3022	61	59	188	0x194240	REVISAR_57-65	Cree que quienes interrumpen el espectáculo deberían morir.	44
+3022	144	3	Personal	1	3022	53	51	81	0x191370	DENTRO_<=56		44
+3023	145	1	Superestrella	1	3023	33	33			DENTRO_<=56		22
+3023	145	2	Superestrella	1	3023	36	36			DENTRO_<=56		32
+3023	145	3	Superestrella	1	3023	71	71	182	0x193fa0	ALTO_>=66	Aumenta capacidades por cada emperador de las llamas aliado en el mapa.	38
+3024	146	1	Ángel masoquista	1	3024	53	52	189	0x1942b0	DENTRO_<=56		36
+3024	146	2	Ángel masoquista	1	3024	40	39			DENTRO_<=56		24
+3024	146	3	Ángel masoquista	1	3024	79	78	179	0x193e50	ALTO_>=66	Reduce el daño de los ataques sin elemento que reciben los aliados adyacentes.	38
+3025	147	1	Pequeñín	1	3025	60	58	190	0x194320	REVISAR_57-65	Problemático niño que adora las travesuras y la violencia.	38
+3025	147	2	Pequeñín	1	3025	56	53	191	0x194390	DENTRO_<=56		34
+3025	147	3	Pequeñín	1	3025	44	44			DENTRO_<=56		30
+3026	148	1	Pequeñina	1	3026	48	47			DENTRO_<=56		44
+3026	148	2	Pequeñina	1	3026	57	53	192	0x194400	REVISAR_57-65	Su frase habitual: «¡Me dueleee, me rompí un hueso!».	32
+3026	148	3	Pequeñina	1	3026	35	35			DENTRO_<=56		26
+3027	149	1	Jefe	1	3027	74	74	193	0x194470	ALTO_>=66	Especulador inmobiliario que va de un lado a otro para derribar viviendas.	42
+3027	149	2	Jefe	1	3027	58	57	194	0x1944e0	REVISAR_57-65	Recurre a métodos sucios con los vecinos que no obedecen.	34
+3027	149	3	Jefe	1	3027	52	50	128	0x192800	DENTRO_<=56		44
+3028	150	1	Subordinado	1	3028	41	41			DENTRO_<=56		16
+3028	150	2	Subordinado	1	3028	56	55	195	0x194550	DENTRO_<=56		34
+3028	150	3	Subordinado	1	3028	36	36			DENTRO_<=56		26
+3029	151	1	Akuranger	1	3029	35	35			DENTRO_<=56		26
+3029	151	2	Akuranger	1	3029	36	35			DENTRO_<=56		28
+3029	151	3	Akuranger	1	3029	36	36			DENTRO_<=56		26
+3030	152	1	Akuranger	1	3030	40	39			DENTRO_<=56		36
+3030	152	2	Akuranger	1	3030	39	39			DENTRO_<=56		30
+3030	152	3	Akuranger	1	3030	35	35			DENTRO_<=56		26
+3031	153	1	Akuranger	1	3031	38	38			DENTRO_<=56		28
+3031	153	2	Akuranger	1	3031	43	42			DENTRO_<=56		44
+3031	153	3	Akuranger	1	3031	44	44			DENTRO_<=56		30
+3032	154	1	Akuranger	1	3032	31	31			DENTRO_<=56		26
+3032	154	2	Akuranger	1	3032	36	36			DENTRO_<=56		24
+3032	154	3	Akuranger	1	3032	37	37			DENTRO_<=56		28
+3033	155	1	Akuranger	1	3033	37	37			DENTRO_<=56		38
+3033	155	2	Akuranger	1	3033	42	41			DENTRO_<=56		34
+3033	155	3	Akuranger	1	3033	50	50	126	0x192720	DENTRO_<=56		34
+3034	156	1	Jefe de equipo	1	3034	35	35			DENTRO_<=56		26
+3034	156	2	Jefe de equipo	1	3034	48	48			DENTRO_<=56		44
+3034	156	3	Jefe de equipo	1	3034	50	50	126	0x192720	DENTRO_<=56		34
+3035	157	1	Director de guardería	1	3035	28	28			DENTRO_<=56		26
+3035	157	2	Director de guardería	1	3035	41	40			DENTRO_<=56		38
+3035	157	3	Director de guardería	1	3035	44	44			DENTRO_<=56		30
+3036	158	1	Presentador	1	3036	38	37			DENTRO_<=56		24
+3036	158	2	Presentador	1	3036	49	49			DENTRO_<=56		32
+3036	158	3	Presentador	1	3036	53	52	98	0x191ae0	DENTRO_<=56		36
+3999	159	1		0		46	46			DENTRO_<=56		38
+3999	159	2		0		44	41			DENTRO_<=56		38
+3999	159	3		0		71	71	182	0x193fa0	ALTO_>=66	Aumenta capacidades por cada emperador de las llamas aliado en el mapa.	38
+3998	160	1	Protagonista de otro juego	1	840	49	48			DENTRO_<=56		38
+3998	160	2	Protagonista de otro juego	1	840	49	47			DENTRO_<=56		36
+3998	160	3	Protagonista de otro juego	1	840	61	61	58	0x190960	REVISAR_57-65	Aumenta sus capacidades por cada aliado masculino en el mapa.	42
+830	161	1	Culminación de la tecnología	1	830	88	85	196	0x1945c0	ALTO_>=66	Superobra que reúne la inteligencia, magia y tecnología más poderosas de la historia.	44
+830	161	2	Culminación de la tecnología	1	830	43	42			DENTRO_<=56		44
+830	161	3	Culminación de la tecnología	1	830	60	58	197	0x194630	REVISAR_57-65	Una técnica especial que ya recibió no vuelve a afectarle.	40
+3997	162	1		0		88	85	196	0x1945c0	ALTO_>=66	Superobra que reúne la inteligencia, magia y tecnología más poderosas de la historia.	44
+3997	162	2		0		43	42			DENTRO_<=56		44
+3997	162	3		0		76	73	198	0x1946a0	ALTO_>=66	Una técnica especial que atacó a él o a su especie no vuelve a afectarle.	44
