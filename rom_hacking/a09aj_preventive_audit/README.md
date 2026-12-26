@@ -2,7 +2,9 @@
 
 Avance de auditoría, **no parche nuevo ni certificación de juego**. Base acumulativa comprobada: ISO JP ULJS00183 + A09AJ. Rama de recuperación vigente: base-canonica-acumulativa-rc12f. No se cambia el maestro ni las texturas, ni se publican ROM, DLC o estados de juego.
 
-## 1. Regresión de entidades
+> **Aclaración posterior del usuario:** el control de este caso se limita al selector de clases de creación de personajes. Véase [la auditoría acotada y sus resultados](creation_selector_scope.md). La sección 1 conserva cifras históricas del inventario general, pero ya no define el alcance de bloqueo. Las decisiones lingüísticas de la sección 2 fueron aceptadas como decisiones editoriales; no se han reinsertado.
+
+## 1. Regresión de entidades (inventario histórico general)
 
 El antecedente A09AI/A09AJ documenta que una descripción de 66 bytes de la clase zombi hacía desaparecer la vista previa propia y de entidades vecinas; acortarla exclusivamente a 56 bytes restauraba las vistas en la prueba A/B histórica. En esta auditoría se reconstruyó A09AJ con el generador entregado, con SHA-256 idéntico al manifiesto y al xdelta recibido. No se repitió PPSSPP: no hay pantalla/Xvfb ni partida normal en este entorno. No se afirma haber fijado la capacidad exacta del búfer ni el tamaño máximo universal.
 
@@ -40,9 +42,6 @@ La salida del escáner Node se comparó byte a byte con el inventario generado p
 
 ## Próximo cierre
 
-1. Probar las 76 ranuras de riesgo, especialmente las >=66, confirmar ruta y límites con PPSSPP y corregir sin pérdida semántica; repetir con DLC activos.
+1. Usar el control acotado al selector: 28 campos de riesgo en 21 familias de clases. Priorizar las siete líneas de seis familias que alcanzan 66 bytes; verificar en PPSSPP antes de certificar el selector.
 2. Revisar los candidatos TALK restantes según personaje y cada variante, ampliar inventario para expresiones sin patrones y verificar también ausencia de falsos negativos.
 3. Solo tras la aprobación y el cotejo técnico, integrar correcciones en el acumulado desde la ISO JP original. Conservar imágenes manuales y todo avance aprobado. No crear un parcheador parcial ni declarar éxito de runtime antes de comprobarlo.
-
-### Control adicional A/B estático 2026-12-26
-Se reconstruyó A09AI revirtiendo solo el slot 113; SHA-256 exacto `79501491fcac1e9557bbdd28f6ded93d037d26ef70b055be992cf209df7b98fa`. El guard detecta el zombi real (66 bytes, GE66_RISK, 89 líneas sobre el umbral), y en A09AJ cambia únicamente el campo 59/2 a 56 bytes (88 líneas sobre el umbral). Se compararon las 489 filas de los dos inventarios: una única modificación, 59/2. Véase [QA A09AI](a09ai_qa.json). Esta comparación no sustituye la ejecución en emulador.
