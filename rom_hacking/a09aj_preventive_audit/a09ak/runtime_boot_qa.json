@@ -1,0 +1,13 @@
+{
+  "emulator": "PPSSPP 1.20.4 SDL Linux offscreen",
+  "candidate": "A09AK",
+  "candidate_iso_sha256": "1e90e0f2f01c878a02ef8383e4abb626dab9245ec820a679515d0632aaa9e502",
+  "cold_boot_log": "Core/System.cpp reports PPSSPP v1.20.4; UI/EmuScreen.cpp reports Booted A09AK.iso",
+  "patch_psp_virtual_address": "0x08934310",
+  "patch_ram_bytes": 672,
+  "patch_ram_matches_assembled": true,
+  "patch_ram_sha256": "12736dc2ba26f682e15b6077fe41c9f61b35e7967038c31dfd381703bc8d8d0c",
+  "visual_selector_test": "pending; cold boot plus live RAM verification only",
+  "parent_runtime": "A09AJ normal save reached village; live allocation structure read",
+  "savestate_note": "User-provided recent state incompatible with supplied emulator SaveStart version; normal save loaded."
+}
