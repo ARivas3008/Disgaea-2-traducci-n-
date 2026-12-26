@@ -43,3 +43,6 @@ La salida del escáner Node se comparó byte a byte con el inventario generado p
 1. Probar las 76 ranuras de riesgo, especialmente las >=66, confirmar ruta y límites con PPSSPP y corregir sin pérdida semántica; repetir con DLC activos.
 2. Revisar los candidatos TALK restantes según personaje y cada variante, ampliar inventario para expresiones sin patrones y verificar también ausencia de falsos negativos.
 3. Solo tras la aprobación y el cotejo técnico, integrar correcciones en el acumulado desde la ISO JP original. Conservar imágenes manuales y todo avance aprobado. No crear un parcheador parcial ni declarar éxito de runtime antes de comprobarlo.
+
+### Control adicional A/B estático 2026-12-26
+Se reconstruyó A09AI revirtiendo solo el slot 113; SHA-256 exacto `79501491fcac1e9557bbdd28f6ded93d037d26ef70b055be992cf209df7b98fa`. El guard detecta el zombi real (66 bytes, GE66_RISK, 89 líneas sobre el umbral), y en A09AJ cambia únicamente el campo 59/2 a 56 bytes (88 líneas sobre el umbral). Se compararon las 489 filas de los dos inventarios: una única modificación, 59/2. Véase [QA A09AI](a09ai_qa.json). Esta comparación no sustituye la ejecución en emulador.
