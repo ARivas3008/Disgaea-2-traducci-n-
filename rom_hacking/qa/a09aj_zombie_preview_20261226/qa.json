@@ -1,0 +1,18 @@
+{
+  "version": "A09AJ",
+  "base": "A09AI",
+  "source_sha256": "afe3475c3754cf1fc4170798ee36213b4434d5c4c2e585b91e3917962a6ddc55",
+  "base_patch_sha256": "8fc873c3c0ae24bcc0a6cc1b52af6fa5a54ad741d60e23d7ce9dc9771a7e9919",
+  "base_iso_sha256": "79501491fcac1e9557bbdd28f6ded93d037d26ef70b055be992cf209df7b98fa",
+  "target_iso_sha256": "a50346d8e42047ce6e6812725cbb8a7e17049f4e366d28837be440921997e2c4",
+  "patch_sha256": "0af9984b68029e4234002cffc5404a80deb64381f9bda4451fb941b0ad039739",
+  "patch_bytes": 89206254,
+  "iso_bytes": 864159744,
+  "modified_iso_offset": "0x334d3970",
+  "original_line_bytes": 66,
+  "corrected_line_bytes": 56,
+  "single_text_slot_changed": true,
+  "other_iso_bytes_unchanged": true,
+  "patch_format": "VCDIFF ADD/COPY all windows validated",
+  "runtime_test": "PPSSPP 1.20.4; recovered normal save; A09AI missing sprite, JP visible; changing only third line in A09AI same-state test restores sprite and neighboring characters. Final ISO byte-equivalence checked; final cold-boot not repeated."
+}
