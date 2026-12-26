@@ -1,0 +1,61 @@
+{
+  "profile": "A09AL",
+  "target_iso_sha256": "9b50dfcc9ee151c3f014b72ed068138b1604fa2087f9cdbc22180dcfef76f6b1",
+  "exact_original_A09AI_slot": true,
+  "all_other_iso_bytes_equal": true,
+  "all_other_help_fields_unchanged": 116,
+  "selector_logic_unchanged": true,
+  "zombie_three_field_lengths": [
+    56,
+    53,
+    66
+  ],
+  "total_zombie_description_bytes": 175,
+  "tests": [
+    {
+      "initial_draw_nodes": 20,
+      "passes": 3,
+      "final_nodes": 545,
+      "arena_used": 39240
+    },
+    {
+      "initial_draw_nodes": 60,
+      "passes": 3,
+      "final_nodes": 585,
+      "arena_used": 42120
+    },
+    {
+      "initial_draw_nodes": 100,
+      "passes": 3,
+      "final_nodes": 625,
+      "arena_used": 45000
+    },
+    {
+      "initial_draw_nodes": 140,
+      "passes": 3,
+      "final_nodes": 665,
+      "arena_used": 47880
+    },
+    {
+      "initial_draw_nodes": 180,
+      "passes": 1,
+      "final_nodes": 355,
+      "arena_used": 25560
+    },
+    {
+      "initial_draw_nodes": 220,
+      "passes": 1,
+      "final_nodes": 395,
+      "arena_used": 28440
+    },
+    {
+      "initial_draw_nodes": 300,
+      "passes": 1,
+      "final_nodes": 475,
+      "arena_used": 34200
+    }
+  ],
+  "tests_passed": true,
+  "test_type": "actual assembled MIPS block instruction interpreter, controlled native draw stub",
+  "native_selector_visual_status": "pending"
+}
