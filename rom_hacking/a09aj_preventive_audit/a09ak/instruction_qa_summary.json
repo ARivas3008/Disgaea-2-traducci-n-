@@ -1,0 +1,11 @@
+{
+  "test": "assembled MIPS instruction interpretation; native draw stub",
+  "tests": 289,
+  "classes": 39,
+  "all_passed": true,
+  "pass_distribution": {
+    "3": 214,
+    "1": 67,
+    "5": 8
+  }
+}
