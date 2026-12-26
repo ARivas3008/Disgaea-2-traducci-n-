@@ -1,0 +1,20 @@
+{
+  "version": "A09AL",
+  "source_sha256": "afe3475c3754cf1fc4170798ee36213b4434d5c4c2e585b91e3917962a6ddc55",
+  "parent_iso_sha256": "1e90e0f2f01c878a02ef8383e4abb626dab9245ec820a679515d0632aaa9e502",
+  "parent_xdelta_sha256": "54769483db82ed1d630f09395dc12ec4e8844a29d76e68c8e4502c3e9be8a8e4",
+  "target_iso_sha256": "9b50dfcc9ee151c3f014b72ed068138b1604fa2087f9cdbc22180dcfef76f6b1",
+  "xdelta_sha256": "7320ee0d859652b1699463e1250f7de01445d8956fe6debe729d99e121261d54",
+  "xdelta_bytes": 89206254,
+  "iso_bytes": 864159744,
+  "scope": "zombie class 2030, help record 59, third line, token 113",
+  "restored_slot_iso_offset": "0x334d3970",
+  "original_help_bytes": 56,
+  "restored_help_bytes": 66,
+  "restored_slot_sha256": "25dffb18c9e8935d41f695b4535b3f7c2697838578a7e7cd20bb1997368acc2c",
+  "changed_bytes": 33,
+  "all_other_iso_bytes_equal": true,
+  "selector_a09ak_logic_identical": true,
+  "selector_block_sha256": "12736dc2ba26f682e15b6077fe41c9f61b35e7967038c31dfd381703bc8d8d0c",
+  "runtime_selector_visual_status": "pending"
+}
