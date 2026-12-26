@@ -1,0 +1,50 @@
+{
+  "scope": "Creation selector: generic six-rank families, not all entities",
+  "families": 39,
+  "rank_records": 234,
+  "help_fields": 117,
+  "nonempty_fields": 117,
+  "extended_refs": 61,
+  "distinct_extended_slots": 61,
+  "max_jp_bytes": 44,
+  "max_actual_bytes": 79,
+  "provisional_limit_bytes_excluding_nul": 56,
+  "over_limit_fields": 28,
+  "over_limit_classes": 21,
+  "over_limit_unique_slots": 28,
+  "ge64_fields": 10,
+  "ge64_classes": 9,
+  "ge66_fields": 7,
+  "ge66_classes": 6,
+  "high_priority_class_ids": [
+    1060,
+    1180,
+    1200,
+    2010,
+    2230,
+    2240
+  ],
+  "distribution": {
+    "WITHIN_PROVISIONAL_LIMIT": 89,
+    "BOUNDARY_UNVERIFIED": 18,
+    "GE66_RISK": 7,
+    "GE64_RISK": 3
+  },
+  "note": "Risk only, not proof of a rendering failure. The six-rank family inventory is not a dynamic unlock list.",
+  "historical_length_gate": "FAIL",
+  "new_profile_gate": "PASS_BINARY_PROFILE",
+  "parent_sha256": "a50346d8e42047ce6e6812725cbb8a7e17049f4e366d28837be440921997e2c4",
+  "candidate_sha256": "1e90e0f2f01c878a02ef8383e4abb626dab9245ec820a679515d0632aaa9e502",
+  "all_other_bytes_identical": true,
+  "all_117_help_fields_identical": true,
+  "zombie_bytes": [
+    56,
+    53,
+    56
+  ],
+  "node_capacity": 900,
+  "arena_size_bytes": 65536,
+  "reserve_nodes": 180,
+  "reserve_arena_bytes": 16384,
+  "native_visual_status": "not certified by static verification"
+}
