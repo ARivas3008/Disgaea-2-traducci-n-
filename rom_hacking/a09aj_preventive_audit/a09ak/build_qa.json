@@ -1,0 +1,22 @@
+{
+  "version": "A09AK",
+  "original_sha256": "afe3475c3754cf1fc4170798ee36213b4434d5c4c2e585b91e3917962a6ddc55",
+  "parent_iso_sha256": "a50346d8e42047ce6e6812725cbb8a7e17049f4e366d28837be440921997e2c4",
+  "parent_delta_sha256": "0af9984b68029e4234002cffc5404a80deb64381f9bda4451fb941b0ad039739",
+  "target_iso_sha256": "1e90e0f2f01c878a02ef8383e4abb626dab9245ec820a679515d0632aaa9e502",
+  "xdelta_sha256": "54769483db82ed1d630f09395dc12ec4e8844a29d76e68c8e4502c3e9be8a8e4",
+  "xdelta_bytes": 89206254,
+  "changed_range": [
+    "0x33471b64",
+    "0x33471e04"
+  ],
+  "old_block_sha256": "f7f5f54c5947ca07478299e529c5a5e292ae25d94dbfb30ac4960b0912a00bbb",
+  "new_block_sha256": "12736dc2ba26f682e15b6077fe41c9f61b35e7967038c31dfd381703bc8d8d0c",
+  "node_capacity": 900,
+  "arena_bytes": 65536,
+  "node_reserve": 180,
+  "arena_reserve_bytes": 16384,
+  "all_other_bytes_equal": true,
+  "render_scope": "creation selector only; main text first and symmetric optional outline pairs",
+  "text_changed": false
+}
