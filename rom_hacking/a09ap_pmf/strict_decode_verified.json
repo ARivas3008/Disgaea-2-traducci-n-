@@ -1,0 +1,65 @@
+{
+  "ICON1.PMF": {
+    "exit_code": 0,
+    "stderr": "",
+    "strict_decode": true,
+    "original_same_muxer_warning": false,
+    "no_new_decode_or_muxer_errors": true
+  },
+  "MOV00.PMF": {
+    "exit_code": 0,
+    "stderr": "",
+    "strict_decode": true,
+    "original_same_muxer_warning": false,
+    "no_new_decode_or_muxer_errors": true
+  },
+  "MOV01.PMF": {
+    "exit_code": 0,
+    "stderr": "[null @ <address>] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 1695 >= 1695\n",
+    "strict_decode": false,
+    "original_same_muxer_warning": true,
+    "no_new_decode_or_muxer_errors": true
+  },
+  "MOV02.PMF": {
+    "exit_code": 0,
+    "stderr": "",
+    "strict_decode": true,
+    "original_same_muxer_warning": false,
+    "no_new_decode_or_muxer_errors": true
+  },
+  "MOV03.PMF": {
+    "exit_code": 0,
+    "stderr": "",
+    "strict_decode": true,
+    "original_same_muxer_warning": false,
+    "no_new_decode_or_muxer_errors": true
+  },
+  "MOV04.PMF": {
+    "exit_code": 0,
+    "stderr": "",
+    "strict_decode": true,
+    "original_same_muxer_warning": false,
+    "no_new_decode_or_muxer_errors": true
+  },
+  "MOV05.PMF": {
+    "exit_code": 0,
+    "stderr": "",
+    "strict_decode": true,
+    "original_same_muxer_warning": false,
+    "no_new_decode_or_muxer_errors": true
+  },
+  "MOV06.PMF": {
+    "exit_code": 0,
+    "stderr": "[null @ <address>] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 3410 >= 3410\n",
+    "strict_decode": false,
+    "original_same_muxer_warning": true,
+    "no_new_decode_or_muxer_errors": true
+  },
+  "MOV07.PMF": {
+    "exit_code": 0,
+    "stderr": "",
+    "strict_decode": true,
+    "original_same_muxer_warning": false,
+    "no_new_decode_or_muxer_errors": true
+  }
+}

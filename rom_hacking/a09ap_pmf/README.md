@@ -16,4 +16,11 @@ Scripts para ejecutar sobre copias locales autorizadas, no contienen recursos de
 - build_a09ap.py: produce la ISO acumulativa y xdelta VCDIFF; verifica la reconstrucción completa desde JP comparándola contra la ISO esperada.
 - A09AP_QA.json: hashes y comprobaciones finales. El parche se entrega aparte, no se publican ISO, vídeo, audio ni DLC en el repositorio.
 
-Parche experimental: pendiente de confirmar reproducción completa de todas las rutas originales en PPSSPP Android/PSP.
+## QA final de reproducción
+- PPSSPP v1.20.4 Linux: MOV00 en la ISO A09AP sin modificaciones de prueba llegó al final e inició el menú principal. MOV01–MOV07 llegaron a Audio end reach y sceMpegFinish sin errores MPEG mediante un alias diagnóstico de la entrada ISO MOV00 a cada PMF; se ejercitó el reproductor interno del juego, no sus rutas de selección originales. Los ocho encabezados y tiempos finales se registran en native_runtime.json. Ninguna ISO de diagnóstico se distribuye.
+- ICON1 se comprobó con el decodificador externo, no desde XMB.
+- strict_decode_verified.json: FFmpeg decodificó todos los vídeos; las dos advertencias del muxer por DTS duplicado coinciden exactamente con la ISO japonesa (MOV01 y MOV06). No hay nuevos errores.
+- guard_pmf.py: comprobación antirregresión reutilizable, rechaza A09AO y aprueba A09AP en 9/9 archivos; ejecutar python3 guard_pmf.py JP.iso NUEVA.iso --report guard_result.json con las dependencias descritas arriba. Incorporar a cada construcción posterior antes de entregar.
+- En los cinco binarios distintos de los 18 DLC se revisaron tres nombres de recursos NIS externos y 21 internos de start_jp.lzs; ninguno es PMF.
+
+Parche experimental: no se ha probado en Android/PSP física ni en las rutas originales de selección de cada anuncio.

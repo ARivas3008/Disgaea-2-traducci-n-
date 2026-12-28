@@ -1,0 +1,82 @@
+{
+  "MOV00.PMF": {
+    "route": "unaltered opening",
+    "header_first_pts": 90000,
+    "header_last_pts": 9999900,
+    "mpeg_error_lines": 0,
+    "finish": true,
+    "audio_end_pts": 10007420,
+    "audio_end_dts": 9909900,
+    "audio_end_minus_header_ticks": 7520
+  },
+  "MOV01.PMF": {
+    "route": "diagnostic ISO directory alias to opening route",
+    "header_first_pts": 90000,
+    "header_last_pts": 9099000,
+    "mpeg_error_lines": 0,
+    "finish": true,
+    "audio_end_pts": 9104629,
+    "audio_end_dts": 9009000,
+    "audio_end_minus_header_ticks": 5629
+  },
+  "MOV02.PMF": {
+    "route": "diagnostic ISO directory alias to opening route",
+    "header_first_pts": 90000,
+    "header_last_pts": 15216111,
+    "mpeg_error_lines": 0,
+    "finish": true,
+    "audio_end_pts": 15223552,
+    "audio_end_dts": 15126111,
+    "audio_end_minus_header_ticks": 7441
+  },
+  "MOV03.PMF": {
+    "route": "diagnostic ISO directory alias to opening route",
+    "header_first_pts": 90000,
+    "header_last_pts": 8825727,
+    "mpeg_error_lines": 0,
+    "finish": true,
+    "audio_end_pts": 8832956,
+    "audio_end_dts": 8735727,
+    "audio_end_minus_header_ticks": 7229
+  },
+  "MOV04.PMF": {
+    "route": "diagnostic ISO directory alias to opening route",
+    "header_first_pts": 90000,
+    "header_last_pts": 10651551,
+    "mpeg_error_lines": 0,
+    "finish": true,
+    "audio_end_pts": 10655257,
+    "audio_end_dts": 10561551,
+    "audio_end_minus_header_ticks": 3706
+  },
+  "MOV05.PMF": {
+    "route": "diagnostic ISO directory alias to opening route",
+    "header_first_pts": 90000,
+    "header_last_pts": 2912820,
+    "mpeg_error_lines": 0,
+    "finish": true,
+    "audio_end_pts": 2918833,
+    "audio_end_dts": 2822820,
+    "audio_end_minus_header_ticks": 6013
+  },
+  "MOV06.PMF": {
+    "route": "diagnostic ISO directory alias to opening route",
+    "header_first_pts": 90000,
+    "header_last_pts": 26936820,
+    "mpeg_error_lines": 0,
+    "finish": true,
+    "audio_end_pts": 26943127,
+    "audio_end_dts": 26846820,
+    "audio_end_minus_header_ticks": 6307
+  },
+  "MOV07.PMF": {
+    "route": "diagnostic ISO directory alias to opening route",
+    "header_first_pts": 90000,
+    "header_last_pts": 1306215,
+    "mpeg_error_lines": 0,
+    "finish": true,
+    "audio_end_pts": 1309691,
+    "audio_end_dts": 1216215,
+    "audio_end_minus_header_ticks": 3476
+  }
+}
