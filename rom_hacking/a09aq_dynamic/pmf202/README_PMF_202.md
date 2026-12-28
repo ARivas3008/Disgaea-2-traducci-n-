@@ -1,0 +1,11 @@
+# A09AQ — QA en PPSSPP 2.0.2 (Linux x86-64)
+## Reproducción real
+PPSSPP 2.0.2 cargó correctamente el savestate del usuario. A09AP, 18 DLC A09AN. Asamblea Oscura: propuesta «Apoyo a la policía (Kagome)», votación original (1490 a favor, 0 en contra), anuncio MOV05. Sin entradas durante playback, el vídeo alcanzó 940 cuadros, PTS final de audio 2918833 (cabecera: 2912820), sceMpegFinish y regresó al diálogo posterior de la Asamblea. No se reprodujo el corte reportado.
+
+## Pruebas exhaustivas
+Se generó un savestate de laboratorio inmediatamente después del anuncio real. Para cada prueba se asignó el estado del dispatcher original 0x515 y el índice de MOV01–MOV07 sobre esa copia privada posvotación; la ruta de reproducción del juego, nombres de archivos e ISO se mantuvieron intactos. No equivale a repetir las siete votaciones. El preestado del selector de propuestas no era adecuado (se omitía limpieza de la transición y aparecía un fallo de memoria); se descartó. 7/7 A09AP y 7/7 A09AQ: fin de audio a la marca temporal de cabecera, cierre de sceMpeg y cero SIGSEGV en las pruebas válidas. A09AQ también ejecutó MOV00 completo desde inicio normal sin savestate. ICON1.PMF sólo pertenece al XMB; se había auditado su decodificación completa externamente en A09AP, sin modificación posterior.
+
+## Diagnóstico Android pendiente
+No es correcto declarar solucionada una regresión no reproducida en Android ARM64. La comprobación del ejecutable de un savestate no distingue A09AO de A09AP, cuyos EBOOT son idénticos; verificar SHA-256 de la ISO completa o aplicar de nuevo A09AQ sobre la base japonesa con hash indicado en A09AQ_QA.json. 
+Una captura inmediatamente después de que se corte el anuncio permite recuperar el contador nativo de cuadros mostrados (0x08bb74a0, comprobado 940 para MOV05), el flag de salto por pulsación (0x08bb74cc, 10 sólo cuando la rutina de borde de entrada lo activa; 0 en prueba completa) y el índice seleccionado (0x08d3d130). En el formato de savestate 2.0.2 el RAM principal empieza en el offset descomprimido 0x60. No se necesitan nuevas modificaciones del reproductor hasta ver esa evidencia.
+Las copias privadas de savestate, los PMF, ISO y recursos del juego no se publican.

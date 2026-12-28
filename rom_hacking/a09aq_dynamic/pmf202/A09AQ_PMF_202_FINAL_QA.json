@@ -1,0 +1,145 @@
+{
+  "ppsspp": "2.0.2",
+  "fixture": "actual post-vote state, selecting only dispatcher state 0x515 and movie index, not full vote for each",
+  "movies": [
+    {
+      "movie": "MOV01",
+      "frames": 3000,
+      "expected_seconds": 100.1,
+      "header_pts": [
+        90000,
+        9099000
+      ],
+      "end_audio_pts": 9104629,
+      "end_audio_dts": 9009000,
+      "finish": true,
+      "bad_memory": false,
+      "success": true,
+      "wall_seconds": 16.44
+    },
+    {
+      "movie": "MOV02",
+      "frames": 5037,
+      "expected_seconds": 168.068,
+      "header_pts": [
+        90000,
+        15216111
+      ],
+      "end_audio_pts": 15223552,
+      "end_audio_dts": 15126111,
+      "finish": true,
+      "bad_memory": false,
+      "success": true,
+      "wall_seconds": 18.18
+    },
+    {
+      "movie": "MOV03",
+      "frames": 2909,
+      "expected_seconds": 97.064,
+      "header_pts": [
+        90000,
+        8825727
+      ],
+      "end_audio_pts": 8832956,
+      "end_audio_dts": 8735727,
+      "finish": true,
+      "bad_memory": false,
+      "success": true,
+      "wall_seconds": 17.45
+    },
+    {
+      "movie": "MOV04",
+      "frames": 3517,
+      "expected_seconds": 117.351,
+      "header_pts": [
+        90000,
+        10651551
+      ],
+      "end_audio_pts": 10655257,
+      "end_audio_dts": 10561551,
+      "finish": true,
+      "bad_memory": false,
+      "success": true,
+      "wall_seconds": 14.81
+    },
+    {
+      "movie": "MOV05",
+      "frames": 940,
+      "expected_seconds": 31.365,
+      "header_pts": [
+        90000,
+        2912820
+      ],
+      "end_audio_pts": 2918833,
+      "end_audio_dts": 2822820,
+      "finish": true,
+      "bad_memory": false,
+      "success": true,
+      "wall_seconds": 11.91
+    },
+    {
+      "movie": "MOV06",
+      "frames": 8940,
+      "expected_seconds": 298.298,
+      "header_pts": [
+        90000,
+        26936820
+      ],
+      "end_audio_pts": 26943127,
+      "end_audio_dts": 26846820,
+      "finish": true,
+      "bad_memory": false,
+      "success": true,
+      "wall_seconds": 20.33
+    },
+    {
+      "movie": "MOV07",
+      "frames": 405,
+      "expected_seconds": 13.514,
+      "header_pts": [
+        90000,
+        1306215
+      ],
+      "end_audio_pts": 1309691,
+      "end_audio_dts": 1216215,
+      "finish": true,
+      "bad_memory": false,
+      "success": true,
+      "wall_seconds": 9.77
+    }
+  ],
+  "intro": {
+    "movie": "MOV00",
+    "header_pts": [
+      90000,
+      9999900
+    ],
+    "end_audio_pts": 10007420,
+    "end_audio_dts": 9909900,
+    "finish": true,
+    "success": true,
+    "boot_unmodified": true
+  },
+  "actual_assembly_route": {
+    "tested_iso": "A09AP",
+    "proposal": "Apoyo a la policía (Kagome)",
+    "movie": "MOV05",
+    "votes_for": 1490,
+    "votes_against": 0,
+    "header_pts": [
+      90000,
+      2912820
+    ],
+    "end_audio_pts": 2918833,
+    "full_frame_counter": 940,
+    "skip_flag": 0,
+    "player_finished": true,
+    "no_input_during_movie": true,
+    "route": "original user savestate > proposal > vote > approved > movie > resumed assembly"
+  },
+  "iso_sha256": {
+    "A09AP": "0dbf8cd440dc7cbdff8b83e8e2f7af9ffc265228b1b4ccfe241ef260b304e641",
+    "A09AQ": "15937f5d4bd72444b9b2f2849923f7a2fb5410025533ec8f0201dd147d5861db"
+  },
+  "limitation": "Linux x86_64, Android behavior not reproduced; state executable alone does not distinguish AO from AP because their EBOOT is identical. Private synthetic state from proposal menu failed due incomplete transition; discarded; all listed successes use genuine post-vote state or boot."
+}

@@ -1,0 +1,111 @@
+{
+  "ppsspp": "2.0.2",
+  "fixture": "actual post-vote state, selecting only dispatcher state 0x515 and movie index, not full vote for each",
+  "movies": [
+    {
+      "movie": "MOV01",
+      "frames": 3000,
+      "expected_seconds": 100.1,
+      "header_pts": [
+        90000,
+        9099000
+      ],
+      "end_audio_pts": 9104629,
+      "end_audio_dts": 9009000,
+      "finish": true,
+      "bad_memory": false,
+      "success": true,
+      "wall_seconds": 16.23
+    },
+    {
+      "movie": "MOV02",
+      "frames": 5037,
+      "expected_seconds": 168.068,
+      "header_pts": [
+        90000,
+        15216111
+      ],
+      "end_audio_pts": 15223552,
+      "end_audio_dts": 15126111,
+      "finish": true,
+      "bad_memory": false,
+      "success": true,
+      "wall_seconds": 18.13
+    },
+    {
+      "movie": "MOV03",
+      "frames": 2909,
+      "expected_seconds": 97.064,
+      "header_pts": [
+        90000,
+        8825727
+      ],
+      "end_audio_pts": 8832956,
+      "end_audio_dts": 8735727,
+      "finish": true,
+      "bad_memory": false,
+      "success": true,
+      "wall_seconds": 16.31
+    },
+    {
+      "movie": "MOV04",
+      "frames": 3517,
+      "expected_seconds": 117.351,
+      "header_pts": [
+        90000,
+        10651551
+      ],
+      "end_audio_pts": 10655257,
+      "end_audio_dts": 10561551,
+      "finish": true,
+      "bad_memory": false,
+      "success": true,
+      "wall_seconds": 17.7
+    },
+    {
+      "movie": "MOV05",
+      "frames": 940,
+      "expected_seconds": 31.365,
+      "header_pts": [
+        90000,
+        2912820
+      ],
+      "end_audio_pts": 2918833,
+      "end_audio_dts": 2822820,
+      "finish": true,
+      "bad_memory": false,
+      "success": true,
+      "wall_seconds": 9.9
+    },
+    {
+      "movie": "MOV06",
+      "frames": 8940,
+      "expected_seconds": 298.298,
+      "header_pts": [
+        90000,
+        26936820
+      ],
+      "end_audio_pts": 26943127,
+      "end_audio_dts": 26846820,
+      "finish": true,
+      "bad_memory": false,
+      "success": true,
+      "wall_seconds": 19.78
+    },
+    {
+      "movie": "MOV07",
+      "frames": 405,
+      "expected_seconds": 13.514,
+      "header_pts": [
+        90000,
+        1306215
+      ],
+      "end_audio_pts": 1309691,
+      "end_audio_dts": 1216215,
+      "finish": true,
+      "bad_memory": false,
+      "success": true,
+      "wall_seconds": 10.92
+    }
+  ]
+}
