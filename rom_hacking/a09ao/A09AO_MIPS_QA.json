@@ -1,0 +1,67 @@
+{
+  "mips_instruction_emulation": true,
+  "all_rows_passed": 10640,
+  "fault_injection": {
+    "ok": {
+      "attempts": 1,
+      "reads": 1,
+      "closes": 1,
+      "success": true
+    },
+    "open_fail": {
+      "attempts": 2,
+      "reads": 0,
+      "closes": 0,
+      "success": false
+    },
+    "seek_wrong": {
+      "attempts": 2,
+      "reads": 0,
+      "closes": 2,
+      "success": false
+    },
+    "seek_high": {
+      "attempts": 2,
+      "reads": 0,
+      "closes": 2,
+      "success": false
+    },
+    "seek_once": {
+      "attempts": 2,
+      "reads": 1,
+      "closes": 2,
+      "success": true
+    },
+    "row_wrong": {
+      "attempts": 2,
+      "reads": 2,
+      "closes": 2,
+      "success": false
+    },
+    "row_once": {
+      "attempts": 2,
+      "reads": 2,
+      "closes": 2,
+      "success": true
+    },
+    "short_read": {
+      "attempts": 2,
+      "reads": 2,
+      "closes": 2,
+      "success": false
+    },
+    "bad_marker": {
+      "attempts": 2,
+      "reads": 2,
+      "closes": 2,
+      "success": false
+    },
+    "no_nul": {
+      "attempts": 2,
+      "reads": 2,
+      "closes": 2,
+      "success": false
+    }
+  },
+  "io_syscalls_simulated": true
+}

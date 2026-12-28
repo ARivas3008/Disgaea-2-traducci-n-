@@ -1,0 +1,21 @@
+[
+  {
+    "sec": 0,
+    "old_token_triplet": 0,
+    "correct_event_count": 0,
+    "verified_talk00_tables": [],
+    "bank_errors": 0
+  },
+  {
+    "sec": 5,
+    "old_token_triplet": 0,
+    "correct_event_count": 1,
+    "verified_talk00_tables": [
+      [
+        "3d3364ddd86fe1533143c22da82e6e60757743e1ff8905581b5a5d44a6cd3cbd",
+        "0x9699a40"
+      ]
+    ],
+    "bank_errors": 0
+  }
+]

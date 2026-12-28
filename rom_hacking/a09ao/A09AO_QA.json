@@ -1,0 +1,229 @@
+{
+  "reader_bytes": 544,
+  "rows_tagged": 10640,
+  "labels": {
+    "retry": 148110660,
+    "scan": 148110832,
+    "close_bad": 148110860,
+    "bad": 148110868,
+    "finish": 148110932
+  },
+  "max_original_row_nul": 67,
+  "iso_audit": {
+    "tables": {
+      "talk06_jp.dat": {
+        "records": 946,
+        "references": 3030,
+        "adjacent_row_pairs": 1965,
+        "nonconsecutive_ids": 1070
+      },
+      "talk10_jp.dat": {
+        "records": 942,
+        "references": 2732,
+        "adjacent_row_pairs": 1821,
+        "nonconsecutive_ids": 1029
+      },
+      "talk09_jp.dat": {
+        "records": 942,
+        "references": 2756,
+        "adjacent_row_pairs": 1818,
+        "nonconsecutive_ids": 1040
+      },
+      "talk08_jp.dat": {
+        "records": 936,
+        "references": 2837,
+        "adjacent_row_pairs": 1868,
+        "nonconsecutive_ids": 1042
+      },
+      "talk17_jp.dat": {
+        "records": 475,
+        "references": 1875,
+        "adjacent_row_pairs": 1366,
+        "nonconsecutive_ids": 809
+      },
+      "talk20_jp.dat": {
+        "records": 464,
+        "references": 1882,
+        "adjacent_row_pairs": 1350,
+        "nonconsecutive_ids": 781
+      },
+      "talk05_jp.dat": {
+        "records": 940,
+        "references": 2997,
+        "adjacent_row_pairs": 1937,
+        "nonconsecutive_ids": 1058
+      },
+      "talk18_jp.dat": {
+        "records": 463,
+        "references": 1774,
+        "adjacent_row_pairs": 1319,
+        "nonconsecutive_ids": 797
+      },
+      "talk07_jp.dat": {
+        "records": 940,
+        "references": 3010,
+        "adjacent_row_pairs": 1945,
+        "nonconsecutive_ids": 1061
+      },
+      "talk11_jp.dat": {
+        "records": 942,
+        "references": 2821,
+        "adjacent_row_pairs": 1861,
+        "nonconsecutive_ids": 1043
+      },
+      "talk02_jp.dat": {
+        "records": 942,
+        "references": 2852,
+        "adjacent_row_pairs": 1895,
+        "nonconsecutive_ids": 1061
+      },
+      "talk19_jp.dat": {
+        "records": 463,
+        "references": 1758,
+        "adjacent_row_pairs": 1305,
+        "nonconsecutive_ids": 786
+      },
+      "talk03_jp.dat": {
+        "records": 946,
+        "references": 2993,
+        "adjacent_row_pairs": 1953,
+        "nonconsecutive_ids": 1067
+      },
+      "talk04_jp.dat": {
+        "records": 942,
+        "references": 2901,
+        "adjacent_row_pairs": 1914,
+        "nonconsecutive_ids": 1060
+      },
+      "talk12_jp.dat": {
+        "records": 952,
+        "references": 2728,
+        "adjacent_row_pairs": 1824,
+        "nonconsecutive_ids": 1036
+      },
+      "talk13_jp.dat": {
+        "records": 943,
+        "references": 2877,
+        "adjacent_row_pairs": 1875,
+        "nonconsecutive_ids": 1046
+      },
+      "talk01_jp.dat": {
+        "records": 970,
+        "references": 3169,
+        "adjacent_row_pairs": 2051,
+        "nonconsecutive_ids": 1119
+      },
+      "talk00.dat": {
+        "records": 1988,
+        "references": 2760,
+        "adjacent_row_pairs": 1565,
+        "nonconsecutive_ids": 618
+      }
+    },
+    "unique_ids": 9461,
+    "references": 47752,
+    "adjacent_row_pairs": 31632,
+    "nonconsecutive_ids": 17523
+  },
+  "dlc_audit": {
+    "DL_JP_00.EDAT": "618a4d1e9a831cd1b288fd7ce1a7fa328cf04d4a059ccb76763fbd6d317ddcf6",
+    "DL_JP_01.EDAT": "618a4d1e9a831cd1b288fd7ce1a7fa328cf04d4a059ccb76763fbd6d317ddcf6",
+    "DL_JP_02.EDAT": "618a4d1e9a831cd1b288fd7ce1a7fa328cf04d4a059ccb76763fbd6d317ddcf6",
+    "DL_JP_03.EDAT": "618a4d1e9a831cd1b288fd7ce1a7fa328cf04d4a059ccb76763fbd6d317ddcf6",
+    "DL_JP_04.EDAT": "618a4d1e9a831cd1b288fd7ce1a7fa328cf04d4a059ccb76763fbd6d317ddcf6",
+    "DL_JP_05.EDAT": "3d4393fd2ed45e1fb2eb30fc2aef987a9e37e3be2500e6a39a1fe57fec773f74",
+    "DL_JP_06.EDAT": "3d4393fd2ed45e1fb2eb30fc2aef987a9e37e3be2500e6a39a1fe57fec773f74",
+    "DL_JP_07.EDAT": "3d4393fd2ed45e1fb2eb30fc2aef987a9e37e3be2500e6a39a1fe57fec773f74",
+    "DL_JP_08.EDAT": "3d4393fd2ed45e1fb2eb30fc2aef987a9e37e3be2500e6a39a1fe57fec773f74",
+    "DL_JP_09.EDAT": "a0a743e7eb808c280ee35aba98dcb3e6028fc1d347ea6df215d46c6ec19d33f0",
+    "DL_JP_10.EDAT": "a0a743e7eb808c280ee35aba98dcb3e6028fc1d347ea6df215d46c6ec19d33f0",
+    "DL_JP_11.EDAT": "a0a743e7eb808c280ee35aba98dcb3e6028fc1d347ea6df215d46c6ec19d33f0",
+    "DL_JP_12.EDAT": "a0a743e7eb808c280ee35aba98dcb3e6028fc1d347ea6df215d46c6ec19d33f0",
+    "DL_JP_13.EDAT": "f0d262f78f9b551ce22b858e99f54332e8ffe1a46519e3404876230a8c53d642",
+    "DL_JP_14.EDAT": "f0d262f78f9b551ce22b858e99f54332e8ffe1a46519e3404876230a8c53d642",
+    "DL_JP_15.EDAT": "f0d262f78f9b551ce22b858e99f54332e8ffe1a46519e3404876230a8c53d642",
+    "DL_JP_16.EDAT": "f0d262f78f9b551ce22b858e99f54332e8ffe1a46519e3404876230a8c53d642",
+    "DL_JP_17.EDAT": "8df7713c83c70919949c54642a9e565f7f4623f600ed6fb8f4f298fdff464912"
+  },
+  "dlc_variants": {
+    "618a4d1e9a831cd1b288fd7ce1a7fa328cf04d4a059ccb76763fbd6d317ddcf6": {
+      "tables": {
+        "talk00.dat": {
+          "records": 1965,
+          "references": 1889,
+          "adjacent_row_pairs": 916,
+          "nonconsecutive_ids": 284
+        }
+      },
+      "unique_ids": 1440,
+      "references": 1889,
+      "adjacent_row_pairs": 916,
+      "nonconsecutive_ids": 284
+    },
+    "3d4393fd2ed45e1fb2eb30fc2aef987a9e37e3be2500e6a39a1fe57fec773f74": {
+      "tables": {
+        "talk00.dat": {
+          "records": 1965,
+          "references": 1889,
+          "adjacent_row_pairs": 916,
+          "nonconsecutive_ids": 284
+        }
+      },
+      "unique_ids": 1440,
+      "references": 1889,
+      "adjacent_row_pairs": 916,
+      "nonconsecutive_ids": 284
+    },
+    "a0a743e7eb808c280ee35aba98dcb3e6028fc1d347ea6df215d46c6ec19d33f0": {
+      "tables": {
+        "talk00.dat": {
+          "records": 1965,
+          "references": 1889,
+          "adjacent_row_pairs": 916,
+          "nonconsecutive_ids": 284
+        }
+      },
+      "unique_ids": 1440,
+      "references": 1889,
+      "adjacent_row_pairs": 916,
+      "nonconsecutive_ids": 284
+    },
+    "f0d262f78f9b551ce22b858e99f54332e8ffe1a46519e3404876230a8c53d642": {
+      "tables": {
+        "talk00.dat": {
+          "records": 1965,
+          "references": 1889,
+          "adjacent_row_pairs": 916,
+          "nonconsecutive_ids": 284
+        }
+      },
+      "unique_ids": 1440,
+      "references": 1889,
+      "adjacent_row_pairs": 916,
+      "nonconsecutive_ids": 284
+    },
+    "8df7713c83c70919949c54642a9e565f7f4623f600ed6fb8f4f298fdff464912": {
+      "tables": {
+        "talk00.dat": {
+          "records": 1965,
+          "references": 1889,
+          "adjacent_row_pairs": 916,
+          "nonconsecutive_ids": 284
+        }
+      },
+      "unique_ids": 1440,
+      "references": 1889,
+      "adjacent_row_pairs": 916,
+      "nonconsecutive_ids": 284
+    }
+  },
+  "dlc_sha256": "07018331dea16e3b5a480b0968ae6b71007b566f9bdee722188365af24f4823e",
+  "version": "A09AO",
+  "source_sha256": "afe3475c3754cf1fc4170798ee36213b4434d5c4c2e585b91e3917962a6ddc55",
+  "parent_sha256": "ed3fd116e8c9ee7978cebc0350b940bd891e1707c05caa87e7169e0bbf33622c",
+  "target_sha256": "9722e1bce7f5d936204057b9aca8b736100dbd63546d060a0a37cdc2d8d4166e",
+  "xdelta_sha256": "57eda702fb9993e1b7752c5f8fdd8f33af0017775a9fafebbeb6397cc1cde308",
+  "xdelta_bytes": 89206270,
+  "iso_bytes": 864159744,
+  "other_bytes_identical": true
+}

@@ -1,0 +1,43 @@
+{
+  "ppsspp": "1.20.4",
+  "native_reader_cases": [
+    {
+      "id": 1223,
+      "bytes": 50,
+      "match": true,
+      "fault_injection": false
+    },
+    {
+      "id": 7631,
+      "bytes": 54,
+      "match": true,
+      "fault_injection": false
+    },
+    {
+      "id": 6382,
+      "bytes": 50,
+      "match": true,
+      "fault_injection": false
+    },
+    {
+      "id": 0,
+      "bytes": 32,
+      "match": true,
+      "fault_injection": false
+    },
+    {
+      "id": 10639,
+      "bytes": 51,
+      "match": true,
+      "fault_injection": false
+    },
+    {
+      "id": 1224,
+      "bytes": 2,
+      "match": true,
+      "fault_injection": true
+    }
+  ],
+  "errors_after_injected_wrong_row": 1,
+  "success": true
+}
