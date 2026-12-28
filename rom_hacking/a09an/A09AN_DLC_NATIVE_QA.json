@@ -1,0 +1,47 @@
+{
+  "DLC_NATIVE_00": {
+    "mode": "DLC START substituted into private diagnostic ISO, original native loader; no DLC game activation",
+    "decoded_bytes": 10245136,
+    "raw_sha256": "7f5438a8b77c980ee3897d326b3942f3ec09a4bc3d22b24ccb2ad626c1d05581",
+    "runtime_sha256": "7f5438a8b77c980ee3897d326b3942f3ec09a4bc3d22b24ccb2ad626c1d05581",
+    "runtime_ram_offset": "0xdc3b80",
+    "byte_exact": true,
+    "seconds_after_all_launch": 0
+  },
+  "DLC_NATIVE_05": {
+    "mode": "DLC START substituted into private diagnostic ISO, original native loader; no DLC game activation",
+    "decoded_bytes": 10373040,
+    "raw_sha256": "cfcfc701c15038afde6472556abbb68e80293b039ab5b5a3e374cfb9cccc7b71",
+    "runtime_sha256": "cfcfc701c15038afde6472556abbb68e80293b039ab5b5a3e374cfb9cccc7b71",
+    "runtime_ram_offset": "0xdc3b80",
+    "byte_exact": true,
+    "seconds_after_all_launch": 0
+  },
+  "DLC_NATIVE_09": {
+    "mode": "DLC START substituted into private diagnostic ISO, original native loader; no DLC game activation",
+    "decoded_bytes": 10444208,
+    "raw_sha256": "748e634221c2442f1e3fb211d77b9623a1c0b13605c56b49a608c6af145f85f7",
+    "runtime_sha256": "748e634221c2442f1e3fb211d77b9623a1c0b13605c56b49a608c6af145f85f7",
+    "runtime_ram_offset": "0xdc3b80",
+    "byte_exact": true,
+    "seconds_after_all_launch": 0
+  },
+  "DLC_NATIVE_13": {
+    "mode": "DLC START substituted into private diagnostic ISO, original native loader; no DLC game activation",
+    "decoded_bytes": 10513856,
+    "raw_sha256": "d0b0b58889a0a5291614992d4b23b9c858971502dc04c4f51e69e5aed0302490",
+    "runtime_sha256": "d0b0b58889a0a5291614992d4b23b9c858971502dc04c4f51e69e5aed0302490",
+    "runtime_ram_offset": "0xdc3b80",
+    "byte_exact": true,
+    "seconds_after_all_launch": 0
+  },
+  "DLC_NATIVE_17": {
+    "mode": "DLC START substituted into private diagnostic ISO, original native loader; no DLC game activation",
+    "decoded_bytes": 10580384,
+    "raw_sha256": "911d3d11cef9908da6ce166af73b9d970bdb532716352e2dabbf5d60978f00e2",
+    "runtime_sha256": "911d3d11cef9908da6ce166af73b9d970bdb532716352e2dabbf5d60978f00e2",
+    "runtime_ram_offset": "0xdc3b80",
+    "byte_exact": true,
+    "seconds_after_all_launch": 0
+  }
+}

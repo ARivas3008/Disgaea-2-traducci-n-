@@ -1,0 +1,127 @@
+{
+  "ppsspp": "1.20.4",
+  "ram_offset": "0xdc3b80",
+  "loaded_bytes": 9818496,
+  "expected_sha256": "fe48a2aa9298a803d2017e70da9b7b6ac2ec5a08b7237355bdacee694997e4a9",
+  "runtime_sha256": "fe48a2aa9298a803d2017e70da9b7b6ac2ec5a08b7237355bdacee694997e4a9",
+  "all_bytes_equal": true,
+  "members": [
+    {
+      "name": "effect0.psp3d",
+      "bytes": 3578544,
+      "mismatches": 0
+    },
+    {
+      "name": "waku.txp",
+      "bytes": 33808,
+      "mismatches": 0
+    },
+    {
+      "name": "anm0000.dat",
+      "bytes": 2686144,
+      "mismatches": 0
+    },
+    {
+      "name": "script00.dat",
+      "bytes": 2350624,
+      "mismatches": 0
+    },
+    {
+      "name": "InProgramTxtDB.dat",
+      "bytes": 25312,
+      "mismatches": 0
+    },
+    {
+      "name": "talk00.dat",
+      "bytes": 260992,
+      "mismatches": 0
+    },
+    {
+      "name": "fontB.fnt",
+      "bytes": 23232,
+      "mismatches": 0
+    },
+    {
+      "name": "fontB.ftd",
+      "bytes": 23232,
+      "mismatches": 0
+    },
+    {
+      "name": "FontB0000.txp",
+      "bytes": 132112,
+      "mismatches": 0
+    },
+    {
+      "name": "FontB0001.txp",
+      "bytes": 132112,
+      "mismatches": 0
+    },
+    {
+      "name": "sys2.txp",
+      "bytes": 17424,
+      "mismatches": 0
+    },
+    {
+      "name": "char.dat",
+      "bytes": 123008,
+      "mismatches": 0
+    },
+    {
+      "name": "magic.dat",
+      "bytes": 41680,
+      "mismatches": 0
+    },
+    {
+      "name": "charhelp.dat",
+      "bytes": 24784,
+      "mismatches": 0
+    },
+    {
+      "name": "dungeon.dat",
+      "bytes": 17456,
+      "mismatches": 0
+    },
+    {
+      "name": "HABIT.dat",
+      "bytes": 8016,
+      "mismatches": 0
+    },
+    {
+      "name": "mitem.dat",
+      "bytes": 72976,
+      "mismatches": 0
+    },
+    {
+      "name": "music.dat",
+      "bytes": 8960,
+      "mismatches": 0
+    },
+    {
+      "name": "WISH2.dat",
+      "bytes": 8688,
+      "mismatches": 0
+    },
+    {
+      "name": "comb.dat",
+      "bytes": 16656,
+      "mismatches": 0
+    },
+    {
+      "name": "face.dat",
+      "bytes": 232048,
+      "mismatches": 0
+    }
+  ],
+  "title_table_count": 1105,
+  "title_lookup": {
+    "575": "Enemigos derrotados",
+    "916": "Empezar",
+    "917": "Continuar",
+    "918": "Opciones"
+  },
+  "title_visual_observed": true,
+  "title_frame_sha256": "d920994d34cfa80649ad0c9cb0313cb6f55688a1f76ad6b126f77e4a2fc27e50",
+  "A09AL_title_visual_observed": true,
+  "A09AM_title_regression_reproduced": true,
+  "recompression_only_DB_runtime_mismatched_bytes": 54
+}

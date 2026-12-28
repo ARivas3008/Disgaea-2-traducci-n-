@@ -1,3 +1,5 @@
+> **RETIRADA — NO USAR A09AM.** Regresión de descompresión LZS reproducida en PPSSPP, incluida corrupción de los textos de título. Sustituir tanto xdelta como ZIP de DLC por [A09AN](../a09an/README.md), que contiene la auditoría del descompresor real.
+
 # A09AM — candidata acumulativa experimental
 
 Desde A09AL autenticada; destino ISO japonesa original ULJS00183. No incluye ISO, EDAT ni imágenes comerciales en GitHub. Se mantienen la lógica A09AK y los 66 bytes restaurados del zombi.

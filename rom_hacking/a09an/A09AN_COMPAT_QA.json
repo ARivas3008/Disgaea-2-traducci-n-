@@ -1,0 +1,228 @@
+{
+  "AM_raw_identical_AN": true,
+  "AN_native_compat_no_overlaps": true,
+  "AN_decompressed_sha256": "fe48a2aa9298a803d2017e70da9b7b6ac2ec5a08b7237355bdacee694997e4a9",
+  "iso_members_changed": [
+    "InProgramTxtDB.dat",
+    "talk00.dat"
+  ],
+  "dlc": [
+    {
+      "name": "DL_JP_00.EDAT",
+      "raw_sha256": "7f5438a8b77c980ee3897d326b3942f3ec09a4bc3d22b24ccb2ad626c1d05581",
+      "start_sha256": "618a4d1e9a831cd1b288fd7ce1a7fa328cf04d4a059ccb76763fbd6d317ddcf6",
+      "compressed_size": 5257981,
+      "raw_size": 10245136,
+      "members_changed_since_A09AG": [
+        "talk00.dat"
+      ],
+      "no_overlaps": true,
+      "all_other_archive_entries_identical": true
+    },
+    {
+      "name": "DL_JP_01.EDAT",
+      "raw_sha256": "7f5438a8b77c980ee3897d326b3942f3ec09a4bc3d22b24ccb2ad626c1d05581",
+      "start_sha256": "618a4d1e9a831cd1b288fd7ce1a7fa328cf04d4a059ccb76763fbd6d317ddcf6",
+      "compressed_size": 5257981,
+      "raw_size": 10245136,
+      "members_changed_since_A09AG": [
+        "talk00.dat"
+      ],
+      "no_overlaps": true,
+      "all_other_archive_entries_identical": true
+    },
+    {
+      "name": "DL_JP_02.EDAT",
+      "raw_sha256": "7f5438a8b77c980ee3897d326b3942f3ec09a4bc3d22b24ccb2ad626c1d05581",
+      "start_sha256": "618a4d1e9a831cd1b288fd7ce1a7fa328cf04d4a059ccb76763fbd6d317ddcf6",
+      "compressed_size": 5257981,
+      "raw_size": 10245136,
+      "members_changed_since_A09AG": [
+        "talk00.dat"
+      ],
+      "no_overlaps": true,
+      "all_other_archive_entries_identical": true
+    },
+    {
+      "name": "DL_JP_03.EDAT",
+      "raw_sha256": "7f5438a8b77c980ee3897d326b3942f3ec09a4bc3d22b24ccb2ad626c1d05581",
+      "start_sha256": "618a4d1e9a831cd1b288fd7ce1a7fa328cf04d4a059ccb76763fbd6d317ddcf6",
+      "compressed_size": 5257981,
+      "raw_size": 10245136,
+      "members_changed_since_A09AG": [
+        "talk00.dat"
+      ],
+      "no_overlaps": true,
+      "all_other_archive_entries_identical": true
+    },
+    {
+      "name": "DL_JP_04.EDAT",
+      "raw_sha256": "7f5438a8b77c980ee3897d326b3942f3ec09a4bc3d22b24ccb2ad626c1d05581",
+      "start_sha256": "618a4d1e9a831cd1b288fd7ce1a7fa328cf04d4a059ccb76763fbd6d317ddcf6",
+      "compressed_size": 5257981,
+      "raw_size": 10245136,
+      "members_changed_since_A09AG": [
+        "talk00.dat"
+      ],
+      "no_overlaps": true,
+      "all_other_archive_entries_identical": true
+    },
+    {
+      "name": "DL_JP_05.EDAT",
+      "raw_sha256": "cfcfc701c15038afde6472556abbb68e80293b039ab5b5a3e374cfb9cccc7b71",
+      "start_sha256": "3d4393fd2ed45e1fb2eb30fc2aef987a9e37e3be2500e6a39a1fe57fec773f74",
+      "compressed_size": 5329865,
+      "raw_size": 10373040,
+      "members_changed_since_A09AG": [
+        "talk00.dat"
+      ],
+      "no_overlaps": true,
+      "all_other_archive_entries_identical": true
+    },
+    {
+      "name": "DL_JP_06.EDAT",
+      "raw_sha256": "cfcfc701c15038afde6472556abbb68e80293b039ab5b5a3e374cfb9cccc7b71",
+      "start_sha256": "3d4393fd2ed45e1fb2eb30fc2aef987a9e37e3be2500e6a39a1fe57fec773f74",
+      "compressed_size": 5329865,
+      "raw_size": 10373040,
+      "members_changed_since_A09AG": [
+        "talk00.dat"
+      ],
+      "no_overlaps": true,
+      "all_other_archive_entries_identical": true
+    },
+    {
+      "name": "DL_JP_07.EDAT",
+      "raw_sha256": "cfcfc701c15038afde6472556abbb68e80293b039ab5b5a3e374cfb9cccc7b71",
+      "start_sha256": "3d4393fd2ed45e1fb2eb30fc2aef987a9e37e3be2500e6a39a1fe57fec773f74",
+      "compressed_size": 5329865,
+      "raw_size": 10373040,
+      "members_changed_since_A09AG": [
+        "talk00.dat"
+      ],
+      "no_overlaps": true,
+      "all_other_archive_entries_identical": true
+    },
+    {
+      "name": "DL_JP_08.EDAT",
+      "raw_sha256": "cfcfc701c15038afde6472556abbb68e80293b039ab5b5a3e374cfb9cccc7b71",
+      "start_sha256": "3d4393fd2ed45e1fb2eb30fc2aef987a9e37e3be2500e6a39a1fe57fec773f74",
+      "compressed_size": 5329865,
+      "raw_size": 10373040,
+      "members_changed_since_A09AG": [
+        "talk00.dat"
+      ],
+      "no_overlaps": true,
+      "all_other_archive_entries_identical": true
+    },
+    {
+      "name": "DL_JP_09.EDAT",
+      "raw_sha256": "748e634221c2442f1e3fb211d77b9623a1c0b13605c56b49a608c6af145f85f7",
+      "start_sha256": "a0a743e7eb808c280ee35aba98dcb3e6028fc1d347ea6df215d46c6ec19d33f0",
+      "compressed_size": 5367682,
+      "raw_size": 10444208,
+      "members_changed_since_A09AG": [
+        "talk00.dat"
+      ],
+      "no_overlaps": true,
+      "all_other_archive_entries_identical": true
+    },
+    {
+      "name": "DL_JP_10.EDAT",
+      "raw_sha256": "748e634221c2442f1e3fb211d77b9623a1c0b13605c56b49a608c6af145f85f7",
+      "start_sha256": "a0a743e7eb808c280ee35aba98dcb3e6028fc1d347ea6df215d46c6ec19d33f0",
+      "compressed_size": 5367682,
+      "raw_size": 10444208,
+      "members_changed_since_A09AG": [
+        "talk00.dat"
+      ],
+      "no_overlaps": true,
+      "all_other_archive_entries_identical": true
+    },
+    {
+      "name": "DL_JP_11.EDAT",
+      "raw_sha256": "748e634221c2442f1e3fb211d77b9623a1c0b13605c56b49a608c6af145f85f7",
+      "start_sha256": "a0a743e7eb808c280ee35aba98dcb3e6028fc1d347ea6df215d46c6ec19d33f0",
+      "compressed_size": 5367682,
+      "raw_size": 10444208,
+      "members_changed_since_A09AG": [
+        "talk00.dat"
+      ],
+      "no_overlaps": true,
+      "all_other_archive_entries_identical": true
+    },
+    {
+      "name": "DL_JP_12.EDAT",
+      "raw_sha256": "748e634221c2442f1e3fb211d77b9623a1c0b13605c56b49a608c6af145f85f7",
+      "start_sha256": "a0a743e7eb808c280ee35aba98dcb3e6028fc1d347ea6df215d46c6ec19d33f0",
+      "compressed_size": 5367682,
+      "raw_size": 10444208,
+      "members_changed_since_A09AG": [
+        "talk00.dat"
+      ],
+      "no_overlaps": true,
+      "all_other_archive_entries_identical": true
+    },
+    {
+      "name": "DL_JP_13.EDAT",
+      "raw_sha256": "d0b0b58889a0a5291614992d4b23b9c858971502dc04c4f51e69e5aed0302490",
+      "start_sha256": "f0d262f78f9b551ce22b858e99f54332e8ffe1a46519e3404876230a8c53d642",
+      "compressed_size": 5408059,
+      "raw_size": 10513856,
+      "members_changed_since_A09AG": [
+        "talk00.dat"
+      ],
+      "no_overlaps": true,
+      "all_other_archive_entries_identical": true
+    },
+    {
+      "name": "DL_JP_14.EDAT",
+      "raw_sha256": "d0b0b58889a0a5291614992d4b23b9c858971502dc04c4f51e69e5aed0302490",
+      "start_sha256": "f0d262f78f9b551ce22b858e99f54332e8ffe1a46519e3404876230a8c53d642",
+      "compressed_size": 5408059,
+      "raw_size": 10513856,
+      "members_changed_since_A09AG": [
+        "talk00.dat"
+      ],
+      "no_overlaps": true,
+      "all_other_archive_entries_identical": true
+    },
+    {
+      "name": "DL_JP_15.EDAT",
+      "raw_sha256": "d0b0b58889a0a5291614992d4b23b9c858971502dc04c4f51e69e5aed0302490",
+      "start_sha256": "f0d262f78f9b551ce22b858e99f54332e8ffe1a46519e3404876230a8c53d642",
+      "compressed_size": 5408059,
+      "raw_size": 10513856,
+      "members_changed_since_A09AG": [
+        "talk00.dat"
+      ],
+      "no_overlaps": true,
+      "all_other_archive_entries_identical": true
+    },
+    {
+      "name": "DL_JP_16.EDAT",
+      "raw_sha256": "d0b0b58889a0a5291614992d4b23b9c858971502dc04c4f51e69e5aed0302490",
+      "start_sha256": "f0d262f78f9b551ce22b858e99f54332e8ffe1a46519e3404876230a8c53d642",
+      "compressed_size": 5408059,
+      "raw_size": 10513856,
+      "members_changed_since_A09AG": [
+        "talk00.dat"
+      ],
+      "no_overlaps": true,
+      "all_other_archive_entries_identical": true
+    },
+    {
+      "name": "DL_JP_17.EDAT",
+      "raw_sha256": "911d3d11cef9908da6ce166af73b9d970bdb532716352e2dabbf5d60978f00e2",
+      "start_sha256": "8df7713c83c70919949c54642a9e565f7f4623f600ed6fb8f4f298fdff464912",
+      "compressed_size": 5445425,
+      "raw_size": 10580384,
+      "members_changed_since_A09AG": [
+        "talk00.dat"
+      ],
+      "no_overlaps": true,
+      "all_other_archive_entries_identical": true
+    }
+  ],
+  "unique_DLC_variants": 5
+}
