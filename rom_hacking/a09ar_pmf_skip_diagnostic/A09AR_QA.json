@@ -1,0 +1,21 @@
+{
+  "version": "A09AR",
+  "status": "diagnostic only",
+  "source_sha256": "afe3475c3754cf1fc4170798ee36213b4434d5c4c2e585b91e3917962a6ddc55",
+  "parent_iso_sha256": "15937f5d4bd72444b9b2f2849923f7a2fb5410025533ec8f0201dd147d5861db",
+  "parent_delta_sha256": "c4f5d1156272ca5e58b2b8762ce88a5c8e4c9fbfc2f74c152591496c1d1a3400",
+  "target_iso_sha256": "5875f116d7577c096c597a83996d4d0f693b0cc31776a32f1f6f08a942e1366e",
+  "xdelta_sha256": "8c9bc985e3264ab41508b83f3395ce1f13258b923c2b18d71302bdfa87fc44c7",
+  "xdelta_size": 89207415,
+  "iso_size": 864159744,
+  "changed_elf_span": [
+    "0x42e70",
+    36
+  ],
+  "actual_differing_bytes": 28,
+  "all_other_bytes_identical": true,
+  "all_pmf_identical_to_A09AQ": true,
+  "dlc_update_required": false,
+  "intentional_skip_ads_disabled": true,
+  "intro_skip_unchanged": true
+}

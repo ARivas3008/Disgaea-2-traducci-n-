@@ -1,0 +1,132 @@
+{
+  "emulator": "PPSSPP 2.0.2 Linux x86_64",
+  "input": "Circle at 5 seconds of emulated runtime, not a reproduction of Android input",
+  "results": [
+    {
+      "version": "AQ",
+      "movie": "MOV01",
+      "press_circle_at_seconds": 5,
+      "header_pts": [
+        90000,
+        9099000
+      ],
+      "final_audio_pts": null,
+      "finish": true,
+      "full_playback": false,
+      "bad_memory": false,
+      "wall_seconds": 33.57
+    },
+    {
+      "version": "AQ",
+      "movie": "MOV05",
+      "press_circle_at_seconds": 5,
+      "header_pts": [
+        90000,
+        2912820
+      ],
+      "final_audio_pts": null,
+      "finish": true,
+      "full_playback": false,
+      "bad_memory": false,
+      "wall_seconds": 14.81
+    },
+    {
+      "version": "AR",
+      "movie": "MOV01",
+      "press_circle_at_seconds": 5,
+      "header_pts": [
+        90000,
+        9099000
+      ],
+      "final_audio_pts": 9104629,
+      "finish": true,
+      "full_playback": true,
+      "bad_memory": false,
+      "wall_seconds": 10.15
+    },
+    {
+      "version": "AR",
+      "movie": "MOV02",
+      "press_circle_at_seconds": 5,
+      "header_pts": [
+        90000,
+        15216111
+      ],
+      "final_audio_pts": 15223552,
+      "finish": true,
+      "full_playback": true,
+      "bad_memory": false,
+      "wall_seconds": 11.24
+    },
+    {
+      "version": "AR",
+      "movie": "MOV03",
+      "press_circle_at_seconds": 5,
+      "header_pts": [
+        90000,
+        8825727
+      ],
+      "final_audio_pts": 8832956,
+      "finish": true,
+      "full_playback": true,
+      "bad_memory": false,
+      "wall_seconds": 9.6
+    },
+    {
+      "version": "AR",
+      "movie": "MOV04",
+      "press_circle_at_seconds": 5,
+      "header_pts": [
+        90000,
+        10651551
+      ],
+      "final_audio_pts": 10655257,
+      "finish": true,
+      "full_playback": true,
+      "bad_memory": false,
+      "wall_seconds": 11.05
+    },
+    {
+      "version": "AR",
+      "movie": "MOV05",
+      "press_circle_at_seconds": 5,
+      "header_pts": [
+        90000,
+        2912820
+      ],
+      "final_audio_pts": 2918833,
+      "finish": true,
+      "full_playback": true,
+      "bad_memory": false,
+      "wall_seconds": 8.3
+    },
+    {
+      "version": "AR",
+      "movie": "MOV06",
+      "press_circle_at_seconds": 5,
+      "header_pts": [
+        90000,
+        26936820
+      ],
+      "final_audio_pts": 26943127,
+      "finish": true,
+      "full_playback": true,
+      "bad_memory": false,
+      "wall_seconds": 12.77
+    },
+    {
+      "version": "AR",
+      "movie": "MOV07",
+      "press_circle_at_seconds": 5,
+      "header_pts": [
+        90000,
+        1306215
+      ],
+      "final_audio_pts": 1309691,
+      "finish": true,
+      "full_playback": true,
+      "bad_memory": false,
+      "wall_seconds": 3.68
+    }
+  ]
+}
