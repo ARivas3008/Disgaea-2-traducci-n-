@@ -1,0 +1,204 @@
+{
+  "base": {
+    "raw": {
+      "8194": 97,
+      "8190": 72,
+      "8197": 0,
+      "8198": 72
+    },
+    "inline_rows": {
+      "8194": 97,
+      "8190": 72,
+      "8197": 0,
+      "8198": 72
+    }
+  },
+  "dlc_talk_variants": [
+    {
+      "files": [
+        "DL_JP_00.EDAT",
+        "DL_JP_01.EDAT",
+        "DL_JP_02.EDAT",
+        "DL_JP_03.EDAT",
+        "DL_JP_04.EDAT",
+        "DL_JP_05.EDAT",
+        "DL_JP_06.EDAT",
+        "DL_JP_07.EDAT",
+        "DL_JP_08.EDAT"
+      ],
+      "tokens": {
+        "raw": {
+          "8194": 97,
+          "8190": 72,
+          "8197": 0,
+          "8198": 72
+        },
+        "inline_rows": {
+          "8194": 97,
+          "8190": 72,
+          "8197": 0,
+          "8198": 72
+        }
+      }
+    },
+    {
+      "files": [
+        "DL_JP_09.EDAT",
+        "DL_JP_10.EDAT",
+        "DL_JP_11.EDAT",
+        "DL_JP_12.EDAT",
+        "DL_JP_13.EDAT",
+        "DL_JP_14.EDAT",
+        "DL_JP_15.EDAT",
+        "DL_JP_16.EDAT",
+        "DL_JP_17.EDAT"
+      ],
+      "tokens": {
+        "raw": {
+          "8194": 97,
+          "8190": 72,
+          "8197": 0,
+          "8198": 72
+        },
+        "inline_rows": {
+          "8194": 97,
+          "8190": 72,
+          "8197": 0,
+          "8198": 72
+        }
+      }
+    }
+  ],
+  "solicitation_event": 2690001,
+  "category_cases": [
+    {
+      "id": 723,
+      "glyphs": 22,
+      "width_px": 142,
+      "fits": true
+    },
+    {
+      "id": 724,
+      "glyphs": 24,
+      "width_px": 158,
+      "fits": true
+    },
+    {
+      "id": 725,
+      "glyphs": 23,
+      "width_px": 150,
+      "fits": true
+    },
+    {
+      "id": 726,
+      "glyphs": 22,
+      "width_px": 140,
+      "fits": true
+    },
+    {
+      "id": 727,
+      "glyphs": 31,
+      "width_px": 202,
+      "fits": true
+    },
+    {
+      "id": 728,
+      "glyphs": 23,
+      "width_px": 150,
+      "fits": true
+    },
+    {
+      "id": 729,
+      "glyphs": 24,
+      "width_px": 158,
+      "fits": true
+    },
+    {
+      "id": 730,
+      "glyphs": 34,
+      "width_px": 224,
+      "fits": true
+    },
+    {
+      "id": 731,
+      "glyphs": 26,
+      "width_px": 170,
+      "fits": true
+    },
+    {
+      "id": 732,
+      "glyphs": 26,
+      "width_px": 167,
+      "fits": true
+    },
+    {
+      "id": 733,
+      "glyphs": 25,
+      "width_px": 162,
+      "fits": true
+    },
+    {
+      "id": 734,
+      "glyphs": 22,
+      "width_px": 140,
+      "fits": true
+    },
+    {
+      "id": 735,
+      "glyphs": 23,
+      "width_px": 150,
+      "fits": true
+    },
+    {
+      "id": 736,
+      "glyphs": 25,
+      "width_px": 162,
+      "fits": true
+    },
+    {
+      "id": 737,
+      "glyphs": 26,
+      "width_px": 170,
+      "fits": true
+    },
+    {
+      "id": 738,
+      "glyphs": 25,
+      "width_px": 158,
+      "fits": true
+    },
+    {
+      "id": 739,
+      "glyphs": 28,
+      "width_px": 181,
+      "fits": true
+    },
+    {
+      "id": 740,
+      "glyphs": 22,
+      "width_px": 142,
+      "fits": true
+    },
+    {
+      "id": 741,
+      "glyphs": 24,
+      "width_px": 149,
+      "fits": true
+    },
+    {
+      "id": 742,
+      "glyphs": 32,
+      "width_px": 204,
+      "fits": true
+    },
+    {
+      "id": 743,
+      "glyphs": 27,
+      "width_px": 177,
+      "fits": true
+    }
+  ],
+  "max_category_width_px": 224,
+  "line_width_px": 320,
+  "max_category_glyphs": 34
+}

@@ -1,0 +1,264 @@
+{
+  "ppsspp": "1.20.4",
+  "actual_native_routine": true,
+  "count": 32,
+  "checks": [
+    {
+      "case": "DB 723",
+      "slot": 0,
+      "input_hex": "5075f04a6f",
+      "glyphs": 4,
+      "expected_and_actual_match": true,
+      "adjacent_row_unchanged": true
+    },
+    {
+      "case": "DB 724",
+      "slot": 0,
+      "input_hex": "457370616461",
+      "glyphs": 6,
+      "expected_and_actual_match": true,
+      "adjacent_row_unchanged": true
+    },
+    {
+      "case": "DB 725",
+      "slot": 0,
+      "input_hex": "4c616e7a61",
+      "glyphs": 5,
+      "expected_and_actual_match": true,
+      "adjacent_row_unchanged": true
+    },
+    {
+      "case": "DB 726",
+      "slot": 0,
+      "input_hex": "4172636f",
+      "glyphs": 4,
+      "expected_and_actual_match": true,
+      "adjacent_row_unchanged": true
+    },
+    {
+      "case": "DB 727",
+      "slot": 0,
+      "input_hex": "41726d6120646520667565676f",
+      "glyphs": 13,
+      "expected_and_actual_match": true,
+      "adjacent_row_unchanged": true
+    },
+    {
+      "case": "DB 728",
+      "slot": 0,
+      "input_hex": "4861636861",
+      "glyphs": 5,
+      "expected_and_actual_match": true,
+      "adjacent_row_unchanged": true
+    },
+    {
+      "case": "DB 729",
+      "slot": 0,
+      "input_hex": "42617374f0436e",
+      "glyphs": 6,
+      "expected_and_actual_match": true,
+      "adjacent_row_unchanged": true
+    },
+    {
+      "case": "DB 730",
+      "slot": 0,
+      "input_hex": "41726d61206465206d6f6e737472756f",
+      "glyphs": 16,
+      "expected_and_actual_match": true,
+      "adjacent_row_unchanged": true
+    },
+    {
+      "case": "DB 731",
+      "slot": 0,
+      "input_hex": "41726d6164757261",
+      "glyphs": 8,
+      "expected_and_actual_match": true,
+      "adjacent_row_unchanged": true
+    },
+    {
+      "case": "DB 732",
+      "slot": 0,
+      "input_hex": "43696e747572f0436e",
+      "glyphs": 8,
+      "expected_and_actual_match": true,
+      "adjacent_row_unchanged": true
+    },
+    {
+      "case": "DB 733",
+      "slot": 0,
+      "input_hex": "43616c7a61646f",
+      "glyphs": 7,
+      "expected_and_actual_match": true,
+      "adjacent_row_unchanged": true
+    },
+    {
+      "case": "DB 734",
+      "slot": 0,
+      "input_hex": "4f726265",
+      "glyphs": 4,
+      "expected_and_actual_match": true,
+      "adjacent_row_unchanged": true
+    },
+    {
+      "case": "DB 735",
+      "slot": 0,
+      "input_hex": "4761666173",
+      "glyphs": 5,
+      "expected_and_actual_match": true,
+      "adjacent_row_unchanged": true
+    },
+    {
+      "case": "DB 736",
+      "slot": 0,
+      "input_hex": "4df0447363756c6f",
+      "glyphs": 7,
+      "expected_and_actual_match": true,
+      "adjacent_row_unchanged": true
+    },
+    {
+      "case": "DB 737",
+      "slot": 0,
+      "input_hex": "45736361796f6c61",
+      "glyphs": 8,
+      "expected_and_actual_match": true,
+      "adjacent_row_unchanged": true
+    },
+    {
+      "case": "DB 738",
+      "slot": 0,
+      "input_hex": "53f0426d626f6c6f",
+      "glyphs": 7,
+      "expected_and_actual_match": true,
+      "adjacent_row_unchanged": true
+    },
+    {
+      "case": "DB 739",
+      "slot": 0,
+      "input_hex": "436f6e73756d69626c65",
+      "glyphs": 10,
+      "expected_and_actual_match": true,
+      "adjacent_row_unchanged": true
+    },
+    {
+      "case": "DB 740",
+      "slot": 0,
+      "input_hex": "4d616e6f",
+      "glyphs": 4,
+      "expected_and_actual_match": true,
+      "adjacent_row_unchanged": true
+    },
+    {
+      "case": "DB 741",
+      "slot": 0,
+      "input_hex": "53616c696461",
+      "glyphs": 6,
+      "expected_and_actual_match": true,
+      "adjacent_row_unchanged": true
+    },
+    {
+      "case": "DB 742",
+      "slot": 0,
+      "input_hex": "54656cf041666f6e6f206df04376696c",
+      "glyphs": 14,
+      "expected_and_actual_match": true,
+      "adjacent_row_unchanged": true
+    },
+    {
+      "case": "DB 743",
+      "slot": 0,
+      "input_hex": "41637573616369f0436e",
+      "glyphs": 9,
+      "expected_and_actual_match": true,
+      "adjacent_row_unchanged": true
+    },
+    {
+      "case": "slot 0",
+      "slot": 0,
+      "input_hex": "4c616e7a61",
+      "glyphs": 5,
+      "expected_and_actual_match": true,
+      "adjacent_row_unchanged": true
+    },
+    {
+      "case": "slot 1",
+      "slot": 1,
+      "input_hex": "4c616e7a61",
+      "glyphs": 5,
+      "expected_and_actual_match": true,
+      "adjacent_row_unchanged": true
+    },
+    {
+      "case": "slot 2",
+      "slot": 2,
+      "input_hex": "4c616e7a61",
+      "glyphs": 5,
+      "expected_and_actual_match": true,
+      "adjacent_row_unchanged": true
+    },
+    {
+      "case": "slot 3",
+      "slot": 3,
+      "input_hex": "4c616e7a61",
+      "glyphs": 5,
+      "expected_and_actual_match": true,
+      "adjacent_row_unchanged": true
+    },
+    {
+      "case": "mixed accent",
+      "slot": 1,
+      "input_hex": "42617374f0436e",
+      "glyphs": 6,
+      "expected_and_actual_match": true,
+      "adjacent_row_unchanged": true
+    },
+    {
+      "case": "SJIS mixed",
+      "slot": 2,
+      "input_hex": "82a041",
+      "glyphs": 2,
+      "expected_and_actual_match": true,
+      "adjacent_row_unchanged": true
+    },
+    {
+      "case": "number",
+      "slot": 3,
+      "input_hex": "3132333435",
+      "glyphs": 5,
+      "expected_and_actual_match": true,
+      "adjacent_row_unchanged": true
+    },
+    {
+      "case": "full reserved",
+      "slot": 0,
+      "input_hex": "6162636465",
+      "glyphs": 0,
+      "expected_and_actual_match": true,
+      "adjacent_row_unchanged": true
+    },
+    {
+      "case": "limited width",
+      "slot": 1,
+      "input_hex": "41414141414141414141414141414141414141414141414141414141414141414141414141414141414141414141414141414141414141414141414141414141414141414141414141414141414141414141414141414141414141414141414141414141",
+      "glyphs": 4,
+      "expected_and_actual_match": true,
+      "adjacent_row_unchanged": true
+    },
+    {
+      "case": "no NUL within cap",
+      "slot": 0,
+      "input_hex": "4141414141414141414141414141414141414141414141414141414141414141",
+      "glyphs": 32,
+      "expected_and_actual_match": true,
+      "adjacent_row_unchanged": true
+    },
+    {
+      "case": "incomplete pair",
+      "slot": 3,
+      "input_hex": "41f0",
+      "glyphs": 1,
+      "expected_and_actual_match": true,
+      "adjacent_row_unchanged": true
+    }
+  ],
+  "success": true
+}

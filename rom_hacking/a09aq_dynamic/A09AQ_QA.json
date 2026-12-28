@@ -1,0 +1,31 @@
+{
+  "version": "A09AQ",
+  "source_sha256": "afe3475c3754cf1fc4170798ee36213b4434d5c4c2e585b91e3917962a6ddc55",
+  "parent_iso_sha256": "0dbf8cd440dc7cbdff8b83e8e2f7af9ffc265228b1b4ccfe241ef260b304e641",
+  "parent_delta_sha256": "140219ad3adb2bd3c8292aebc15adaed7b4546fa11e597a7c48a836689872296",
+  "target_iso_sha256": "15937f5d4bd72444b9b2f2849923f7a2fb5410025533ec8f0201dd147d5861db",
+  "xdelta_sha256": "c4f5d1156272ca5e58b2b8762ce88a5c8e4c9fbfc2f74c152591496c1d1a3400",
+  "xdelta_size": 89207409,
+  "iso_size": 864159744,
+  "changed_elf_spans": [
+    [
+      "0x8d8d8",
+      124
+    ],
+    [
+      "0x8d970",
+      124
+    ],
+    [
+      "0x8da08",
+      124
+    ],
+    [
+      "0x8daa0",
+      124
+    ]
+  ],
+  "all_other_bytes_identical": true,
+  "all_pmf_identical_to_A09AP": true,
+  "dlc_update_required": false
+}
