@@ -1,0 +1,98 @@
+{
+  "dlc": [
+    {
+      "dlc": 0,
+      "start": "0d1741cd420bcc4f4a1d3d3b5312b98b4917f803deb795aff5f81ac38efed1e1",
+      "cutin": "7cf0bdb31358a63f90a4ef08f922c38176063e0e413b51b9686db179385a7fdc"
+    },
+    {
+      "dlc": 1,
+      "start": "0d1741cd420bcc4f4a1d3d3b5312b98b4917f803deb795aff5f81ac38efed1e1",
+      "cutin": "7cf0bdb31358a63f90a4ef08f922c38176063e0e413b51b9686db179385a7fdc"
+    },
+    {
+      "dlc": 2,
+      "start": "0d1741cd420bcc4f4a1d3d3b5312b98b4917f803deb795aff5f81ac38efed1e1",
+      "cutin": "7cf0bdb31358a63f90a4ef08f922c38176063e0e413b51b9686db179385a7fdc"
+    },
+    {
+      "dlc": 3,
+      "start": "0d1741cd420bcc4f4a1d3d3b5312b98b4917f803deb795aff5f81ac38efed1e1",
+      "cutin": "7cf0bdb31358a63f90a4ef08f922c38176063e0e413b51b9686db179385a7fdc"
+    },
+    {
+      "dlc": 4,
+      "start": "0d1741cd420bcc4f4a1d3d3b5312b98b4917f803deb795aff5f81ac38efed1e1",
+      "cutin": "7cf0bdb31358a63f90a4ef08f922c38176063e0e413b51b9686db179385a7fdc"
+    },
+    {
+      "dlc": 5,
+      "start": "bf7bae547eca258374ebe6a37c7b55e112f498e5baa2b7b77ff84f259264e1cc",
+      "cutin": "7cf0bdb31358a63f90a4ef08f922c38176063e0e413b51b9686db179385a7fdc"
+    },
+    {
+      "dlc": 6,
+      "start": "bf7bae547eca258374ebe6a37c7b55e112f498e5baa2b7b77ff84f259264e1cc",
+      "cutin": "7cf0bdb31358a63f90a4ef08f922c38176063e0e413b51b9686db179385a7fdc"
+    },
+    {
+      "dlc": 7,
+      "start": "bf7bae547eca258374ebe6a37c7b55e112f498e5baa2b7b77ff84f259264e1cc",
+      "cutin": "7cf0bdb31358a63f90a4ef08f922c38176063e0e413b51b9686db179385a7fdc"
+    },
+    {
+      "dlc": 8,
+      "start": "bf7bae547eca258374ebe6a37c7b55e112f498e5baa2b7b77ff84f259264e1cc",
+      "cutin": "7cf0bdb31358a63f90a4ef08f922c38176063e0e413b51b9686db179385a7fdc"
+    },
+    {
+      "dlc": 9,
+      "start": "7d9161cec5b4ae966d0e79fe4f6ed98f63f359de14ac1d092b6e1343f4403973",
+      "cutin": "7542f3cc0d3d6e95beded094a1f99fc4b608ba13fac4421a6eceb5de98020720"
+    },
+    {
+      "dlc": 10,
+      "start": "7d9161cec5b4ae966d0e79fe4f6ed98f63f359de14ac1d092b6e1343f4403973",
+      "cutin": "7542f3cc0d3d6e95beded094a1f99fc4b608ba13fac4421a6eceb5de98020720"
+    },
+    {
+      "dlc": 11,
+      "start": "7d9161cec5b4ae966d0e79fe4f6ed98f63f359de14ac1d092b6e1343f4403973",
+      "cutin": "7542f3cc0d3d6e95beded094a1f99fc4b608ba13fac4421a6eceb5de98020720"
+    },
+    {
+      "dlc": 12,
+      "start": "7d9161cec5b4ae966d0e79fe4f6ed98f63f359de14ac1d092b6e1343f4403973",
+      "cutin": "7542f3cc0d3d6e95beded094a1f99fc4b608ba13fac4421a6eceb5de98020720"
+    },
+    {
+      "dlc": 13,
+      "start": "91cc571a94c444a57453cd58c4c05632590a490da004bae7b8d305e0ce083da4",
+      "cutin": "7542f3cc0d3d6e95beded094a1f99fc4b608ba13fac4421a6eceb5de98020720"
+    },
+    {
+      "dlc": 14,
+      "start": "91cc571a94c444a57453cd58c4c05632590a490da004bae7b8d305e0ce083da4",
+      "cutin": "7542f3cc0d3d6e95beded094a1f99fc4b608ba13fac4421a6eceb5de98020720"
+    },
+    {
+      "dlc": 15,
+      "start": "91cc571a94c444a57453cd58c4c05632590a490da004bae7b8d305e0ce083da4",
+      "cutin": "7542f3cc0d3d6e95beded094a1f99fc4b608ba13fac4421a6eceb5de98020720"
+    },
+    {
+      "dlc": 16,
+      "start": "91cc571a94c444a57453cd58c4c05632590a490da004bae7b8d305e0ce083da4",
+      "cutin": "7542f3cc0d3d6e95beded094a1f99fc4b608ba13fac4421a6eceb5de98020720"
+    },
+    {
+      "dlc": 17,
+      "start": "f649dc32f4aba3c606fd7e526d0234e7ca4e22f34fea1f16b6a88bc605f610e1",
+      "cutin": "7542f3cc0d3d6e95beded094a1f99fc4b608ba13fac4421a6eceb5de98020720"
+    }
+  ],
+  "unique_start_variants": 5,
+  "unique_cutinpack": 2,
+  "resident_blocks": 92,
+  "cutin_atlases": 534
+}

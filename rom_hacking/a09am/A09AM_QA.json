@@ -1,0 +1,379 @@
+{
+  "version": "A09AM",
+  "parent": "9b50dfcc9ee151c3f014b72ed068138b1604fa2087f9cdbc22180dcfef76f6b1",
+  "code": [
+    {
+      "offset": "0x130218",
+      "before": "0x2404013a",
+      "after": "0x2404011c"
+    },
+    {
+      "offset": "0x130240",
+      "before": "0x2404013a",
+      "after": "0x2404011c"
+    },
+    {
+      "offset": "0x1302a4",
+      "before": "0x2404013a",
+      "after": "0x2404011c"
+    },
+    {
+      "offset": "0x130320",
+      "before": "0x2404013a",
+      "after": "0x2404011c"
+    },
+    {
+      "offset": "0x130224",
+      "before": "0x24070096",
+      "after": "0x240700b4"
+    },
+    {
+      "offset": "0x1302b0",
+      "before": "0x24070096",
+      "after": "0x240700b4"
+    },
+    {
+      "offset": "0x13032c",
+      "before": "0x24070096",
+      "after": "0x240700b4"
+    },
+    {
+      "offset": "0x10b300",
+      "before": "0x240700bd",
+      "after": "0x24070113"
+    },
+    {
+      "offset": "0x10b418",
+      "before": "0x240700bd",
+      "after": "0x24070113"
+    }
+  ],
+  "runtime_visual": "pending",
+  "source_sha256": "afe3475c3754cf1fc4170798ee36213b4434d5c4c2e585b91e3917962a6ddc55",
+  "assembly_scope": "2600000–2699999 in talk00.dat only",
+  "iso_assembly": {
+    "events": 395,
+    "groups": 168,
+    "marker_rows": 504,
+    "rows": 554,
+    "extra_pages": 13,
+    "max_width": 320,
+    "max_bytes": 106
+  },
+  "illustrative_events": [
+    2614001,
+    2679001,
+    2679021
+  ],
+  "start_old_new_size": [
+    4912702,
+    4915681
+  ],
+  "target_sha256": "421cfb2655d66fa5636fc7c93a7ad04e18d74a3fae3e614b9d8998f4c3a497d5",
+  "xdelta_sha256": "5bc22cd15424c6b6b1df5cb51a0614664140aa8ddb1e3bd5662277d7a5e15f0b",
+  "xdelta_size": 89206259,
+  "iso_size": 864159744,
+  "all_non_overlay_bytes_identical": true,
+  "dlc_count": 18,
+  "dlc_variants": 5,
+  "dlc_zip_sha256": "72956a2ac7651529da241d1cd3f4418fc1d09b6f4eb8296ebae74a3689b88819",
+  "dlc_zip_bytes": 67965725,
+  "dlc": [
+    {
+      "file": "DL_JP_00.EDAT",
+      "source_sha256": "369d9d4375ff6044a970bae6fdeb7a84c0fb0c6af4a5a383539fde7ad3b00ad8",
+      "sha256": "d9d4955fe58c0e711061d37fffce95647294ea01cfb441e924fece3484f89df0",
+      "bytes": 5777999,
+      "assembly": {
+        "events": 395,
+        "groups": 151,
+        "marker_rows": 464,
+        "rows": 504,
+        "extra_pages": 11,
+        "max_width": 320,
+        "max_bytes": 104
+      }
+    },
+    {
+      "file": "DL_JP_01.EDAT",
+      "source_sha256": "369d9d4375ff6044a970bae6fdeb7a84c0fb0c6af4a5a383539fde7ad3b00ad8",
+      "sha256": "d9d4955fe58c0e711061d37fffce95647294ea01cfb441e924fece3484f89df0",
+      "bytes": 5777999,
+      "assembly": {
+        "events": 395,
+        "groups": 151,
+        "marker_rows": 464,
+        "rows": 504,
+        "extra_pages": 11,
+        "max_width": 320,
+        "max_bytes": 104
+      }
+    },
+    {
+      "file": "DL_JP_02.EDAT",
+      "source_sha256": "369d9d4375ff6044a970bae6fdeb7a84c0fb0c6af4a5a383539fde7ad3b00ad8",
+      "sha256": "d9d4955fe58c0e711061d37fffce95647294ea01cfb441e924fece3484f89df0",
+      "bytes": 5777999,
+      "assembly": {
+        "events": 395,
+        "groups": 151,
+        "marker_rows": 464,
+        "rows": 504,
+        "extra_pages": 11,
+        "max_width": 320,
+        "max_bytes": 104
+      }
+    },
+    {
+      "file": "DL_JP_03.EDAT",
+      "source_sha256": "369d9d4375ff6044a970bae6fdeb7a84c0fb0c6af4a5a383539fde7ad3b00ad8",
+      "sha256": "d9d4955fe58c0e711061d37fffce95647294ea01cfb441e924fece3484f89df0",
+      "bytes": 5777999,
+      "assembly": {
+        "events": 395,
+        "groups": 151,
+        "marker_rows": 464,
+        "rows": 504,
+        "extra_pages": 11,
+        "max_width": 320,
+        "max_bytes": 104
+      }
+    },
+    {
+      "file": "DL_JP_04.EDAT",
+      "source_sha256": "369d9d4375ff6044a970bae6fdeb7a84c0fb0c6af4a5a383539fde7ad3b00ad8",
+      "sha256": "d9d4955fe58c0e711061d37fffce95647294ea01cfb441e924fece3484f89df0",
+      "bytes": 5777999,
+      "assembly": {
+        "events": 395,
+        "groups": 151,
+        "marker_rows": 464,
+        "rows": 504,
+        "extra_pages": 11,
+        "max_width": 320,
+        "max_bytes": 104
+      }
+    },
+    {
+      "file": "DL_JP_05.EDAT",
+      "source_sha256": "20c14797860232b89d4faa008835fa45c6dcc5e1c57929127542354e1d0bb634",
+      "sha256": "cd57b9696b1a4989e0ae71a59fdf79de23c687eb50f1b6e766e73cf4f796da5e",
+      "bytes": 5849510,
+      "assembly": {
+        "events": 395,
+        "groups": 151,
+        "marker_rows": 464,
+        "rows": 504,
+        "extra_pages": 11,
+        "max_width": 320,
+        "max_bytes": 104
+      }
+    },
+    {
+      "file": "DL_JP_06.EDAT",
+      "source_sha256": "20c14797860232b89d4faa008835fa45c6dcc5e1c57929127542354e1d0bb634",
+      "sha256": "cd57b9696b1a4989e0ae71a59fdf79de23c687eb50f1b6e766e73cf4f796da5e",
+      "bytes": 5849510,
+      "assembly": {
+        "events": 395,
+        "groups": 151,
+        "marker_rows": 464,
+        "rows": 504,
+        "extra_pages": 11,
+        "max_width": 320,
+        "max_bytes": 104
+      }
+    },
+    {
+      "file": "DL_JP_07.EDAT",
+      "source_sha256": "20c14797860232b89d4faa008835fa45c6dcc5e1c57929127542354e1d0bb634",
+      "sha256": "cd57b9696b1a4989e0ae71a59fdf79de23c687eb50f1b6e766e73cf4f796da5e",
+      "bytes": 5849510,
+      "assembly": {
+        "events": 395,
+        "groups": 151,
+        "marker_rows": 464,
+        "rows": 504,
+        "extra_pages": 11,
+        "max_width": 320,
+        "max_bytes": 104
+      }
+    },
+    {
+      "file": "DL_JP_08.EDAT",
+      "source_sha256": "20c14797860232b89d4faa008835fa45c6dcc5e1c57929127542354e1d0bb634",
+      "sha256": "cd57b9696b1a4989e0ae71a59fdf79de23c687eb50f1b6e766e73cf4f796da5e",
+      "bytes": 5849510,
+      "assembly": {
+        "events": 395,
+        "groups": 151,
+        "marker_rows": 464,
+        "rows": 504,
+        "extra_pages": 11,
+        "max_width": 320,
+        "max_bytes": 104
+      }
+    },
+    {
+      "file": "DL_JP_09.EDAT",
+      "source_sha256": "708b9b74067a80d638b93b554181bb24ae92e8a10d6be08e4305799a321c481f",
+      "sha256": "c937561df2c7ad0b3417c5a1ac3e2ec761e33443df4f2a96e2f4ad58446dd131",
+      "bytes": 5887066,
+      "assembly": {
+        "events": 395,
+        "groups": 151,
+        "marker_rows": 464,
+        "rows": 504,
+        "extra_pages": 11,
+        "max_width": 320,
+        "max_bytes": 104
+      }
+    },
+    {
+      "file": "DL_JP_10.EDAT",
+      "source_sha256": "708b9b74067a80d638b93b554181bb24ae92e8a10d6be08e4305799a321c481f",
+      "sha256": "c937561df2c7ad0b3417c5a1ac3e2ec761e33443df4f2a96e2f4ad58446dd131",
+      "bytes": 5887066,
+      "assembly": {
+        "events": 395,
+        "groups": 151,
+        "marker_rows": 464,
+        "rows": 504,
+        "extra_pages": 11,
+        "max_width": 320,
+        "max_bytes": 104
+      }
+    },
+    {
+      "file": "DL_JP_11.EDAT",
+      "source_sha256": "708b9b74067a80d638b93b554181bb24ae92e8a10d6be08e4305799a321c481f",
+      "sha256": "c937561df2c7ad0b3417c5a1ac3e2ec761e33443df4f2a96e2f4ad58446dd131",
+      "bytes": 5887066,
+      "assembly": {
+        "events": 395,
+        "groups": 151,
+        "marker_rows": 464,
+        "rows": 504,
+        "extra_pages": 11,
+        "max_width": 320,
+        "max_bytes": 104
+      }
+    },
+    {
+      "file": "DL_JP_12.EDAT",
+      "source_sha256": "708b9b74067a80d638b93b554181bb24ae92e8a10d6be08e4305799a321c481f",
+      "sha256": "c937561df2c7ad0b3417c5a1ac3e2ec761e33443df4f2a96e2f4ad58446dd131",
+      "bytes": 5887066,
+      "assembly": {
+        "events": 395,
+        "groups": 151,
+        "marker_rows": 464,
+        "rows": 504,
+        "extra_pages": 11,
+        "max_width": 320,
+        "max_bytes": 104
+      }
+    },
+    {
+      "file": "DL_JP_13.EDAT",
+      "source_sha256": "be38346cc2f45185efe0777abe6b5270e3ead0113000361d39b8458d65dfe355",
+      "sha256": "8584d01d223f9eaf368d044080ad579bfcb0800b04d3a90f90def8413256dd08",
+      "bytes": 5933236,
+      "assembly": {
+        "events": 395,
+        "groups": 151,
+        "marker_rows": 464,
+        "rows": 504,
+        "extra_pages": 11,
+        "max_width": 320,
+        "max_bytes": 104
+      }
+    },
+    {
+      "file": "DL_JP_14.EDAT",
+      "source_sha256": "be38346cc2f45185efe0777abe6b5270e3ead0113000361d39b8458d65dfe355",
+      "sha256": "8584d01d223f9eaf368d044080ad579bfcb0800b04d3a90f90def8413256dd08",
+      "bytes": 5933236,
+      "assembly": {
+        "events": 395,
+        "groups": 151,
+        "marker_rows": 464,
+        "rows": 504,
+        "extra_pages": 11,
+        "max_width": 320,
+        "max_bytes": 104
+      }
+    },
+    {
+      "file": "DL_JP_15.EDAT",
+      "source_sha256": "be38346cc2f45185efe0777abe6b5270e3ead0113000361d39b8458d65dfe355",
+      "sha256": "8584d01d223f9eaf368d044080ad579bfcb0800b04d3a90f90def8413256dd08",
+      "bytes": 5933236,
+      "assembly": {
+        "events": 395,
+        "groups": 151,
+        "marker_rows": 464,
+        "rows": 504,
+        "extra_pages": 11,
+        "max_width": 320,
+        "max_bytes": 104
+      }
+    },
+    {
+      "file": "DL_JP_16.EDAT",
+      "source_sha256": "be38346cc2f45185efe0777abe6b5270e3ead0113000361d39b8458d65dfe355",
+      "sha256": "8584d01d223f9eaf368d044080ad579bfcb0800b04d3a90f90def8413256dd08",
+      "bytes": 5933236,
+      "assembly": {
+        "events": 395,
+        "groups": 151,
+        "marker_rows": 464,
+        "rows": 504,
+        "extra_pages": 11,
+        "max_width": 320,
+        "max_bytes": 104
+      }
+    },
+    {
+      "file": "DL_JP_17.EDAT",
+      "source_sha256": "9bd4fb0a9903a52ca611e3efffeaa8d5605fe1651442db67ea6eee9575e73f0e",
+      "sha256": "5e6ff5cd3d4c0c1f6741f51837dec12f6fd05f9a7acde209896f1a1327e7aca5",
+      "bytes": 5974494,
+      "assembly": {
+        "events": 395,
+        "groups": 151,
+        "marker_rows": 464,
+        "rows": 504,
+        "extra_pages": 11,
+        "max_width": 320,
+        "max_bytes": 104
+      }
+    }
+  ],
+  "ppsspp_boot": {
+    "version": "1.20.4",
+    "result": "Booted A09AM.iso (offscreen SDL), no specific gameplay scene verified"
+  },
+  "drive_private": {
+    "sha256_and_size_verified": true
+  },
+  "graphic_audit": {
+    "unique_start_variants": 5,
+    "shared_texture_members_equal_to_A09AL": [
+      "FontB0000.txp",
+      "FontB0001.txp",
+      "sys2.txp",
+      "waku.txp",
+      "effect0.psp3d"
+    ],
+    "unique_resident_blocks": 92,
+    "unique_cutinpack": 2,
+    "cutin_members_each": 72,
+    "cutin_variant_difference": "anm0403.lzs (portrait)",
+    "unique_portraits": 103,
+    "graphics_changed": false,
+    "caveats": "All archive members inventoried; 175 resident atlas planes decoded including three tiny-width linear textures; 534 cutin atlas planes; 103 unique portrait textures with swizzle flags. Fonts retain Japanese glyphs by design; shared effect0 byte-identical. No runtime certification of all scenes or every glyph in sprite effects.",
+    "resident_atlases": 175,
+    "cutin_atlas_planes": 534
+  }
+}
