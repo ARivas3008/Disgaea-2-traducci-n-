@@ -1,0 +1,17 @@
+{
+  "emulator": "PPSSPP 1.20.4 Linux, user supplied AppImage",
+  "native_ram": {
+    "START_JP.LZS": {
+      "byte_exact": true,
+      "bytes": 9818496,
+      "sha256": "0ef8ec11a616135c336cd3010615f6af19becff87c9a54af7aa13000650fd7d2",
+      "sec": 1
+    }
+  },
+  "title_confirmed": true,
+  "boot_log": true,
+  "title_evidence": "sec40.png, menu Empezar/Continuar/Opciones; visually inspected",
+  "title_screenshot_sha256": "0390ee15fca928393bb88f6fff15ff813f52a93d2c564c3e22366c111c7c6045",
+  "vote_scenes_verified": false,
+  "dlc_activated_in_game": false
+}

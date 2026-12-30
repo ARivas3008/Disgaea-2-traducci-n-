@@ -1,0 +1,996 @@
+{
+  "version": "A09AS",
+  "status": "experimental, visual scenes pending",
+  "parent_sha256": "5875f116d7577c096c597a83996d4d0f693b0cc31776a32f1f6f08a942e1366e",
+  "jp_sha256": "afe3475c3754cf1fc4170798ee36213b4434d5c4c2e585b91e3917962a6ddc55",
+  "parent_delta_sha256": "8c9bc985e3264ab41508b83f3395ce1f13258b923c2b18d71302bdfa87fc44c7",
+  "labels": [
+    "APROBADO",
+    "RECHAZADO",
+    "A FAVOR",
+    "EN CONTRA",
+    "ASAMBLEA OSCURA",
+    "CULPABLE",
+    "NIVEL ↑",
+    "¡MIRA!",
+    "¿AYUDA?",
+    "DIFICULTAD"
+  ],
+  "master_scale": 8,
+  "graphics": {
+    "anm9003.lzs": {
+      "graphics": [
+        {
+          "id": 9003,
+          "changed_indices": 13465,
+          "boxes": {
+            "11": [
+              1,
+              21,
+              78,
+              57
+            ],
+            "13": [
+              1,
+              21,
+              85,
+              57
+            ],
+            "12": [
+              1,
+              25,
+              46,
+              61
+            ]
+          },
+          "transforms": [
+            [
+              84,
+              39,
+              -84,
+              -71
+            ],
+            [
+              85,
+              40,
+              -69,
+              -62
+            ],
+            [
+              86,
+              41,
+              -47,
+              -48
+            ],
+            [
+              87,
+              42,
+              -32,
+              -38
+            ],
+            [
+              88,
+              43,
+              -28,
+              -36
+            ],
+            [
+              89,
+              44,
+              197,
+              225
+            ],
+            [
+              90,
+              45,
+              174,
+              195
+            ],
+            [
+              91,
+              46,
+              141,
+              150
+            ],
+            [
+              92,
+              47,
+              118,
+              120
+            ],
+            [
+              93,
+              48,
+              113,
+              113
+            ],
+            [
+              94,
+              49,
+              -39,
+              -43
+            ],
+            [
+              95,
+              50,
+              -65,
+              -59
+            ],
+            [
+              96,
+              51,
+              129,
+              135
+            ],
+            [
+              97,
+              52,
+              169,
+              187
+            ],
+            [
+              99,
+              53,
+              -126,
+              -84
+            ],
+            [
+              100,
+              54,
+              -115,
+              -79
+            ],
+            [
+              101,
+              55,
+              -87,
+              -65
+            ],
+            [
+              102,
+              56,
+              -36,
+              -39
+            ],
+            [
+              103,
+              57,
+              -42,
+              -42
+            ],
+            [
+              104,
+              58,
+              -42,
+              -42
+            ],
+            [
+              105,
+              59,
+              -42,
+              -42
+            ],
+            [
+              106,
+              60,
+              -42,
+              -42
+            ],
+            [
+              107,
+              61,
+              -42,
+              -42
+            ],
+            [
+              108,
+              62,
+              211,
+              238
+            ],
+            [
+              109,
+              63,
+              200,
+              222
+            ],
+            [
+              110,
+              64,
+              172,
+              183
+            ],
+            [
+              111,
+              65,
+              121,
+              111
+            ],
+            [
+              112,
+              66,
+              127,
+              119
+            ],
+            [
+              113,
+              67,
+              127,
+              119
+            ],
+            [
+              114,
+              68,
+              127,
+              119
+            ],
+            [
+              115,
+              69,
+              127,
+              119
+            ],
+            [
+              116,
+              70,
+              127,
+              119
+            ]
+          ],
+          "uv_unchanged": true,
+          "palettes_unchanged": true
+        }
+      ],
+      "storage": {
+        "before": 17158,
+        "after": 16761,
+        "capacity": 18432,
+        "method": "nonoverlap"
+      }
+    },
+    "anm9004.dat": {
+      "graphics": [
+        {
+          "id": 9004,
+          "changed_indices": 4055,
+          "palettes_unchanged": true,
+          "uv_unchanged": true
+        }
+      ],
+      "storage": {
+        "before": 13248,
+        "after": 13248,
+        "capacity": 14336,
+        "method": "unchanged_length"
+      }
+    },
+    "anm9004.lzs": {
+      "graphics": [
+        {
+          "id": 9004,
+          "changed_indices": 4055,
+          "palettes_unchanged": true,
+          "uv_unchanged": true
+        }
+      ],
+      "storage": {
+        "before": 3314,
+        "after": 2860,
+        "capacity": 4096,
+        "method": "nonoverlap"
+      }
+    },
+    "anm9007.dat": {
+      "graphics": [
+        {
+          "id": 9007,
+          "changed_indices": 4691,
+          "palettes_unchanged": true,
+          "uv_unchanged": true
+        }
+      ],
+      "storage": {
+        "before": 13856,
+        "after": 13856,
+        "capacity": 14336,
+        "method": "unchanged_length"
+      }
+    },
+    "anm9007.lzs": {
+      "graphics": [
+        {
+          "id": 9007,
+          "changed_indices": 4691,
+          "palettes_unchanged": true,
+          "uv_unchanged": true
+        }
+      ],
+      "storage": {
+        "before": 7559,
+        "after": 5788,
+        "capacity": 8192,
+        "method": "nonoverlap"
+      }
+    },
+    "START_JP.LZS": {
+      "member": "anm0000.dat",
+      "graphics": [
+        {
+          "id": 9002,
+          "changed_indices": 2120,
+          "palettes_unchanged": true,
+          "uv_unchanged": true
+        }
+      ],
+      "compression": {
+        "before": 4987928,
+        "after": 4988230,
+        "capacity": 5013504,
+        "method": "nonoverlap"
+      }
+    },
+    "START_VM_JP.LZS": {
+      "member": "anm0002.dat",
+      "graphics": [
+        {
+          "id": 9003,
+          "changed_indices": 13465,
+          "boxes": {
+            "11": [
+              1,
+              21,
+              78,
+              57
+            ],
+            "13": [
+              1,
+              21,
+              85,
+              57
+            ],
+            "12": [
+              1,
+              25,
+              46,
+              61
+            ]
+          },
+          "transforms": [
+            [
+              84,
+              39,
+              -84,
+              -71
+            ],
+            [
+              85,
+              40,
+              -69,
+              -62
+            ],
+            [
+              86,
+              41,
+              -47,
+              -48
+            ],
+            [
+              87,
+              42,
+              -32,
+              -38
+            ],
+            [
+              88,
+              43,
+              -28,
+              -36
+            ],
+            [
+              89,
+              44,
+              197,
+              225
+            ],
+            [
+              90,
+              45,
+              174,
+              195
+            ],
+            [
+              91,
+              46,
+              141,
+              150
+            ],
+            [
+              92,
+              47,
+              118,
+              120
+            ],
+            [
+              93,
+              48,
+              113,
+              113
+            ],
+            [
+              94,
+              49,
+              -39,
+              -43
+            ],
+            [
+              95,
+              50,
+              -65,
+              -59
+            ],
+            [
+              96,
+              51,
+              129,
+              135
+            ],
+            [
+              97,
+              52,
+              169,
+              187
+            ],
+            [
+              99,
+              53,
+              -126,
+              -84
+            ],
+            [
+              100,
+              54,
+              -115,
+              -79
+            ],
+            [
+              101,
+              55,
+              -87,
+              -65
+            ],
+            [
+              102,
+              56,
+              -36,
+              -39
+            ],
+            [
+              103,
+              57,
+              -42,
+              -42
+            ],
+            [
+              104,
+              58,
+              -42,
+              -42
+            ],
+            [
+              105,
+              59,
+              -42,
+              -42
+            ],
+            [
+              106,
+              60,
+              -42,
+              -42
+            ],
+            [
+              107,
+              61,
+              -42,
+              -42
+            ],
+            [
+              108,
+              62,
+              211,
+              238
+            ],
+            [
+              109,
+              63,
+              200,
+              222
+            ],
+            [
+              110,
+              64,
+              172,
+              183
+            ],
+            [
+              111,
+              65,
+              121,
+              111
+            ],
+            [
+              112,
+              66,
+              127,
+              119
+            ],
+            [
+              113,
+              67,
+              127,
+              119
+            ],
+            [
+              114,
+              68,
+              127,
+              119
+            ],
+            [
+              115,
+              69,
+              127,
+              119
+            ],
+            [
+              116,
+              70,
+              127,
+              119
+            ]
+          ],
+          "uv_unchanged": true,
+          "palettes_unchanged": true
+        },
+        {
+          "id": 9004,
+          "changed_indices": 4055,
+          "palettes_unchanged": true,
+          "uv_unchanged": true
+        }
+      ],
+      "compression": {
+        "before": 1403717,
+        "after": 1389995,
+        "capacity": 1409024,
+        "method": "nonoverlap"
+      }
+    }
+  },
+  "video_or_executable_changes": false,
+  "iso_sha256": "82d327679a029e3526b8364493a38d8ef22fe438a287768666ee51471dad2006",
+  "iso_size": 864159744,
+  "xdelta_sha256": "9b9835fe08bda5206721ae9094c9788656c1c38bc5982f10a99bc87c909bc641",
+  "xdelta_size": 89207491,
+  "all_other_bytes_identical": true,
+  "dlc_count": 18,
+  "dlc_variants": 5,
+  "dlc_zip_sha256": "def3342d6075779f27ada5ab2c16d14e81de71f2f09a28db0d6755686b5612e5",
+  "dlc_zip_bytes": 68473859,
+  "dlc": [
+    {
+      "name": "DL_JP_00.EDAT",
+      "before": "372100d616cfdfb1d1909c901301b2013a8aeb47c81bb2d6a30352bccfd6c8f9",
+      "after": "e7c86f9779e14a5f337110d3e525f1c87e5ac111d84e75b61d97dba9d128afd9",
+      "bytes": 5852203,
+      "graphics": {
+        "member": "anm0000.dat",
+        "graphics": [
+          {
+            "id": 9002,
+            "changed_indices": 2120,
+            "palettes_unchanged": true,
+            "uv_unchanged": true
+          }
+        ],
+        "compression": {
+          "before": 5257981,
+          "after": 5258283,
+          "capacity": null,
+          "method": "nonoverlap"
+        }
+      }
+    },
+    {
+      "name": "DL_JP_01.EDAT",
+      "before": "372100d616cfdfb1d1909c901301b2013a8aeb47c81bb2d6a30352bccfd6c8f9",
+      "after": "e7c86f9779e14a5f337110d3e525f1c87e5ac111d84e75b61d97dba9d128afd9",
+      "bytes": 5852203,
+      "graphics": {
+        "member": "anm0000.dat",
+        "graphics": [
+          {
+            "id": 9002,
+            "changed_indices": 2120,
+            "palettes_unchanged": true,
+            "uv_unchanged": true
+          }
+        ],
+        "compression": {
+          "before": 5257981,
+          "after": 5258283,
+          "capacity": null,
+          "method": "nonoverlap"
+        }
+      }
+    },
+    {
+      "name": "DL_JP_02.EDAT",
+      "before": "372100d616cfdfb1d1909c901301b2013a8aeb47c81bb2d6a30352bccfd6c8f9",
+      "after": "e7c86f9779e14a5f337110d3e525f1c87e5ac111d84e75b61d97dba9d128afd9",
+      "bytes": 5852203,
+      "graphics": {
+        "member": "anm0000.dat",
+        "graphics": [
+          {
+            "id": 9002,
+            "changed_indices": 2120,
+            "palettes_unchanged": true,
+            "uv_unchanged": true
+          }
+        ],
+        "compression": {
+          "before": 5257981,
+          "after": 5258283,
+          "capacity": null,
+          "method": "nonoverlap"
+        }
+      }
+    },
+    {
+      "name": "DL_JP_03.EDAT",
+      "before": "372100d616cfdfb1d1909c901301b2013a8aeb47c81bb2d6a30352bccfd6c8f9",
+      "after": "e7c86f9779e14a5f337110d3e525f1c87e5ac111d84e75b61d97dba9d128afd9",
+      "bytes": 5852203,
+      "graphics": {
+        "member": "anm0000.dat",
+        "graphics": [
+          {
+            "id": 9002,
+            "changed_indices": 2120,
+            "palettes_unchanged": true,
+            "uv_unchanged": true
+          }
+        ],
+        "compression": {
+          "before": 5257981,
+          "after": 5258283,
+          "capacity": null,
+          "method": "nonoverlap"
+        }
+      }
+    },
+    {
+      "name": "DL_JP_04.EDAT",
+      "before": "372100d616cfdfb1d1909c901301b2013a8aeb47c81bb2d6a30352bccfd6c8f9",
+      "after": "e7c86f9779e14a5f337110d3e525f1c87e5ac111d84e75b61d97dba9d128afd9",
+      "bytes": 5852203,
+      "graphics": {
+        "member": "anm0000.dat",
+        "graphics": [
+          {
+            "id": 9002,
+            "changed_indices": 2120,
+            "palettes_unchanged": true,
+            "uv_unchanged": true
+          }
+        ],
+        "compression": {
+          "before": 5257981,
+          "after": 5258283,
+          "capacity": null,
+          "method": "nonoverlap"
+        }
+      }
+    },
+    {
+      "name": "DL_JP_05.EDAT",
+      "before": "ab8e6cd5707ee558c91c7339dc6abb5a321b12896fad4637340e12a152ff3aea",
+      "after": "10e53b15394c272797d46aa95970a88669c07ab330137af0ab2641e8df0d78e7",
+      "bytes": 5924087,
+      "graphics": {
+        "member": "anm0000.dat",
+        "graphics": [
+          {
+            "id": 9002,
+            "changed_indices": 2120,
+            "palettes_unchanged": true,
+            "uv_unchanged": true
+          }
+        ],
+        "compression": {
+          "before": 5329865,
+          "after": 5330167,
+          "capacity": null,
+          "method": "nonoverlap"
+        }
+      }
+    },
+    {
+      "name": "DL_JP_06.EDAT",
+      "before": "ab8e6cd5707ee558c91c7339dc6abb5a321b12896fad4637340e12a152ff3aea",
+      "after": "10e53b15394c272797d46aa95970a88669c07ab330137af0ab2641e8df0d78e7",
+      "bytes": 5924087,
+      "graphics": {
+        "member": "anm0000.dat",
+        "graphics": [
+          {
+            "id": 9002,
+            "changed_indices": 2120,
+            "palettes_unchanged": true,
+            "uv_unchanged": true
+          }
+        ],
+        "compression": {
+          "before": 5329865,
+          "after": 5330167,
+          "capacity": null,
+          "method": "nonoverlap"
+        }
+      }
+    },
+    {
+      "name": "DL_JP_07.EDAT",
+      "before": "ab8e6cd5707ee558c91c7339dc6abb5a321b12896fad4637340e12a152ff3aea",
+      "after": "10e53b15394c272797d46aa95970a88669c07ab330137af0ab2641e8df0d78e7",
+      "bytes": 5924087,
+      "graphics": {
+        "member": "anm0000.dat",
+        "graphics": [
+          {
+            "id": 9002,
+            "changed_indices": 2120,
+            "palettes_unchanged": true,
+            "uv_unchanged": true
+          }
+        ],
+        "compression": {
+          "before": 5329865,
+          "after": 5330167,
+          "capacity": null,
+          "method": "nonoverlap"
+        }
+      }
+    },
+    {
+      "name": "DL_JP_08.EDAT",
+      "before": "ab8e6cd5707ee558c91c7339dc6abb5a321b12896fad4637340e12a152ff3aea",
+      "after": "10e53b15394c272797d46aa95970a88669c07ab330137af0ab2641e8df0d78e7",
+      "bytes": 5924087,
+      "graphics": {
+        "member": "anm0000.dat",
+        "graphics": [
+          {
+            "id": 9002,
+            "changed_indices": 2120,
+            "palettes_unchanged": true,
+            "uv_unchanged": true
+          }
+        ],
+        "compression": {
+          "before": 5329865,
+          "after": 5330167,
+          "capacity": null,
+          "method": "nonoverlap"
+        }
+      }
+    },
+    {
+      "name": "DL_JP_09.EDAT",
+      "before": "3aa287c294dd6cfaeb49e53f3b56ab2e07787679304a64678388068bba33ad01",
+      "after": "27208e6da26812d792ae762c53e63d7b05d8bea9a145fac853bcc9eecdd09d2d",
+      "bytes": 5961904,
+      "graphics": {
+        "member": "anm0000.dat",
+        "graphics": [
+          {
+            "id": 9002,
+            "changed_indices": 2120,
+            "palettes_unchanged": true,
+            "uv_unchanged": true
+          }
+        ],
+        "compression": {
+          "before": 5367682,
+          "after": 5367984,
+          "capacity": null,
+          "method": "nonoverlap"
+        }
+      }
+    },
+    {
+      "name": "DL_JP_10.EDAT",
+      "before": "3aa287c294dd6cfaeb49e53f3b56ab2e07787679304a64678388068bba33ad01",
+      "after": "27208e6da26812d792ae762c53e63d7b05d8bea9a145fac853bcc9eecdd09d2d",
+      "bytes": 5961904,
+      "graphics": {
+        "member": "anm0000.dat",
+        "graphics": [
+          {
+            "id": 9002,
+            "changed_indices": 2120,
+            "palettes_unchanged": true,
+            "uv_unchanged": true
+          }
+        ],
+        "compression": {
+          "before": 5367682,
+          "after": 5367984,
+          "capacity": null,
+          "method": "nonoverlap"
+        }
+      }
+    },
+    {
+      "name": "DL_JP_11.EDAT",
+      "before": "3aa287c294dd6cfaeb49e53f3b56ab2e07787679304a64678388068bba33ad01",
+      "after": "27208e6da26812d792ae762c53e63d7b05d8bea9a145fac853bcc9eecdd09d2d",
+      "bytes": 5961904,
+      "graphics": {
+        "member": "anm0000.dat",
+        "graphics": [
+          {
+            "id": 9002,
+            "changed_indices": 2120,
+            "palettes_unchanged": true,
+            "uv_unchanged": true
+          }
+        ],
+        "compression": {
+          "before": 5367682,
+          "after": 5367984,
+          "capacity": null,
+          "method": "nonoverlap"
+        }
+      }
+    },
+    {
+      "name": "DL_JP_12.EDAT",
+      "before": "3aa287c294dd6cfaeb49e53f3b56ab2e07787679304a64678388068bba33ad01",
+      "after": "27208e6da26812d792ae762c53e63d7b05d8bea9a145fac853bcc9eecdd09d2d",
+      "bytes": 5961904,
+      "graphics": {
+        "member": "anm0000.dat",
+        "graphics": [
+          {
+            "id": 9002,
+            "changed_indices": 2120,
+            "palettes_unchanged": true,
+            "uv_unchanged": true
+          }
+        ],
+        "compression": {
+          "before": 5367682,
+          "after": 5367984,
+          "capacity": null,
+          "method": "nonoverlap"
+        }
+      }
+    },
+    {
+      "name": "DL_JP_13.EDAT",
+      "before": "dcc7e3573e6d624770f5a2c4b62188d7b05568f4284dd112d5eedaf50539d304",
+      "after": "29eb6e2ae2c805f181fe477b4e8275acbf5629b1cb2c1678a8e562906b72dd88",
+      "bytes": 6008425,
+      "graphics": {
+        "member": "anm0000.dat",
+        "graphics": [
+          {
+            "id": 9002,
+            "changed_indices": 2120,
+            "palettes_unchanged": true,
+            "uv_unchanged": true
+          }
+        ],
+        "compression": {
+          "before": 5408059,
+          "after": 5408361,
+          "capacity": null,
+          "method": "nonoverlap"
+        }
+      }
+    },
+    {
+      "name": "DL_JP_14.EDAT",
+      "before": "dcc7e3573e6d624770f5a2c4b62188d7b05568f4284dd112d5eedaf50539d304",
+      "after": "29eb6e2ae2c805f181fe477b4e8275acbf5629b1cb2c1678a8e562906b72dd88",
+      "bytes": 6008425,
+      "graphics": {
+        "member": "anm0000.dat",
+        "graphics": [
+          {
+            "id": 9002,
+            "changed_indices": 2120,
+            "palettes_unchanged": true,
+            "uv_unchanged": true
+          }
+        ],
+        "compression": {
+          "before": 5408059,
+          "after": 5408361,
+          "capacity": null,
+          "method": "nonoverlap"
+        }
+      }
+    },
+    {
+      "name": "DL_JP_15.EDAT",
+      "before": "dcc7e3573e6d624770f5a2c4b62188d7b05568f4284dd112d5eedaf50539d304",
+      "after": "29eb6e2ae2c805f181fe477b4e8275acbf5629b1cb2c1678a8e562906b72dd88",
+      "bytes": 6008425,
+      "graphics": {
+        "member": "anm0000.dat",
+        "graphics": [
+          {
+            "id": 9002,
+            "changed_indices": 2120,
+            "palettes_unchanged": true,
+            "uv_unchanged": true
+          }
+        ],
+        "compression": {
+          "before": 5408059,
+          "after": 5408361,
+          "capacity": null,
+          "method": "nonoverlap"
+        }
+      }
+    },
+    {
+      "name": "DL_JP_16.EDAT",
+      "before": "dcc7e3573e6d624770f5a2c4b62188d7b05568f4284dd112d5eedaf50539d304",
+      "after": "29eb6e2ae2c805f181fe477b4e8275acbf5629b1cb2c1678a8e562906b72dd88",
+      "bytes": 6008425,
+      "graphics": {
+        "member": "anm0000.dat",
+        "graphics": [
+          {
+            "id": 9002,
+            "changed_indices": 2120,
+            "palettes_unchanged": true,
+            "uv_unchanged": true
+          }
+        ],
+        "compression": {
+          "before": 5408059,
+          "after": 5408361,
+          "capacity": null,
+          "method": "nonoverlap"
+        }
+      }
+    },
+    {
+      "name": "DL_JP_17.EDAT",
+      "before": "17f27eaf7c11724a68ba1eddec41b16518cf41387530fe02d2506e8aa51fa0fd",
+      "after": "a6b9e659a308ae8b020ffe7bbd7a741b8c97fa414a7725fcfb4e2cda77f80554",
+      "bytes": 6049887,
+      "graphics": {
+        "member": "anm0000.dat",
+        "graphics": [
+          {
+            "id": 9002,
+            "changed_indices": 2120,
+            "palettes_unchanged": true,
+            "uv_unchanged": true
+          }
+        ],
+        "compression": {
+          "before": 5445425,
+          "after": 5445727,
+          "capacity": null,
+          "method": "nonoverlap"
+        }
+      }
+    }
+  ]
+}
