@@ -1,0 +1,1390 @@
+{
+  "actual_emulator": "PPSSPP 1.20.4",
+  "method": "native MIPS with actual user-state font metrics and label strings, glyph/quad submission sinks (no visual scene)",
+  "passed": true,
+  "cases": [
+    {
+      "case": "panel",
+      "y": 34,
+      "value": 1,
+      "bounds": [
+        [
+          453,
+          467
+        ]
+      ],
+      "native_type": 1,
+      "label_right": 366
+    },
+    {
+      "case": "panel",
+      "y": 34,
+      "value": 9,
+      "bounds": [
+        [
+          453,
+          467
+        ]
+      ],
+      "native_type": 1,
+      "label_right": 366
+    },
+    {
+      "case": "panel",
+      "y": 34,
+      "value": 19,
+      "bounds": [
+        [
+          438,
+          452
+        ],
+        [
+          453,
+          467
+        ]
+      ],
+      "native_type": 1,
+      "label_right": 366
+    },
+    {
+      "case": "panel",
+      "y": 34,
+      "value": 103,
+      "bounds": [
+        [
+          423,
+          437
+        ],
+        [
+          438,
+          452
+        ],
+        [
+          453,
+          467
+        ]
+      ],
+      "native_type": 1,
+      "label_right": 366
+    },
+    {
+      "case": "panel",
+      "y": 34,
+      "value": 5040,
+      "bounds": [
+        [
+          408,
+          422
+        ],
+        [
+          423,
+          437
+        ],
+        [
+          438,
+          452
+        ],
+        [
+          453,
+          467
+        ]
+      ],
+      "native_type": 1,
+      "label_right": 366
+    },
+    {
+      "case": "panel",
+      "y": 34,
+      "value": 9999,
+      "bounds": [
+        [
+          408,
+          422
+        ],
+        [
+          423,
+          437
+        ],
+        [
+          438,
+          452
+        ],
+        [
+          453,
+          467
+        ]
+      ],
+      "native_type": 1,
+      "label_right": 366
+    },
+    {
+      "case": "panel",
+      "y": 51,
+      "value": 0,
+      "bounds": [
+        [
+          453,
+          467
+        ]
+      ],
+      "native_type": 1,
+      "label_right": 426
+    },
+    {
+      "case": "panel",
+      "y": 51,
+      "value": 1,
+      "bounds": [
+        [
+          453,
+          467
+        ]
+      ],
+      "native_type": 1,
+      "label_right": 426
+    },
+    {
+      "case": "panel",
+      "y": 51,
+      "value": 19,
+      "bounds": [
+        [
+          438,
+          452
+        ],
+        [
+          453,
+          467
+        ]
+      ],
+      "native_type": 1,
+      "label_right": 426
+    },
+    {
+      "case": "panel",
+      "y": 51,
+      "value": 99,
+      "bounds": [
+        [
+          438,
+          452
+        ],
+        [
+          453,
+          467
+        ]
+      ],
+      "native_type": 1,
+      "label_right": 426
+    },
+    {
+      "case": "panel",
+      "y": 51,
+      "value": 100,
+      "bounds": [
+        [
+          444,
+          452
+        ],
+        [
+          452,
+          460
+        ],
+        [
+          460,
+          468
+        ]
+      ],
+      "native_type": 2,
+      "label_right": 426
+    },
+    {
+      "case": "panel",
+      "y": 51,
+      "value": 999,
+      "bounds": [
+        [
+          444,
+          452
+        ],
+        [
+          452,
+          460
+        ],
+        [
+          460,
+          468
+        ]
+      ],
+      "native_type": 2,
+      "label_right": 426
+    },
+    {
+      "case": "panel",
+      "y": 51,
+      "value": 1000,
+      "bounds": [
+        [
+          436,
+          444
+        ],
+        [
+          444,
+          452
+        ],
+        [
+          452,
+          460
+        ],
+        [
+          460,
+          468
+        ]
+      ],
+      "native_type": 2,
+      "label_right": 426
+    },
+    {
+      "case": "panel",
+      "y": 51,
+      "value": 65535,
+      "bounds": [
+        [
+          428,
+          436
+        ],
+        [
+          436,
+          444
+        ],
+        [
+          444,
+          452
+        ],
+        [
+          452,
+          460
+        ],
+        [
+          460,
+          468
+        ]
+      ],
+      "native_type": 2,
+      "label_right": 426
+    },
+    {
+      "case": "panel",
+      "y": 68,
+      "value": 0,
+      "bounds": [
+        [
+          453,
+          467
+        ]
+      ],
+      "native_type": 1,
+      "label_right": 416
+    },
+    {
+      "case": "panel",
+      "y": 68,
+      "value": 42,
+      "bounds": [
+        [
+          438,
+          452
+        ],
+        [
+          453,
+          467
+        ]
+      ],
+      "native_type": 1,
+      "label_right": 416
+    },
+    {
+      "case": "panel",
+      "y": 68,
+      "value": 99,
+      "bounds": [
+        [
+          438,
+          452
+        ],
+        [
+          453,
+          467
+        ]
+      ],
+      "native_type": 1,
+      "label_right": 416
+    },
+    {
+      "case": "panel",
+      "y": 68,
+      "value": 100,
+      "bounds": [
+        [
+          423,
+          437
+        ],
+        [
+          438,
+          452
+        ],
+        [
+          453,
+          467
+        ]
+      ],
+      "native_type": 1,
+      "label_right": 416
+    },
+    {
+      "case": "panel",
+      "y": 68,
+      "value": 999,
+      "bounds": [
+        [
+          423,
+          437
+        ],
+        [
+          438,
+          452
+        ],
+        [
+          453,
+          467
+        ]
+      ],
+      "native_type": 1,
+      "label_right": 416
+    },
+    {
+      "case": "panel",
+      "y": 68,
+      "value": 1000,
+      "bounds": [
+        [
+          436,
+          444
+        ],
+        [
+          444,
+          452
+        ],
+        [
+          452,
+          460
+        ],
+        [
+          460,
+          468
+        ]
+      ],
+      "native_type": 2,
+      "label_right": 416
+    },
+    {
+      "case": "panel",
+      "y": 68,
+      "value": 65535,
+      "bounds": [
+        [
+          428,
+          436
+        ],
+        [
+          436,
+          444
+        ],
+        [
+          444,
+          452
+        ],
+        [
+          452,
+          460
+        ],
+        [
+          460,
+          468
+        ]
+      ],
+      "native_type": 2,
+      "label_right": 416
+    },
+    {
+      "case": "party",
+      "y": 0,
+      "value": 0,
+      "bounds": [
+        [
+          183,
+          191
+        ]
+      ],
+      "native_type": 2,
+      "label_right": null
+    },
+    {
+      "case": "party",
+      "y": 0,
+      "value": 1,
+      "bounds": [
+        [
+          183,
+          191
+        ]
+      ],
+      "native_type": 2,
+      "label_right": null
+    },
+    {
+      "case": "party",
+      "y": 0,
+      "value": 19,
+      "bounds": [
+        [
+          175,
+          183
+        ],
+        [
+          183,
+          191
+        ]
+      ],
+      "native_type": 2,
+      "label_right": null
+    },
+    {
+      "case": "party",
+      "y": 0,
+      "value": 40,
+      "bounds": [
+        [
+          175,
+          183
+        ],
+        [
+          183,
+          191
+        ]
+      ],
+      "native_type": 2,
+      "label_right": null
+    },
+    {
+      "case": "party",
+      "y": 0,
+      "value": 103,
+      "bounds": [
+        [
+          167,
+          175
+        ],
+        [
+          175,
+          183
+        ],
+        [
+          183,
+          191
+        ]
+      ],
+      "native_type": 2,
+      "label_right": null
+    },
+    {
+      "case": "party",
+      "y": 0,
+      "value": 940,
+      "bounds": [
+        [
+          167,
+          175
+        ],
+        [
+          175,
+          183
+        ],
+        [
+          183,
+          191
+        ]
+      ],
+      "native_type": 2,
+      "label_right": null
+    },
+    {
+      "case": "party",
+      "y": 0,
+      "value": 1165,
+      "bounds": [
+        [
+          159,
+          167
+        ],
+        [
+          167,
+          175
+        ],
+        [
+          175,
+          183
+        ],
+        [
+          183,
+          191
+        ]
+      ],
+      "native_type": 2,
+      "label_right": null
+    },
+    {
+      "case": "party",
+      "y": 0,
+      "value": 9999,
+      "bounds": [
+        [
+          159,
+          167
+        ],
+        [
+          167,
+          175
+        ],
+        [
+          175,
+          183
+        ],
+        [
+          183,
+          191
+        ]
+      ],
+      "native_type": 2,
+      "label_right": null
+    },
+    {
+      "case": "shared_second",
+      "y": 0,
+      "value": 0,
+      "bounds": [
+        [
+          347,
+          355
+        ]
+      ],
+      "native_type": 2,
+      "label_right": null
+    },
+    {
+      "case": "shared_second",
+      "y": 0,
+      "value": 1,
+      "bounds": [
+        [
+          347,
+          355
+        ]
+      ],
+      "native_type": 2,
+      "label_right": null
+    },
+    {
+      "case": "shared_second",
+      "y": 0,
+      "value": 19,
+      "bounds": [
+        [
+          339,
+          347
+        ],
+        [
+          347,
+          355
+        ]
+      ],
+      "native_type": 2,
+      "label_right": null
+    },
+    {
+      "case": "shared_second",
+      "y": 0,
+      "value": 40,
+      "bounds": [
+        [
+          339,
+          347
+        ],
+        [
+          347,
+          355
+        ]
+      ],
+      "native_type": 2,
+      "label_right": null
+    },
+    {
+      "case": "shared_second",
+      "y": 0,
+      "value": 103,
+      "bounds": [
+        [
+          331,
+          339
+        ],
+        [
+          339,
+          347
+        ],
+        [
+          347,
+          355
+        ]
+      ],
+      "native_type": 2,
+      "label_right": null
+    },
+    {
+      "case": "shared_second",
+      "y": 0,
+      "value": 940,
+      "bounds": [
+        [
+          331,
+          339
+        ],
+        [
+          339,
+          347
+        ],
+        [
+          347,
+          355
+        ]
+      ],
+      "native_type": 2,
+      "label_right": null
+    },
+    {
+      "case": "shared_second",
+      "y": 0,
+      "value": 1165,
+      "bounds": [
+        [
+          323,
+          331
+        ],
+        [
+          331,
+          339
+        ],
+        [
+          339,
+          347
+        ],
+        [
+          347,
+          355
+        ]
+      ],
+      "native_type": 2,
+      "label_right": null
+    },
+    {
+      "case": "shared_second",
+      "y": 0,
+      "value": 9999,
+      "bounds": [
+        [
+          323,
+          331
+        ],
+        [
+          331,
+          339
+        ],
+        [
+          339,
+          347
+        ],
+        [
+          347,
+          355
+        ]
+      ],
+      "native_type": 2,
+      "label_right": null
+    },
+    {
+      "case": "senator_level",
+      "y": 0,
+      "value": 0,
+      "bounds": [
+        [
+          283,
+          291
+        ]
+      ],
+      "native_type": 2,
+      "label_right": null
+    },
+    {
+      "case": "senator_level",
+      "y": 0,
+      "value": 1,
+      "bounds": [
+        [
+          283,
+          291
+        ]
+      ],
+      "native_type": 2,
+      "label_right": null
+    },
+    {
+      "case": "senator_level",
+      "y": 0,
+      "value": 19,
+      "bounds": [
+        [
+          275,
+          283
+        ],
+        [
+          283,
+          291
+        ]
+      ],
+      "native_type": 2,
+      "label_right": null
+    },
+    {
+      "case": "senator_level",
+      "y": 0,
+      "value": 40,
+      "bounds": [
+        [
+          275,
+          283
+        ],
+        [
+          283,
+          291
+        ]
+      ],
+      "native_type": 2,
+      "label_right": null
+    },
+    {
+      "case": "senator_level",
+      "y": 0,
+      "value": 103,
+      "bounds": [
+        [
+          267,
+          275
+        ],
+        [
+          275,
+          283
+        ],
+        [
+          283,
+          291
+        ]
+      ],
+      "native_type": 2,
+      "label_right": null
+    },
+    {
+      "case": "senator_level",
+      "y": 0,
+      "value": 940,
+      "bounds": [
+        [
+          267,
+          275
+        ],
+        [
+          275,
+          283
+        ],
+        [
+          283,
+          291
+        ]
+      ],
+      "native_type": 2,
+      "label_right": null
+    },
+    {
+      "case": "senator_level",
+      "y": 0,
+      "value": 1165,
+      "bounds": [
+        [
+          259,
+          267
+        ],
+        [
+          267,
+          275
+        ],
+        [
+          275,
+          283
+        ],
+        [
+          283,
+          291
+        ]
+      ],
+      "native_type": 2,
+      "label_right": null
+    },
+    {
+      "case": "senator_level",
+      "y": 0,
+      "value": 9999,
+      "bounds": [
+        [
+          259,
+          267
+        ],
+        [
+          267,
+          275
+        ],
+        [
+          275,
+          283
+        ],
+        [
+          283,
+          291
+        ]
+      ],
+      "native_type": 2,
+      "label_right": null
+    },
+    {
+      "case": "senator_participations",
+      "y": 0,
+      "value": 0,
+      "bounds": [
+        [
+          283,
+          291
+        ]
+      ],
+      "native_type": 2,
+      "label_right": null
+    },
+    {
+      "case": "senator_participations",
+      "y": 0,
+      "value": 1,
+      "bounds": [
+        [
+          283,
+          291
+        ]
+      ],
+      "native_type": 2,
+      "label_right": null
+    },
+    {
+      "case": "senator_participations",
+      "y": 0,
+      "value": 19,
+      "bounds": [
+        [
+          275,
+          283
+        ],
+        [
+          283,
+          291
+        ]
+      ],
+      "native_type": 2,
+      "label_right": null
+    },
+    {
+      "case": "senator_participations",
+      "y": 0,
+      "value": 40,
+      "bounds": [
+        [
+          275,
+          283
+        ],
+        [
+          283,
+          291
+        ]
+      ],
+      "native_type": 2,
+      "label_right": null
+    },
+    {
+      "case": "senator_participations",
+      "y": 0,
+      "value": 103,
+      "bounds": [
+        [
+          267,
+          275
+        ],
+        [
+          275,
+          283
+        ],
+        [
+          283,
+          291
+        ]
+      ],
+      "native_type": 2,
+      "label_right": null
+    },
+    {
+      "case": "senator_participations",
+      "y": 0,
+      "value": 940,
+      "bounds": [
+        [
+          267,
+          275
+        ],
+        [
+          275,
+          283
+        ],
+        [
+          283,
+          291
+        ]
+      ],
+      "native_type": 2,
+      "label_right": null
+    },
+    {
+      "case": "senator_participations",
+      "y": 0,
+      "value": 1165,
+      "bounds": [
+        [
+          259,
+          267
+        ],
+        [
+          267,
+          275
+        ],
+        [
+          275,
+          283
+        ],
+        [
+          283,
+          291
+        ]
+      ],
+      "native_type": 2,
+      "label_right": null
+    },
+    {
+      "case": "senator_participations",
+      "y": 0,
+      "value": 9999,
+      "bounds": [
+        [
+          259,
+          267
+        ],
+        [
+          267,
+          275
+        ],
+        [
+          275,
+          283
+        ],
+        [
+          283,
+          291
+        ]
+      ],
+      "native_type": 2,
+      "label_right": null
+    },
+    {
+      "case": "senator_participations",
+      "y": 0,
+      "value": 65535,
+      "bounds": [
+        [
+          251,
+          259
+        ],
+        [
+          259,
+          267
+        ],
+        [
+          267,
+          275
+        ],
+        [
+          275,
+          283
+        ],
+        [
+          283,
+          291
+        ]
+      ],
+      "native_type": 2,
+      "label_right": null
+    },
+    {
+      "case": "senator_defeated",
+      "y": 0,
+      "value": 0,
+      "bounds": [
+        [
+          283,
+          291
+        ]
+      ],
+      "native_type": 2,
+      "label_right": null
+    },
+    {
+      "case": "senator_defeated",
+      "y": 0,
+      "value": 1,
+      "bounds": [
+        [
+          283,
+          291
+        ]
+      ],
+      "native_type": 2,
+      "label_right": null
+    },
+    {
+      "case": "senator_defeated",
+      "y": 0,
+      "value": 19,
+      "bounds": [
+        [
+          275,
+          283
+        ],
+        [
+          283,
+          291
+        ]
+      ],
+      "native_type": 2,
+      "label_right": null
+    },
+    {
+      "case": "senator_defeated",
+      "y": 0,
+      "value": 40,
+      "bounds": [
+        [
+          275,
+          283
+        ],
+        [
+          283,
+          291
+        ]
+      ],
+      "native_type": 2,
+      "label_right": null
+    },
+    {
+      "case": "senator_defeated",
+      "y": 0,
+      "value": 103,
+      "bounds": [
+        [
+          267,
+          275
+        ],
+        [
+          275,
+          283
+        ],
+        [
+          283,
+          291
+        ]
+      ],
+      "native_type": 2,
+      "label_right": null
+    },
+    {
+      "case": "senator_defeated",
+      "y": 0,
+      "value": 940,
+      "bounds": [
+        [
+          267,
+          275
+        ],
+        [
+          275,
+          283
+        ],
+        [
+          283,
+          291
+        ]
+      ],
+      "native_type": 2,
+      "label_right": null
+    },
+    {
+      "case": "senator_defeated",
+      "y": 0,
+      "value": 1165,
+      "bounds": [
+        [
+          259,
+          267
+        ],
+        [
+          267,
+          275
+        ],
+        [
+          275,
+          283
+        ],
+        [
+          283,
+          291
+        ]
+      ],
+      "native_type": 2,
+      "label_right": null
+    },
+    {
+      "case": "senator_defeated",
+      "y": 0,
+      "value": 9999,
+      "bounds": [
+        [
+          259,
+          267
+        ],
+        [
+          267,
+          275
+        ],
+        [
+          275,
+          283
+        ],
+        [
+          283,
+          291
+        ]
+      ],
+      "native_type": 2,
+      "label_right": null
+    },
+    {
+      "case": "senator_defeated",
+      "y": 0,
+      "value": 65535,
+      "bounds": [
+        [
+          251,
+          259
+        ],
+        [
+          259,
+          267
+        ],
+        [
+          267,
+          275
+        ],
+        [
+          275,
+          283
+        ],
+        [
+          283,
+          291
+        ]
+      ],
+      "native_type": 2,
+      "label_right": null
+    },
+    {
+      "case": "four_row_selector",
+      "y": 0,
+      "value": 0,
+      "bounds": [
+        [
+          162,
+          170
+        ]
+      ],
+      "native_type": 2,
+      "label_right": null
+    },
+    {
+      "case": "four_row_selector",
+      "y": 0,
+      "value": 1,
+      "bounds": [
+        [
+          162,
+          170
+        ]
+      ],
+      "native_type": 2,
+      "label_right": null
+    },
+    {
+      "case": "four_row_selector",
+      "y": 0,
+      "value": 19,
+      "bounds": [
+        [
+          154,
+          162
+        ],
+        [
+          162,
+          170
+        ]
+      ],
+      "native_type": 2,
+      "label_right": null
+    },
+    {
+      "case": "four_row_selector",
+      "y": 0,
+      "value": 40,
+      "bounds": [
+        [
+          154,
+          162
+        ],
+        [
+          162,
+          170
+        ]
+      ],
+      "native_type": 2,
+      "label_right": null
+    },
+    {
+      "case": "four_row_selector",
+      "y": 0,
+      "value": 103,
+      "bounds": [
+        [
+          146,
+          154
+        ],
+        [
+          154,
+          162
+        ],
+        [
+          162,
+          170
+        ]
+      ],
+      "native_type": 2,
+      "label_right": null
+    },
+    {
+      "case": "four_row_selector",
+      "y": 0,
+      "value": 940,
+      "bounds": [
+        [
+          146,
+          154
+        ],
+        [
+          154,
+          162
+        ],
+        [
+          162,
+          170
+        ]
+      ],
+      "native_type": 2,
+      "label_right": null
+    },
+    {
+      "case": "four_row_selector",
+      "y": 0,
+      "value": 1165,
+      "bounds": [
+        [
+          138,
+          146
+        ],
+        [
+          146,
+          154
+        ],
+        [
+          154,
+          162
+        ],
+        [
+          162,
+          170
+        ]
+      ],
+      "native_type": 2,
+      "label_right": null
+    },
+    {
+      "case": "four_row_selector",
+      "y": 0,
+      "value": 9999,
+      "bounds": [
+        [
+          138,
+          146
+        ],
+        [
+          146,
+          154
+        ],
+        [
+          154,
+          162
+        ],
+        [
+          162,
+          170
+        ]
+      ],
+      "native_type": 2,
+      "label_right": null
+    }
+  ]
+}

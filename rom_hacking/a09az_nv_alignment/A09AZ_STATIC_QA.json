@@ -1,0 +1,99 @@
+{
+  "version": "A09AZ",
+  "source_sha256": "afe3475c3754cf1fc4170798ee36213b4434d5c4c2e585b91e3917962a6ddc55",
+  "parent_iso_sha256": "cc0ebc52bf71ec44e3c41d2d4a72828b07d06471a2f45c38101ae28ab7d44c4e",
+  "parent_patch_sha256": "ac75e18c6ba11f487125942f6c4fa1d19c41724889628b43a30102bb311c9b8f",
+  "iso_sha256": "2d14661468e68f0f4097aadb73fbe6ec519b1c1c5ed182ab60576402c45834e4",
+  "patch_sha256": "a9bea76ec0ad112cfc297773000220e8cb6153e0e895252ef9fe44b31207efa8",
+  "patch_bytes": 90388571,
+  "full_target_verified": true,
+  "only_iso_member_changed": "/PSP_GAME/SYSDIR/EBOOT.BIN",
+  "DLC_unchanged": true,
+  "media_and_editorial_unchanged": true,
+  "names_and_headings_unchanged": true,
+  "party_wrapper": "0x8d4b254",
+  "narrow_wrapper": "0x8d4b260",
+  "changed_ranges": [
+    [
+      "0x1bf5d4",
+      40
+    ],
+    [
+      "0x10a6b0",
+      4
+    ],
+    [
+      "0x133ed8",
+      4
+    ],
+    [
+      "0x133efc",
+      4
+    ],
+    [
+      "0x133f20",
+      4
+    ]
+  ],
+  "atlas_nv_header_calls": [
+    "0x890e4d0",
+    "0x89112d4",
+    "0x8911394",
+    "0x8937d38",
+    "0x894a85c",
+    "0x8952020"
+  ],
+  "left_number_calls_audited": [
+    "0x890e65c",
+    "0x89112f4",
+    "0x89113b4",
+    "0x8937e84",
+    "0x8937ea8",
+    "0x8937ecc",
+    "0x894a93c",
+    "0x8952114"
+  ],
+  "alignment_profiles": {
+    "party": {
+      "header": [
+        175,
+        191
+      ],
+      "units": [
+        183,
+        191
+      ]
+    },
+    "shared_second": {
+      "header": [
+        339,
+        355
+      ],
+      "units": [
+        347,
+        355
+      ]
+    },
+    "senators": {
+      "header": [
+        277,
+        291
+      ],
+      "units": [
+        283,
+        291
+      ]
+    },
+    "four_row_selector": {
+      "header_relative": [
+        156,
+        170
+      ],
+      "units_relative": [
+        162,
+        170
+      ]
+    }
+  },
+  "user_accepts_name_overlap": true
+}
