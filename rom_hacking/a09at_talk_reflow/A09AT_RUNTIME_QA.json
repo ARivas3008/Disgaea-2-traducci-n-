@@ -1,0 +1,32 @@
+{
+  "emulator": "PPSSPP 1.20.4 Linux",
+  "boot_log": true,
+  "native_start_byte_exact": true,
+  "bank_rows_observed": {},
+  "bank_errors": [],
+  "captures": [
+    10,
+    20,
+    30,
+    38,
+    42,
+    47,
+    52,
+    57,
+    62,
+    67,
+    72,
+    77,
+    82,
+    87,
+    92,
+    97,
+    102,
+    107,
+    112,
+    117,
+    122,
+    127
+  ],
+  "new_ids_verified": []
+}
