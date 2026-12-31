@@ -1,0 +1,580 @@
+{
+  "source_iso_sha256": "afe3475c3754cf1fc4170798ee36213b4434d5c4c2e585b91e3917962a6ddc55",
+  "donor_iso_sha256": "2d14661468e68f0f4097aadb73fbe6ec519b1c1c5ed182ab60576402c45834e4",
+  "original_decrypted_elf_sha256": "630631c2df14612c6e005920c128e655894f6f08787ab2a58f022775d6c47a77",
+  "target_sha256": "4dfa8e65e3114225e3fff6534cf3ed9703fb92e7d82a3de9eb448b2eaeb2ede2",
+  "target_bytes": 859375616,
+  "patch_sha256": "3ec47d6364eb4b19522aacbf6792af0ac63ac8963a5721a6008d88897dbd5924",
+  "patch_bytes": 1848597,
+  "changed_files": [
+    "/PSP_GAME/SYSDIR/EBOOT.BIN",
+    "/PSP_GAME/USRDIR/START_JP.LZS"
+  ],
+  "other_iso_members_identical": 45,
+  "other_start_members_identical": 17,
+  "native_font_hashes": {
+    "fontB.fnt": "e6e6767b0f87e3e785b8e66b035622c978dbb966d3ab55d47bcdeccfd823b8d5",
+    "fontB.ftd": "80107527760cd0b4bf06bc4922279f8111cf99648e0db23596e70ff62df77eda",
+    "FontB0000.txp": "c74e894bbbf8fb11e94e63c3f551cb92647ef8f209478cd23add89fef638d7c3",
+    "FontB0001.txp": "8b1f3c4421f7d68230e1f493f3c0f5056ce913507d36cf1c61c952626a882883"
+  },
+  "source_font_hashes": {
+    "fontB.fnt": "54b383e9d12a26699e73b7391a9f336792acd82a428e5d842742e131b6295bb0",
+    "fontB.ftd": "f1b15ed72bb5baff8f3f492e97e54b24b77f12e0e019739b5d9a61ad195d1b00",
+    "FontB0000.txp": "ac47b974c353b9125d14051fe02f57f0a4ed5aa36e1cf2de310349bd05fea150",
+    "FontB0001.txp": "41e98e345c63b4d2ebbc52549a3653a847bdd35be3ff3394e9a4d218580dc85f"
+  },
+  "executable_sites": [
+    {
+      "va": "0x88a8bec",
+      "size": 8,
+      "reason": "standalone Latin input dispatch",
+      "old_sha256": "d389738652c46e1e66b27675dd4eef0ac457b690c615ee514e65719fc7ef63a5",
+      "new_sha256": "59bfb31613b6e14c494a5393d7cf09b944ca7ba1d5f7f1c93319ea16fa3c2141"
+    },
+    {
+      "va": "0x88a7f78",
+      "size": 4,
+      "reason": "baseline Y adjustment",
+      "old_sha256": "aabb2fbcf0dbcf5c5235f9ae0e015ee2230df95cefb0c2e9f0b8ea45bd807f60",
+      "new_sha256": "16aa156edb895b598af163e60a53c776bbbb7b089f19b7f8f16eccf7cc268e14"
+    },
+    {
+      "va": "0x88a8c04",
+      "size": 24,
+      "reason": "word spacing",
+      "old_sha256": "e0de2ee00560032e8ff9b053877e176c27b89888b6c15fff04565d8e8a870005",
+      "new_sha256": "72cf9c4ef4a8832125f1f0d1c8afdd255f55cfdcdcf2ab0c98147f9ad039258e"
+    },
+    {
+      "va": "0x88a9c58",
+      "size": 8,
+      "reason": "period glyph selection",
+      "old_sha256": "8938b791e6d71f9e1e198d5874e78900695daa14a049ce18266db595c7a8786f",
+      "new_sha256": "679832ea55561f3fdc6c822f12a1a699606738e62e4ed433cf19f42bedaef7e5"
+    },
+    {
+      "va": "0x88a9c6c",
+      "size": 12,
+      "reason": "hyphen and other ASCII glyph selection",
+      "old_sha256": "4461166f099ee5f0c435ec3be3e08057cce384023db0777d29df01aa5f1ba358",
+      "new_sha256": "97a85fcb0d9dfbf647c52747544a733cb125c97bea2a4bceb5572e3c3c75474f"
+    },
+    {
+      "va": "0x88a9d1c",
+      "size": 8,
+      "reason": "proportional advance and optical kerning without bank",
+      "old_sha256": "d3c327ea040c8cfc8903ee9bd0e596ce913c08fb0ac66605d8360f83df92f6f6",
+      "new_sha256": "07e5eda67dc012691ace3caa9c315759ba5014332950e5bcfc64ba7ad9e16e27"
+    },
+    {
+      "va": "0x8912214",
+      "size": 396,
+      "reason": "exact current measurement and width table",
+      "old_sha256": "1813fbfc1845ed09fe271ea58bc7e3faf3c8c52c1cdcd65597472fb6b4fea495",
+      "new_sha256": "799cf28d84be6411b1840e0fba07bac546f38125aef46f03bd7f79fd3ba89921"
+    },
+    {
+      "va": "0x892d2d4",
+      "size": 4,
+      "reason": "name editor proportional cursor",
+      "old_sha256": "3bfc7a574f94d159c2e7bfe85dec4c3a105afd0f9fb7ba414a96e78b8a57d6b7",
+      "new_sha256": "5f647470b7309b0b944284bed7c87c0434dda26185be7d0e73f247bd2220ddba"
+    },
+    {
+      "va": "0x88b3360",
+      "size": 4,
+      "reason": "use same proportional measurement at caller",
+      "old_sha256": "dff07913230af7cac94aac9df363be5c06b9f29ef8034140a44f697176fc80bf",
+      "new_sha256": "d1bf9d11ebd8f177e9831ea1aa585280093d1310f711621d912aff071d9440d3"
+    },
+    {
+      "va": "0x88baa88",
+      "size": 4,
+      "reason": "use same proportional measurement at caller",
+      "old_sha256": "dff07913230af7cac94aac9df363be5c06b9f29ef8034140a44f697176fc80bf",
+      "new_sha256": "d1bf9d11ebd8f177e9831ea1aa585280093d1310f711621d912aff071d9440d3"
+    },
+    {
+      "va": "0x88bb88c",
+      "size": 4,
+      "reason": "use same proportional measurement at caller",
+      "old_sha256": "dff07913230af7cac94aac9df363be5c06b9f29ef8034140a44f697176fc80bf",
+      "new_sha256": "d1bf9d11ebd8f177e9831ea1aa585280093d1310f711621d912aff071d9440d3"
+    },
+    {
+      "va": "0x88bd778",
+      "size": 4,
+      "reason": "use same proportional measurement at caller",
+      "old_sha256": "dff07913230af7cac94aac9df363be5c06b9f29ef8034140a44f697176fc80bf",
+      "new_sha256": "d1bf9d11ebd8f177e9831ea1aa585280093d1310f711621d912aff071d9440d3"
+    },
+    {
+      "va": "0x88bdf18",
+      "size": 4,
+      "reason": "use same proportional measurement at caller",
+      "old_sha256": "dff07913230af7cac94aac9df363be5c06b9f29ef8034140a44f697176fc80bf",
+      "new_sha256": "d1bf9d11ebd8f177e9831ea1aa585280093d1310f711621d912aff071d9440d3"
+    },
+    {
+      "va": "0x88be4a8",
+      "size": 4,
+      "reason": "use same proportional measurement at caller",
+      "old_sha256": "dff07913230af7cac94aac9df363be5c06b9f29ef8034140a44f697176fc80bf",
+      "new_sha256": "d1bf9d11ebd8f177e9831ea1aa585280093d1310f711621d912aff071d9440d3"
+    },
+    {
+      "va": "0x88c9458",
+      "size": 4,
+      "reason": "use same proportional measurement at caller",
+      "old_sha256": "dff07913230af7cac94aac9df363be5c06b9f29ef8034140a44f697176fc80bf",
+      "new_sha256": "d1bf9d11ebd8f177e9831ea1aa585280093d1310f711621d912aff071d9440d3"
+    },
+    {
+      "va": "0x88d024c",
+      "size": 4,
+      "reason": "use same proportional measurement at caller",
+      "old_sha256": "dff07913230af7cac94aac9df363be5c06b9f29ef8034140a44f697176fc80bf",
+      "new_sha256": "d1bf9d11ebd8f177e9831ea1aa585280093d1310f711621d912aff071d9440d3"
+    },
+    {
+      "va": "0x88d03ac",
+      "size": 4,
+      "reason": "use same proportional measurement at caller",
+      "old_sha256": "dff07913230af7cac94aac9df363be5c06b9f29ef8034140a44f697176fc80bf",
+      "new_sha256": "d1bf9d11ebd8f177e9831ea1aa585280093d1310f711621d912aff071d9440d3"
+    },
+    {
+      "va": "0x88d05d0",
+      "size": 4,
+      "reason": "use same proportional measurement at caller",
+      "old_sha256": "dff07913230af7cac94aac9df363be5c06b9f29ef8034140a44f697176fc80bf",
+      "new_sha256": "d1bf9d11ebd8f177e9831ea1aa585280093d1310f711621d912aff071d9440d3"
+    },
+    {
+      "va": "0x88ddfe4",
+      "size": 4,
+      "reason": "use same proportional measurement at caller",
+      "old_sha256": "dff07913230af7cac94aac9df363be5c06b9f29ef8034140a44f697176fc80bf",
+      "new_sha256": "d1bf9d11ebd8f177e9831ea1aa585280093d1310f711621d912aff071d9440d3"
+    },
+    {
+      "va": "0x88f1434",
+      "size": 4,
+      "reason": "use same proportional measurement at caller",
+      "old_sha256": "dff07913230af7cac94aac9df363be5c06b9f29ef8034140a44f697176fc80bf",
+      "new_sha256": "d1bf9d11ebd8f177e9831ea1aa585280093d1310f711621d912aff071d9440d3"
+    },
+    {
+      "va": "0x890c444",
+      "size": 4,
+      "reason": "use same proportional measurement at caller",
+      "old_sha256": "dff07913230af7cac94aac9df363be5c06b9f29ef8034140a44f697176fc80bf",
+      "new_sha256": "d1bf9d11ebd8f177e9831ea1aa585280093d1310f711621d912aff071d9440d3"
+    },
+    {
+      "va": "0x890e0e8",
+      "size": 4,
+      "reason": "use same proportional measurement at caller",
+      "old_sha256": "dff07913230af7cac94aac9df363be5c06b9f29ef8034140a44f697176fc80bf",
+      "new_sha256": "d1bf9d11ebd8f177e9831ea1aa585280093d1310f711621d912aff071d9440d3"
+    },
+    {
+      "va": "0x890e174",
+      "size": 4,
+      "reason": "use same proportional measurement at caller",
+      "old_sha256": "dff07913230af7cac94aac9df363be5c06b9f29ef8034140a44f697176fc80bf",
+      "new_sha256": "d1bf9d11ebd8f177e9831ea1aa585280093d1310f711621d912aff071d9440d3"
+    },
+    {
+      "va": "0x890e1e0",
+      "size": 4,
+      "reason": "use same proportional measurement at caller",
+      "old_sha256": "dff07913230af7cac94aac9df363be5c06b9f29ef8034140a44f697176fc80bf",
+      "new_sha256": "d1bf9d11ebd8f177e9831ea1aa585280093d1310f711621d912aff071d9440d3"
+    },
+    {
+      "va": "0x890e7e4",
+      "size": 4,
+      "reason": "use same proportional measurement at caller",
+      "old_sha256": "dff07913230af7cac94aac9df363be5c06b9f29ef8034140a44f697176fc80bf",
+      "new_sha256": "d1bf9d11ebd8f177e9831ea1aa585280093d1310f711621d912aff071d9440d3"
+    },
+    {
+      "va": "0x890ee2c",
+      "size": 4,
+      "reason": "use same proportional measurement at caller",
+      "old_sha256": "dff07913230af7cac94aac9df363be5c06b9f29ef8034140a44f697176fc80bf",
+      "new_sha256": "d1bf9d11ebd8f177e9831ea1aa585280093d1310f711621d912aff071d9440d3"
+    },
+    {
+      "va": "0x891ba08",
+      "size": 4,
+      "reason": "use same proportional measurement at caller",
+      "old_sha256": "dff07913230af7cac94aac9df363be5c06b9f29ef8034140a44f697176fc80bf",
+      "new_sha256": "d1bf9d11ebd8f177e9831ea1aa585280093d1310f711621d912aff071d9440d3"
+    },
+    {
+      "va": "0x891ba74",
+      "size": 4,
+      "reason": "use same proportional measurement at caller",
+      "old_sha256": "dff07913230af7cac94aac9df363be5c06b9f29ef8034140a44f697176fc80bf",
+      "new_sha256": "d1bf9d11ebd8f177e9831ea1aa585280093d1310f711621d912aff071d9440d3"
+    },
+    {
+      "va": "0x891db50",
+      "size": 4,
+      "reason": "use same proportional measurement at caller",
+      "old_sha256": "dff07913230af7cac94aac9df363be5c06b9f29ef8034140a44f697176fc80bf",
+      "new_sha256": "d1bf9d11ebd8f177e9831ea1aa585280093d1310f711621d912aff071d9440d3"
+    },
+    {
+      "va": "0x891f4e0",
+      "size": 4,
+      "reason": "use same proportional measurement at caller",
+      "old_sha256": "dff07913230af7cac94aac9df363be5c06b9f29ef8034140a44f697176fc80bf",
+      "new_sha256": "d1bf9d11ebd8f177e9831ea1aa585280093d1310f711621d912aff071d9440d3"
+    },
+    {
+      "va": "0x891f8f4",
+      "size": 4,
+      "reason": "use same proportional measurement at caller",
+      "old_sha256": "dff07913230af7cac94aac9df363be5c06b9f29ef8034140a44f697176fc80bf",
+      "new_sha256": "d1bf9d11ebd8f177e9831ea1aa585280093d1310f711621d912aff071d9440d3"
+    },
+    {
+      "va": "0x891fab8",
+      "size": 4,
+      "reason": "use same proportional measurement at caller",
+      "old_sha256": "dff07913230af7cac94aac9df363be5c06b9f29ef8034140a44f697176fc80bf",
+      "new_sha256": "d1bf9d11ebd8f177e9831ea1aa585280093d1310f711621d912aff071d9440d3"
+    },
+    {
+      "va": "0x8920700",
+      "size": 4,
+      "reason": "use same proportional measurement at caller",
+      "old_sha256": "dff07913230af7cac94aac9df363be5c06b9f29ef8034140a44f697176fc80bf",
+      "new_sha256": "d1bf9d11ebd8f177e9831ea1aa585280093d1310f711621d912aff071d9440d3"
+    },
+    {
+      "va": "0x8920c14",
+      "size": 4,
+      "reason": "use same proportional measurement at caller",
+      "old_sha256": "dff07913230af7cac94aac9df363be5c06b9f29ef8034140a44f697176fc80bf",
+      "new_sha256": "d1bf9d11ebd8f177e9831ea1aa585280093d1310f711621d912aff071d9440d3"
+    },
+    {
+      "va": "0x89216ec",
+      "size": 4,
+      "reason": "use same proportional measurement at caller",
+      "old_sha256": "dff07913230af7cac94aac9df363be5c06b9f29ef8034140a44f697176fc80bf",
+      "new_sha256": "d1bf9d11ebd8f177e9831ea1aa585280093d1310f711621d912aff071d9440d3"
+    },
+    {
+      "va": "0x8921cc0",
+      "size": 4,
+      "reason": "use same proportional measurement at caller",
+      "old_sha256": "dff07913230af7cac94aac9df363be5c06b9f29ef8034140a44f697176fc80bf",
+      "new_sha256": "d1bf9d11ebd8f177e9831ea1aa585280093d1310f711621d912aff071d9440d3"
+    },
+    {
+      "va": "0x89264d4",
+      "size": 4,
+      "reason": "use same proportional measurement at caller",
+      "old_sha256": "dff07913230af7cac94aac9df363be5c06b9f29ef8034140a44f697176fc80bf",
+      "new_sha256": "d1bf9d11ebd8f177e9831ea1aa585280093d1310f711621d912aff071d9440d3"
+    },
+    {
+      "va": "0x8926728",
+      "size": 4,
+      "reason": "use same proportional measurement at caller",
+      "old_sha256": "dff07913230af7cac94aac9df363be5c06b9f29ef8034140a44f697176fc80bf",
+      "new_sha256": "d1bf9d11ebd8f177e9831ea1aa585280093d1310f711621d912aff071d9440d3"
+    },
+    {
+      "va": "0x8928458",
+      "size": 4,
+      "reason": "use same proportional measurement at caller",
+      "old_sha256": "dff07913230af7cac94aac9df363be5c06b9f29ef8034140a44f697176fc80bf",
+      "new_sha256": "d1bf9d11ebd8f177e9831ea1aa585280093d1310f711621d912aff071d9440d3"
+    },
+    {
+      "va": "0x89294cc",
+      "size": 4,
+      "reason": "use same proportional measurement at caller",
+      "old_sha256": "dff07913230af7cac94aac9df363be5c06b9f29ef8034140a44f697176fc80bf",
+      "new_sha256": "d1bf9d11ebd8f177e9831ea1aa585280093d1310f711621d912aff071d9440d3"
+    },
+    {
+      "va": "0x89295e4",
+      "size": 4,
+      "reason": "use same proportional measurement at caller",
+      "old_sha256": "dff07913230af7cac94aac9df363be5c06b9f29ef8034140a44f697176fc80bf",
+      "new_sha256": "d1bf9d11ebd8f177e9831ea1aa585280093d1310f711621d912aff071d9440d3"
+    },
+    {
+      "va": "0x8929930",
+      "size": 4,
+      "reason": "use same proportional measurement at caller",
+      "old_sha256": "dff07913230af7cac94aac9df363be5c06b9f29ef8034140a44f697176fc80bf",
+      "new_sha256": "d1bf9d11ebd8f177e9831ea1aa585280093d1310f711621d912aff071d9440d3"
+    },
+    {
+      "va": "0x8929a80",
+      "size": 4,
+      "reason": "use same proportional measurement at caller",
+      "old_sha256": "dff07913230af7cac94aac9df363be5c06b9f29ef8034140a44f697176fc80bf",
+      "new_sha256": "d1bf9d11ebd8f177e9831ea1aa585280093d1310f711621d912aff071d9440d3"
+    },
+    {
+      "va": "0x8929cb4",
+      "size": 4,
+      "reason": "use same proportional measurement at caller",
+      "old_sha256": "dff07913230af7cac94aac9df363be5c06b9f29ef8034140a44f697176fc80bf",
+      "new_sha256": "d1bf9d11ebd8f177e9831ea1aa585280093d1310f711621d912aff071d9440d3"
+    },
+    {
+      "va": "0x892fae0",
+      "size": 4,
+      "reason": "use same proportional measurement at caller",
+      "old_sha256": "dff07913230af7cac94aac9df363be5c06b9f29ef8034140a44f697176fc80bf",
+      "new_sha256": "d1bf9d11ebd8f177e9831ea1aa585280093d1310f711621d912aff071d9440d3"
+    },
+    {
+      "va": "0x89327a8",
+      "size": 4,
+      "reason": "use same proportional measurement at caller",
+      "old_sha256": "dff07913230af7cac94aac9df363be5c06b9f29ef8034140a44f697176fc80bf",
+      "new_sha256": "d1bf9d11ebd8f177e9831ea1aa585280093d1310f711621d912aff071d9440d3"
+    },
+    {
+      "va": "0x893afe4",
+      "size": 4,
+      "reason": "use same proportional measurement at caller",
+      "old_sha256": "dff07913230af7cac94aac9df363be5c06b9f29ef8034140a44f697176fc80bf",
+      "new_sha256": "d1bf9d11ebd8f177e9831ea1aa585280093d1310f711621d912aff071d9440d3"
+    },
+    {
+      "va": "0x893b064",
+      "size": 4,
+      "reason": "use same proportional measurement at caller",
+      "old_sha256": "dff07913230af7cac94aac9df363be5c06b9f29ef8034140a44f697176fc80bf",
+      "new_sha256": "d1bf9d11ebd8f177e9831ea1aa585280093d1310f711621d912aff071d9440d3"
+    },
+    {
+      "va": "0x893d13c",
+      "size": 4,
+      "reason": "use same proportional measurement at caller",
+      "old_sha256": "dff07913230af7cac94aac9df363be5c06b9f29ef8034140a44f697176fc80bf",
+      "new_sha256": "d1bf9d11ebd8f177e9831ea1aa585280093d1310f711621d912aff071d9440d3"
+    },
+    {
+      "va": "0x893d9f0",
+      "size": 4,
+      "reason": "use same proportional measurement at caller",
+      "old_sha256": "dff07913230af7cac94aac9df363be5c06b9f29ef8034140a44f697176fc80bf",
+      "new_sha256": "d1bf9d11ebd8f177e9831ea1aa585280093d1310f711621d912aff071d9440d3"
+    },
+    {
+      "va": "0x8945ca8",
+      "size": 4,
+      "reason": "use same proportional measurement at caller",
+      "old_sha256": "dff07913230af7cac94aac9df363be5c06b9f29ef8034140a44f697176fc80bf",
+      "new_sha256": "d1bf9d11ebd8f177e9831ea1aa585280093d1310f711621d912aff071d9440d3"
+    },
+    {
+      "va": "0x8945d84",
+      "size": 4,
+      "reason": "use same proportional measurement at caller",
+      "old_sha256": "dff07913230af7cac94aac9df363be5c06b9f29ef8034140a44f697176fc80bf",
+      "new_sha256": "d1bf9d11ebd8f177e9831ea1aa585280093d1310f711621d912aff071d9440d3"
+    },
+    {
+      "va": "0x8945ea0",
+      "size": 4,
+      "reason": "use same proportional measurement at caller",
+      "old_sha256": "dff07913230af7cac94aac9df363be5c06b9f29ef8034140a44f697176fc80bf",
+      "new_sha256": "d1bf9d11ebd8f177e9831ea1aa585280093d1310f711621d912aff071d9440d3"
+    },
+    {
+      "va": "0x8945f7c",
+      "size": 4,
+      "reason": "use same proportional measurement at caller",
+      "old_sha256": "dff07913230af7cac94aac9df363be5c06b9f29ef8034140a44f697176fc80bf",
+      "new_sha256": "d1bf9d11ebd8f177e9831ea1aa585280093d1310f711621d912aff071d9440d3"
+    },
+    {
+      "va": "0x8946098",
+      "size": 4,
+      "reason": "use same proportional measurement at caller",
+      "old_sha256": "dff07913230af7cac94aac9df363be5c06b9f29ef8034140a44f697176fc80bf",
+      "new_sha256": "d1bf9d11ebd8f177e9831ea1aa585280093d1310f711621d912aff071d9440d3"
+    },
+    {
+      "va": "0x8946174",
+      "size": 4,
+      "reason": "use same proportional measurement at caller",
+      "old_sha256": "dff07913230af7cac94aac9df363be5c06b9f29ef8034140a44f697176fc80bf",
+      "new_sha256": "d1bf9d11ebd8f177e9831ea1aa585280093d1310f711621d912aff071d9440d3"
+    },
+    {
+      "va": "0x8946aec",
+      "size": 4,
+      "reason": "use same proportional measurement at caller",
+      "old_sha256": "dff07913230af7cac94aac9df363be5c06b9f29ef8034140a44f697176fc80bf",
+      "new_sha256": "d1bf9d11ebd8f177e9831ea1aa585280093d1310f711621d912aff071d9440d3"
+    },
+    {
+      "va": "0x894d188",
+      "size": 4,
+      "reason": "use same proportional measurement at caller",
+      "old_sha256": "dff07913230af7cac94aac9df363be5c06b9f29ef8034140a44f697176fc80bf",
+      "new_sha256": "d1bf9d11ebd8f177e9831ea1aa585280093d1310f711621d912aff071d9440d3"
+    },
+    {
+      "va": "0x894d1f8",
+      "size": 4,
+      "reason": "use same proportional measurement at caller",
+      "old_sha256": "dff07913230af7cac94aac9df363be5c06b9f29ef8034140a44f697176fc80bf",
+      "new_sha256": "d1bf9d11ebd8f177e9831ea1aa585280093d1310f711621d912aff071d9440d3"
+    },
+    {
+      "va": "0x8953680",
+      "size": 4,
+      "reason": "use same proportional measurement at caller",
+      "old_sha256": "dff07913230af7cac94aac9df363be5c06b9f29ef8034140a44f697176fc80bf",
+      "new_sha256": "d1bf9d11ebd8f177e9831ea1aa585280093d1310f711621d912aff071d9440d3"
+    },
+    {
+      "va": "0x89536ec",
+      "size": 4,
+      "reason": "use same proportional measurement at caller",
+      "old_sha256": "dff07913230af7cac94aac9df363be5c06b9f29ef8034140a44f697176fc80bf",
+      "new_sha256": "d1bf9d11ebd8f177e9831ea1aa585280093d1310f711621d912aff071d9440d3"
+    },
+    {
+      "va": "0x8953c8c",
+      "size": 4,
+      "reason": "use same proportional measurement at caller",
+      "old_sha256": "dff07913230af7cac94aac9df363be5c06b9f29ef8034140a44f697176fc80bf",
+      "new_sha256": "d1bf9d11ebd8f177e9831ea1aa585280093d1310f711621d912aff071d9440d3"
+    },
+    {
+      "va": "0x8954180",
+      "size": 4,
+      "reason": "use same proportional measurement at caller",
+      "old_sha256": "dff07913230af7cac94aac9df363be5c06b9f29ef8034140a44f697176fc80bf",
+      "new_sha256": "d1bf9d11ebd8f177e9831ea1aa585280093d1310f711621d912aff071d9440d3"
+    },
+    {
+      "va": "0x8954828",
+      "size": 4,
+      "reason": "use same proportional measurement at caller",
+      "old_sha256": "dff07913230af7cac94aac9df363be5c06b9f29ef8034140a44f697176fc80bf",
+      "new_sha256": "d1bf9d11ebd8f177e9831ea1aa585280093d1310f711621d912aff071d9440d3"
+    },
+    {
+      "va": "0x89553ec",
+      "size": 4,
+      "reason": "use same proportional measurement at caller",
+      "old_sha256": "dff07913230af7cac94aac9df363be5c06b9f29ef8034140a44f697176fc80bf",
+      "new_sha256": "d1bf9d11ebd8f177e9831ea1aa585280093d1310f711621d912aff071d9440d3"
+    },
+    {
+      "va": "0x895545c",
+      "size": 4,
+      "reason": "use same proportional measurement at caller",
+      "old_sha256": "dff07913230af7cac94aac9df363be5c06b9f29ef8034140a44f697176fc80bf",
+      "new_sha256": "d1bf9d11ebd8f177e9831ea1aa585280093d1310f711621d912aff071d9440d3"
+    },
+    {
+      "va": "0x8955988",
+      "size": 4,
+      "reason": "use same proportional measurement at caller",
+      "old_sha256": "dff07913230af7cac94aac9df363be5c06b9f29ef8034140a44f697176fc80bf",
+      "new_sha256": "d1bf9d11ebd8f177e9831ea1aa585280093d1310f711621d912aff071d9440d3"
+    },
+    {
+      "va": "0x8956914",
+      "size": 4,
+      "reason": "use same proportional measurement at caller",
+      "old_sha256": "dff07913230af7cac94aac9df363be5c06b9f29ef8034140a44f697176fc80bf",
+      "new_sha256": "d1bf9d11ebd8f177e9831ea1aa585280093d1310f711621d912aff071d9440d3"
+    },
+    {
+      "va": "0x8956984",
+      "size": 4,
+      "reason": "use same proportional measurement at caller",
+      "old_sha256": "dff07913230af7cac94aac9df363be5c06b9f29ef8034140a44f697176fc80bf",
+      "new_sha256": "d1bf9d11ebd8f177e9831ea1aa585280093d1310f711621d912aff071d9440d3"
+    },
+    {
+      "va": "0x89584c4",
+      "size": 4,
+      "reason": "use same proportional measurement at caller",
+      "old_sha256": "dff07913230af7cac94aac9df363be5c06b9f29ef8034140a44f697176fc80bf",
+      "new_sha256": "d1bf9d11ebd8f177e9831ea1aa585280093d1310f711621d912aff071d9440d3"
+    },
+    {
+      "va": "0x8958534",
+      "size": 4,
+      "reason": "use same proportional measurement at caller",
+      "old_sha256": "dff07913230af7cac94aac9df363be5c06b9f29ef8034140a44f697176fc80bf",
+      "new_sha256": "d1bf9d11ebd8f177e9831ea1aa585280093d1310f711621d912aff071d9440d3"
+    },
+    {
+      "va": "0x89589bc",
+      "size": 4,
+      "reason": "use same proportional measurement at caller",
+      "old_sha256": "dff07913230af7cac94aac9df363be5c06b9f29ef8034140a44f697176fc80bf",
+      "new_sha256": "d1bf9d11ebd8f177e9831ea1aa585280093d1310f711621d912aff071d9440d3"
+    },
+    {
+      "va": "0x89589d0",
+      "size": 4,
+      "reason": "use same proportional measurement at caller",
+      "old_sha256": "dff07913230af7cac94aac9df363be5c06b9f29ef8034140a44f697176fc80bf",
+      "new_sha256": "d1bf9d11ebd8f177e9831ea1aa585280093d1310f711621d912aff071d9440d3"
+    },
+    {
+      "va": "0x8814008",
+      "size": 8,
+      "reason": "reserve injected native code space",
+      "old_sha256": "aab62f6ab64cd31ce7abd729b98544bd8f9cdb299093311cf98e57e7d21bcc2d",
+      "new_sha256": "a9ed86c4a97a6e4dc779d6b806db0868c1c951fbb605d2bd2be8d7e7c94d7a0e"
+    }
+  ],
+  "isolated_segments": [
+    {
+      "va": "0x8d3f800",
+      "bytes": 72,
+      "sha256": "6075d3e4b3960e388e51a126faf0be6ec8d51dc1f0ec83206d8d75ff5625945d",
+      "reason": "standalone input dispatch; no text-bank resolver"
+    },
+    {
+      "va": "0x8d40704",
+      "bytes": 68,
+      "sha256": "77220f8cede565edb7e92c795e46a1af5663cdc64d6d0b2b02f979a0b50ae5e3",
+      "reason": "accent baseline"
+    },
+    {
+      "va": "0x8d43690",
+      "bytes": 3312,
+      "sha256": "09c4119976465b6d4f032e9688dc6d4dd28a1b3e942afac5be6d83f6963e8149",
+      "reason": "advance, space, optical pairs, classes and packed matrix"
+    },
+    {
+      "va": "0x8d4aec0",
+      "bytes": 588,
+      "sha256": "04dab5c6f3c13e4741dcb8253058a52d3f28842836e5ce0ecdd54b38206da6bb",
+      "reason": "52 fullwidth Latin mappings for draw/measure/lookahead and editor cursor"
+    }
+  ],
+  "start_old_bytes": 5012594,
+  "start_new_bytes": 5015477,
+  "original_physical_ranges_unchanged_outside_four_overlays": true,
+  "decoded_start_all_nonfont_members_exact": true,
+  "bank_resolver_included": false,
+  "language_text_changed": false,
+  "media_changed": false
+}

@@ -1,0 +1,20 @@
+{
+  "assets_metrics_match_a09az": true,
+  "measurements": {
+    "Adell": 28,
+    "Rozalin": 41,
+    "AV": 14,
+    "WAza": 29,
+    "ÁÉÍÓÚÑÜ": 49,
+    "La Pucelle": 60,
+    "iiii": 9,
+    "mmmm": 32,
+    "Hola mundo": 65
+  },
+  "measurement_model": "static portable model, not rendered pixel measurements",
+  "ppsspp_version": "1.20.4",
+  "boot_logged": true,
+  "runtime_seconds": 32,
+  "invalid_memory_access_log_entries": 0,
+  "full_visual_gameplay": false
+}

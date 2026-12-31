@@ -1,0 +1,179 @@
+{
+  "version": "A09AZ",
+  "iso_sha256": "4dfa8e65e3114225e3fff6534cf3ed9703fb92e7d82a3de9eb448b2eaeb2ede2",
+  "hook_va": "0x8d40704",
+  "site_va": "0x88a7f78",
+  "actual_hook_bytes_verified": true,
+  "mips_codepoints_tested": 65536,
+  "unchanged_other_codepoints": 65529,
+  "normal_fontB_caller": "0x088a9d14",
+  "glyphs": [
+    {
+      "character": "Á",
+      "plain": "A",
+      "glyph": 2495,
+      "plain_glyph": 24,
+      "raw_body_identical_after_alignment": true,
+      "raw_plain_body_y": [
+        1,
+        12
+      ],
+      "raw_accent_body_y": [
+        2,
+        13
+      ],
+      "render_origin_delta_y": -1,
+      "modeled_accent_body_y_1x": [
+        1,
+        12
+      ],
+      "modeled_baseline_difference_1x": 0,
+      "top_row_has_accent_pixels": true,
+      "equal_horizontal_metric": true
+    },
+    {
+      "character": "É",
+      "plain": "E",
+      "glyph": 2496,
+      "plain_glyph": 28,
+      "raw_body_identical_after_alignment": true,
+      "raw_plain_body_y": [
+        1,
+        12
+      ],
+      "raw_accent_body_y": [
+        2,
+        13
+      ],
+      "render_origin_delta_y": -1,
+      "modeled_accent_body_y_1x": [
+        1,
+        12
+      ],
+      "modeled_baseline_difference_1x": 0,
+      "top_row_has_accent_pixels": true,
+      "equal_horizontal_metric": true
+    },
+    {
+      "character": "Í",
+      "plain": "I",
+      "glyph": 2536,
+      "plain_glyph": 2534,
+      "raw_body_identical_after_alignment": true,
+      "raw_plain_body_y": [
+        1,
+        12
+      ],
+      "raw_accent_body_y": [
+        2,
+        13
+      ],
+      "render_origin_delta_y": -1,
+      "modeled_accent_body_y_1x": [
+        1,
+        12
+      ],
+      "modeled_baseline_difference_1x": 0,
+      "top_row_has_accent_pixels": true,
+      "equal_horizontal_metric": true
+    },
+    {
+      "character": "Ó",
+      "plain": "O",
+      "glyph": 2498,
+      "plain_glyph": 38,
+      "raw_body_identical_after_alignment": true,
+      "raw_plain_body_y": [
+        1,
+        12
+      ],
+      "raw_accent_body_y": [
+        2,
+        13
+      ],
+      "render_origin_delta_y": -1,
+      "modeled_accent_body_y_1x": [
+        1,
+        12
+      ],
+      "modeled_baseline_difference_1x": 0,
+      "top_row_has_accent_pixels": true,
+      "equal_horizontal_metric": true
+    },
+    {
+      "character": "Ú",
+      "plain": "U",
+      "glyph": 2499,
+      "plain_glyph": 44,
+      "raw_body_identical_after_alignment": true,
+      "raw_plain_body_y": [
+        1,
+        12
+      ],
+      "raw_accent_body_y": [
+        2,
+        13
+      ],
+      "render_origin_delta_y": -1,
+      "modeled_accent_body_y_1x": [
+        1,
+        12
+      ],
+      "modeled_baseline_difference_1x": 0,
+      "top_row_has_accent_pixels": true,
+      "equal_horizontal_metric": true
+    },
+    {
+      "character": "Ñ",
+      "plain": "N",
+      "glyph": 2501,
+      "plain_glyph": 37,
+      "raw_body_identical_after_alignment": true,
+      "raw_plain_body_y": [
+        1,
+        12
+      ],
+      "raw_accent_body_y": [
+        2,
+        13
+      ],
+      "render_origin_delta_y": -1,
+      "modeled_accent_body_y_1x": [
+        1,
+        12
+      ],
+      "modeled_baseline_difference_1x": 0,
+      "top_row_has_accent_pixels": true,
+      "equal_horizontal_metric": true
+    },
+    {
+      "character": "Ü",
+      "plain": "U",
+      "glyph": 2503,
+      "plain_glyph": 44,
+      "raw_body_identical_after_alignment": true,
+      "raw_plain_body_y": [
+        1,
+        12
+      ],
+      "raw_accent_body_y": [
+        2,
+        13
+      ],
+      "render_origin_delta_y": -1,
+      "modeled_accent_body_y_1x": [
+        1,
+        12
+      ],
+      "modeled_baseline_difference_1x": 0,
+      "top_row_has_accent_pixels": true,
+      "equal_horizontal_metric": true
+    }
+  ],
+  "verdict": "No second -1 shift on the already corrected FontB drawing path at 1x.",
+  "limitations": [
+    "Static ROM audit + isolated MIPS hook simulation, not visual PPSSPP scene.",
+    "Other image-baked text, nonstandard scales, DLC-specific assets not verified."
+  ],
+  "files_modified": 0
+}
