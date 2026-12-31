@@ -1,0 +1,14 @@
+{
+  "version": "A09AY",
+  "emulator": "PPSSPP 1.20.4 Linux",
+  "unmodified_candidate_iso": true,
+  "iso_sha256": "cc0ebc52bf71ec44e3c41d2d4a72828b07d06471a2f45c38101ae28ab7d44c4e",
+  "boot_to_title": true,
+  "title_menu_visually_checked": [
+    "Empezar",
+    "Continuar",
+    "Opciones"
+  ],
+  "private_capture_sha256": "9eaf7145b58a0cd06141f33b8ce024f6ddd9b62479490d5bb2fc522a8f5dd6ef",
+  "scope": "Normal ISO boot to title; no exact party or senator menu navigation in this smoke test."
+}
