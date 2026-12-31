@@ -1,0 +1,14 @@
+{
+  "emulator": "PPSSPP 1.20.4 Linux",
+  "candidate_sha256": "150eb99fc3b8c5769500f385a88023ca2d0ae9ffeacf1812fe52575467baff14",
+  "booted": true,
+  "title_menu_visual_correct": true,
+  "normal_new_game_transition": true,
+  "observed": "Intro, title menu with correct Spanish options, start new game, loading and prologue background. Not full dialogue scene or DLC activation.",
+  "private_capture_sha256": [
+    "3812d328c97fb8fad91691e74aa751b6fe8a03af42422281e1d88e3036f1ccac",
+    "0f1e8b3aaea66f2c387467fb3dfb1fcbec6b98fe37e85bcc3a6e84924459c88c",
+    "35c2eeadc28e182808ad72f6b859acba338239bbe9341be72886d4edb70071d3",
+    "823cc0079c32bcf6dfd7bdf190a838e55e449a346bab96a1b67e02a7afd8b4c0"
+  ]
+}
