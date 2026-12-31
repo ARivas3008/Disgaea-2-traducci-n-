@@ -1,0 +1,33 @@
+{
+  "movie": "MOV01.PMF",
+  "identification": "Visual inspection: Laharl, Flonne and Etna, Disgaea 1 opening",
+  "total_frames": 3000,
+  "fps": "30000/1001",
+  "seconds": 100.1,
+  "A09AU": {
+    "multi_picture_calls": [
+      [
+        655,
+        2
+      ]
+    ],
+    "decode_output_histogram": {
+      "0": 2,
+      "1": 2997,
+      "2": 1
+    }
+  },
+  "A09AX": {
+    "multi_picture_calls": [],
+    "decode_output_histogram": {
+      "0": 1,
+      "1": 2999
+    },
+    "drain_frames": 1,
+    "all_frames_released": true,
+    "adjusted_GOP_first_frame": 655,
+    "adjusted_frames": 57,
+    "decoded_pixels_equal_to_A09AU": true
+  },
+  "scope": "Standalone actual libavcodec parser+decoder and PPSSPP 2.0.2 equivalent timing scheduler; native game Android playback not yet independently verified. No separate patch necessary."
+}
