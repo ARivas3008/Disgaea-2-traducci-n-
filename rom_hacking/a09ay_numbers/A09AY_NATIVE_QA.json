@@ -1,0 +1,615 @@
+{
+  "actual_emulator": "PPSSPP 1.20.4",
+  "method": "native MIPS execution with glyph/quad submission sinks in boot fixture (no visual scene)",
+  "passed": true,
+  "cases": [
+    {
+      "case": "panel",
+      "y": 34,
+      "value": 1,
+      "bounds": [
+        [
+          453,
+          467
+        ]
+      ],
+      "native_type": 1
+    },
+    {
+      "case": "panel",
+      "y": 34,
+      "value": 9,
+      "bounds": [
+        [
+          453,
+          467
+        ]
+      ],
+      "native_type": 1
+    },
+    {
+      "case": "panel",
+      "y": 34,
+      "value": 19,
+      "bounds": [
+        [
+          438,
+          452
+        ],
+        [
+          453,
+          467
+        ]
+      ],
+      "native_type": 1
+    },
+    {
+      "case": "panel",
+      "y": 34,
+      "value": 103,
+      "bounds": [
+        [
+          423,
+          437
+        ],
+        [
+          438,
+          452
+        ],
+        [
+          453,
+          467
+        ]
+      ],
+      "native_type": 1
+    },
+    {
+      "case": "panel",
+      "y": 34,
+      "value": 5040,
+      "bounds": [
+        [
+          408,
+          422
+        ],
+        [
+          423,
+          437
+        ],
+        [
+          438,
+          452
+        ],
+        [
+          453,
+          467
+        ]
+      ],
+      "native_type": 1
+    },
+    {
+      "case": "panel",
+      "y": 34,
+      "value": 9999,
+      "bounds": [
+        [
+          408,
+          422
+        ],
+        [
+          423,
+          437
+        ],
+        [
+          438,
+          452
+        ],
+        [
+          453,
+          467
+        ]
+      ],
+      "native_type": 1
+    },
+    {
+      "case": "panel",
+      "y": 51,
+      "value": 0,
+      "bounds": [
+        [
+          453,
+          467
+        ]
+      ],
+      "native_type": 1
+    },
+    {
+      "case": "panel",
+      "y": 51,
+      "value": 1,
+      "bounds": [
+        [
+          453,
+          467
+        ]
+      ],
+      "native_type": 1
+    },
+    {
+      "case": "panel",
+      "y": 51,
+      "value": 19,
+      "bounds": [
+        [
+          438,
+          452
+        ],
+        [
+          453,
+          467
+        ]
+      ],
+      "native_type": 1
+    },
+    {
+      "case": "panel",
+      "y": 51,
+      "value": 99,
+      "bounds": [
+        [
+          438,
+          452
+        ],
+        [
+          453,
+          467
+        ]
+      ],
+      "native_type": 1
+    },
+    {
+      "case": "panel",
+      "y": 51,
+      "value": 100,
+      "bounds": [
+        [
+          444,
+          452
+        ],
+        [
+          452,
+          460
+        ],
+        [
+          460,
+          468
+        ]
+      ],
+      "native_type": 2
+    },
+    {
+      "case": "panel",
+      "y": 51,
+      "value": 999,
+      "bounds": [
+        [
+          444,
+          452
+        ],
+        [
+          452,
+          460
+        ],
+        [
+          460,
+          468
+        ]
+      ],
+      "native_type": 2
+    },
+    {
+      "case": "panel",
+      "y": 51,
+      "value": 1000,
+      "bounds": [
+        [
+          436,
+          444
+        ],
+        [
+          444,
+          452
+        ],
+        [
+          452,
+          460
+        ],
+        [
+          460,
+          468
+        ]
+      ],
+      "native_type": 2
+    },
+    {
+      "case": "panel",
+      "y": 51,
+      "value": 65535,
+      "bounds": [
+        [
+          428,
+          436
+        ],
+        [
+          436,
+          444
+        ],
+        [
+          444,
+          452
+        ],
+        [
+          452,
+          460
+        ],
+        [
+          460,
+          468
+        ]
+      ],
+      "native_type": 2
+    },
+    {
+      "case": "panel",
+      "y": 68,
+      "value": 0,
+      "bounds": [
+        [
+          453,
+          467
+        ]
+      ],
+      "native_type": 1
+    },
+    {
+      "case": "panel",
+      "y": 68,
+      "value": 42,
+      "bounds": [
+        [
+          438,
+          452
+        ],
+        [
+          453,
+          467
+        ]
+      ],
+      "native_type": 1
+    },
+    {
+      "case": "panel",
+      "y": 68,
+      "value": 99,
+      "bounds": [
+        [
+          438,
+          452
+        ],
+        [
+          453,
+          467
+        ]
+      ],
+      "native_type": 1
+    },
+    {
+      "case": "panel",
+      "y": 68,
+      "value": 100,
+      "bounds": [
+        [
+          423,
+          437
+        ],
+        [
+          438,
+          452
+        ],
+        [
+          453,
+          467
+        ]
+      ],
+      "native_type": 1
+    },
+    {
+      "case": "panel",
+      "y": 68,
+      "value": 999,
+      "bounds": [
+        [
+          423,
+          437
+        ],
+        [
+          438,
+          452
+        ],
+        [
+          453,
+          467
+        ]
+      ],
+      "native_type": 1
+    },
+    {
+      "case": "panel",
+      "y": 68,
+      "value": 1000,
+      "bounds": [
+        [
+          436,
+          444
+        ],
+        [
+          444,
+          452
+        ],
+        [
+          452,
+          460
+        ],
+        [
+          460,
+          468
+        ]
+      ],
+      "native_type": 2
+    },
+    {
+      "case": "panel",
+      "y": 68,
+      "value": 65535,
+      "bounds": [
+        [
+          428,
+          436
+        ],
+        [
+          436,
+          444
+        ],
+        [
+          444,
+          452
+        ],
+        [
+          452,
+          460
+        ],
+        [
+          460,
+          468
+        ]
+      ],
+      "native_type": 2
+    },
+    {
+      "case": "party",
+      "y": 0,
+      "value": 1,
+      "bounds": [
+        [
+          199,
+          207
+        ]
+      ],
+      "native_type": 2
+    },
+    {
+      "case": "party",
+      "y": 0,
+      "value": 9,
+      "bounds": [
+        [
+          199,
+          207
+        ]
+      ],
+      "native_type": 2
+    },
+    {
+      "case": "party",
+      "y": 0,
+      "value": 19,
+      "bounds": [
+        [
+          191,
+          199
+        ],
+        [
+          199,
+          207
+        ]
+      ],
+      "native_type": 2
+    },
+    {
+      "case": "party",
+      "y": 0,
+      "value": 40,
+      "bounds": [
+        [
+          191,
+          199
+        ],
+        [
+          199,
+          207
+        ]
+      ],
+      "native_type": 2
+    },
+    {
+      "case": "party",
+      "y": 0,
+      "value": 41,
+      "bounds": [
+        [
+          191,
+          199
+        ],
+        [
+          199,
+          207
+        ]
+      ],
+      "native_type": 2
+    },
+    {
+      "case": "party",
+      "y": 0,
+      "value": 103,
+      "bounds": [
+        [
+          183,
+          191
+        ],
+        [
+          191,
+          199
+        ],
+        [
+          199,
+          207
+        ]
+      ],
+      "native_type": 2
+    },
+    {
+      "case": "party",
+      "y": 0,
+      "value": 106,
+      "bounds": [
+        [
+          183,
+          191
+        ],
+        [
+          191,
+          199
+        ],
+        [
+          199,
+          207
+        ]
+      ],
+      "native_type": 2
+    },
+    {
+      "case": "party",
+      "y": 0,
+      "value": 999,
+      "bounds": [
+        [
+          183,
+          191
+        ],
+        [
+          191,
+          199
+        ],
+        [
+          199,
+          207
+        ]
+      ],
+      "native_type": 2
+    },
+    {
+      "case": "party",
+      "y": 0,
+      "value": 9999,
+      "bounds": [
+        [
+          175,
+          183
+        ],
+        [
+          183,
+          191
+        ],
+        [
+          191,
+          199
+        ],
+        [
+          199,
+          207
+        ]
+      ],
+      "native_type": 2
+    },
+    {
+      "case": "other_caller",
+      "y": 0,
+      "value": 19,
+      "bounds": [
+        [
+          175,
+          183
+        ],
+        [
+          183,
+          191
+        ]
+      ],
+      "native_type": 2
+    },
+    {
+      "case": "other_caller",
+      "y": 0,
+      "value": 103,
+      "bounds": [
+        [
+          175,
+          183
+        ],
+        [
+          183,
+          191
+        ],
+        [
+          191,
+          199
+        ]
+      ],
+      "native_type": 2
+    },
+    {
+      "case": "other_caller",
+      "y": 0,
+      "value": 9999,
+      "bounds": [
+        [
+          175,
+          183
+        ],
+        [
+          183,
+          191
+        ],
+        [
+          191,
+          199
+        ],
+        [
+          199,
+          207
+        ]
+      ],
+      "native_type": 2
+    }
+  ]
+}
