@@ -1,0 +1,59 @@
+{
+  "NATIVE_AT_BAD": {
+    "scene_event": 702,
+    "table": "talk07_jp.dat",
+    "record_index": 922,
+    "input_native_bytes": [
+      112,
+      112,
+      32
+    ],
+    "actual_c_string_lengths": [
+      256,
+      144,
+      32
+    ],
+    "row_extent": 112,
+    "byte_exact": true,
+    "glyph_bound": false,
+    "bank_errors": 0
+  },
+  "NATIVE_AU_FIXED": {
+    "scene_event": 702,
+    "table": "talk07_jp.dat",
+    "record_index": 922,
+    "input_native_bytes": [
+      82,
+      90,
+      84
+    ],
+    "actual_c_string_lengths": [
+      82,
+      90,
+      84
+    ],
+    "row_extent": 112,
+    "byte_exact": true,
+    "glyph_bound": true,
+    "bank_errors": 0
+  },
+  "NATIVE_AU_GUARD": {
+    "scene_event": 702,
+    "table": "talk07_jp.dat",
+    "record_index": 922,
+    "input_native_bytes": [
+      112,
+      112,
+      32
+    ],
+    "actual_c_string_lengths": [
+      110,
+      110,
+      32
+    ],
+    "row_extent": 112,
+    "byte_exact": true,
+    "glyph_bound": true,
+    "bank_errors": 0
+  }
+}

@@ -1,0 +1,258 @@
+{
+  "iso": {
+    "talk06_jp.dat": {
+      "records": 946,
+      "groups": 1443,
+      "unchanged_groups": 782,
+      "changed_groups": 661,
+      "changed_rows": 2689
+    },
+    "talk10_jp.dat": {
+      "records": 942,
+      "groups": 1337,
+      "unchanged_groups": 761,
+      "changed_groups": 576,
+      "changed_rows": 2467
+    },
+    "talk09_jp.dat": {
+      "records": 942,
+      "groups": 1356,
+      "unchanged_groups": 779,
+      "changed_groups": 577,
+      "changed_rows": 2474
+    },
+    "talk08_jp.dat": {
+      "records": 936,
+      "groups": 1332,
+      "unchanged_groups": 723,
+      "changed_groups": 609,
+      "changed_rows": 2558
+    },
+    "talk17_jp.dat": {
+      "records": 475,
+      "groups": 803,
+      "unchanged_groups": 465,
+      "changed_groups": 338,
+      "changed_rows": 1773
+    },
+    "talk20_jp.dat": {
+      "records": 464,
+      "groups": 806,
+      "unchanged_groups": 478,
+      "changed_groups": 328,
+      "changed_rows": 1727
+    },
+    "talk05_jp.dat": {
+      "records": 940,
+      "groups": 1405,
+      "unchanged_groups": 827,
+      "changed_groups": 578,
+      "changed_rows": 2474
+    },
+    "talk18_jp.dat": {
+      "records": 463,
+      "groups": 717,
+      "unchanged_groups": 419,
+      "changed_groups": 298,
+      "changed_rows": 1666
+    },
+    "talk07_jp.dat": {
+      "records": 940,
+      "groups": 1427,
+      "unchanged_groups": 761,
+      "changed_groups": 666,
+      "changed_rows": 2679
+    },
+    "talk11_jp.dat": {
+      "records": 942,
+      "groups": 1357,
+      "unchanged_groups": 754,
+      "changed_groups": 603,
+      "changed_rows": 2539
+    },
+    "talk02_jp.dat": {
+      "records": 942,
+      "groups": 1338,
+      "unchanged_groups": 721,
+      "changed_groups": 617,
+      "changed_rows": 2586
+    },
+    "talk19_jp.dat": {
+      "records": 463,
+      "groups": 716,
+      "unchanged_groups": 417,
+      "changed_groups": 299,
+      "changed_rows": 1658
+    },
+    "talk03_jp.dat": {
+      "records": 946,
+      "groups": 1420,
+      "unchanged_groups": 757,
+      "changed_groups": 663,
+      "changed_rows": 2684
+    },
+    "talk04_jp.dat": {
+      "records": 942,
+      "groups": 1371,
+      "unchanged_groups": 742,
+      "changed_groups": 629,
+      "changed_rows": 2621
+    },
+    "talk12_jp.dat": {
+      "records": 952,
+      "groups": 1352,
+      "unchanged_groups": 773,
+      "changed_groups": 579,
+      "changed_rows": 2482
+    },
+    "talk13_jp.dat": {
+      "records": 943,
+      "groups": 1369,
+      "unchanged_groups": 750,
+      "changed_groups": 619,
+      "changed_rows": 2563
+    },
+    "talk01_jp.dat": {
+      "records": 970,
+      "groups": 1517,
+      "unchanged_groups": 807,
+      "changed_groups": 710,
+      "changed_rows": 2859
+    },
+    "talk00.dat": {
+      "records": 1988,
+      "groups": 1747,
+      "unchanged_groups": 1168,
+      "changed_groups": 579,
+      "changed_rows": 1591
+    }
+  },
+  "dlc": {
+    "DL_JP_00.EDAT": {
+      "records": 1965,
+      "groups": 2404,
+      "unchanged_groups": 1876,
+      "changed_groups": 528,
+      "changed_rows": 1412
+    },
+    "DL_JP_01.EDAT": {
+      "records": 1965,
+      "groups": 2404,
+      "unchanged_groups": 1876,
+      "changed_groups": 528,
+      "changed_rows": 1412
+    },
+    "DL_JP_02.EDAT": {
+      "records": 1965,
+      "groups": 2404,
+      "unchanged_groups": 1876,
+      "changed_groups": 528,
+      "changed_rows": 1412
+    },
+    "DL_JP_03.EDAT": {
+      "records": 1965,
+      "groups": 2404,
+      "unchanged_groups": 1876,
+      "changed_groups": 528,
+      "changed_rows": 1412
+    },
+    "DL_JP_04.EDAT": {
+      "records": 1965,
+      "groups": 2404,
+      "unchanged_groups": 1876,
+      "changed_groups": 528,
+      "changed_rows": 1412
+    },
+    "DL_JP_05.EDAT": {
+      "records": 1965,
+      "groups": 2404,
+      "unchanged_groups": 1876,
+      "changed_groups": 528,
+      "changed_rows": 1412
+    },
+    "DL_JP_06.EDAT": {
+      "records": 1965,
+      "groups": 2404,
+      "unchanged_groups": 1876,
+      "changed_groups": 528,
+      "changed_rows": 1412
+    },
+    "DL_JP_07.EDAT": {
+      "records": 1965,
+      "groups": 2404,
+      "unchanged_groups": 1876,
+      "changed_groups": 528,
+      "changed_rows": 1412
+    },
+    "DL_JP_08.EDAT": {
+      "records": 1965,
+      "groups": 2404,
+      "unchanged_groups": 1876,
+      "changed_groups": 528,
+      "changed_rows": 1412
+    },
+    "DL_JP_09.EDAT": {
+      "records": 1965,
+      "groups": 2404,
+      "unchanged_groups": 1876,
+      "changed_groups": 528,
+      "changed_rows": 1412
+    },
+    "DL_JP_10.EDAT": {
+      "records": 1965,
+      "groups": 2404,
+      "unchanged_groups": 1876,
+      "changed_groups": 528,
+      "changed_rows": 1412
+    },
+    "DL_JP_11.EDAT": {
+      "records": 1965,
+      "groups": 2404,
+      "unchanged_groups": 1876,
+      "changed_groups": 528,
+      "changed_rows": 1412
+    },
+    "DL_JP_12.EDAT": {
+      "records": 1965,
+      "groups": 2404,
+      "unchanged_groups": 1876,
+      "changed_groups": 528,
+      "changed_rows": 1412
+    },
+    "DL_JP_13.EDAT": {
+      "records": 1965,
+      "groups": 2404,
+      "unchanged_groups": 1876,
+      "changed_groups": 528,
+      "changed_rows": 1412
+    },
+    "DL_JP_14.EDAT": {
+      "records": 1965,
+      "groups": 2404,
+      "unchanged_groups": 1876,
+      "changed_groups": 528,
+      "changed_rows": 1412
+    },
+    "DL_JP_15.EDAT": {
+      "records": 1965,
+      "groups": 2404,
+      "unchanged_groups": 1876,
+      "changed_groups": 528,
+      "changed_rows": 1412
+    },
+    "DL_JP_16.EDAT": {
+      "records": 1965,
+      "groups": 2404,
+      "unchanged_groups": 1876,
+      "changed_groups": 528,
+      "changed_rows": 1412
+    },
+    "DL_JP_17.EDAT": {
+      "records": 1965,
+      "groups": 2404,
+      "unchanged_groups": 1876,
+      "changed_groups": 528,
+      "changed_rows": 1412
+    }
+  }
+}

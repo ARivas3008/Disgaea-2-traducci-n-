@@ -1,0 +1,70 @@
+{
+  "A09AT": {
+    "ISO": {
+      "prose": {
+        "rows": 52918,
+        "max_native_bytes_with_nul": 151,
+        "max_px": 340,
+        "over_101": 24013,
+        "over_111": 6623
+      },
+      "protected": {
+        "known_rows": 6561,
+        "max_native_bytes_with_nul": 109,
+        "over_101": 66,
+        "over_111": 0,
+        "opaque_rows": 186,
+        "max_opaque_marker_bytes": 49
+      }
+    },
+    "DLC_unique_TALK_variants": {
+      "prose": {
+        "rows": 8608,
+        "max_native_bytes_with_nul": 151,
+        "max_px": 340,
+        "over_101": 1472,
+        "over_111": 466
+      },
+      "protected": {
+        "known_rows": 3406,
+        "max_native_bytes_with_nul": 101,
+        "over_101": 0,
+        "over_111": 0
+      }
+    }
+  },
+  "A09AU": {
+    "ISO": {
+      "prose": {
+        "rows": 57938,
+        "max_native_bytes_with_nul": 101,
+        "max_px": 340,
+        "over_101": 0,
+        "over_111": 0
+      },
+      "protected": {
+        "known_rows": 6561,
+        "max_native_bytes_with_nul": 109,
+        "over_101": 66,
+        "over_111": 0,
+        "opaque_rows": 186,
+        "max_opaque_marker_bytes": 49
+      }
+    },
+    "DLC_unique_TALK_variants": {
+      "prose": {
+        "rows": 8980,
+        "max_native_bytes_with_nul": 101,
+        "max_px": 340,
+        "over_101": 0,
+        "over_111": 0
+      },
+      "protected": {
+        "known_rows": 3406,
+        "max_native_bytes_with_nul": 101,
+        "over_101": 0,
+        "over_111": 0
+      }
+    }
+  }
+}
