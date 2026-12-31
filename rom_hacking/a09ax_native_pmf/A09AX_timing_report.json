@@ -1,0 +1,1193 @@
+{
+  "/PSP_GAME/USRDIR/MOV01.PMF": {
+    "frames": 3000,
+    "adjusted_frames": 57,
+    "adjusted_groups": 1,
+    "sha256": "23f0dde0e22cc9dc245b7a9b0edee317c810e58d47c1f3d6762b445bb5e36aa8",
+    "groups": [
+      {
+        "frame": 655,
+        "frames": 57,
+        "padding": 210436
+      }
+    ]
+  },
+  "/PSP_GAME/USRDIR/MOV02.PMF": {
+    "frames": 5037,
+    "adjusted_frames": 4129,
+    "adjusted_groups": 76,
+    "sha256": "d0085a4b4c3c745dd340c93280b70712bc03e4211968e115352676c4137eef17",
+    "groups": [
+      {
+        "frame": 0,
+        "frames": 8,
+        "padding": 11461
+      },
+      {
+        "frame": 8,
+        "frames": 59,
+        "padding": 47591
+      },
+      {
+        "frame": 356,
+        "frames": 59,
+        "padding": 27619
+      },
+      {
+        "frame": 415,
+        "frames": 57,
+        "padding": 81061
+      },
+      {
+        "frame": 472,
+        "frames": 59,
+        "padding": 78096
+      },
+      {
+        "frame": 531,
+        "frames": 59,
+        "padding": 128367
+      },
+      {
+        "frame": 590,
+        "frames": 59,
+        "padding": 216383
+      },
+      {
+        "frame": 649,
+        "frames": 59,
+        "padding": 46873
+      },
+      {
+        "frame": 708,
+        "frames": 57,
+        "padding": 53548
+      },
+      {
+        "frame": 765,
+        "frames": 59,
+        "padding": 86782
+      },
+      {
+        "frame": 824,
+        "frames": 59,
+        "padding": 69809
+      },
+      {
+        "frame": 883,
+        "frames": 59,
+        "padding": 78637
+      },
+      {
+        "frame": 942,
+        "frames": 59,
+        "padding": 76920
+      },
+      {
+        "frame": 1001,
+        "frames": 59,
+        "padding": 107988
+      },
+      {
+        "frame": 1060,
+        "frames": 59,
+        "padding": 25419
+      },
+      {
+        "frame": 1119,
+        "frames": 59,
+        "padding": 144909
+      },
+      {
+        "frame": 1178,
+        "frames": 59,
+        "padding": 73787
+      },
+      {
+        "frame": 1237,
+        "frames": 59,
+        "padding": 74444
+      },
+      {
+        "frame": 1309,
+        "frames": 59,
+        "padding": 37208
+      },
+      {
+        "frame": 1368,
+        "frames": 59,
+        "padding": 34248
+      },
+      {
+        "frame": 1427,
+        "frames": 59,
+        "padding": 82595
+      },
+      {
+        "frame": 1486,
+        "frames": 59,
+        "padding": 94974
+      },
+      {
+        "frame": 1545,
+        "frames": 59,
+        "padding": 95709
+      },
+      {
+        "frame": 1604,
+        "frames": 19,
+        "padding": 90845
+      },
+      {
+        "frame": 1623,
+        "frames": 59,
+        "padding": 38945
+      },
+      {
+        "frame": 1682,
+        "frames": 59,
+        "padding": 46377
+      },
+      {
+        "frame": 1741,
+        "frames": 57,
+        "padding": 79015
+      },
+      {
+        "frame": 1798,
+        "frames": 4,
+        "padding": 11702
+      },
+      {
+        "frame": 1802,
+        "frames": 59,
+        "padding": 86681
+      },
+      {
+        "frame": 1861,
+        "frames": 59,
+        "padding": 51993
+      },
+      {
+        "frame": 1920,
+        "frames": 59,
+        "padding": 90006
+      },
+      {
+        "frame": 1979,
+        "frames": 59,
+        "padding": 49520
+      },
+      {
+        "frame": 2038,
+        "frames": 53,
+        "padding": 98984
+      },
+      {
+        "frame": 2091,
+        "frames": 59,
+        "padding": 81759
+      },
+      {
+        "frame": 2150,
+        "frames": 59,
+        "padding": 46124
+      },
+      {
+        "frame": 2209,
+        "frames": 52,
+        "padding": 73938
+      },
+      {
+        "frame": 2261,
+        "frames": 59,
+        "padding": 82400
+      },
+      {
+        "frame": 2320,
+        "frames": 50,
+        "padding": 62616
+      },
+      {
+        "frame": 2370,
+        "frames": 59,
+        "padding": 74801
+      },
+      {
+        "frame": 2429,
+        "frames": 10,
+        "padding": 47875
+      },
+      {
+        "frame": 2439,
+        "frames": 59,
+        "padding": 55140
+      },
+      {
+        "frame": 2559,
+        "frames": 59,
+        "padding": 206027
+      },
+      {
+        "frame": 2751,
+        "frames": 59,
+        "padding": 43899
+      },
+      {
+        "frame": 2810,
+        "frames": 59,
+        "padding": 156422
+      },
+      {
+        "frame": 2869,
+        "frames": 59,
+        "padding": 44273
+      },
+      {
+        "frame": 2928,
+        "frames": 59,
+        "padding": 87866
+      },
+      {
+        "frame": 2987,
+        "frames": 57,
+        "padding": 73249
+      },
+      {
+        "frame": 3044,
+        "frames": 56,
+        "padding": 71942
+      },
+      {
+        "frame": 3100,
+        "frames": 57,
+        "padding": 128186
+      },
+      {
+        "frame": 3157,
+        "frames": 59,
+        "padding": 87658
+      },
+      {
+        "frame": 3275,
+        "frames": 59,
+        "padding": 59551
+      },
+      {
+        "frame": 3334,
+        "frames": 8,
+        "padding": 6165
+      },
+      {
+        "frame": 3342,
+        "frames": 59,
+        "padding": 127014
+      },
+      {
+        "frame": 3401,
+        "frames": 59,
+        "padding": 174231
+      },
+      {
+        "frame": 3460,
+        "frames": 57,
+        "padding": 53975
+      },
+      {
+        "frame": 3517,
+        "frames": 57,
+        "padding": 56110
+      },
+      {
+        "frame": 3691,
+        "frames": 59,
+        "padding": 116433
+      },
+      {
+        "frame": 3750,
+        "frames": 59,
+        "padding": 20534
+      },
+      {
+        "frame": 3809,
+        "frames": 59,
+        "padding": 129775
+      },
+      {
+        "frame": 3868,
+        "frames": 59,
+        "padding": 67923
+      },
+      {
+        "frame": 3927,
+        "frames": 17,
+        "padding": 12657
+      },
+      {
+        "frame": 3944,
+        "frames": 59,
+        "padding": 178682
+      },
+      {
+        "frame": 4003,
+        "frames": 59,
+        "padding": 27060
+      },
+      {
+        "frame": 4062,
+        "frames": 47,
+        "padding": 108297
+      },
+      {
+        "frame": 4109,
+        "frames": 59,
+        "padding": 103988
+      },
+      {
+        "frame": 4168,
+        "frames": 55,
+        "padding": 37735
+      },
+      {
+        "frame": 4223,
+        "frames": 59,
+        "padding": 87925
+      },
+      {
+        "frame": 4340,
+        "frames": 59,
+        "padding": 75126
+      },
+      {
+        "frame": 4399,
+        "frames": 58,
+        "padding": 32415
+      },
+      {
+        "frame": 4457,
+        "frames": 56,
+        "padding": 114044
+      },
+      {
+        "frame": 4513,
+        "frames": 55,
+        "padding": 54170
+      },
+      {
+        "frame": 4568,
+        "frames": 56,
+        "padding": 95695
+      },
+      {
+        "frame": 4771,
+        "frames": 59,
+        "padding": 21281
+      },
+      {
+        "frame": 4830,
+        "frames": 59,
+        "padding": 20000
+      },
+      {
+        "frame": 4889,
+        "frames": 59,
+        "padding": 20368
+      },
+      {
+        "frame": 4948,
+        "frames": 58,
+        "padding": 70987
+      }
+    ]
+  },
+  "/PSP_GAME/USRDIR/MOV03.PMF": {
+    "frames": 2909,
+    "adjusted_frames": 2304,
+    "adjusted_groups": 45,
+    "sha256": "5a31e60a406af1152fe9780adc76841021d7b6ec85a1b50fd33a39cf9565f6fa",
+    "groups": [
+      {
+        "frame": 0,
+        "frames": 8,
+        "padding": 7050
+      },
+      {
+        "frame": 8,
+        "frames": 59,
+        "padding": 34445
+      },
+      {
+        "frame": 130,
+        "frames": 57,
+        "padding": 129113
+      },
+      {
+        "frame": 187,
+        "frames": 53,
+        "padding": 18981
+      },
+      {
+        "frame": 240,
+        "frames": 59,
+        "padding": 56448
+      },
+      {
+        "frame": 299,
+        "frames": 58,
+        "padding": 41843
+      },
+      {
+        "frame": 357,
+        "frames": 55,
+        "padding": 10075
+      },
+      {
+        "frame": 412,
+        "frames": 43,
+        "padding": 35412
+      },
+      {
+        "frame": 514,
+        "frames": 55,
+        "padding": 7233
+      },
+      {
+        "frame": 569,
+        "frames": 13,
+        "padding": 23292
+      },
+      {
+        "frame": 582,
+        "frames": 59,
+        "padding": 30675
+      },
+      {
+        "frame": 641,
+        "frames": 59,
+        "padding": 36247
+      },
+      {
+        "frame": 700,
+        "frames": 59,
+        "padding": 59105
+      },
+      {
+        "frame": 759,
+        "frames": 59,
+        "padding": 21572
+      },
+      {
+        "frame": 877,
+        "frames": 59,
+        "padding": 50588
+      },
+      {
+        "frame": 936,
+        "frames": 59,
+        "padding": 121491
+      },
+      {
+        "frame": 995,
+        "frames": 59,
+        "padding": 63819
+      },
+      {
+        "frame": 1054,
+        "frames": 59,
+        "padding": 97517
+      },
+      {
+        "frame": 1113,
+        "frames": 59,
+        "padding": 90311
+      },
+      {
+        "frame": 1172,
+        "frames": 58,
+        "padding": 4615
+      },
+      {
+        "frame": 1230,
+        "frames": 59,
+        "padding": 14463
+      },
+      {
+        "frame": 1289,
+        "frames": 58,
+        "padding": 22991
+      },
+      {
+        "frame": 1347,
+        "frames": 59,
+        "padding": 38498
+      },
+      {
+        "frame": 1406,
+        "frames": 59,
+        "padding": 65783
+      },
+      {
+        "frame": 1465,
+        "frames": 18,
+        "padding": 24166
+      },
+      {
+        "frame": 1483,
+        "frames": 59,
+        "padding": 28434
+      },
+      {
+        "frame": 1542,
+        "frames": 19,
+        "padding": 14256
+      },
+      {
+        "frame": 1561,
+        "frames": 59,
+        "padding": 54185
+      },
+      {
+        "frame": 1701,
+        "frames": 36,
+        "padding": 17018
+      },
+      {
+        "frame": 1737,
+        "frames": 36,
+        "padding": 35674
+      },
+      {
+        "frame": 1773,
+        "frames": 59,
+        "padding": 82396
+      },
+      {
+        "frame": 1832,
+        "frames": 40,
+        "padding": 8732
+      },
+      {
+        "frame": 1931,
+        "frames": 51,
+        "padding": 11527
+      },
+      {
+        "frame": 1982,
+        "frames": 59,
+        "padding": 73635
+      },
+      {
+        "frame": 2041,
+        "frames": 59,
+        "padding": 49279
+      },
+      {
+        "frame": 2100,
+        "frames": 29,
+        "padding": 89039
+      },
+      {
+        "frame": 2413,
+        "frames": 59,
+        "padding": 29818
+      },
+      {
+        "frame": 2472,
+        "frames": 59,
+        "padding": 12766
+      },
+      {
+        "frame": 2531,
+        "frames": 59,
+        "padding": 10737
+      },
+      {
+        "frame": 2590,
+        "frames": 59,
+        "padding": 22425
+      },
+      {
+        "frame": 2649,
+        "frames": 59,
+        "padding": 113073
+      },
+      {
+        "frame": 2708,
+        "frames": 59,
+        "padding": 76367
+      },
+      {
+        "frame": 2767,
+        "frames": 59,
+        "padding": 294493
+      },
+      {
+        "frame": 2826,
+        "frames": 59,
+        "padding": 38444
+      },
+      {
+        "frame": 2885,
+        "frames": 24,
+        "padding": 89426
+      }
+    ]
+  },
+  "/PSP_GAME/USRDIR/MOV04.PMF": {
+    "frames": 3517,
+    "adjusted_frames": 1795,
+    "adjusted_groups": 35,
+    "sha256": "8874338791260993e10c841abb5fda1cac1802286bc1c3fc9d3500ccff639620",
+    "groups": [
+      {
+        "frame": 0,
+        "frames": 8,
+        "padding": 6874
+      },
+      {
+        "frame": 8,
+        "frames": 57,
+        "padding": 57985
+      },
+      {
+        "frame": 183,
+        "frames": 59,
+        "padding": 46507
+      },
+      {
+        "frame": 242,
+        "frames": 59,
+        "padding": 39556
+      },
+      {
+        "frame": 301,
+        "frames": 59,
+        "padding": 48327
+      },
+      {
+        "frame": 360,
+        "frames": 59,
+        "padding": 103000
+      },
+      {
+        "frame": 419,
+        "frames": 59,
+        "padding": 108629
+      },
+      {
+        "frame": 638,
+        "frames": 57,
+        "padding": 32791
+      },
+      {
+        "frame": 695,
+        "frames": 55,
+        "padding": 32212
+      },
+      {
+        "frame": 750,
+        "frames": 59,
+        "padding": 69958
+      },
+      {
+        "frame": 809,
+        "frames": 59,
+        "padding": 63064
+      },
+      {
+        "frame": 868,
+        "frames": 56,
+        "padding": 87663
+      },
+      {
+        "frame": 924,
+        "frames": 7,
+        "padding": 2183
+      },
+      {
+        "frame": 931,
+        "frames": 59,
+        "padding": 36559
+      },
+      {
+        "frame": 1024,
+        "frames": 59,
+        "padding": 67022
+      },
+      {
+        "frame": 1083,
+        "frames": 49,
+        "padding": 66491
+      },
+      {
+        "frame": 1132,
+        "frames": 59,
+        "padding": 86963
+      },
+      {
+        "frame": 1191,
+        "frames": 34,
+        "padding": 56761
+      },
+      {
+        "frame": 1225,
+        "frames": 59,
+        "padding": 55977
+      },
+      {
+        "frame": 1525,
+        "frames": 59,
+        "padding": 52925
+      },
+      {
+        "frame": 1584,
+        "frames": 39,
+        "padding": 46629
+      },
+      {
+        "frame": 1623,
+        "frames": 59,
+        "padding": 93255
+      },
+      {
+        "frame": 1785,
+        "frames": 59,
+        "padding": 73711
+      },
+      {
+        "frame": 1844,
+        "frames": 59,
+        "padding": 9632
+      },
+      {
+        "frame": 2023,
+        "frames": 59,
+        "padding": 72218
+      },
+      {
+        "frame": 2082,
+        "frames": 57,
+        "padding": 44065
+      },
+      {
+        "frame": 2139,
+        "frames": 59,
+        "padding": 47305
+      },
+      {
+        "frame": 2198,
+        "frames": 42,
+        "padding": 76523
+      },
+      {
+        "frame": 2757,
+        "frames": 9,
+        "padding": 13178
+      },
+      {
+        "frame": 2766,
+        "frames": 59,
+        "padding": 51720
+      },
+      {
+        "frame": 2825,
+        "frames": 44,
+        "padding": 20331
+      },
+      {
+        "frame": 3168,
+        "frames": 59,
+        "padding": 52675
+      },
+      {
+        "frame": 3227,
+        "frames": 59,
+        "padding": 9384
+      },
+      {
+        "frame": 3286,
+        "frames": 51,
+        "padding": 40386
+      },
+      {
+        "frame": 3467,
+        "frames": 50,
+        "padding": 57780
+      }
+    ]
+  },
+  "/PSP_GAME/USRDIR/MOV05.PMF": {
+    "frames": 940,
+    "adjusted_frames": 747,
+    "adjusted_groups": 14,
+    "sha256": "01269ab21e9ab647b42530d15e6d0fb6553c6d44fd0ce84c29254c6cafe2e75f",
+    "groups": [
+      {
+        "frame": 0,
+        "frames": 59,
+        "padding": 95778
+      },
+      {
+        "frame": 59,
+        "frames": 59,
+        "padding": 6294
+      },
+      {
+        "frame": 118,
+        "frames": 59,
+        "padding": 318658
+      },
+      {
+        "frame": 177,
+        "frames": 59,
+        "padding": 137333
+      },
+      {
+        "frame": 236,
+        "frames": 12,
+        "padding": 38744
+      },
+      {
+        "frame": 248,
+        "frames": 45,
+        "padding": 43149
+      },
+      {
+        "frame": 293,
+        "frames": 44,
+        "padding": 59934
+      },
+      {
+        "frame": 337,
+        "frames": 59,
+        "padding": 109268
+      },
+      {
+        "frame": 396,
+        "frames": 59,
+        "padding": 43443
+      },
+      {
+        "frame": 455,
+        "frames": 59,
+        "padding": 99554
+      },
+      {
+        "frame": 700,
+        "frames": 59,
+        "padding": 99755
+      },
+      {
+        "frame": 759,
+        "frames": 56,
+        "padding": 114247
+      },
+      {
+        "frame": 815,
+        "frames": 59,
+        "padding": 5228
+      },
+      {
+        "frame": 874,
+        "frames": 59,
+        "padding": 31056
+      }
+    ]
+  },
+  "/PSP_GAME/USRDIR/MOV06.PMF": {
+    "frames": 8940,
+    "adjusted_frames": 2716,
+    "adjusted_groups": 51,
+    "sha256": "c59e46bff0231875f2bcf3c9525428bafd772b2d2b5a48a84333fbaf8a4159e4",
+    "groups": [
+      {
+        "frame": 118,
+        "frames": 59,
+        "padding": 42752
+      },
+      {
+        "frame": 177,
+        "frames": 59,
+        "padding": 147054
+      },
+      {
+        "frame": 413,
+        "frames": 55,
+        "padding": 59422
+      },
+      {
+        "frame": 468,
+        "frames": 59,
+        "padding": 38835
+      },
+      {
+        "frame": 527,
+        "frames": 59,
+        "padding": 9332
+      },
+      {
+        "frame": 586,
+        "frames": 47,
+        "padding": 54494
+      },
+      {
+        "frame": 888,
+        "frames": 45,
+        "padding": 73589
+      },
+      {
+        "frame": 992,
+        "frames": 58,
+        "padding": 16987
+      },
+      {
+        "frame": 1050,
+        "frames": 39,
+        "padding": 12777
+      },
+      {
+        "frame": 1205,
+        "frames": 57,
+        "padding": 123718
+      },
+      {
+        "frame": 1262,
+        "frames": 59,
+        "padding": 17897
+      },
+      {
+        "frame": 1321,
+        "frames": 30,
+        "padding": 22717
+      },
+      {
+        "frame": 1351,
+        "frames": 42,
+        "padding": 65430
+      },
+      {
+        "frame": 1596,
+        "frames": 59,
+        "padding": 54523
+      },
+      {
+        "frame": 1655,
+        "frames": 41,
+        "padding": 40897
+      },
+      {
+        "frame": 1946,
+        "frames": 55,
+        "padding": 43446
+      },
+      {
+        "frame": 2073,
+        "frames": 58,
+        "padding": 81161
+      },
+      {
+        "frame": 2240,
+        "frames": 59,
+        "padding": 31090
+      },
+      {
+        "frame": 2542,
+        "frames": 42,
+        "padding": 42695
+      },
+      {
+        "frame": 2656,
+        "frames": 59,
+        "padding": 41280
+      },
+      {
+        "frame": 2715,
+        "frames": 3,
+        "padding": 7037
+      },
+      {
+        "frame": 2718,
+        "frames": 50,
+        "padding": 30419
+      },
+      {
+        "frame": 2827,
+        "frames": 58,
+        "padding": 20469
+      },
+      {
+        "frame": 3708,
+        "frames": 59,
+        "padding": 9742
+      },
+      {
+        "frame": 3767,
+        "frames": 14,
+        "padding": 20330
+      },
+      {
+        "frame": 4022,
+        "frames": 58,
+        "padding": 36932
+      },
+      {
+        "frame": 5076,
+        "frames": 59,
+        "padding": 39541
+      },
+      {
+        "frame": 5846,
+        "frames": 59,
+        "padding": 116878
+      },
+      {
+        "frame": 5905,
+        "frames": 59,
+        "padding": 39056
+      },
+      {
+        "frame": 5964,
+        "frames": 59,
+        "padding": 14620
+      },
+      {
+        "frame": 6023,
+        "frames": 47,
+        "padding": 11139
+      },
+      {
+        "frame": 7771,
+        "frames": 29,
+        "padding": 35367
+      },
+      {
+        "frame": 7800,
+        "frames": 59,
+        "padding": 151927
+      },
+      {
+        "frame": 7859,
+        "frames": 59,
+        "padding": 98117
+      },
+      {
+        "frame": 7918,
+        "frames": 59,
+        "padding": 64142
+      },
+      {
+        "frame": 7977,
+        "frames": 59,
+        "padding": 121037
+      },
+      {
+        "frame": 8036,
+        "frames": 59,
+        "padding": 7663
+      },
+      {
+        "frame": 8095,
+        "frames": 59,
+        "padding": 10561
+      },
+      {
+        "frame": 8154,
+        "frames": 59,
+        "padding": 14028
+      },
+      {
+        "frame": 8213,
+        "frames": 59,
+        "padding": 17628
+      },
+      {
+        "frame": 8272,
+        "frames": 59,
+        "padding": 24214
+      },
+      {
+        "frame": 8331,
+        "frames": 59,
+        "padding": 45941
+      },
+      {
+        "frame": 8390,
+        "frames": 59,
+        "padding": 298186
+      },
+      {
+        "frame": 8449,
+        "frames": 59,
+        "padding": 1382
+      },
+      {
+        "frame": 8508,
+        "frames": 59,
+        "padding": 1521
+      },
+      {
+        "frame": 8567,
+        "frames": 59,
+        "padding": 1521
+      },
+      {
+        "frame": 8626,
+        "frames": 59,
+        "padding": 1521
+      },
+      {
+        "frame": 8685,
+        "frames": 59,
+        "padding": 1521
+      },
+      {
+        "frame": 8744,
+        "frames": 59,
+        "padding": 1521
+      },
+      {
+        "frame": 8803,
+        "frames": 59,
+        "padding": 32986
+      },
+      {
+        "frame": 8862,
+        "frames": 59,
+        "padding": 27869
+      }
+    ]
+  },
+  "/PSP_GAME/USRDIR/MOV07.PMF": {
+    "frames": 405,
+    "adjusted_frames": 287,
+    "adjusted_groups": 5,
+    "sha256": "d35599cd75ea9b5bfb7feaf7f3c55beb116e3d5af8efaf44b0c1b591f42f8ed0",
+    "groups": [
+      {
+        "frame": 59,
+        "frames": 59,
+        "padding": 83295
+      },
+      {
+        "frame": 118,
+        "frames": 59,
+        "padding": 29295
+      },
+      {
+        "frame": 236,
+        "frames": 59,
+        "padding": 90167
+      },
+      {
+        "frame": 295,
+        "frames": 59,
+        "padding": 9853
+      },
+      {
+        "frame": 354,
+        "frames": 51,
+        "padding": 37331
+      }
+    ]
+  }
+}

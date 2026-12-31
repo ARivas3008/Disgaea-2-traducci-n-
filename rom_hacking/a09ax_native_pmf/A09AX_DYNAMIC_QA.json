@@ -1,0 +1,10 @@
+{
+  "emulator": "PPSSPP v2.0.2 Linux, loaded user's real in-playback snapshot from Android",
+  "movie": "MOV02.PMF (Infinite Loop)",
+  "initial": {"state":1301,"frame":7,"native_sceMpeg_Library":true},
+  "A09AU": {"state":54,"frame":355,"video_active":0,"skip":0,"button_mask":0,"sceMpegAvcDecode_error":"0x806101FE","sceVideocodecDecode_last_pictures":2},
+  "A09AW_only_dpb_delay_test": {"state":54,"frame":355,"video_active":0,"skip":0,"result":"failed; not distributed"},
+  "A09AX": {"state":54,"frame":5037,"expected":5037,"video_active":0,"skip":0,"previous_button_mask":0,"button_mask":0,"native_module_unloaded_after_end":true},
+  "other_six": "Actual elementary-stream parser+decoder+PPSSPP timing scheduler reproduced via standalone audit, no multi-picture calls, all pictures delivered; full game native playback not individually demonstrated because no usable firmware PRX for new launches. Mixed native/HLE post-state launch experiments failed in the test harness and are not valid playback results.",
+  "privacy": "No user savestate or audiovisual files included."
+}

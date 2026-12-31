@@ -1,0 +1,12 @@
+{
+  "source_sha256": "afe3475c3754cf1fc4170798ee36213b4434d5c4c2e585b91e3917962a6ddc55",
+  "parent_iso_sha256": "150eb99fc3b8c5769500f385a88023ca2d0ae9ffeacf1812fe52575467baff14",
+  "target_iso_sha256": "28a74342a8a9513ad6cd062f556241c1387de4a1a8eb222296d053e65e5d7f07",
+  "patch_sha256": "b1dd177eac17ad9c1034d8cb407e222efcb7cf848da86c28eb42b550e912ad5a",
+  "size": 90388531,
+  "target_size": 865333248,
+  "verified_all_target_bytes": true,
+  "DLC_unchanged": true,
+  "intro_and_icon_unchanged": true,
+  "changed_video_sector_bytes": 41560064
+}

@@ -1,0 +1,116 @@
+{
+  "A09AU_MOV02_control": {
+    "frames": 5037,
+    "decode_output_histogram": {
+      "1": 5020,
+      "0": 9,
+      "2": 8
+    },
+    "multi_picture_calls": [
+      [
+        356,
+        2
+      ],
+      [
+        1309,
+        2
+      ],
+      [
+        2559,
+        2
+      ],
+      [
+        2751,
+        2
+      ],
+      [
+        3275,
+        2
+      ],
+      [
+        3691,
+        2
+      ],
+      [
+        4340,
+        2
+      ],
+      [
+        4771,
+        2
+      ]
+    ],
+    "drain_frames": 1,
+    "all_frames_released": true
+  },
+  "/PSP_GAME/USRDIR/MOV01.PMF": {
+    "frames": 3000,
+    "decode_output_histogram": {
+      "0": 1,
+      "1": 2999
+    },
+    "multi_picture_calls": [],
+    "drain_frames": 1,
+    "all_frames_released": true
+  },
+  "/PSP_GAME/USRDIR/MOV02.PMF": {
+    "frames": 5037,
+    "decode_output_histogram": {
+      "0": 1,
+      "1": 5036
+    },
+    "multi_picture_calls": [],
+    "drain_frames": 1,
+    "all_frames_released": true
+  },
+  "/PSP_GAME/USRDIR/MOV03.PMF": {
+    "frames": 2909,
+    "decode_output_histogram": {
+      "0": 1,
+      "1": 2908
+    },
+    "multi_picture_calls": [],
+    "drain_frames": 1,
+    "all_frames_released": true
+  },
+  "/PSP_GAME/USRDIR/MOV04.PMF": {
+    "frames": 3517,
+    "decode_output_histogram": {
+      "0": 1,
+      "1": 3516
+    },
+    "multi_picture_calls": [],
+    "drain_frames": 1,
+    "all_frames_released": true
+  },
+  "/PSP_GAME/USRDIR/MOV05.PMF": {
+    "frames": 940,
+    "decode_output_histogram": {
+      "0": 1,
+      "1": 939
+    },
+    "multi_picture_calls": [],
+    "drain_frames": 1,
+    "all_frames_released": true
+  },
+  "/PSP_GAME/USRDIR/MOV06.PMF": {
+    "frames": 8940,
+    "decode_output_histogram": {
+      "0": 1,
+      "1": 8939
+    },
+    "multi_picture_calls": [],
+    "drain_frames": 1,
+    "all_frames_released": true
+  },
+  "/PSP_GAME/USRDIR/MOV07.PMF": {
+    "frames": 405,
+    "decode_output_histogram": {
+      "0": 1,
+      "1": 404
+    },
+    "multi_picture_calls": [],
+    "drain_frames": 1,
+    "all_frames_released": true
+  }
+}

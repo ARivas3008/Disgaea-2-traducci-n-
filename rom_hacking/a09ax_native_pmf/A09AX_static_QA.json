@@ -1,0 +1,75 @@
+{
+  "non_advertisement_iso_bytes_identical": true,
+  "movies": {
+    "/PSP_GAME/USRDIR/MOV03.PMF": {
+      "frames": 2909,
+      "gops": 57,
+      "changed_sectors": 4188,
+      "audio_sectors_unchanged": 781,
+      "native_timing_all": true,
+      "all_picture_nals_unchanged": true,
+      "decoded_pixel_hash": "c1997de3432e088d2c7a62056cac39044ff5fd06794f3894f767953a82da1a79",
+      "decoded_pixels_equal": true
+    },
+    "/PSP_GAME/USRDIR/MOV01.PMF": {
+      "frames": 3000,
+      "gops": 63,
+      "changed_sectors": 139,
+      "audio_sectors_unchanged": 806,
+      "native_timing_all": true,
+      "all_picture_nals_unchanged": true,
+      "decoded_pixel_hash": "cd32d8840338fb689910a3a8a2b827d1f0412eca04b1797e68cdf4cc03389e9b",
+      "decoded_pixels_equal": true
+    },
+    "/PSP_GAME/USRDIR/MOV05.PMF": {
+      "frames": 940,
+      "gops": 19,
+      "changed_sectors": 1141,
+      "audio_sectors_unchanged": 253,
+      "native_timing_all": true,
+      "all_picture_nals_unchanged": true,
+      "decoded_pixel_hash": "bb21bac0da20b88ecd759d8372be5da589e8d0d9df0fb274c77b69ff9552daca",
+      "decoded_pixels_equal": true
+    },
+    "/PSP_GAME/USRDIR/MOV02.PMF": {
+      "frames": 5037,
+      "gops": 96,
+      "changed_sectors": 7190,
+      "audio_sectors_unchanged": 1352,
+      "native_timing_all": true,
+      "all_picture_nals_unchanged": true,
+      "decoded_pixel_hash": "79116ceb0005dc1c61bcd8cf8f71a62e05b44497e8fa15619a3eb24308aba02f",
+      "decoded_pixels_equal": true
+    },
+    "/PSP_GAME/USRDIR/MOV07.PMF": {
+      "frames": 405,
+      "gops": 7,
+      "changed_sectors": 407,
+      "audio_sectors_unchanged": 110,
+      "native_timing_all": true,
+      "all_picture_nals_unchanged": true,
+      "decoded_pixel_hash": "ab762014fe174c0176448a2c2a6b26320d2aa6cc64aa8428d7e650040a9e9975",
+      "decoded_pixels_equal": true
+    },
+    "/PSP_GAME/USRDIR/MOV04.PMF": {
+      "frames": 3517,
+      "gops": 73,
+      "changed_sectors": 3546,
+      "audio_sectors_unchanged": 944,
+      "native_timing_all": true,
+      "all_picture_nals_unchanged": true,
+      "decoded_pixel_hash": "967aef65e141ea6a616be0c43f38fc8a9ca204cf60c934d6615288218f619577",
+      "decoded_pixels_equal": true
+    },
+    "/PSP_GAME/USRDIR/MOV06.PMF": {
+      "frames": 8940,
+      "gops": 199,
+      "changed_sectors": 3682,
+      "audio_sectors_unchanged": 2398,
+      "native_timing_all": true,
+      "all_picture_nals_unchanged": true,
+      "decoded_pixel_hash": "a6489ed5e54a9d8efb808c24d1d2f0208486ed7f67343458cc7328072c0f2c58",
+      "decoded_pixels_equal": true
+    }
+  }
+}
